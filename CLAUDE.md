@@ -21,8 +21,14 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN FLIGHT, BOTH AT 7 OF 8 — ONE CELL
-   OPEN EACH, AND THEIR ORDER IS FIXED BY THE CORPUS** —
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN FLIGHT — TWO AT 7 OF 8 WITH ONE
+   CELL OPEN EACH AND THEIR ORDER FIXED BY THE CORPUS, AND A THIRD AT 5 OF 8 OPENED ON 2026-11-28:**
+   `2026-11-28-mongolia-pisa-2025-second-cycle`, Edition 06's **seventh** piece and its target, taken from
+   commission to the Arabic gate in one run by the evening content run, **cell 6 next by rule**. It is the
+   first piece of this edition commissioned *under* the Editor's standing condition rather than stopped by
+   it: the condition demanded a named human from a reachable non-OECD register, and `eec.mn` answers this
+   runner directly while naming its director only in a Wayback capture of a page its own rebuild deleted —
+   so the condition is **met on the register and dated on the name**. The two at 7 of 8 are —
    `2026-11-27-uzbekistan-pisa-2025-only-in-students` **first, for 2026-11-29** (cell 6 closed 2026-11-28
    after a **FAIL WITH ITEMS on the piece's central claim**, ruling **#162**, a spine repair in both
    editions and a re-verification PASS), then `2026-11-28-uruguay-pisa-2025-own-account` (cell 6 closed
@@ -35,8 +41,10 @@ Read on every run, in this order:
    `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled, **SIX unfilled**, cell 3 attempted
    and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent re-run confirmed **24 of 25** quoted
    spans against a hand-off reading 25 of 25, which is ruling #159), is **PARKED to Edition 10** by the same
-   directive and costs no run time until 28 December. So **the last piece to ship was
-   `2026-11-27-saudi-pisa-2025-two-clocks-disagree` on 2026-11-28**, Edition 06's sixth and its floor,
+   directive and costs no run time until 28 December. So **the last piece to ship is still
+   `2026-11-27-saudi-pisa-2025-two-clocks-disagree` on 2026-11-28** — re-checked on the evening of 11-28 by
+   the content run, which flipped NO flag and records why in the ledger, so this third thing the clause owes
+   was VERIFIED rather than left standing — Edition 06's sixth and its floor,
    flipped by the daily run after `2026-11-26-uae-pisa-2025-all-three-lists` the same day — **two pieces
    served on 2026-11-28** — and after
    `2026-11-27-thailand-pisa-2025-fourth-list` and `2026-11-26-qatar-pisa-2025-two-of-three` on 2026-11-27
