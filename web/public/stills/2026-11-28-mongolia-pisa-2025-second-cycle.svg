@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A paper-cream page in ink. One long thin horizontal rule runs across the lower middle of the page. Four short ticks drop from it at uneven intervals. At the two right-hand ticks sits a small open circle each, and the stretch of rule between those two circles is redrawn in warm kiln-orange, thicker than the rule itself; it occupies a little under a third of the rule's length, at the right-hand end. The long stretch of rule to the left of them carries two ticks and no circles at all. Rising from the middle of the orange stretch is one thin ink upright, about a third as tall as that stretch is long, with nothing above it.">
+  <title>The Still · Mongolia, PISA 2025 · two points on a ten-year rule</title>
+  <desc>A composition for Edition 06's seventh piece. Paper-cream ground, pure line, tone carried by stroke
+  opacity alone, no fills anywhere. Two scales, both declared and both from a true zero. The horizontal
+  rule is the ten-year period Table I.2.9 of PISA 2025 Results (Volume I) fits its trend across, 2015 to
+  2025, at seventy pixels to the year; its four ticks stand at the four cycles that table's own note names,
+  2015, 2018, 2022 and 2025, and their uneven spacing is the three-four-three of those years and not a
+  design choice. The two open circles are the only PISA assessments Mongolia has: 2022, its first, and
+  2025. The seven years to their left carry their ticks and no circles, because Mongolia was not in those
+  cycles — which is why it has no row in that table at all. The table's note asks for at least two previous
+  assessments among the three it lists and Mongolia has one; the fitted trend asks for at least three
+  assessments in total and Mongolia has two. The orange stretch is the span those two points do support,
+  three years of the ten, and it is the only measurable interval in the drawing. The single upright rising
+  from its midpoint is Mongolia's change in mean science performance across that span in Table I.2.6, plus
+  twelve score points, drawn at five pixels to the score point from the rule as zero. Nothing stands above
+  it because nothing in this chapter extends that figure any further back: a rise of twelve points over
+  three years is what the country has, and a decade is what the instrument wanted. No mark here asserts
+  statistical significance; the register carries that in cell colour and a colour is not in served text.</desc>
+  <rect width="1200" height="600" fill="#FAFAF7"/>
+
+  <line x1="845" y1="330" x2="845" y2="270" stroke="#1F2E44" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>
+
+  <line x1="250" y1="330" x2="950" y2="330" stroke="#1F2E44" stroke-width="1.4" opacity="0.26"/>
+  <line x1="740" y1="330" x2="950" y2="330" stroke="#D94F2A" stroke-width="3" stroke-linecap="butt" opacity="1"/>
+
+  <line x1="250" y1="330" x2="250" y2="344" stroke="#1F2E44" stroke-width="1.4" opacity="0.3"/>
+  <line x1="460" y1="330" x2="460" y2="344" stroke="#1F2E44" stroke-width="1.4" opacity="0.3"/>
+  <line x1="740" y1="330" x2="740" y2="344" stroke="#1F2E44" stroke-width="1.4" opacity="0.3"/>
+  <line x1="950" y1="330" x2="950" y2="344" stroke="#1F2E44" stroke-width="1.4" opacity="0.3"/>
+
+  <circle cx="740" cy="330" r="5" fill="none" stroke="#1F2E44" stroke-width="1.6" opacity="0.75"/>
+  <circle cx="950" cy="330" r="5" fill="none" stroke="#1F2E44" stroke-width="1.6" opacity="0.75"/>
+</svg>
