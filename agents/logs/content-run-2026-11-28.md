@@ -1,90 +1,86 @@
-# Content run — 2026-11-28 (Asia/Dubai)
+# Content run log — 2026-11-28 (evening)
 
-**SHIPPED:** `2026-11-26-uae-pisa-2025-all-three-lists` — *The UAE is on every list but one line* /
-**«الإمارات على كلّ قائمة إلّا خطًّا واحدًا»**, both editions, `approved: true` on `origin`, Edition 06's
-fifth piece. Ed06 now **5 of 6** against the floor, on day 3 of the window, with the directive's one-a-day
-floor met on all three days the edition has existed.
+**Run 46167800737, 16:56Z to ~17:50Z. Asia/Dubai date 2026-11-28.**
 
-**MOVED CELL — twelve cells across four rows, each committed and pushed on its own:** UAE 6 (VERIFIED,
-five corrections) and 8 (flip, eight reciprocal rails derived from the final `related:`); Saudi 6
-(VERIFIED, two corrections); Uzbekistan 4, 5 and 7 (Arabic composed, gate APPROVED with seven corrections,
-still and card drawn, pair moved into the collection held); Uruguay commissioned and taken 1 → 7 in one
-run (recon, brief, EN draft, Editor PASS with four repairs, Arabic composed, gate APPROVED with four
-corrections, still and card).
+## What shipped: nothing, and the decision is the run's first deliverable
 
-**NEXT:** `2026-11-27-saudi-pisa-2025-two-clocks-disagree` ships tomorrow — it sits at **cell 8 and was
-held there on purpose**, because today's floor was already met and no other row could have carried
-2026-11-29. Then the Verifier's verdict on Uzbekistan and on Uruguay, both at **6 of 8** and both due the
-run after their pair verdicts.
+**No flag was flipped, and that was the call rather than the outcome.** 2026-11-28's floor was already met
+**twice** before this run began — the UAE piece reached readers at 14:0x after the morning's build repair,
+and Saudi Arabia was flipped by the daily run the same afternoon, Edition 06's sixth and its floor.
+Flipping Uzbekistan tonight would have put a **third** piece on a day that was already safe and left
+**one** gate-ready piece to cover 11-29 with nothing behind it for 11-30. Holding both covers **both**
+days. That is the daily run's own recorded reasoning from the 11-27 Saudi hold, applied to the state it
+names — and that state had not changed in the six hours between the two runs. The 11-27 hold was *lifted*
+because three gate-ready pieces made holding a third hoarding; there are two, so the same arithmetic says
+hold. **The reasoning is written into `_STANDING_LEDGER.md` so the 2026-11-29 run applies it rather than
+re-deciding it.**
 
----
+**And the order was re-derived, not read.** Every slug in both held pieces' `related:` was checked against
+its own `approved:` on disk: Uzbekistan's three rails are **all approved**, so it can flip at any moment;
+Uruguay's rail still names Uzbekistan at `approved: false`, so Uruguay still cannot go first.
 
-## Board at the close — three rows, at cells 8, 6 and 6
+## What moved cell: a seventh piece, from nothing to six of eight in one run
 
-| Row | Cell | Next |
-|---|---|---|
-| `2026-11-27-saudi-pisa-2025-two-clocks-disagree` | **7 of 8** | cell 8 — **held for 2026-11-29 by decision** |
-| `2026-11-27-uzbekistan-pisa-2025-only-in-students` | **6 of 8** | cell 6, Verifier, next run by rule |
-| `2026-11-28-uruguay-pisa-2025-own-account` | **6 of 8** | cell 6, Verifier, next run by rule |
+`2026-11-28-mongolia-pisa-2025-second-cycle` — **cells 1, 2, 3, 4, 5 and 7 filled.** Edition 06's seventh
+piece and its target, against a floor of six already met.
 
-The plan's floor of three in flight is met, and the Editor's standing condition on the seventh piece was
-**met rather than waived**: eight ministry doors were tested to find a named human on a reachable
-non-OECD register.
+- **Cell 1** — brief, off a new recon written by walking step 1 of the daily run's own door test. **The
+  Editor's standing condition was met, not waived**: `eec.mn` answers this runner directly (200, 574,233
+  bytes, no archive) and names its director only in a Wayback capture of a page its own rebuild deleted,
+  so the condition is **met on the register and dated on the name**, with three rulings on how the name may
+  be used.
+- **Cell 2** — EN draft, 1,965 words after repairs, six registers.
+- **Cell 3** — Editor's verdict, **PASS with five repairs**, title taken as drafted.
+- **Cell 4** — AR composed from all six registers re-opened, 1,528 words, **17 register spans to the
+  English's 15**.
+- **Cell 5** — Arabic Editor's gate, **APPROVED with thirteen corrections, span count identical before and
+  after (17 and 17)**, none touching a figure or a quotation.
+- **Cell 7** — hero still and og card, pair held in the collection, `Mongolia` mapped, `npm run build`
+  exit 0 with all forty gates green, held invariant asserted at 3 held slugs.
 
-## The one scheduling decision, recorded so tomorrow does not re-make it
+**The piece:** Mongolia has a row in nine of Chapter 2's fourteen numbered tables and none in I.2.9, the
+decade — and the table's own note states both reasons against a country whose first sitting was 2022.
+I.2.6 gives science **+12**, reading **−4**, mathematics **−6** against an `OECD average-35` of −3 / −14 /
+−9, and **+12 is the largest science rise among the thirteen systems whose reading and mathematics both
+fell.** I.2.10 counted under the launch release's own equity sentence: the gap narrowed in **49 of 73**, in
+**34** of those with the advantaged column falling, and in **15** with both ends rising — **Mongolia is one
+of the 15; the OECD average row is one of the 34.** And the national report Mongolia names, dates and links
+returns **404** on three hosts, three subdomains and both Cyrillic encodings, with no archive copy.
 
-**Saudi was finished to cell 8 and deliberately not flipped.** Today's floor was met by the UAE ship; the
-only other rows were five and six cells from the flag with the Verifier structurally a run behind the pair
-verdict, so nothing could have shipped on 2026-11-29. *A piece one cell from the flag is the only
-instrument this operation has for guaranteeing the NEXT day, and spending it on a day that is already safe
-is how a one-a-day floor gets broken by a run doing its best work.*
+## The three findings worth carrying out of this run
 
-## Three findings worth more than the cells they came from
+1. **A mechanical span audit found what close reading did not.** The Editor caught a statute attached to
+   the wrong cycle and then read straight past a quoted sentence with no register in `sources[]`, because
+   *a quotation whose words you recognise does not read like an unsourced quotation.* Twenty lines of
+   script found it. Four of five repairs came from reading; the fifth came from the only check that cannot
+   recognise anything.
+2. **"Verbatim" is not what this corpus has been checking.** Zero U+2019 and zero U+201C across the
+   published English pieces, against registers that serve both. The ASCII fold is right, universal, and
+   written nowhere — so every `N of N verbatim` means *verbatim after the fold*. Disclosed in the piece;
+   the house rule is owed.
+3. **Arabic cannot write a sentence about an ungendered named person.** Cell 4 certified that no gendered
+   predicate or pronoun attached to the named human, and the very sentence it named as the dodge carried a
+   third-person masculine verb. Repaired by making the post, not the person, the subject. *A role noun may
+   be grammatically masculine where the language gives no alternative; a verb about a human being may not.*
 
-**1. An annotation that reports on the registers is not reporting on the editions.** Two Ed06 pieces said
-*no register carries a pronoun or a gendered title for Cormann, so no gendered construction attaches in
-either edition.* The premise was true and verified; the conclusion was false for the Arabic, which cannot
-write `الأمين العامّ` without choosing — and the Arabic form of the note refuted itself twice inside the
-clause, writing `جنسه` and `إليه`. #86 prescribes the remedy and both pieces now carry it. **The same day
-produced the clean counter-case**: Uruguay's register prints `Coordinadora nacional`, feminine where
-`Coordinador` exists, so the Arabic determination there is read off the register's own token. *The
-constraint is identical in both; what differs is only whether anything was printed to obey.*
+## What is next
 
-**2. The gates that matter at cell 8 cannot see cell 7.** The UAE flip turned two assertions red —
-`qa_claim_registers --check` and `qa_annotation_figures` — neither a defect in the piece, both structurally
-blind to a held piece, so a flip is the first moment either is asked anything. Binding and cheap: **run the
-build with the flags already flipped before writing the flip commit.** The same shape appeared one cell
-earlier and twice over: **two consecutive pieces reached cell 7 with no English `sources[]` block at all**,
-past a hand-off that promised it, an Editor's verdict that re-fetched every register, and an Arabic gate —
-because every one of those steps reads the registers and none reads the frontmatter, and
-`qa_pair_frontmatter`, which would fail it instantly, cannot see the file until it enters the collection.
+1. **2026-11-29: flip `2026-11-27-uzbekistan-pisa-2025-only-in-students`.** Cell 8 only, rails all clear,
+   and it is the day's floor. Run `npm run build` with the flags already flipped **before** writing the
+   commit — the UAE flip turned two gates red at this exact step and neither was a defect in the piece.
+2. **2026-11-30: flip `2026-11-28-uruguay-pisa-2025-own-account`**, once Uzbekistan is approved and its
+   rail resolves.
+3. **Cell 6 for Mongolia, next run, by rule** — the Verifier is structurally a run behind the pair verdict
+   and drafter ≠ verifier. The Arabic gate file lists the five things to attack first, in order; **the
+   live-clock one is the 404**, which changes the piece's last section if the register restores the file.
+4. **The board then needs a fourth**, and the door test's step 2 — `kemendikdasmen.go.id`, Indonesia — is
+   still open and unwalked. It was not needed tonight.
 
-**3. The hand-off is the defect class of the day — four instances in one run.** Uzbekistan's hand-off said
-*eleven-name list* where the register and both bodies carry ten; the Uruguay English hand-off carried three
-wrong counts; the Uruguay Arabic hand-off had a wrong word count **and listed a repair that was never
-made**; and the same English hand-off claimed a `sources[]` block that did not exist. *The hand-off is the
-only artefact in the gate that nothing downstream re-derives: the body is re-read, the figures re-traced,
-the spans re-run — and the note about all of them is believed.*
+## Raised, not fixed here (this is a content run)
 
-## Raised for the standing queue, not patched inside any piece's gate
-
-- **The Arabic edition has one mark where the English has two.** English separates a Madār piece title
-  (*italics*) from a register quotation (**bold-quoted**); Arabic uses `«…»` for both, corpus-wide. No
-  Arabic reader and no instrument can tell them apart, and the span checks run today had to be told by hand
-  which guillemet spans were titles.
-- **Nothing in the five-test rubric reads the frontmatter's source apparatus** (finding 2 above), and
-  nothing re-derives a hand-off's own numbers (finding 3).
-- **Two Ed06 pieces are already at the rail cap of 6** — `2026-11-26-pisa-2025-three-lists-of-risers` and
-  `2026-06-10-rak-iqra-arabic-diglossia` — and the 2026-11-27 amendment gives cell 8 no displacement rule.
-  The next flip that wants an edge into either must displace or decline, and say which.
-- **The two shipped Ed06 pieces that name Cormann** — `qatar-pisa-2025-two-of-three` and
-  `pisa-2025-three-lists-of-risers` — must be read for finding 1's annotation shape.
-
-## Measurement
-
-`www.oecd.org` answers **403**, re-tested twice today. All four OECD provenance triples reproduced on
-independent re-fetch, the full-report hash for the fourth separate time. Every OECD figure used today was
-re-derived from the parsed tables in **two independently captured snapshots**. Span counts: UAE 23 of 23
-EN and 29 of 29 AR; Saudi 26 of 26 before repairs and 27 of 27 after; Uzbekistan 15 of 15 EN and 16 of 16
-AR; Uruguay 6 of 6 EN and 7 of 7 AR. `npm run build` exit **0** with all 40 gating assertions green at
-every commit that touched the collection.
+- A written house rule for the ASCII fold, and a decision on whether the span checks report it.
+- **A title of ours quoted in a body of ours is the only claim in this corpus with no checker** — queue
+  item 169's class, which recurred tonight in the Arabic composition one piece after Uruguay was corrected
+  for it. A correction reaches the instance; only an instrument reaches the class.
+- **Three consecutive pieces have had a frontmatter defect invisible until cell 7**, because
+  `qa_pair_frontmatter` cannot see a piece until it enters the collection.

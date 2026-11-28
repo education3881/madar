@@ -22,9 +22,9 @@ Read on every run, in this order:
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
    tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN FLIGHT — TWO AT 7 OF 8 WITH ONE
-   CELL OPEN EACH AND THEIR ORDER FIXED BY THE CORPUS, AND A THIRD AT 5 OF 8 OPENED ON 2026-11-28:**
+   CELL OPEN EACH AND THEIR ORDER FIXED BY THE CORPUS, AND A THIRD AT 6 OF 8 OPENED ON 2026-11-28:**
    `2026-11-28-mongolia-pisa-2025-second-cycle`, Edition 06's **seventh** piece and its target, taken from
-   commission to the Arabic gate in one run by the evening content run, **cell 6 next by rule**. It is the
+   commission to its hero still in one run by the evening content run — six cells, only the Verifier and the flag left — with **cell 6 next by rule**. It is the
    first piece of this edition commissioned *under* the Editor's standing condition rather than stopped by
    it: the condition demanded a named human from a reachable non-OECD register, and `eec.mn` answers this
    runner directly while naming its director only in a Wayback capture of a page its own rebuild deleted —
