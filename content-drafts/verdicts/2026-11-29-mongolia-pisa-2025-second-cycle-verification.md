@@ -118,6 +118,24 @@ register open and the body from memory of the annotation.* Third instance in thi
 dated 17 April 2026 — the newest of twenty-two…"*. The fence that follows it (*"Whether he still holds the
 post is not something this publication can read anywhere"*) was already right and is untouched.
 
+**AND THE DEFECT DID NOT START IN THE DRAFT. IT STARTED IN THE BRIEF, AS A LICENCE.** The Editor's cell-1
+ruling 1 says in so many words: *"The piece may write that the centre's own register last named the person
+at its head on 17 April 2026."* The drafter wrote what the brief permitted, the Editor passed at cell 3
+what the Editor had licensed at cell 1, and the Arabic composed it faithfully at cell 4. **Four cells
+agreed because the first one had already settled it, and a licence is the one thing in this gate that no
+later cell re-opens.**
+
+So this correction is not a drafter's slip: **it tightens a form of words the Editor explicitly
+allowed.** That is within the Editor's own intent and not against it — ruling 1's whole purpose is that
+*seven months and a site rebuild sit between the capture and today, and this operation has nothing that
+closes that gap*, and the repaired sentence is the stricter reading of that, not a looser one. The licence
+was right about the danger and wrong by one noun about where the danger sat: it guarded the **tense** of
+the claim of office and left the **referent** of the date unguarded.
+
+**The general form, for the brief that writes the next standing condition:** *a cell-1 licence is a claim,
+and a claim is checked (#47 corollary 3). The one sentence in a brief that nobody re-reads is the sentence
+granting permission, because every later cell reads it as settled rather than as asserted.*
+
 ### Finding 3 — our own sibling piece misreported, in the sentence that draws the contrast. Row A / axis 4. BOTH EDITIONS.
 
 > *"…which is the same shape this publication found on Uzbekistan, where two tables stood empty because of
