@@ -24,13 +24,18 @@
         │      Assertions Engineer   ← added 2026-09-27; owns agents/tools/**
         │
         ├── Researcher            ← precedes the Content Creator
-        ├── Content Creator       ├── Content Creator II
+        ├── Content Creator       ├── Content Creator II   ├── Content Creator III
         ├── Verifier              ← follows the Content Creator
         └── Arabic Editor
-                └── Arabic Content Creator
+                ├── Arabic Content Creator
+                └── Arabic Content Creator II
 ```
 
-The Manager talks to four department heads. The Editor leads the Editorial Department: the **Researcher**, **two Content Creators**, and the **Verifier** sit under the Editor, and the **Arabic Editor** (peer-specialist) leads the Arabic side with the **Arabic Content Creator** composing under them. The Manager never goes directly to any of them — editorial routing is always through the Editor.
+The Manager talks to four department heads. The Editor leads the Editorial Department: the **Researcher**, **three Content Creators**, and the **Verifier** sit under the Editor, and the **Arabic Editor** (peer-specialist) leads the Arabic side with **two Arabic Content Creators** composing under them. The Manager never goes directly to any of them — editorial routing is always through the Editor.
+
+**Content Creator III (`13_content_creator_3.md`) and Arabic Content Creator II (`14_arabic_content_creator_2.md`), added 2026-11-26 by the founder directive, WIRED INTO THIS DIAGRAM ON 2026-11-29 AT THE WEEKLY REVIEW — three days late, and the lateness is the point.** The CHARTER's own *How to add one* is four steps: scaffold the persona file, **wire it into this routing diagram**, brief its first week, and record the decision with its trigger. The directive did step one and the operation shipped seven pieces; steps two and four went undone, the diagram said *two Content Creators* while three were drafting, and **the CHARTER's headcount line read `(12)` over fourteen files on disk.** That line's own footnote calls a stale headcount *this table's second offence, after the `(7)`* — **this is the third**, and it happened in the week the operation was working hardest, which is exactly when it happened the first two times. *A persona that exists in `agents/` and not in this diagram is a hand nobody is routed to.*
+
+**The leans, from the directive, recorded here because a lean is routing:** CC1 takes GCC and MENA, CC2 comparative work and Latin America, **CC3 the edition's lead theme** (PISA, then China, then Entreculturas). **The Arabic side splits by piece, not by language register** — both Arabic Content Creators compose the full register, and the Arabic Editor assigns per piece, because splitting Arabic by register would make one composer the permanent author of the formal voice and the other of nothing. Neither addition raises the cadence ceiling on its own: the directive's *one piece a day* is the cadence, and these two make it reachable without a single desk drafting twice in a day.
 
 **The Researcher (`08_researcher.md`, added 2026-06-14)** sits under the Editor and *precedes* the Content Creator in the pipeline. The Researcher produces the verified source index and runs the operational-voice gate **before the Editor commits a piece to commission** — so recon stops eating the same day's content slot, the Editor stays a pure filter (not a recon-doer), and a candidate's park-or-proceed call is made on evidence, early. The Researcher does **not** write articles and does **not** raise the cadence: its job is to make each commission decision cheaper and each draft start from a checked index, not to add throughput. Source indices live in `/agents/guidebook/` (Section 1 of the INDEX); recon briefs in `/content-drafts/recon/`.
 
