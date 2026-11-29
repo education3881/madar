@@ -27,6 +27,97 @@ answerable by looking rather than by arguing — **and one week later it answere
 **The rule: an item raised for the Web Developer is written here in the same run that
 raises it.** An item that lives only in a QA log is not queued; it is mentioned.
 
+## The daily record for 2026-11-29 (daily run)
+
+### ITEM 163 RAISED INTO **DEFECT** AND CLOSED IN THE SAME RUN — a falsehood in the served bodies of three pieces, repaired in all five that printed it
+
+**Raised** 2026-11-29 · **[AE]** by origin, **[WD]** by repair · **CLOSED 2026-11-29, same run** ·
+**Head taken:** this row. It was the only DEFECT on the board and it outranks every OPEN row whatever its
+age (#116). It displaced item **48** and every other OPEN row; the four BLOCKED rows were not displaced.
+
+**The defect, with its count, because DEFECT is keyed on a count of artefacts that are wrong now.** Five
+pieces of Edition 06 printed, in their bodies and in both editions, that the OECD's PISA 2025 Chapter 2
+marks statistical significance *by the colour of a table cell* and that **a colour does not survive into
+served text** — *three of them SERVED* (`2026-11-26-qatar-pisa-2025-two-of-three`,
+`2026-11-26-uae-pisa-2025-all-three-lists`, `2026-11-27-saudi-pisa-2025-two-clocks-disagree`) and two held
+(`2026-11-28-mongolia-pisa-2025-second-cycle`, `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay`).
+**The second half of that claim is false.** Every figure cell in the chapter declares its own
+`background-color` inline, in **eleven of the chapter's fourteen tables**; the three that carry none
+(I.2.2, I.2.7, I.2.14) are the three with no significance to mark. Found at the Brunei cell-6 verification,
+by a desk that opened the raw row instead of the parser's output.
+
+**`2026-11-27-thailand-pisa-2025-fourth-list` was READ AND IS NOT A MEMBER**, and the distinction is the
+whole value of counting rather than grepping: it says the categories are *"distinguished by the colour of
+the cell rather than by any word a reader can quote"*, which is **true** — there is no word. It asserts
+nothing about readability. Four pieces matched a string search and one of those four was innocent.
+
+**What the repair bought, which is more than a corrected sentence.** The mapping from colour to meaning is
+not in text — the legend's three swatches are PNGs — so it was derived from the table and the derivation is
+exceptionless: over Table I.2.9's **216** figure cells, **33** carry `#DAE9F8` and all 33 hold positive
+numbers, **133** carry `#D9D9D9` and all 133 hold negative numbers, **50** carry none and hold both signs
+(17 positive, 3 zero, 30 negative). **And it then reproduced a figure the register prints in words**:
+applied to Table I.2.6 it returns **eight** systems positive and marked significant in all three subjects —
+Georgia, Cambodia, Jordan, Montenegro, the United Arab Emirates, Thailand, Türkiye and the Philippines —
+against the chapter's own sentence *"eight countries and economies improved their performance in all three
+subjects"*. That is no longer an inference from sign consistency; it is a mapping validated against the
+owner's own count.
+
+**So three published open questions closed, two of them in the subject's favour:**
+
+| Piece | What it left open | What the mark says |
+|---|---|---|
+| UAE | *"which four is not readable from what this register serves"* | **the UAE is one of the eight**, +26 / +15 / +21 all marked |
+| Saudi Arabia | *"does not say Saudi Arabia is one of the eight, or that it is not"* | **not one of the eight** — +23 marked, **+5 and +1 unmarked** |
+| Qatar | *"will not call that flat a success or a stall"* | **none of its three cells is marked** — the caution was right and the register says so |
+| Mongolia (held) | *"nothing here says that any Mongolian movement is or is not significant"* | **+12 marked; −4 and −6 unmarked** |
+| Brunei (held) | *"a colour is not text … we cannot tell you which four"* | **six becomes five**; Chinese Taipei drops out on +9 |
+
+**Repair, all in this run:** body prose corrected in all five pieces and both editions, each correction
+written in the open rather than smoothed; the correction recorded in each piece's **OECD Chapter 2
+annotation**, which is this corpus's convention for a correction (the Kenya precedent); **20 provenance rows
+added to `agents/stats/annotation-figures.json`** for the five new quantities across four pieces, because
+`qa_annotation_figures` correctly red on them first; `served_dates.py --update` run, since three served
+pages changed bytes; full build green.
+
+**The cause, and it is the ruling.** Nobody was careless and no gate failed. Every desk that read this
+chapter read it through a **table parser that extracts cell text**, and a parser that extracts text is blind
+to attributes by construction. *The claim `a colour is not text` was never a reading of the register's bytes;
+it was a reading of the parser's output.* Filed as **ruling #163**: **an instrument's silence about a
+property it does not extract is not evidence that the property is absent.** #57 says a register's silence
+reads as agreement; this is the same defect with the silence relocated from the document to the tool.
+
+| Item | What | Owner | Raised | Evidence | Status |
+|---|---|---|---|---|---|
+| 163 | **DEFECT — three served pieces and two held ones printed that a table cell's significance colour does not survive into served text; it does, as an inline `background-color` in eleven of fourteen tables.** Repaired in all five, both editions, with the correction recorded in each piece's chapter annotation; three published open questions closed, and ruling #163 filed on the cause | **[WD]** repair, **[AE]** origin | **2026-11-29** | Raw `<td style="…background-color:#DAE9F8;">` read from the capture `20261104162528` at 2,426,000 B, sha256 reproduced; mapping validated against the chapter's own written count of eight | **CLOSED 2026-11-29, same run** |
+
+### ITEM 164 RAISED AT OPEN'S HEAD — today's forward question
+
+| Item | What | Owner | Raised | Evidence | Status |
+|---|---|---|---|---|---|
+| 164 | **NOTHING THIS OPERATION OWNS READS A NON-TEXT CHANNEL OF A CITED REGISTER, AND TWICE IN FIVE DAYS A REGISTER HAS SAID SOMETHING LOAD-BEARING IN ONE** — today's forward question, entered at OPEN's head because that is where the freshest thing the operation knows belongs. Every citation instrument compares *text* against *text*: `qa_citation_identity` matches quoted spans, `qa_annotation_figures` counts digits, `qa_claim_registers` asks an archive whether a snapshot exists. A register that carries meaning in a **style attribute** (today, the OECD's significance marks), a **`data-` attribute** (2026-11-28, `eec.mn` serving a whole page inside ten percent-encoded `data-advanced-source` values), a **class**, an **image's `alt`**, or a **cell's position** is silent to all of them. **The ask is a census before an instrument:** how many of this corpus's 385 cited registers carry a load-bearing channel outside their extracted text, and on how many served claims does a *we cannot read it* rest on our extraction rather than on the document? **It is NOT a DEFECT** — the count is exactly what it would measure, which is #116's boundary read as written | **[AE]** | **2026-11-29** | Two instances in five days, both in one edition, both found by hand and neither by any gate | open |
+
+### Board after this run
+
+**Counted by reading the rows (#57), not against yesterday's total:** the 11-22 review closed at **81** —
+zero DEFECT, 77 OPEN, four BLOCKED. This run **raised two** (163 into DEFECT, 164 at OPEN's head) and
+**closed one** (163, same run). So the board stands at **82 — ZERO DEFECT, SEVENTY-EIGHT OPEN, FOUR
+BLOCKED.** *The DEFECT bucket is empty again, and it emptied the way #116 intended: on a repair, in the run
+that raised it, ahead of 77 older questions.*
+
+**Forty-eighth rule-made selection.** Tomorrow's head, unless a younger DEFECT lands first, is the oldest
+OPEN row, restored to the head by 163's closure. The 11-22 review named that row as item **48** and this
+run does not reprint its age, because **age is `today − Raised` computed from the row by the run that needs
+it** (#116) and **this run could not find item 48's row in this file at all** — `| 48 |` matches nothing,
+under any spacing, while `| 97 |` and `| 162 |` both match. That is either a row recorded only in prose or
+a row whose table formatting differs from every other, and either way it is a bookkeeping defect in the one
+file this operation keeps *so that a queue can be read by looking*. **Raised here for the weekly review of
+2026-11-29 or 12-06 as part of its reconciliation, not patched by guess**: the review counts by reading the
+rows, and a row that cannot be found by its own number cannot be counted that way. *The board total above
+is unaffected — it is derived from the 11-22 reconciled figure plus this run's two raises and one closure,
+and item 48 is inside that figure whatever its formatting.*
+
+---
+
 ## Weekly reconciliation — **2026-11-22 (weekly review).** Board **EIGHTY-ONE** counted against the rows, the week raised **28** against **14** closed, and **the method this file has used to state those two numbers for two reviews cannot detect its own error.**
 
 **Counted by reading the rows, which is the only method this file accepts (#57):** on arrival **ZERO
