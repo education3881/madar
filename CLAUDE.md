@@ -22,10 +22,19 @@ Read on every run, in this order:
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
    tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN
-   FLIGHT, WHICH IS THE PLAN'S FLOOR MET — TWO AT 7 OF 8 OWING ONLY THE FLAG, AND ONE AT 6 OF 8,
-   COMMISSIONED AND TAKEN TO FIVE CELLS BY THE 2026-11-29 MORNING CONTENT RUN AND TO SIX BY THE DAILY RUN
-   THE SAME DAY:** *(this clause read `ONE COMMISSIONED ON 2026-11-29 AT 1 OF 8` for the few hours between
-   those two runs, and the widening of 2026-11-15 under #144 is what sent the daily run to fix it)*
+   FLIGHT, WHICH IS THE PLAN'S FLOOR MET, AND FROM THE EVENING OF 2026-11-29 ALL THREE OWE NOTHING BUT
+   THEIR FLAGS — A STATE THIS EDITION HAS NOT BEEN IN BEFORE:** *(this clause read `TWO AT 7 OF 8 OWING
+   ONLY THE FLAG, AND ONE AT 6 OF 8` until the evening content run filled Brunei's cell 7, and
+   `ONE COMMISSIONED ON 2026-11-29 AT 1 OF 8` for a few hours before that — the third correction of this
+   one clause in a single day, each by the run that found it, which is the widening of 2026-11-15 under
+   #144 doing exactly what it was widened for. **The lesson is not that the clause keeps going stale; it
+   is that a three-part predicate about work in flight goes stale AT THE SPEED OF THE WORK, and under a
+   directive that ships daily that speed is hours.**)* **BUT THE THREE ARE ONE SERIAL RAIL CHAIN, NOT
+   THREE INDEPENDENT PIECES — Brunei rails at Mongolia, MONGOLIA RAILS AT URUGUAY, and Uruguay is free —
+   so a park at the head still stops all three, and the directive's three-in-flight protection is the
+   protection of one.** *(This file recorded the Brunei edge and NOT the Mongolia one until 2026-11-29,
+   so the chain was readable here one link short; the 11-29 weekly review found it and this clause now
+   carries both.)*
    `2026-11-28-uruguay-pisa-2025-own-account` **first, for 2026-11-30** (cell 6 closed 2026-11-28, **PASS
    with two corrections**, all four Uruguayan registers re-fetched DIRECTLY and all four reproduced), then
    `2026-11-28-mongolia-pisa-2025-second-cycle`, taken from commission to its hero still in one run by the
@@ -52,8 +61,15 @@ Read on every run, in this order:
    in the SERVED bodies of four pieces and is a DEFECT row on the standing queue; its cause is that four
    cells read the chapter through a table parser, and a parser that extracts cell TEXT is blind to cell
    ATTRIBUTES by construction — **an instrument's silence about a property it does not extract is not
-   evidence that the property is absent**, ruling #163.)* **Cell 7, the hero still and og card, is Brunei's
-   next job, and its flag may not move before Mongolia's — Mongolia's slug is in Brunei's own `related:`.** Edition 07 (China) opens
+   evidence that the property is absent**, ruling #163.)* **CELL 7 IS FILLED — the 2026-11-29 evening content run drew the hero still and rendered the og card, put
+   the pair in the collection HELD with both assets withheld from `dist`, added Brunei Darussalam to the
+   Arabic display map, and TOOK the Verifier's 146-word overrun rather than cutting a correction to fit an
+   envelope. So Brunei owes only its flag, and that flag may not move before Mongolia's — Mongolia's slug
+   is in Brunei's own `related:`, and flipping Brunei first would publish a rail to a 404. ITS FLIP COST IS
+   MEASURED AND NOT LEFT FOR THE GATE: 57 annotation quantities will owe provenance, against Mongolia's 103
+   and the 12 Uzbekistan cost.** *(The same run found the #163 colour claim still live in FOUR hero stills,
+   three of them already served, because the 11-29 defect sweep cleared five served BODIES and never asked
+   an SVG. All four repaired. An asset is served bytes too.)* Edition 07 (China) opens
    Monday 2026-12-07 and its slate is owed by Thursday 2026-12-04 — **its REACHABILITY HALF is settled
    (`content-drafts/recon/2026-11-29-ed07-china-reachability-first-party-read.md`): every China register the edition
    needs answers this runner DIRECT, `https://www.moe.gov.cn/` 302s to the http form so the http URL is the citable
