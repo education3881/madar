@@ -100,9 +100,79 @@ marker is reproduced and **not** interpreted.
 
 ## Standing cautions for any piece built on this chapter
 
-1. **No significance claim rests on this chapter alone.** Table I.2.6 marks it by colour; colour is not text.
+1. **SIGNIFICANCE IS READABLE, AND THIS CLAUSE SAID IT WAS NOT FOR TWO DAYS.** It read *"No significance
+   claim rests on this chapter alone. Table I.2.6 marks it by colour; colour is not text."* **The colour is
+   in the served bytes** and the method is below (ruling #163, 2026-11-29). Three served pieces and two held
+   ones carried the old claim and were corrected in the run that found it.
 2. **Never mix I.2.6 with I.2.9.** One is a three-year difference, the other a fitted decennial trend. Most
    list memberships in the PISA 2025 release are decade memberships.
 3. **Never mix I.2.6 with I.2.8.** Score points and percentage points.
 4. **Name the table a figure came from.** Two of the chapter's tables carry the same science mean and only
    one carries the OECD average.
+
+---
+
+## HOW TO READ SIGNIFICANCE OUT OF THIS CHAPTER — added 2026-11-29 under ruling #163
+
+**Added so that no drafter of Editions 07 to 10 rediscovers this, and so that nobody repeats the claim it
+replaces.** Every figure cell in this chapter's significance-marked tables declares its own colour inline:
+
+```
+<td style="text-align:center;background-color:#DAE9F8;"><p style="text-align: center;">72</p></td>
+<td style="text-align:center;"><p style="text-align: center;">4</p></td>
+<td style="text-align:center;background-color:#D9D9D9;"><p style="text-align: center;">-20</p></td>
+```
+
+**The three codes, and what each means:**
+
+| Style | Legend entry | Meaning |
+|---|---|---|
+| `background-color:#DAE9F8` | *Positive change* | a rise the OECD calls statistically significant |
+| `background-color:#D9D9D9` | *Negative change* | a fall the OECD calls statistically significant |
+| no `background-color` | *Non-significant change* | not a significant change in either direction |
+
+**Which tables carry marks: ELEVEN of the fourteen** — I.2.1, I.2.3, I.2.4, I.2.5, I.2.6, I.2.8, I.2.9,
+I.2.10, I.2.11, I.2.12, I.2.13. **The three that do not are I.2.2, I.2.7 and I.2.14**, which have no
+significance to mark. *(I.2.1, I.2.3 and I.2.4 use additional codes for their own purposes — I.2.3's
+`#215C98` and `#A6C9EC` mark relative subscale strength, which its own footnote describes as "highlighted
+in a darker tone" — so read a table's own note before assuming the two codes above are the only ones in it.)*
+
+**Why the mapping has to be derived rather than read.** The legend's three swatches are **images** —
+`image2.png` is *Positive change*, `image3.png` is *Non-significant change*, `image4.png` is *Negative
+change* — so the colour-to-meaning correspondence is genuinely not in text. **It is forced by the table.**
+Over Table I.2.9's 216 figure cells: 33 carry `#DAE9F8` and **all 33 hold positive numbers**; 133 carry
+`#D9D9D9` and **all 133 hold negative numbers**; 50 carry none and hold both signs (17 positive, 3 zero,
+30 negative). No exception in either direction, and only one assignment fits a three-entry legend in that
+order.
+
+**And it is validated against the chapter's own words, which is the step that makes it citable.** Applied
+to Table I.2.6 it returns **eight** systems positive and marked in all three subjects — **Georgia, Cambodia,
+Jordan, Montenegro, the United Arab Emirates, Thailand, Türkiye and the Philippines** — against the
+chapter's own sentence: *"as shown in Table I.2.6, it is equally relevant to note that eight countries and
+economies improved their performance in all three subjects."* **Twelve** systems are positive in all three
+by raw sign; the four that lose the mark are **Saudi Arabia, Costa Rica, the Slovak Republic and El
+Salvador**, each with a marked science rise and unmarked reading and mathematics rises.
+
+**On Table I.2.9, the decennial trend**, six systems are positive in all three and **five** carry the mark
+in all three — Cambodia, Türkiye, the Philippines, Qatar and Brunei Darussalam; **Chinese Taipei** loses it
+on a mathematics trend of **+9**.
+
+**The marks for every system this edition has written about**, read from the capture `20261104162528`
+(2,426,000 bytes, sha256 `e5a429b011ff90e5676417dda3cf5358b2f72b940ee068fae3faa96a6f068a71`) on 2026-11-29:
+
+| System | I.2.6 science / reading / maths | I.2.9 science / reading / maths |
+|---|---|---|
+| Qatar | +2 ns · −1 ns · +2 ns | +19 sig · +18 sig · +12 sig |
+| United Arab Emirates | +26 sig · +15 sig · +21 sig | +18 sig · −6 ns · +20 sig |
+| Saudi Arabia | +23 sig · +5 ns · +1 ns | +37 sig · −18 sig · +25 sig |
+| Thailand | +23 sig · +13 sig · +13 sig | +4 ns · −20 sig · −16 sig |
+| Mongolia | +12 sig · −4 ns · −6 ns | *(no row — first sitting 2022)* |
+| Uruguay | +9 sig · −7 sig · −4 ns | +11 sig · −10 sig · −14 sig |
+| Brunei Darussalam | −6 ns · −4 ns · **−7 sig** | +13 sig · +27 sig · +8 sig |
+| `OECD average-35` | −3 ns · −14 sig · −9 sig | −7 sig · −27 sig · −24 sig |
+
+**The method, so a reader can repeat it:** fetch the capture with the fourteen-digit timestamp and the
+`id_` modifier (`https://web.archive.org/web/20261104162528id_/<url>`), decompress — the response is gzip
+and the declared length is of the decompressed bytes — then for each `<table>` take each `<td>`'s `style`
+attribute alongside its text. **A parser that extracts cell text alone is blind to all of this**, which is
+the whole of ruling #163.
