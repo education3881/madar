@@ -180,11 +180,18 @@ own table supports for Brunei and does not support as a count of four.
 
 ## Hand-off lines
 
-- `registers re-opened at compose: 4 of 4.` R1, R2 and R3 fetched **twice** from this runner on 2026-11-29 and
+- `registers re-opened at compose: 5 of 5.` **The fifth was added at cell 4** — see the next line. R1, R2 and R3 fetched **twice** from this runner on 2026-11-29 and
   **byte-identical both times** — 312,430 / 316,521 / 333,472 bytes, sha256 `dcb17f6d…f5e1`, `520f3e2f…53ab`,
   `bbd1c35c…343e`. **No per-response nonce**, unlike `eec.mn`. R4 is the OECD capture `20261104162528`,
   2,426,000 bytes, sha256 `e5a429b0…6a5`, reproduced in full in this run, and its fourteen tables were also
   parsed from the second capture `20260910092914` (2,422,806 bytes) and are byte-identical.
+- **ORPHAN FOUND AT CELL 4 AND REPAIRED: this edition quotes the OECD's launch press release in italics —
+  *760 000 students across 91 countries and economies* — and cited it nowhere.** The Arabic composer's
+  mechanical `«…»` sweep caught it at 10 of 11; **this edition's own check passed at 8 of 8 and missed it,
+  because the clause is in italics rather than in quotation marks and the regex only read quoted spans.**
+  *A span audit is only as wide as the markup it recognises.* Added as R5: capture `20261115232402`,
+  1,468,371 bytes, sha256 `096bb651…66a5`. **`sources[]` takes FIVE entries in both editions, not the four
+  the Editor's cell-4 instruction specified**, and the instruction is superseded by the audit.
 - `quoted spans verbatim: 8 of 8` against the re-fetched registers — **seven English and one Malay**, the
   Malay being the added paragraph quoted whole. Plus **4 of 4 unquoted reproductions** checked the same way:
   both officials' full names with their posts, the *in her capacity* clause, and the file reference
