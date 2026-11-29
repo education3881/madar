@@ -7,6 +7,12 @@ had.** This is the **reachability half** of the slate, written four days before 
 is that nothing on it will be blocked by a door, which is the half that could not be recovered on Thursday
 if it went the other way.
 
+> **THIS FILE WAS EXTENDED THE SAME DAY BY THE EVENING CONTENT RUN. §6 measures the PROVINCIAL half this
+> file's §5 named as its one untested gap — ten doors, three open, and Hunan only over http — and §7
+> anchors two more candidates from it, taking the slate to FOUR of nine. §6.3 is the sharp half: the
+> finding in §3 does NOT extend to the province, so a provincial piece re-acquires #101's forced rendering
+> that a national one dissolves.**
+
 **Why this, today.** Edition 07 opens Monday 2026-12-07. The plan's rule is *pick the candidate whose
 sources are already open* and *a blocked source is a reason to swap, not to wait* — and both of those
 require knowing which doors answer **before** the slate is drafted. Three of Edition 06's first nine
@@ -134,6 +140,11 @@ one** — not because they are sensitive but because they are not about how chil
 
 ## 5. What is still owed, named plainly
 
+> **SUPERSEDED IN ITS COUNT BY §6 AND §7, added to this file by the evening content run of the same day:
+> the provincial door this section names as untested WAS tested, and two more candidates are anchored, so
+> the slate stands at FOUR of nine and FIVE are owed. §7.1 carries the live count. This section is kept as
+> written because its reasoning is unchanged and because the gap it named is the gap §6 closed.**
+
 **Seven of the nine candidates, and both registers for each.** This run delivered the reachability half and
 two anchored candidates. The remaining seven are owed by **Thursday 2026-12-04**, and between now and then
 there are four content runs and four dailies. **Nothing on the list is blocked by a door**, which is what
@@ -143,3 +154,142 @@ this file was written to establish.
 education bureau was knocked on. The plan's angles include rural boarding schools and left-behind children,
 which are provincial subjects, and a provincial register may behave nothing like the national one. That is
 the first thing the next recon run should measure.
+
+---
+
+# §6. THE PROVINCIAL HALF, MEASURED — added by the 2026-11-29 EVENING CONTENT RUN
+
+**§5 named one untested gap and said it was the first thing the next recon run should measure. It is
+measured here, in the same file, four hours later, and it does not behave like the national register.**
+
+## 6.1 Ten provincial doors knocked, THREE open
+
+| Door (province) | https | http | Verdict |
+|---|---|---|---|
+| **`jyt.hunan.gov.cn`** (Hunan) | **000, no answer** | **200, 133,911 bytes** | **OPEN — and ONLY over http** |
+| **`edu.sh.gov.cn`** (Shanghai) | **200, 76,797 bytes** | — | **OPEN** |
+| **`jyt.jiangsu.gov.cn`** (Jiangsu) | **200, 18,058 bytes** | — | **OPEN** |
+| `jyt.henan.gov.cn` (Henan) | 403, 1,621 bytes | 403, 1,620 bytes | **REFUSED** — a served refusal, not a timeout |
+| `jyt.ah.gov.cn` (Anhui) | 403, 289 bytes | 403, 289 bytes | **REFUSED** |
+| `jyt.gansu.gov.cn` (Gansu) | 412, 6,428 bytes | 412, 5,685 bytes | **REFUSED** — 412 Precondition Failed, the shape of a WAF interstitial |
+| `jyt.guizhou.gov.cn` (Guizhou) | 000 | 000 | **SILENT** |
+| `edu.sc.gov.cn` (Sichuan) | 000 | 000 | **SILENT** |
+| `edu.gd.gov.cn` (Guangdong) | 000 | 000 | **SILENT** |
+| `jyt.zj.gov.cn` (Zhejiang) | 000 | 000 | **SILENT** |
+
+**THE FIRST FINDING IS A METHOD FINDING AND IT BOUGHT THE EDITION ITS ONE USEFUL PROVINCE.** Hunan was
+**000 on https and 200 on http** — the same scheme asymmetry §1 found on `www.moe.gov.cn`, which 302s
+HTTPS to HTTP, arriving here as a flat refusal instead of a redirect. *A door tested on one scheme is a
+door not tested.* Seven of these ten were called on both; had the sweep stopped at https, Hunan would be
+in the silent column and this section would have concluded that the provincial half is unreachable.
+**That conclusion would have been false and it would have been unfalsifiable from the inside** — #163's
+shape for the third time in four days, on a transport instead of a table cell.
+
+**THE SECOND FINDING IS THE EDITORIAL ONE AND IT IS A CONSTRAINT, NOT A WIN.** The plan's provincial
+angles are **rural boarding schools and left-behind children**. Those are subjects of the sending
+provinces — Guizhou, Sichuan, Henan, Anhui, Hunan, Gansu — and of those six, **five are closed to this
+runner and exactly one answers.** The two other open doors, Shanghai and Jiangsu, are among the
+wealthiest provinces in the country and are receiving rather than sending. **So Hunan is the provincial
+anchor by ELIMINATION, and the slate must say so rather than presenting it as a choice:** a reader is
+entitled to know that this publication covered the province whose register opened, not the province whose
+case is most representative. *That is the honest version of the plan's own rule — pick the candidate whose
+sources are already open — and the dishonest version is to let the available register look like the
+chosen one.*
+
+## 6.2 Hunan's shape: the national register's shape exactly
+
+- **Front page is a shell.** 133,911 bytes extracting to **4,446 characters** of navigation, with
+  `留守`, `寄宿`, `乡村教师`, `双减`, `义务教育` and `控辍保学` occurring **zero** times. A front-page
+  keyword sweep calls this register empty, as it did for `moe.gov.cn` and for `eec.mn` before it. **Third
+  register in three days to look empty through a door that is not where its text is.**
+- **Article pages are whole**, and the policy tree is the citable unit: `/jyt/sjyt/xxgk/zcfg/gfxwj/` is
+  行政规范性文件, administrative normative documents, **15 dated items**; `/jyt/sjyt/xxgk/tzgg/` is
+  通知公告, **23 dated items**. Paths carry their date (`202605/t20260511_…`), so a citation is self-dating.
+- **Charset `utf-8`, declared.**
+- **It names its serving officials in the present tense with POST, RANK AND PORTFOLIO** — more than the
+  national leadership page gives. The page opened was `…/jgld/202611/t20261106_34097270.html`, 10,533
+  bytes to 566 characters: **崔恒源**, 职务职级 *省委教育工委委员，省教育厅党组成员*, with a 分工 clause
+  listing the offices and the five colleges he is the liaison for, under index number `430S00/2026-061720`.
+  **So the Editor's standing condition — a named human from a reachable register — is satisfiable here.**
+
+## 6.3 THE ASYMMETRY THAT MATTERS TO THIS PUBLICATION AND TO NO OTHER
+
+**§3's finding does NOT extend to the province.** The national ministry serves `ar.moe.gov.cn` and
+`en.moe.gov.cn` and so authorises its minister's name in both of Madār's languages, which dissolves #101's
+forced rendering. Hunan has **no non-Chinese edition at all**: `en.`, `ar.` and `english.` subdomains all
+return 000, and the front page contains **zero** occurrences of `English`, `english` or `/ar/`.
+
+**So a provincial piece re-acquires the problem the national piece does not have.** Every name in it —
+人, 厅, 县 — reaches the Arabic edition through a rendering **this publication performs and the owner has
+not authorised**, which is exactly the condition #141 governs and #101 forces an answer to. **This is
+named at recon rather than discovered at cell 4**, where it has cost three of Edition 06's pieces their
+corrections. *The edition's two halves are not two difficulties of the same kind: nationally the register
+answers the name question, provincially this publication must answer it, and the second answer is the
+expensive one.*
+
+# §7. TWO MORE CANDIDATES ANCHORED — the slate stands at FOUR of nine
+
+Both read DIRECT today in served text, both first-party, both dated, numbered and registered, and both on
+angles the plan names by name.
+
+### Candidate C — **the state's own instructions for disposing of the schools it closed**
+
+`湖南省教育厅等九部门关于做好农村中小学校闲置校园校舍盘活利用工作的通知` — a nine-department notice on
+putting **idle rural primary and secondary school campuses and buildings** back to use. Read direct,
+**34,653 bytes**, sha256 `b60b358f…`, **5,012 characters** of extracted text, the whole document served.
+Its own apparatus: document number **湘教发〔2026〕16号**, unified registration **HNPR－2026－03006**, index
+**430S00/2026-024545**, **signed 2026-04-12, registered 2026-04-27, issued and published 2026-04-30**, with
+an **information validity period running to 2031-05-05** — a register that dates its own expiry, which
+nothing in Edition 06 did.
+
+**Why it is a candidate and not a news item: the notice states its own cause, in the state's words.** As
+urbanisation accelerates, rural population moves to the towns, and rural public schools — *including
+teaching points and kindergartens* — have been merged and closed for declining enrolment, falling
+operating efficiency and layout adjustment, leaving campuses idle. **That is rural school closure
+described by the body that closed the schools, in a document whose purpose is to dispose of the
+buildings.** It gives a timeframe of *about three years*, orders a county-level census of location,
+quantity, condition, site area, floor area and title for every idle campus, and ranks the uses: **first
+rural preschool provision, out-of-school education and staff dormitories** — so that *rural children of
+age can enter kindergarten and school near home* — and only then village care homes, cultural venues,
+farmers' reading rooms, clinics and childcare. It also orders the closed school's code **cancelled in the
+national education institution code system**, which is the administrative moment a school stops existing.
+
+**Registers: this notice, plus a second still owed** — the provincial or national enrolment series that
+would put a figure under *declining enrolment*. `stats.gov.cn` is open (§1) and is the obvious door.
+**The candidate is honest without it and thin without it.**
+
+### Candidate D — **what a province requires before it calls a kindergarten affordable**
+
+`湖南省教育厅等三部门关于印发《湖南省普惠性民办幼儿园认定和管理办法》的通知` — three departments
+(Education, Finance, Development and Reform) issuing the **accreditation and management rules for
+inclusive-fee private kindergartens**. Read direct, **237,841 bytes**, sha256 `4bcb967e…`, **8,836
+characters** of extracted text. Apparatus: **湘教发〔2026〕43号**, **HNPR-2026-03017**, signed
+**2026-07-17**, issued **2026-07-30**, validity to **2031-07-30**.
+
+**It is a REVISION and that is the spine.** It rewrites `湘教发〔2019〕49号`, the 2019 interim measures, so
+the piece is *what a province changed in seven years about which kindergartens count as affordable* — a
+comparison between two first-party documents rather than a description of one. It cites the
+**中华人民共和国学前教育法**, the PRC Preschool Education Law, as its legal basis, which is what makes this
+the provincial mechanism under the plan's national *free preschool* angle rather than a parallel story.
+
+**And its numbers are THRESHOLDS, not outcomes, which is the cleanest kind of figure this publication can
+print:** open at least one year with a passing annual inspection; non-profit only; at least **three
+classes** across small, middle and large with **not fewer than 60 enrolled children** in principle; county
+review scored out of 100 with **80 the pass mark**; municipal spot-checks of **not less than 15%** of the
+kindergartens each county accredits, **the municipal result prevailing where the two disagree**; the annual
+roll filed with the province by **31 August**; fees under government guidance pricing, published and open
+to public scrutiny. **A threshold is checkable against the document forever and cannot go stale the way a
+count can** — and the 15% spot-check with municipal override is a quality-assurance design this
+publication has written about in three other systems.
+
+## §7.1 Where the slate now stands, counted
+
+**FOUR of nine anchored — A and B at §4 (national, OECD chapter and the policy tree), C and D here
+(provincial, Hunan) — and FIVE still owed by Thursday 2026-12-04**, with three content runs and three
+dailies between now and then. **Nothing is blocked by a door, and the provincial gap §5 named is closed to
+the extent one province can close it.** The five owed should include at least one that is **not** Hunan and
+**not** the OECD, because four of these five registers are two institutions.
+
+**Still untested and named so it stays visible:** no **municipal** bureau, no **Hong Kong** or **Macao**
+register (both appear in ten of the chapter's fourteen tables, per §4, and neither door has been knocked
+on), and `stats.gov.cn` opened at the root only — its series have not been reached.
