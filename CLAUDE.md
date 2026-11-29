@@ -22,8 +22,10 @@ Read on every run, in this order:
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
    tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN
-   FLIGHT, WHICH IS THE PLAN'S FLOOR MET — TWO AT 7 OF 8 OWING ONLY THE FLAG, AND ONE COMMISSIONED ON
-   2026-11-29 AT 1 OF 8:**
+   FLIGHT, WHICH IS THE PLAN'S FLOOR MET — TWO AT 7 OF 8 OWING ONLY THE FLAG, AND ONE AT 6 OF 8,
+   COMMISSIONED AND TAKEN TO FIVE CELLS BY THE 2026-11-29 MORNING CONTENT RUN AND TO SIX BY THE DAILY RUN
+   THE SAME DAY:** *(this clause read `ONE COMMISSIONED ON 2026-11-29 AT 1 OF 8` for the few hours between
+   those two runs, and the widening of 2026-11-15 under #144 is what sent the daily run to fix it)*
    `2026-11-28-uruguay-pisa-2025-own-account` **first, for 2026-11-30** (cell 6 closed 2026-11-28, **PASS
    with two corrections**, all four Uruguayan registers re-fetched DIRECTLY and all four reproduced), then
    `2026-11-28-mongolia-pisa-2025-second-cycle`, taken from commission to its hero still in one run by the
@@ -41,8 +43,17 @@ Read on every run, in this order:
    seven closed. Its finding: Brunei published its own PISA 2025 reading on the launch day in English and
    Malay on one page, and **the Malay carries a paragraph the English does not** — one whose decade claim
    the chapter confirms, whose two sentences run on two different clocks, and whose *one of four* the table
-   makes **six**, a gap this publication cannot close because I.2.9 marks significance by cell colour.
-   **Cell 2, the EN draft, is the next run's second job after Uruguay's flag.** Edition 07 (China) opens
+   makes **six** — and **significance makes FIVE**, because the 2026-11-29 cell-6 verdict found that this
+   publication's standing claim that *a colour is not text* is FALSE: the mark is an inline
+   `background-color` on every figure cell, in eleven of the chapter's fourteen tables, and the narrowing
+   that was called untestable in print on three pieces of this edition takes four minutes. **Chinese Taipei
+   drops out on a mathematics trend of +9 that carries no mark.** *(This sentence read `a gap this
+   publication cannot close because I.2.9 marks significance by cell colour` until 2026-11-29. The claim is
+   in the SERVED bodies of four pieces and is a DEFECT row on the standing queue; its cause is that four
+   cells read the chapter through a table parser, and a parser that extracts cell TEXT is blind to cell
+   ATTRIBUTES by construction — **an instrument's silence about a property it does not extract is not
+   evidence that the property is absent**, ruling #163.)* **Cell 7, the hero still and og card, is Brunei's
+   next job, and its flag may not move before Mongolia's — Mongolia's slug is in Brunei's own `related:`.** Edition 07 (China) opens
    Monday 2026-12-07 and its slate is owed by Thursday 2026-12-04. The one other row, `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled,
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
