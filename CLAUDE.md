@@ -21,8 +21,9 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN FLIGHT,
-   ONE SHORT OF THE PLAN'S FLOOR OF THREE — ONE AT 7 OF 8 WITH ONLY THE FLAG LEFT, AND ONE AT 6 OF 8:**
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN
+   FLIGHT, WHICH IS THE PLAN'S FLOOR MET — TWO AT 7 OF 8 OWING ONLY THE FLAG, AND ONE COMMISSIONED ON
+   2026-11-29 AT 1 OF 8:**
    `2026-11-28-uruguay-pisa-2025-own-account` **first, for 2026-11-30** (cell 6 closed 2026-11-28, **PASS
    with two corrections**, all four Uruguayan registers re-fetched DIRECTLY and all four reproduced), then
    `2026-11-28-mongolia-pisa-2025-second-cycle`, taken from commission to its hero still in one run by the
@@ -33,10 +34,16 @@ Read on every run, in this order:
    only in a Wayback capture of a page its own rebuild deleted — so the condition is **met on the register
    and dated on the name**. **Uruguay's ordering constraint is now DISCHARGED:** its `related:` rail named
    two held slugs, Saudi and Uzbekistan, and both have shipped, so nothing in the corpus holds it back and
-   the next run's first job is its flag. **The board is one short of three** and the Editor's standing
-   condition governs any new Ed06 commission: no further piece without a named human from a reachable
-   non-OECD register. Edition 07 (China) opens Monday 2026-12-07, so the lead-in recon that refills the
-   board is Ed07's. The one other row, `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled,
+   the next run's first job is its flag. **The third row is `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay`,
+   at 1 of 8, and it is the first piece of this edition to clear the Editor's standing condition WITH NO
+   CAVEAT** — `www.moe.gov.bn` answers this runner 200 with 360,507 bytes and names two people with their
+   posts, in the present tense, on a live non-OECD register read direct. Eight doors were walked for it and
+   seven closed. Its finding: Brunei published its own PISA 2025 reading on the launch day in English and
+   Malay on one page, and **the Malay carries a paragraph the English does not** — one whose decade claim
+   the chapter confirms, whose two sentences run on two different clocks, and whose *one of four* the table
+   makes **six**, a gap this publication cannot close because I.2.9 marks significance by cell colour.
+   **Cell 2, the EN draft, is the next run's second job after Uruguay's flag.** Edition 07 (China) opens
+   Monday 2026-12-07 and its slate is owed by Thursday 2026-12-04. The one other row, `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled,
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last
