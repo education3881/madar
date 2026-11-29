@@ -1,8 +1,22 @@
 # The standing ledger — one row per piece, no edition framing
 
 **Opened 2026-11-08 at the weekly review, by applying GitHub issue #13's stated default (option B) on the
-date it fell due.** This is the live ledger. `_EDITION_05_STATUS.md` is a **closed-edition record** and
-nothing is planned from it.
+date it fell due. SUPERSEDED IN ITS FRAME ON 2026-11-26 AND STILL THE LIVE LEDGER.** This is the live
+ledger; `_EDITION_05_STATUS.md` is a **closed-edition record** and nothing is planned from it.
+
+> **CORRECTED AT THE 2026-11-29 WEEKLY REVIEW — the block below says *Issue #13 stays open* and it has
+> been closed since 2026-11-26.** The founder answered it with `content-drafts/_EDITIONS_06_10_PLAN.md`,
+> which sets Editions 06 to 10, one a week to 3 January 2027. **Every cost option B recorded has been
+> bought back**: there is a shared throughline (PISA, then China, then Latin America, then sponsored
+> programmes, then the UAE), there IS a registry row six — Edition 06 is `current` in
+> `web/src/lib/editions.ts` with `hasOpenEdition` true — there is a cover (`edition-06.svg`), and the
+> Editions page has resumed growing. **The founder's own recommendation in the issue was *A if you have a
+> frame in mind this week*, and A is what arrived**, eighteen days later. *So the paragraph below is the
+> dated record of a decision made by silence and is correct as that; it is not a statement about today.*
+> **What option B bought and this ledger keeps is the per-piece ship:** a piece ships the day its own
+> eight-cell gate closes, no wave flip, so Edition 05's 71 held days cannot recur. The plan file adopts
+> that rule by name. **Standing-queue item 45, which was BLOCKED on issue #13, was closed at this same
+> review — three days after the thing it waited for arrived.**
 
 > **A decision made by silence is visible as one.** Issue #13 — *what the next piece is an edition of,
 > twelve days after Edition 05 closed* — was opened 2026-10-25 with three options and a stated default:
@@ -143,6 +157,71 @@ same directive. Its four repairs are made in the Ed10 lead-in week. Until then i
 time. Its cells are unchanged and its record below stands.
 
 ## In flight
+
+> **THE GATE DEPENDENCY IS A THREE-DEEP CHAIN, READ OFF THE RAILS AT THE 2026-11-29 WEEKLY REVIEW AND
+> WRITTEN DOWN HERE BECAUSE IT WAS NOWHERE.** The review's standing duty is to *re-check the gate
+> dependency — which held pieces rail into which — before any flip is contemplated.* Read from the
+> `related:` blocks on disk rather than from any note:
+>
+> | Piece | Its `related:` names, held | So it cannot flip before |
+> |---|---|---|
+> | `2026-11-28-uruguay-pisa-2025-own-account` | **none** — saudi, uzbekistan and three-lists have all shipped | **nothing. It is free, and it is the next flag** |
+> | `2026-11-28-mongolia-pisa-2025-second-cycle` | `2026-11-28-uruguay-pisa-2025-own-account` | **Uruguay** |
+> | `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` | `2026-11-28-mongolia-pisa-2025-second-cycle` | **Mongolia**, and therefore Uruguay |
+>
+> **`CLAUDE.md` records the Brunei → Mongolia edge and NOT the Mongolia → Uruguay edge**, so the chain has
+> been read one link short. The planned order — Uruguay 11-30, Mongolia 12-01, Brunei after — satisfies it,
+> which is why nothing has gone wrong and why nobody has had to notice.
+>
+> **The risk is the directive's own three-in-flight rule defeated by its own rails.** The plan requires
+> *three or more pieces in flight at all times, at different cells, so a piece that parks does not leave a
+> day empty.* All three in flight are **serially railed**: if Uruguay parks at its flag, Mongolia cannot
+> flip, and if Mongolia cannot flip, Brunei cannot either. **A serial chain of three satisfies the letter of
+> the three-in-flight rule and delivers the protection of one.** A rail is a published cross-link to a page
+> that must exist, so this is not a convention — a flip whose `related:` points at a held slug ships a link
+> to a 404, which is what held-invisibility means.
+>
+> **Binding from 2026-11-29: a commission names, at cell 1, whether its rails make it dependent on a piece
+> that is still held, and the board is not called *three in flight* when the three are one chain.** The
+> cheap discharge, and it costs nothing at cell 1: **point a new piece's rails at SHIPPED slugs only**, and
+> let cell 8's derived reciprocal edges (the 2026-11-27 amendment above) add the forward links to held
+> pieces when they themselves flip. Edition 07's slate is drawn under this rule.
+>
+> *Raised as a question the Editor owns rather than a queue row, because the repair is editorial and
+> immediate: the next commission is Edition 07's and it has not been written yet.*
+
+**RECONCILED AGAINST DISK AT THE 2026-11-29 WEEKLY REVIEW, and the ledger was true on arrival in everything
+it says about a piece.** All seven Edition 06 rows check out against the eight cells; the three in-flight
+rows carry the cells the Ed06 section claims — Uruguay and Mongolia in `web/src/content/**` with
+`approved: false` and their stills and og cards on disk and **withheld from `dist` by
+`heldAssets.mjs`, 4 assets for 2 pieces, observed in this review's own build**; Brunei at six cells with
+brief, EN draft, Editor verdict, AR composition, Arabic gate and Verifier verdict all on disk and **no file
+in `web/src/content/**` yet, which is correct for cell 7.** `qa_pair_frontmatter` green over 53 approved
+pairs and 2 held pairs.
+
+**What was NOT true is the frame, not the pieces** — this file's own opening block said *Issue #13 stays
+open* three days after it closed, and nothing in this ledger names the rail chain the three in-flight rows
+form. Both corrected above. *That is the 2026-11-15 shape (#144) once more: the rows a gate can reach were
+right and the prose around them was wrong, and the prose is what a run plans from.*
+
+**The served-tense mandate (#117), executed on this review's scope.** Re-read over the **53 approved EN
+pieces as served**, reference day 2026-11-29, unit *a forward-marked verb and an arrived date in the same
+sentence*: **8 such sentences, 7 shielded by a quotation, a dated report or an announcement, 1 unshielded —
+and the one is adjudicated NOT a defect and the reason is the ruling's own word, BOUND.** On
+`2026-07-07-chad-sudanese-refugee-schooling`: *"The financing story is where the next chapter will be
+decided: … and the government convened its partners in N'Djamena in November 2025 to reinforce the
+commitment."* The future verb and the arrived date are in **different clauses with different subjects** —
+the date attaches to `convened`, which is past and stays past. #117 expires *a future tense bound to a
+date*; a co-occurrence in one sentence is not a binding, and the forward clause carries no date at all, so
+it cannot expire. **Dates arriving in the review window 2026-11-23 to 2026-11-29: zero candidates of any
+kind**, which is the narrow question the mandate asks and the answer is clean.
+**The Arabic half is NOT swept and the review says so rather than reporting zero**, per #117's own binding
+clause: Arabic marks futurity with the bound prefix `سـ`, homographic with the first letter of ordinary
+words, and the ruling records two detector passes returning two populations neither of which was the
+subject. *An instrument's silence about a property it does not extract is not evidence that the property is
+absent* — ruling **#163**, filed two days ago, is the same statement about a different channel, and it
+applies to this sweep as squarely as to a table cell's colour.
+
 
 > **WHERE A CELL-2 DRAFT LIVES, ADDED 2026-11-27 AFTER THE GATE CAUGHT IT.** A drafted piece stays in
 > `content-drafts/drafts/` until its Arabic twin exists. It does **not** go into
