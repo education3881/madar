@@ -8,7 +8,7 @@ drafted piece stays here until its Arabic twin exists (the 2026-11-27 note).**
 
 ---
 
-Brunei Darussalam did what no other system in this edition has done for us. On **8 September 2026**, the
+Brunei Darussalam did what no other system in this edition has done. On **8 September 2026**, the
 day the OECD released PISA 2025 in Paris, its Ministry of Education published its own reading of the
 results on its own site — and published it twice, in English and in Malay, one under the other on a single
 page.
@@ -57,8 +57,9 @@ In substance: that reading attainment in Brunei has risen markedly, while readin
 countries; and that Brunei is **one of four** countries whose trend rose in all three domains — science,
 mathematics and reading — between PISA 2015 and PISA 2025.
 
-Nothing of that is in the English. The English half of the page runs to 3,240 characters and contains no
-occurrence of *four*, of *2015*, or of any word for a rise. **Every other claim in the statement appears
+Nothing of that is in the English. Strip the page's markup and the English half
+runs to a little over three thousand characters, and in all of it there is no occurrence of *four*, of
+*2015*, or of any word for a rise. **Every other claim in the statement appears
 in both**: the sample, the two ministries, the three means, the ranks, the 496, the engagement finding,
 the third participation, the closing passage about Wawasan Brunei 2035. The two editions agree line for
 line and diverge in exactly one place. *(The Malay also carries the ministry's own file reference,
@@ -86,9 +87,10 @@ between 2022 and 2025, in score points.
 The sentence only the Malay reader gets — *reading has risen markedly* — is the ten-year fitted trend,
 I.2.9's **+27**.
 
-**Both are true. They are measured on different rulers.** Reading in Brunei is down four points over three
-years and up twenty-seven over the fitted decade, and neither figure contradicts the other, because a
-three-year difference and a regression slope across four cycles are not the same kind of number.
+**Both are true. They are measured on different rulers.** Reading in Brunei is down four score points over three
+years and up twenty-seven score points over the fitted decade — the same unit both times — and neither
+figure contradicts the other, because a three-year difference and a regression slope across four cycles
+are not the same kind of number.
 
 This publication wrote the same shape three days ago about Saudi Arabia, whose reading was up five on the
 first ruler and down eighteen on the second. There it was one country read two ways by two tables. **Here
@@ -139,8 +141,8 @@ checkable, favourable fact about a decade, and a reader of the other was not.**
 
 ## The country that convened the region
 
-Three days short of a fortnight ago, Brunei hosted the **Inaugural Southeast Asia PISA Education
-Consortium 2026**, from 10 to 12 November at a hotel in Gadong, themed **"Advancing Innovative and
+Between **10 and 12 November 2026**, Brunei hosted the **Inaugural Southeast Asia PISA Education
+Consortium 2026**, at a hotel in Gadong, themed **"Advancing Innovative and
 Sustainable Education: From PISA Evidence to Action"**.
 
 The opening was officiated by **Yang Mulia Dato Seri Paduka Dr. Awang Haji Norarfan bin Haji Zainal,
@@ -161,8 +163,9 @@ reported here.
 **A consortium is not a result**, and hosting one says nothing about how Bruneian fifteen-year-olds read.
 It is here because of one line in the closing release: the follow-up session on 12 November was to include
 **"a briefing on Brunei Darussalam's PISA 2025 results"**, for school leaders in the morning and system
-leaders in the afternoon. The country that published two different accounts of its results in September
-spent November explaining them to its own school leaders and to its neighbours.
+leaders in the afternoon. The country whose September statement told its two readerships
+slightly different things spent November explaining the results to its own school leaders and to its
+neighbours.
 
 ## What a reader was given
 
