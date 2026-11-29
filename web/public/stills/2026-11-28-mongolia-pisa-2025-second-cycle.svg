@@ -16,7 +16,7 @@
   twelve score points, drawn at five pixels to the score point from the rule as zero. Nothing stands above
   it because nothing in this chapter extends that figure any further back: a rise of twelve points over
   three years is what the country has, and a decade is what the instrument wanted. No mark here asserts
-  statistical significance; the register carries that in cell colour and a colour is not in served text.</desc>
+  statistical significance; the register carries that in each figure cell's inline background-color, which is in the served bytes after all, and this drawing does not mark it. CORRECTED 2026-11-29: this description read 'a colour is not in served text' and that was false — the mark is an inline background-color in eleven of the chapter's fourteen tables, and an instrument's silence about a property it does not extract is not evidence that the property is absent (ruling #163).</desc>
   <rect width="1200" height="600" fill="#FAFAF7"/>
 
   <line x1="845" y1="330" x2="845" y2="270" stroke="#1F2E44" stroke-width="2.6" stroke-linecap="round" opacity="0.8"/>

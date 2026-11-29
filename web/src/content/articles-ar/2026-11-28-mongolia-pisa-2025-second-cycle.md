@@ -30,7 +30,7 @@ sources:
     url: "https://www.oecd.org/en/about/news/press-releases/2026/09/pisa-2025-students-reading-and-mathematics-performance-declined-sharply-across-the-oecd.html"
 hero:
   src: "/stills/2026-11-28-mongolia-pisa-2025-second-cycle.svg"
-  alt: "A paper-cream page in ink. One long thin horizontal rule runs across the lower middle of the page. Four short ticks drop from it at uneven intervals. At the two right-hand ticks sits a small open circle each, and the stretch of rule between those two circles is redrawn in warm kiln-orange, thicker than the rule itself; it occupies a little under a third of the rule's length, at the right-hand end. The long stretch of rule to the left of them carries two ticks and no circles at all. Rising from the middle of the orange stretch is one thin ink upright, about a third as tall as that stretch is long, with nothing above it."
+  alt: "صفحةٌ بلون الورق الكريميّ بالحبر. خطٌّ أفقيٌّ طويلٌ رفيعٌ يمتدّ أسفلَ وسط الصفحة، تنزل منه أربعُ شُرَطٍ قصيرةٍ على مسافاتٍ غيرِ متساوية. وعند الشُّرطتين الواقعتين إلى اليمين تقف عند كلٍّ منهما دائرةٌ صغيرةٌ مفتوحة، والجزءُ من الخطّ الواقعُ بينهما مُعادُ الرسمِ بلونٍ برتقاليٍّ دافئ، أغلظَ من الخطّ نفسِه، ويشغل أقلَّ قليلًا من ثلثِ طولِ الخطّ عند طرفه الأيمن. أمّا الجزءُ الطويلُ الواقعُ إلى يسارهما فيحمل شُرطتين ولا يحمل دائرةً واحدة. ومن منتصفِ الجزءِ البرتقاليّ يرتفع عمودٌ واحدٌ رفيعٌ بالحبر، نحوَ ثلثِ طولِ ذلك الجزء، ولا شيءَ فوقه."
   caption: "سكون · الصورة الثابتة · بيزا 2025"
 approved: false
 ---

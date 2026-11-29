@@ -14,7 +14,7 @@
   are one subject measured twice, and the orange is the whole of the piece. The gap between the rectangles is
   left empty because a three-year difference is not a fitted decennial trend and this piece does not subtract
   one from the other. Nothing in the drawing asserts statistical significance: the register carries that in
-  cell colour and a colour is not in served text.</desc>
+  each figure cell's inline background-color, which is in the served bytes after all, and this drawing does not mark it. CORRECTED 2026-11-29: this description read 'a colour is not in served text' and that was false — the mark is an inline background-color in eleven of the chapter's fourteen tables, and an instrument's silence about a property it does not extract is not evidence that the property is absent (ruling #163).</desc>
   <rect width="1200" height="600" fill="#FAFAF7"/>
 
   <rect x="200" y="140" width="360" height="350" fill="none" stroke="#1F2E44" stroke-width="1.2" opacity="0.2"/>
