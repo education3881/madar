@@ -68,3 +68,16 @@ it), Brunei after its cell 7. **Seven more Ed07 candidates owed by Thursday 12-0
 schedule risk. **A fourth piece must enter the board whose rails do not depend on a held piece**: all three
 in flight are one serial chain, which satisfies the letter of the three-in-flight rule and delivers the
 protection of one.
+
+## What this review cannot verify about itself
+
+**Strand = 9 commits**, measured by `qa_prior_publication --observe` at the close: last successful deploy
+`7574f5f`, tip of origin `0b3dd11`, every commit between them this review's. **A bot push does not fire the
+`push` trigger** — every deploy in this repository's history is a `workflow_dispatch` raised by a run's own
+step 9 — and this review's attempt to dispatch directly returned **HTTP 403, resource not accessible by
+integration**, the same 403 item 77 measured on 11-22, re-measured rather than inherited.
+
+`madar-weekly.yml` step 9 was **read, not trusted**: `if: always()`, compares origin before and after,
+dispatches when it moved. It moved nine times, so this work publishes after the agent step ends.
+**The next run's first act is to confirm the strand went to zero.** If it did not, the cause is the
+dispatch and not the build — the build is green here on all 40 gating assertions — the 28 from postbuild and the 12 build-job gates —.
