@@ -131,7 +131,7 @@ says nothing about it and was not asked.
 
 And Madār is the last publication entitled to raise an eyebrow. **This piece exists in English and in
 Arabic, composed separately rather than translated, precisely so that each edition can carry what its own
-reader needs** — and our own gate records declared asymmetries between the two on a dozen pieces, each one
+reader needs** — and our own gate records declared asymmetries between the two on seven pieces, each one
 a deliberate choice to cite a source in the language its reader can follow. A publication built on the
 principle that two editions are not copies cannot then treat a difference between two editions as evidence
 of anything by itself.
