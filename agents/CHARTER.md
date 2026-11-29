@@ -41,8 +41,23 @@ Write the daily brief (Yesterday / Today / Tomorrow) in the site's look and feel
 
 | Cadence | Task | Cron | **Measured start** (Asia/Dubai) | What it covers |
 |---|---|---|---|---|
-| Daily | `madar-daily-operation` | `23 4 * * *` → 08:23 | **12:37 – 16:58, median ≈ 14:37** | The five standing functions + the brief, committed per function. |
-| Weekly | `madar-weekly-review` | `23 5 * * 0` → 09:23 Sun | **13:42 – 16:50, median ≈ 15:10** | Traffic report, quality retrospective, knowledge consolidation, and the team-expansion decision. |
+| Daily | `madar-daily-operation` | `23 4 * * *` → 08:23 | **`run_envelope.py . --cadence`** | The five standing functions + the brief, committed per function. |
+| Weekly | `madar-weekly-review` | `23 5 * * 0` → 09:23 Sun | **`run_envelope.py . --cadence`** | Traffic report, quality retrospective, knowledge consolidation, and the team-expansion decision. |
+
+**THE MEASURED COLUMN IS NO LONGER A NUMBER, AND THAT CLOSES STANDING-QUEUE ITEM 115 AT 14 DAYS
+(2026-11-29 weekly review).** It read `12:37 – 16:58, median ≈ 14:37` and `13:42 – 16:50, median ≈ 15:10`
+and **both were wrong on the morning this review opened** — the derived register says the daily band is
+now `12:37 – 18:56, median ≈ 14:59` and the weekly `13:42 – 18:23, median ≈ 15:28`. Item 115's words were
+*derive the clock column or delete it; a human-readable figure recomputed by hand out of a machine-readable
+one is the worst of both*, and it was recomputed by hand at **four consecutive reviews** — 10-18, 11-01,
+11-15, 11-22 — and was stale at three of them inside a week. **#136 derived the hours-late band into
+`agents/stats/cron-band.json` and stopped one step short of the figure a human actually reads**, which is
+#144's shape: the derivation was a maintenance rule whose predicate was the band, and the column beside it
+sat unmaintained under its green light. `run_envelope.py --cadence` now computes the Dubai clock from the
+cron minute in the workflow file and the band in the register, with **`DUBAI_OFFSET_H = 4` the one literal
+it owns** (Asia/Dubai is UTC+4 year round, no DST). It is a **measurement printer, not an assertion** — no
+`qa_` prefix, outside the counting glob, no gate, no count in `CLAUDE.md` moves. *Paste nothing out of it:
+a figure copied back into this table is the defect item 115 was raised about.*
 
 **The measured column was added 2026-10-18 under ruling #107, and the two columns disagree by four to eight
 hours on purpose.** This table read *~08:00* and *Sun 09:00* from 2026-06-03 until that date. GitHub's
@@ -70,6 +85,17 @@ could still be read* — pooling them would narrow the band to the runs whose ev
 number this paragraph still owns is the human-readable Dubai clock-time column above**, and it is derived
 from the figures in this sentence. *A literal is a measurement that has stopped being taken.*
 
+
+**2026-11-29 (weekly review) — THE CEILING MOVED FOR THE FIFTH CONSECUTIVE WEEK, AND THIS TIME THE COLUMN
+BESIDE IT WAS DELETED RATHER THAN RECOMPUTED.** Re-measured from `gh run list`: **86 scheduled runs,
+4.23–10.55 h, median 6.54 h, still ZERO inside four hours** *(daily n=75, 4.23–10.55 h, median 6.60;
+weekly n=11, 4.32–9.00 h, median 6.08)*. The ceiling has gone **7 h 43 m → 8 h 09 m → 8 h 58 m → 9 h 16 m →
+10 h 55 m** and the median **5 h 34 m → 5 h 48 m → 6 h 16 m → 6 h 27 m → 6 h 54 m**; this review's own run
+began **9.0 h** after its cron. *(The figures in this paragraph are the dated record of the 11-29 reading
+and are correct as that. The live band is the register and the live clock column is `--cadence`.)* **A
+distribution that has drifted later at five consecutive readings is not sampling noise, and the
+consequence is the one planning fact the table carries: the daily now opens near 15:00 Dubai and a
+180-minute envelope closes near 18:00, so nothing scheduled against a Dubai working afternoon is safe.**
 
 **2026-11-15 (weekly review) — the derived band needed NO EDIT for the first time, and the one column it does
 not cover was stale in exactly the way this paragraph predicts.** `--observe-turns` re-measured from

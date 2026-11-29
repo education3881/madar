@@ -509,6 +509,68 @@ def observe_turns(root: Path, budget: int) -> int:
     return 0
 
 
+
+# --- The CHARTER's cadence clock column, DERIVED (standing-queue item 115) ------
+#
+# #136 derived the *hours-late* band into `cron-band.json` and left the CHARTER's
+# human-readable Dubai clock column as prose computed from it BY HAND. Item 115's
+# words: "derive the clock column or delete it; a human-readable figure recomputed
+# by hand out of a machine-readable one is the worst of both." It was recomputed by
+# hand at four consecutive weekly reviews (2026-10-18, 11-01, 11-15, 11-22) and was
+# wrong on arrival at three of them, because the band moves and the column does not.
+#
+# This is a MEASUREMENT PRINTER, not an assertion: it adds no gate, asserts nothing
+# and fails no build. It exists so the CHARTER can name a command instead of a
+# number. The cron minute comes from the workflow file and the band from the
+# register, so neither literal lives here.
+DUBAI_OFFSET_H = 4  # Asia/Dubai is UTC+4 year round; no DST. The one safe literal.
+
+
+def cadence_clock(root: Path) -> int:
+    """Print the Dubai start-time band per workflow, derived from cron + band."""
+    path = root / BAND_REGISTER
+    band = None
+    if path.is_file():
+        try:
+            band = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError:
+            band = None
+    if band is None:
+        print("run_envelope --cadence — REFUSED: no cron-band register on disk.")
+        print("  Run `--observe-turns` first; this printer copies nothing (#136).")
+        return 4
+    print("run_envelope --cadence — the CHARTER cadence table's MEASURED column, derived")
+    print(f"  band register .............. agents/stats/cron-band.json, measured "
+          f"{(band.get('measured_at') or '?')[:10]}")
+    print(f"  Asia/Dubai ................. UTC+{DUBAI_OFFSET_H}, no DST")
+    print()
+    for wf in AGENT_WORKFLOWS:
+        per = (band.get("per_workflow") or {}).get(wf)
+        if not per:
+            print(f"  {wf:<20} no rows in the register yet")
+            continue
+        cron = per.get("cron", "")
+        parts = cron.split()
+        if len(parts) != 5 or not parts[0].isdigit() or not parts[1].isdigit():
+            print(f"  {wf:<20} cron '{cron}' is not a fixed hour-and-minute; UNREAD")
+            continue
+        mi, hh = int(parts[0]), int(parts[1])
+        def dubai(hours_late: float) -> str:
+            tot = (hh + DUBAI_OFFSET_H) * 60 + mi + round(hours_late * 60)
+            return "%02d:%02d" % ((tot // 60) % 24, tot % 60)
+        fire = "%02d:%02d" % ((hh + DUBAI_OFFSET_H) % 24, mi)
+        print(f"  {wf}")
+        print(f"    cron {cron}  ->  {fire} Dubai, which is NOT a start time (#107)")
+        print(f"    measured start ......... {dubai(per['min_h'])} - {dubai(per['max_h'])}, "
+              f"median ~{dubai(per['median_h'])}")
+        print(f"    from n={per['n']} runs, {per['min_h']:g}-{per['max_h']:g} h late, "
+              f"median {per['median_h']:g} h, {per['inside_four_hours']} inside four hours")
+    print()
+    print("  Paste nothing. The CHARTER cadence table names this command; a figure")
+    print("  copied out of here is the defect item 115 was raised about.")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(add_help=True)
     ap.add_argument("root", nargs="?", default=".", help="repository root")
@@ -522,6 +584,9 @@ def main() -> int:
     ap.add_argument("--log", action="store_true",
                     help="append a line to agents/stats/run-envelope.jsonl")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--cadence", action="store_true",
+                    help="print the CHARTER cadence table's Dubai clock column, "
+                         "derived from the cron and the band register (item 115)")
     ap.add_argument("--observe-turns", action="store_true",
                     help="network: top the turn register up from the Actions "
                          "log of runs it does not yet hold (budgeted)")
@@ -529,6 +594,8 @@ def main() -> int:
                     help="how many run logs --observe-turns may fetch in one "
                          "call; a log is ~4 MB, so no run backfills")
     args = ap.parse_args()
+    if args.cadence:
+        return cadence_clock(Path(args.root))
 
     root = Path(args.root).resolve()
     wf_path, timeout_minutes, max_turns, cron = parse_budget(root, args.workflow)
