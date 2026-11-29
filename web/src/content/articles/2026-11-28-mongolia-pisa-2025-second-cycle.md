@@ -124,8 +124,10 @@ together.
 Across the chapter's fourteen numbered tables, Mongolia has a row in nine — I.2.1, I.2.3, I.2.4, I.2.6,
 I.2.8, I.2.10, I.2.11, I.2.12 and I.2.13 — and in none of the others. Of the ones that could have carried a
 country row and did not, the decade is the only one. **The absence is a fact about the instrument and not a
-measurement of the country**, which is the same shape this publication found on Uzbekistan, where two
-tables stood empty because of what they asked of a subject. Here it is not the subject. It is the clock.
+measurement of the country**, which is the same shape this publication found on Uzbekistan, where these
+same two tables stood empty — I.2.6 because its note asks for all three subjects at once, and I.2.9 for
+the very condition that empties it here. Mongolia has a row in I.2.6. Against Mongolia only the clock
+closes the decade, and that is the whole of the difference.
 
 ## The gap that narrowed from below
 
@@ -184,13 +186,14 @@ tree, and the register is now built on different software. The site was rebuilt 
 move with it.
 
 **Nothing here says the report does not exist.** Its author says in writing that it was presented in
-September 2026, and there is no reason to doubt that and no way to read it. Eleven days into this edition
-Uruguay's own executive report on its own results was fetched, hashed and reproduced to the byte. Mongolia's
+September 2026, and there is no reason to doubt that and no way to read it. On 28 November, two days
+after this edition opened, Uruguay's own executive report on its own results was fetched, hashed and
+reproduced to the byte. Mongolia's
 equivalent is named, dated, linked by the body that wrote it, and not served.
 
 The body that owes that account is the Education Evaluation Centre — the name is its own, in Mongolian,
 **Боловсролын үнэлгээний төв**, and the English words in this sentence are a description and not a name it
-uses of itself. The last time its register named the person at its head was 17 April 2026, on a page that
-the rebuild deleted and the archive kept: **Боловсролын үнэлгээний төвийн захирал Э.Цэрэнцоодол**, the
+uses of itself. The last capture in which its register names the person at its head is dated
+17 April 2026 — the newest of twenty-two, of a page the rebuild deleted and the archive kept: **Боловсролын үнэлгээний төвийн захирал Э.Цэрэнцоодол**, the
 director of the Education Evaluation Centre. Whether he still holds the post is not something this
 publication can read anywhere, and the register as it stands today names nobody at all.
