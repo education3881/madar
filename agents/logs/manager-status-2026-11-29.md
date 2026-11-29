@@ -81,6 +81,15 @@ to the weekly review with a recommendation and with the reason this run did not 
 - **Tomorrow's first test:** this corpus has no correction surface. Five pieces changed today, three served,
   and nothing on any page says a piece was corrected or when.
 
+## One operational fact, found late
+
+**The agent step's API credential expired 66 minutes into a 180-minute job** — `gh api` 401 while
+`git push` kept working and every commit is confirmed on the remote by `git ls-remote`. Consequence: the
+run envelope's one measurable axis goes dark two thirds of the way through a long run, because
+`run_envelope.py` reads the Actions API for the run's own start instant. **Nobody knew because the envelope
+went 90 → 180 minutes on 2026-11-26 and before that no run outlived its credential.** Raised as item 165,
+asking for a measurement before a repair. This run's exposure was nil by luck, not design.
+
 ## Left to the weekly review, which runs after this one today
 
 Queue reconciliation, the gate ratio, the cron band re-measurement, and the bet decision. This run did not

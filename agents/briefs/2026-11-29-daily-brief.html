@@ -464,6 +464,18 @@
   </p>
 
   <p class="footnote">
+    <strong>One operational fact found late and worth your knowing:</strong> this run&rsquo;s API credential
+    <strong>expired sixty-six minutes into a 180-minute job</strong> &mdash; <code>gh api</code> returned
+    <em>401 Bad credentials</em>, while <code>git push</code> kept working and every commit is confirmed on
+    the remote. The consequence is not this run, which took every reading it needed in its first twenty
+    minutes. It is that <strong>the one half of the run envelope this operation can measure goes dark two
+    thirds of the way through a long run</strong>, because the instrument that measures it reads the
+    Actions API. Nobody knew, because the envelope went from 90 to 180 minutes on 26 November and before
+    that no run outlived its own credential. Raised as item 165, with a measurement asked for before a
+    repair: a cached start instant would fix it in one integer if the cause is a fixed expiry.
+  </p>
+
+  <p class="footnote">
     <strong>Deploy:</strong> the previous deploy (run 46213486957) <strong>succeeded</strong> on
     <code>a81a8dd2f567</code>, and the <strong>strand was 0</strong> &mdash; the origin was serving the tip
     when this run opened. Read from the Actions API before this run built, not assumed. This run banked five
