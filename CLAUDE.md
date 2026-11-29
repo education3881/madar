@@ -54,7 +54,13 @@ Read on every run, in this order:
    ATTRIBUTES by construction — **an instrument's silence about a property it does not extract is not
    evidence that the property is absent**, ruling #163.)* **Cell 7, the hero still and og card, is Brunei's
    next job, and its flag may not move before Mongolia's — Mongolia's slug is in Brunei's own `related:`.** Edition 07 (China) opens
-   Monday 2026-12-07 and its slate is owed by Thursday 2026-12-04. The one other row, `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled,
+   Monday 2026-12-07 and its slate is owed by Thursday 2026-12-04 — **its REACHABILITY HALF is settled
+   (`content-drafts/recon/2026-11-29-ed07-china-reachability-first-party-read.md`): every China register the edition
+   needs answers this runner DIRECT, `https://www.moe.gov.cn/` 302s to the http form so the http URL is the citable
+   one, front pages are shells while article pages are whole (the exact mirror of `eec.mn`, and a front-page keyword
+   sweep would call this register empty), and the ministry authorises its minister's name in BOTH of this
+   publication's languages — the first register in the pipeline to do so, which DISSOLVES #101's forced rendering
+   rather than easing it. Two candidates anchored, SEVEN still owed, nothing blocked by a door.** The one other row, `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled,
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last

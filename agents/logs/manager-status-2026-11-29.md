@@ -61,8 +61,21 @@ to the weekly review with a recommendation and with the reason this run did not 
 ## Queued
 
 - **Brunei cell 7** (hero still + og card), then its flag, which cannot move before Mongolia's.
-- **Edition 07 (China) slate: nine candidates, two primary registers each, owed Thursday 2026-12-04.** Two
-  content runs a day plus tomorrow's daily stand between here and that date.
+- **Edition 07 (China): the REACHABILITY HALF IS DONE, four days early**
+  (`content-drafts/recon/2026-11-29-ed07-china-reachability-first-party-read.md`). Every register the
+  edition needs answers this runner direct — `moe.gov.cn` 200, its policy tree serving dated notices in
+  full text, its statistics tree, `gov.cn` and `stats.gov.cn`. HTTPS 302s to HTTP, so the http URL is the
+  citable one. Front pages are shells and article pages are whole, **the exact mirror of `eec.mn`** two days
+  ago — a front-page keyword sweep would have called this register empty, for the second time in two days
+  and for the opposite reason. **And the ministry authorises its minister's name in BOTH of our languages**:
+  `ar.moe.gov.cn` names him هواي جينبنغ and the live Chinese leadership page names him in the present tense,
+  so neither composer has a transliteration judgment to make — a first for this pipeline. The split is
+  written down rather than left for cell 6: the name rests on a 2021 page, the office on the live one. **Two
+  candidates anchored**, the first being that B-S-J-Z (China) is in three of the chapter's fourteen tables
+  and none of the eleven that report a change, with the highest science mean in the chapter at 597, while
+  Macao and Hong Kong are in ten and disagree with each other. **Seven candidates still owed by Thursday,
+  and nothing on the list is blocked by a door.** One gap named: no provincial bureau was knocked on, and
+  the rural angles are provincial subjects.
 - **Item 164**, today's forward question at OPEN's head: a census of how many of the 385 cited registers
   carry a load-bearing channel outside their extracted text. Twice in five days one has.
 - **Tomorrow's first test:** this corpus has no correction surface. Five pieces changed today, three served,

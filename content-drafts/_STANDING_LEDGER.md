@@ -176,7 +176,7 @@ neglect — the Editor's standing condition admits no new Ed06 commission withou
 reachable non-OECD register. **The run spent its remaining time walking doors rather than waiting, and the
 condition was MET rather than waived:** eight doors tested, seven closed, and the one that answered was
 not on anybody's list. Edition 07 (China) still opens Monday 2026-12-07 and its slate is owed by Thursday
-2026-12-04.**
+2026-12-04 — **and its REACHABILITY HALF was settled by the 2026-11-29 daily run, four days early: every China register the edition needs answers this runner direct, HTTPS 302s to HTTP so the http URL is citable, front pages are shells while article pages are whole, and `ar.moe.gov.cn` authorises the minister's name in Arabic while the live Chinese leadership page carries the present-tense office. Two candidates anchored, seven owed, nothing blocked by a door** (`content-drafts/recon/2026-11-29-ed07-china-reachability-first-party-read.md`).**
 
 **WHAT THE 2026-11-29 RUN DID WITH THE HOLD BELOW: EXECUTED IT, WHICH IS NOT THE SAME AS LIFTING IT.**
 The note that follows held both gate-ready pieces on the evening of 11-28 and named Uzbekistan as 11-29's
