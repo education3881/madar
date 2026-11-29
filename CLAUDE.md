@@ -21,37 +21,40 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN FLIGHT — TWO AT 7 OF 8 WITH ONE
-   CELL OPEN EACH AND THEIR ORDER FIXED BY THE CORPUS, AND A THIRD AT 6 OF 8 OPENED ON 2026-11-28:**
-   `2026-11-28-mongolia-pisa-2025-second-cycle`, Edition 06's **seventh** piece and its target, taken from
-   commission to its hero still in one run by the evening content run — six cells, only the Verifier and the flag left — with **cell 6 next by rule**. It is the
-   first piece of this edition commissioned *under* the Editor's standing condition rather than stopped by
-   it: the condition demanded a named human from a reachable non-OECD register, and `eec.mn` answers this
-   runner directly while naming its director only in a Wayback capture of a page its own rebuild deleted —
-   so the condition is **met on the register and dated on the name**. The two at 7 of 8 are —
-   `2026-11-27-uzbekistan-pisa-2025-only-in-students` **first, for 2026-11-29** (cell 6 closed 2026-11-28
-   after a **FAIL WITH ITEMS on the piece's central claim**, ruling **#162**, a spine repair in both
-   editions and a re-verification PASS), then `2026-11-28-uruguay-pisa-2025-own-account` (cell 6 closed
-   2026-11-28, **PASS with two corrections**, all four Uruguayan registers re-fetched DIRECTLY and all four
-   reproduced). **The order is derived and not chosen:** Uruguay's `related:` rail names the Uzbekistan slug,
-   so flipping Uruguay first would put an approved page's forward rail on a slug the build does not serve
-   and `qa_body_links` would red the deploy. **The plan's floor of three in flight is NOT met — the board is
-   one short**, because Saudi flipped; the Editor's standing condition governs the third: no further piece of
-   this edition is commissioned without a named human from a reachable non-OECD register. The one remaining row,
-   `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled, **SIX unfilled**, cell 3 attempted
-   and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent re-run confirmed **24 of 25** quoted
-   spans against a hand-off reading 25 of 25, which is ruling #159), is **PARKED to Edition 10** by the same
-   directive and costs no run time until 28 December. So **the last piece to ship is still
-   `2026-11-27-saudi-pisa-2025-two-clocks-disagree` on 2026-11-28** — re-checked on the evening of 11-28 by
-   the content run, which flipped NO flag and records why in the ledger, so this third thing the clause owes
-   was VERIFIED rather than left standing — Edition 06's sixth and its floor,
-   flipped by the daily run after `2026-11-26-uae-pisa-2025-all-three-lists` the same day — **two pieces
-   served on 2026-11-28** — and after
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN FLIGHT,
+   ONE SHORT OF THE PLAN'S FLOOR OF THREE — ONE AT 7 OF 8 WITH ONLY THE FLAG LEFT, AND ONE AT 6 OF 8:**
+   `2026-11-28-uruguay-pisa-2025-own-account` **first, for 2026-11-30** (cell 6 closed 2026-11-28, **PASS
+   with two corrections**, all four Uruguayan registers re-fetched DIRECTLY and all four reproduced), then
+   `2026-11-28-mongolia-pisa-2025-second-cycle`, taken from commission to its hero still in one run by the
+   2026-11-28 evening content run — six cells, only the Verifier and the flag left — with **cell 6 next by
+   rule** (2026-09-06; drafter is not verifier). Mongolia is the first piece of this edition commissioned
+   *under* the Editor's standing condition rather than stopped by it: the condition demanded a named human
+   from a reachable non-OECD register, and `eec.mn` answers this runner directly while naming its director
+   only in a Wayback capture of a page its own rebuild deleted — so the condition is **met on the register
+   and dated on the name**. **Uruguay's ordering constraint is now DISCHARGED:** its `related:` rail named
+   two held slugs, Saudi and Uzbekistan, and both have shipped, so nothing in the corpus holds it back and
+   the next run's first job is its flag. **The board is one short of three** and the Editor's standing
+   condition governs any new Ed06 commission: no further piece without a named human from a reachable
+   non-OECD register. Edition 07 (China) opens Monday 2026-12-07, so the lead-in recon that refills the
+   board is Ed07's. The one other row, `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled,
+   **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
+   re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
+   **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last
+   piece to ship is `2026-11-27-uzbekistan-pisa-2025-only-in-students` on 2026-11-29**, *The largest
+   movement in the chapter, printed only in halves* — Edition 06's SEVENTH and the directive's target
+   reached, flipped by the morning content run, which **executed the hold recorded on 11-28 rather than
+   re-deciding it**: that note named this piece as 11-29's ship, and nothing in it had gone false, it had
+   come due. Its flip-time build red two gates, both structurally blind to a held piece — `qa_claim_registers`
+   on `gov.uz/oz/edu`, which came back **archived, snapshot 2026-11-16**, and `qa_annotation_figures` on 23
+   quantities, cleared by twelve hand-written provenance rows of which **exactly one is a figure about
+   education**. Before it, `2026-11-27-saudi-pisa-2025-two-clocks-disagree` and
+   `2026-11-26-uae-pisa-2025-all-three-lists` on 2026-11-28 — **two pieces served that day** — and
    `2026-11-27-thailand-pisa-2025-fourth-list` and `2026-11-26-qatar-pisa-2025-two-of-three` on 2026-11-27
    and `2026-11-26-jordan-pisa-2025-counts-from-2022` and `2026-11-26-pisa-2025-three-lists-of-risers` on
-   2026-11-26 — **so the directive's floor of one a day has been met on all three days this edition has
-   existed, and exceeded on two of them.** Edition 06 stands at **6 of 6 — THE DIRECTIVE'S FLOOR, MET ON
-   2026-11-28 WITH EIGHT DAYS OF WINDOW LEFT** against a target of seven — **and the fifth ship was on `main` at 03:01 UTC on 2026-11-28 and NOT SERVED
+   2026-11-26 — **so the directive's floor of one a day has been met on all FOUR days this edition has
+   existed, and exceeded on two of them.** Edition 06 stands at **7 of 6 — THE FLOOR EXCEEDED AND THE
+   DIRECTIVE'S TARGET OF SEVEN REACHED ON 2026-11-29, WITH SEVEN DAYS OF WINDOW LEFT** — *(it read `6 of 6
+   … MET ON 2026-11-28 WITH EIGHT DAYS` until the 2026-11-29 content run)* — **and the fifth ship was on `main` at 03:01 UTC on 2026-11-28 and NOT SERVED
    until 14:0x, because the content run's closing commit red the build on `main`** (one stray `|` in a
    ledger table row, `qa_register_shape` correctly red, deploy and verify skipped, strand **14 commits**).
    The daily run repaired it in one character and pushed. *The plan's own definition of shipped is

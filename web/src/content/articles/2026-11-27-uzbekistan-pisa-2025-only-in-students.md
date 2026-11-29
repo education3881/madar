@@ -25,7 +25,7 @@ hero:
   src: "/stills/2026-11-27-uzbekistan-pisa-2025-only-in-students.svg"
   alt: "A paper-cream page in ink. One long thin horizontal rule runs across the middle of the page. Below it two thin uprights hang down: the right-hand one, in warm kiln-orange, descends more than twice as far as the one to its left, which is drawn in ink and stops at about half the depth. At the far left a third mark rises above the rule by a distance barely greater than the rule's own thickness. To the right of the uprights two empty rectangles of identical size stand on the rule, with thin dotted borders and nothing at all inside them."
   caption: "سكون · The Still · PISA 2025"
-approved: false
+approved: true
 ---
 
 

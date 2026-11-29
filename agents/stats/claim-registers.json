@@ -1,5 +1,5 @@
 {
- "observed": "2026-11-28",
+ "observed": "2026-11-29",
  "registers": [
   {
    "url": "http://www.ccetkuwait.org",
@@ -762,6 +762,18 @@
    "observed": "2026-11-26",
    "archived": true,
    "snapshot": "2026-04-14",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://gov.uz/oz/edu",
+   "pieces": [
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar"
+   ],
+   "observed": "2026-11-29",
+   "archived": true,
+   "snapshot": "2026-11-16",
    "archive_note": "200",
    "state": "archived"
   },
@@ -1916,7 +1928,7 @@
     "2026-06-08-sierra-leone-tsc-teacher-matching:en",
     "2026-06-08-sierra-leone-tsc-teacher-matching:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2025-08-10",
    "archive_note": "200",
@@ -3497,12 +3509,11 @@
     "2026-07-07-us-naep-honesty-gap:en",
     "2026-07-07-us-naep-honesty-gap:ar"
    ],
-   "observed": "2026-10-29",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "observed": "2026-11-29",
+   "archived": true,
+   "snapshot": "2026-11-14",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.nchrd.gov.jo/News_PISA_2025.aspx",
@@ -3523,7 +3534,7 @@
     "2026-07-07-sudan-exam-continuity:en",
     "2026-07-07-sudan-exam-continuity:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-07-15",
    "archive_note": "200",
@@ -3535,7 +3546,7 @@
     "2026-07-07-netherlands-doorstroomtoets:en",
     "2026-07-07-netherlands-doorstroomtoets:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-06-07",
    "archive_note": "200",
@@ -3547,7 +3558,7 @@
     "2026-07-07-poland-ukrainian-students:en",
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -3560,7 +3571,7 @@
     "2026-06-20-oman-school-performance-ratings:en",
     "2026-06-20-oman-school-performance-ratings:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-01-08",
    "archive_note": "200",
@@ -3572,7 +3583,7 @@
     "2026-07-07-netherlands-doorstroomtoets:en",
     "2026-07-07-netherlands-doorstroomtoets:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-10-18",
    "archive_note": "200",
@@ -3624,9 +3635,9 @@
     "2026-06-19-philippines-mtb-mle-reversal:en",
     "2026-06-19-philippines-mtb-mle-reversal:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
-   "snapshot": "2026-10-19",
+   "snapshot": "2026-11-10",
    "archive_note": "200",
    "state": "archived"
   },
@@ -3639,12 +3650,14 @@
     "2026-11-26-uae-pisa-2025-all-three-lists:en",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
     "2026-11-26-jordan-pisa-2025-counts-from-2022:ar",
     "2026-11-26-pisa-2025-three-lists-of-risers:ar",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
-    "2026-11-27-thailand-pisa-2025-fourth-list:ar"
+    "2026-11-27-thailand-pisa-2025-fourth-list:ar",
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar"
    ],
    "observed": "2026-11-28",
    "archived": true,
@@ -3659,10 +3672,12 @@
     "2026-11-26-uae-pisa-2025-all-three-lists:en",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
-    "2026-11-27-thailand-pisa-2025-fourth-list:ar"
+    "2026-11-27-thailand-pisa-2025-fourth-list:ar",
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar"
    ],
    "observed": "2026-11-28",
    "archived": true,
@@ -3676,7 +3691,7 @@
     "2026-06-20-oman-school-performance-ratings:en",
     "2026-06-20-oman-school-performance-ratings:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-04-20",
    "archive_note": "200",
@@ -3688,7 +3703,7 @@
     "2026-07-07-chad-sudanese-refugee-schooling:en",
     "2026-07-07-chad-sudanese-refugee-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -3701,12 +3716,11 @@
     "2026-07-07-netherlands-doorstroomtoets:en",
     "2026-07-07-netherlands-doorstroomtoets:ar"
    ],
-   "observed": "2026-10-29",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "observed": "2026-11-29",
+   "archived": true,
+   "snapshot": "2026-05-21",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.openzambia.com/politics/2026/6/4/hh-signs-free-education-and-pension-bills-into-law",
@@ -3714,7 +3728,7 @@
     "2026-08-25-zambia-free-education-act:en",
     "2026-08-25-zambia-free-education-act:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -3727,7 +3741,7 @@
     "2026-08-25-zambia-free-education-act:en",
     "2026-08-25-zambia-free-education-act:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-08-13",
    "archive_note": "200",
@@ -3739,7 +3753,7 @@
     "2026-08-25-zambia-free-education-act:en",
     "2026-08-25-zambia-free-education-act:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-09-02",
    "archive_note": "200",
@@ -3751,7 +3765,7 @@
     "2026-08-25-zambia-free-education-act:en",
     "2026-08-25-zambia-free-education-act:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-08-13",
    "archive_note": "200",
@@ -3763,7 +3777,7 @@
     "2026-08-25-zambia-free-education-act:en",
     "2026-08-25-zambia-free-education-act:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-08-13",
    "archive_note": "200",
@@ -3775,7 +3789,7 @@
     "2026-07-07-ukraine-wartime-schooling:en",
     "2026-07-07-ukraine-wartime-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2025-09-14",
    "archive_note": "200",
@@ -3787,7 +3801,7 @@
     "2026-06-19-philippines-mtb-mle-reversal:en",
     "2026-06-19-philippines-mtb-mle-reversal:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2025-07-27",
    "archive_note": "200",
@@ -3799,7 +3813,7 @@
     "2026-07-07-india-parakh-hpc:en",
     "2026-07-07-india-parakh-hpc:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2025-05-04",
    "archive_note": "200",
@@ -3811,9 +3825,9 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
-   "snapshot": "2026-09-28",
+   "snapshot": "2026-10-30",
    "archive_note": "200",
    "state": "archived"
   },
@@ -3823,7 +3837,7 @@
     "2026-07-07-poland-ukrainian-students:en",
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-05-11",
    "archive_note": "200",
@@ -3835,7 +3849,7 @@
     "2026-07-07-netherlands-doorstroomtoets:en",
     "2026-07-07-netherlands-doorstroomtoets:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -3848,7 +3862,7 @@
     "2026-07-07-netherlands-doorstroomtoets:en",
     "2026-07-07-netherlands-doorstroomtoets:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -3861,9 +3875,9 @@
     "2026-06-10-rak-iqra-arabic-diglossia:en",
     "2026-06-10-rak-iqra-arabic-diglossia:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
-   "snapshot": "2026-10-17",
+   "snapshot": "2026-11-12",
    "archive_note": "200",
    "state": "archived"
   },
@@ -3873,12 +3887,11 @@
     "2026-06-10-rak-iqra-arabic-diglossia:en",
     "2026-06-10-rak-iqra-arabic-diglossia:ar"
    ],
-   "observed": "2026-10-29",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "observed": "2026-11-29",
+   "archived": true,
+   "snapshot": "2026-08-09",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.pravda.com.ua/eng/news/2025/08/28/7528204/",
@@ -3886,7 +3899,7 @@
     "2026-07-07-ukraine-wartime-schooling:en",
     "2026-07-07-ukraine-wartime-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-05-04",
    "archive_note": "200",
@@ -3898,7 +3911,7 @@
     "2026-06-19-philippines-mtb-mle-reversal:en",
     "2026-06-19-philippines-mtb-mle-reversal:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-08-16",
    "archive_note": "200",
@@ -3910,7 +3923,7 @@
     "2026-06-16-vietnam-tuition-free-public-school:en",
     "2026-06-16-vietnam-tuition-free-public-school:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-09-06",
    "archive_note": "200",
@@ -3922,7 +3935,7 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -3935,9 +3948,9 @@
     "2026-07-07-rohingya-myanmar-curriculum:en",
     "2026-07-07-rohingya-myanmar-curriculum:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
-   "snapshot": "2026-02-15",
+   "snapshot": "2026-10-25",
    "archive_note": "200",
    "state": "archived"
   },
@@ -3947,7 +3960,7 @@
     "2026-08-28-sierra-leone-sleic-outcomes:en",
     "2026-08-28-sierra-leone-sleic-outcomes:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-03-11",
    "archive_note": "200",
@@ -3959,7 +3972,7 @@
     "2026-06-19-philippines-mtb-mle-reversal:en",
     "2026-06-19-philippines-mtb-mle-reversal:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 403,
@@ -3972,7 +3985,7 @@
     "2026-07-07-singapore-psle-sbb:en",
     "2026-07-07-singapore-psle-sbb:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-10-07",
    "archive_note": "200",
@@ -3984,7 +3997,7 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-04-23",
    "archive_note": "200",
@@ -3996,7 +4009,7 @@
     "2026-07-07-singapore-psle-sbb:en",
     "2026-07-07-singapore-psle-sbb:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-06-15",
    "archive_note": "200",
@@ -4008,7 +4021,7 @@
     "2026-09-01-sudan-cant-wait-to-learn:en",
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2024-02-14",
    "archive_note": "200",
@@ -4020,7 +4033,7 @@
     "2026-05-31-uruguay-eduia-lab-ceibal:en",
     "2026-05-31-uruguay-eduia-lab-ceibal:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2025-07-21",
    "archive_note": "200",
@@ -4032,12 +4045,11 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-10-29",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "observed": "2026-11-29",
+   "archived": true,
+   "snapshot": "2025-04-09",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.the74million.org/article/after-declaring-naep-off-limits-education-department-cancels-upcoming-test/",
@@ -4045,7 +4057,7 @@
     "2026-07-07-us-naep-honesty-gap:en",
     "2026-07-07-us-naep-honesty-gap:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-29",
    "archived": true,
    "snapshot": "2026-08-22",
    "archive_note": "200",
