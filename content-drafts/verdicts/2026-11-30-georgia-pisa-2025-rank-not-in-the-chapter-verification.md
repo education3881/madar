@@ -193,10 +193,10 @@ category's whole editorial life, and this desk has read three pages of it, not 2
 | Claim | Independent reading |
 |---|---|
 | `Givi Mikanadze`, Minister of Education, Science and Youth of Georgia | present, five occurrences, post given verbatim once |
-| `Tamar Memanishvili`, centre director | present; **newest post naming her is 2026-10-26**, item 3751, exactly as claimed |
+| `Tamar Memanishvili`, centre director | present; **newest post naming the director is 2026-10-26**, item 3751, exactly as claimed |
 | `Ekaterine Machitidze`, deputy director | present with `ცენტრის დირექტორის მოადგილე` |
 | the English edition carries no gendered pronoun | ` he `, ` his `, ` she `, ` her `, ` Mr ` → **0, 0, 0, 0, 0** in 5,527 extracted characters |
-| the ministry's own front page links the centre | `mesy.gov.ge/ka` served 324,743 bytes today and carries `naec.ge` | ✓ |
+| the ministry's own front page links the centre | `mesy.gov.ge/ka` served 324,743 bytes today and carries `naec.ge` |
 
 The three quoted English spans reproduce **verbatim, one occurrence each**. The claim and the hedge are
 **consecutive sentences inside one quotation** that opens *"I would like to congratulate the whole of
@@ -233,6 +233,11 @@ general rule, and it costs one command: **a cell that edits frontmatter runs a Y
 before it closes.***
 
 ## 11. CORRECTION 7 — an implicit third-person subject is still a gendered verb
+
+*And this verdict committed the English form of the same error while writing the paragraph below: its own
+table read `newest post naming **her**` of the centre's director, which is a gender read off a name inside
+the document whose job was to check that nobody did that. Repaired here, and recorded rather than quietly
+overwritten — #86 binds the desk that enforces it.*
 
 The Arabic composition's stated constraint is that **no verb and no pronoun is predicated of any of the
 three people named**, because the register supplies no gendering token for any of them. The body opened its

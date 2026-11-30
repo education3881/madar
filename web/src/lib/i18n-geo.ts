@@ -104,6 +104,7 @@ export const COUNTRY_AR: Record<string, string> = {
   'Saudi Arabia': 'السعودية',
   Mongolia: 'منغوليا',
   'Brunei Darussalam': 'بروناي دار السلام',
+  Georgia: 'جورجيا',
 };
 
 /** Region enum → Arabic. Mirrors the `region` enum in content.config.ts exactly. */
