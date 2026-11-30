@@ -106,27 +106,33 @@ the day its own gate closes, tagged `edition: 6`. Slate: `content-drafts/recon/2
 | 8 | **Uruguay printed the number the report did not** · `2026-11-28-uruguay-pisa-2025-own-account` | 2026-11-28 | 2026-11-28 | PASS 2026-11-28 | 2026-11-28 | APPROVED 2026-11-28 | 2026-11-28, **PASS with two corrections, both applied in-run** — all four Uruguayan registers re-fetched DIRECTLY and all four reproduced, the first Ed06 piece verified with no archive in the loop | 2026-11-28 | **SHIPPED 2026-11-30** |
 
 **Count: Ed06 8 of 6 shipped — THE FLOOR EXCEEDED, THE DIRECTIVE'S TARGET OF SEVEN PASSED, AND THE EIGHTH SHIPPED ON 2026-11-30 WITH SIX DAYS OF WINDOW LEFT.** The floor of six was met on 2026-11-28 and the target of seven on 2026-11-29; `2026-11-28-uruguay-pisa-2025-own-account` is the SECOND piece of this edition to ship above the target, and the directive's floor of one a day has now been met on **all FIVE days this edition has existed**. Gate: `content-drafts/verdicts/2026-11-30-uruguay-pisa-2025-own-account-publish-gate.md`. *(This line read `7 of 6 … REACHED ON 2026-11-29, WITH SEVEN DAYS` until the 2026-11-30 content run.)*
-**Two shipped on 2026-11-26, TWO on 2026-11-27, ONE on 2026-11-28 and ONE on 2026-11-29**, so the
-directive's floor of one a day has been met on all FOUR days the edition has existed and exceeded on two
-of them — **and 2026-11-28's was met on `main` at 03:01 UTC and not SERVED until the daily run repaired the
+**Two shipped on 2026-11-26, TWO on 2026-11-27, ONE on 2026-11-28, ONE on 2026-11-29 and ONE on
+2026-11-30**, so the directive's floor of one a day has been met on all FIVE days the edition has existed
+and exceeded on two of them — **and 2026-11-28's was met on `main` at 03:01 UTC and not SERVED until the daily run repaired the
 build nearly eleven hours later**, which is named here rather than absorbed because the plan's own
 definition of *ships* is `approved: true` in both editions **and on origin, with the deploy green**.
-**THE TARGET IS REACHED AND SEVEN DAYS OF WINDOW REMAIN.** *(This passage read **THE FLOOR IS MET AND EIGHT
-DAYS OF WINDOW REMAIN**, with the live order **Uzbekistan 2026-11-29, then Uruguay**, until the 2026-11-29
-content run executed exactly that order. The hold recorded on the evening of 11-28 was not lifted and not
-re-decided — it **came due**, on the day it named, which is the only way a conditional hold is supposed to
-end.)* **THREE** rows remain in flight, which is **the plan's floor of three met — and from the evening of
-2026-11-29 ALL THREE OWE NOTHING BUT THEIR FLAGS**, which this edition has not been true of before:
-Uruguay and Mongolia at 7 of 8 since 11-28, and `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay`
-at **7 of 8** since the evening content run filled its cell 7 — commissioned, drafted, judged, composed,
-gated, verified and drawn **inside one calendar day**, by three runs. *(This clause read `at **6 of 8**
-after the 2026-11-29 daily run closed its cell 6` for the few hours between those two runs.)* **The three
-are still one serial rail chain and the warning above is not discharged by their all being gate-ready** —
-Brunei rails at Mongolia and Mongolia at Uruguay, so a park at the head still stops all three. The Editor's standing condition governs any new
-commission: no further piece of this edition without a named human from a reachable non-OECD register.
-*(This passage read `**TWO** rows remain in flight, which is **one short of the plan's floor of three**`
-until the 2026-11-29 daily run, and it was already stale when it was written: the morning content run
-commissioned Brunei and took it to cell 5 in the same run that wrote the sentence.)*
+**THE TARGET IS PASSED, THE EIGHTH HAS SHIPPED AND SIX DAYS OF WINDOW REMAIN.** *(This passage read
+**THE TARGET IS REACHED AND SEVEN DAYS OF WINDOW REMAIN** until the 2026-11-30 content run, and **THE
+FLOOR IS MET AND EIGHT DAYS OF WINDOW REMAIN** before that, with the live order **Uzbekistan 2026-11-29,
+then Uruguay** — an order two runs then executed exactly as written. Neither hold was lifted and neither
+was re-decided: each **came due**, on the day it named, which is the only way a conditional hold is
+supposed to end.)* **TWO** rows remain in flight, **both at 7 of 8 owing nothing but their flags**, which
+is **one short of the plan's floor of three — and short because a row SHIPPED, not because one parked**:
+`2026-11-28-mongolia-pisa-2025-second-cycle`, free since Uruguay's flip and 2026-12-01's flag, and
+`2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` behind it for 2026-12-02 — commissioned, drafted,
+judged, composed, gated, verified and drawn **inside one calendar day**, by three runs. **The serial rail
+chain is now two deep instead of three** — Brunei rails at Mongolia, Mongolia is free — so a park at the
+head stops two pieces rather than three, and the warning above is reduced rather than discharged. The
+Editor's standing condition governs any new commission: no further piece of this edition without a named
+human from a reachable non-OECD register. **THE BOARD IS THEREFORE ONE SHORT OF THE FLOOR AND THE CHEAPEST
+REPAIR IS A FOURTH ROW WHOSE RAILS POINT AT SHIPPED SLUGS ONLY**, which is the 2026-11-29 binding; Edition
+07's slate (`content-drafts/recon/2026-11-29-ed07-china-reachability-first-party-read.md`, four of nine
+anchored) is where it comes from, and its registers answer this runner direct. *(This passage read
+`**THREE** rows remain in flight … ALL THREE OWE NOTHING BUT THEIR FLAGS` until 2026-11-30, and before
+that `**TWO** rows remain in flight, which is **one short of the plan's floor of three**` — the same
+sentence, the same number, two days apart and for opposite reasons. The first time it was short because
+nothing had been commissioned; this time it is short because something shipped. **A count is not a
+diagnosis**, which is why this clause now says WHY it is two and not only that it is.)*
 
 **WHAT THE FIFTH SHIP COST, recorded because it is the first flip in this edition to red the build twice.**
 `2026-11-26-uae-pisa-2025-all-three-lists` went from cell 6 to cell 8 in one run and the flip itself turned

@@ -21,31 +21,46 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN
-   FLIGHT, WHICH IS THE PLAN'S FLOOR MET, AND FROM THE EVENING OF 2026-11-29 ALL THREE OWE NOTHING BUT
-   THEIR FLAGS — A STATE THIS EDITION HAS NOT BEEN IN BEFORE:** *(this clause read `TWO AT 7 OF 8 OWING
-   ONLY THE FLAG, AND ONE AT 6 OF 8` until the evening content run filled Brunei's cell 7, and
-   `ONE COMMISSIONED ON 2026-11-29 AT 1 OF 8` for a few hours before that — the third correction of this
-   one clause in a single day, each by the run that found it, which is the widening of 2026-11-15 under
-   #144 doing exactly what it was widened for. **The lesson is not that the clause keeps going stale; it
-   is that a three-part predicate about work in flight goes stale AT THE SPEED OF THE WORK, and under a
-   directive that ships daily that speed is hours.**)* **BUT THE THREE ARE ONE SERIAL RAIL CHAIN, NOT
-   THREE INDEPENDENT PIECES — Brunei rails at Mongolia, MONGOLIA RAILS AT URUGUAY, and Uruguay is free —
-   so a park at the head still stops all three, and the directive's three-in-flight protection is the
-   protection of one.** *(This file recorded the Brunei edge and NOT the Mongolia one until 2026-11-29,
-   so the chain was readable here one link short; the 11-29 weekly review found it and this clause now
-   carries both.)*
-   `2026-11-28-uruguay-pisa-2025-own-account` **first, for 2026-11-30** (cell 6 closed 2026-11-28, **PASS
-   with two corrections**, all four Uruguayan registers re-fetched DIRECTLY and all four reproduced), then
-   `2026-11-28-mongolia-pisa-2025-second-cycle`, taken from commission to its hero still in one run by the
-   2026-11-28 evening content run — six cells, only the Verifier and the flag left — with **cell 6 next by
-   rule** (2026-09-06; drafter is not verifier). Mongolia is the first piece of this edition commissioned
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN
+   FLIGHT, BOTH AT 7 OF 8 OWING NOTHING BUT THEIR FLAGS, WHICH IS ONE SHORT OF THE PLAN'S FLOOR OF
+   THREE — AND IT IS SHORT BECAUSE A ROW SHIPPED, NOT BECAUSE ONE PARKED:** *(this clause read `THREE
+   ROWS ARE IN FLIGHT, WHICH IS THE PLAN'S FLOOR MET, AND FROM THE EVENING OF 2026-11-29 ALL THREE OWE
+   NOTHING BUT THEIR FLAGS` until the 2026-11-30 morning content run flipped Uruguay, and before that
+   `TWO AT 7 OF 8 OWING ONLY THE FLAG, AND ONE AT 6 OF 8`, and before that `ONE COMMISSIONED ON
+   2026-11-29 AT 1 OF 8` — **the FOURTH correction of this one clause in two days**, each by the run that
+   found it, which is the widening of 2026-11-15 under #144 doing exactly what it was widened for. **The
+   lesson is not that the clause keeps going stale; it is that a three-part predicate about work in
+   flight goes stale AT THE SPEED OF THE WORK, and under a directive that ships daily that speed is
+   hours.** And the 11-30 correction is the cheerful kind: a predicate about work in flight also goes
+   stale when the work LEAVES.)* **THE SERIAL RAIL CHAIN IS NOW TWO DEEP INSTEAD OF THREE — Brunei rails
+   at Mongolia and Mongolia is free, Uruguay having shipped — so a park at the head stops two pieces
+   rather than three, and the directive's three-in-flight protection is still the protection of one.**
+   *(This file recorded the Brunei edge and NOT the Mongolia one until 2026-11-29, so the chain was
+   readable here one link short; the 11-29 weekly review found it, and the 11-30 ship shortened it.)*
+   `2026-11-28-mongolia-pisa-2025-second-cycle` **first, for 2026-12-01 — ITS RAIL IS DISCHARGED, ITS
+   CELL 8 IS ALL IT OWES, AND ITS FLIP COST IS MEASURED AT 103 ANNOTATION QUANTITIES, four times the 26
+   Uruguay cost** (take it FIRST in the run, not last), then
+   `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` for 2026-12-02 at 57. Mongolia was taken from commission to its hero still in one run by the
+   2026-11-28 evening content run — six cells then — **its cell 6 was closed by the 2026-11-29 morning content
+   run, PASS with three corrections, so only the flag is left** (the 2026-09-06 rule, drafter is not
+   verifier, was honoured). Mongolia is the first piece of this edition commissioned
    *under* the Editor's standing condition rather than stopped by it: the condition demanded a named human
    from a reachable non-OECD register, and `eec.mn` answers this runner directly while naming its director
    only in a Wayback capture of a page its own rebuild deleted — so the condition is **met on the register
-   and dated on the name**. **Uruguay's ordering constraint is now DISCHARGED:** its `related:` rail named
-   two held slugs, Saudi and Uzbekistan, and both have shipped, so nothing in the corpus holds it back and
-   the next run's first job is its flag. **The third row is `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay`,
+   and dated on the name**. **Uruguay's ordering constraint was discharged and its flag MOVED: it SHIPPED on
+   2026-11-30**, Edition 06's eighth, by the morning content run — which executed the order four
+   consecutive runs had recorded rather than re-deciding it. *(This clause told four successive runs that
+   `the next run's first job is its flag`; the fourth one did it.)* **What its flip cost is the thing to
+   carry forward: THREE red gates, and not one of them a defect in the Uruguayan reporting** — two were
+   the structural blindness a flip always meets (a gate scoped to the approved corpus cannot ask a held
+   piece anything), and the third was 26 hand-written provenance rows. **The gate that was not blind found
+   a real defect in a body about to be served:** `qa_citation_identity --emit` read two of the four
+   Uruguayan registers as `partial`, and every absence was one shape — the ENGLISH ANNOTATION HAD FOLDED
+   THE DIACRITICS OUT OF ITS SPANISH QUOTATIONS, `anos` for `años` and `matematica` for `matemática`,
+   where the EN body, the AR annotation and 18 other EN files in this corpus all carry them. Six repairs,
+   confirmed against the live register. *A quotation discipline that holds in the body and lapses in the
+   annotation is not a weaker rule; it is the same rule with one channel exempted by habit — and the
+   habit is the commit-message ASCII rule two sections below, applied where it does not belong.* **The third row is `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay`,
    at 1 of 8, and it is the first piece of this edition to clear the Editor's standing condition WITH NO
    CAVEAT** — `www.moe.gov.bn` answers this runner 200 with 360,507 bytes and names two people with their
    posts, in the present tense, on a live non-OECD register read direct. Eight doors were walked for it and
@@ -80,21 +95,26 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last
-   piece to ship is `2026-11-27-uzbekistan-pisa-2025-only-in-students` on 2026-11-29**, *The largest
-   movement in the chapter, printed only in halves* — Edition 06's SEVENTH and the directive's target
-   reached, flipped by the morning content run, which **executed the hold recorded on 11-28 rather than
-   re-deciding it**: that note named this piece as 11-29's ship, and nothing in it had gone false, it had
-   come due. Its flip-time build red two gates, both structurally blind to a held piece — `qa_claim_registers`
-   on `gov.uz/oz/edu`, which came back **archived, snapshot 2026-11-16**, and `qa_annotation_figures` on 23
-   quantities, cleared by twelve hand-written provenance rows of which **exactly one is a figure about
-   education**. Before it, `2026-11-27-saudi-pisa-2025-two-clocks-disagree` and
+   piece to ship is `2026-11-28-uruguay-pisa-2025-own-account` on 2026-11-30**, *Uruguay printed the
+   number the report did not* — Edition 06's EIGHTH, and **the first piece of this edition whose national
+   register ANSWERS**, so for the first time the publication could put the OECD's account of a country
+   beside that country's own, both read in served text, and say where they agree: Table I.2.3 gives
+   Uruguay 445 in science and the national executive report gives 444,5, which is one number, while the
+   same Uruguayan sentence prints **reading at 423,2 and mathematics at 404,9 — two figures with no
+   counterpart in any of the chapter's fourteen tables.** *(Derived, per the rule below:
+   `git log -S'approved: true' --diff-filter=AM` returns the 2026-11-30 flip commit, NOT the `date:`
+   field, which reads 2026-11-28.)* Before it, `2026-11-27-uzbekistan-pisa-2025-only-in-students` on
+   2026-11-29 — Edition 06's seventh and the directive's target reached, whose flip red two gates, both
+   structurally blind to a held piece, cleared by twelve hand-written provenance rows of which **exactly
+   one is a figure about education**. Before that, `2026-11-27-saudi-pisa-2025-two-clocks-disagree` and
    `2026-11-26-uae-pisa-2025-all-three-lists` on 2026-11-28 — **two pieces served that day** — and
    `2026-11-27-thailand-pisa-2025-fourth-list` and `2026-11-26-qatar-pisa-2025-two-of-three` on 2026-11-27
    and `2026-11-26-jordan-pisa-2025-counts-from-2022` and `2026-11-26-pisa-2025-three-lists-of-risers` on
-   2026-11-26 — **so the directive's floor of one a day has been met on all FOUR days this edition has
-   existed, and exceeded on two of them.** Edition 06 stands at **7 of 6 — THE FLOOR EXCEEDED AND THE
-   DIRECTIVE'S TARGET OF SEVEN REACHED ON 2026-11-29, WITH SEVEN DAYS OF WINDOW LEFT** — *(it read `6 of 6
-   … MET ON 2026-11-28 WITH EIGHT DAYS` until the 2026-11-29 content run)* — **and the fifth ship was on `main` at 03:01 UTC on 2026-11-28 and NOT SERVED
+   2026-11-26 — **so the directive's floor of one a day has been met on all FIVE days this edition has
+   existed, and exceeded on two of them.** Edition 06 stands at **8 of 6 — THE FLOOR EXCEEDED, THE
+   DIRECTIVE'S TARGET OF SEVEN PASSED, AND THE EIGHTH SHIPPED ON 2026-11-30 WITH SIX DAYS OF WINDOW
+   LEFT** — *(it read `7 of 6 … REACHED ON 2026-11-29, WITH SEVEN DAYS` until the 2026-11-30 content run,
+   and `6 of 6 … MET ON 2026-11-28 WITH EIGHT DAYS` before that)* — **and the fifth ship was on `main` at 03:01 UTC on 2026-11-28 and NOT SERVED
    until 14:0x, because the content run's closing commit red the build on `main`** (one stray `|` in a
    ledger table row, `qa_register_shape` correctly red, deploy and verify skipped, strand **14 commits**).
    The daily run repaired it in one character and pushed. *The plan's own definition of shipped is
