@@ -26,7 +26,7 @@ Read on every run, in this order:
    TIME ON THIS BOARD NOT ONE OF THE THREE WAITS ON A HELD SLUG — SO THERE IS NO CHAIN AT ALL RATHER THAN A
    SHORT ONE. THE SERIAL RAIL CHAIN WAS NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN
    THE ORDER IT ITSELF FIXED. TWO ROWS STAND AT 7 OF 8 OWING NOTHING BUT THEIR FLAGS AND THE THIRD WAS
-   COMMISSIONED AND DRAFTED ON 2026-12-01, AT 2 OF 8:** *(this clause read `THREE ROWS ARE IN FLIGHT … ALL THREE AT 7 OF 8` until the 2026-12-01 morning
+   COMMISSIONED, DRAFTED AND JUDGED ON 2026-12-01, AT 3 OF 8:** *(this clause read `THREE ROWS ARE IN FLIGHT … ALL THREE AT 7 OF 8` until the 2026-12-01 morning
    content run shipped Mongolia — **the SIXTH correction of this one clause in four days** — and before
    that `two at 7 of 8 …
    and one commissioned on 2026-11-30 at 1 of 8` until the 2026-11-30 DAILY run took Georgia from cell 5 to
@@ -71,7 +71,7 @@ Read on every run, in this order:
    its PISA 2022 results on THAT cycle's launch day, has published nothing on this one. **It exists because a
    door this desk had called a WALL was reopened on the register's own JSON channel (#163, item 171), and
    because a recorded `302 with no body` turned out to be a change of address.** **AND THE THIRD ROW IS
-   `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, COMMISSIONED AND DRAFTED 2026-12-01, AT 2 OF 8 — THE FIRST PIECE
+   `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, COMMISSIONED, DRAFTED AND JUDGED 2026-12-01, AT 3 OF 8 (Editor PASS with two repairs in-run) — THE FIRST PIECE
    THIS PUBLICATION HAS EVER COMMISSIONED ON IRAQ**, a geography in scope since 2026-05-25 and never
    covered, and the second row written under the 2026-11-29 binding so its rails name shipped slugs only.
    **THE FINDING: Iraq's only presence in the chapter is `Kurdistan Region (Iraq)`, which the chapter
