@@ -22,9 +22,13 @@ Read on every run, in this order:
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
    tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN
-   FLIGHT AND THE PLAN'S FLOOR IS MET — two at 7 of 8 owing nothing but their flags, and one commissioned
-   on 2026-11-30 at 1 of 8 — AND THE FOURTH FACT, WHICH MATTERS MORE THAN THE COUNT, IS THAT THE NEW ROW
-   NAMES NO HELD SLUG, SO THE BOARD IS NO LONGER ONE SERIAL CHAIN:** *(this clause read `THREE
+   FLIGHT, THE PLAN'S FLOOR IS MET, AND SINCE THE EVENING OF 2026-11-30 ALL THREE STAND AT 7 OF 8 OWING
+   NOTHING BUT THEIR FLAGS — three days of the directive's floor covered with no new commission — AND THE
+   FOURTH FACT, WHICH MATTERS MORE THAN THE COUNT, IS THAT THE NEWEST ROW
+   NAMES NO HELD SLUG, SO THE BOARD IS NO LONGER ONE SERIAL CHAIN:** *(this clause read `two at 7 of 8 …
+   and one commissioned on 2026-11-30 at 1 of 8` until the 2026-11-30 DAILY run took Georgia from cell 5 to
+   cell 7 — **the FIFTH correction of this one clause in three days, and the second in a single day** — and
+   before that `THREE
    ROWS ARE IN FLIGHT, WHICH IS THE PLAN'S FLOOR MET, AND FROM THE EVENING OF 2026-11-29 ALL THREE OWE
    NOTHING BUT THEIR FLAGS` until the 2026-11-30 morning content run flipped Uruguay, and before that
    `TWO AT 7 OF 8 OWING ONLY THE FLAG, AND ONE AT 6 OF 8`, and before that `ONE COMMISSIONED ON
@@ -45,11 +49,13 @@ Read on every run, in this order:
    `2026-11-28-mongolia-pisa-2025-second-cycle` **first, for 2026-12-01 — ITS RAIL IS DISCHARGED, ITS
    CELL 8 IS ALL IT OWES, AND ITS FLIP COST IS MEASURED AT 103 ANNOTATION QUANTITIES, four times the 26
    Uruguay cost** (take it FIRST in the run, not last), then
-   `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` for 2026-12-02 at 57, and Georgia behind both at cell
-   2 — **a piece whose finding is a RANK the chapter does not print**: Georgia tops Table I.2.6 at +38 / +10 /
+   `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` for 2026-12-02 at 57, and
+   `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter` **at 7 of 8 since the evening of 2026-11-30, its
+   flip cost measured at 86 annotation quantities, its rails naming no held slug, so it may flip on ANY
+   day** — **a piece whose finding is a RANK the chapter does not print**: Georgia tops Table I.2.6 at +38 / +10 /
    +26 in a table ranked by the change in science, and on the launch day its minister announced on the
    ministry's own register that it *takes first place in the ranking among the 91 countries participating*,
-   while the chapter prints no ranks at all — and the centre that administers PISA in Georgia, which posted
+   while the chapter prints no rank and names no first place — **though its cell-6 verification on 2026-11-30 found that Table I.2.1 holds exactly NINETY-ONE data rows in descending order of mean score, with Georgia 58th among them, so the minister's total is the chapter's OWN population and this desk had been about to report it absent on the evidence of a string search** (#163 again, read in the other direction: a string search cannot count rows) — and the centre that administers PISA in Georgia, which posted
    its PISA 2022 results on THAT cycle's launch day, has published nothing on this one. **It exists because a
    door this desk had called a WALL was reopened on the register's own JSON channel (#163, item 171), and
    because a recorded `302 with no body` turned out to be a change of address.** Mongolia was taken from commission to its hero still in one run by the

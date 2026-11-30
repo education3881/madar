@@ -1143,6 +1143,32 @@
    "state": "archived"
   },
   {
+   "url": "https://mesy.gov.ge/en/siakhleebi/8087",
+   "pieces": [
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
+   ],
+   "observed": "2026-11-30",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://mesy.gov.ge/ka/siakhleebi/8087",
+   "pieces": [
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
+   ],
+   "observed": "2026-11-30",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
    "url": "https://moe.gov.ae/en/pages/home.aspx",
    "pieces": [
     "2026-11-26-uae-pisa-2025-all-three-lists:en",
@@ -1176,6 +1202,31 @@
    "observed": "2026-11-26",
    "archived": true,
    "snapshot": "2025-06-03",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://naec.ge/post/getById/3087",
+   "pieces": [
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
+   ],
+   "observed": "2026-11-30",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://naec.ge/post/list",
+   "pieces": [
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
+   ],
+   "observed": "2026-11-30",
+   "archived": true,
+   "snapshot": "2021-10-12",
    "archive_note": "200",
    "state": "archived"
   },
@@ -3724,12 +3775,14 @@
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
     "2026-11-28-uruguay-pisa-2025-own-account:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
-    "2026-11-28-uruguay-pisa-2025-own-account:ar"
+    "2026-11-28-uruguay-pisa-2025-own-account:ar",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
    ],
    "observed": "2026-11-28",
    "archived": true,
@@ -4181,7 +4234,7 @@
     "2026-07-07-netherlands-doorstroomtoets:en",
     "2026-07-07-netherlands-doorstroomtoets:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-02-09",
    "archive_note": "200",
@@ -4290,9 +4343,9 @@
     "2026-07-07-rohingya-myanmar-curriculum:en",
     "2026-07-07-rohingya-myanmar-curriculum:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2026-07-01",
+   "snapshot": "2026-11-22",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4411,9 +4464,9 @@
     "2026-07-07-rohingya-myanmar-curriculum:en",
     "2026-07-07-rohingya-myanmar-curriculum:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2026-10-08",
+   "snapshot": "2026-11-25",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4515,7 +4568,7 @@
     "2026-07-07-syria-certificate-recognition:en",
     "2026-07-07-syria-certificate-recognition:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-09-21",
    "archive_note": "200",
@@ -4527,7 +4580,7 @@
     "2026-07-07-yemen-teacher-pay-continuity:en",
     "2026-07-07-yemen-teacher-pay-continuity:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-09-22",
    "archive_note": "200",
@@ -4539,9 +4592,9 @@
     "2026-07-07-yemen-teacher-pay-continuity:en",
     "2026-07-07-yemen-teacher-pay-continuity:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2026-09-02",
+   "snapshot": "2026-10-27",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4551,7 +4604,7 @@
     "2026-07-07-yemen-teacher-pay-continuity:en",
     "2026-07-07-yemen-teacher-pay-continuity:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2024-09-05",
    "archive_note": "200",
@@ -4563,7 +4616,7 @@
     "2026-07-07-gaza-education-continuity:en",
     "2026-07-07-gaza-education-continuity:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-05-20",
    "archive_note": "200",
@@ -4575,7 +4628,7 @@
     "2026-07-07-gaza-education-continuity:en",
     "2026-07-07-gaza-education-continuity:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 403,
@@ -4588,7 +4641,7 @@
     "2026-05-31-uruguay-eduia-lab-ceibal:en",
     "2026-05-31-uruguay-eduia-lab-ceibal:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2025-06-20",
    "archive_note": "200",
@@ -4600,9 +4653,9 @@
     "2026-07-07-chile-simce-return:en",
     "2026-07-07-chile-simce-return:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2020-10-27",
+   "snapshot": "2026-11-16",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4612,7 +4665,7 @@
     "2026-09-01-sudan-cant-wait-to-learn:en",
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -4625,7 +4678,7 @@
     "2026-09-01-sudan-cant-wait-to-learn:en",
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -4638,9 +4691,9 @@
     "2026-05-31-qatar-humanity-spark-strategy:en",
     "2026-05-31-qatar-humanity-spark-strategy:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2026-10-21",
+   "snapshot": "2026-11-12",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4650,9 +4703,9 @@
     "2026-09-27-rwanda-teacher-certification:en",
     "2026-09-27-rwanda-teacher-certification:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2026-04-19",
+   "snapshot": "2026-10-27",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4662,7 +4715,7 @@
     "2026-07-06-morocco-ecoles-pionnieres:en",
     "2026-07-06-morocco-ecoles-pionnieres:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-06-26",
    "archive_note": "200",
@@ -4674,9 +4727,9 @@
     "2026-07-07-yemen-teacher-pay-continuity:en",
     "2026-07-07-yemen-teacher-pay-continuity:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2026-04-02",
+   "snapshot": "2026-07-18",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4686,7 +4739,7 @@
     "2026-07-07-lebanon-crisis-schooling:en",
     "2026-07-07-lebanon-crisis-schooling:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-06-06",
    "archive_note": "200",
@@ -4698,7 +4751,7 @@
     "2026-07-07-sudan-exam-continuity:en",
     "2026-07-07-sudan-exam-continuity:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -4711,7 +4764,7 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-04-24",
    "archive_note": "200",
@@ -4723,7 +4776,7 @@
     "2026-08-25-zambia-free-education-act:en",
     "2026-08-25-zambia-free-education-act:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-04-19",
    "archive_note": "200",
@@ -4735,12 +4788,11 @@
     "2026-07-07-poland-ukrainian-students:en",
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-10-30",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "GET",
-   "state": "live-only"
+   "observed": "2026-11-30",
+   "archived": true,
+   "snapshot": "2026-04-12",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www2.nzqa.govt.nz/about-us/news/ncea-and-university-entrance-attainment-in-2025/",
@@ -4748,7 +4800,7 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-07-14",
    "archive_note": "200",
@@ -4760,12 +4812,11 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-10-30",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "observed": "2026-11-30",
+   "archived": true,
+   "snapshot": "2025-12-05",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www2.nzqa.govt.nz/ncea/subjects/litnum/literacy-and-numeracy-data/",
@@ -4773,9 +4824,9 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2026-03-05",
+   "snapshot": "2026-07-18",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4785,7 +4836,7 @@
     "2026-07-07-poland-ukrainian-students:en",
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-04-10",
    "archive_note": "200",
