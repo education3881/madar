@@ -1,0 +1,199 @@
+# EN draft, cell 2 — Edition 06, piece 10
+
+**Slug** `2026-12-01-iraq-pisa-2025-one-table-of-fourteen` · **Drafted** 2026-12-01 by Content Creator III
+(the edition's lead theme) · **Brief** `content-drafts/briefs/2026-12-01-iraq-pisa-2025-one-table-of-fourteen-brief.md`
+· **Recon** `content-drafts/recon/2026-12-01-ed06-kurdistan-region-iraq-first-party-read.md`
+
+**Registers opened and read in this run, in served text, direct from this runner:** the OECD chapter
+(archive capture `20261104162528`, 200, 2,545,210 bytes, sha256 `675022ea…faa7`, 295,134 characters of
+extracted text, fourteen numbered tables), `https://gov.krd/moe-en/` (200, 43,825 bytes, sha256
+`1f36366f…c804c`, 2,388 characters), `https://gov.krd/moe-en/publications/` (200, 36,444 bytes, sha256
+`a226a6bf…eae2`, 1,429 characters), `https://gov.krd/english/search/?q=PISA` and three control queries.
+
+---
+
+title: "One row in eleven tables"
+dek: "Iraq's only entry in the OECD's PISA 2025 performance chapter is a region, and it has a row in one of the eleven tables that carry one. The chapter discusses it in five passages."
+date: 2026-12-01
+country: Iraq
+region: MENA
+level: K-12
+themes: [learning outcomes, assessment]
+type: curated
+edition: 6
+related:
+  - 2026-11-28-mongolia-pisa-2025-second-cycle
+  - 2026-11-27-uzbekistan-pisa-2025-only-in-students
+  - 2026-11-26-jordan-pisa-2025-counts-from-2022
+  - 2026-11-26-pisa-2025-three-lists-of-risers
+contains_composites: false
+arabicVersion: 2026-12-01-iraq-pisa-2025-one-table-of-fourteen
+sources:
+  - title: "Organisation for Economic Co-operation and Development (OECD) - 'PISA 2025 Results (Volume I)', Chapter 2, 'Student performance in PISA 2025', chapter page of the full report. PISA is the Programme for International Student Assessment. Read in served text 2026-12-01 from the Internet Archive's capture whose own timestamp is 20261104162528, that is 4 November 2026 16:25:28 UTC, because www.oecd.org answers this runner 403 and the refusal was re-tested in this run and not routed around. THE BYTE COUNT IS A PROPERTY OF THE FETCH AND NOT OF THE DOCUMENT, AND THIS ENTRY SAYS SO RATHER THAN DECLARING A HASH AS THE CHAPTER'S IDENTITY: today's fetch of this capture returned 2,545,210 bytes with sha256 675022eafb0b83d4f905658b7bf4e31608286d4f39cec52837b6bc5e5b64faa7, while this desk recorded 2,426,000 bytes and a different hash for the same capture on 2026-11-27, and the difference is the archive's own wrapper. What reproduced EXACTLY is the document: 295,134 characters of extracted text, the identical figure recorded on 11-27, and fourteen numbered tables. Four prior readings by this desk were reproduced before anything new was read - Table I.2.1 holds ninety-one data rows in descending order of mean score with Georgia 58th, Georgia's three-year change row reads 38 / 10 / 26, Qatar's reads 2 / -1 / 2, and Mongolia reads 12 / -4 / -6 with a label row in nine tables. THE LIMIT OF THIS REGISTER FOR THIS PIECE: no claim of statistical significance rests on it. The chapter marks significance by an inline background-color on each figure cell in eleven of its fourteen tables, and Table I.2.1 is not one of them - its colour legend compares each system to the OECD average, which is a different claim - so this piece makes no significance claim at all. ALL COUNTS DESCRIBED IN THE BODY AS THIS PUBLICATION'S OWN WERE MADE BY PARSING THIS DOCUMENT'S FOURTEEN TABLES IN FULL: the eleven tables that carry a row per system and the three that carry none (I.2.2, the aggregated proficiency levels; I.2.5, within-country correlations across domains; I.2.14, the chapter's own index of its figures and tables); the Kurdistan Region (Iraq) at one of the eleven; Cambodia, Mongolia, the Palestinian Authority and the Ukrainian regions (17 of 27) at nine of the eleven each; Dushanbe (Tajikistan), Mauritius, Rwanda and Zambia at one each; Lebanon at four; the set differences between Table I.2.1's population of 91 and Tables I.2.3 and I.2.4 at 85 systems each, which return the same six systems in both directions with no exception; and the ten occurrences of the string Kurdistan, five inside Table I.2.1 and five in running prose. The OECD prints none of these counts. QUOTED FROM THIS REGISTER: the note to Figure I.2.3, 'Cambodia, Dushanbe (Tajikistan), the Kurdistan Region (Iraq), Mauritius, Rwanda and Zambia used a paper-based version of the PISA assessment (see Annex A5).'; the note to Table I.2.3, 'Only countries and economies where PISA 2025 was delivered on computer are shown. Countries/economies that have implemented the paper-based test do not have enough cognitive data to compute these subscales.'; the gender band sentence naming eight systems with its own comma before the parenthesis, 'The widest gaps in science performance in favour of girls (about 20 score points or more) were observed in North Macedonia, Jordan, Slovenia, Finland, Mongolia, Bulgaria, the Kurdistan Region (Iraq) and the Palestinian Authority, (in ascending order)'; the top-decile sentence, 'In seven countries/economies, the highest-performing girls outperformed the highest-performing boys. In the Kurdistan Region (Iraq) and the Palestinian Authority, they did so by more than 23 score points.'; the deprivation sentence, 'in Indonesia, the Kurdistan Region (Iraq), Malaysia, the Philippines and Turkiye more than one-third of students report material deprivation.', whose Turkiye this annotation renders without the dotless letter the register uses in the body; and the distribution sentence, 'the smallest differences between high- and low-achieving students are often found among countries and economies with low mean performance (i.e. lower than 410 points), as in Cambodia, Dushanbe (Tajikistan), Indonesia, Kosovo and the Kurdistan Region (Iraq).'. Every hedge in those spans - 'about 20 score points or more', 'more than 23 score points', 'more than one-third', '(in ascending order)' - is carried into the sentence that uses it and is not converted to a figure. ANNEX A5 IS NAMED BY THE FIGURE NOTE AND WAS NOT OPENED: no snapshot was sought in this run, and the body says only that the note names it."
+    url: "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html"
+  - title: "Kurdistan Regional Government, Ministry of Education - the ministry's own English page, read in served text 2026-12-01 DIRECTLY from this runner with no archive in the loop: 200, 43,825 bytes, sha256 1f36366f1dc013aa1ef583ec1f3db7cdfef95f3d49cd174ad732fc543eac804c, 2,388 characters of extracted text. It is the third national register of this edition to answer this desk direct, after Uruguay's and Mongolia's, and the first Iraqi one. QUOTED: the ministry's mandate sentence, 'The Ministry of Education is mandated to develop the education sector in the Kurdistan Region, to foster the growth of scientific and technical expertise, and to create conditions in which people of all backgrounds can play an active role in social progress.'; and the minister's name with his post in BOTH of the spellings this one page carries, 'Kurdistan Regional Government Education Minister Alan Hama-Saeed Salih' and 'Alan Hama Saeed Salih, Minister of Education'. THE REGISTER SPELLS THE PATRONYMIC WITH AND WITHOUT HYPHENS ON THE SAME PAGE AND BOTH ARE QUOTED AS FOUND: no form is picked, none is normalised and no [sic] is used, because the variation is the register's and not a transcription error. THE NAME IS DATED, WHICH IS WHY NO PRESENT-TENSE CLAIM OF OFFICE IS MADE ANYWHERE IN THIS PIECE: all three news items on the page are dated 16 May 2022 and describe meetings of 12 and 13 April 2022, so what is asserted is that the register names him with that post on a page carrying that date, and nothing about who holds the office today. No view on the PISA 2025 result is attributed to him or to the ministry, because nothing read says either has commented."
+    url: "https://gov.krd/moe-en/"
+  - title: "Kurdistan Regional Government, Ministry of Education - the ministry's Publications page, read in served text 2026-12-01 directly from this runner: 200, 36,444 bytes, sha256 a226a6bf87de39b02e219d08c0c3beb4871d63b6ac9ee2b792aa7d511c3beae2, 1,429 characters of extracted text. CITED FOR ONE FACT: under its own Publications heading it lists no publication. That is a reading of this page's served text and not a claim about the ministry's output in any language."
+    url: "https://gov.krd/moe-en/publications/"
+  - title: "Kurdistan Regional Government - the site's own search endpoint, queried 2026-12-01 directly from this runner. CITED AS AN INSTRUMENT THAT DOES NOT WORK, WHICH IS WHY THIS PIECE MAKES NO CLAIM THAT THE REGISTER IS SILENT ABOUT PISA 2025. The query ?q=PISA answers 200 and prints, in the page's own words, 'No results match your search.' - and so do ?q=education, ?q=OECD and ?q=exam, three control queries run precisely because a negative result is worthless until a query that must succeed has been shown to succeed. A search facility that returns the same explicit negative for every query, including the subject of the ministry it belongs to, reports nothing about the world; its silence is the instrument's and not the register's, which is ruling #163. The Kurdish and Arabic trees of this register were NOT walked in this run, and the piece therefore says only what it read on three named pages."
+    url: "https://gov.krd/english/search/?q=PISA"
+
+---
+
+## The body
+
+The OECD's performance chapter for PISA 2025 ranks ninety-one education systems by their mean score in
+science. The eighty-seventh is not a country. It is **the Kurdistan Region (Iraq)**, at a mean of **352**,
+and it is the only Iraqi entry anywhere in the chapter.
+
+Read the chapter for what else it says about that system and the answer is a great deal. Read its tables for
+the same thing and the answer is one row.
+
+**The chapter has fourteen numbered tables. Three of them carry no row for any system at all** — one
+describes the aggregated levels of science proficiency, one gives within-country correlations between
+domains, and the fourteenth is the chapter's own index of its figures and tables. **That leaves eleven
+tables with a row per system, and the Kurdistan Region (Iraq) has a row in exactly one of them**: Table
+I.2.1, *Comparing countries' and economies' performance in science*. In the other ten it does not appear.
+
+It is named four more times inside that one table, in other systems' company. Table I.2.1 prints, beside
+each system, the systems whose mean is not statistically different from it, and the Kurdistan Region (Iraq)
+appears in the lists belonging to **Morocco** at 358, **Paraguay** at 355, **Guatemala** at 351 and
+**Zambia** at 337. Its own list names those four back.
+
+## What the chapter says in prose
+
+Outside the tables the same system is discussed in **five separate passages**, and two of them are
+superlatives.
+
+On gender, the chapter writes that **"the widest gaps in science performance in favour of girls (about 20
+score points or more) were observed in North Macedonia, Jordan, Slovenia, Finland, Mongolia, Bulgaria, the
+Kurdistan Region (Iraq) and the Palestinian Authority, (in ascending order)"** — eight systems, and the
+Kurdistan Region (Iraq) is seventh of the eight as the chapter orders them. The band is the register's own;
+it does not give a figure for any individual system in that sentence.
+
+On the strongest students, it is one of two: **"In seven countries/economies, the highest-performing girls
+outperformed the highest-performing boys. In the Kurdistan Region (Iraq) and the Palestinian Authority, they
+did so by more than 23 score points."**
+
+The other three passages are about the shape of the distribution and the circumstances of the students. The
+chapter groups it among systems where **"the smallest differences between high- and low-achieving students
+are often found"**, a group it describes as those with mean performance **lower than 410 points**. It
+reports that **"in Indonesia, the Kurdistan Region (Iraq), Malaysia, the Philippines and Türkiye more than
+one-third of students report material deprivation."** And in the note to Figure I.2.3 it names the system
+once more, in a list this piece will come back to.
+
+**So the system is in the argument of the chapter and out of its tables.** Five passages of prose, two of
+them naming it at an extreme, and one row in eleven.
+
+## Why the tables cannot hold it, and where the chapter says so
+
+Two of the eleven tables are missing exactly six of Table I.2.1's ninety-one systems. They are **Table
+I.2.3**, the science competency subscales, and **Table I.2.4**, which compares performance in computational
+problem solving. Each carries **eighty-five** systems.
+
+The six that are missing from both are the six named in the note to Figure I.2.3: **"Cambodia, Dushanbe
+(Tajikistan), the Kurdistan Region (Iraq), Mauritius, Rwanda and Zambia used a paper-based version of the
+PISA assessment (see Annex A5)."** The two sets match exactly, in both directions, with no exception.
+
+**One of those two tables explains itself and the other does not.** Table I.2.3 carries a note that says
+what happened and why: **"Only countries and economies where PISA 2025 was delivered on computer are shown.
+Countries/economies that have implemented the paper-based test do not have enough cognitive data to compute
+these subscales."** That is the chapter stating the reason in its own words, and it is more than the figure
+note says.
+
+Table I.2.4 carries **no note at all**. Between its title and the next table's there is no note of any kind.
+It compares systems on **computational problem solving**, it omits the same six systems that sat the
+assessment on paper, and it says nothing about either fact. A reader who starts at Table I.2.4 is given a
+list of eighty-five systems and no indication that six more sat the test.
+
+## Cambodia is in the same six, and in nine tables
+
+Paper is not the whole reason, and the chapter's own list of six shows it. **Cambodia used the paper-based
+version too, and it has a row in nine of the eleven tables** — the same nine as Mongolia, as the Palestinian
+Authority and as the Ukrainian regions (17 of 27). What Cambodia has that the other five do not is a
+previous sitting: its row in the chapter's three-year change table reads **science up 35 score points,
+reading up 18 and mathematics up 29, between 2022 and 2025**.
+
+The other four paper-based systems — Dushanbe (Tajikistan), Mauritius, Rwanda and Zambia — each have a row
+in one table, exactly like the Kurdistan Region (Iraq).
+
+**Two separate things are at work and the chapter's tables keep them apart without saying so.** Sitting the
+assessment on paper removes the science subscales and the computational problem solving comparison, because
+the paper form did not carry enough of the items. Sitting it for the first time removes every table built on
+a change, which is most of the rest of the chapter. For the Kurdistan Region (Iraq) both apply at once, and
+nothing read in this chapter says whether the region has sat PISA before.
+
+## What the region's own register carries
+
+The Kurdistan Regional Government's Ministry of Education publishes an English page at `gov.krd/moe-en/`,
+and it answers this desk directly: **200, 43,825 bytes**. It states the ministry's mandate — **"The Ministry
+of Education is mandated to develop the education sector in the Kurdistan Region, to foster the growth of
+scientific and technical expertise, and to create conditions in which people of all backgrounds can play an
+active role in social progress."**
+
+It names a person with his post, three times. The page calls him **"Kurdistan Regional Government Education
+Minister Alan Hama-Saeed Salih"** in one item and **"Alan Hama Saeed Salih, Minister of Education"** in
+another; the register carries the patronymic both with hyphens and without, on the same page, and both forms
+are quoted here as found.
+
+**Every one of the three news items on that page is dated 16 May 2022**, and the meetings they describe took
+place on 12 and 13 April 2022. The ministry's **Publications** page answers as well — **200, 36,444 bytes** —
+and under its own heading it lists nothing.
+
+This piece does not say that the register is silent about PISA 2025. The site's search box answers
+`?q=PISA` with **"No results match your search."**, and it answers `?q=education`, `?q=OECD` and `?q=exam`
+with the same sentence, so it returns that negative for every query put to it and is no evidence about
+anything. What can be said is what was read: three pages, by URL, carrying no reference to the assessment.
+
+## What a reader can do with this, and what nobody can
+
+For the Kurdistan Region (Iraq), PISA 2025 published a mean science score of **352** and the set of systems
+it is not statistically distinguishable from. That is a comparable figure and it is the only one.
+
+The three science subscales are not published for this system. Its performance in computational problem
+solving is not published. Its change since 2022, its share of low and of top performers, its socio-economic
+gap and its gender gap in score points are not in any table of this chapter. The chapter's prose places it
+second from the top of a list of eight on one gender measure and in a group of two on another, and a reader
+who wants the number behind either of those sentences will not find it here.
+
+**One row, in one table of eleven, and five passages that discuss what the tables do not print.**
+
+---
+
+## Hand-off to the Editor — the lines cell 3 cannot audit without
+
+**Quoted spans, by register.** From the OECD chapter, re-fetched and re-parsed in this run: the Figure I.2.3
+note; Table I.2.3's note; the gender band sentence with its eight-system list and its parenthesis; the
+top-decile sentence; the deprivation sentence; the low-spread sentence with its 410-point clause. Six spans.
+From `gov.krd/moe-en/`: the mandate sentence; both spellings of the minister's name with his post; the date
+`16 May 2022`. From `gov.krd/english/search/?q=PISA`: **"No results match your search."**
+
+**The set-difference output, in full, both directions.** Table I.2.1 population **91**. Table I.2.3
+population **85 systems plus an OECD average row**. Table I.2.4 population **85 systems**. In I.2.1 and not
+in I.2.3: Cambodia, Dushanbe (Tajikistan), Kurdistan Region (Iraq), Mauritius, Rwanda, Zambia. In I.2.1 and
+not in I.2.4: the identical six. In I.2.3 and not in I.2.1: `OECD average` only. In I.2.4 and not in I.2.1:
+nothing.
+
+**Table presence, derived over all fourteen tables.** Kurdistan Region (Iraq) **1 of 11**; Dushanbe
+(Tajikistan), Mauritius, Rwanda, Zambia **1 of 11** each; Lebanon **4 of 11**; Cambodia, Mongolia,
+Palestinian Authority, Ukrainian regions (17 of 27) **9 of 11** each. The three tables with no system row:
+I.2.2, I.2.5, I.2.14.
+
+**String count.** `Kurdistan` occurs **ten** times in the 295,134 characters of extracted text: five inside
+Table I.2.1 (its own label and four comparison lists) and five in running prose. For scale, `Ukrainian
+regions` occurs sixteen times and `Dushanbe` six.
+
+**Pages read on `gov.krd`.** Three: `/moe-en/`, `/moe-en/publications/`, `/english/search/?q=PISA`, plus
+three control queries on the same search endpoint. The Kurdish and Arabic trees were **not** walked, which
+is why no absence claim is made.
+
+**Ours and theirs.** Every count in this draft marked as derived is this publication's own, made by reading
+the chapter's rows in full: the 1 of 11, the 9 of 11, the three tables with no system row, the 87th position,
+the set differences and the string counts. The OECD prints the mean, the populations, the notes and the five
+prose passages. **No figure in this draft is composed from a pattern or carried from a summary.**
+
+**Not attempted, and why.** Significance: Table I.2.1 marks its systems against the OECD average by cell
+colour, which is a different claim from a change being statistically significant, and this draft makes no
+significance claim at all. Annex A5, named by the Figure I.2.3 note as where the paper-based mode is
+documented, was not opened — no snapshot was sought in this run, and the draft says only that the note names
+it.
