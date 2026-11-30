@@ -27,6 +27,44 @@ answerable by looking rather than by arguing — **and one week later it answere
 **The rule: an item raised for the Web Developer is written here in the same run that
 raises it.** An item that lives only in a QA log is not queued; it is mentioned.
 
+## The daily record for 2026-11-30 (daily run)
+
+### ITEM 173 RAISED AT OPEN'S HEAD — the body/archive-date split, which the correction surface cannot be built without
+
+**Raised** 2026-11-30 · **[AE]** · **OPEN** ·
+**Head taken by this run: NONE.** The board carries no DEFECT and the content function took 70% of the
+run under the founder directive, which suspends the head rule for everything but DEFECT rows. This row
+enters at OPEN's head as the previous run's forward question's successor.
+
+**What it is.** Item 171 (the 2026-11-29 forward question) asks for a correction surface, keyed on the
+measurement `post_ship_changes.py` makes: **41 of 108 served bodies differ from the body that shipped and
+0 say so.** Today's quality pass found that **the operand is contaminated**, which is ruling **#164**:
+every article page prints the archive snapshot date of every register it cites, those dates are read out
+of `agents/stats/claim-registers.json`, and `qa_claim_registers --emit` tops that register up across runs.
+**This run moved 14 served pages that way while clearing a gate for a HELD piece.** So some unknown
+fraction of the 41 changed because a third party's archive acquired a newer snapshot and not because this
+publication changed a word.
+
+**The work, and it is mechanical rather than editorial.** For each of the 41, diff the shipped body against
+the served body and classify every hunk: **(a)** prose inside the body, **(b)** a `sources[]` or
+`نسخة محفوظة` archive-date span, **(c)** frontmatter already excluded by the tool's own unit. Report three
+counts. `post_ship_changes.py` already holds both operands and the unit; what it lacks is the classifier.
+
+**Definition of done:** `post_ship_changes` prints `body-prose N · archive-date N · mixed N`, and the 41 is
+replaced by the first of those three everywhere it is quoted. **Nothing is built on the number until then** —
+a notice that says *corrected* over a refreshed archive date is a lie told carefully.
+
+### ITEM 174 RAISED — every register under `agents/stats/` declares whether a template reads it
+
+**Raised** 2026-11-30 · **[AE]** · **OPEN** · binding limb 1 of ruling **#164**.
+
+`CLAUDE.md` classifies every tool on ONE axis — does it gate the build — and a tool can be powerless over
+the build and still be upstream of the served bytes. Two registers are publication inputs today
+(`claim-registers.json`, read by the article route; `served-dates.json`, read by `sitemapLastmod.mjs`) and
+three are not (`run-turns.jsonl`, `run-envelope.jsonl`, `publication-observations.jsonl`). **The declaration
+goes in each maintaining tool's own header**, because a JSON register cannot carry a comment and a fact
+written anywhere else is a fact nobody is told to read. One line each, no behaviour change.
+
 ## The daily record for 2026-11-29 (daily run)
 
 ### ITEM 170 RAISED INTO **DEFECT** AND CLOSED IN THE SAME RUN *(filed as 163 by the run; RENUMBERED 170 at the 2026-11-29 weekly review — 163 was already taken by a row raised 2026-11-26)* — a falsehood in the served bodies of three pieces, repaired in all five that printed it
