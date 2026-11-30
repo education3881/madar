@@ -293,3 +293,66 @@ the extent one province can close it.** The five owed should include at least on
 **Still untested and named so it stays visible:** no **municipal** bureau, no **Hong Kong** or **Macao**
 register (both appear in ten of the chapter's fourteen tables, per §4, and neither door has been knocked
 on), and `stats.gov.cn` opened at the root only — its series have not been reached.
+
+---
+
+# §8. FOUR MORE DOORS, AND A FIFTH CANDIDATE ANCHORED ON A DOCUMENT ISSUED THIS WEEK — the 2026-11-30 daily run
+
+**§7.1 asked for candidates that are NOT Hunan and NOT the OECD, and named four untested doors: a municipal
+bureau, Hong Kong, Macao, and `stats.gov.cn` beyond its root. All four were knocked on today.**
+
+## 8.1 The doors
+
+| Door | Result | Extracted text | Verdict |
+|---|---|---|---|
+| `jw.beijing.gov.cn` (Beijing Municipal Education Commission) | **200**, 103,625 B | 3,768 chars | OPEN — front page is a nav shell, the `moe.gov.cn` shape exactly |
+| `edu.sh.gov.cn` (Shanghai Municipal Education Commission) | **200**, 76,917 B | 2,326 chars front, **1,000 chars on an article page read whole** | **OPEN and USED below** |
+| `www.edb.gov.hk` (Hong Kong Education Bureau) | **200**, 352,422 B | **24,491 chars**, and its press-release index 29,882 | **OPEN, in English, and the most extractable register in this edition** |
+| `www.hkeaa.edu.hk` (HK Examinations and Assessment Authority) | **200**, 85,214 B | not extracted | OPEN, untested for content |
+| `www.stats.gov.cn` | **200**, 142,109 B | not extracted | OPEN at the root; its series still unreached |
+| `www.dsedj.gov.mo` (Macao DSEDJ) | **200**, 2,429 B | **0 chars** | **NOT A WALL — UNTESTED.** A zero-character extraction is what `naec.ge` looked like four days ago, and its JSON channel held the whole corpus (#163). Nobody has looked for this one's channel. **It is recorded as untested, never as closed.** |
+
+**Hong Kong's press-release index carries no occurrence of `PISA` on its first page**, which is a reading of
+one page and not of the register; it is written down so the next run knows what has and has not been asked.
+
+## 8.2 Candidate E — **the framework the ministry issued this week, and the office that answers for it**
+
+**ANCHORED on three first-party documents, two registers, read in served text 2026-11-30.**
+
+| Register | Document | Read |
+|---|---|---|
+| `moe.gov.cn` | **教育部办公厅关于印发《中小学生人工智能素养框架（2026年版）》的通知** — 教基厅〔2026〕2号, information index `360A06-05-2026-0018-1`, generated **2026-11-20**, issuing body 教育部办公厅 | 200, 18,273 B, sha256 `7ea735f09392a019e656739483f1c454b35a728eb0be435e964734ce0537e829` |
+| `moe.gov.cn` | **教育部基础教育司负责人就《中小学生人工智能素养框架（2026年版）》答记者问**, dated **2026-11-30** | 200, 22,340 B, sha256 `946c74fd1f3c9e5345dc8426b4b77f430d7446cbb07da3fca435083ad4d96d67` |
+| `edu.sh.gov.cn` | the same framework, carried by the **Shanghai Municipal Education Commission**, dated **2026-11-30** | 200, 15,324 B |
+
+**What the documents say, in the register's own terms.** The framework is built on the core idea of
+*人机协同中的人类主导* — human leadership within human-machine collaboration — and sets **four dimensions**
+(values, knowledge, skills, thinking) across **12 indicators**, differentiated by stage: primary school on
+perception and experience, junior secondary on understanding and application, senior secondary on
+integrated innovation. The notice's own requirements are numbered, and two of them are the piece: students'
+AI literacy is to be written **into the education quality assessment system and into the student
+comprehensive-quality evaluation system**, with a **staged, levelled, normalised monitoring mechanism**, and
+*避免人工智能技术的误用、滥用* — misuse and abuse of AI technology are to be avoided. The Q&A names the gap
+the framework answers in the state's own words: *素养目标不清晰、学段要求不明确、教学实施缺依据* — unclear
+literacy goals, unclear stage requirements, no basis for teaching implementation — and places it after the
+**November 2024** notice on strengthening AI education in schools and the **April 2026** five-department
+*"AI+教育" action plan*.
+
+**Why it clears the plan's bar:** a national framework, a dated document with its own document number, a
+municipal register carrying it the same day, and a stated chain of prior instruments to read it against.
+**Why it is a candidate and not a commission: the voice.** The Q&A is attributed to *教育部基础教育司负责人* —
+**the responsible person of the Department of Basic Education, unnamed**. §3 of this recon established that
+this register authorises its **minister's** name in both of this publication's languages; it does not follow
+that it names the official who answers for a particular document, and **it does not here.** The Editor's
+standing condition asks for a named human from a reachable register, so a piece on this candidate names the
+minister where the register names him and attributes this document to the office, exactly as the office
+signs it. *A register that signs with an office is not hiding; it is telling you what it is willing to
+stand behind, and a publication that invents a name for it has falsified the only thing the document says
+about its own authorship.*
+
+## 8.3 Where the slate stands
+
+**FIVE of nine anchored** — A and B (§4), C and D (§7), E here — **and FOUR still owed by Thursday
+2026-12-04**, with two content runs and three dailies between now and then. The municipal gap §7.1 named is
+closed by E's third register; **Hong Kong is open and unused**, and it is the cheapest of the four still
+owed because it serves English directly. Macao is **untested, not walled.**
