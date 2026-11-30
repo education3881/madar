@@ -21,9 +21,10 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN
-   FLIGHT, BOTH AT 7 OF 8 OWING NOTHING BUT THEIR FLAGS, WHICH IS ONE SHORT OF THE PLAN'S FLOOR OF
-   THREE — AND IT IS SHORT BECAUSE A ROW SHIPPED, NOT BECAUSE ONE PARKED:** *(this clause read `THREE
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN
+   FLIGHT AND THE PLAN'S FLOOR IS MET — two at 7 of 8 owing nothing but their flags, and one commissioned
+   on 2026-11-30 at 1 of 8 — AND THE FOURTH FACT, WHICH MATTERS MORE THAN THE COUNT, IS THAT THE NEW ROW
+   NAMES NO HELD SLUG, SO THE BOARD IS NO LONGER ONE SERIAL CHAIN:** *(this clause read `THREE
    ROWS ARE IN FLIGHT, WHICH IS THE PLAN'S FLOOR MET, AND FROM THE EVENING OF 2026-11-29 ALL THREE OWE
    NOTHING BUT THEIR FLAGS` until the 2026-11-30 morning content run flipped Uruguay, and before that
    `TWO AT 7 OF 8 OWING ONLY THE FLAG, AND ONE AT 6 OF 8`, and before that `ONE COMMISSIONED ON
@@ -33,14 +34,25 @@ Read on every run, in this order:
    flight goes stale AT THE SPEED OF THE WORK, and under a directive that ships daily that speed is
    hours.** And the 11-30 correction is the cheerful kind: a predicate about work in flight also goes
    stale when the work LEAVES.)* **THE SERIAL RAIL CHAIN IS NOW TWO DEEP INSTEAD OF THREE — Brunei rails
-   at Mongolia and Mongolia is free, Uruguay having shipped — so a park at the head stops two pieces
-   rather than three, and the directive's three-in-flight protection is still the protection of one.**
+   at Mongolia and Mongolia is free, Uruguay having shipped — and `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter`
+   SITS OUTSIDE IT, every slug in its brief being shipped, which is the 2026-11-29 binding executed on the
+   first commission written after it. So a park at the chain's head now stops two pieces and not the board,
+   and the directive's three-in-flight protection is for the first time the protection of two.** *(The
+   discharge is not that the chain was broken — it was not — but that a row exists outside it, which is the
+   only thing that ever makes a serial chain safe.)*
    *(This file recorded the Brunei edge and NOT the Mongolia one until 2026-11-29, so the chain was
    readable here one link short; the 11-29 weekly review found it, and the 11-30 ship shortened it.)*
    `2026-11-28-mongolia-pisa-2025-second-cycle` **first, for 2026-12-01 — ITS RAIL IS DISCHARGED, ITS
    CELL 8 IS ALL IT OWES, AND ITS FLIP COST IS MEASURED AT 103 ANNOTATION QUANTITIES, four times the 26
    Uruguay cost** (take it FIRST in the run, not last), then
-   `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` for 2026-12-02 at 57. Mongolia was taken from commission to its hero still in one run by the
+   `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` for 2026-12-02 at 57, and Georgia behind both at cell
+   2 — **a piece whose finding is a RANK the chapter does not print**: Georgia tops Table I.2.6 at +38 / +10 /
+   +26 in a table ranked by the change in science, and on the launch day its minister announced on the
+   ministry's own register that it *takes first place in the ranking among the 91 countries participating*,
+   while the chapter prints no ranks at all — and the centre that administers PISA in Georgia, which posted
+   its PISA 2022 results on THAT cycle's launch day, has published nothing on this one. **It exists because a
+   door this desk had called a WALL was reopened on the register's own JSON channel (#163, item 171), and
+   because a recorded `302 with no body` turned out to be a change of address.** Mongolia was taken from commission to its hero still in one run by the
    2026-11-28 evening content run — six cells then — **its cell 6 was closed by the 2026-11-29 morning content
    run, PASS with three corrections, so only the flag is left** (the 2026-09-06 rule, drafter is not
    verifier, was honoured). Mongolia is the first piece of this edition commissioned
