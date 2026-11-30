@@ -32,7 +32,7 @@ hero:
   src: "/stills/2026-11-28-mongolia-pisa-2025-second-cycle.svg"
   alt: "A paper-cream page in ink. One long thin horizontal rule runs across the lower middle of the page. Four short ticks drop from it at uneven intervals. At the two right-hand ticks sits a small open circle each, and the stretch of rule between those two circles is redrawn in warm kiln-orange, thicker than the rule itself; it occupies a little under a third of the rule's length, at the right-hand end. The long stretch of rule to the left of them carries two ticks and no circles at all. Rising from the middle of the orange stretch is one thin ink upright, about a third as tall as that stretch is long, with nothing above it."
   caption: "سكون · The Still · PISA 2025"
-approved: false
+approved: true
 ---
 
 

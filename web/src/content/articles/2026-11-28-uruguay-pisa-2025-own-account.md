@@ -14,6 +14,7 @@ related:
   - 2026-11-27-saudi-pisa-2025-two-clocks-disagree
   - 2026-11-27-uzbekistan-pisa-2025-only-in-students
   - 2026-11-26-pisa-2025-three-lists-of-risers
+  - 2026-11-28-mongolia-pisa-2025-second-cycle
 contains_composites: false
 arabicVersion: 2026-11-28-uruguay-pisa-2025-own-account
 sources:
