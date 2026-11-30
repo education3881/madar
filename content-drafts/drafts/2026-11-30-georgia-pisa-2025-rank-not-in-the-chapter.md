@@ -1,7 +1,7 @@
 ---
 
 title: "Georgia's first place, and the table it comes from"
-dek: "On the launch day Georgia's minister announced first place among 91 countries. The chapter prints no ranking and no total. What it prints is a table of changes ranked by science, and Georgia is its top row at 38."
+dek: "On the launch day Georgia's minister announced first place among 91 countries. The chapter prints no ranking and no total. It prints a table of changes ranked by science, and Georgia tops it at 38."
 date: 2026-11-30
 country: Georgia
 region: Asia
@@ -33,8 +33,8 @@ approved: false
 ---
 
 
-On the day the OECD released PISA 2025, Georgia's minister of education stood up in Bratislava and
-announced a first place.
+On the day the OECD released PISA 2025, Georgia's minister of education told an audience in
+Bratislava that his country had come first.
 
 The statement is on his ministry's own register, dated **8 September 2026**, and it is quoted rather than
 summarised because the wording is the whole question. Georgia, said **Givi Mikanadze**, minister of
@@ -52,6 +52,9 @@ Bulgaria, Kazakhstan and Malaysia. At the head of that same table are B-S-J-Z (C
 at **560** and Macao (China) at **541**.
 
 The figure **91** appears exactly once in the whole chapter. It is a page range in the bibliography.
+
+**None of which makes the minister wrong.** There is a first place in PISA 2025 and Georgia holds it; it is
+in a different table from the one most readers would picture, and it is a first place in a different thing.
 
 ## There is a first place, and Georgia holds it
 
