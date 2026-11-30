@@ -14,6 +14,7 @@ related:
   - 2026-11-27-thailand-pisa-2025-fourth-list
   - 2026-11-26-jordan-pisa-2025-counts-from-2022
   - 2026-11-27-uzbekistan-pisa-2025-only-in-students
+  - 2026-11-28-uruguay-pisa-2025-own-account
 contains_composites: false
 englishVersion: 2026-11-27-saudi-pisa-2025-two-clocks-disagree
 sources:

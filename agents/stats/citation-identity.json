@@ -1,5 +1,5 @@
 {
- "observed": "2026-11-28",
+ "observed": "2026-11-30",
  "registers": [
   {
    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2025-04/taxa-de-alfabetizacao-era-de-493-no-brasil-em-2023-diz-inep",
@@ -2082,11 +2082,40 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-10-28",
-   "status": 403,
-   "note": "HTTPError",
-   "ctype": "",
-   "state": "walled"
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:10217",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Dawn of new era as KJSEA results released",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "فجرُ عهدٍ جديد مع صدور نتائج KJSEA",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://nation.africa/kenya/news/education/grade-10-20-000-learners-jostle-for-500-slots-at-alliance-kenya-high-and-mang-u-5311888",
@@ -2094,11 +2123,30 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-10-28",
-   "status": 403,
-   "note": "HTTPError",
-   "ctype": "",
-   "state": "walled"
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:6503",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Grade 10: 20,000 learners jostle for 500 slots at Alliance, Kenya High and Mang'u",
+     "verdict": "absent"
+    },
+    {
+     "token": "الصف العاشر: 20,000 طالبٍ يتزاحمون على 500 مقعدٍ في أليانس وكينيا هاي ومانغو",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "absent"
   },
   {
    "url": "https://nation.africa/kenya/news/education/kjsea-inside-criteria-for-placing-learners-in-senior-schools--5302338",
@@ -2106,11 +2154,39 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-10-28",
-   "status": 403,
-   "note": "HTTPError",
-   "ctype": "",
-   "state": "walled"
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:8255",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "KJSEA: Inside criteria for placing learners in senior schools",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "KJSEA: من الداخل، معاييرُ وضع الطلاب في المدارس الثانوية",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://nation.africa/kenya/news/education/principals-demand-return-to-school-led-system-in-grade-10-placements-5314142",
@@ -2118,11 +2194,39 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-10-28",
-   "status": 403,
-   "note": "HTTPError",
-   "ctype": "",
-   "state": "walled"
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:7615",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Principals demand return to school-led system in Grade 10 placements",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "المديرون يطالبون بالعودة إلى تنسيقٍ تقوده المدارس في الصف العاشر",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://nation.africa/kenya/news/education/senior-school-placement-chaos-burning-questions-answered-5315668",
@@ -2130,11 +2234,39 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-10-28",
-   "status": 403,
-   "note": "HTTPError",
-   "ctype": "",
-   "state": "walled"
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:9900",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Senior School placement chaos: Your 10 burning questions answered",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "فوضى تنسيق الثانوية: أجوبةُ أسئلتكم العشرة الملحّة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://nation.africa/kenya/news/education/senior-school-placement-ministry-opens-second-review-window-on-tuesday-5317362",
@@ -2142,11 +2274,39 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-10-28",
-   "status": 403,
-   "note": "HTTPError",
-   "ctype": "",
-   "state": "walled"
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:5214",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Senior School placement: Ministry opens second review window on Tuesday",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "تنسيق الثانوية: الوزارة تفتح نافذة مراجعةٍ ثانية الثلاثاء",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://nation.africa/kenya/news/education/tsc-drops-two-subject-rule-to-plug-cbe-teacher-shortage-5509004",
@@ -2154,11 +2314,39 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-10-28",
-   "status": 403,
-   "note": "HTTPError",
-   "ctype": "",
-   "state": "walled"
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:9339",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "TSC drops two-subject rule to plug CBE teacher shortage",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "لجنة خدمة المعلمين تُسقط قاعدةَ المادّتين لسدّ عجز معلمي التعليم القائم على الكفايات",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://nation.africa/kenya/news/education/tsc-senior-school-roll-out-has-shortage-of-58-590-teachers-5286098",
@@ -2166,11 +2354,39 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-10-28",
-   "status": 403,
-   "note": "HTTPError",
-   "ctype": "",
-   "state": "walled"
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:6241",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "TSC: Senior school roll-out has shortage of 58,590 teachers",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "لجنة خدمة المعلمين: إطلاقُ المرحلة الثانوية ينقصه 58,590 معلمًا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://ncea.education.govt.nz/overview-NCEA-corequisite-standards",
@@ -2178,11 +2394,16 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-10-28",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:8436",
+   "written_in": "latin:8476",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Overview of the NCEA co-requisite standards",
@@ -2431,6 +2652,123 @@
    "note": "HTTPError",
    "ctype": "",
    "state": "dead"
+  },
+  {
+   "url": "https://pisa.anep.edu.uy/",
+   "pieces": [
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
+   ],
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1668",
+   "forms_read": [
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "aproximadamente 6.500 estudiantes uruguayos de 15 años de educación media",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "aproximadamente",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://pisa.anep.edu.uy/Informes_nacionales",
+   "pieces": [
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
+   ],
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1287",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Volumen 2 Equidad y desigualdad educativa",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Volumen 4 Logros en ciencias",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Volumen 5 Logros en matemática",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://pisa.anep.edu.uy/equipo",
+   "pieces": [
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
+   ],
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:816",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Coordinadora nacional",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://pisa.anep.edu.uy/sites/default/files/Uruguay%20en%20PISA%202025_Reporte%20ejecutivo.pdf",
+   "pieces": [
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
+   ],
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
   },
   {
    "url": "https://pisathailand.ipst.ac.th/news-23/",
@@ -3297,7 +3635,7 @@
     "2026-07-16-australia-naplan-reset:en",
     "2026-07-16-australia-naplan-reset:ar"
    ],
-   "observed": "2026-10-28",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",
@@ -4723,15 +5061,31 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:2757",
+   "written_in": "latin:20438",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Brasil e 20 unidades da Federação alcançam meta de alfabetização",
-     "verdict": "absent"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "البرازيل و20 وحدة اتحادية تبلغ هدف الإلمام بالقراءة",
@@ -4739,7 +5093,7 @@
      "token_script": "arabic"
     }
    ],
-   "state": "absent"
+   "state": "confirmed"
   },
   {
    "url": "https://www.gov.pl/web/edukacja/uczniowie-z-ukrainy-w-polskich-szkolach--nowe-rozwiazania-prawne",
@@ -5334,35 +5688,69 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:18212",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Main findings: State-funded schools inspections and outcomes as at 31 August 2022",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "Updated 15 December 2022",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "Of these, 17% retained their outstanding grade, while 21% were judged requires improvement or inadequate",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "Overall, 88% of all state-funded schools were judged good or outstanding at their most recent inspection",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "Only 17% of previously exempt schools that had a graded inspection this year remained outstanding",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "The proportion has increased from 86% in August 2021, and had been stable at 86% since 2019",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "النتائجُ الرئيسة: تفتيشاتُ المدارس المُموَّلة حكوميًّا ونتائجُها حتى 31 أغسطس 2022",
@@ -5398,47 +5786,93 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:14760",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
-     "token": "Main findings: State-funded schools inspections and outcomes as at 31 August 2026",
-     "verdict": "found"
+     "token": "Main findings: state-funded schools inspections and outcomes as at 31 August 2026",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "There are currently 21,957 state-funded schools",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "Between 10 November 2025 and 31 August 2026, we have carried out 3,262 inspections, of which 3,188 were full inspections",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "which came into effect on 10 November 2025",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "Safeguarding standards were met in 99% of full inspections",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "The 3,188 full inspections carried out represent only 15% of all state-funded schools",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "so the grade profile is not representative of all schools",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "These statistics are published as official statistics in development",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "In the 18 schools (0.6%) where safeguarding standards were not met",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "النتائجُ الرئيسة: تفتيشاتُ المدارس المُموَّلة حكوميًّا ونتائجُها حتى 31 أغسطس 2026",
@@ -5494,23 +5928,46 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:6859",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Understanding Ofsted report cards and grades",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "designed our new-look report cards with parents and carers in mind",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "requires improvement",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "فهمُ بطاقاتِ تقارير أوفستد ودرجاتِها",
@@ -5541,19 +5998,32 @@
     "2026-08-25-zambia-free-education-act:en",
     "2026-08-25-zambia-free-education-act:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:23209",
+   "written_in": "latin:23207",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Learning poverty, the share of children not able to read and understand an age-appropriate text by age 10, is estimated ",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "358 on a scale where 625 represents advanced attainment and 300 the lowest attainment",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     }
    ],
    "state": "confirmed"
@@ -5564,11 +6034,18 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:2360",
+   "written_in": "latin:2353",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "In Hatay, 199 new schools opened since the earthquakes",
@@ -5599,7 +6076,7 @@
    "pieces": [
     "2026-07-07-us-naep-honesty-gap:en"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -5611,15 +6088,29 @@
     "2026-05-31-indonesia-permen-13-coding-ai:en",
     "2026-05-31-indonesia-permen-13-coding-ai:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:8013",
+   "written_in": "latin:8044",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Permendikdasmen Nomor 13 Tahun 2025, Menguatkan Arah Kebijakan melalui Pembelajaran Mendalam",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "لائحة الوزارة رقم 13 لسنة 2025، تعزيز توجُّه السياسة عبر التعلُّم العميق",
@@ -5635,11 +6126,17 @@
     "2026-07-07-ukraine-wartime-schooling:en",
     "2026-07-07-ukraine-wartime-schooling:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "cyrillic:23490",
+   "written_in": "cyrillic:23477",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Today 3.5 million schoolchildren begin the new school year; most children will study offline",
@@ -5660,22 +6157,41 @@
     "2026-06-17-korea-aidt-reversal:en",
     "2026-06-17-korea-aidt-reversal:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:6353",
+   "written_in": "latin:6036",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
    "tokens": [
     {
-     "token": "South Korea pulls plug on AI textbooks, leaving schools, companies without funding for them",
-     "verdict": "absent"
-    },
-    {
      "token": "printed books and e-books",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
-     "token": "كوريا الجنوبية تسحب القابس من الكتب المدرسية بالذكاء الاصطناعي، تاركةً المدارسَ والشركاتِ بلا تمويل",
+     "token": "South Korea pulls plug on AI textbooks",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "كوريا الجنوبية تسحب القابس من الكتب المدرسية بالذكاء الاصطناعي",
      "verdict": "script-mismatch",
      "token_script": "arabic"
     },
@@ -5685,7 +6201,7 @@
      "token_script": "arabic"
     }
    ],
-   "state": "partial"
+   "state": "confirmed"
   },
   {
    "url": "https://www.koreatimes.co.kr/southkorea/society/20250610/ai-textbooks-targeted-for-phaseout-under-south-koreas-new-administration",
@@ -5693,19 +6209,39 @@
     "2026-06-17-korea-aidt-reversal:en",
     "2026-06-17-korea-aidt-reversal:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:3922",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
-     "token": "الكتب المدرسية بالذكاء الاصطناعي مستهدَفة بالإلغاء في عهد إدارة كوريا الجديدة",
+     "token": "AI textbooks targeted for phaseout under new government",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "الكتب المدرسية بالذكاء الاصطناعي مستهدَفة بالإلغاء في عهد الحكومة الجديدة",
      "verdict": "script-mismatch",
      "token_script": "arabic"
     }
    ],
-   "state": "script-mismatch"
+   "state": "confirmed"
   },
   {
    "url": "https://www.latercera.com/nacional/noticia/cned-aprueba-nueva-propuesta-de-arzola-por-simce-2026-tras-rechazarle-la-idea-inicial-que-eliminaba-pruebas/",
@@ -5713,11 +6249,18 @@
     "2026-07-07-chile-simce-return:en",
     "2026-07-07-chile-simce-return:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:9719",
+   "written_in": "latin:9931",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "CNED aprueba nueva propuesta por Simce 2026",
@@ -5737,19 +6280,29 @@
     "2026-09-01-sudan-cant-wait-to-learn:en",
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:7945",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
+    {
+     "token": "Sudan's 19 Million Learners are Facing the World's Worst Education Crisis",
+     "verdict": "absent"
+    },
     {
      "token": "متعلِّمو السودان التسعةَ عشرَ مليونًا يواجهون أسوأ أزمة تعليم في العالم",
      "verdict": "script-mismatch",
      "token_script": "arabic"
     }
    ],
-   "state": "script-mismatch"
+   "state": "absent"
   },
   {
    "url": "https://www.meb.gov.tr/asrin-gayreti-maarifin-iyilestirici-gucu-raporu-yayimladi/haber/39744/tr",
@@ -5757,23 +6310,40 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-10-31",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:7017",
+   "written_in": "latin:7130",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Asrın Gayreti: Maarifin İyileştirici Gücü",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "9 bin 799 derslik ise kullanılamaz hâle geldi",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "14 bin 202 dersliğin yapımı tamamlandı",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "جهدُ القرن: قوةُ المعارف الشافية",
@@ -5789,11 +6359,16 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:3861",
+   "written_in": "latin:3898",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Total classroom count in the earthquake region will exceed pre-6-February levels",
@@ -5813,11 +6388,16 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:9605",
+   "written_in": "latin:9642",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Quake-affected students",
@@ -5837,11 +6417,16 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:9280",
+   "written_in": "latin:9317",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
    "tokens": [
     {
      "token": "An education mobilisation in the eleven quake-hit provinces",
@@ -5921,7 +6506,7 @@
     "2026-09-27-rwanda-teacher-certification:en",
     "2026-09-27-rwanda-teacher-certification:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",
@@ -5933,7 +6518,7 @@
     "2026-09-27-rwanda-teacher-certification:en",
     "2026-09-27-rwanda-teacher-certification:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",
@@ -5945,30 +6530,53 @@
     "2026-09-27-rwanda-teacher-certification:en",
     "2026-09-27-rwanda-teacher-certification:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:3437",
+   "written_in": "latin:3458",
+   "forms_read": [
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Communique on the increment of salary for primary and secondary schools teachers",
-     "verdict": "absent"
+     "verdict": "found",
+     "form": "slug",
+     "forms": [
+      "slug"
+     ],
+     "h1_served": false,
+     "standing": "COUNTERFEIT"
     },
     {
      "token": "Done at Kigali, on 01 August 2022",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
      "token": "increase by 88% of net starting salary or 50,849 FRW",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
      "token": "increase by 40%",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     }
    ],
-   "state": "partial"
+   "state": "confirmed"
   },
   {
    "url": "https://www.mineduc.gov.rw/news-detail/mineduc-world-bank-report-13-model-schools-11000-classrooms-and-621-resilience-upgrades-under-quality-basic-education-project",
@@ -5976,19 +6584,35 @@
     "2026-09-27-rwanda-teacher-certification:en",
     "2026-09-27-rwanda-teacher-certification:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:5504",
+   "written_in": "latin:5525",
+   "forms_read": [
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "MINEDUC & World Bank report 13 model schools, 11,000 classrooms, and 621 resilience upgrades under quality basic educati",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": false,
+     "standing": "warning-no-h1-served"
     },
     {
      "token": "Over 11,000 classrooms and 14,680 latrines have been constructed across the country",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
      "token": "التاريخُ تاريخُ الفهرس لا تاريخُ المقال",
@@ -6004,27 +6628,47 @@
     "2026-09-27-rwanda-teacher-certification:en",
     "2026-09-27-rwanda-teacher-certification:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:6324",
+   "written_in": "latin:6345",
+   "forms_read": [
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "The Ministry of education introduces new reforms to strengthen teaching, learning and student development",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": false,
+     "standing": "warning-no-h1-served"
     },
     {
      "token": "Beginning in September 2026, learners enrolling in Teacher Training Colleges (TTCs) will undertake a five-year programme",
-     "verdict": "found"
-    },
-    {
-     "token": "Monday, 10 August, 2026",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
      "token": "It will also help bring Rwanda's qualification requirements for primary teachers closer to regional and international st",
      "verdict": "absent"
+    },
+    {
+     "token": "Monday, 10 August, 2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     }
    ],
    "state": "partial"
@@ -6034,19 +6678,30 @@
    "pieces": [
     "2026-09-27-rwanda-teacher-certification:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:2578",
+   "written_in": "latin:2613",
+   "forms_read": [
+    "title"
+   ],
    "tokens": [
     {
      "token": "Monday, 10 August, 2026",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
      "token": "Press releases",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     }
    ],
    "state": "confirmed"
@@ -6057,11 +6712,33 @@
     "2026-07-07-singapore-psle-sbb:en",
     "2026-07-07-singapore-psle-sbb:ar"
    ],
-   "observed": "2026-10-22",
-   "status": 202,
+   "observed": "2026-11-30",
+   "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "state": "dead"
+   "written_in": "latin:3384",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "consistent across all posting groups",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "باتّساقٍ عبر كلِّ مجموعات التوزيع",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.moe.gov.sg/news/press-releases/20160713-changes-to-psle-scoring-and-secondary-one-posting",
@@ -6069,10 +6746,10 @@
     "2026-07-07-singapore-psle-sbb:en",
     "2026-07-07-singapore-psle-sbb:ar"
    ],
-   "observed": "2026-10-22",
-   "status": 202,
-   "note": "",
-   "ctype": "text/html; charset=utf-8",
+   "observed": "2026-11-30",
+   "status": 404,
+   "note": "HTTPError",
+   "ctype": "",
    "state": "dead"
   },
   {
@@ -6081,11 +6758,29 @@
     "2026-07-07-singapore-psle-sbb:en",
     "2026-07-07-singapore-psle-sbb:ar"
    ],
-   "observed": "2026-10-22",
-   "status": 202,
+   "observed": "2026-11-30",
+   "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "state": "dead"
+   "written_in": "latin:5747",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "at least 2 to 3 schools whose previous year's COPs are less stringent",
+     "verdict": "absent"
+    },
+    {
+     "token": "مدرستين إلى ثلاث على الأقلّ كانت نقاطُ قطعِها في العام السابق أقلَّ صرامة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "absent"
   },
   {
    "url": "https://www.moe.gov.sg/news/speeches/20250211-speech-by-minister-chan-chun-sing-at-the-moe-x-nie-x-ips-lecture-from-foundations-to-frontiers-our-education-journey",
@@ -6093,11 +6788,46 @@
     "2026-07-07-singapore-psle-sbb:en",
     "2026-07-07-singapore-psle-sbb:ar"
    ],
-   "observed": "2026-10-22",
-   "status": 202,
+   "observed": "2026-11-30",
+   "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "state": "dead"
+   "written_in": "latin:34520",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "it was not really the end of streaming, but refinement of streaming by subject",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "If we do not broaden our definitions of success beyond internal relativities, no extent of changes in the PSLE scoring s",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "لم يكن حقًّا نهايةَ التقسيم إلى مسارات، بل تنقيحًا للتقسيم حسب المادة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "إن لم نُوسِّعْ تعريفاتِنا للنجاح إلى ما وراء المفاضلات الداخلية، فلن يقلِّل الضغطَ أيُّ قدرٍ من التغيير في نظام تقدير PS",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.moe.gov.sg/psle-fsbb/posting-to-secondary-school/faqs",
@@ -6105,11 +6835,32 @@
     "2026-07-07-singapore-psle-sbb:en",
     "2026-07-07-singapore-psle-sbb:ar"
    ],
-   "observed": "2026-10-22",
-   "status": 202,
+   "observed": "2026-11-30",
+   "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "state": "dead"
+   "written_in": "latin:10316",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "around 1 in 10",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "نحو ١ من كلِّ ١٠",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.muscatdaily.com/2024/12/02/landmark-school-evaluation-system-set-to-transform-education-in-oman/",
@@ -6117,7 +6868,7 @@
     "2026-06-20-oman-school-performance-ratings:en",
     "2026-06-20-oman-school-performance-ratings:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -6128,11 +6879,24 @@
    "pieces": [
     "2026-07-07-us-naep-honesty-gap:en"
    ],
-   "observed": "2026-11-23",
-   "state": "not-yet-asked",
-   "status": null,
+   "observed": "2026-11-30",
+   "status": 200,
    "note": "",
-   "ctype": ""
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:7544",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Nation's Report Card: Decline in reading, progress in math",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
   },
   {
    "url": "https://www.nchrd.gov.jo/News_PISA_2025.aspx",
@@ -6140,11 +6904,83 @@
     "2026-11-26-jordan-pisa-2025-counts-from-2022:en",
     "2026-11-26-jordan-pisa-2025-counts-from-2022:ar"
    ],
-   "observed": "2026-11-26",
-   "state": "not-yet-asked",
-   "status": null,
+   "observed": "2026-11-30",
+   "status": 200,
    "note": "",
-   "ctype": ""
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:4422",
+   "forms_read": [
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "اعلان نتائج دراسة البرنامج الدولي لتقييم الطلبة-بيزا (PISA 2025)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Announcement of the results of the Programme for International Student Assessment - PISA 2025",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "Tuesday 8/9/2026",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "the seventh round of the study, in which 91 countries took part",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "the Ministry of Education and Human Development",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "the Ministry of Education and Human Resources Development",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "يوم الثلاثاء الموافق 8/9/2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "الدورة السابعة من الدراسة، التي شاركت فيها 91 دولة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "وزير التربية والتعليم والتنمية البشرية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "وزارة التربية والتعليم وتنمية الموارد البشرية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.nieuwsbrievenminocw.nl/actueel/nieuws/2025/06/12/tijdpad-doorstroomtoets-en-overgang-po-vo-schooljaar-2025---2026-vastgesteld",
@@ -6152,11 +6988,17 @@
     "2026-07-07-netherlands-doorstroomtoets:en",
     "2026-07-07-netherlands-doorstroomtoets:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:3367",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Tijdpad doorstroomtoets en overgang po-vo schooljaar 2025-2026 vastgesteld",
@@ -6176,15 +7018,29 @@
     "2026-07-07-poland-ukrainian-students:en",
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:10510",
+   "written_in": "latin:10527",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "NIK o realizacji prawa do nauki dzieci z Ukrainy w polskich szkołach",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "في إعمال حق أطفال أوكرانيا في التعلم في المدارس البولندية",
@@ -6213,11 +7069,11 @@
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar"
    ],
-   "observed": "2026-11-26",
-   "state": "not-yet-asked",
-   "status": null,
-   "note": "",
-   "ctype": ""
+   "observed": "2026-11-30",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
   },
   {
    "url": "https://www.oecd.org/en/about/news/speech-statements/2026/09/international-launch-of-pisa-2025.html",
@@ -6233,11 +7089,11 @@
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar"
    ],
-   "observed": "2026-11-26",
-   "state": "not-yet-asked",
-   "status": null,
-   "note": "",
-   "ctype": ""
+   "observed": "2026-11-30",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
   },
   {
    "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report.html",
@@ -6248,18 +7104,22 @@
     "2026-11-26-uae-pisa-2025-all-three-lists:en",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-26-jordan-pisa-2025-counts-from-2022:ar",
     "2026-11-26-pisa-2025-three-lists-of-risers:ar",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
-    "2026-11-27-thailand-pisa-2025-fourth-list:ar"
+    "2026-11-27-thailand-pisa-2025-fourth-list:ar",
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
-   "observed": "2026-11-26",
-   "state": "not-yet-asked",
-   "status": null,
-   "note": "",
-   "ctype": ""
+   "observed": "2026-11-30",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
   },
   {
    "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
@@ -6268,10 +7128,14 @@
     "2026-11-26-uae-pisa-2025-all-three-lists:en",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
-    "2026-11-27-thailand-pisa-2025-fourth-list:ar"
+    "2026-11-27-thailand-pisa-2025-fourth-list:ar",
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
    "observed": "2026-11-27",
    "state": "not-yet-asked",

@@ -1,5 +1,5 @@
 {
- "observed": "2026-11-29",
+ "observed": "2026-11-30",
  "registers": [
   {
    "url": "http://www.ccetkuwait.org",
@@ -1498,6 +1498,55 @@
    "state": "archived"
   },
   {
+   "url": "https://pisa.anep.edu.uy/",
+   "pieces": [
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
+   ],
+   "observed": "2026-11-30",
+   "archived": true,
+   "snapshot": "2026-05-19",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://pisa.anep.edu.uy/Informes_nacionales",
+   "pieces": [
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
+   ],
+   "observed": "2026-11-30",
+   "archived": true,
+   "snapshot": "2026-03-17",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://pisa.anep.edu.uy/equipo",
+   "pieces": [
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
+   ],
+   "observed": "2026-11-30",
+   "archived": true,
+   "snapshot": "2025-08-10",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://pisa.anep.edu.uy/sites/default/files/Uruguay%20en%20PISA%202025_Reporte%20ejecutivo.pdf",
+   "pieces": [
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
+   ],
+   "observed": "2026-11-30",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
    "url": "https://pisathailand.ipst.ac.th/news-23/",
    "pieces": [
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
@@ -2926,7 +2975,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-10-12",
    "archive_note": "200",
@@ -2950,7 +2999,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-10-30",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-10-16",
    "archive_note": "200",
@@ -2962,12 +3011,11 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-10-30",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "observed": "2026-11-30",
+   "archived": true,
+   "snapshot": "2026-07-17",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.gov.uk/government/speeches/amanda-spielmans-last-speech-at-the-wellington-festival-of-education",
@@ -3651,13 +3699,15 @@
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-26-jordan-pisa-2025-counts-from-2022:ar",
     "2026-11-26-pisa-2025-three-lists-of-risers:ar",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar",
-    "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar"
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
    "observed": "2026-11-28",
    "archived": true,
@@ -3673,11 +3723,13 @@
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
+    "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar",
-    "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar"
+    "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
+    "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
    "observed": "2026-11-28",
    "archived": true,
@@ -4069,7 +4121,7 @@
     "2026-07-07-us-naep-honesty-gap:en",
     "2026-07-07-us-naep-honesty-gap:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-07-25",
    "archive_note": "200",
@@ -4081,7 +4133,7 @@
     "2026-07-07-rohingya-myanmar-curriculum:en",
     "2026-07-07-rohingya-myanmar-curriculum:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-07-03",
    "archive_note": "200",
@@ -4093,7 +4145,7 @@
     "2026-06-10-rak-iqra-arabic-diglossia:en",
     "2026-06-10-rak-iqra-arabic-diglossia:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-07-26",
    "archive_note": "200",
@@ -4105,7 +4157,7 @@
     "2026-07-07-lebanon-crisis-schooling:en",
     "2026-07-07-lebanon-crisis-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2025-11-13",
    "archive_note": "200",
@@ -4117,7 +4169,7 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-07-12",
    "archive_note": "200",
@@ -4141,7 +4193,7 @@
     "2026-05-28-iraq-mosul-library:en",
     "2026-05-28-iraq-mosul-library:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2025-03-27",
    "archive_note": "200",
@@ -4153,7 +4205,7 @@
     "2026-05-28-iraq-mosul-library:en",
     "2026-05-28-iraq-mosul-library:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-01-13",
    "archive_note": "200",
@@ -4165,7 +4217,7 @@
     "2026-09-01-sudan-cant-wait-to-learn:en",
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2023-10-01",
    "archive_note": "200",
@@ -4177,9 +4229,9 @@
     "2026-05-27-egypt-ekb-decade:en",
     "2026-05-27-egypt-ekb-decade:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2026-06-09",
+   "snapshot": "2026-11-19",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4189,12 +4241,12 @@
     "2026-05-27-egypt-ekb-decade:en",
     "2026-05-27-egypt-ekb-decade:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": false,
    "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "origin": null,
+   "origin_note": "ConnectionResetError",
+   "state": "GONE-OR-UNREADABLE"
   },
   {
    "url": "https://www.unhcr.org/sites/default/files/2025-08/teachers-in-refugee-and-displacement-settings-chad-case-study.pdf",
@@ -4202,7 +4254,7 @@
     "2026-07-07-chad-sudanese-refugee-schooling:en",
     "2026-07-07-chad-sudanese-refugee-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-04-20",
    "archive_note": "200",
@@ -4214,9 +4266,9 @@
     "2026-07-07-ukraine-wartime-schooling:en",
     "2026-07-07-ukraine-wartime-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2025-08-02",
+   "snapshot": "2026-11-24",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4226,7 +4278,7 @@
     "2026-07-07-chad-sudanese-refugee-schooling:en",
     "2026-07-07-chad-sudanese-refugee-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2025-05-18",
    "archive_note": "200",
@@ -4250,7 +4302,7 @@
     "2026-07-07-chad-sudanese-refugee-schooling:en",
     "2026-07-07-chad-sudanese-refugee-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2025-11-05",
    "archive_note": "200",
@@ -4262,7 +4314,7 @@
     "2026-06-18-egypt-npda-arabic-literacy:en",
     "2026-06-18-egypt-npda-arabic-literacy:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -4275,9 +4327,9 @@
     "2026-05-28-ghana-cbe-curriculum:en",
     "2026-05-28-ghana-cbe-curriculum:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2026-10-16",
+   "snapshot": "2026-11-28",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4287,7 +4339,7 @@
     "2026-06-18-egypt-npda-arabic-literacy:en",
     "2026-06-18-egypt-npda-arabic-literacy:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2025-10-29",
    "archive_note": "200",
@@ -4299,7 +4351,7 @@
     "2026-07-07-lebanon-crisis-schooling:en",
     "2026-07-07-lebanon-crisis-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-09-06",
    "archive_note": "200",
@@ -4311,7 +4363,7 @@
     "2026-07-07-lebanon-crisis-schooling:en",
     "2026-07-07-lebanon-crisis-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-09-06",
    "archive_note": "200",
@@ -4323,7 +4375,7 @@
     "2026-07-07-lebanon-crisis-schooling:en",
     "2026-07-07-lebanon-crisis-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-10-07",
    "archive_note": "200",
@@ -4335,7 +4387,7 @@
     "2026-07-07-lebanon-crisis-schooling:en",
     "2026-07-07-lebanon-crisis-schooling:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-05-10",
    "archive_note": "200",
@@ -4347,9 +4399,9 @@
     "2026-07-07-rohingya-myanmar-curriculum:en",
     "2026-07-07-rohingya-myanmar-curriculum:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
-   "snapshot": "2026-10-19",
+   "snapshot": "2026-10-24",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4371,7 +4423,7 @@
     "2026-07-07-rohingya-myanmar-curriculum:en",
     "2026-07-07-rohingya-myanmar-curriculum:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-09-19",
    "archive_note": "200",
@@ -4382,7 +4434,7 @@
    "pieces": [
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2020-09-13",
    "archive_note": "200",
@@ -4393,7 +4445,7 @@
    "pieces": [
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2025-01-15",
    "archive_note": "200",
@@ -4405,7 +4457,7 @@
     "2026-09-01-sudan-cant-wait-to-learn:en",
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2026-05-04",
    "archive_note": "200",
@@ -4416,7 +4468,7 @@
    "pieces": [
     "2026-09-01-sudan-cant-wait-to-learn:en"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2025-08-31",
    "archive_note": "200",
@@ -4427,7 +4479,7 @@
    "pieces": [
     "2026-09-01-sudan-cant-wait-to-learn:en"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2020-09-11",
    "archive_note": "200",
@@ -4439,7 +4491,7 @@
     "2026-09-01-sudan-cant-wait-to-learn:en",
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2024-03-04",
    "archive_note": "200",
@@ -4451,7 +4503,7 @@
     "2026-09-01-sudan-cant-wait-to-learn:en",
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "archived": true,
    "snapshot": "2024-03-14",
    "archive_note": "200",

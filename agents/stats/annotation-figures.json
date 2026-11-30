@@ -2475,10 +2475,141 @@
       "slug": "2026-11-28-mongolia-pisa-2025-second-cycle",
       "token": "163",
       "provenance": "Not a measurement. The number of the ruling this correction filed in agents/guidebook/INDEX.md: an instrument's silence about a property it does not extract is not evidence that the property is absent."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "978-9915",
+      "provenance": "Not a measurement: the first two groups of the executive report's ISBN, 978-9915-716-20-6, which the register prints on the publication itself. An ISBN identifies a document; it counts nothing."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "716-20",
+      "provenance": "Same ISBN, its third and fourth groups. The tokeniser splits one identifier into several digit runs, and each run is the same non-measurement."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "6,397,306",
+      "provenance": "A POSITIVE READ, and it is the identity of the register this piece turns on: the byte length of 'Uruguay en PISA 2025. Reporte ejecutivo' as pisa.anep.edu.uy served it on 2026-11-28, beside its sha256 88bdb9752f0a663bb587b6488ca1b82032ffeec6dc9a47d53a7393e54d087de1. Read from the fetch itself, and REPRODUCED TO THE BYTE AND TO THE HASH at the Verifier's gate on 2026-11-28 by an independent direct re-fetch (content-drafts/verdicts/2026-11-28-uruguay-pisa-2025-own-account-verification.md). It matters more here than on any other piece of this edition: the claim-registers sweep of 2026-11-30 found this file live-only - no archive anywhere holds a snapshot of it - so the declared length and hash are the only way a reader can confirm they are holding the document this piece read."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "76",
+      "provenance": "A POSITIVE READ: the page count of that same PDF, read from the file this desk fetched and hashed. A property of the document, cited so a reader can tell a 76-page executive report from the three numbered volumes and the technical report beside it on the same index, none of which was read for this piece."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "152,650",
+      "provenance": "A measurement of THIS DESK'S OWN INSTRUMENT, not of anything in Uruguay: the number of characters of clean prose recovered from that PDF by the extraction described in the same annotation. It is published because ruling #158 requires a kerned text layer's extraction method to be stated before its figures are used, and a recovery count is the only honest size for what the method actually produced. Nothing in the body rests on it."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "120",
+      "provenance": "Not a measurement either, and not a figure about education: the threshold of the extraction, which inserts a space only where the kern in a TJ array exceeds 120 thousandths of an em. A parameter of the method ruling #158 requires to be declared."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "158",
+      "provenance": "A ruling number, not a quantity: ruling #158, which governs reading a PDF whose text layer is kerned. It is cited because this piece's spine figures - 444,5 / 423,2 / 404,9 - are quoted out of exactly such a file."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "161",
+      "provenance": "A ruling number, not a quantity: ruling #161, which requires an archive capture to be identified by its own Wayback timestamp rather than by the date asked for. Cited because oecd.org refuses this runner, so every OECD figure here was read from a dated capture."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "86",
+      "provenance": "A ruling number, not a quantity: ruling #86. With #134 it governs the one gendered determination in this piece - the Arabic edition's feminine form for Uruguay's national coordinator - which is licensed by the register's own token 'Coordinadora' and is not read off the name."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "134",
+      "provenance": "A ruling number, not a quantity: ruling #134, cited twice in the English annotation. It binds the register's own gendering token to be carried verbatim in both editions' annotations, which is why 'Coordinadora' and 'Coordinador' both appear there."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "87,980",
+      "provenance": "A POSITIVE READ: the byte length of pisa.anep.edu.uy's front page, served 200 to this runner on 2026-11-28 and REPRODUCED at the Verifier's independent direct re-fetch. It is the page through which every other Uruguayan register in this piece was reached, because anep.edu.uy carries exactly one link containing 'pisa'."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "46,994",
+      "provenance": "A POSITIVE READ: the byte length of pisa.anep.edu.uy/equipo, served 200 on 2026-11-28 and REPRODUCED at the Verifier's gate. This is the register that names Laura Noboa and the seven others, and the one whose own word 'Coordinadora' licenses the Arabic edition's feminine form."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "70,402",
+      "provenance": "A POSITIVE READ: the byte length of pisa.anep.edu.uy/Informes_nacionales, served 200 on 2026-11-28 and REPRODUCED at the Verifier's gate. It is the register that falsified the draft's claim about Uruguay's volume numbering, since the same index numbers the 2022 cycle 1, 2, 3, 4, 6, 7 and 8 - which is correction 2 of that verdict."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "16",
+      "provenance": "Not a measurement: the hour field of the two archive capture timestamps this piece cites, 16:25:28 UTC for the Chapter 2 snapshot and 16:51:29 UTC for the full-report page. A clock reading inside a capture identifier."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "28",
+      "provenance": "Two non-measurements in one token, neither a figure about anything: the day field of the read date 2026-11-28, which every source entry in this piece carries, and the second field of the Chapter 2 capture timestamp 16:25:28 UTC."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "403",
+      "provenance": "Not a measurement but a fact about reachability, and it is the reason four of this piece's figures are cited from captures rather than from the publisher: www.oecd.org answers this runner with HTTP 403. The refusal was re-tested rather than remembered, direct, at the Verifier's gate on 2026-11-28, and it still answers 403."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "20261104162528",
+      "provenance": "Not a measurement: the Internet Archive capture timestamp that IDENTIFIES the Chapter 2 snapshot every OECD figure in this piece was read from - 4 November 2026 16:25:28 UTC. Named by its own timestamp rather than by the date asked for, which is ruling #161's requirement."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "20260910092914",
+      "provenance": "Not a measurement: the timestamp of the SECOND, independent capture of that same chapter - 10 September 2026 09:29:14 UTC - whose fourteen tables parse byte-identical to the first. It exists in this annotation because a figure read from one capture is a figure read once, and the two captures are 55 days apart."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "20261114165129",
+      "provenance": "Not a measurement: the capture timestamp identifying the full-report page snapshot, 14 November 2026 16:51:29 UTC. That page is the register for the 'bucking the trend' phrase under which the list naming Uruguay is printed, and it is the same archive object cited by the Qatar, Thailand, UAE, Saudi and Uzbekistan pieces of this edition."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "20260910151315",
+      "provenance": "Not a measurement: the timestamp of the second independent capture of that full-report page, 10 September 2026 15:13:15 UTC, in which no figure and no span differs."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "2,426,000",
+      "provenance": "The byte length of the Chapter 2 snapshot, raw and decompressed - the document the OECD served - beside its sha256 e5a429b011ff90e5676417dda3cf5358b2f72b940ee068fae3faa96a6f068a71. Read from the fetch itself. Both were reproduced in the same run that verified this piece, at the Uzbekistan verdict of 2026-11-28, from the same archive object."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "2,422,806",
+      "provenance": "The byte length of the second, independent Chapter 2 capture. The two differ by 3,194 bytes of archive wrapper and not by one table cell: all fourteen numbered tables parse byte-identical between them, which is what the annotation claims and what the Mongolia verdict of 2026-11-29 re-derived with this desk's own parser."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "1,614,913",
+      "provenance": "The byte length of the full-report page snapshot, raw and decompressed, beside its sha256 1c3018b4d17e205b7e6331bdc91217546ac8ebdce5d68439ea38f5fd87264a1b. Read from the fetch itself and reproduced in the same run as the Uzbekistan verdict of 2026-11-28."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "1,611,271",
+      "provenance": "The byte length of the second, independent capture of that full-report page. Cited for the same reason as the chapter's second capture: so the 'bucking the trend' phrase rests on two readings rather than one."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "9, -7",
+      "provenance": "A comma-split fragment of ONE TABLE ROW, not a quantity in its own right, and NOTHING HERE IS UNPRINTED. Table I.2.6, 'Change between 2022 and 2025 in mean performance in science, reading and mathematics', Uruguay's row: 9 in science, -7 in reading, -4 in mathematics. The body prints all three, in that order, each with the register's own minus sign U+2212; the annotation sets them in one comma-separated list, so the tokeniser reads the adjacent pair as a single token that matches no body figure. Same class as 2026-11-27-uzbekistan-pisa-2025-only-in-students's '49.7, -42.5'."
+    },
+    {
+      "slug": "2026-11-28-uruguay-pisa-2025-own-account",
+      "token": "11, -10",
+      "provenance": "The same class, one table along: Table I.2.9, the fitted average decennial trend, Uruguay's row - 11, -10 and -14 - all three printed in the body with U+2212, and read as one token here only because the annotation lists them with commas. These two rows are the piece's 'two clocks', and the Verifier reproduced both exactly on 2026-11-28."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
   "licence_a2_added": "2026-10-24 — the trailing MM-DD fragments of a date list were being read as quantities; four seeded entries removed. Found by running this gate BY HAND on the Bahrain draft during the same run's content function, which is the inverse of 2026-10-23's finding: that morning's gate could not see the afternoon's draft, and this morning's gate was carried to it deliberately.",
   "licence_a3_added": "2026-10-27 — the first register entries whose disposition is NOT A QUANTITY rather than a provenance. An annotation may cite this operation's own ruling numbers, and `#86` reads as a figure to any instrument that counts digits. Recorded rather than silenced: the alternative was a tool-side exclusion for `#NN`, which would also hide a real figure a drafter happened to prefix with a hash.",
-  "licence_a4_added": "2026-10-28 — the first register entries whose provenance is a POSITIVE read rather than a seeded UNTRACED or a NOT A QUANTITY disposition: two figures read out of a served register the same morning, by the run that cited them, and deliberately left out of the body because the body prints the other half of the same pair. #114 clause 2 offers two ways to satisfy the gate and until today only one of them had ever been used on a fresh citation."
+  "licence_a4_added": "2026-10-28 — the first register entries whose provenance is a POSITIVE read rather than a seeded UNTRACED or a NOT A QUANTITY disposition: two figures read out of a served register the same morning, by the run that cited them, and deliberately left out of the body because the body prints the other half of the same pair. #114 clause 2 offers two ways to satisfy the gate and until today only one of them had ever been used on a fresh citation.",
+  "licence_a5_added": "2026-11-30 - the first flip whose provenance rows are MAJORITY POSITIVE READS rather than apparatus. Six of this piece's twenty-six rows are figures read out of a served register by the run that cited them (four byte lengths of the four Uruguayan registers, the executive report's page count, and its sha256-bearing length), against sixteen rows of provenance apparatus and four comma-split or identifier fragments. The reason is in the piece: it is the first of Edition 06 whose national register ANSWERS, so its citations describe documents this desk fetched rather than captures it had to settle for. Licence a4's class, at scale."
 }
