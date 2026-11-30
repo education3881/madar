@@ -3125,6 +3125,429 @@
    ],
    "annotation": "see the piece's sources[] entry quoted in the provenance",
    "provenance": "Not a figure: the number of the RULING the clause declines to engage — #86, on reading a gender off a name."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "04",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`mesy.gov.ge`, the Georgian ministry's own register, read DIRECT by this desk on 2026-11-30 and RE-READ at the Verifier's cell-6 pass the same day (`content-drafts/verdicts/2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter-verification.md`). Not a figure: the UTC offset in the register's own `created_at`, `2026-09-08T02:07:06+04:00`, carried as the register gives it and not converted, because it is Tbilisi time."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "06",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`mesy.gov.ge`, the Georgian ministry's own register, read DIRECT by this desk on 2026-11-30 and RE-READ at the Verifier's cell-6 pass the same day (`content-drafts/verdicts/2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter-verification.md`). Not a figure: the seconds field of the register's own `created_at`, `2026-09-08T02:07:06+04:00`."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "07",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`mesy.gov.ge`, the Georgian ministry's own register, read DIRECT by this desk on 2026-11-30 and RE-READ at the Verifier's cell-6 pass the same day (`content-drafts/verdicts/2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter-verification.md`). Not a figure: the minutes field of the register's own `created_at`, `2026-09-08T02:07:06+04:00`."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "1,283,420",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. The byte count of category 523's index, re-fetched at verification and BYTE-IDENTICAL."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "10, -17",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "the OECD *PISA 2025 Results (Volume I)* Chapter 2 capture `20261104162528`, whose declared sha256 and 2,426,000 bytes were reproduced in full at the cell-6 verification on 2026-11-30 by an independent re-fetch. Table I.2.9, the fitted average decennial trend, Georgia's row: 10, -17 and 8. Re-derived at cell 6, where the significance marks were also read: the 10 and the -17 are marked and the 8 is not."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "100",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. Not a figure about education: the value of the register's own `pageSize` parameter, used by the cell-6 verification to ask the same question in ONE request that the draft asked in three pages."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "126,339",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. The byte count of `post/getById/3087` at the compose read. The annotation records in the same clause that it moved to 207,791 by verification, because the endpoint returns the post plus ten related posts."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "134",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "Not a figure: the number of the RULING the clause applies — #134, the companion to #86 on gendering a named human from a register that supplies no gendering token."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "1499",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. Not a quantity about education: the id of the OLDEST of the 24 posts a search for `PISA` returns, dated 2016-11-25, read at the verification's independent re-paging of the same endpoint."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "154,367",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. The byte count of page 2 of that sweep."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "161",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "Not a figure: the number of the RULING the clause applies — #161, that an archive capture is identified by its own timestamp."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "163",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "Not a figure: the number of the RULING the clause applies — #163, that an instrument's silence about a channel it does not extract is not evidence the channel is empty. It is the reason `naec.ge` is cited at all."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "17,544,327",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. The byte count of page 0 of the three-page `PISA` sweep at the compose read."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "1701778500000",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. Not a figure about education: the register's own `dateCreated` for post 3087 in milliseconds, which is 2023-12-05 12:15:00 UTC — the fact the piece uses, that the centre published on the launch day itself."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "185,556",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`mesy.gov.ge`, the Georgian ministry's own register, read DIRECT by this desk on 2026-11-30 and RE-READ at the Verifier's cell-6 pass the same day (`content-drafts/verdicts/2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter-verification.md`). The byte count of the English edition of news item 8087 at the compose read. It is a measurement of this desk's own fetch, and the annotation states in the same clause that it moved by verification, because the page carries the register's own newest-items sidebar."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "187,577",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`mesy.gov.ge`, the Georgian ministry's own register, read DIRECT by this desk on 2026-11-30 and RE-READ at the Verifier's cell-6 pass the same day (`content-drafts/verdicts/2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter-verification.md`). The byte count of the same page at the verification re-read, with the full sha256 beside it. The pair of counts is the evidence for the annotation's own statement that this URL has no stable byte count."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "2.10",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "Not a figure: the table number I.2.10, tokenised out of its own label by a regex that reads digits and dots. The row it introduces is Georgia's 55 disadvantaged, 29 advantaged and -27 gap, re-derived from the capture at cell 6."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "2.11",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "Not a figure: the table number I.2.11, tokenised out of its own label. Georgia carries a row in it, confirmed at cell 6."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "2.13",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "Not a figure: the table number I.2.13, tokenised out of its own label. Georgia's row there reads -20.2, -19.1, 0.5 and 0.7, read at cell 6."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "200,122",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`mesy.gov.ge`, the Georgian ministry's own register, read DIRECT by this desk on 2026-11-30 and RE-READ at the Verifier's cell-6 pass the same day (`content-drafts/verdicts/2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter-verification.md`). The byte count of the Georgian edition of news item 8087 at the compose read."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "202,326",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`mesy.gov.ge`, the Georgian ministry's own register, read DIRECT by this desk on 2026-11-30 and RE-READ at the Verifier's cell-6 pass the same day (`content-drafts/verdicts/2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter-verification.md`). The byte count of the Georgian edition at the verification re-read, with its full sha256."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "20261104162528",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "Not a figure: the Internet Archive capture timestamp of the OECD chapter, which under ruling #161 identifies the capture rather than the date asked for. Re-fetched independently at the cell-6 verification, where the byte count and the full sha256 both reproduced."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "207,791",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. The byte count of the same endpoint at the verification re-read, with its full sha256 — the pair being the evidence that this endpoint's size is a function of the register's latest news and not of the cited post."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "25,962,063",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. The byte count at which page 1 TRUNCATED on the first attempt, recorded because a truncated read is the one failure mode that would have faked this piece's negative, and the page was refetched."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "28",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "Not a figure about education: the seconds field of that capture's own timestamp, rendered `4 November 2026 16:25:28 UTC` in the same clause."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "28,172,612",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. The byte count of page 1 of that sweep, after a first attempt truncated."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "3, -14",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "the OECD *PISA 2025 Results (Volume I)* Chapter 2 capture `20261104162528`, whose declared sha256 and 2,426,000 bytes were reproduced in full at the cell-6 verification on 2026-11-30 by an independent re-fetch. Table I.2.6's own `OECD average-35` row, -3, -14 and -9, re-derived from the capture by this desk's parser at the cell-6 verification; one token because the annotation lists the figures with commas."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "3087",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. Not a quantity about education: the register's own post id for its PISA 2022 results announcement."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "3751",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. Not a quantity about education: the id of the newest post naming the centre's director, dated 2026-10-26, confirmed at the cell-6 verification."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "3769",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. Not a quantity about education: the id of the register's newest post, dated 2026-11-27, cited as the evidence that the register is active rather than abandoned."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "403",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "Not a figure about education: the HTTP status `oecd.org` returns to this runner, which is why the chapter is cited from an archive capture at all."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "421",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "the OECD *PISA 2025 Results (Volume I)* Chapter 2 capture `20261104162528`, whose declared sha256 and 2,426,000 bytes were reproduced in full at the cell-6 verification on 2026-11-30 by an independent re-fetch. Table I.2.3, the first of Georgia's three science subscale means, 421, 423 and 413, re-derived at cell 6."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "423",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "the OECD *PISA 2025 Results (Volume I)* Chapter 2 capture `20261104162528`, whose declared sha256 and 2,426,000 bytes were reproduced in full at the cell-6 verification on 2026-11-30 by an independent re-fetch. Table I.2.3, the second of Georgia's three science subscale means, re-derived at cell 6."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "45,871,150",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. The byte count of that single `pageSize=100` response at verification, recorded because the size is the reason the draft paged it instead."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "523",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. Not a quantity about education: the register's own category id for `international studies and assessment - news`."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "55",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "the OECD *PISA 2025 Results (Volume I)* Chapter 2 capture `20261104162528`, whose declared sha256 and 2,426,000 bytes were reproduced in full at the cell-6 verification on 2026-11-30 by an independent re-fetch. Table I.2.10, Georgia's disadvantaged-students column, beside 29 advantaged and a -27 socio-economic gap. Re-derived at cell 6."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "56,535",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. The byte count of the `PISA 2022` control search, re-fetched at verification and BYTE-IDENTICAL."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "7,336",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`mesy.gov.ge`, the Georgian ministry's own register, read DIRECT by this desk on 2026-11-30 and RE-READ at the Verifier's cell-6 pass the same day (`content-drafts/verdicts/2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter-verification.md`). The character count of extractable Georgian text at `mesy.gov.ge`, measured by this desk when the recorded `302 with no body` was found to be a change of address rather than a closed door."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "76,035",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. The byte count of the unfiltered index, `post/list?sortField=dateCreated&isAscending=false`, which the cell-6 verification re-fetched and found BYTE-IDENTICAL."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "8087",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`mesy.gov.ge`, the Georgian ministry's own register, read DIRECT by this desk on 2026-11-30 and RE-READ at the Verifier's cell-6 pass the same day (`content-drafts/verdicts/2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter-verification.md`). Not a quantity about education: the register's own news-item id, which is how the ministry addresses the document this piece quotes."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "86",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "Not a figure: the number of the RULING the clause applies — #86, that a gender is never read off a name."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "91-105",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "Not a figure about education: the page range of a bibliography entry in the cited OECD chapter — the ONE occurrence of the string `91` in the whole document, which is the fact the piece reports about the string and not about the chapter."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "92",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "the OECD *PISA 2025 Results (Volume I)* Chapter 2 capture `20261104162528`, whose declared sha256 and 2,426,000 bytes were reproduced in full at the cell-6 verification on 2026-11-30 by an independent re-fetch. The number of rows this desk's own parser reads in Table I.2.1, ONE of them the header and 91 of them data rows. The 91 is the chapter's own population and the number the minister's sentence counts; both halves are printed in the annotation so neither can be read as the other."
+  },
+  {
+   "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+   "token": "95",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "see the piece's sources[] entry quoted in the provenance",
+   "provenance": "`naec.ge`, the National Assessment and Examinations Centre's own JSON channel, read DIRECT on 2026-11-30 and re-fetched at the cell-6 verification the same day, where the byte count reproduced EXACTLY. The register's own bracketed qualifier on its participation figure, `98% (95% coverage of 15-year-olds)`. The piece quotes the 98 and the register's own comparison and does not use the bracket; the bracket is recorded here so a later piece quoting the 98 knows it exists."
   }
  ],
  "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
