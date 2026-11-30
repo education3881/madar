@@ -1129,6 +1129,79 @@
    "state": "confirmed"
   },
   {
+   "url": "https://eec.mn/",
+   "pieces": [
+    "2026-11-28-mongolia-pisa-2025-second-cycle:en",
+    "2026-11-28-mongolia-pisa-2025-second-cycle:ar"
+   ],
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "cyrillic:2381",
+   "forms_read": [
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "data-advanced-source",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "Боловсролын үнэлгээний төв",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": false,
+     "standing": "warning-no-h1-served"
+    },
+    {
+     "token": "Боловсролын ерөнхий хуулийн 35.6-р зүйлд “Боловсролын чанарыг гурван жил тутам олон улсын эрх бүхий байгууллагаар үнэлүү",
+     "verdict": "absent"
+    },
+    {
+     "token": "Ийнхүү Монгол Улс 2022 онд анх удаа PISA үнэлгээнд амжилттай хамрагдаж, 15 настай 7276 сурагч математик, байгалийн ухаан",
+     "verdict": "absent"
+    },
+    {
+     "token": "Монгол Улсын хэмжээнд түүврээр сонгогдсон 191 сургуулийн 7146 сурагч хамрагдсан",
+     "verdict": "absent"
+    },
+    {
+     "token": "Мөн энэ циклд судалгаанд хамрагдсан сурагчдын эцэг эх, байгалийн ухааны 1331 багш асуулгад хамрагдсан",
+     "verdict": "absent"
+    },
+    {
+     "token": "PISA 2025 судалгааны үндсэн чиглэл нь байгалийн ухаан байсан бөгөөд Монгол Улсын хувьд уг циклээс эхлэн эцэг эх, багшийн",
+     "verdict": "absent"
+    },
+    {
+     "token": "Энэхүү үнэлгээ нь 2029 оноос эхлэн 4 жилийн циклээр зохион байгуулагдана",
+     "verdict": "absent"
+    },
+    {
+     "token": "2026.09 Үндэсний үр дүн PISA 2025 үндэсний тайлан, үр дүнг олон нийтэд танилцуулав",
+     "verdict": "absent"
+    },
+    {
+     "token": "PISA гэдэг нь the Programme for International Student Assessment буюу Сурлагын амжилтын олон улсын үнэлгээ (САОУҮ) гэсэн",
+     "verdict": "absent"
+    },
+    {
+     "token": "Эдийн засгийн хамтын ажиллагааны хөгжлийн байгууллага (ЭЗХАХБ/OECD)",
+     "verdict": "absent"
+    },
+    {
+     "token": "Боловсролын чанарыг гурван жил тутам олон улсын эрх бүхий байгууллагаар үнэлүүлнэ",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://egyptianstreets.com/2026/03/03/how-the-gap-between-spoken-and-written-arabic-shapes-early-literacy-in-egypt/",
    "pieces": [
     "2026-06-18-egypt-npda-arabic-literacy:en",
@@ -4640,6 +4713,30 @@
    "state": "partial"
   },
   {
+   "url": "https://www.eec.mn/wp-content/uploads/2026/09/PISA-2025-%D2%AF%D0%BD%D0%B4%D1%8D%D1%81%D0%BD%D0%B8%D0%B9-%D1%82%D0%B0%D0%B9%D0%BB%D0%B0%D0%BD.pdf",
+   "pieces": [
+    "2026-11-28-mongolia-pisa-2025-second-cycle:en",
+    "2026-11-28-mongolia-pisa-2025-second-cycle:ar"
+   ],
+   "observed": "2026-11-30",
+   "status": 404,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "dead"
+  },
+  {
+   "url": "https://www.eec.mn/zakhirlin-mendchilgee",
+   "pieces": [
+    "2026-11-28-mongolia-pisa-2025-second-cycle:en",
+    "2026-11-28-mongolia-pisa-2025-second-cycle:ar"
+   ],
+   "observed": "2026-11-30",
+   "status": 404,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "dead"
+  },
+  {
    "url": "https://www.egypttoday.com/Article/1/147316/PM-reviews-UNICEF-study-on-Egypt%E2%80%99s-education-reform-efforts",
    "pieces": [
     "2026-06-18-egypt-npda-arabic-literacy:en",
@@ -7063,11 +7160,13 @@
     "2026-11-26-qatar-pisa-2025-two-of-three:en",
     "2026-11-26-uae-pisa-2025-all-three-lists:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
+    "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-26-jordan-pisa-2025-counts-from-2022:ar",
     "2026-11-26-pisa-2025-three-lists-of-risers:ar",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
-    "2026-11-27-thailand-pisa-2025-fourth-list:ar"
+    "2026-11-27-thailand-pisa-2025-fourth-list:ar",
+    "2026-11-28-mongolia-pisa-2025-second-cycle:ar"
    ],
    "observed": "2026-11-30",
    "status": 403,
@@ -7105,6 +7204,7 @@
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
+    "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-26-jordan-pisa-2025-counts-from-2022:ar",
     "2026-11-26-pisa-2025-three-lists-of-risers:ar",
@@ -7113,6 +7213,7 @@
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
+    "2026-11-28-mongolia-pisa-2025-second-cycle:ar",
     "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
    "observed": "2026-11-30",
@@ -7129,19 +7230,21 @@
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
+    "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
+    "2026-11-28-mongolia-pisa-2025-second-cycle:ar",
     "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
-   "observed": "2026-11-27",
-   "state": "not-yet-asked",
-   "status": null,
-   "note": "",
-   "ctype": ""
+   "observed": "2026-11-30",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
   },
   {
    "url": "https://www.omanobserver.om/article/1161960/oman/education/national-system-to-evaluate-performance-of-schools",
@@ -7149,15 +7252,32 @@
     "2026-06-20-oman-school-performance-ratings:en",
     "2026-06-20-oman-school-performance-ratings:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:4463",
+   "written_in": "latin:4456",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "National system to evaluate performance of schools",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "نظام وطني لتقويم أداء المدارس",
@@ -7173,15 +7293,29 @@
     "2026-07-07-chad-sudanese-refugee-schooling:en",
     "2026-07-07-chad-sudanese-refugee-schooling:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:2341",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Éducation : le Tchad renforce son engagement pour une éducation inclusive des réfugiés",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "التعليم: تشاد تعزز التزامها بتعليم شامل للاجئين",
@@ -7197,15 +7331,25 @@
     "2026-07-07-netherlands-doorstroomtoets:en",
     "2026-07-07-netherlands-doorstroomtoets:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:6390",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "terwijl bijstellen in zulke situaties wettelijk verplicht is, tenzij dat niet in het belang van de leerling is",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "حالة التعليم 2026",
@@ -7226,15 +7370,32 @@
     "2026-08-25-zambia-free-education-act:en",
     "2026-08-25-zambia-free-education-act:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
    "written_in": "latin:1302",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "HH signs free education and pension bills into law",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "الرئيسُ يوقِّع قانونَي التعليم المجّاني والمعاشات",
@@ -7261,11 +7422,33 @@
    "pieces": [
     "2026-07-07-ukraine-wartime-schooling:en"
    ],
-   "observed": "2026-11-23",
-   "state": "not-yet-asked",
-   "status": null,
+   "observed": "2026-11-30",
+   "status": 200,
    "note": "",
-   "ctype": ""
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:6236",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Some of Ukraine's children start school in underground classrooms to avoid Russian bombs",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.philstar.com/headlines/2025/07/05/2455702/deped-use-both-english-filipino-teach-k-3",
@@ -7273,15 +7456,31 @@
     "2026-06-19-philippines-mtb-mle-reversal:en",
     "2026-06-19-philippines-mtb-mle-reversal:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf8",
-   "written_in": "latin:7592",
+   "written_in": "latin:7951",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "DepEd: Use both English, Filipino to teach in K-3",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "وزارة التعليم: استعملوا الإنجليزية والفلبينية معًا في التدريس حتى الصف الثالث",
@@ -7308,15 +7507,31 @@
     "2026-07-07-poland-ukrainian-students:en",
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
    "written_in": "latin:3671",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Nowe zasady 800+ dla obywateli Ukrainy od 1 czerwca 2025",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "القواعد الجديدة لإعانة 800+ لمواطني أوكرانيا من 1 يونيو 2025",
@@ -7332,15 +7547,29 @@
     "2026-07-07-netherlands-doorstroomtoets:en",
     "2026-07-07-netherlands-doorstroomtoets:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:5716",
+   "written_in": "latin:5777",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Kabinet wil in 2030 terug naar één doorstroomtoets",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "الحكومةُ تريد العودةَ في 2030 إلى اختبار عبورٍ واحد",
@@ -7356,19 +7585,37 @@
     "2026-07-07-netherlands-doorstroomtoets:en",
     "2026-07-07-netherlands-doorstroomtoets:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:7285",
+   "written_in": "latin:7281",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Rapportage doorstroomtoets 2026: verschillen tussen kansen en toetsen blijven",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "Jouw achtergrond mag niet bepalen of je toetsadvies wordt bijgesteld of niet",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "تقريرُ اختبار العبور 2026: تبقى الفروقُ بين الفرص والاختبارات",
@@ -7389,18 +7636,21 @@
     "2026-06-10-rak-iqra-arabic-diglossia:en",
     "2026-06-10-rak-iqra-arabic-diglossia:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:9373",
+   "written_in": "latin:9529",
+   "forms_read": [
+    "title"
+   ],
    "tokens": [
     {
      "token": "The Abdul Latif Jameel Poverty Action Lab (J-PAL) is a global research center founded at the Massachusetts Institute of ",
-     "verdict": "found"
+     "verdict": "absent"
     }
    ],
-   "state": "confirmed"
+   "state": "absent"
   },
   {
    "url": "https://www.povertyactionlab.org/evaluation/improving-literacy-through-cognitive-science-evidence-united-arab-emirates",
@@ -7408,27 +7658,49 @@
     "2026-06-10-rak-iqra-arabic-diglossia:en",
     "2026-06-10-rak-iqra-arabic-diglossia:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:10985",
+   "written_in": "latin:10551",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "scored 0.19 standard deviations higher in word reading and 0.09 standard deviations higher in overall Arabic literacy",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "concentrated in the skills most relevant for beginning readers",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "weaker for more advanced skills, such as reading comprehension",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "about one quarter of a year of progress by local standards, or 0.17 learning-adjusted years of schooling using an intern",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "seven public and nineteen private",
@@ -7436,19 +7708,35 @@
     },
     {
      "token": "did not appear to affect learning beyond Arabic reading",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "neither improved nor harmed numeracy",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "no detectable effects on executive function",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "The Iqra program is now being scaled up to all private schools in Ras Al Khaimah",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     }
    ],
    "state": "partial"
@@ -7459,15 +7747,30 @@
     "2026-07-07-ukraine-wartime-schooling:en",
     "2026-07-07-ukraine-wartime-schooling:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:3263",
+   "written_in": "latin:3849",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Children in Kharkiv will study in 7 underground schools and 6 metro stations",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "أطفال خاركيف سيدرسون في 7 مدارس تحت الأرض و6 محطات مترو",
@@ -7483,15 +7786,31 @@
     "2026-06-19-philippines-mtb-mle-reversal:en",
     "2026-06-19-philippines-mtb-mle-reversal:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:8376",
+   "written_in": "latin:8715",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Bill ceasing mother tongue as medium of instruction in K-3 lapses into law",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "مشروعُ وقف اللغة الأمّ وسيلةً للتعليم في الصفوف من رياض الأطفال إلى الثالث يَنفُذ بقوّة القانون",
@@ -7507,15 +7826,32 @@
     "2026-06-16-vietnam-tuition-free-public-school:en",
     "2026-06-16-vietnam-tuition-free-public-school:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:8651",
+   "written_in": "latin:8683",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Free education",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "التعليم المجاني",
@@ -7531,15 +7867,29 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:7338",
+   "written_in": "latin:7442",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "ERO NCEA report: Pass mark from principals for new literacy, numeracy tests",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "تقريرُ ERO عن NCEA: علامةُ نجاحٍ من المديرين لاختبارات القرائية والحساب الجديدة",
@@ -7555,11 +7905,18 @@
     "2026-07-07-rohingya-myanmar-curriculum:en",
     "2026-07-07-rohingya-myanmar-curriculum:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:5671",
+   "written_in": "latin:6568",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "About 300,000 children at risk of losing education as learning centres in Rohingya camps shut due to funding",
@@ -7578,19 +7935,39 @@
    "pieces": [
     "2026-08-28-sierra-leone-sleic-outcomes:en"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:11115",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "The results are out!",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "check our homework",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     }
    ],
    "state": "confirmed"
@@ -7601,7 +7978,7 @@
     "2026-06-19-philippines-mtb-mle-reversal:en",
     "2026-06-19-philippines-mtb-mle-reversal:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -7613,15 +7990,24 @@
     "2026-07-07-singapore-psle-sbb:en",
     "2026-07-07-singapore-psle-sbb:ar"
    ],
-   "observed": "2026-10-29",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html",
-   "written_in": "latin:1769",
+   "written_in": "latin:1771",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
    "tokens": [
     {
      "token": "The Primary School Leaving Examination (PSLE) is an annual national examination that is taken by candidates at the end o",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     }
    ],
    "state": "confirmed"

@@ -32,12 +32,19 @@ binding. `served_dates` caught up to 168 entries; `qa_prior_publication` observe
 
 ## Learned
 **Ruling #164 — an observation register that gates nothing can still be served.** Refreshing the archive
-register to clear a gate for a *held* piece changed the bytes of **14 served pages**. It falsifies the
+register to clear a gate for a *held* piece changed the bytes of **96 served article pages — 57% of the corpus**. It falsifies the
 operand of yesterday's forward question: *bytes changed since ship* is not a correction detector. Queue
 items **173** (the body/archive-date split) and **174** (every register declares whether a template reads
 it) raised.
 
+## Pre-paid, in the run's last half-hour
+**Mongolia's flip cost is now ZERO.** All 99 untraced annotation quantities carry written provenance (54
+rows; the register matches on slug and token, and most figures repeat across the two editions), and both
+archive gates were cleared in advance. The full flip probe then found the half that is not optional:
+**`qa_body_links` reds the build on a flipped piece nothing points at**, so the four reciprocal rails are a
+gate and not a convention.
+
 ## Queued for tomorrow
-1. **Mongolia's flag first in the run, not last** — 103 provenance rows is the largest cost on the board.
+1. **Mongolia: the flag, four reciprocal rails, the publish gate.** The 103-row bill is paid.
 2. Edition 07's slate: **5 of 9**, four owed by Thursday 4 December. Hong Kong is the cheapest next one.
 3. Item 173 before anything is built on the correction count.

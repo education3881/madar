@@ -41,7 +41,7 @@ measurement `post_ship_changes.py` makes: **41 of 108 served bodies differ from 
 0 say so.** Today's quality pass found that **the operand is contaminated**, which is ruling **#164**:
 every article page prints the archive snapshot date of every register it cites, those dates are read out
 of `agents/stats/claim-registers.json`, and `qa_claim_registers --emit` tops that register up across runs.
-**This run moved 14 served pages that way while clearing a gate for a HELD piece.** So some unknown
+**This run moved 96 served article pages that way — 57% of the corpus — while clearing gates for two HELD pieces.** So some unknown
 fraction of the 41 changed because a third party's archive acquired a newer snapshot and not because this
 publication changed a word.
 

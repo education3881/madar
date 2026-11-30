@@ -24,7 +24,8 @@ was **byte-identical**, so nothing about that page could have changed. The regis
 **Every article page prints, beside every citation, the date of the archive snapshot that register has.**
 That date is read out of `claim-registers.json`. So the "measurement that gates nothing" is a **publication
 input**, and the moment a run tops it up, the served bytes of every page citing a re-observed register
-change. This run changed **14 served pages that way**, in both editions, while doing nothing editorial at
+change. This run changed **96 served article pages that way** — 57% of the corpus, counted by comparing this
+build's served manifest against the live origin's — while doing nothing editorial at
 all — and it did it to clear a gate for a piece that is not even published.
 
 ## Why it was invisible
