@@ -142,3 +142,69 @@ paragraph — the wall that was a channel and the 302 that was an address.
 
 **Cell 2 next. Drafter is not verifier (2026-09-06), and the drafter re-fetches both hashed documents rather
 than drafting from this brief.**
+
+---
+
+# ADDENDUM at cell 2, same run — THE SCOPE CALL, MADE OPENLY BECAUSE IT IS ARGUABLE
+
+`docs/10_geo_scope.md` puts **Europe** under *reduced focus, default don't publish*, admissible only where
+transferability to an in-scope geography is the editorial frame — and it puts **all of Asia except Iran** in
+scope, naming the Central Asian republics. **Georgia is transcontinental and the document does not resolve
+it.** Its *How to handle ambiguous cases* section covers diaspora, cross-border initiatives, international
+organisations and refugees; it does not cover a country that two continents both claim.
+
+**The Editor's call: Georgia is filed `region: Asia`.** The reasoning, stated so it can be overturned rather
+than discovered:
+
+1. The **UN M49 geoscheme** places Georgia in **Western Asia**. That is the only classification this desk can
+   point at rather than assert, and the schema's enum offers `Asia` and `Europe` and nothing between.
+2. **The company Georgia keeps in the chapter's own Table I.2.1 is the in-scope set**: the eight systems whose
+   science mean is not statistically different from Georgia's are Serbia, Romania, Mongolia, Costa Rica,
+   Moldova, Bulgaria, Kazakhstan and Malaysia. Two of those — Mongolia and Kazakhstan — are this edition's
+   own neighbourhood, and Uzbekistan has already shipped in it.
+3. The 11-28 door test **declined Montenegro on exactly this rule** (*"Montenegro is Europe … admissible only
+   when transferability IS the frame"*), so the rule is being applied here and not waived. Montenegro is not
+   transcontinental; Georgia is. **The distinction is the whole of the call.**
+
+**What this desk is NOT doing is picking the classification that yields the answer it wanted.** The honest
+statement is that the piece would fail the geo rule if Georgia is Europe, that this run had a reason to want
+it to be Asia, and that the reason above has to stand on its own. **Flagged for the 2026-12-06 weekly
+review**, which may reclassify it; if it does, the piece is held and the ledger records why. *A scope call
+made inside a commission is the kind of call that becomes a silent precedent, which is the defect
+`CLAUDE.md` names as "a habit, not a gate."*
+
+**Also owed at cell 7 and noted here so it is not met at the gate:** `qa_geo_fields` requires every `country`
+to resolve in the Arabic display map, and **Georgia is not in it** — Brunei Darussalam had to be added on
+2026-11-29 for the same reason. `web/src/lib/i18n-geo.ts`.
+
+## What cell 2 verified, beyond the brief
+
+The chapter capture `20261104162528` was **re-fetched independently in this run and reproduced exactly** —
+**2,426,000 bytes**, sha256 `e5a429b011ff90e5676417dda3cf5358b2f72b940ee068fae3faa96a6f068a71`. All fourteen
+tables parsed. Resolutions of the brief's owed reads:
+
+- **Owed read 1, the 91 figure: RESOLVED, and it sharpened the piece.** The chapter states **no total number
+  of participants at all**, and the string `91` occurs **exactly once** in the whole document — as the page
+  range `91-105` in a bibliography entry. So 91 is the minister's figure, attributed to him, un-adjudicated.
+  The nearest thing the prose prints is a statement about the **top two** (B-S-J-Z (China) and Singapore
+  "scored higher in science than students in all other countries/economies that participated").
+- **Owed read 2, I.2.6 re-read: CONFIRMED and strengthened.** Georgia is the table's **FIRST DATA ROW** at
+  **38 / 10 / 26**, ahead of Cambodia 35/18/29, Jordan 32/20/26, Montenegro 32/13/5, UAE 26/15/21 and Saudi
+  Arabia 23/5/1; OECD average-35 row **−3 / −14 / −9**. **Georgia appears in TEN of the fourteen tables.**
+  I.2.1 science mean **422** (B-S-J-Z (China) 597, Singapore 560, Macao 541 at the head, 92 rows); I.2.3
+  **422** with subscales 421/423/413 against an OECD average row of **482**; I.2.4 **413**; I.2.8 **−19.6 /
+  +0.6**; I.2.9 **10 / −17 / 8**; I.2.10 **55 / 29 / −27**; I.2.12 **girls 38, boys 38, gap 0**.
+- **AND THE DRAFT'S SPINE CHANGED BECAUSE OF I.2.9.** The brief framed this as a rank claim against a chapter
+  with no ranks. That holds — but I.2.9 shows the minister's statement is **more careful than it first
+  reads**: *"in every main area"* is true on the three-year clock (I.2.6, all three positive) and false on
+  the ten-year one (I.2.9 reading **−17**), and his *other* clause says *best result of the last decade in
+  **mathematics and science*** — precisely the two subjects I.2.9 has positive. **His two sentences are about
+  two different tables and each holds on its own.** That is the two-clocks property of
+  `2026-11-27-saudi-pisa-2025-two-clocks-disagree` found in a minister's grammar rather than in a table, and
+  the piece reports it as the register's own care rather than as a catch. *Prefer the source's grammar over a
+  firmer paraphrase — here the source's grammar was the finding.*
+- **Owed reads 3, 4 and 5 stand discharged in the recon addendum.** Owed read 4 (no claim about why) is
+  honoured: the draft says in terms that nothing read supplies a reason and none is offered.
+
+**Cell 3 next: the Editor's five-test verdict. Drafter is not verifier, and the five-test verdict is the
+Editor's own, so cell 3 may be taken by the run that drafted — but cell 6 may not.**
