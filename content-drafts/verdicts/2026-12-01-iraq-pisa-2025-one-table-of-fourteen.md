@@ -1,0 +1,126 @@
+# Editor's five-test verdict — `2026-12-01-iraq-pisa-2025-one-table-of-fourteen` · cell 3 · 2026-12-01
+
+**PASS, with TWO repairs applied in-run.** Draft:
+`content-drafts/drafts/2026-12-01-iraq-pisa-2025-one-table-of-fourteen.md`. Brief:
+`content-drafts/briefs/2026-12-01-iraq-pisa-2025-one-table-of-fourteen-brief.md`.
+
+## Test 1 — Sourcing reality. PASS, with repair 1.
+
+Four registers, all opened in the drafting run itself, three of them read **direct from this runner with no
+archive in the loop**. `https://gov.krd/moe-en/` 200 / 43,825 bytes, `https://gov.krd/moe-en/publications/`
+200 / 36,444 bytes, and the search endpoint 200 with its own negative sentence. The OECD chapter is read
+from capture `20261104162528` because `www.oecd.org` answers this runner **403**, re-tested in the drafting
+run and not routed around; the annotation says so. No placeholder, no institution that is not real, no URL
+that fails to resolve.
+
+**The seven axes (#21–#25 and #12/#14) were read at, not past.** Every load-bearing figure in this draft
+carries its scale, its year and its comparison group in the sentence that prints it: 352 is a *mean score in
+science in PISA 2025*; 87th is *of the ninety-one systems Table I.2.1 ranks, in descending order of mean
+score*; 85 is a *table population*; 35 / 18 / 29 are *changes between 2022 and 2025, in science, reading and
+mathematics*. **Every hedge is carried, and none is converted**: *about 20 score points or more*, *more than
+23 score points*, *more than one-third*, *(in ascending order)*, *lower than 410 points*. The draft makes
+**no significance claim at all**, which is correct: Table I.2.1's colour legend compares a system to the
+OECD average and says nothing about a change being significant, and the draft's annotation states that limit
+rather than leaving it to be inferred.
+
+**REPAIR 1, APPLIED — AND IT IS THE URUGUAY DEFECT, THREE DAYS LATER, IN THIS DESK'S OWN HAND.** The
+annotation quoted the chapter's deprivation sentence as *"…the Philippines and Turkiye…"*, with the dotless
+letter folded out, and then **excused it in a trailing clause**. That is a quotation that is not verbatim
+(#46), and it is the exact defect the 2026-11-30 Uruguay publish gate found and named: *a quotation
+discipline that holds in the body and lapses in the annotation is not a weaker rule; it is the same rule with
+one channel exempted by habit — and the habit is the commit-message ASCII rule applied where it does not
+belong.* **Restored to `Türkiye` and the excusing clause deleted.** The gate's own lesson was on file and
+this draft reproduced the defect anyway, which is the difference between a correction reaching an instance
+and a correction reaching a class (#113). *The one thing worse than folding a diacritic is folding it and
+then writing a sentence about having folded it.*
+
+## Test 2 — Specificity. PASS.
+
+**Place:** the Kurdistan Region (Iraq), named in the OECD's own form throughout, with Iraq named as the
+country whose only entry it is. **Time:** PISA 2025 against 2022, the capture of 4 November 2026, the
+register's own 16 May 2022 and the meetings of 12 and 13 April 2022. **A named human:**
+**Alan Hama-Saeed Salih**, Minister of Education, in the register's own words and in **both** of the
+spellings that one page carries.
+
+**His presence is load-bearing rather than decorative, and the test is worth stating because it was close.**
+The piece attributes no view to him and makes no present-tense claim of office — both forbidden by the
+brief — so the obvious reading is that the name is ornament. It is not: **what the piece uses is the DATE
+attached to the name.** The register names a minister with his post on a page whose newest item is four and a
+half years old, and that is one half of the piece's closing contrast. A name doing argumentative work through
+its date is still doing work.
+
+**The brief's ruling 3 is honoured exactly**: both spellings quoted as found, neither normalised, no `[sic]`.
+
+## Test 3 — The "why now" test. PASS, with repair 2.
+
+**FAILED ON FIRST READING AND REPAIRED IN-RUN.** The draft as submitted never dated the report. A reader
+reached paragraph two knowing what the chapter says and not why they were being shown it; by the rubric's own
+words it read as a permanent encyclopedia entry about a table.
+
+**REPAIR 2, APPLIED: a second paragraph built out of the two dates the drafting run actually read.** The
+chapter was captured **4 November 2026**; the ministry's English register has published nothing since
+**16 May 2022**. *The international register has published a reading of this system's schools, and the
+system's own register, which answers this desk perfectly well, has not published anything in English since
+the cycle before this one.* **That is a why-now assembled entirely from registers read in the same run,
+which is why it was available in-run and did not need a new door.** The lazier repair — naming the launch
+date of PISA 2025 from a press release this run never opened — was rejected: a banked read licenses no
+quotation (#101), and the piece does not need it.
+
+Body now **1,446 words**, inside the brief's 1,300 to 1,500.
+
+## Test 4 — The dignity check. PASS.
+
+**This is the test this candidate was most likely to fail and the draft does not come near failing it.** The
+subject is a register's own contents: what the OECD printed, where it printed it, and what the ministry's own
+page carries. The low mean is reported once, with its scale and its comparison set, and is explicitly **not**
+the story — the draft's closing section says what is and is not published for this system and stops, which is
+the brief's instruction honoured to the letter.
+
+**Nothing in the piece attributes the absence to the region, its ministry, its teachers or its students.**
+The two mechanisms it names are the assessment's delivery mode and a first sitting, both read off the
+chapter. **It takes no position on the political arrangement that puts a region rather than a country in a
+country-ranked table**, and it does not imply the chapter covers Iraq as a whole: it says, accurately, that
+this is the only Iraqi entry in the chapter. A senior educator in Erbil would recognise every fact in it and
+find no judgment passed on anyone.
+
+**One thing the draft does that earns this test rather than merely passing it:** it refuses the sentence that
+would have been most quotable. *The ministry says nothing about PISA 2025* is unsayable on a broken search
+box, and the draft says so in the open — naming the three pages it read and the three control queries that
+killed the claim. **A piece about what a register does not print must be exact about what it did not read.**
+
+## Test 5 — Fit with the publication's long arc. PASS, strongly.
+
+**Iraq has been in scope since 2026-05-25 and this publication has never once covered it.** This is the
+first piece, and it opens that geography on a reading of primary registers rather than on a survey.
+
+It is also the **fourth distinct shape** this edition has found in one chapter — Mongolia's missing decade,
+Uzbekistan's halves, Georgia's unprinted rank, and now a system that is in the argument and out of the
+tables. **No other education publication is reading this chapter table by table in two languages**, and the
+compounding asset is the parser and the discipline around it, both of which this piece extends: the set
+difference between I.2.1 and I.2.3 / I.2.4 is a claim no reader could check without it, and the draft hands
+the Editor the output in both directions rather than the conclusion.
+
+## What the Editor is NOT passing, and what cell 6 must take
+
+1. **The claim that `Türkiye` and every other span is verbatim is now true of the repaired file and was not
+   true of the submitted one.** The Verifier re-fetches and re-compares **all ten** quoted spans — six from
+   the chapter, three from the ministry page, one from the search endpoint — against served bytes, and does
+   not take this verdict's word for the repair.
+2. **The set identity is the spine and must be re-derived, not re-read.** 91 against 85 and 85, the same six
+   in both directions, no exception. If it does not reproduce, the brief's parking condition 2 applies and
+   the piece is held rather than patched.
+3. **Table I.2.4's silence.** The draft asserts the table carries no note of any kind. That was established
+   by searching the 9,408-character segment between its title and Table I.2.5's for `Note:` and `Notes:`.
+   **Cell 6 must satisfy itself that the segment boundaries are right**, because an absence established
+   inside a window is an absence of that window, and this edition has already been bitten twice by an
+   instrument's silence being read as the world's (#163).
+4. **The derived counts are labelled as ours in the body.** Verify that none of them has drifted into
+   reading as the OECD's.
+
+## Decision
+
+**PASS to cell 4, the Arabic composition.** Two repairs applied in-run, both recorded above, and the second
+one changed the piece rather than a sentence. Next cell: the Arabic edition is **composed, not translated** —
+and the Arabic composer is told here, in writing, that the piece's two gender superlatives and its four
+hedges are the passages where a composed sentence most easily acquires a firmness the register does not
+have.
