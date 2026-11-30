@@ -19,6 +19,8 @@ arabicVersion: 2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter
 sources:
   - title: "Ministry of Education, Science and Youth of Georgia (saqartvelos ganatlebis, metsnierebisa da akhalgazrdobis saministro) - news item 8087, 'givi mikanadzem bratislavashi PISA 2025-is kvlevis shedegebis saertashoriso regionul prezentatsiaze saqartvelos progressa da mightseul shedegebze isaubra' (read in served text 2026-11-30 DIRECTLY from the register, which answers this runner; 200, 200,122 bytes, sha256 d94a2ce39ff161e925547fb95058bdc948d323ce12a7e671ce2f8e265fe954c9). The register displays the date as '8 seqtemberi, 2026' and records its own created_at as 2026-09-08T02:07:06+04:00, that is Tbilisi time; both are carried here as the register gives them and neither is converted. The minister's words, verbatim in Georgian: the improvement claim, the decade claim, the rank claim and the hedge, each quoted in the body. REACHABILITY, STATED FIRST AND NOT LAST: this operation's door test of 2026-11-28 recorded 'mes.gov.ge' as '302 with no body' and treated it as closed. It is not closed. It redirects to a DIFFERENT HOST, mesy.gov.ge, which answers 200 with 322,300 bytes and 7,336 characters of extractable Georgian text. A 302 was read as a refusal when it was a change of address. The news archive at /ka/siakhleebi runs to 389 pages at 21 items a page; pages 1 to 16 were swept directly in this run, covering 13 May 2026 to 18 November 2026, and carry exactly ONE occurrence of 'pisa' - this item. Pages beyond 16 were NOT swept, so nothing here describes what this ministry published about any earlier cycle."
     url: "https://mesy.gov.ge/ka/siakhleebi/8087"
+  - title: "Ministry of Education, Science and Youth of Georgia - the ENGLISH edition of the same news item 8087, 'Givi Mikanadze Speaks About Georgia\'s Progress and Results at the International Regional Presentation of PISA 2025 Results in Bratislava' (read in served text 2026-11-30 directly; 200, 185,556 bytes, sha256 52797f25bbe6a0e78afef0ab06e61b1a). EVERY ENGLISH SPAN THIS PIECE QUOTES FROM THE MINISTER IS THE MINISTRY'S OWN ENGLISH AND NOT THIS PUBLICATION'S TRANSLATION, which is the house rule about preferring a source's own grammar applied to a register that supplies two grammars. From it, verbatim: 'Our country has improved its scores in all core areas and has achieved its best results of the past decade in mathematics and science, placing it first in the ranking among the 91 countries worldwide that took part in the study'; 'Achievements like these at international level are, of course, very important and welcome, but our country's results still fall below the international average'; and the attendance, 'education ministers from 31 countries of Central, Eastern and Northern Europe, as well as Asia'. THE TWO LANGUAGE EDITIONS WERE COMPARED BECAUSE THIS EDITION HAS A REASON TO: '2026-11-29-brunei-pisa-2025-paragraph-only-in-malay' found a paragraph in one language edition of a launch-day statement that the other did not carry. Here there is NO such asymmetry - the 91 figure, the Batumi PISA Governing Board meeting of 2027, the first-time claim about hosting it and the 31 attending ministers are all present in both editions - and the negative is recorded rather than left unstated. AND NEITHER EDITION CARRIES A GENDERED PRONOUN: Georgian marks no grammatical gender on 'ministri', and the English edition contains ZERO occurrences of 'he', 'his', 'she', 'her' or 'Mr', naming him only as 'Givi Mikanadze, Minister of Education, Science and Youth of Georgia' and then as 'The Minister'. So this register supplies NO gendering token in either of its languages, and none is read off the name (rulings #86 and #134). The same is true of the two officials of the national centre named below."
+    url: "https://mesy.gov.ge/en/siakhleebi/8087"
   - title: "National Assessment and Examinations Centre of Georgia (shepasebisa da gamotsdebis erovnuli tsentri) - news item 3087, 'mostsavleta shepasebis saertashoriso programis - PISA 2022 tslis tsiklis shedegebi gamoqveqnda' (read in served text 2026-11-30 DIRECTLY; 200, application/json;charset=UTF-8, 126,339 bytes, sha256 2ace4e74d6cf08420dac7d77ddf588013f563056e69efbc49a9b2c645baa2a49). Its own dateCreated is 1701778500000, that is 2023-12-05 12:15:00 UTC, and its dateUpdated is 2023-12-06. From it: the participation figures - 267 schools and 6,583 students, a 98% participation rate the register describes as among the highest of OECD and partner countries, 267 school directors, 3,202 teachers and 6,252 parents or guardians answering questionnaires, and 76% of Georgia's 15-year-olds then in grade 10 - and the claim the post leads with, that compared with 2018 Georgia's 2022 results did not worsen in any of the three areas, 'gansxvavebit skhva qveqnebisgan'. THE LIMIT OF THIS REGISTER, STATED FIRST: naec.ge serves an AngularJS application whose HTML extracts to 436 characters of chrome, and this operation's door test of 2026-11-28 therefore called it a WALL and 'the most painful miss on the list'. That verdict was true of the HTML and false of the register. The application's own served JavaScript names the endpoints it reads - 'post/list' in AllPostsController.js and 'post/getById/' in PostController.js, with pageNumber, sortField, isAscending, searchExpression and pageSize constructed in gridManager.js - and both answer this runner 200 as application/json. Every figure attributed to this register was read from those bytes. An instrument's silence about a channel it does not extract is not evidence that the channel is empty, which is ruling #163."
     url: "https://naec.ge/post/getById/3087"
   - title: "National Assessment and Examinations Centre of Georgia - the register's own post index, read as served JSON on 2026-11-30 (200, application/json). THE NEGATIVE IN THIS PIECE IS MEASURED AND ITS INSTRUMENT IS PROVED BOTH WAYS, because a null result from an untested probe is a statement about the probe. Unfiltered and sorted by the register's own dateCreated descending: maxPages 252 at ten posts a page, newest post 2026-11-27 (76,035 bytes, sha256 38ff7a7534798cb014e11fa618ce54f1). searchExpression 'PISA 2025' returns maxPages 1 and ZERO results. The control searchExpression 'PISA 2022' returns SIX results (56,535 bytes, sha256 2a08c8da1946e9f32570d7861e8a0ff), so the string is searchable and the previous cycle is present. searchExpression '2025' alone returns maxPages 20, roughly two hundred posts, so the year is not unsearchable either. All three pages of searchExpression 'PISA' were fetched and parsed in full (17,544,327 and 28,172,612 and 154,367 bytes; the second page truncated on a first attempt at 25,962,063 bytes and was refetched): 24 distinct posts, spanning 2016 to 2023, whose newest is item 3087 of 2023-12-05, and NOT ONE mentions the 2025 cycle. Also read: the register's dedicated category 523, 'saertashoriso kvlevebi da shepaseba - siakhleebi' (international studies and assessment - news), sorted by its own dateCreated descending, maxPages 3 (1,283,420 bytes, sha256 109a2712a06d1675251f8ba909986aa), whose ten newest entries trace the 2022 cycle stage by stage - pilot testing 2021-03-19, coordinator training 2022-03-31, fieldwork completed 2022-05-31, results 2023-12-05 - and record no stage of the 2025 cycle. The same index names the centre's own officials: 'tamar memanishvili' as 'shepasebisa da gamotsdebis erovnuli tsentris direqtori', the centre's director, in nine dated posts whose newest is 2026-10-26, and 'ekaterine machitidze' as 'tsentris direqtoris moadgile', deputy director. Georgian marks no grammatical gender on 'ministri', 'direqtori' or 'moadgile', so this register supplies NO gendering token for any of the three people named in this piece and none is inferred from a name (rulings #86 and #134)."
@@ -33,15 +35,20 @@ approved: false
 ---
 
 
-On the day the OECD released PISA 2025, Georgia's minister of education told an audience in
-Bratislava that his country had come first.
+On the day the OECD released PISA 2025, Georgia's minister of education told a room of other
+education ministers that Georgia had come first.
 
-The statement is on his ministry's own register, dated **8 September 2026**, and it is quoted rather than
-summarised because the wording is the whole question. Georgia, said **Givi Mikanadze**, minister of
-education, science and youth, had improved **"in every main area"** and had reached its best result of the
-last decade in mathematics and science, **„რითაც კვლევაში მონაწილე მსოფლიოს 91 ქვეყანას შორის რეიტინგში
-პირველ ადგილს იკავებს"** — *by which it takes first place in the ranking among the 91 countries of the world
-participating in the study.*
+The statement is on the ministry's own register, dated **8 September 2026**, and it is quoted rather than
+summarised because the wording is the whole question. **The ministry publishes it in Georgian and in
+English, and the English is the ministry's own**, so what follows is its wording and not ours:
+
+> "Our country has improved its scores in all core areas and has achieved its best results of the past
+> decade in mathematics and science, **placing it first in the ranking among the 91 countries worldwide that
+> took part in the study**."
+
+The speaker is **Givi Mikanadze**, Minister of Education, Science and Youth of Georgia, at a regional
+presentation of the results attended, the register says, by education ministers from **31 countries** of
+Central, Eastern and Northern Europe and of Asia.
 
 **The chapter he was describing contains no ranking of countries, and no total number of them.** Volume I's
 Chapter 2 runs to fourteen numbered tables. None of them ranks systems against each other by performance.
@@ -77,20 +84,21 @@ holds one and sits in the four hundreds in the other.
 instruments that can point different ways: **Table I.2.6** over three years, **Table I.2.9** over ten. Read
 Mikanadze's statement against both and something careful becomes visible in it.
 
-On the three-year clock, **"in every main area"** is exactly right: I.2.6 gives Georgia a positive figure in
-all three subjects.
+On the three-year clock, **"improved its scores in all core areas"** is exactly right: I.2.6 gives Georgia a
+positive figure in all three subjects.
 
 On the ten-year clock it is not. **Table I.2.9**, the fitted average decennial trend, gives Georgia **10 in
 science, −17 in reading and 8 in mathematics.** Reading falls, and it falls by more than science rises.
 
-And that is the clock the minister's *other* clause is on. He did not say Georgia had its best decade in
-everything. He said its best result of the last decade **in mathematics and science** — the two subjects that
-are positive in I.2.9, named, and reading left out. **His sentence about all three subjects and his sentence
-about the decade are about different tables, and on their own tables both of them hold.**
+And that is the clock the *other* clause in the same sentence is on. It does not claim a best decade in
+everything. It claims **"its best results of the past decade in mathematics and science"** — the two
+subjects that are positive in I.2.9, named, and reading left out. **The clause about all core areas and the
+clause about the decade are about different tables, and on their own tables both of them hold.**
 
-The hedge is his too, and it is in the same paragraph: *თუმცა ჩვენი ქვეყნის შედეგები ჯერ კიდევ ჩამოუვარდება
-საერთაშორისო საშუალოს* — **however our country's results still fall below the international average.** The
-chapter agrees. Georgia's 422 in science sits below an OECD average that Table I.2.3 puts at 482.
+The hedge is in the same statement, and it is the ministry's sentence in the ministry's English:
+**"Achievements like these at international level are, of course, very important and welcome, but our
+country's results still fall below the international average."** The chapter agrees. Georgia's 422 in
+science sits below an OECD average that Table I.2.3 puts at **482**.
 
 Georgia appears in **ten of the chapter's fourteen tables**. Among the rest: **−19.6** percentage points in
 low performers in science against **+0.6** in top performers (Table I.2.8); **413** in computational problem
@@ -151,6 +159,13 @@ application does not invent its contents; it fetches them. The register's own se
 endpoints it reads, and both of them answer this runner at 200 as `application/json`. **Everything quoted
 above from that centre — the 2022 figures, the 24 posts, the category that stops in 2023 — came out of the
 channel our first reading could not see.**
+
+One check was run that found nothing, and the nothing is worth a line. *Brunei's paragraph only in Malay*
+found a launch-day statement whose two language editions did not carry the same thing. This register also
+publishes in two languages, so the two editions of the Bratislava statement were compared: the 91, the
+Batumi meeting of the PISA Governing Board in 2027, the claim that it is the first event of its kind in
+Georgia and the 31 attending ministers are **all present in both**. Nothing is said in one language and
+withheld in the other.
 
 The chapter's own numbers were re-fetched too. The archived capture this piece cites reproduced to
 **2,426,000 bytes** and to its declared hash exactly, which is the only reason its tables are quoted here

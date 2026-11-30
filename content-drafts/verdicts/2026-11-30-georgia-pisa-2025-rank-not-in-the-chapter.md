@@ -124,3 +124,50 @@ to stand without that.*
 
 **Owed at cell 7: Georgia is not in the Arabic display map** (`web/src/lib/i18n-geo.ts`), which
 `qa_geo_fields` requires — the cell Brunei Darussalam needed on 2026-11-29.
+
+---
+
+# CELL 3 REOPENED BY THE SAME RUN — a fourth repair, and it is the one that mattered most
+
+**The verdict above passed a draft that translated its own quotations. The register publishes its own
+English, and this desk had not looked.** Found while discharging cell 4's gender question, which sent the
+Editor to `mesy.gov.ge/en` to see whether the English edition carried a pronoun the Georgian could not.
+
+**`mesy.gov.ge/en/siakhleebi/8087` answers 200 with 185,556 bytes**, sha256
+`52797f25bbe6a0e78afef0ab06e61b1a`, and it carries the whole statement in the ministry's own English. The
+house rule is *prefer the source's own grammar over a firmer paraphrase*; **a register that supplies two
+grammars supplies its own English too, and a drafter's translation beside it is a paraphrase by
+definition.** Repaired: every English span the minister speaks is now the ministry's wording —
+
+- *"Our country has improved its scores in all core areas and has achieved its best results of the past
+  decade in mathematics and science, **placing it first in the ranking among the 91 countries worldwide that
+  took part in the study**."*
+- *"Achievements like these at international level are, of course, very important and welcome, but our
+  country's results still fall below the international average."*
+
+**Three things changed in the piece, not just its diction.**
+
+1. **The claim got stronger against the chapter and fairer to the minister at the same time.** *"Improved
+   its scores in all core areas"* is a narrower claim than the drafter's *"in every main area"*, and
+   *"placing it first in the ranking among the 91 countries worldwide"* is more explicit than the drafter's
+   rendering. The two-clocks reading survives intact and now rests on the register's words.
+2. **Context the draft did not have: the Bratislava event was a REGIONAL presentation** attended by
+   education ministers from **31 countries** of Central, Eastern and Northern Europe and of Asia. The draft
+   had the minister announcing a world ranking from an unspecified podium. He was in a room of 31
+   ministers. **That is materially fairer and it was one fetch away.**
+3. **The gender question is now MEASURED in both languages rather than argued in one.** The English edition
+   contains **zero** occurrences of `he`, `his`, `she`, `her` or `Mr`; it names him as *"Givi Mikanadze,
+   Minister of Education, Science and Youth of Georgia"* and thereafter as *"The Minister"*. So the register
+   supplies no gendering token **in either of its languages**, which is a stronger statement than *Georgian
+   has no grammatical gender* and it is the one cell 4 inherits.
+
+**And a check was run because this edition had a reason to run it, and it found nothing.**
+`2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` found a launch-day statement whose two language
+editions did not carry the same content. The two editions here were compared: the 91, the 2027 PISA
+Governing Board meeting in Batumi, the first-of-its-kind claim and the 31 ministers are **all present in
+both**. **The negative is printed in the body in one sentence rather than left unsaid**, because a check
+this publication has established as part of its method should report its result either way.
+
+*The lesson for the next commission, and it is cheap: when a non-English register answers, ask whether it
+answers in English as well, BEFORE drafting a translation. This desk asked on the fourth cell of the
+pipeline and only because a different question sent it there.* **Verdict stands: PASS, four repairs.**
