@@ -19,8 +19,9 @@ exact midpoint — the +12 in science. **The flip is on `origin`; the deploy is 
 publish step when the agent step ends, so this run cannot observe its own publication (#128) and does not
 claim to.** The strand at the close is **five commits**.
 
-**MOVED CELL: `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, commissioned and drafted in this run, 0 to
-2 of 8** — recon, Editor's brief, EN draft at **1,352 words** with four registers annotated. **It is the
+**MOVED CELL: `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, commissioned, drafted and JUDGED in this
+run, 0 to 3 of 8** — recon, Editor's brief, EN draft and the Editor's five-test verdict, **PASS with two
+repairs applied in-run**, body now **1,446 words** over four annotated registers. **It is the
 first piece this publication has ever commissioned on Iraq**, a geography in scope since 2026-05-25, and the
 second row written under the 2026-11-29 binding, so its four rails name **shipped slugs only** and the board
 now holds three rows of which **not one waits on a held slug** — no chain at all rather than a short one.
@@ -33,6 +34,14 @@ identity with no exception in either direction. **I.2.3 explains itself in its o
 note at all**, so a table about a computer-delivered domain drops the six paper systems in silence. **And the
 counter-example is inside the same six: Cambodia sat on paper too and is in nine of the eleven**, because it
 also sat in 2022.
+
+**And the Editor's own verdict found a FOURTH thing, which is the one that costs this desk something: the
+annotation had folded the dotless letter out of `Türkiye` and then excused it in a trailing clause.** That is
+the defect the 2026-11-30 Uruguay gate found, named and wrote a lesson about, reproduced three days later in
+this desk's own hand — *a correction reaches the instance it was sent to; only an instrument reaches the
+class* (#113). Repaired in-run, clause deleted. **The Editor also failed the draft on Test 3 and repaired it
+in-run:** it never dated the report, so the why-now was assembled out of the two dates the run had already
+read rather than out of a register it had not opened.
 
 **Three things this run got right only by checking, each recorded because the cheap version was available
 and wrong.** (1) **The denominator.** The piece began as *one of fourteen*; three of the fourteen numbered
@@ -49,7 +58,9 @@ succeed caught it**, which is ruling **#163** for the fifth time in a week.
 flip, cell 8 all it owes, flip cost pre-measured at **57** annotation quantities and pre-paid on 2026-11-30.
 Then `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter`, also at 7 of 8, cost **86**, rails naming no
 held slug, so it may flip on **any** day — which means 12-03 is covered too. The Iraq row's next job is
-**cell 3, the Editor's five-test verdict**, and its own flip cost is already measured at about **64**
+**cell 4, the Arabic composition** — composed, not translated, and the composer is warned in the verdict that
+the piece's two gender superlatives and its four hedges are where a composed sentence most easily acquires a
+firmness the register does not have — and its own flip cost is already measured at about **64**
 annotation quantity tokens not printed in the body. **Edition 07 (China) opens Monday 2026-12-07 and its
 slate is owed by Thursday 2026-12-04, at five of nine anchored** — that, and not a fourth Edition 06 row, is
 the next run's recon.
