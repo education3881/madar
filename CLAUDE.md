@@ -75,12 +75,21 @@ Read on every run, in this order:
    THIS PUBLICATION HAS EVER COMMISSIONED ON IRAQ**, a geography in scope since 2026-05-25 and never
    covered, and the second row written under the 2026-11-29 binding so its rails name shipped slugs only.
    **THE FINDING: Iraq's only presence in the chapter is `Kurdistan Region (Iraq)`, which the chapter
-   DISCUSSES in five passages of prose, twice at a superlative, while giving it a row in exactly ONE of its
-   fourteen tables** — I.2.1, mean **352**, **87th of 91**. **The mechanism is printed in a note to a FIGURE
-   and in no note to either TABLE:** two of the fourteen tables drop exactly six systems from I.2.1's
-   ninety-one, and the six are exactly the six the note to Figure I.2.3 names as having *used a paper-based
-   version of the PISA assessment* — a set identity derived here with no exception in either direction.
-   **And the counter-example is inside the same six: Cambodia sat on paper too and is in NINE of fourteen**,
+   DISCUSSES in five passages of prose, twice at a superlative, while giving it a row in exactly ONE of the
+   **ELEVEN** tables that carry a row per system** — I.2.1, mean **352**, **87th of 91**. *(Eleven, not
+   fourteen: I.2.2, I.2.5 and I.2.14 carry no system row at all, and the brief was amended before any
+   drafting to forbid the padded denominator — the same eleven #163 found carrying the inline significance
+   colour.)* **THE MECHANISM, AND THE ASYMMETRY IS THE FINDING:** exactly two of the eleven — I.2.3, the
+   science competency subscales, and I.2.4, computational problem solving — drop exactly six systems from
+   I.2.1's ninety-one, and the six are exactly the six the note to Figure I.2.3 names as having *used a
+   paper-based version of the PISA assessment*, a set identity derived with no exception in either
+   direction. **I.2.3 explains itself in its own note** — *"Countries/economies that have implemented the
+   paper-based test do not have enough cognitive data to compute these subscales"* — **and I.2.4 carries NO
+   note at all**, so a table about a computer-delivered domain drops the six paper systems in silence. *The
+   brief's first reading said no table note explains it; one does, and the amendment went into the brief
+   rather than waiting for a verdict, because Mongolia's cell 6 found a defect that started as a licence in
+   its own brief.*
+   **And the counter-example is inside the same six: Cambodia sat on paper too and is in NINE of eleven**,
    because it also sat in 2022 — so paper removes the subscales and a first sitting removes every trend, two
    separable mechanisms at once. **Its register is `https://gov.krd/moe-en/`, 200 and 43,825 bytes direct,
    naming the Minister of Education with his post on a page whose three news items are all dated 16 May 2022
