@@ -29,6 +29,32 @@ raises it.** An item that lives only in a QA log is not queued; it is mentioned.
 
 ## The daily record for 2026-11-30 (daily run)
 
+### ITEM 172 MEASURED AND NARROWED — the credential's lifetime is 66 minutes and it does not touch `git push`
+
+**Measured 2026-11-30 by the daily run, which outlived it.** `run_envelope.py` answered at **58.3 min** and
+printed `Bad credentials (HTTP 401)` at **65.8 min**, so the expiry is a **fixed ~66-minute lifetime** from
+`run_started_at` rather than a load effect — consistent to the minute with the 11-29 observation. **A commit
+pushed at 66.5 min landed on `origin/main` normally**, so what dies is the `gh` CLI's API token and not the
+git remote's: a long run loses measurement and observation, and loses nothing of #96's guarantee. **The
+one-integer repair is confirmed viable**: this run re-derived its own wall clock from the `run_started_at`
+printed in its first successful call plus `datetime.now(UTC)`, and it agreed with the tool to the minute.
+Cache the start instant on first success. *Still OPEN; what is closed is the uncertainty the row was raised
+with.*
+
+### ITEM 175 RAISED — a flip probe must revert its flags before any register maintainer runs
+
+**Raised** 2026-11-30 · **[AE]** · **OPEN** · found by tripping it.
+
+The 2026-11-28 UAE binding has a run build with a held piece's flags flipped before writing the flip commit.
+During today's Georgia probe `served_dates --update` ran against that build's **170**-page `dist` and wrote
+**two entries for a held piece** into a register that describes served pages. Removed by hand; the register
+is back to 168 and `--check` OK. **Held-invisibility (#18) is scoped to the bytes in `dist` and nothing
+scoped it to the registers that describe those bytes.** Cheapest fix is ordering, not code: revert the flags
+before running any maintainer, and re-run `served_dates --check` before committing. A gate is possible —
+`qa_held_assets` already knows the held set and could be given the register — and is not built today under
+the founder directive.
+
+
 ### ITEM 173 RAISED AT OPEN'S HEAD — the body/archive-date split, which the correction surface cannot be built without
 
 **Raised** 2026-11-30 · **[AE]** · **OPEN** ·

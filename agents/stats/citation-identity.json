@@ -2030,6 +2030,135 @@
    "state": "walled"
   },
   {
+   "url": "https://mesy.gov.ge/en/siakhleebi/8087",
+   "pieces": [
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
+   ],
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:3538",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Givi Mikanadze Speaks About Georgia's Progress and Results at the International Regional Presentation of PISA 2025 Resul",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "I would like to congratulate the whole of society and the academic community on Georgia's achievements",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Our country has improved its scores in all core areas and has achieved its best results of the past decade in mathematic",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Achievements like these at international level are, of course, very important and welcome, but our country's results sti",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "education ministers from 31 countries of Central, Eastern and Northern Europe, as well as Asia",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay",
+     "verdict": "absent"
+    },
+    {
+     "token": "Givi Mikanadze, Minister of Education, Science and Youth of Georgia",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "على رأس وزارة التعليم والعلوم والشباب",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "على رأس المركز",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://mesy.gov.ge/ka/siakhleebi/8087",
+   "pieces": [
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
+   ],
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "too-short:121",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "givi mikanadzem bratislavashi PISA 2025-is kvlevis shedegebis saertashoriso regionul prezentatsiaze saqartvelos progress",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "8 seqtemberi, 2026",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "302 with no body",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "8 სექტემბერი, 2026",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
    "url": "https://mon.gov.ua/news/mon-zatverdylo-osoblyvosti-orhanizatsii-navchannia-u-zzso-na-2025-2026-navchalnyi-rik",
    "pieces": [
     "2026-07-07-ukraine-wartime-schooling:en",
@@ -2040,6 +2169,115 @@
    "note": "HTTPError",
    "ctype": "",
    "state": "walled"
+  },
+  {
+   "url": "https://naec.ge/post/getById/3087",
+   "pieces": [
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
+   ],
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "application/json;charset=utf-8",
+   "written_in": "latin:107202",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "mostsavleta shepasebis saertashoriso programis - PISA 2022 tslis tsiklis shedegebi gamoqveqnda",
+     "verdict": "absent"
+    },
+    {
+     "token": "98% (95% coverage of 15-year-olds)",
+     "verdict": "absent"
+    },
+    {
+     "token": "gansxvavebit skhva qveqnebisgan",
+     "verdict": "absent"
+    },
+    {
+     "token": "the most painful miss on the list",
+     "verdict": "absent"
+    },
+    {
+     "token": "მოსწავლეთა შეფასების საერთაშორისო პროგრამის - PISA 2022 წლის ციკლის შედეგები გამოქვეყნდა",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "განსხვავებით სხვა ქვეყნებისგან",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "أوجعَ فائتٍ في القائمة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://naec.ge/post/list",
+   "pieces": [
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
+   ],
+   "observed": "2026-11-30",
+   "status": 200,
+   "note": "",
+   "ctype": "application/json;charset=utf-8",
+   "written_in": "latin:20098",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "saertashoriso kvlevebi da shepaseba - siakhleebi",
+     "verdict": "absent"
+    },
+    {
+     "token": "tamar memanishvili",
+     "verdict": "absent"
+    },
+    {
+     "token": "shepasebisa da gamotsdebis erovnuli tsentris direqtori",
+     "verdict": "absent"
+    },
+    {
+     "token": "ekaterine machitidze",
+     "verdict": "absent"
+    },
+    {
+     "token": "tsentris direqtoris moadgile",
+     "verdict": "absent"
+    },
+    {
+     "token": "საერთაშორისო კვლევები და შეფასება - სიახლეები",
+     "verdict": "absent"
+    },
+    {
+     "token": "თამარ მემანიშვილი",
+     "verdict": "absent"
+    },
+    {
+     "token": "შეფასებისა და გამოცდების ეროვნული ცენტრის დირექტორი",
+     "verdict": "absent"
+    },
+    {
+     "token": "ეკატერინე მაჩიტიძე",
+     "verdict": "absent"
+    },
+    {
+     "token": "ცენტრის დირექტორის მოადგილე",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
   },
   {
    "url": "https://nation.africa/kenya/news/education/-how-senior-school-slots-were-shared-5304094",
@@ -7160,13 +7398,11 @@
     "2026-11-26-qatar-pisa-2025-two-of-three:en",
     "2026-11-26-uae-pisa-2025-all-three-lists:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
-    "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-26-jordan-pisa-2025-counts-from-2022:ar",
     "2026-11-26-pisa-2025-three-lists-of-risers:ar",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
-    "2026-11-27-thailand-pisa-2025-fourth-list:ar",
-    "2026-11-28-mongolia-pisa-2025-second-cycle:ar"
+    "2026-11-27-thailand-pisa-2025-fourth-list:ar"
    ],
    "observed": "2026-11-30",
    "status": 403,
@@ -7204,7 +7440,6 @@
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
-    "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-26-jordan-pisa-2025-counts-from-2022:ar",
     "2026-11-26-pisa-2025-three-lists-of-risers:ar",
@@ -7213,7 +7448,6 @@
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
-    "2026-11-28-mongolia-pisa-2025-second-cycle:ar",
     "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
    "observed": "2026-11-30",
@@ -7230,15 +7464,15 @@
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
-    "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-28-uruguay-pisa-2025-own-account:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
-    "2026-11-28-mongolia-pisa-2025-second-cycle:ar",
-    "2026-11-28-uruguay-pisa-2025-own-account:ar"
+    "2026-11-28-uruguay-pisa-2025-own-account:ar",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
    ],
    "observed": "2026-11-30",
    "status": 403,
@@ -8029,27 +8263,50 @@
    "pieces": [
     "2026-07-07-singapore-psle-sbb:en"
    ],
-   "observed": "2026-11-08",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:4630",
+   "written_in": "latin:4398",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Mrs Grace Chua, principal of Pasir Ris Secondary School",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "But she noted that students are no longer grouping themselves by academic ability",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "Mr Mohamed Ashiq",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "year head of upper secondary level",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     }
    ],
    "state": "confirmed"
@@ -8060,7 +8317,7 @@
     "2026-09-01-sudan-cant-wait-to-learn:en",
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -8072,15 +8329,27 @@
     "2026-05-31-uruguay-eduia-lab-ceibal:en",
     "2026-05-31-uruguay-eduia-lab-ceibal:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:12181",
+   "written_in": "latin:11966",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "EduIA Lab: después del Plan Ceibal, Uruguay apuesta por la educación y el desarrollo de la inteligencia artificial",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "EduIA Lab: بعد خِطَّة سيبال، الأوروغواي تُراهن على التعليم وتطوير الذكاء الاصطناعي",
@@ -8096,15 +8365,31 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:8366",
+   "written_in": "latin:8352",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "País tem resultado pior de alfabetização em prova federal, mas MEC diz que exame não é indicador",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "is not the indicator",
@@ -8128,15 +8413,31 @@
    "pieces": [
     "2026-07-07-us-naep-honesty-gap:en"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:10640",
+   "written_in": "latin:10707",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "After declaring NAEP off-limits, Education Department cancels upcoming test",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     }
    ],
    "state": "confirmed"
@@ -8147,11 +8448,18 @@
     "2026-07-07-us-naep-honesty-gap:en",
     "2026-07-07-us-naep-honesty-gap:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:22290",
+   "written_in": "latin:22357",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Responding to post-pandemic norms, more states are lowering testing standards",
@@ -8171,11 +8479,18 @@
     "2026-07-07-rohingya-myanmar-curriculum:en",
     "2026-07-07-rohingya-myanmar-curriculum:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:6458",
+   "written_in": "latin:6531",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Education in Rohingya camps in disarray",
@@ -8195,11 +8510,17 @@
     "2026-07-07-lebanon-crisis-schooling:en",
     "2026-07-07-lebanon-crisis-schooling:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "arabic:4485",
+   "written_in": "arabic:4510",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Lebanon before a new educational map: 46% of pupils leaving private schools?",
@@ -8208,7 +8529,16 @@
     },
     {
      "token": "لبنان أمام خريطة تعليمية جديدة: 46% من التلامذة يتركون المدارس الخاصة؟",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     }
    ],
    "state": "confirmed"
@@ -8219,7 +8549,7 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",
@@ -8231,7 +8561,7 @@
     "2026-05-28-iraq-mosul-library:en",
     "2026-05-28-iraq-mosul-library:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -8243,7 +8573,7 @@
     "2026-05-28-iraq-mosul-library:en",
     "2026-05-28-iraq-mosul-library:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -8255,19 +8585,37 @@
     "2026-09-01-sudan-cant-wait-to-learn:en",
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-11-10",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:5398",
+   "written_in": "latin:5470",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "A game-based learning tool for children in conflict areas wins UNESCO Prize for innovation in education",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "Dr. Aiman Badri, from Ahfad University for Women (AUW) in Khartoum",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "أداةُ تعلُّمٍ قائمةٌ على اللعب للأطفال في مناطق النزاع تفوز بجائزة اليونسكو للابتكار في التعليم",
@@ -8288,7 +8636,7 @@
     "2026-07-07-chad-sudanese-refugee-schooling:en",
     "2026-07-07-chad-sudanese-refugee-schooling:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -8299,7 +8647,7 @@
    "pieces": [
     "2026-07-07-ukraine-wartime-schooling:en"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -8311,7 +8659,7 @@
     "2026-07-07-chad-sudanese-refugee-schooling:en",
     "2026-07-07-chad-sudanese-refugee-schooling:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -8323,11 +8671,17 @@
     "2026-07-07-rohingya-myanmar-curriculum:en",
     "2026-07-07-rohingya-myanmar-curriculum:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:5564",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Education of almost a quarter of a million Rohingya refugee children at risk",
@@ -8347,15 +8701,29 @@
     "2026-07-07-chad-sudanese-refugee-schooling:en",
     "2026-07-07-chad-sudanese-refugee-schooling:ar"
    ],
-   "observed": "2026-10-26",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:5946",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Close to 5,000 refugee students from Sudan finalize their Baccalaureate exams in Chad",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "قرابة 5,000 طالب لاجئ من السودان يُكملون امتحانات البكالوريا في تشاد",
@@ -8371,15 +8739,35 @@
     "2026-06-18-egypt-npda-arabic-literacy:en",
     "2026-06-18-egypt-npda-arabic-literacy:ar"
    ],
-   "observed": "2026-10-27",
+   "observed": "2026-11-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:11012",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
+     "token": "Egypt's National Literacy Mission",
+     "verdict": "found",
+     "form": "slug",
+     "forms": [
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "COUNTERFEIT"
+    },
+    {
      "token": "half a million students across 1,000 schools",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "مهمّة مصر القومية لمحو الأمية",
