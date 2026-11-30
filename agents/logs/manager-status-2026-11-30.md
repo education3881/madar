@@ -44,6 +44,17 @@ archive gates were cleared in advance. The full flip probe then found the half t
 **`qa_body_links` reds the build on a flipped piece nothing points at**, so the four reciprocal rails are a
 gate and not a convention.
 
+**Georgia's cell-8 bill was pre-paid in the same hour** — 86 quantities in 44 rows, both archive gates
+cleared, and an annotation reading *92 rows* reconciled with the *91 data rows* the piece now turns on.
+**Two of the three pieces on the board are one commit from being served, and neither commit has an unknown
+price.**
+
+**Item 172 measured rather than hypothesised:** the API credential died at **65.8 minutes** after answering
+normally at 58.3 — a fixed lifetime — and **`git push` was unaffected** at 66.5 minutes. A long run loses
+its instruments, not its ability to bank work. Item **175** raised: a flip probe must revert its flags
+before any register maintainer runs, because `served_dates --update` wrote two held pages into a served
+register during today's probe (removed by hand; register back to 168, `--check` OK).
+
 ## Queued for tomorrow
 1. **Mongolia: the flag, four reciprocal rails, the publish gate.** The 103-row bill is paid.
 2. Edition 07's slate: **5 of 9**, four owed by Thursday 4 December. Hong Kong is the cheapest next one.
