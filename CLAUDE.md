@@ -21,11 +21,12 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN
-   FLIGHT, WHICH IS ONE SHORT OF THE PLAN'S FLOOR AND SHORT BECAUSE SOMETHING SHIPPED. BOTH STAND AT 7 OF 8
-   OWING NOTHING BUT THEIR FLAGS, AND AS OF 2026-12-01 NEITHER WAITS ON A HELD SLUG, SO THE SERIAL RAIL
-   CHAIN IS GONE — NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN THE ORDER IT ITSELF
-   FIXED:** *(this clause read `THREE ROWS ARE IN FLIGHT … ALL THREE AT 7 OF 8` until the 2026-12-01 morning
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN
+   FLIGHT, THE PLAN'S FLOOR IS MET AGAIN INSIDE THE SAME RUN THAT BROKE IT BY SHIPPING, AND FOR THE FIRST
+   TIME ON THIS BOARD NOT ONE OF THE THREE WAITS ON A HELD SLUG — SO THERE IS NO CHAIN AT ALL RATHER THAN A
+   SHORT ONE. THE SERIAL RAIL CHAIN WAS NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN
+   THE ORDER IT ITSELF FIXED. TWO ROWS STAND AT 7 OF 8 OWING NOTHING BUT THEIR FLAGS AND THE THIRD WAS
+   COMMISSIONED ON 2026-12-01 AT 1 OF 8:** *(this clause read `THREE ROWS ARE IN FLIGHT … ALL THREE AT 7 OF 8` until the 2026-12-01 morning
    content run shipped Mongolia — **the SIXTH correction of this one clause in four days** — and before
    that `two at 7 of 8 …
    and one commissioned on 2026-11-30 at 1 of 8` until the 2026-11-30 DAILY run took Georgia from cell 5 to
@@ -60,7 +61,7 @@ Read on every run, in this order:
    earlier is paid by a run with slack.* Gate:
    `content-drafts/verdicts/2026-12-01-mongolia-pisa-2025-second-cycle-publish-gate.md`. Next is
    `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` for 2026-12-02 at 57, **its rail discharged by
-   Mongolia's flip**, and
+   Mongolia's flip**, then
    `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter` **at 7 of 8 since the evening of 2026-11-30, its
    flip cost measured at 86 annotation quantities, its rails naming no held slug, so it may flip on ANY
    day** — **a piece whose finding is a RANK the chapter does not print**: Georgia tops Table I.2.6 at +38 / +10 /
@@ -69,7 +70,28 @@ Read on every run, in this order:
    while the chapter prints no rank and names no first place — **though its cell-6 verification on 2026-11-30 found that Table I.2.1 holds exactly NINETY-ONE data rows in descending order of mean score, with Georgia 58th among them, so the minister's total is the chapter's OWN population and this desk had been about to report it absent on the evidence of a string search** (#163 again, read in the other direction: a string search cannot count rows) — and the centre that administers PISA in Georgia, which posted
    its PISA 2022 results on THAT cycle's launch day, has published nothing on this one. **It exists because a
    door this desk had called a WALL was reopened on the register's own JSON channel (#163, item 171), and
-   because a recorded `302 with no body` turned out to be a change of address.** Mongolia was taken from commission to its hero still in one run by the
+   because a recorded `302 with no body` turned out to be a change of address.** **AND THE THIRD ROW IS
+   `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, COMMISSIONED 2026-12-01 AT 1 OF 8 — THE FIRST PIECE
+   THIS PUBLICATION HAS EVER COMMISSIONED ON IRAQ**, a geography in scope since 2026-05-25 and never
+   covered, and the second row written under the 2026-11-29 binding so its rails name shipped slugs only.
+   **THE FINDING: Iraq's only presence in the chapter is `Kurdistan Region (Iraq)`, which the chapter
+   DISCUSSES in five passages of prose, twice at a superlative, while giving it a row in exactly ONE of its
+   fourteen tables** — I.2.1, mean **352**, **87th of 91**. **The mechanism is printed in a note to a FIGURE
+   and in no note to either TABLE:** two of the fourteen tables drop exactly six systems from I.2.1's
+   ninety-one, and the six are exactly the six the note to Figure I.2.3 names as having *used a paper-based
+   version of the PISA assessment* — a set identity derived here with no exception in either direction.
+   **And the counter-example is inside the same six: Cambodia sat on paper too and is in NINE of fourteen**,
+   because it also sat in 2022 — so paper removes the subscales and a first sitting removes every trend, two
+   separable mechanisms at once. **Its register is `https://gov.krd/moe-en/`, 200 and 43,825 bytes direct,
+   naming the Minister of Education with his post on a page whose three news items are all dated 16 May 2022
+   — met on the register, dated on the name, the Mongolia shape exactly.** **And the brief FORBIDS the
+   obvious sentence:** that register may not be called silent about PISA 2025 on the evidence of its own
+   search box, which prints *No results match your search.* for `?q=education` and `?q=OECD` as well —
+   **caught only by running a control query that had to succeed, which is #163 for the fifth time in a
+   week.** The same sweep found **`moeys.gov.kh` answering 200 with 266 bytes of `Request Rejected`** — *a
+   200 is not an answer, a body is* — and that **Oman, Kuwait and Bahrain have no row anywhere in the
+   chapter**, which is a candidate of its own and not this one.
+   `content-drafts/recon/2026-12-01-ed06-kurdistan-region-iraq-first-party-read.md`. Mongolia was taken from commission to its hero still in one run by the
    2026-11-28 evening content run — six cells then — **its cell 6 was closed by the 2026-11-29 morning content
    run, PASS with three corrections, so only the flag is left** (the 2026-09-06 rule, drafter is not
    verifier, was honoured). Mongolia is the first piece of this edition commissioned
