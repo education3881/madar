@@ -1,0 +1,43 @@
+# Manager status — 2026-11-30 (daily run)
+
+## Shipped
+**Nothing by this run, and the day's floor was already met.** `2026-11-28-uruguay-pisa-2025-own-account`
+was flipped by the morning content run at 02:06 UTC and serves **200 in both languages** (57,823 / 70,591
+bytes, checked against the origin). **Edition 06: 8 of 6**, the directive's target of seven passed, the
+floor of one a day met on all five days this edition has existed.
+
+## Advanced
+**`2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter`, cell 5 → cell 7 in one run.**
+
+- **Cell 6 — FAIL WITH ITEMS on the central claim, spine repaired in-run, RE-VERIFIED PASS.** Seven
+  corrections and one restatement. Nine registers re-fetched independently and nine reproduced, three of
+  them byte-identical. The finding: **Table I.2.1 has exactly 91 data rows and Georgia is the 58th**, so
+  the minister's *91 countries* is the chapter's own population — the draft was about to report it absent
+  on the evidence of a string search. Also: the chapter's *eight improvers* is a significance-filtered
+  count (12 positive, 8 marked); Georgia's ten-year mathematics +8 carries no mark; the EN frontmatter was
+  invalid YAML and would have red the next build; the AR body carried an elided masculine subject.
+- **Cell 7 — still, og card, Arabic display map, pair held with assets withheld.** Flip probe run early:
+  the two Arabic render gates are **clean over Georgian script**, the archive gate is cleared in advance,
+  and the flip will owe **86** annotation quantities.
+
+## Held, and why
+Three rows at **7 of 8**, all owing only their flags, by design rather than by delay: **Mongolia 2026-12-01**
+(cost 103), **Brunei 2026-12-02** (57, railed behind Mongolia), **Georgia free to flip any day** (86, rails
+name only shipped slugs). `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` stays parked to Edition 10.
+
+## Quality
+Build green in both homes, 40 of 43 gating. **Two gates red inside the run and both repaired in it** — the
+first by my own commit, which red `qa_register_shape` on `main` for four minutes and broke the 11-28
+binding. `served_dates` caught up to 168 entries; `qa_prior_publication` observed before building.
+
+## Learned
+**Ruling #164 — an observation register that gates nothing can still be served.** Refreshing the archive
+register to clear a gate for a *held* piece changed the bytes of **14 served pages**. It falsifies the
+operand of yesterday's forward question: *bytes changed since ship* is not a correction detector. Queue
+items **173** (the body/archive-date split) and **174** (every register declares whether a template reads
+it) raised.
+
+## Queued for tomorrow
+1. **Mongolia's flag first in the run, not last** — 103 provenance rows is the largest cost on the board.
+2. Edition 07's slate: **5 of 9**, four owed by Thursday 4 December. Hong Kong is the cheapest next one.
+3. Item 173 before anything is built on the correction count.
