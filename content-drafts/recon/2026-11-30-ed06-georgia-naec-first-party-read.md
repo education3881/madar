@@ -177,3 +177,95 @@ body that would publish a PISA reading — **do not answer this runner at all**.
 finding about Indonesia.** It is the same shape as §1's wall and the opposite outcome: there, a second
 channel existed and was found; here, five channels were tried and the register's document set stayed
 unenumerable. *Written down so the next run spends its time on the Georgian door and not on this one.*
+
+---
+
+# ADDENDUM, same run: owed reads 3 and 5 DISCHARGED, and read 5 CHANGED THE PIECE
+
+## Owed read 3 — the `PISA` sweep completed in served bytes. The negative is now exact.
+
+All three pages of `searchExpression=PISA` fetched direct and parsed (page 0 **17,544,327 B**, page 1
+**28,172,612 B** after a first attempt truncated at 25,962,063 B and was refetched, page 2 **154,367 B**):
+**24 distinct PISA-mentioning posts on `naec.ge`, and ZERO mention the 2025 cycle.** The newest of all
+twenty-four is **id 3087, 5 December 2023** — the PISA 2022 results. The whole corpus spans 2016 to 2023.
+
+**So the claim is no longer the narrow one §6 licensed.** It is not merely that the dedicated category's
+newest post is three years old; it is that **the register's entire PISA corpus stops on 5 December 2023**,
+on a register whose newest post of any kind is 27 November 2026.
+
+## Owed read 5 — `mes.gov.ge` ANSWERS TODAY, and it is the reason this file's §4 heading is wrong
+
+The 11-28 test recorded `mes.gov.ge` as **302 with no body**. Re-tested today, per #159's family, and it is
+**200**: it redirects to a **different host**, `https://mesy.gov.ge/ka` — the Ministry of Education, Science
+and Youth — serving **322,300 bytes, 7,336 characters** of real Georgian text, sha256
+`c663546a778e6fdd24118dc1118f36ef`. **Not a wall.** *A 302 was read as a closed door when it was a change of
+address.* The ministry's own front page links `naec.ge` directly, which is how the two registers are related.
+
+Its news archive is `/ka/siakhleebi`, **389 pages at 21 items a page**. Pages 1 to 16 were swept direct —
+**18 November 2026 back to 13 May 2026**, the whole launch window and four months before it:
+
+| Pages | Window covered | `pisa` occurrences |
+|---|---|---|
+| 1–7 | **10 September to 18 November 2026** | **0** |
+| **8** | **26 August to 10 September 2026** | **5** |
+| 9–16 | 13 May to 4 August 2026 | **0** |
+
+**ONE item, on the launch day, and nothing in the 83 days since.** `/ka/siakhleebi/8087`, fetched direct —
+**200, 200,122 bytes**, sha256 `d94a2ce39ff161e925547fb95058bdc948d323ce12a7e671ce2f8e265fe954c9`,
+`created_at` **2026-09-08T02:07:06+04:00**, headline date *8 სექტემბერი, 2026*:
+
+> **გივი მიქანაძემ ბრატისლავაში PISA 2025-ის კვლევის შედეგების საერთაშორისო რეგიონულ პრეზენტაციაზე
+> საქართველოს პროგრესსა და მიღწეულ შედეგებზე ისაუბრა**
+
+The item is a quoted statement by **გივი მიქანაძე — საქართველოს განათლების, მეცნიერებისა და ახალგაზრდობის
+მინისტრი** (Givi Mikanadze, Minister of Education, Science and Youth of Georgia), speaking at the PISA 2025
+international regional presentation in Bratislava. **A third named human, with his post, in the present
+tense, on a live non-OECD register read direct.** What he says, in the register's own words:
+
+- *,,ჩვენმა ქვეყანამ ყველა ძირითად სფეროში გააუმჯობესა მაჩვენებლები"* — improved in every main area;
+- *მათემატიკასა და საბუნებისმეტყველო საგნებში ბოლო ათწლეულის განმავლობაში მიაღწია საუკეთესო შედეგს* — its
+  best result of the last decade in mathematics and science;
+- **„რითაც კვლევაში მონაწილე მსოფლიოს 91 ქვეყანას შორის რეიტინგში პირველ ადგილს იკავებს"** — **by which it
+  takes FIRST PLACE in the ranking among the 91 countries of the world participating in the study**;
+- *თუმცა ჩვენი ქვეყნის შედეგები ჯერ კიდევ ჩამოუვარდება საერთაშორისო საშუალოს* — **however our country's
+  results still fall below the international average** — the minister's own hedge, which travels with the
+  claim (house rule: the hedge in the citation appears in the sentence that uses it);
+- on equity, that social status influences achievement less in Georgia than the international indicator;
+- and that **the PISA Governing Board will meet in Batumi in 2027**.
+
+## WHAT THIS DOES TO THE PIECE: it stops being about silence and becomes about a RANK
+
+**The chapter prints no ranks.** That is this desk's own established reading, re-derived at the Brunei cell-6
+verdict of 2026-11-29 by parsing all fourteen numbered tables: *"**Ranks:** the chapter prints none, and the
+draft writes none as its own."* Table I.2.1 gives a mean plus the systems a system is not statistically
+different from — the OECD's deliberate refusal to print a league position.
+
+**What Georgia IS first in, on this desk's own parse of Table I.2.6, is the CHANGE in science: +38, the top
+row of a table that is ranked by exactly that.** So there is a real first place and it is a first place in a
+change, over a comparison the table names, and not a position in a ranking of 91 countries.
+
+**The piece is therefore: a first-place claim, made by a named minister on the launch day, about a cycle
+that the body which administers PISA in Georgia has still not mentioned.** The two Georgian registers split
+clean down the middle, and both halves are measured:
+
+| Register | On PISA 2022 | On PISA 2025 |
+|---|---|---|
+| `mesy.gov.ge` (the ministry) | — not swept for 2023 | **one item, on the launch day, 2026-09-08**, then nothing in 83 days |
+| `naec.ge` (the centre that runs PISA in Georgia) | **posted the results on the launch day, 2023-12-05** | **nothing. 24 PISA posts, newest 2023-12-05** |
+
+*The centre that published last cycle's results on the day they came out has published nothing on this one,
+and the minister announced a first place from Bratislava.* **Neither half of that is an accusation and the
+piece makes none**: nothing read today states a reason, and none is supplied (owed read 4 stands).
+
+## Owed reads that REMAIN after this addendum
+
+1. **The 91 figure** — the minister's participant count. The chapter's own participation figure must be read
+   before the sentence is written; the 2022 post says *81 countries and economies* for that cycle, so 91 is
+   a number to verify and not to carry.
+2. **Georgia's I.2.6 row and its rank in that table re-read from the chapter capture**, not carried from §5.
+3. **Whether the ministry's 2023 register also posted on the PISA 2022 launch day** — pages beyond 16 were
+   not swept, so the ministry's 2022 behaviour is UNKNOWN and must not be implied. *The table above says
+   "not swept" rather than "nothing", which is the whole of #163 in one cell.*
+4. **Every Georgian span re-quoted character by character** from the two hashed documents. Georgian is
+   quoted in Georgian.
+5. **No claim about why**, unchanged.
