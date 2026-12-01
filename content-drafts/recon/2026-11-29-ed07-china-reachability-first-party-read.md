@@ -356,3 +356,86 @@ about its own authorship.*
 2026-12-04**, with two content runs and three dailies between now and then. The municipal gap §7.1 named is
 closed by E's third register; **Hong Kong is open and unused**, and it is the cheapest of the four still
 owed because it serves English directly. Macao is **untested, not walled.**
+
+---
+
+# §9. HONG KONG AND MACAO, THE TWO DOORS §8.3 NAMED AS CHEAPEST AND UNTESTED — the 2026-12-02 daily run
+
+**Read DIRECT from this runner on 2026-12-02. §8.3 said *Hong Kong is open and unused, and it is the
+cheapest of the four still owed because it serves English directly*, and *Macao is untested, not walled.*
+Both statements are now measured. One is right. The other is right about the status code and wrong about
+what a status code means.**
+
+**NO SIXTH CANDIDATE IS ANCHORED BY THIS SECTION, AND THAT IS THE HONEST RESULT RATHER THAN A SHORT RUN.**
+What is anchored is the pair of doors and two dead leads, written down so the next run does not re-walk
+them. *A recon section that anchors nothing still saves the run after it the hour it would have spent
+finding out.*
+
+## 9.1 The doors
+
+| Door | Status | Bytes | Extracted text | Reading |
+|---|---|---|---|---|
+| `https://www.edb.gov.hk/en/` | **200** | 348,802 | **24,493 chars** | **OPEN AND WHOLE.** English served direct, no redirect, and the page is a document rather than a shell |
+| `https://www.hkeaa.edu.hk/en/` | **200** | 70,602 | 8,932 chars | **OPEN.** The examinations authority, English direct |
+| `https://www.edb.gov.hk/en/sch-admin/policy-doc/audit-report/index.html` | **200** | 279,840 | whole | **OPEN** — and see §9.3 |
+| `https://www.dsedj.gov.mo/en/` | **302** → 200 | 239 → **3,040** | — | **A FALSE 200. See §9.2** |
+| `https://www.dsedj.gov.mo/` | **301** | 162 | — | same destination |
+| `https://portal.dsedj.gov.mo/webdsejspace/internet/Inter_main_page.jsp` | **200** | 83,202 | **636 chars** | **A SHELL.** The real address, and a JS frame |
+| `https://www.gov.mo/en/` | **200** | 108,831 | 7,006 chars | largely a shell |
+| `https://www.hkpisa.fed.cuhk.edu.hk/` | **no answer at all** (curl exit, 0 bytes) | — | — | does not resolve for this runner |
+
+**THE HONG KONG DOOR CLEARS THE EDITOR'S STANDING CONDITION ON ITS OWN LANDING PAGE.** `edb.gov.hk/en/`
+names, in the present tense, in its own welcome text: **`Dr Choi Yuk-lin, JP` · `Secretary for
+Education`**. A named human with a post, on a live register, read direct, in English — and §3 of this recon
+already established that the national ministry authorises its minister's name in **both** of this
+publication's languages. So Edition 07 has two registers that solve #101 rather than merely surviving it.
+
+## 9.2 MACAO: A 302 INTO A 404 THAT IS SERVED AT 200
+
+`www.dsedj.gov.mo/en/` answers **302** and the redirect resolves to
+`https://www.dsedj.gov.mo/~webdsej/errorpage/err404.html` — **an error page served with status 200**, 3,040
+bytes. The bureau's actual register is at a third address,
+`portal.dsedj.gov.mo/webdsejspace/internet/Inter_main_page.jsp`, which answers 200 at 83,202 bytes.
+
+**So a door test that followed redirects and read the final status code would have written `Macao: 200,
+reachable` in this table, and it would have been wrong twice over** — wrong that the address answers, and
+wrong that the body is a register. *`moeys.gov.kh` served 266 bytes of `Request Rejected` at 200 and taught
+this desk that a 200 is not an answer, a body is (2026-12-01). Macao is the same lesson with the refusal
+dressed as a redirect instead of as a WAF, and it is the THIRD register in four days to teach it* — after
+Cambodia and after `gov.krd`'s search box, which answers every query with a negative.
+
+**And the portal, which is the right address, is a SHELL:** 83,202 bytes yielding **636 characters** of
+extracted text. That is `eec.mn` and `www.moe.gov.cn` exactly — the shape §2 of this recon measured for
+the national register, *front pages are shells while article pages are whole*. **A keyword sweep of
+Macao's portal front page would report a bureau that publishes nothing.** Macao is therefore **not
+walled**, as §8.3 guessed, and **not cheap** either: it is reachable at an address that must be known in
+advance, and readable only one article page at a time.
+
+## 9.3 TWO DEAD LEADS, WRITTEN DOWN BECAUSE BOTH LOOKED ALIVE
+
+**Lead 1 — a press release guessed from a date pattern.** This desk constructed
+`info.gov.hk/gia/general/202609/08/P2026090800123.htm` on the shape of a Hong Kong government press-release
+address and the PISA 2025 launch date, and `edb.gov.hk/en/about-edb/press/pressrelease/index.html` on the
+shape of the site. **Both 404.** *A URL built from a pattern is not a register, and ruling #41 — read the
+register, never cite from a result list — has a sibling this run just earned: never cite from an address
+you composed yourself.* Nothing was written on either; the 404s are the whole record.
+
+**Lead 2 — a first-party audit whose title hides its date.** The EDB landing page lists, under *Policy
+Documents*, **`Director of Audit's Report No. 39 on Primary Education – The Administration of Primary
+Schools`** together with the Public Accounts Committee's supplemental report. Read in full it would be a
+strong Edition 07 candidate: a named state audit of how primary schools are run, first-party, in English.
+**It is from 2002-03.** Its own PDF links give it away — `legco.gov.hk/yr02-03/...` — and the title carries
+no year at all. *A document's age is not in its title, and a candidate anchored on a title is anchored on
+nothing.* This is ruling #49's shape pointed at a date instead of a superlative: **the body is read before
+the piece is commissioned, not after.**
+
+## 9.4 Where the slate stands, counted against the population and not against yesterday
+
+**FIVE of nine anchored, unchanged by this section** — A and B (§4), C and D (§7), E (§8). **FOUR still
+owed by Thursday 2026-12-04**, with two content runs and one daily between now and then.
+
+**What this section changes is the cost of the four, not their number.** Hong Kong is the open door it was
+said to be and is now also a named human in English, so a candidate anchored there needs a document and
+not a door. Macao needs an address list before it needs anything else. **And the two cheapest-looking
+routes into Hong Kong — a dated press release and a listed policy document — are both closed, which is
+why this section exists at all.**
