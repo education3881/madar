@@ -128,8 +128,21 @@ BOTH AT 4 OF 8, OWING THE ARABIC EDITOR'S GATE:**
 calendar day by two runs**, whose rails name no held slug **by construction**, so it may flip on any day —
 its flip cost 86 annotation quantities and **44 of its rows really are on disk, paid on 11-30**, which is
 the distinction the Brunei flip had to learn today — and
-`2026-12-01-iraq-pisa-2025-one-table-of-fourteen` at **4 of 8**, the SECOND row of
-this edition written under the 2026-11-29 binding, and
+`2026-12-01-iraq-pisa-2025-one-table-of-fourteen` at **5 of 8** since the 2026-12-02 daily run, the SECOND
+row of this edition written under the 2026-11-29 binding — **its Arabic Editor's gate APPROVED WITH TWO
+CORRECTIONS AND ONE ADDITION, and the addition is a finding rather than a repair**: this desk walked the
+`gov.krd/arabic/search/` tree that the English edition's own annotation says in writing was NOT walked, and
+it answers **200 at 25,945 bytes** with **the ENGLISH sentence** «No results match your search.» for the
+Arabic query `?q=بيزا`, for the Arabic control `?q=التعليم` and for the Latin `?q=PISA` alike. *A trilingual
+register's Arabic search tree negates an Arabic query in English, and negates every query* — #163 for the
+seventh time in a week and **the first time in Arabic**, and #86's bound met in the direction #86 names,
+on evidence the English edition disclaimed. **And standing-queue item 173 got its first adjudicated
+instance, in the affirmative**: the one Arabic quoted span here that carries tashkeel carries the
+REGISTER'S OWN, three tanwīn marks verbatim in the live page — which is why that row was written as a
+population to triage and not as a defect count. AR 1,646 words against EN 1,710, a ratio of **0.96** above
+the corpus's whole observed range, and the ratio is the addition rather than padding. **Its flip cost is
+now STALE BY CONSTRUCTION and must be re-measured, not re-quoted** — the gate added a source entry, and
+this morning's Brunei flip was three red gates on a bill two artefacts called pre-paid. And
 `2026-12-01-kurdistan-region-three-registers-one-ministry` at **4 of 8**, the THIRD, which came out of the
 Iraq row's own cell 4 rather than from a slate or a door sweep. **The board is three rows deep and NO row
 owes a cell that another row has to supply**, which is the first time this edition has been able to say
