@@ -71,8 +71,9 @@ Read on every run, in this order:
    its PISA 2022 results on THAT cycle's launch day, has published nothing on this one. **It exists because a
    door this desk had called a WALL was reopened on the register's own JSON channel (#163, item 171), and
    because a recorded `302 with no body` turned out to be a change of address.** **AND THE THIRD ROW IS
-   `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, COMMISSIONED, DRAFTED AND JUDGED 2026-12-01, AT 3 OF 8**
-   (Editor PASS with two repairs in-run), the second row written under the
+   `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, COMMISSIONED, DRAFTED, JUDGED AND COMPOSED IN ARABIC ON
+   2026-12-01, AT 4 OF 8** (Editor PASS with two repairs in-run; cell 4 by the evening content run), the
+   second row written under the
    2026-11-29 binding so its rails name shipped slugs only. **IT IS NOT THE FIRST PIECE ON IRAQ AND FIVE
    ARTEFACTS SAID IT WAS.** *(This clause read `THE FIRST PIECE THIS PUBLICATION HAS EVER COMMISSIONED ON
    IRAQ, a geography in scope since 2026-05-25 and never covered` until the evening content run checked it:
