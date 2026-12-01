@@ -54,7 +54,7 @@ sources:
     url: "https://gov.krd/moe/"
   - title: "Kurdistan Regional Government, Ministry of Education - the ministry's own ARABIC landing page, read in served text 2026-12-01 directly from this runner: 200, 42,427 bytes, 1,679 characters of extracted text, extracted-text sha256 7608e8bfa5f0ee82e5379712... NO BYTE sha256 IS DECLARED, same measured cause. CITED FOR: its three news items, dated '23 تشرين الأول 2022', '18 تشرين الأول 2022' and '11 نيسان 2022', that is 23 and 18 October 2022 and 11 April 2022, the newest of which concerns the Minister of Education opening two schools in the Bazian district; and the fact that both this page and the Kurdish one carry the office in their news items - وزير التربية, وەزیری پەروەردە - with no name beside it, where the English page names the minister three times. THE MANDATE SENTENCE ON THIS PAGE IS NOT A RENDERING OF THE ENGLISH ONE AND IS QUOTED IN FULL IN THE ARABIC EDITION OF THIS PIECE, where it is a first-party register in the edition's own language rather than a translation: «تعمل وزارة التربية في حكومة إقليم كوردستان على تطوير القطاع التربوي في الإقليم وإعداد جيل متطور ذي عقل وتفكير عالٍ ليلعب دوراً كبيراً في بناء المجتمع وتعزيز النتاج العلمي والفني والتقني في شتى مراحل الحياة». The institution's own Arabic name is وزارة التربية within حكومة إقليم كوردستان, and the Arabic edition uses the register's own spelling كوردستان rather than a normalised one. The archive behind this page's 'more' link was NOT walked."
     url: "https://gov.krd/moe-ar/"
-  - title: "Kurdistan Regional Government - the site's own search endpoint, queried 2026-12-01 directly from this runner. CITED AS AN INSTRUMENT THAT DOES NOT WORK, WHICH IS WHY THIS PIECE MAKES NO CLAIM THAT THE REGISTER IS SILENT ABOUT PISA 2025. The query ?q=PISA answers 200 and prints, in the page's own words, 'No results match your search.' - and so do ?q=education, ?q=OECD and ?q=exam, three control queries run precisely because a negative result is worthless until a query that must succeed has been shown to succeed. A search facility that returns the same explicit negative for every query, including the subject of the ministry it belongs to, reports nothing about the world; its silence is the instrument's and not the register's, which is ruling #163. The Kurdish and Arabic trees of this register were NOT walked in this run, and the piece therefore says only what it read on three named pages."
+  - title: "Kurdistan Regional Government - the site's own search endpoint, queried 2026-12-01 directly from this runner. CITED AS AN INSTRUMENT THAT DOES NOT WORK, WHICH IS WHY THIS PIECE MAKES NO CLAIM THAT THE REGISTER IS SILENT ABOUT PISA 2025. The query ?q=PISA answers 200 and prints, in the page's own words, 'No results match your search.' - and so do ?q=education, ?q=OECD and ?q=exam, three control queries run precisely because a negative result is worthless until a query that must succeed has been shown to succeed. RE-RUN AT COMPOSE TIME ON 2026-12-01 AND THE READING IS SHARPER THAN THE ONE CELL 2 RECORDED: all four queries answered 200 at an IDENTICAL 26,059 bytes, so the endpoint serves one page whatever is asked of it, and the negative is a property of that page rather than an answer about the query. A search facility that returns the same explicit negative for every query, including the subject of the ministry it belongs to, reports nothing about the world; its silence is the instrument's and not the register's, which is ruling #163. The Kurdish and Arabic trees of this register were NOT walked in this run, and the piece therefore says only what it read on three named pages."
     url: "https://gov.krd/english/search/?q=PISA"
 
 ---
@@ -91,7 +91,7 @@ appears in the lists belonging to **Morocco** at 358, **Paraguay** at 355, **Gua
 Outside the tables the same system is discussed in **five separate passages**, and two of them are
 superlatives.
 
-On gender, the chapter writes that **"the widest gaps in science performance in favour of girls (about 20
+On gender, the chapter writes: **"The widest gaps in science performance in favour of girls (about 20
 score points or more) were observed in North Macedonia, Jordan, Slovenia, Finland, Mongolia, Bulgaria, the
 Kurdistan Region (Iraq) and the Palestinian Authority, (in ascending order)"** — eight systems, and the
 Kurdistan Region (Iraq) is seventh of the eight as the chapter orders them. The band is the register's own;
@@ -184,8 +184,8 @@ rather than inside a piece about a table.
 
 **This piece does not say that the register is silent about PISA 2025, and it is worth being exact about
 why.** The site's search box answers `?q=PISA` with **"No results match your search."** — and it answers
-`?q=education`, `?q=OECD` and `?q=exam` with the same sentence, so it returns that negative for every query
-put to it and is evidence about nothing. What was read is five pages by URL across three language
+`?q=education`, `?q=OECD` and `?q=exam` with the same sentence — all four at an identical **26,059 bytes** —
+so it returns that negative for every query put to it and is evidence about nothing. What was read is five pages by URL across three language
 trees, carrying nine news items. None of the nine mentions the assessment, and the newest of them predates
 its publication. The archives behind each tree's *more* link were not walked, so what is reported here is
 nine items on three pages and not the contents of a ministry.
