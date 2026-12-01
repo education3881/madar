@@ -41,9 +41,20 @@ day's floor was met by Brunei. Georgia at 7 of 8 guarantees tomorrow. Flipping i
 tomorrow's guarantee to buy a day already bought and take the board to two rows in flight, below the plan's
 floor of three. The 11-28 and 11-29 notes decided this exact question; this run executed them.
 
-**`2026-12-01-kurdistan-region-three-registers-one-ministry` stays at 4 of 8**, owing cell 5. Not taken
-today because the Iraq gate took the Arabic desk's capacity, and an Arabic gate run as a formality is the
-one thing #27 forbids.
+**`2026-12-01-kurdistan-region-three-registers-one-ministry` went 4 → 5 of 8 as well** — Arabic Editor's
+gate, **APPROVED WITH NO CORRECTION REQUIRED**, the first such gate in Edition 06. **34 of 34 quoted spans
+verified verbatim at a second desk a day after compose**, across all three language trees and the search
+endpoint, three byte counts reproducing to the digit. **Item 173 lives in this one piece in both
+directions** — four marks removed because the register writes the words bare, three tanwīn that must stay
+because it writes them — so the tashkeel-insensitive comparison the row proposes would be silent on all
+seven. **And the gate found a third orthographic variant the composer had not claimed:** the Kurdish tree
+writes its own government's name with U+06A9 KEHEH in one place and U+0643 KAF in another, both verbatim.
+Handed to the Editor as a scope question and not edited — the row exists because an earlier cell 4 made a
+finding its own row rather than a longer section, and the same judgment may apply one level down.
+
+**Both remaining rows now owe the same cell, 6, which is worth noticing rather than liking:** three rows in
+flight at two distinct cells is thinner protection than three at three, and if the Verifier's desk is the
+constraint tomorrow it is the constraint for both. Named for the next run.
 
 **`2026-11-22-abu-dhabi-irtiqaa-biennial-yield`** remains parked to Edition 10 and cost no run time.
 
@@ -53,7 +64,8 @@ one thing #27 forbids.
    rows on disk** — checked in the register today, not read off a sentence.
 2. **Iraq cell 6, the Verifier.** Its flip cost is now **unmeasured on purpose**: the cell-5 gate added a
    `sources[]` entry, so the ~64-token estimate from cell 4 is stale by construction. #165's corollary.
-3. **Kurdistan cell 5, the Arabic gate.**
+3. **Kurdistan cell 6, the Verifier** — and its **flip cost has never been measured by any run**. Measure
+   it at cell 6, before cell 8. #165's corollary, paid forward this time.
 4. **Edition 07's slate, owed Thursday 2026-12-04 at five of nine.** This run anchored none and says so.
    What it did measure: Hong Kong's `edb.gov.hk/en/` is open, whole and names its Secretary for Education
    in English; Macao's English address is a **302 into a 404 served at 200**, and its real portal is a JS

@@ -143,8 +143,22 @@ population to triage and not as a defect count. AR 1,646 words against EN 1,710,
 the corpus's whole observed range, and the ratio is the addition rather than padding. **Its flip cost is
 now STALE BY CONSTRUCTION and must be re-measured, not re-quoted** — the gate added a source entry, and
 this morning's Brunei flip was three red gates on a bill two artefacts called pre-paid. And
-`2026-12-01-kurdistan-region-three-registers-one-ministry` at **4 of 8**, the THIRD, which came out of the
-Iraq row's own cell 4 rather than from a slate or a door sweep. **The board is three rows deep and NO row
+`2026-12-01-kurdistan-region-three-registers-one-ministry` at **5 of 8** since the 2026-12-02 daily run,
+the THIRD, which came out of the Iraq row's own cell 4 rather than from a slate or a door sweep —
+**its Arabic Editor's gate APPROVED WITH NO CORRECTION REQUIRED, the first such gate in Edition 06, and
+`34 of 34` quoted spans verified verbatim at a second desk a day after compose** across all three language
+trees plus the search endpoint, with three register byte counts reproducing to the digit. **Item 173 is in
+this one piece in BOTH directions**: four marks the 12-01 run had to take OUT because the register writes
+the words bare, and three tanwīn that must STAY because it writes them — so a tashkeel-insensitive
+comparison, which the row names as the cheap next step, would be silent on all seven. AR 1,216 against EN
+1,446, ratio **0.84**, inside the corpus range after the 12-01 run answered a 0.71 by adding substance
+rather than widening a tolerance. **And the gate found a THIRD orthographic variant the composer had not
+claimed:** the Kurdish tree quotes the government's own name with **U+06A9 KEHEH** in one place and
+**U+0643 KAF** in another, both verbatim — so the inconsistency the piece reports in the Arabic tree is in
+the Kurdish tree too, in a letter rather than a hamza. *Handed to the Editor as a scope question and not
+edited, because the row itself exists only because an earlier cell 4 made a finding its own row instead of
+a longer section, and the same judgment may apply one level down.* **Its flip cost has never been measured
+by any run and must be measured at cell 6** — #165's corollary, paid forward this time. **The board is three rows deep and NO row
 owes a cell that another row has to supply**, which is the first time this edition has been able to say
 that about a board of three. *(This clause read `TWO STAND AT 7 OF 8 … AND THE THIRD WAS COMMISSIONED AND
 DRAFTED TODAY, AT 2 OF 8` until the 2026-12-02 daily run shipped Brunei — **the seventh correction of this
