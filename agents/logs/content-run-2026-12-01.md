@@ -147,6 +147,33 @@ was inside the reading list, and the check was one `grep` on `^country:` over on
 for itself twice: the Mosul piece became the Iraq row's **fifth rail**, and the only other Iraq this
 publication holds became a rail on the new row too.
 
+**WHAT MOVED CELL, THREE: THE NEW ROW WENT TO 4 OF 8 IN THE SAME RUN, AND ITS ARABIC EDITION CAUGHT THE
+DAY'S THIRD QUOTATION DEFECT IN THIS DESK'S OWN HAND.** AR at **1,191 words**, 34 quoted spans all verbatim.
+**The AR/EN ratio was measured against the served corpus rather than excused:** the first composition came in
+at **0.71** of the English, against a median of **0.82** and a range of **0.77 to 0.91** over the twelve
+served November pairs — below the whole observed range, so *Arabic is denser* is refuted by the corpus
+itself. Two passages of substance were added, both things the English edition cannot do: what each mandate
+sentence grammatically takes as the object of the ministry's work (`إعداد جيل`, a generation of people,
+against `conditions`, an environment) and the hamza variant inside the Arabic page's own `<title>`. Final
+ratio **0.83**. *A length ratio is not a quality measure, but a ratio outside the corpus's entire range is a
+question — and the answer was that the Arabic was short of substance, not efficiently dense.*
+
+**AND THE THIRD DEFECT RUNS THE OTHER WAY, WHICH IS THE DAY'S SHARPEST LESSON.** Four quoted spans in the
+fresh Arabic had the house's light tashkeel folded **IN** where the register writes the words bare —
+`«إعدادُ جيل»` for `«إعداد جيل»`, `«شتّى»` for `«شتى»`, `«التربويّ»` for `«التربوي»`, `«متطوّر»` for
+`«متطور»` — and two of this desk's own English glosses sat **inside** quotation marks, attributing to the
+register Arabic it never wrote. All six repaired before the commit. **Uruguay folded diacritics OUT on
+11-30; the Iraq annotation folded a dot OUT this morning; this run folded tashkeel IN tonight. The direction
+reverses and the rule does not: a quotation is somebody else's bytes, and a house habit stops at the
+quotation mark.** It was caught only because the byte comparison was run on the **Arabic** edition as well
+as the English; had only the English been compared, it would have shipped. **Raised as standing-queue item
+173 at OPEN's head — 230 of 456 served Arabic quoted spans carry tashkeel, and that is a POPULATION TO
+TRIAGE, explicitly NOT a defect count**, because at least three legitimate classes sit inside it and
+deciding any single instance needs the register's own bytes beside it. Asserting 230 would be #163 inverted,
+and calling the other 226 clean would be #163 the usual way round. The row names the cheap next step — a
+tashkeel-insensitive comparison inside `qa_citation_identity`'s existing Arabic path — and **the content run
+raises it without building it**, per the 2026-11-26 directive.
+
 **WHAT IS NEXT, IN ORDER.** (1) **`2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` flips 2026-12-02** —
 free, gate-ready, flip cost 57 annotation quantities pre-paid on 11-30. (2) **Iraq cell 5, the Arabic
 Editor's gate**, which this run deliberately did **not** take: it composed cell 4, and the Arabic Editor's
@@ -154,5 +181,7 @@ gate is a second channel or it is nothing (#27). (3) **Georgia's flag**, free on
 cell 4.** (5) **Edition 07's slate, owed Thursday 2026-12-04 at five of nine anchored** — still the standing
 recon debt, and this run added to Edition 06's depth instead because the board was below its floor of three
 when the run began. **Board at close: FOUR rows in flight — Brunei 7/8, Georgia 7/8, Iraq 4/8, Kurdistan
-3/8 — and not one of them waits on a held slug.** Edition 06 stands at **9 of 6** with five days of window
+4/8 — and not one of them waits on a held slug.** Build re-run at the close: **exit 0, all twelve build-job
+gates green against this tree's `dist`**, which is the 2026-11-28 lesson honoured — that day a content run's
+closing commit red the build on `main` and took an already-served piece off the origin for eleven hours. Edition 06 stands at **9 of 6** with five days of window
 left and the daily floor met on all six days it has existed.

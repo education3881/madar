@@ -75,7 +75,7 @@ Read on every run, in this order:
    2026-12-01, AT 4 OF 8** (Editor PASS with two repairs in-run; cell 4 by the evening content run), the
    second row written under the
    2026-11-29 binding so its rails name shipped slugs only. **AND A FOURTH ROW WAS COMMISSIONED THE SAME
-   EVENING, `2026-12-01-kurdistan-region-three-registers-one-ministry`, TAKEN TO 3 OF 8 IN THE SAME RUN, WHICH PUTS
+   EVENING, `2026-12-01-kurdistan-region-three-registers-one-ministry`, TAKEN TO 4 OF 8 IN THE SAME RUN, WHICH PUTS
    THE BOARD BACK ABOVE THE PLAN'S FLOOR OF THREE — and it came out of ANOTHER PIECE'S CELL 4 rather than from a slate or a
    door sweep.** The Iraq row's compose-time walk of `gov.krd`, run to satisfy its own brief's ruling 4,
    found that **one ministry publishes in three languages, the three landing pages carry three different
