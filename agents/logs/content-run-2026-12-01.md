@@ -22,8 +22,10 @@ claim to.** The strand at the close is **five commits**.
 **MOVED CELL: `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, commissioned, drafted and JUDGED in this
 run, 0 to 3 of 8** — recon, Editor's brief, EN draft and the Editor's five-test verdict, **PASS with two
 repairs applied in-run**, body now **1,446 words** over four annotated registers. **It is the
-first piece this publication has ever commissioned on Iraq**, a geography in scope since 2026-05-25, and the
-second row written under the 2026-11-29 binding, so its four rails name **shipped slugs only** and the board
+first piece this publication has commissioned on Iraqi SCHOOLING** — *(this line read `the first piece this
+publication has ever commissioned on Iraq`, and the evening run found `2026-05-28-iraq-mosul-library`,
+Edition 01, served; see that run's entry below)* — and the
+second row written under the 2026-11-29 binding, so its rails name **shipped slugs only** and the board
 now holds three rows of which **not one waits on a held slug** — no chain at all rather than a short one.
 **THE FINDING: Iraq's only presence in the OECD's performance chapter is `Kurdistan Region (Iraq)`, which the
 chapter DISCUSSES in five passages of prose, twice at a superlative, while giving it a row in exactly ONE of

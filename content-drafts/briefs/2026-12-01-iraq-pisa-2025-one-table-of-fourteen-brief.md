@@ -39,7 +39,20 @@ date.
 
 ## 1. The frame
 
-**Iraq is in scope (added 2026-05-25 by the founder) and this publication has never covered it.** Iraq's
+**CORRECTED 2026-12-01 AT CELL 4, AND THE CORRECTION IS THIS BRIEF'S OWN: Iraq is in scope (added
+2026-05-25 by the founder) and this publication HAS covered it, once.** This line read *and this publication
+has never covered it* when the brief was written, and that is **false**:
+`2026-05-28-iraq-mosul-library`, *"The library reopened on a Saturday in February"*, shipped on
+**2026-05-28** in **Edition 01**, `country: Iraq`, approved in both editions, and it is served today. So
+what this piece is, exactly: **the first Madār piece on Iraqi SCHOOLING, the first to read an Iraqi
+government register, and the first Iraq piece in 187 days** — Edition 01's was about the reopening of
+**Mosul University's Central Library**, a university library and a cultural-infrastructure rebuild, not a
+school system. *The novelty claim was weaker than the brief said and the piece is not weaker at all; what
+was lost is a superlative nobody checked.* **And the check was one `grep` on `^country:` over a directory
+the commissioning run had already opened** — the same run read `agents/07_arabic_editor.md`, which names
+*"the Iraq Mosul piece"* in its own founding note, so the contradiction was inside the skill's own reading
+list. **A geography's coverage is a derivable fact and was asserted from memory instead** (#57's shape, one
+field over: counted against a recollection rather than against the population). Iraq's
 only presence in the OECD's PISA 2025 performance chapter is **the Kurdistan Region (Iraq)**, and the
 finding is a structural one of the kind this edition has been built on:
 
@@ -192,6 +205,14 @@ chain from the moment it is commissioned and may flip on any day its gate closes
 - `2026-11-26-jordan-pisa-2025-counts-from-2022` — the in-scope MENA neighbour, and a system named in the
   same eight-system gender list.
 - `2026-11-26-pisa-2025-three-lists-of-risers` — the edition's opener.
+- **`2026-05-28-iraq-mosul-library` — ADDED 2026-12-01 at cell 4, and it exists only because the frame's
+  novelty claim was checked and failed.** Edition 01, shipped 2026-05-28, `country: Iraq`, approved in both
+  editions, and **it is the only other Iraq this publication holds.** It is a shipped slug, so the
+  2026-11-29 binding is still satisfied and the row still sits outside every gate chain. Its own `related:`
+  stands at **5 of 6**, so the reciprocal edge at cell 8 is **available and not at the cap** — the first
+  time in this edition that a reciprocal has been owed to a piece outside Edition 06. *A rail that carries a
+  reader from a region's one table to the same country's one library is the cross-link this piece could not
+  have had while the brief believed the library did not exist.*
 
 **Cell 8 derives the reciprocal edges from the piece's OWN FINAL `related:`** (the 2026-11-27 amendment),
 caps at six, and writes them in both collections in the flip commit. **`qa_body_links` limb 4 makes this a

@@ -128,8 +128,17 @@ verified and drawn **inside one calendar day**, by three runs — and
 `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter`, **taken from commission to cell 7 inside ONE
 calendar day by two runs**, whose rails name no held slug **by construction**, so it may flip on any day —
 and `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, **commissioned AND drafted today, at 2 of 8, the SECOND row of
-this edition written under the 2026-11-29 binding and the first piece this publication has ever
-commissioned on Iraq**, a geography in scope since 2026-05-25 and never covered.
+this edition written under the 2026-11-29 binding.** *(This clause read **the first piece this publication
+has ever commissioned on Iraq**, a geography in scope since 2026-05-25 **and never covered**, until the
+2026-12-01 evening content run checked it at cell 4 and it is **FALSE**: `2026-05-28-iraq-mosul-library`
+shipped on **2026-05-28** in Edition 01, `country: Iraq`, approved in both editions and served today. The
+true statement is **the first piece on Iraqi SCHOOLING, the first to read an Iraqi government register, and
+the first Iraq piece in 187 days.** The claim was written in the brief, copied into the Editor's verdict,
+into this ledger, into `CLAUDE.md` and into the run log — **five artefacts, three runs, one day, and not one
+of them ran the `grep` that settles it.** It never reached a body, so it is a note and not an erratum; and
+the correction gives the piece a fifth rail, the Mosul library, whose own `related:` is at 5 of 6 and can
+take the reciprocal. **A geography's coverage is DERIVABLE from `^country:` over one directory, and five
+artefacts asserted it from memory** — #57 moved off a count and onto a corpus.)*
 **Both flip costs are already measured and pre-paid** — Brunei 57 annotation quantities, Georgia 86 in 44
 rows, both paid on 2026-11-30 — so neither is a twenty-minute job discovered at a gate. The
 Editor's standing condition governs any new commission: no further piece of this edition without a named

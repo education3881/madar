@@ -71,9 +71,19 @@ Read on every run, in this order:
    its PISA 2022 results on THAT cycle's launch day, has published nothing on this one. **It exists because a
    door this desk had called a WALL was reopened on the register's own JSON channel (#163, item 171), and
    because a recorded `302 with no body` turned out to be a change of address.** **AND THE THIRD ROW IS
-   `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, COMMISSIONED, DRAFTED AND JUDGED 2026-12-01, AT 3 OF 8 (Editor PASS with two repairs in-run) — THE FIRST PIECE
-   THIS PUBLICATION HAS EVER COMMISSIONED ON IRAQ**, a geography in scope since 2026-05-25 and never
-   covered, and the second row written under the 2026-11-29 binding so its rails name shipped slugs only.
+   `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, COMMISSIONED, DRAFTED AND JUDGED 2026-12-01, AT 3 OF 8**
+   (Editor PASS with two repairs in-run), the second row written under the
+   2026-11-29 binding so its rails name shipped slugs only. **IT IS NOT THE FIRST PIECE ON IRAQ AND FIVE
+   ARTEFACTS SAID IT WAS.** *(This clause read `THE FIRST PIECE THIS PUBLICATION HAS EVER COMMISSIONED ON
+   IRAQ, a geography in scope since 2026-05-25 and never covered` until the evening content run checked it:
+   `2026-05-28-iraq-mosul-library` shipped **2026-05-28** in Edition 01, `country: Iraq`, approved in both
+   editions and served. The true claim is **the first piece on Iraqi SCHOOLING, the first to read an Iraqi
+   government register, and the first Iraq piece in 187 days.** Written in the brief and copied by three
+   runs into the verdict, the ledger, this file and the run log — **and `agents/07_arabic_editor.md`, which
+   this skill's own read list names, has said *"the Iraq Mosul piece"* since 2026-05-29.** The contradiction
+   was inside the reading list. **A geography's coverage is derivable — `grep -l '^country: Iraq'` over one
+   directory — and was asserted from memory instead**, which is #57 pointed at a corpus rather than a count,
+   and the second defect this row has inherited from a licence in its own brief.)*
    **THE FINDING: Iraq's only presence in the chapter is `Kurdistan Region (Iraq)`, which the chapter
    DISCUSSES in five passages of prose, twice at a superlative, while giving it a row in exactly ONE of the
    **ELEVEN** tables that carry a row per system** — I.2.1, mean **352**, **87th of 91**. *(Eleven, not

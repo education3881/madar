@@ -90,8 +90,24 @@ killed the claim. **A piece about what a register does not print must be exact a
 
 ## Test 5 — Fit with the publication's long arc. PASS, strongly.
 
-**Iraq has been in scope since 2026-05-25 and this publication has never once covered it.** This is the
-first piece, and it opens that geography on a reading of primary registers rather than on a survey.
+**AMENDED 2026-12-01 AT CELL 4. THIS TEST PASSED ON A FALSE PREMISE AND IT STILL PASSES ON THE TRUE ONE.**
+This paragraph read *Iraq has been in scope since 2026-05-25 and this publication has never once covered it
+— this is the first piece, and it opens that geography.* **Iraq was covered on 2026-05-28**, three days
+after it entered scope: `2026-05-28-iraq-mosul-library`, Edition 01, `country: Iraq`, approved in both
+editions and served today — the reopening of Mosul University's Central Library. **So this is not the first
+Iraq piece. It is the first on Iraqi schooling, the first to read an Iraqi government register, and the
+first Iraq piece in 187 days**, and Test 5 passes on that reading without needing the superlative: a
+geography this publication opened once and then left for six months, re-entered through a system's own
+ministry page and an international assessment, is exactly the long arc this test asks about.
+**What the error cost is worth naming precisely: nothing in the piece, and a retraction in four artefacts.**
+The claim never reached the body — the draft makes no novelty claim at all, which is the one reason this is
+a note rather than an erratum — and it was asserted in the brief, in this verdict, in the standing ledger
+and in `CLAUDE.md`, by three runs, in one day. **It is also the second defect this row has inherited from a
+LICENCE IN ITS OWN BRIEF**, after Mongolia's cell 6 found the same shape: the brief said *never covered*,
+and every artefact downstream of it repeated the brief rather than checking the corpus. *A brief is read as
+evidence by everything it commissions, so an unchecked sentence in a brief is not one error; it is one error
+per cell.* **And the repair buys the piece something**: the Mosul piece joins `related:` as the fifth rail,
+so the Arabic and English editions of this piece now point a reader at the only other Iraq Madār holds.
 
 It is also the **fourth distinct shape** this edition has found in one chapter — Mongolia's missing decade,
 Uzbekistan's halves, Georgia's unprinted rank, and now a system that is in the argument and out of the
