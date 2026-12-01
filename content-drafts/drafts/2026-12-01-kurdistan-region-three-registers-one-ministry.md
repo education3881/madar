@@ -96,11 +96,19 @@ Region, to foster the growth of scientific and technical expertise, and to creat
 of all backgrounds can play an active role in social progress."**
 
 **The first clause is common to all three. After that they part.** *Preparing a generation* is in the Arabic
-and the Kurdish and in neither case in the English. *At every stage of life* is in the Arabic and the
+and in the Kurdish and in neither case in the English. *At every stage of life* is in the Arabic and in the
 Kurdish and not in the English. *People of all backgrounds* is in the English alone, and so is *social
 progress*. Neither pair appears in the other, and nothing on any of the three pages says which is the
 translation of which. **This piece does not treat any one of them as the real version; what it reports is
 that an institution states its purpose in two different ways depending on the language it is asked in.**
+
+**One limit on that paragraph, stated here rather than left for a reader to discover.** Madār edits in
+English and in Arabic, and the divergence between those two sentences is checked at two desks in two
+languages. **The Kurdish sentence is quoted verbatim and read by this desk, which does not edit in
+Kurdish**, so the claim that the Kurdish agrees with the Arabic is our reading and not a second channel's.
+The Arabic-against-English divergence stands on its own without it: *preparing a generation* and *at every
+stage of life* are in the Arabic page and absent from the English page, and *people of all backgrounds* is
+the reverse, and those two sentences are the two this publication can be held to.
 
 ## The one naming
 
