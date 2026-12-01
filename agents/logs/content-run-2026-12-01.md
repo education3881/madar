@@ -66,3 +66,93 @@ firmness the register does not have — and its own flip cost is already measure
 annotation quantity tokens not printed in the body. **Edition 07 (China) opens Monday 2026-12-07 and its
 slate is owed by Thursday 2026-12-04, at five of nine anchored** — that, and not a fourth Edition 06 row, is
 the next run's recon.
+
+---
+
+# Evening content run — 2026-12-01
+
+**WHAT SHIPPED: NOTHING, AND THAT IS THE DECISION RATHER THAN THE OUTCOME.** The day's floor was already met
+and **served** when this run began: `2026-11-28-mongolia-pisa-2025-second-cycle` went out in the morning,
+`qa_prior_publication --observe` reads the latest `astro-pages.yml` run as **completed / success** on
+`3d554d4`, the tip of `origin/main`, with a **strand of 0** — so the origin is serving the piece and not
+merely holding it. Two rows stand at **7 of 8 owing nothing but their flags**, and the corpus's own recorded
+order dates them: **Brunei 2026-12-02, Georgia any day after.** Both flip costs were pre-paid on 11-30.
+**Flipping a third piece today would have spent tomorrow's guarantee and taken the board to two rows in
+flight, below the plan's floor of three, to buy a day that was already bought.** The 2026-11-28 and
+2026-11-29 notes decided this exact question twice; this run executed their reasoning instead of re-opening
+it, and spent its envelope on the two things the board actually lacked — **depth and a fourth row.**
+
+**WHAT MOVED CELL, ONE: `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, 3 to 4 of 8.** The Arabic edition
+is composed, **1,546 words**, title 30/100, dek 184/200, at
+`content-drafts/drafts/2026-12-01-iraq-pisa-2025-one-table-of-fourteen-ar.md`. **It is the first piece of
+this edition whose ARABIC edition is the stronger of the two, and the reason is structural**: the subject is
+a ministry that publishes in three languages, so the Arabic edition quotes the register's own Arabic mandate
+sentence as a first-party source where the English edition can only report that two sentences differ — the
+exact inverse of `qa_citation_identity`'s 2026-10-22 finding that **128 of 134** declined quotation tokens
+were Arabic. **The minister's name is deliberately NOT rendered in Arabic**: the Arabic register carries his
+office without his name, so no Arabic primary attests a rendering and #28b keeps it PROVISIONAL. *Rendering
+it would have put an Arabic spelling in the same sentence that reports Arabic does not carry one.*
+
+**AND #101 — re-open every register at compose time — BIT FOUR TIMES, all four repaired in both editions
+before a word of Arabic was written on them.** (1) **Table I.2.4's silence was established by an invalid
+instrument.** The `Note:` / `Notes:` detector behind *Table I.2.4 carries no note at all* is **silent on
+Table I.2.3 as well**, because I.2.3's explanatory note carries no label and opens with a bare `1.` — so it
+could never have told the two tables apart. What is actually under I.2.4, in 3,449 characters, is a colour
+legend, one ranking sentence and one `Source:` line, and not `paper-based` or `delivered on computer`, both
+of which **are** in I.2.3's trailing 6,886. Five tables probed, four different note labellings found. **The
+finding is now sharper than the one cell 3 passed: both tables carry an apparatus and only one says why six
+systems are missing.** Parking condition 2a was tested properly for the first time and does not fire.
+**#163 for the sixth time in a week, inside the piece whose own brief cites #163 twice.** (2) **Three
+declared `sha256` values withdrawn, cause measured:** four fetches of `gov.krd/moe-en/` returned **43,825
+bytes** and four different hashes, the whole difference inside Cloudflare's per-request `__CF$cv$params` and
+its email-protection cipher, which re-keys without changing length; the archive capture does the same across
+sessions at an unchanged **2,545,210** bytes. **Byte-length stable, byte-hash unstable, text stable — so the
+text is declared.** The Brunei rule of 2026-11-29 reaching a second cause. (3) **A non-verbatim quotation in
+BOTH editions**: the gender-gap sentence opened with a lowercase `the` where the chapter prints `The`. *The
+Uruguay defect in a third guise — a span can be right in the annotation and a letter short in the body.*
+(4) **The spine re-derived from the compose-time bytes and held**: 91 systems in I.2.1, KRI **87th at 352**
+with Morocco 358, Paraguay 355, Guatemala 351 and Zambia 337 all naming it back; 85 each in I.2.3 and I.2.4;
+the same six missing from both in both directions, no exception; presence 1 / 4 / 9 of 11 unmoved; all ten
+register spans verbatim with `Türkiye` intact; the search endpoint re-run with **four queries answering 200
+at an identical 26,059 bytes**, so it serves one page whatever is asked.
+
+**WHAT MOVED CELL, TWO: A FOURTH ROW EXISTS, AND IT CAME OUT OF ANOTHER PIECE'S CELL 4.**
+`2026-12-01-kurdistan-region-three-registers-one-ministry`, **commissioned, drafted and judged in this run,
+0 to 3 of 8** — recon, brief, EN draft at **1,440 words**, Editor **PASS with one repair and one demotion**.
+Not from a slate and not from a door sweep: the Iraq row's compose-time walk of `gov.krd`, run only to
+satisfy its own brief's ruling 4, found that **one ministry publishes in three languages, the three landing
+pages are at three different dates — Kurdish 10 April 2026, Arabic 23 October 2022, English 16 May 2022 —
+they state TWO different mandates, and the minister is named in exactly one of them.** Nine items across
+three pages, the oldest and newest **1,460 days** apart. **The Iraq piece kept only the dates its why-now
+rests on and the rest became a row:** a finding that needs its own structure is a new row, not a longer
+section — and both served editions of the Iraq piece now promise this reading in writing, which is why the
+commission is not optional. **Twenty-four quoted spans verified against the compose-time bytes, all
+verbatim.** All four rails name **shipped** slugs (the 2026-11-29 binding, third execution).
+
+**THE REPAIR ON THAT PIECE IS THE RUN'S OTHER LESSON: THIS PUBLICATION DOES NOT EDIT IN KURDISH.** The draft
+was presenting a one-channel reading as a checked one. The Arabic-against-English divergence is auditable at
+two desks; the Kurdish agreement is this desk's reading of a verbatim span. The body now says so in its own
+text and the load-bearing claim is restated as the Arabic-against-English pair. *#28b moved off a name and
+onto a sentence — and the quotation is verbatim either way, which is exactly why the distinction had to be
+written down rather than assumed harmless.*
+
+**AND THE RUN'S FIRST ACT WAS A RETRACTION IN FIVE ARTEFACTS.** `2026-05-28-iraq-mosul-library` shipped on
+**2026-05-28** in Edition 01, `country: Iraq`, approved in both editions and served today — so *the first
+piece this publication has ever commissioned on Iraq* is **false**, and it was written in the Iraq brief and
+copied by three runs into the Editor's verdict, the standing ledger, `CLAUDE.md` and this log. The true claim
+is **the first piece on Iraqi schooling, the first to read an Iraqi government register, and the first Iraq
+piece in 187 days.** It never reached a body, so it is a note and not an erratum. **`agents/07_arabic_editor.md`,
+which this skill's own read list names, has said *"the Iraq Mosul piece"* since 2026-05-29 — the contradiction
+was inside the reading list, and the check was one `grep` on `^country:` over one directory.** The repair paid
+for itself twice: the Mosul piece became the Iraq row's **fifth rail**, and the only other Iraq this
+publication holds became a rail on the new row too.
+
+**WHAT IS NEXT, IN ORDER.** (1) **`2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` flips 2026-12-02** —
+free, gate-ready, flip cost 57 annotation quantities pre-paid on 11-30. (2) **Iraq cell 5, the Arabic
+Editor's gate**, which this run deliberately did **not** take: it composed cell 4, and the Arabic Editor's
+gate is a second channel or it is nothing (#27). (3) **Georgia's flag**, free on any day. (4) **The new row's
+cell 4.** (5) **Edition 07's slate, owed Thursday 2026-12-04 at five of nine anchored** — still the standing
+recon debt, and this run added to Edition 06's depth instead because the board was below its floor of three
+when the run began. **Board at close: FOUR rows in flight — Brunei 7/8, Georgia 7/8, Iraq 4/8, Kurdistan
+3/8 — and not one of them waits on a held slug.** Edition 06 stands at **9 of 6** with five days of window
+left and the daily floor met on all six days it has existed.
