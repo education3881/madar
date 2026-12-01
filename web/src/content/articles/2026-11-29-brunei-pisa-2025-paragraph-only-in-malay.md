@@ -32,7 +32,7 @@ hero:
   src: "/stills/2026-11-29-brunei-pisa-2025-paragraph-only-in-malay.svg"
   alt: "A paper-cream page in ink. One long thin horizontal rule runs across the middle of the page. Four short ticks drop from it at uneven intervals. Rising from the rule's exact centre is a single tall upright in warm kiln-orange, reaching a little over a fifth of the page's height above the rule, with nothing above it. Far to its right, between the last two ticks, a short ink upright hangs below the rule, dropping about a seventh as far as the orange one rises. Nothing else is on the page."
   caption: "سكون · The Still · PISA 2025"
-approved: false
+approved: true
 ---
 
 Brunei Darussalam did what no other system in this edition has done. On **8 September 2026**, the

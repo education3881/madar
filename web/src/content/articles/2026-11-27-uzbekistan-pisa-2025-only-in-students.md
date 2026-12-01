@@ -14,6 +14,7 @@ related:
   - 2026-11-26-uae-pisa-2025-all-three-lists
   - 2026-11-28-uruguay-pisa-2025-own-account
   - 2026-11-28-mongolia-pisa-2025-second-cycle
+  - 2026-11-29-brunei-pisa-2025-paragraph-only-in-malay
 contains_composites: false
 arabicVersion: 2026-11-27-uzbekistan-pisa-2025-only-in-students
 sources:

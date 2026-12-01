@@ -22,11 +22,15 @@ Read on every run, in this order:
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
    tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN
-   FLIGHT, THE PLAN'S FLOOR IS MET AGAIN INSIDE THE SAME RUN THAT BROKE IT BY SHIPPING, AND FOR THE FIRST
-   TIME ON THIS BOARD NOT ONE OF THE THREE WAITS ON A HELD SLUG — SO THERE IS NO CHAIN AT ALL RATHER THAN A
+   FLIGHT, THE PLAN'S FLOOR IS MET AGAIN INSIDE THE SAME RUN THAT BROKE IT BY SHIPPING — FOR THE SECOND DAY
+   RUNNING — AND NOT ONE OF THE THREE WAITS ON A HELD SLUG, SO THERE IS NO CHAIN AT ALL RATHER THAN A
    SHORT ONE. THE SERIAL RAIL CHAIN WAS NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN
-   THE ORDER IT ITSELF FIXED. TWO ROWS STAND AT 7 OF 8 OWING NOTHING BUT THEIR FLAGS AND THE THIRD WAS
-   COMMISSIONED, DRAFTED AND JUDGED ON 2026-12-01, AT 3 OF 8:** *(this clause read `THREE ROWS ARE IN FLIGHT … ALL THREE AT 7 OF 8` until the 2026-12-01 morning
+   THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. ONE ROW STANDS AT 7 OF 8 OWING NOTHING BUT
+   ITS FLAG AND THE OTHER TWO ARE BOTH AT 4 OF 8, OWING THE ARABIC EDITOR'S GATE — AND ALL THREE WERE
+   COMMISSIONED UNDER THE 2026-11-29 BINDING, SO THIS BOARD **CANNOT** FORM ANOTHER CHAIN:** *(this clause
+   read `TWO ROWS STAND AT 7 OF 8 … AND THE THIRD WAS COMMISSIONED, DRAFTED AND JUDGED ON 2026-12-01, AT 3
+   OF 8` until the 2026-12-02 daily run shipped Brunei — **the SEVENTH correction of this one clause in five
+   days** — and `THREE ROWS ARE IN FLIGHT … ALL THREE AT 7 OF 8` until the 2026-12-01 morning
    content run shipped Mongolia — **the SIXTH correction of this one clause in four days** — and before
    that `two at 7 of 8 …
    and one commissioned on 2026-11-30 at 1 of 8` until the 2026-11-30 DAILY run took Georgia from cell 5 to
@@ -59,9 +63,22 @@ Read on every run, in this order:
    as 54 provenance rows and cleared both archive gates in advance, so the flip cost nothing at the gate.**
    *A flip cost discovered at the gate is paid by the day's publication; a flip cost measured two cells
    earlier is paid by a run with slack.* Gate:
-   `content-drafts/verdicts/2026-12-01-mongolia-pisa-2025-second-cycle-publish-gate.md`. Next is
-   `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` for 2026-12-02 at 57, **its rail discharged by
-   Mongolia's flip**, then
+   `content-drafts/verdicts/2026-12-01-mongolia-pisa-2025-second-cycle-publish-gate.md`.
+   **AND `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` SHIPPED 2026-12-02, Edition 06's TENTH, on
+   the day three artefacts had named for it — but it cost THREE RED GATES ON A BILL THIS FILE AND TWO OTHERS
+   SAID WAS ALREADY PAID.** The in-flight note read *flip cost pre-measured at 57 annotation quantities and
+   PRE-PAID on 2026-11-30*; the 11-30 QA log, which did the work, says only **measured**, and names four
+   pieces in one breath — *Mongolia 103, Georgia 86, Brunei 57, Uzbekistan 12*. It **measured** four and
+   **paid** one: Georgia's 44 rows were on disk and **Brunei had ZERO**. *A measurement of a cost and a
+   payment of it are different events, and a sentence that names both in one breath is read as the second.*
+   **The yield is the other half of the lesson: the 57 collapse to 28 distinct tokens, and 22 of the 28 are
+   not claims about Brunei at all** — byte counts, HTTP statuses, archive timestamps, Hijri years, four
+   table identifiers read as decimals, and **three of this publication's own ruling numbers (#117, #141,
+   #161) read as quantities.** Exactly **three** are figures about education, the science subscales 437,
+   442 and 432 in Table I.2.3, and one more is a figure cut into a fragment by the digit boundary. *#114's
+   boundary is exact; the population it bounds is mostly not figures, and the register now says so in each
+   row's own words rather than leaving a reader to infer that 28 figures went untraced.* Gate:
+   `content-drafts/verdicts/2026-12-02-brunei-pisa-2025-paragraph-only-in-malay-publish-gate.md`. Next is
    `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter` **at 7 of 8 since the evening of 2026-11-30, its
    flip cost measured at 86 annotation quantities, its rails naming no held slug, so it may flip on ANY
    day** — **a piece whose finding is a RANK the chapter does not print**: Georgia tops Table I.2.6 at +38 / +10 /
@@ -174,7 +191,17 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last
-   piece to ship is `2026-11-28-mongolia-pisa-2025-second-cycle` on 2026-12-01**, *Mongolia's second
+   piece to ship is `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` on 2026-12-02**, *The paragraph
+   that is only in the Malay* / «الفقرةُ التي في الملايويّة وحدها» — Edition 06's TENTH, and **the piece
+   that earned ruling #163**: its own Verifier found that this publication's standing claim *a colour is
+   not text* was false, the narrowing it had called untestable took four minutes, and it gives **five**
+   rather than the ministry's four — so the register's figure is still unexplained, and is now unexplained
+   AFTER the obvious explanation was tested and ruled out. Its finding stands: Brunei published its own
+   PISA 2025 reading on the launch day in English and Malay on one page, and **the Malay carries a
+   paragraph the English does not.** *(Derived, per the rule below:
+   `git log -S'approved: true' --diff-filter=AM -- <file>` returns the 2026-12-02 flip commit, NOT the
+   `date:` field, which reads 2026-11-29.)* Before it,
+   `2026-11-28-mongolia-pisa-2025-second-cycle` on 2026-12-01, *Mongolia's second
    cycle* — Edition 06's NINTH, and **a piece whose finding is an ABSENCE the chapter's own notes
    explain**: Mongolia has sat PISA twice, Table I.2.9's note asks for at least two previous assessments
    among three and at least three sittings in all, so the country has a row in **nine of the chapter's
@@ -199,10 +226,11 @@ Read on every run, in this order:
    `2026-11-26-uae-pisa-2025-all-three-lists` on 2026-11-28 — **two pieces served that day** — and
    `2026-11-27-thailand-pisa-2025-fourth-list` and `2026-11-26-qatar-pisa-2025-two-of-three` on 2026-11-27
    and `2026-11-26-jordan-pisa-2025-counts-from-2022` and `2026-11-26-pisa-2025-three-lists-of-risers` on
-   2026-11-26 — **so the directive's floor of one a day has been met on all SIX days this edition has
-   existed, and exceeded on two of them.** Edition 06 stands at **9 of 6 — THE FLOOR EXCEEDED BY THREE, THE
-   DIRECTIVE'S TARGET OF SEVEN PASSED, AND THE NINTH SHIPPED ON 2026-12-01 WITH FIVE DAYS OF WINDOW
-   LEFT** — *(it read `8 of 6 … THE EIGHTH SHIPPED ON 2026-11-30 WITH SIX DAYS` until the 2026-12-01
+   2026-11-26 — **so the directive's floor of one a day has been met on all SEVEN days this edition has
+   existed, and exceeded on two of them.** Edition 06 stands at **10 of 6 — THE FLOOR EXCEEDED BY FOUR, THE
+   DIRECTIVE'S TARGET OF SEVEN PASSED BY THREE, AND THE TENTH SHIPPED ON 2026-12-02 WITH FOUR DAYS OF
+   WINDOW LEFT** — *(it read `9 of 6 … THE NINTH SHIPPED ON 2026-12-01 WITH FIVE DAYS` until the 2026-12-02
+   daily run, `8 of 6 … THE EIGHTH SHIPPED ON 2026-11-30 WITH SIX DAYS` until the 2026-12-01
    morning content run, `7 of 6 … REACHED ON 2026-11-29, WITH SEVEN DAYS` before that,
    and `6 of 6 … MET ON 2026-11-28 WITH EIGHT DAYS` before that)* — **and the fifth ship was on `main` at 03:01 UTC on 2026-11-28 and NOT SERVED
    until 14:0x, because the content run's closing commit red the build on `main`** (one stray `|` in a

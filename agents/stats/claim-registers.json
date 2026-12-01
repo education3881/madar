@@ -1,5 +1,5 @@
 {
- "observed": "2026-11-30",
+ "observed": "2026-12-01",
  "registers": [
   {
    "url": "http://www.ccetkuwait.org",
@@ -3332,7 +3332,7 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-10-31",
+   "observed": "2026-12-01",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -3512,6 +3512,45 @@
     "2026-06-17-korea-aidt-reversal:ar"
    ],
    "observed": "2026-11-28",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.moe.gov.bn/blog/2026/09/08/brunei-darussalam-in-pisa-2025/",
+   "pieces": [
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar"
+   ],
+   "observed": "2026-12-01",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.moe.gov.bn/blog/2026/11/10/opening-ceremony-of-the-inaugural-southeast-asia-pisa-education-consortium-2026-brunei-darussalam/",
+   "pieces": [
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar"
+   ],
+   "observed": "2026-12-01",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.moe.gov.bn/blog/2026/11/12/closing-ceremony-of-the-inaugural-southeast-asia-pisa-education-consortium-2026-brunei-darussalam/",
+   "pieces": [
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar"
+   ],
+   "observed": "2026-12-01",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -3734,12 +3773,14 @@
     "2026-11-26-uae-pisa-2025-all-three-lists:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
     "2026-11-28-mongolia-pisa-2025-second-cycle:en",
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
     "2026-11-26-jordan-pisa-2025-counts-from-2022:ar",
     "2026-11-26-pisa-2025-three-lists-of-risers:ar",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar",
-    "2026-11-28-mongolia-pisa-2025-second-cycle:ar"
+    "2026-11-28-mongolia-pisa-2025-second-cycle:ar",
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar"
    ],
    "observed": "2026-11-28",
    "archived": true,
@@ -3817,13 +3858,15 @@
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:en",
     "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-28-uruguay-pisa-2025-own-account:en",
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar",
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
     "2026-11-28-mongolia-pisa-2025-second-cycle:ar",
-    "2026-11-28-uruguay-pisa-2025-own-account:ar"
+    "2026-11-28-uruguay-pisa-2025-own-account:ar",
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar"
    ],
    "observed": "2026-11-28",
    "archived": true,

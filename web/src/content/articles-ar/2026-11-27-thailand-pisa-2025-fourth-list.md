@@ -14,6 +14,7 @@ related:
   - 2026-10-23-bahrain-bqa-five-cycles
   - 2026-11-26-qatar-pisa-2025-two-of-three
   - 2026-11-27-saudi-pisa-2025-two-clocks-disagree
+  - 2026-11-29-brunei-pisa-2025-paragraph-only-in-malay
 contains_composites: false
 englishVersion: 2026-11-27-thailand-pisa-2025-fourth-list
 sources:
