@@ -140,3 +140,66 @@ one changed the piece rather than a sentence. Next cell: the Arabic edition is *
 and the Arabic composer is told here, in writing, that the piece's two gender superlatives and its four
 hedges are the passages where a composed sentence most easily acquires a firmness the register does not
 have.
+
+---
+
+## ADDENDUM, 2026-12-01, written at cell 4 by the evening content run — what the compose-time re-opening found
+
+**#101 was executed rather than recited, and it bit twice.** All four registers were re-opened at compose
+time before a word of Arabic was written. The spine held and two things in the passed draft did not.
+
+**1. THE SPINE REPRODUCED, DERIVED FROM THE COMPOSE-TIME BYTES RATHER THAN RE-READ.** Table I.2.1: **91
+systems**, the Kurdistan Region (Iraq) **87th** at a mean of **352**, its not-different list naming
+**Morocco 358, Paraguay 355, Guatemala 351, Zambia 337** and each of those four naming it back. Tables
+I.2.3 and I.2.4: **85 systems each**. `I.2.1 \ I.2.3` and `I.2.1 \ I.2.4` both return exactly **Cambodia,
+Dushanbe (Tajikistan), Kurdistan Region (Iraq), Mauritius, Rwanda, Zambia**; `I.2.3 \ I.2.1` returns
+`OECD average` alone and `I.2.4 \ I.2.1` returns nothing. Presence over the eleven system tables: **KRI,
+Dushanbe, Mauritius, Rwanda, Zambia 1 of 11 each; Lebanon 4; Cambodia, Mongolia, the Palestinian Authority
+and the Ukrainian regions (17 of 27) 9 each.** All six chapter spans and all four ministry spans verbatim,
+`Türkiye` intact. **Parking conditions 1 and 2 are cleared on re-derivation, not on the draft's word.**
+
+**2. PARKING CONDITION 2a WAS TESTED PROPERLY FOR THE FIRST TIME AND DOES NOT FIRE — BUT THE DRAFT'S
+SENTENCE WAS WRONG AND IS REPAIRED.** Cell 3 handed cell 6 this exact question: *an absence established
+inside a window is an absence of that window.* It was answered at cell 4 instead, and the answer is worse
+than the question feared and better for the piece. **The detector the draft used — `Note:` and `Notes:` over
+the segment — is SILENT ON TABLE I.2.3 TOO**, because I.2.3's explanatory note carries no label at all and
+begins with a bare `1.`. So the instrument could never have distinguished the two tables; the draft got the
+right answer about I.2.4 from a method that proves nothing, and then overstated it as *no note of any kind*.
+**What is actually under Table I.2.4, in 3,449 characters:** a three-phrase OECD-average colour legend, one
+ranking sentence, and `Source: OECD, PISA 2025 Database, Table I.B1.2a.4.` — and **not** `paper-based`, not
+`delivered on computer`, not `Only countries and economies where`, all three of which **are** in I.2.3's
+trailing 6,886 characters. **Five tables were probed, not two, and the chapter's labelling is inconsistent
+across them:** `Note:` on I.2.1 and I.2.6, `Notes:` on I.2.9, a bare `1.` on I.2.3, nothing on I.2.4.
+**The finding is now sharper than the one the Editor passed: both tables carry an apparatus, both are ranked
+in descending order with a legend or a source beneath them, and only one says why six systems are missing.**
+*#163 for the sixth time in a week, and this time inside the piece whose own brief cites #163 twice. A
+control that must succeed was not run at cell 2; it cost nothing to run at cell 4, and the piece is better
+for it.*
+
+**3. THREE DECLARED `sha256` VALUES ARE WITHDRAWN, WITH THE CAUSE MEASURED RATHER THAN GUESSED.** Both
+`gov.krd` pages are **byte-LENGTH stable and byte-HASH unstable**: four fetches of `/moe-en/` all returned
+**43,825 bytes** and four different hashes, three fetches of `/moe-en/publications/` all returned **36,444
+bytes** and three different hashes, and a diff puts the entire difference in two Cloudflare artefacts — the
+per-request `__CF$cv$params` ray, token and nonce, and the email-protection cipher, which re-keys the
+obfuscated address on every response **without changing its length**. The extracted TEXT is stable: 2,388
+characters at `458a70dc…` on all four, 1,429 at `354ff2d1…` on all three. The archive capture behaves the
+same way across sessions — **2,545,210 bytes both times, byte-identical to each other, and a hash that
+disagrees with the one recorded hours earlier at the same length.** So the text is declared and the byte
+hash is not, which is **the Brunei rule of 2026-11-29 applied to a second cause**: there the instability was
+a view counter and rotating WordPress nonces, here it is a CDN's per-request parameters. *Repeatability
+inside one session is not reproducibility across sessions, and only the second is what a declared hash
+promises a reader.* **The extracted-text character count is itself method-dependent and is recorded as
+such**: 295,132 at compose time against 295,134 earlier the same day, a two-character whitespace difference
+in the extractor, written down rather than smoothed (the Brunei 1,946-against-1,945 rule).
+
+**4. THE ENVELOPE IS OVERRUN BY 46 WORDS AND THE EDITOR TAKES IT.** The body is **1,546 words** against the
+brief's 1,300 to 1,500. The overrun is the repair in item 2 and nothing else; the new passage was already
+tightened once, to cut a redundancy this desk had just written, and what remains is the finding. **Trimming
+a correction to meet an envelope is trading quality for a number**, which is the decision the Brunei cell 7
+made on 2026-11-29 at 146 words over, and this is 46.
+
+**What cell 6 still owes, revised.** Items 1, 2 and 4 of the cell-3 list stand. **Item 3 is discharged** —
+the segment boundaries were the question and they are now positional (table element to table element) with a
+positive control that succeeds. **Added:** re-fetch both `gov.krd` pages and confirm the byte-length / hash
+behaviour independently, because a register whose hash cannot be declared is a register whose identity rests
+on this desk's extractor, and two desks should agree about that before it ships.
