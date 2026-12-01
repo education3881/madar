@@ -74,8 +74,16 @@ Read on every run, in this order:
    `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, COMMISSIONED, DRAFTED, JUDGED AND COMPOSED IN ARABIC ON
    2026-12-01, AT 4 OF 8** (Editor PASS with two repairs in-run; cell 4 by the evening content run), the
    second row written under the
-   2026-11-29 binding so its rails name shipped slugs only. **IT IS NOT THE FIRST PIECE ON IRAQ AND FIVE
-   ARTEFACTS SAID IT WAS.** *(This clause read `THE FIRST PIECE THIS PUBLICATION HAS EVER COMMISSIONED ON
+   2026-11-29 binding so its rails name shipped slugs only. **AND A FOURTH ROW WAS COMMISSIONED THE SAME
+   EVENING, `2026-12-01-kurdistan-region-three-registers-one-ministry`, AT 1 OF 8, WHICH PUTS THE BOARD BACK
+   ABOVE THE PLAN'S FLOOR OF THREE — and it came out of ANOTHER PIECE'S CELL 4 rather than from a slate or a
+   door sweep.** The Iraq row's compose-time walk of `gov.krd`, run to satisfy its own brief's ruling 4,
+   found that **one ministry publishes in three languages, the three landing pages carry three different
+   dates — Kurdish 10 April 2026, Arabic 23 October 2022, English 16 May 2022 — they state TWO different
+   mandates, and the minister is named in exactly one of them.** That is the Brunei shape moved from a
+   sentence to a whole register. *The Iraq piece kept only the dates its why-now rests on and the rest became
+   a row: a finding that needs its own structure is a new row, not a longer section.* **IT IS NOT THE FIRST
+   PIECE ON IRAQ AND FIVE ARTEFACTS SAID IT WAS.** *(This clause read `THE FIRST PIECE THIS PUBLICATION HAS EVER COMMISSIONED ON
    IRAQ, a geography in scope since 2026-05-25 and never covered` until the evening content run checked it:
    `2026-05-28-iraq-mosul-library` shipped **2026-05-28** in Edition 01, `country: Iraq`, approved in both
    editions and served. The true claim is **the first piece on Iraqi SCHOOLING, the first to read an Iraqi
