@@ -50,6 +50,10 @@ sources:
     url: "https://gov.krd/moe-en/"
   - title: "Kurdistan Regional Government, Ministry of Education - the ministry's Publications page, read in served text 2026-12-01 directly from this runner: 200 and 36,444 bytes on each of three fetches at compose time, 1,429 characters of extracted text, extracted-text sha256 354ff2d1661e37d2ed31fd4f... stable across all three. NO BYTE sha256 IS DECLARED, for the same measured reason as the page above: identical length, a different byte hash every time, and the entire difference inside Cloudflare's per-request parameters. CITED FOR ONE FACT: under its own Publications heading it lists no publication. That is a reading of this page's served text and not a claim about the ministry's output in any language."
     url: "https://gov.krd/moe-en/publications/"
+  - title: "Kurdistan Regional Government, Ministry of Education - the ministry's own KURDISH landing page, read in served text 2026-12-01 directly from this runner: 200, 52,434 bytes, 2,748 characters of extracted text. NO BYTE sha256 IS DECLARED, for the measured reason given in the two entries above: this host is Cloudflare-fronted and returns a different byte hash at an identical length on every fetch. CITED FOR TWO FACTS, both read off the page's own news list in descending date order: its newest item is dated '10 نیسان 2026', that is 10 April 2026, and is a joint statement of the ministries of Higher Education and Scientific Research and of Education; and the two items below it are dated '22 کانونی یەکەم 2025' and '08 ئەیلوول 2025', that is 22 December 2025 and 8 September 2025. The page's left menu lists بڵاوکراوەکان (publications), یاساکان (laws), بڕیار (decisions), فەرمانی وەزاری (ministerial orders), ڕێنماییەکان (directives), گۆڤاری پەروەردە و فێرکردن (the education journal) and راپۆرت (reports). THE KURDISH IS NOT TRANSLATED IN THE BODY AND NOTHING IS QUOTED FROM IT AS A SENTENCE: this desk reads the dates, the headings and the menu labels, and the body says only what those support. The news archive behind this page's own 'more' link was NOT walked, so no claim is made about the ministry's output beyond the three items this landing page prints."
+    url: "https://gov.krd/moe/"
+  - title: "Kurdistan Regional Government, Ministry of Education - the ministry's own ARABIC landing page, read in served text 2026-12-01 directly from this runner: 200, 42,427 bytes, 1,679 characters of extracted text, extracted-text sha256 7608e8bfa5f0ee82e5379712... NO BYTE sha256 IS DECLARED, same measured cause. CITED FOR: its three news items, dated '23 تشرين الأول 2022', '18 تشرين الأول 2022' and '11 نيسان 2022', that is 23 and 18 October 2022 and 11 April 2022, the newest of which concerns the Minister of Education opening two schools in the Bazian district; and the fact that both this page and the Kurdish one carry the office in their news items - وزير التربية, وەزیری پەروەردە - with no name beside it, where the English page names the minister three times. THE MANDATE SENTENCE ON THIS PAGE IS NOT A RENDERING OF THE ENGLISH ONE AND IS QUOTED IN FULL IN THE ARABIC EDITION OF THIS PIECE, where it is a first-party register in the edition's own language rather than a translation: «تعمل وزارة التربية في حكومة إقليم كوردستان على تطوير القطاع التربوي في الإقليم وإعداد جيل متطور ذي عقل وتفكير عالٍ ليلعب دوراً كبيراً في بناء المجتمع وتعزيز النتاج العلمي والفني والتقني في شتى مراحل الحياة». The institution's own Arabic name is وزارة التربية within حكومة إقليم كوردستان, and the Arabic edition uses the register's own spelling كوردستان rather than a normalised one. The archive behind this page's 'more' link was NOT walked."
+    url: "https://gov.krd/moe-ar/"
   - title: "Kurdistan Regional Government - the site's own search endpoint, queried 2026-12-01 directly from this runner. CITED AS AN INSTRUMENT THAT DOES NOT WORK, WHICH IS WHY THIS PIECE MAKES NO CLAIM THAT THE REGISTER IS SILENT ABOUT PISA 2025. The query ?q=PISA answers 200 and prints, in the page's own words, 'No results match your search.' - and so do ?q=education, ?q=OECD and ?q=exam, three control queries run precisely because a negative result is worthless until a query that must succeed has been shown to succeed. A search facility that returns the same explicit negative for every query, including the subject of the ministry it belongs to, reports nothing about the world; its silence is the instrument's and not the register's, which is ruling #163. The Kurdish and Arabic trees of this register were NOT walked in this run, and the piece therefore says only what it read on three named pages."
     url: "https://gov.krd/english/search/?q=PISA"
 
@@ -64,12 +68,12 @@ and it is the only Iraqi entry anywhere in the chapter.
 Read the chapter for what else it says about that system and the answer is a great deal. Read its tables for
 the same thing and the answer is one row.
 
-The chapter is current and the region's own account of it is not. The copy read for this piece is a capture
-of **4 November 2026**, taken from the live report. The newest item on the English page of the Kurdistan
-Regional Government's Ministry of Education is dated **16 May 2022**. Those two dates are the reason to look
-now: the international register has published a reading of this system's schools, and the system's own
-register, which answers this desk perfectly well, has not published anything in English since the cycle
-before this one.
+The chapter is current and the region's own account of it is older in every language. The copy read here is a
+capture of **4 November 2026**; the OECD published PISA 2025 on **8 September 2026**; and the newest news
+item on the Ministry of Education's landing page is dated **10 April 2026** in Kurdish, **23 October 2022**
+in Arabic and **16 May 2022** in English. The international register has printed a reading of this system's
+schools, and the most recent of the nine items on the ministry's three landing pages predates it by five
+months.
 
 **The chapter has fourteen numbered tables. Three of them carry no row for any system at all** — one
 describes the aggregated levels of science proficiency, one gives within-country correlations between
@@ -170,10 +174,21 @@ are quoted here as found.
 place on 12 and 13 April 2022. The ministry's **Publications** page answers as well — **200, 36,444 bytes** —
 and under its own heading it lists nothing.
 
-This piece does not say that the register is silent about PISA 2025. The site's search box answers
-`?q=PISA` with **"No results match your search."**, and it answers `?q=education`, `?q=OECD` and `?q=exam`
-with the same sentence, so it returns that negative for every query put to it and is no evidence about
-anything. What can be said is what was read: three pages, by URL, carrying no reference to the assessment.
+**That page is the English ministry, and it is not the only one.** The same institution serves a Kurdish
+landing page at `gov.krd/moe/` and an Arabic one at `gov.krd/moe-ar/`, both answering this desk directly at
+**52,434** and **42,427 bytes**, and the Kurdish menu lists laws, ministerial orders, directives, reports and
+an education journal where the English Publications page lists nothing. **A reader who comes to this ministry
+in English finds a page that stopped in May 2022; a reader who comes in Kurdish finds a ministry publishing
+this year.** The three trees differ in more than their dates, and this publication is reading that separately
+rather than inside a piece about a table.
+
+**This piece does not say that the register is silent about PISA 2025, and it is worth being exact about
+why.** The site's search box answers `?q=PISA` with **"No results match your search."** — and it answers
+`?q=education`, `?q=OECD` and `?q=exam` with the same sentence, so it returns that negative for every query
+put to it and is evidence about nothing. What was read is five pages by URL across three language
+trees, carrying nine news items. None of the nine mentions the assessment, and the newest of them predates
+its publication. The archives behind each tree's *more* link were not walked, so what is reported here is
+nine items on three pages and not the contents of a ministry.
 
 ## What a reader can do with this, and what nobody can
 
@@ -213,9 +228,24 @@ I.2.2, I.2.5, I.2.14.
 Table I.2.1 (its own label and four comparison lists) and five in running prose. For scale, `Ukrainian
 regions` occurs sixteen times and `Dushanbe` six.
 
-**Pages read on `gov.krd`.** Three: `/moe-en/`, `/moe-en/publications/`, `/english/search/?q=PISA`, plus
-three control queries on the same search endpoint. The Kurdish and Arabic trees were **not** walked, which
-is why no absence claim is made.
+**Pages read on `gov.krd`. FIVE, not three, and the count changed at cell 4.** `/moe-en/`,
+`/moe-en/publications/`, `/english/search/?q=PISA` with three control queries on the same endpoint, and then
+**`/moe/` (Kurdish) and `/moe-ar/` (Arabic), both opened at compose time on 2026-12-01.** The cell-2 draft
+said the Kurdish and Arabic trees were not walked; one landing page of each has now been read, by URL, and
+the dates on them are in the body. **The news ARCHIVES behind each tree's own `more` link are still not
+walked**, which is why no absence claim is made and why the body reports nine items on three pages rather
+than the contents of a ministry. §0 ruling 4 is satisfied in the only direction it can be: a positive,
+bounded statement about what nine dated items say, and no sentence about silence.
+
+**What the two new pages found, and what was left out of this piece on purpose.** The three language trees
+of one ministry are at three different dates — **10 April 2026** Kurdish, **23 October 2022** Arabic,
+**16 May 2022** English — and they also differ in substance: the Kurdish and Arabic mandate sentences agree
+with each other and **not** with the English one, and the minister is named in the English tree only, the
+other two carrying his office without his name. **Only the dates and the menu asymmetry are used here.** The
+mandate divergence and the naming asymmetry are a second finding with their own spine, and burying them in
+section six of a piece about a table would do neither piece any good; they are commissioned separately
+(`content-drafts/briefs/2026-12-01-kurdistan-region-three-registers-one-ministry-brief.md`). *A finding that
+needs its own structure is a new row on the board, not a longer section.*
 
 **Ours and theirs.** Every count in this draft marked as derived is this publication's own, made by reading
 the chapter's rows in full: the 1 of 11, the 9 of 11, the three tables with no system row, the 87th position,
