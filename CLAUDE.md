@@ -25,12 +25,15 @@ Read on every run, in this order:
    FLIGHT, WHICH IS ONE BELOW THE PLAN'S FLOOR OF THREE, AND THE BOARD WENT BELOW IT BY SHIPPING TWICE IN
    ONE DAY RATHER THAN BY FAILING AT ANYTHING. NEITHER WAITS ON A HELD SLUG, SO THERE IS NO CHAIN AT ALL.
    THE SERIAL RAIL CHAIN WAS NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN
-   THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. **BOTH REMAINING ROWS STAND AT 5 OF 8,
-   OWING THE SAME THREE CELLS — THE VERIFIER'S VERDICT, THE STILL AND THE FLAG** — so the plan's *at
-   different cells* clause is unmet too, and that is the half that matters: **a board of two at the SAME
-   cell has nothing ready to ship tomorrow, where a board of two at different cells would.** *The floor of
-   three is not about the count, it is about the spread, and today the count and the spread went wrong
-   together — on a day that shipped two pieces.* Both were
+   THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. **THE BOARD IS 6 AND 5: the same evening run that
+   shipped Georgia then closed IRAQ'S CELL 6**, so the two rows stand at **6 of 8** and **5 of 8** and the
+   plan's *at different cells* clause is met again even though the count is still one short. Iraq owes the
+   still and the flag; Kurdistan owes the Verifier, the still and the flag. *The floor of three is not about
+   the count, it is about the spread; today the count went wrong and the spread was repaired inside the same
+   run.* *(This passage read `BOTH REMAINING ROWS STAND AT 5 OF 8, OWING THE SAME THREE CELLS … a board of
+   two at the SAME cell has nothing ready to ship tomorrow` and it was true for about forty minutes. **The
+   run that wrote it made it stale itself** — the day's third instance of a predicate about work in flight
+   going stale at the speed of the work, and the first where the work was the same run's.)* Both were
    COMMISSIONED UNDER THE 2026-11-29 BINDING, SO THIS BOARD **CANNOT** FORM ANOTHER CHAIN:** *(this clause
    read `THREE ROWS ARE IN FLIGHT … ONE AT 7 OF 8 OWING NOTHING BUT ITS FLAG AND THE OTHER TWO AT 4 OF 8`
    until the 2026-12-02 EVENING content run shipped Georgia — **the EIGHTH correction of this one clause in
@@ -140,7 +143,7 @@ Read on every run, in this order:
    and the second defect this row has inherited from a licence in its own brief.)*
    **THE FINDING: Iraq's only presence in the chapter is `Kurdistan Region (Iraq)`, which the chapter
    DISCUSSES in five passages of prose, twice at a superlative, while giving it a row in exactly ONE of the
-   **ELEVEN** tables that carry a row per system** — I.2.1, mean **352**, **87th of 91**. *(Eleven, not
+   **ELEVEN** tables that carry a row per system** — I.2.1, mean **352**, **86th of 91** — *(this file, the brief, the cell-3 verdict and BOTH draft bodies read **87th** until the 2026-12-02 evening content run's cell-6 verification counted the rows: 85 systems score above 352, the 352 is unique, Guatemala is 87th at 351. The cause is a header row counted as a system — 92 table rows, 91 data rows — in a paragraph whose own next clause says ninety-one. **#163's family again: the instrument that produced the 87 was a row count that did not know what a row was.**)*. *(Eleven, not
    fourteen: I.2.2, I.2.5 and I.2.14 carry no system row at all, and the brief was amended before any
    drafting to forbid the padded denominator — the same eleven #163 found carrying the inline significance
    colour.)* **THE MECHANISM, AND THE ASYMMETRY IS THE FINDING:** exactly two of the eleven — I.2.3, the
