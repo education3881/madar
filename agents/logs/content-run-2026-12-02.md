@@ -70,5 +70,9 @@ standing condition governs either: a named human from a reachable non-OECD regis
 **Envelope: both axes DARK for the second half of this run.** `run_envelope.py` returned
 `CANNOT MEASURE — gh api exit 1: Bad credentials (HTTP 401)` after the wall clock passed the 66-minute
 mark at which the agent step's API credential dies, so the clock axis went out too and this run banked
-after every cell on that assumption rather than on a reading. **Three flips, one cell-7, one cell-6 and
-every one of them committed and pushed separately: nine commits, no staged block at any point.**
+after every cell on that assumption rather than on a reading. **Counted rather than remembered, from `git log` since this run's first
+commit at 06:10 UTC: TWO flips, TWO Verifier verdicts, TWO cell-7s, one repair of five already-served
+assets and this log — EIGHT commits, each pushed as it closed, no staged block at any point.** *(The
+day's third ship, Brunei, belongs to the earlier run and is not this run's; the first draft of this
+sentence said three flips and nine commits, and both were wrong because they were counted from memory
+rather than from the log — #57 on the smallest possible population, this run's own.)*
