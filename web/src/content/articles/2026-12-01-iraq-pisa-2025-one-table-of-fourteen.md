@@ -39,7 +39,7 @@ hero:
   src: "/stills/2026-12-01-iraq-pisa-2025-one-table-of-fourteen.svg"
   alt: "A paper-cream page in ink. On the left, eleven long horizontal rules are stacked evenly down the page, each held at its left end by a faint vertical hairline; they are plain and unmarked except the topmost, which carries one short upright stroke in warm kiln-orange crossing it near its right end. On the right, set apart, five short horizontal strokes are stacked over the same height, also held by a faint hairline; the lower two are about twice as long as the upper three. Nothing else is drawn: no labels, no numbers, and no line joining the two groups."
   caption: "سكون · The Still · PISA 2025"
-approved: false
+approved: true
 ---
 
 

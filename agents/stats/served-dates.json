@@ -4,7 +4,7 @@
  "pages": {
   "/madar/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "22944200d80e286ebf5ce21f2a92f072e2f5c474fabc06f72cac9f259733f759",
+   "content_sha": "b271fdf082df30174fb8452e1625ef6d23bb2c86efc5373eaaaf45b6c5857fee",
    "seeded": false
   },
   "/madar/about/": {
@@ -14,7 +14,7 @@
   },
   "/madar/ar/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "00f2b3e2d095939c5fda4969b0166f04f25b3bad93f9b8c04c61855c85c52274",
+   "content_sha": "81e1eb0f3a2f8f587d592135aa3ff3fafe6b09105d212744db98850de75e7ca9",
    "seeded": false
   },
   "/madar/ar/articles/2026-05-25-bo-teacher-chalk/": {
@@ -44,7 +44,7 @@
   },
   "/madar/ar/articles/2026-05-28-iraq-mosul-library/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "05b14f3b26a6e8cb99e6b05de8f0fc86e4c5823b3f88d19648c18caa1cb9d812",
+   "content_sha": "052d018ebd91d502a671f429a789b4cbbdf422d3b782ce24a383b51d87bf902a",
    "seeded": false
   },
   "/madar/ar/articles/2026-05-28-kuwait-ccet-arabic-tests/": {
@@ -287,10 +287,9 @@
    "seeded": false
   },
   "/madar/ar/articles/2026-11-28-mongolia-pisa-2025-second-cycle/": {
-   "changed_at": "2026-11-30T21:42:41Z",
-   "content_sha": "cb192dec8eda9a0e1270fd703d2e9d9efe57a6d81e657c29a5b5394672662ba5",
-   "seeded": false,
-   "seeded_from": "first-served"
+   "changed_at": "2026-12-01T23:05:49Z",
+   "content_sha": "3f5ba917e00ce5d9a7a4e68b9ff44d876ed98ca306ab58af5239b998e362c9fd",
+   "seeded": false
   },
   "/madar/ar/articles/2026-11-28-uruguay-pisa-2025-own-account/": {
    "changed_at": "2026-11-30T21:42:41Z",
@@ -309,144 +308,156 @@
    "seeded": false,
    "seeded_from": "first-served"
   },
+  "/madar/ar/articles/2026-12-01-iraq-pisa-2025-one-table-of-fourteen/": {
+   "changed_at": "2026-12-02T06:47:30Z",
+   "content_sha": "6d759b9f51eec6692cf1cbd57ce13c1fcd9599eb113b25a594d2efb7425a0c06",
+   "seeded": false,
+   "seeded_from": "first-served"
+  },
   "/madar/ar/browse/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "47b4292ceb6eabc1ef8696141aa16a8322717240406e4679d3b01c73d33d33c9",
+   "content_sha": "9a47ddf7cf01388d348810046cfa7d800d462ee040aa8f37409929584257e7cc",
    "seeded": false
   },
   "/madar/ar/browse/country/bahrain/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "10c397f035b04c4a67831be84170094159f8a396c37e235493f7ce2d14dd31f9",
+   "content_sha": "87efa61920a4c9cb71b6fd47996c600d8c4fa0738599459034947666b3784ba7",
    "seeded": false
   },
   "/madar/ar/browse/country/egypt/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "89db0b791c62ca763c2fb9d63f59baf95b56e717d8d736c7d8a8f5ef266d7374",
+   "content_sha": "b59a45e9fbe7fe9981c82a767fbefdf456eaf73b30c56c184efde62a57171e95",
    "seeded": false
+  },
+  "/madar/ar/browse/country/iraq/": {
+   "changed_at": "2026-11-30T15:57:26Z",
+   "content_sha": "b30e4009c1c377ccf7071c275843f7cc9229d747baea9bf21950e7389fedd6f8",
+   "seeded": false,
+   "seeded_from": "first-served"
   },
   "/madar/ar/browse/country/qatar/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "ae88e492eab10ad2046a14992aa42323bb4036395468762e636c2209306c36c4",
+   "content_sha": "6db61c83685153a809ed2097089922e7a1b20f008ad09725556174860caf9bdd",
    "seeded": false
   },
   "/madar/ar/browse/country/sierra-leone/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "09f919ef05b21061e9966f2040bb566a356cde4af557d49fc11b22fe5e62981b",
+   "content_sha": "10ee89f3234c0e745e993960f004b15e4159856e914ca28a0c13a697257fa4a9",
    "seeded": false
   },
   "/madar/ar/browse/country/sudan/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "c28dde9777572893e15aa228fbd56483dfeadea413d4a71c6f2e951948984a68",
+   "content_sha": "81f8660274c2ccea8303018119006dcf337c009c74d7aceb07366b9e945c78fd",
    "seeded": false
   },
   "/madar/ar/browse/country/turkiye/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "f43481cb167fc77da3b97776893bc21de2d3abd43162bf88d399422c334ae197",
+   "content_sha": "419ef675a14581485bd6e6714f30f881e535f69f24d517f1d4af3665f0c2efcf",
    "seeded": false
   },
   "/madar/ar/browse/country/united-arab-emirates/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "e5a98a174d7b3e2a02faab7a4be3689ecea3911e3136e15b7a4184ddce99dcaa",
+   "content_sha": "78012fd2810fb33c99cba0646286d536cb9b16c6b09fde1f4420e2463cf64ad8",
    "seeded": false
   },
   "/madar/ar/browse/country/united-kingdom/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "f0db1f0db33385e541815b29c97f9e64f0cca58d96d7356ce59082abedbcc77e",
+   "content_sha": "fa8c34a4bfa5246ab11a1b616e037fe066619ac9d1d74df4a4a900e231900a63",
    "seeded": false
   },
   "/madar/ar/browse/country/uruguay/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "328e7633d2db158f3f88568c2c2255fa91becc351518130e8f16f460b8fe2a03",
+   "content_sha": "2038c98e92a1c2404ff33d91767e5789d5109955fd44cd9ddecef7a304fa2541",
    "seeded": false
   },
   "/madar/ar/browse/region/africa/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "6ef6d98e384bc3056a0e1b2c9a1a40151328e606ff2ba350b3c0c637fa22bf3b",
+   "content_sha": "28b60064b13636122f12e1575f81ad12d3b7208effff85af00cab93c72128439",
    "seeded": false
   },
   "/madar/ar/browse/region/asia/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "8f858cf3586139938d1762e744c22885e035fec8423a05defaafb8038ef30851",
+   "content_sha": "57cfff6b411bc0873b7b21ae1d6261b5fd0f949ff5fdb76ec28ae4e006b01ba2",
    "seeded": false
   },
   "/madar/ar/browse/region/europe/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "7736e46768e3f7cc7d724c4fb3bf03cbb57c0b3be08c8eb99b7dce912097af59",
+   "content_sha": "8ba023c9b8f830ab13d824e2a76a7838bd42634894975f62077d190dd7c2f020",
    "seeded": false
   },
   "/madar/ar/browse/region/latam-caribbean/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "04c1fba8f3f3ce9255dd6e209981fa86764529735b240fc347601c59af29eb8d",
+   "content_sha": "43197857d7c0779c48a927863224d0b6bcb6d9af5f377ff8d57637b26e8270d8",
    "seeded": false
   },
   "/madar/ar/browse/region/mena/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "7686b7a0ba34b4faab326351b9741076ba28f69666e1d2145417d387db1c2eac",
+   "content_sha": "030fdd8ef65e563cd133d8deb6cc1c774414f0dbe3cd7e41134f54663929a9b5",
    "seeded": false
   },
   "/madar/ar/browse/region/n-america/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "054b59d2c0c1b0401bac5f152465d13b9eee930ab2dae2ba0e996ac6f6d763ce",
+   "content_sha": "92b81c254c322f1170f5b469313c34240b02bf5521bcda725edde5df11374c20",
    "seeded": false
   },
   "/madar/ar/browse/region/oceania/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "8718683da8286f5cc75d4cbc2b1e5b70797b28832f9d194f00ad3f7dc8978fea",
+   "content_sha": "9d5e915ed78d8f61983c19d70614ce7126cd26e463249db171269412504400cb",
    "seeded": false
   },
   "/madar/ar/browse/topic/ai-readiness/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "5a2ca244c8adc42d2e4f6c3e7af60134b0a1ee704e806a69b59faea0fc170f63",
+   "content_sha": "b4f0b740356a92f1ccb1450ad14f1903803be805f38a6445b64272d96a574ad3",
    "seeded": false
   },
   "/madar/ar/browse/topic/ece-access/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "741ccbd3d4063baf4bd61a6eae9a4d46fad9cd3f2b38ecc9f3a0d8f3b8e418d9",
+   "content_sha": "c6d42081798460530222d001717a497acd7d0ff92a586017f9342ae547bdeff0",
    "seeded": false
   },
   "/madar/ar/browse/topic/education-for-displaced-children/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "1fef34c2945798d67133beb54141bd40eed34bb0ab3324515de852278eb372e9",
+   "content_sha": "6d0ff4d2ebeb3aaebcacb77ccd5049605e43400a223eb07371e5c07e4bc3b991",
    "seeded": false
   },
   "/madar/ar/browse/topic/female-education/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "14b85df1e894c198cd18248ab08b92ffbc747ff6ecbefb431d593922904c878c",
+   "content_sha": "22b47ec2fcffa6c93c6641d4ed042a8340c1a8b38c950d3db1cebda738210d48",
    "seeded": false
   },
   "/madar/ar/browse/topic/language-and-heritage-preservation/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "99dc9df44b7a01a565f6f3f32e68354979bd03d116a4ab0aa9863e20409a3921",
+   "content_sha": "e5d5e20bb0316ddc0d5588554de723a541cf0283fbc979ae23f28f526fa07be1",
    "seeded": false
   },
   "/madar/ar/browse/topic/learning-outcomes/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "cc1fa47a1529d079f5c07c9640c034a5a3adac3b84d335ca8a426244243c248e",
+   "content_sha": "8ce48bb32dd64f893907510bad944a2c78a39a21e904009ff3bade905595b2c3",
    "seeded": false
   },
   "/madar/ar/browse/topic/national-identity/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "cf835b618655ecbbd4a5fdbffac5696e16e6a5480512ae0a75f90ba1c588e110",
+   "content_sha": "f0cbfd958e23688ca53fa98d4da158bf1dec366be8afe8311a3601be33311a03",
    "seeded": false
   },
   "/madar/ar/browse/topic/student-wellbeing/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "010459f678856ca0ea2c9546cae61c5d0dc3898a45be4a7e72288d46f54b923f",
+   "content_sha": "aecdcba38bebc8dcd87cb9d6bb2ea73390680a74ee86ed9614588ef8f5423297",
    "seeded": false
   },
   "/madar/ar/browse/topic/sustainability/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "c7c282468e33a10d3b96c2508a45a4923c8f4854718efe807487a5951509922c",
+   "content_sha": "3ebe26bb1abad1022bb72f42a78497ab6ed9a4de79a32d5b7858fabf90ebb5c5",
    "seeded": false
   },
   "/madar/ar/editions/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "54161346948bd238370ae638da7229d58925fed88daeb80862b18d5940c20409",
+   "content_sha": "9fd93be19400cf0aa30c1a13e5650236c37fba90ac0da73437edcb865c4c78ce",
    "seeded": false
   },
   "/madar/ar/map/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "61eb62b75da09812dd58e2e770b2a0d8841bffb7f20716d6f0a5a97670591eb7",
+   "content_sha": "6b63d2096590f5a840f5e25a3b3932b4ba2affd585e0b73607701e5c57ecdd91",
    "seeded": false
   },
   "/madar/articles/2026-05-25-bo-teacher-chalk/": {
@@ -476,7 +487,7 @@
   },
   "/madar/articles/2026-05-28-iraq-mosul-library/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "0e31146125f70e56d51a34944d33cf11845f95be9a3999d9000c437a76566ffc",
+   "content_sha": "d8f598c0618432354e3b16081001797523b854c6158c1928f277c44793e3cd8d",
    "seeded": false
   },
   "/madar/articles/2026-05-28-kuwait-ccet-arabic-tests/": {
@@ -719,10 +730,9 @@
    "seeded": false
   },
   "/madar/articles/2026-11-28-mongolia-pisa-2025-second-cycle/": {
-   "changed_at": "2026-11-30T21:42:41Z",
-   "content_sha": "a4be2314611eb1021acc7819ae8e2a03b2bb6a0c412456f72380a6fa5e414926",
-   "seeded": false,
-   "seeded_from": "first-served"
+   "changed_at": "2026-12-01T23:05:49Z",
+   "content_sha": "bc8e90e9c7ff605b0b1c41925f470c8d0fcf4f3ce8eaceffad9dc1643cfbfb1b",
+   "seeded": false
   },
   "/madar/articles/2026-11-28-uruguay-pisa-2025-own-account/": {
    "changed_at": "2026-11-30T21:42:41Z",
@@ -741,144 +751,156 @@
    "seeded": false,
    "seeded_from": "first-served"
   },
+  "/madar/articles/2026-12-01-iraq-pisa-2025-one-table-of-fourteen/": {
+   "changed_at": "2026-12-02T06:47:30Z",
+   "content_sha": "5302bf158a9c00be47216f830906184e667a2d17afd081d71680444a9d43183a",
+   "seeded": false,
+   "seeded_from": "first-served"
+  },
   "/madar/browse/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "c2ad6ef468a23e4f357feb6268a3cfeab2c3032eaa951b83c30940e9baccb8d8",
+   "content_sha": "48f303e6786afd3d3647535276c379fd4e51df55c36cc1bc8e4e05d52f3cc3e5",
    "seeded": false
   },
   "/madar/browse/country/bahrain/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "0714e332a255437b0284cce023565130d2d674420ec4b42b9658504cd43bcb04",
+   "content_sha": "b6d4c040f2b2f13573863e884c5263a6b18ae8b9409093a4bac972e55c964239",
    "seeded": false
   },
   "/madar/browse/country/egypt/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "3df58c7857f0f15db6fe78c2ca900e6d18209276ea641c4cf094c1be62092f85",
+   "content_sha": "b494784964ae22f008e5b83081fe2c46146bc5650461e53a5d0103a35cc3a812",
    "seeded": false
+  },
+  "/madar/browse/country/iraq/": {
+   "changed_at": "2026-11-30T15:57:26Z",
+   "content_sha": "6d3d8e8b21a9d49ca201ee92629ca7af55b520366d204675e2311878ef242f4e",
+   "seeded": false,
+   "seeded_from": "first-served"
   },
   "/madar/browse/country/qatar/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "9fdf8678fa7a1fd6ec7f3a0a92ea1aa46e48057ba769c381270ea3b4ce66564b",
+   "content_sha": "8949c05a4e5d5d3162a4cd3aef40d4c1f624b7fe945ddfb3fd24dcbbfd3fe99f",
    "seeded": false
   },
   "/madar/browse/country/sierra-leone/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "ed652aed86edf021955183bef0ef1fc0e7770a1c00a68531ca5eccdf7e59df2c",
+   "content_sha": "ff10e51a8d5c622eda5e185c5a4aa6c32207a2b58ecde98ec9b55f48eba4f057",
    "seeded": false
   },
   "/madar/browse/country/sudan/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "4a1befa4278635b46ece1b297ebfdaa69217bcd908b8a6fb92ad82b258cb54ca",
+   "content_sha": "ce1b21b0d0a622ea151a59969494898cd210f1678757e8a5911566bf20dfb1c2",
    "seeded": false
   },
   "/madar/browse/country/turkiye/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "f48c49c17d4d5c582e8620907100dcce85574d84ce9d413dafe69667cc22db1a",
+   "content_sha": "0805098c3b2bfae4e4dd3211baf1783cfd2efddd328f2d2f10717a92248b5f7f",
    "seeded": false
   },
   "/madar/browse/country/united-arab-emirates/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "7d7fb711b4fd4af5e82a16166748b80fb013e7d384abd738f06df1ee8c2584f7",
+   "content_sha": "60a246d35dc79a8d05549eb0b7f429108603d680c2c033acaf7be3e3bdcb8da0",
    "seeded": false
   },
   "/madar/browse/country/united-kingdom/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "cc578344c65d209707515a551dafd14ed709ce43e834ecdf8673aa19e8226fa3",
+   "content_sha": "91c0f4e059c144f2b04e37ed4c030da0739fa3bc5a1532e1f66d9d40647f2e86",
    "seeded": false
   },
   "/madar/browse/country/uruguay/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "573ea9a315968b6db6d5260956d94b2039e59f1bc9e614ea1f7ca03a6a32d3a7",
+   "content_sha": "39481c6ed7b56322b17b45fb3f6dd1b82c981f405a57abf2b12caea302a2bf8b",
    "seeded": false
   },
   "/madar/browse/region/africa/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "164d03d4357fec7dfbb33b746b726c8b11053d60db24f95aa2c9015271af45ad",
+   "content_sha": "8fdc09748d6d42199fa74752b0e8473713b673d7ccc2b53164fdb773069371ff",
    "seeded": false
   },
   "/madar/browse/region/asia/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "36db5f8574db8b7367ff9680d0c7d605fc7521ab68a37614bfcda247e10318c0",
+   "content_sha": "f85978c5682b2e6e5e121422cdf793ca25e96cd56839af4c3bc6b54ddfbcf656",
    "seeded": false
   },
   "/madar/browse/region/europe/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "4ff5c196765738f1eef3d6ee7975d8344b7da4cf9ec6bf9e386dc8cae883d33a",
+   "content_sha": "b09ef939e939b03840ead6025e5fa8dca7e9cec307ea15ebafd7c65ca5c19bc7",
    "seeded": false
   },
   "/madar/browse/region/latam-caribbean/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "d40560cf873693652b40130a0bb922f841274cb821b3e3b22ec08a5e7a13a968",
+   "content_sha": "41d830fab931736b048e062e31f3b5cc21bb308db20269ea08d5980e83203c0c",
    "seeded": false
   },
   "/madar/browse/region/mena/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "f23391f118e7f085a3544ffc5081650da4110a5b27ddc6863e92f8abbfa7e54d",
+   "content_sha": "15ae2ae3f4af3288d1fe63c0cb2de6a591de5407feca46d789777e0a4bb6db7c",
    "seeded": false
   },
   "/madar/browse/region/n-america/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "28d6f946f4e8cfe48a529d944dcf5e46ccae6b5410eaac7be289a04060ffcabf",
+   "content_sha": "0abd51b1d89ae0fc134840c72432b2a54c2f1c8fbba00dca3a9648556fa8028a",
    "seeded": false
   },
   "/madar/browse/region/oceania/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "724e3cf92ca7eeb5aafb660e8573e2abc1d0855ce8aa1706900a59818ad5159b",
+   "content_sha": "72b5bfd9d82b4efa8bcdb482d43f738ed388e62003697700a9f2fc9d72fc3bd3",
    "seeded": false
   },
   "/madar/browse/topic/ai-readiness/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "781d1a79236406def985de1d22e6427e5a520564e1179f4758f2230c13c049bc",
+   "content_sha": "0258b161568626a15546208a282371e3e810051de64b07de9d21ca439b3d3306",
    "seeded": false
   },
   "/madar/browse/topic/ece-access/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "28c1611e0ce430b360e0e0c78edb03d531822494b7401910169a932a3aa3f5fc",
+   "content_sha": "89fb244611d6e8e3f26bd96b0899c917fbbec2c1c2a0a33443c5df3f981ed6c2",
    "seeded": false
   },
   "/madar/browse/topic/education-for-displaced-children/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "23d4c5e13023b7f881876b959645704cf38d726d99e6638daa8bc1ff59aab51a",
+   "content_sha": "0c022863f6fb74013492beb982ba430a8461894ace7e3172c74e5e6380bf5dc8",
    "seeded": false
   },
   "/madar/browse/topic/female-education/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "73b28f61215ebcc8f01fcda55703844305874c07cf2f0a2700a449ba264cbb5e",
+   "content_sha": "5bb840e96254094162671b0dc6e2c48b6f0c8a72f41d214b00ca3b3fe688fff8",
    "seeded": false
   },
   "/madar/browse/topic/language-and-heritage-preservation/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "a3f1ef1dbeee68f2071aec89cb9c70988d84cf7233ced5e935d0edeea409f946",
+   "content_sha": "683aa14c9c906505a23574e17d0395177b779cba2ab5c56af91cf03dcc93d8ed",
    "seeded": false
   },
   "/madar/browse/topic/learning-outcomes/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "0e54858a18c42ca710e1b18f96c53b0c87beed6e3367f5f1dd3c347a963357b9",
+   "content_sha": "6a2c1e2ce40a5bf987a0121ddf19049cb12753860ec7e902847971eb43ef0a7f",
    "seeded": false
   },
   "/madar/browse/topic/national-identity/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "da230ffa5bce58e963dd902a3249a2ae01996c8b662a0e3da448f8b1b55a4aa4",
+   "content_sha": "96734f5d8731fbfef887c11b1de6c8eac86ca1559023e5445c265426eb8fe9aa",
    "seeded": false
   },
   "/madar/browse/topic/student-wellbeing/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "7d660d602847c7a4dd3ecc0d94f6bc04854a30302c979889bb1b3be652cefae8",
+   "content_sha": "9876509e3a23f94092b94a4cb627a4b80a072d2d7ef1f3db95f59226650341b2",
    "seeded": false
   },
   "/madar/browse/topic/sustainability/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "690c20e8eb1d249fb4edb6f77fa01e45887742a50f728aead3f633a2ab07d7f6",
+   "content_sha": "66f30a15494ee65f37b7ce2f3c45988be1409b9f6a465478c2fec2913318293f",
    "seeded": false
   },
   "/madar/editions/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "97d83a513dc26252164147d5cfe83aea70053354f06706b651282540878a734e",
+   "content_sha": "f46135a55b93d268f11cb2de91bbff57c30dafd3fcf97f084a2326ea8b3ade21",
    "seeded": false
   },
   "/madar/map/": {
    "changed_at": "2026-11-30T15:57:26Z",
-   "content_sha": "ef3c07cad5938f5f2b587c894b1e5073bcfadf27000d61adcfd50f257e152148",
+   "content_sha": "a49b0524070716a8ec28aff7a71ff9523ca48bdb57a9c9e093bb5e4eeb10bf31",
    "seeded": false
   },
   "/madar/valence/": {
@@ -890,5 +912,5 @@
  },
  "restamped_2026_11_15": "137 non-seeded entries re-stamped by recomputing served_dates.stamp_for against the CORRECT chrome ceiling. --update had run at 12:17Z against a working tree whose chrome change was not yet committed, so stamp_for returned min(head, chrome) with chrome still at the 2026-11-11 commit and wrote a date FOUR DAYS BEFORE the change it was recording. --update cannot self-correct: it re-stamps only when a sha differs, and the shas were already current. No date was invented here; the tool's own function was re-run with the inputs it should have had.",
  "schema": "madar-served-dates/1",
- "updated_at": "2026-12-02T06:32:44Z"
+ "updated_at": "2026-12-02T06:47:30Z"
 }

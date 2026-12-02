@@ -21,13 +21,16 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN
-   FLIGHT, WHICH IS ONE BELOW THE PLAN'S FLOOR OF THREE, AND THE BOARD WENT BELOW IT BY SHIPPING TWICE IN
-   ONE DAY RATHER THAN BY FAILING AT ANYTHING. NEITHER WAITS ON A HELD SLUG, SO THERE IS NO CHAIN AT ALL.
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **ONE ROW IS IN
+   FLIGHT — `2026-12-01-kurdistan-region-three-registers-one-ministry` AT 6 OF 8, OWING THE STILL AND THE
+   FLAG — WHICH IS TWO BELOW THE PLAN'S FLOOR OF THREE, AND THE BOARD WENT BELOW IT BY SHIPPING THREE TIMES
+   IN ONE DAY RATHER THAN BY FAILING AT ANYTHING. IT WAITS ON NO HELD SLUG, SO THERE IS NO CHAIN AT ALL.
    THE SERIAL RAIL CHAIN WAS NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN
-   THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. **THE BOARD IS 7 AND 6: the same evening run that
-   shipped Georgia closed BOTH VERIFIERS and then took IRAQ THROUGH CELL 7**, so Iraq owes nothing but its
-   flag and Kurdistan owes the still and the flag — and **Iraq's bill is PAID AND THE PAYMENT IS PROVED**,
+   THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. **THE ONE EVENING RUN OF 2026-12-02 CLOSED
+   BOTH VERIFIERS, TOOK IRAQ FROM CELL 5 TO SERVED, AND SHIPPED GEORGIA BEFORE IT** — so this clause read
+   `5 AND 5`, then `7 AND 6`, then this, three times inside one run, and each time the thing that made it
+   stale was that run's own next ship. **Iraq's bill was PAID AND THE PAYMENT PROVED BEFORE ITS FLAG
+   MOVED**,
    25 hand-written provenance rows plus both archive registers filled, then tested on a scratch tree with
    `approved: true` set in both editions: `qa_annotation_figures` OK, `qa_claim_registers --check` CLEAN,
    `qa_citation_identity --check` CLEAN. *All six `gov.krd` URLs had ZERO rows in either archive register
@@ -128,13 +131,15 @@ Read on every run, in this order:
    its PISA 2022 results on THAT cycle's launch day, has published nothing on this one. **It exists because a
    door this desk had called a WALL was reopened on the register's own JSON channel (#163, item 171), and
    because a recorded `302 with no body` turned out to be a change of address.** **SO THE WHOLE BOARD IS NOW
-   `2026-12-01-iraq-pisa-2025-one-table-of-fourteen` AND
-   `2026-12-01-kurdistan-region-three-registers-one-ministry`, BOTH AT 5 OF 8 SINCE THE 2026-12-02 DAILY
-   RUN, BOTH OWING THE VERIFIER'S VERDICT, THE STILL AND THE FLAG, AND BOTH WITH AN UNMEASURED FLIP COST** —
-   Iraq's is **stale by construction**, because its Arabic gate added a source entry after the last
-   measurement, and Kurdistan's **has never been measured by any run.** *#165's corollary, and this day's
-   two flips are the whole argument for paying it at cell 6: Georgia paid early and red nothing, Brunei
-   assumed paid and red three.* Iraq was COMMISSIONED, DRAFTED, JUDGED AND COMPOSED IN ARABIC ON 2026-12-01
+   `2026-12-01-kurdistan-region-three-registers-one-ministry` ALONE, AT 6 OF 8 SINCE THE 2026-12-02 EVENING
+   CONTENT RUN, OWING THE STILL AND THE FLAG, WITH ITS FLIP COST MEASURED AT 61 ANNOTATION QUANTITIES IN 24
+   DISTINCT TOKENS, 13 OWING PROVENANCE, AND UNPAID** — the board's one open debt, measured at cell 6 as
+   #165's corollary asks. **Iraq's was stale by construction** — its Arabic gate added a source entry after
+   the last measurement — **so this run re-measured rather than re-quoted it, paid 25 rows, PROVED them on a
+   flags-flipped scratch tree, and then red ZERO of the three gates at the flip.** *Three flips in one day
+   ran the whole experiment: Georgia paid two cells early and red nothing, Brunei assumed paid and red
+   three, Iraq measured-paid-tested in that order and red nothing. Measure at cell 6 and PROVE before the
+   flag.* Iraq was COMMISSIONED, DRAFTED, JUDGED AND COMPOSED IN ARABIC ON 2026-12-01
    (Editor PASS with two repairs in-run; cell 4 by the evening content run; Arabic gate by the 12-02 daily
    run), the second row written under the
    2026-11-29 binding so its rails name shipped slugs only. **Kurdistan WAS COMMISSIONED THE SAME
@@ -236,10 +241,27 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last
-   piece to ship is `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter` on 2026-12-02**, *Georgia's first
+   piece to ship is `2026-12-01-iraq-pisa-2025-one-table-of-fourteen` on 2026-12-02**, *One table of
+   fourteen* / «جدولٌ واحد من أربعة عشر» — Edition 06's TWELFTH, and **the THIRD piece served on
+   2026-12-02, which is the first day in this publication's history that three went out.** The same evening
+   run took it from cell 5 to served: the Verifier's verdict, the still, the og card, the pair placed, the
+   bill measured-paid-proved and the flag. **Its three flip-sensitive gates red NOTHING on the first
+   build**, at exactly the 405 and 283 a flags-flipped scratch tree had predicted; what red instead was
+   `qa_ar_language`, on two Arabic chrome fields printing `['assessment']`, because the piece carries a
+   theme this corpus had used exactly ONCE and the controlled-vocabulary map in `web/src/lib/i18n-geo.ts`
+   held no Arabic term for it. One row — `assessment: 'التقويم'`, the word the piece's own Arabic body
+   already uses four times — closed it. *A new entry in a controlled vocabulary is a flip cost like any
+   other, and it is invisible to every cell before cell 8, because nothing before cell 8 builds the Arabic
+   page.* **Its finding: Iraq's only presence in the OECD's performance chapter is `Kurdistan Region
+   (Iraq)`, discussed in five passages of prose and twice at a superlative, with a row in exactly ONE of
+   the ELEVEN tables that carry a row per system — I.2.1, mean 352, 86th of 91.** Gate:
+   `content-drafts/verdicts/2026-12-02-iraq-pisa-2025-one-table-of-fourteen-publish-gate.md`. *(Derived,
+   per the rule below: `git log -S'approved: true' --diff-filter=AM -- <file>` returns the 2026-12-02 flip
+   commit, NOT the `date:` field, which reads 2026-12-01.)* Before it, the same evening,
+   `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter`, *Georgia's first
    place, and the table it comes from* / «المركزُ الأوّل الذي أعلنته جورجيا، والجدول الذي جاء منه» —
-   Edition 06's ELEVENTH, served by the evening content run **the same day the TENTH went out in the
-   morning**, and the edition's only flip so far with **zero red gates**. **Its finding is a rank the
+   Edition 06's ELEVENTH, served **the same day the TENTH went out in the
+   morning**, and the edition's first flip with **zero red gates**. **Its finding is a rank the
    chapter does not print:** Georgia's minister announced first place among 91 countries on the launch day,
    on the ministry's own register; the chapter names no first place and prints no rank — **and it does order
    the systems**, Table I.2.1 holding exactly ninety-one data rows in descending order of mean science
@@ -285,9 +307,12 @@ Read on every run, in this order:
    `2026-11-27-thailand-pisa-2025-fourth-list` and `2026-11-26-qatar-pisa-2025-two-of-three` on 2026-11-27
    and `2026-11-26-jordan-pisa-2025-counts-from-2022` and `2026-11-26-pisa-2025-three-lists-of-risers` on
    2026-11-26 — **so the directive's floor of one a day has been met on all SEVEN days this edition has
-   existed, and exceeded on THREE of them.** Edition 06 stands at **11 of 6 — THE FLOOR EXCEEDED BY FIVE, THE
-   DIRECTIVE'S TARGET OF SEVEN PASSED BY FOUR, AND THE TENTH AND ELEVENTH BOTH SHIPPED ON 2026-12-02 WITH
-   FOUR DAYS OF WINDOW LEFT** — *(it read `10 of 6 … THE TENTH SHIPPED ON 2026-12-02` until the 2026-12-02
+   existed, and exceeded on THREE of them — the last of those three by serving THREE.** Edition 06 stands at
+   **12 of 6 — THE FLOOR EXCEEDED BY SIX, THE
+   DIRECTIVE'S TARGET OF SEVEN PASSED BY FIVE, AND THE TENTH, ELEVENTH AND TWELFTH ALL SHIPPED ON 2026-12-02
+   WITH FOUR DAYS OF WINDOW LEFT — THE FIRST DAY THIS PUBLICATION HAS SERVED THREE PIECES** — *(it read
+   `11 of 6 … THE TENTH AND ELEVENTH BOTH SHIPPED` until the third ship of the same evening,
+   `10 of 6 … THE TENTH SHIPPED ON 2026-12-02` earlier in the 2026-12-02
    EVENING content run, `9 of 6 … THE NINTH SHIPPED ON 2026-12-01 WITH FIVE DAYS` until the 2026-12-02
    daily run, `8 of 6 … THE EIGHTH SHIPPED ON 2026-11-30 WITH SIX DAYS` until the 2026-12-01
    morning content run, `7 of 6 … REACHED ON 2026-11-29, WITH SEVEN DAYS` before that,

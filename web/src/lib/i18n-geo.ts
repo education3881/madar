@@ -135,6 +135,7 @@ export const THEME_AR: Record<string, string> = {
   'AI-readiness': 'الجاهزية للذكاء الاصطناعي',
   'ECE access': 'إتاحة الطفولة المبكّرة',
   access: 'الإتاحة',
+  assessment: 'التقويم',
   curriculum: 'المناهج',
   'education for displaced children': 'تعليم الأطفال النازحين',
   'female education': 'تعليم الفتيات',
