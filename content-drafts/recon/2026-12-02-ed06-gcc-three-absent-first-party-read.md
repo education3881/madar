@@ -296,3 +296,38 @@ and must not state that the three strings are absent from the served document, b
 Nothing read on either side says **why** any of the three does not sit PISA, and no register read today
 names PISA at all. **The absence may not be narrated as a decision, a refusal or a plan.** The piece
 reports what two sets of registers print and stops there.
+
+---
+
+## ADDENDUM, same run, after cell 5 — THE OMAN BOUND WAS NARROWED RATHER THAN LEFT WHERE IT WAS
+
+The piece's largest declared limit is Oman's: **862 of 15,726 URLs read**, with the unread remainder named
+as `topics` and `updates` items. That limit is honest but it is also the piece's only real exposure — if
+PISA appears anywhere in those 14,864 pages, the Oman half weakens. **So the `updates` population was
+swept in this same run rather than left for the gate.**
+
+`grep -E "/(ar|en)/updates/"` over the sitemap's own URL list gives **379** addresses. All **379 fetched,
+zero errors, and ZERO of the PISA family on any of them.** The control behaves: `TIMSS` appears on **two**
+further pages, `ar/updates/22/show/1094` and `.../1093`, which neither the 862-page sweep nor the front
+page had reached.
+
+**So the read population now stands at:**
+
+| Register | declared | read | naming PISA |
+|---|---|---|---|
+| Bahrain `moe.gov.bh` | 148 | 145 | **0** |
+| Kuwait `moe.edu.kw` | 43 | 39 | **0** |
+| Oman `home.moe.gov.om` | 15,726 | **1,241** (862 `pages` + 379 `updates`) | **0** |
+| **Total** | | **1,425** | **0** |
+
+**What is still unread is Oman's `topics` population alone — 14,463 items, 12,568 Arabic and 1,895
+English — and it is the news archive.** The bound is therefore narrower *and* sharper than the one the
+body currently states: not *pages only*, but *everything the sitemap declares except the news archive*.
+
+**THIS IS HANDED TO CELL 6 AND THE BODY IS NOT EDITED HERE.** The EN and AR bodies say **862 of 15,726**
+and that figure is true of the sweep they were written on; cell 6 owns their numbers, and a draft whose
+counts are edited after its Arabic gate has approved them is a draft two desks have signed for different
+text. **Cell 6 should re-run both sweeps from its own fetches and restate the bound as 1,241 of 15,726 if
+it reproduces** — and the two extra TIMSS pages are a reminder worth carrying into that cell: *the 862-page
+sweep missed two pages carrying the control string, so a sweep's silence is bounded by its population and
+by nothing else.* **Ruling #163, inside the recon of the piece that quotes it.**
