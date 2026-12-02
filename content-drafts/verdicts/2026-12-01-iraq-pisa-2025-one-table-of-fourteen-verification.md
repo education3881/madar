@@ -213,14 +213,35 @@ archive registers already hold dated rows for all six of this piece's cited URLs
 the Brunei flip are pre-paid; what is owed is annotation provenance, and it is owed on a register that this
 cell has just made larger.
 
-**Measured against the gate itself rather than estimated:** `qa_annotation_figures` is scoped to the approved
-corpus and is structurally blind to a held piece (the 2026-08-09 inversion, the UAE flip's lesson), so the
-number cannot be read until the flags move. What **can** be said now, and is: the entries this cell added
-carry **two byte counts, one HTTP status, four register byte counts, one bytes figure, two sha256 digests
-and three ruling numbers**, every one of which the #114 digit boundary will tokenise. *On the Georgia
-reading — 6 of 44 rows were figures about education — a provenance bill is mostly not figures, and the
-cheapest moment to write it is the cell that created it.* **Owed at cell 7: run the gate with the flags
-flipped on a scratch tree, write every row, and do not let a later run read "measured" as "paid".**
+**MEASURED, AND THE FIRST DRAFT OF THIS SECTION WAS WRONG ABOUT WHETHER IT COULD BE.** It said that
+because `qa_annotation_figures` is scoped to the approved corpus and structurally blind to a held piece (the
+2026-08-09 inversion, the UAE flip's lesson), *"the number cannot be read until the flags move."* That is a
+claim about the GATE and it was taken for a claim about the QUANTITY. The gate's blindness is in its
+population, not in its arithmetic: **import it and replace exactly one thing — the population — and the bill
+is readable now**, which is `font_payload_population.py`'s construction reused, so the two readings cannot
+disagree about method.
+
+| | annotation quantities | distinct tokens | **rows owing provenance** |
+|---|---|---|---|
+| this piece, both editions | **146** | **50** | **24** |
+| `2026-12-01-kurdistan-region-three-registers-one-ministry` | **61** | **24** | **13** |
+
+The 24 owed here: `08`, `11`, `28`, `38`, `85`, `86`, `91`, `161`, `163`, `403`, `1,429`, `1,679`, `2,388`,
+`2,748`, `2.2`, `2.5`, `2.14`, `5,183`, `246`, `295,132`, `295,134`, `2,426,000`, `2,545,210`,
+`20261104162528`. **Five of the 24 were created by this cell** — the raw route's byte count, the 403, the
+5,183, the 246-byte diff and the `86` that replaced the `87` — which is what *stale by construction* means
+in rows rather than in prose.
+
+**And the measurement had to be taken twice.** Tested against the whole draft file it read **23**; tested
+against the **served body** — between the frontmatter and the hand-off separator — it reads **24**. A draft
+carries a hand-off section the reader never sees, and a token living only there was being credited as *in
+the body*. *A provenance bill measured against a draft file understates itself.* **Binding for the next
+cell 6 that measures a cost: the operand is the served body, not the file.**
+
+*On the Georgia reading — 6 of 44 rows were figures about education — a provenance bill is mostly not
+figures, and the cheapest moment to write it is the cell that created it.* **Owed at cell 7: write all 24
+rows with the register and clause each was read from, and do not let a later run read "measured" as
+"paid".**
 
 ## 9. The decision
 

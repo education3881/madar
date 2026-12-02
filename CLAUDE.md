@@ -25,10 +25,17 @@ Read on every run, in this order:
    FLIGHT, WHICH IS ONE BELOW THE PLAN'S FLOOR OF THREE, AND THE BOARD WENT BELOW IT BY SHIPPING TWICE IN
    ONE DAY RATHER THAN BY FAILING AT ANYTHING. NEITHER WAITS ON A HELD SLUG, SO THERE IS NO CHAIN AT ALL.
    THE SERIAL RAIL CHAIN WAS NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN
-   THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. **THE BOARD IS 6 AND 5: the same evening run that
-   shipped Georgia then closed IRAQ'S CELL 6**, so the two rows stand at **6 of 8** and **5 of 8** and the
-   plan's *at different cells* clause is met again even though the count is still one short. Iraq owes the
-   still and the flag; Kurdistan owes the Verifier, the still and the flag. *The floor of three is not about
+   THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. **THE BOARD IS 6 AND 6: the same evening run that
+   shipped Georgia then closed BOTH VERIFIERS**, so each row owes only the still and the flag, and **both
+   flip costs are measured for the first time — Iraq 146 annotation quantities in 50 distinct tokens with 24
+   owing provenance, Kurdistan 61 in 24 with 13 owing.** They were read by importing
+   `qa_annotation_figures` and replacing only its population, which is the first time this operation has
+   priced a HELD piece's bill before the flags moved. *The gate's blindness to a held piece is in its
+   population, not in its arithmetic — a distinction the Iraq verdict's own first draft got wrong and the
+   same run corrected.* **And measuring twice caught a method defect worth more than the number: against a
+   draft FILE the bills read 23 and 9, against the SERVED body 24 and 13, because a draft's hand-off section
+   is not served and tokens living only there were credited as in-body.** *A provenance bill measured
+   against a draft file understates itself; the operand is the served body.* *The floor of three is not about
    the count, it is about the spread; today the count went wrong and the spread was repaired inside the same
    run.* *(This passage read `BOTH REMAINING ROWS STAND AT 5 OF 8, OWING THE SAME THREE CELLS … a board of
    two at the SAME cell has nothing ready to ship tomorrow` and it was true for about forty minutes. **The
