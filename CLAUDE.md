@@ -21,10 +21,17 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **ONE ROW IS IN
-   FLIGHT — `2026-12-01-kurdistan-region-three-registers-one-ministry` AT 7 OF 8, OWING NOTHING BUT ITS
-   FLAG, WITH ITS BILL PAID AND PROVED — WHICH IS TWO BELOW THE PLAN'S FLOOR OF THREE, AND THE BOARD WENT BELOW IT BY SHIPPING THREE TIMES
-   IN ONE DAY RATHER THAN BY FAILING AT ANYTHING. IT WAITS ON NO HELD SLUG, SO THERE IS NO CHAIN AT ALL.
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN
+   FLIGHT AS OF THE 2026-12-02 LATE EVENING CONTENT RUN — `2026-12-01-kurdistan-region-three-registers-one-ministry`
+   AT 7 OF 8, OWING NOTHING BUT ITS FLAG, WITH ITS BILL PAID AND PROVED, AND
+   `2026-12-02-gcc-three-ministries-none-of-eleven-tables` AT 3 OF 8, COMMISSIONED, DRAFTED AND JUDGED IN ONE
+   RUN — WHICH IS ONE BELOW THE PLAN'S FLOOR OF THREE AND ONE BETTER THAN THIS FILE SAID AN HOUR EARLIER. THE
+   BOARD WENT BELOW THE FLOOR BY SHIPPING THREE TIMES IN ONE DAY RATHER THAN BY FAILING AT ANYTHING, AND THE
+   REPAIR WAS THE ONE THE EVENING RUN NAMED IN WRITING: A COMMISSION. **THE KURDISTAN FLAG WAS HELD
+   DELIBERATELY, TWICE IN ONE DAY, TO COVER 2026-12-03** — a fourth ship on a day whose floor was already met
+   three times over would have left the board EMPTY. NEITHER ROW WAITS ON A HELD SLUG, SO THERE IS NO CHAIN AT
+   ALL, AND WHILE EVERY EDITION 06 PIECE IS SHIPPED THE 2026-11-29 BINDING MEANS NO NEW COMMISSION CAN FORM
+   ONE.
    THE SERIAL RAIL CHAIN WAS NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN
    THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. **THE ONE EVENING RUN OF 2026-12-02 CLOSED
    BOTH VERIFIERS, TOOK IRAQ FROM CELL 5 TO SERVED, AND SHIPPED GEORGIA BEFORE IT** — so this clause read
@@ -130,8 +137,8 @@ Read on every run, in this order:
    while the chapter prints no rank and names no first place — **though its cell-6 verification on 2026-11-30 found that Table I.2.1 holds exactly NINETY-ONE data rows in descending order of mean score, with Georgia 58th among them, so the minister's total is the chapter's OWN population and this desk had been about to report it absent on the evidence of a string search** (#163 again, read in the other direction: a string search cannot count rows) — and the centre that administers PISA in Georgia, which posted
    its PISA 2022 results on THAT cycle's launch day, has published nothing on this one. **It exists because a
    door this desk had called a WALL was reopened on the register's own JSON channel (#163, item 171), and
-   because a recorded `302 with no body` turned out to be a change of address.** **SO THE WHOLE BOARD IS NOW
-   `2026-12-01-kurdistan-region-three-registers-one-ministry` ALONE, AT 7 OF 8 SINCE THE 2026-12-02 EVENING
+   because a recorded `302 with no body` turned out to be a change of address.** **SO THE BOARD IS NOW TWO ROWS, THE FIRST OF THEM
+   `2026-12-01-kurdistan-region-three-registers-one-ministry`, AT 7 OF 8 SINCE THE 2026-12-02 EVENING
    CONTENT RUN, OWING NOTHING BUT ITS FLAG, WITH ITS FLIP COST MEASURED AT CELL 6 — 61 ANNOTATION
    QUANTITIES IN 24 DISTINCT TOKENS, 13 OWING PROVENANCE — AND **PAID AND PROVED AT CELL 7 BY THE SAME
    RUN**: 13 rows written, and a flags-flipped scratch tree returning `OK qa_annotation_figures`,
@@ -139,7 +146,34 @@ Read on every run, in this order:
    totals, so this piece adds ZERO new registers to either gate**, its five `gov.krd` URLs having been
    swept hours earlier by Iraq's cell-7 emits. **Exactly ONE of its 13 untraced quantities is a figure
    about education, and it is the register's own**, so #114's yield over four pieces now reads 11 of 97,
-   11.3%. The board therefore owes no bill at all; what it owes is DEPTH. **Iraq's was stale by construction** — its Arabic gate added a source entry after
+   11.3%. The board therefore owed no bill at all; what it owed was DEPTH — **AND THE DEPTH WAS BOUGHT THE SAME
+   DAY. `2026-12-02-gcc-three-ministries-none-of-eleven-tables` WENT FROM NOTHING TO 3 OF 8 IN THE LATE EVENING
+   CONTENT RUN:** recon, brief, EN draft and Editor verdict. **Its finding: eleven of the chapter's fourteen
+   tables carry a row per education system, and Bahrain, Oman and Kuwait have a row in NONE of the eleven,
+   while Qatar, the UAE and Saudi Arabia have ten each — and the three ministries' own registers, read this
+   week, name the IEA's studies instead.** Bahrain keeps a page headed *International Assessments: TIMSS and
+   PIRLS* and **files its TIMSS 2023 result under Recognitions and Awards**; Kuwait says it joined the IEA in
+   **1995 as the first Arab country to sit TIMSS** and had **PIRLS 2026 running in a girls' school from 23
+   November to 3 December 2026**; Oman keeps a **Department of International Studies that numbers three
+   studies, 1, 2 and 3, and all three are the IEA's.** **AND THE SHARPEST FACT IS DATED ELEVEN WEEKS AFTER THE
+   CHAPTER: on 24 November 2026 Kuwait's ministry sat with the OECD by video to review its English, science
+   and mathematics curricula.** *The OECD is in these three systems and is not their examiner.* **1,046
+   REGISTER PAGES WERE READ AND PISA IS NAMED ON NONE** — Bahrain 145 of 148 declared, Kuwait 39 of 43, Oman
+   **862 of 15,726** — and every bound is stated in the body as prose. **ITS CELL-3 REPAIR COST IT ITS TITLE
+   AND ITS SLUG, AND THAT IS THE DAY'S LESSON:** it arrived as *Three of the six, and none of the eleven* and
+   **the six was sourced to NOTHING** — a completeness claim about the GCC's membership, carried from this
+   desk's background knowledge into the two worst places an unsourced operand can sit, a title and a served
+   slug. Two first-party routes were tried and both are client-rendered shells: `gcc-sg.org` answers 200 with
+   **589 characters** and three interior paths at an identical **2,817 bytes / 221 characters**, and
+   `abegs.org` answers 200 with **79 characters**. *A 200 with 79 characters behind it is the Cambodia lesson
+   at a third address.* **The count is DEMOTED, not hedged** — `six` now occurs **zero** times in the body,
+   checked by count — and the verified comparison survives. *A set's membership is an enumeration, and
+   #57 / #70 binds the ones this publication QUOTES as hard as the ones it builds. No gate could have caught
+   this, because every assertion this operation owns reads a figure against a register and this figure named
+   none.* A **NINTH PARKING CONDITION** was earned and written into the verdict: no load-bearing count may
+   rest on a set's membership unless a register read that day states it. **AND IT RE-DERIVED ANOTHER PIECE'S
+   CENTRAL CLAIM AND AGREED WITH IT** — `Kurdistan Region (Iraq)` in exactly one of eleven, counted
+   independently at a second desk from the same capture, **the strongest control this edition has produced.** **Iraq's was stale by construction** — its Arabic gate added a source entry after
    the last measurement — **so this run re-measured rather than re-quoted it, paid 25 rows, PROVED them on a
    flags-flipped scratch tree, and then red ZERO of the three gates at the flip.** *Three flips in one day
    ran the whole experiment: Georgia paid two cells early and red nothing, Brunei assumed paid and red
