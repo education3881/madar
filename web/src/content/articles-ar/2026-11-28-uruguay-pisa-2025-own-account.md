@@ -13,6 +13,7 @@ related:
   - 2026-11-27-uzbekistan-pisa-2025-only-in-students
   - 2026-11-26-pisa-2025-three-lists-of-risers
   - 2026-11-28-mongolia-pisa-2025-second-cycle
+  - 2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter
 contains_composites: false
 englishVersion: 2026-11-28-uruguay-pisa-2025-own-account
 sources:

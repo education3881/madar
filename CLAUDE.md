@@ -21,14 +21,22 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THREE ROWS ARE IN
-   FLIGHT, THE PLAN'S FLOOR IS MET AGAIN INSIDE THE SAME RUN THAT BROKE IT BY SHIPPING — FOR THE SECOND DAY
-   RUNNING — AND NOT ONE OF THE THREE WAITS ON A HELD SLUG, SO THERE IS NO CHAIN AT ALL RATHER THAN A
-   SHORT ONE. THE SERIAL RAIL CHAIN WAS NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN
-   THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. ONE ROW STANDS AT 7 OF 8 OWING NOTHING BUT
-   ITS FLAG AND THE OTHER TWO ARE BOTH AT 4 OF 8, OWING THE ARABIC EDITOR'S GATE — AND ALL THREE WERE
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN
+   FLIGHT, WHICH IS ONE BELOW THE PLAN'S FLOOR OF THREE, AND THE BOARD WENT BELOW IT BY SHIPPING TWICE IN
+   ONE DAY RATHER THAN BY FAILING AT ANYTHING. NEITHER WAITS ON A HELD SLUG, SO THERE IS NO CHAIN AT ALL.
+   THE SERIAL RAIL CHAIN WAS NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN
+   THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. **BOTH REMAINING ROWS STAND AT 5 OF 8,
+   OWING THE SAME THREE CELLS — THE VERIFIER'S VERDICT, THE STILL AND THE FLAG** — so the plan's *at
+   different cells* clause is unmet too, and that is the half that matters: **a board of two at the SAME
+   cell has nothing ready to ship tomorrow, where a board of two at different cells would.** *The floor of
+   three is not about the count, it is about the spread, and today the count and the spread went wrong
+   together — on a day that shipped two pieces.* Both were
    COMMISSIONED UNDER THE 2026-11-29 BINDING, SO THIS BOARD **CANNOT** FORM ANOTHER CHAIN:** *(this clause
-   read `TWO ROWS STAND AT 7 OF 8 … AND THE THIRD WAS COMMISSIONED, DRAFTED AND JUDGED ON 2026-12-01, AT 3
+   read `THREE ROWS ARE IN FLIGHT … ONE AT 7 OF 8 OWING NOTHING BUT ITS FLAG AND THE OTHER TWO AT 4 OF 8`
+   until the 2026-12-02 EVENING content run shipped Georgia — **the EIGHTH correction of this one clause in
+   five days, the SECOND in one day, and it was wrong on TWO of its three parts when this run read it,
+   because the daily run had taken both held rows from 4 of 8 to 5 of 8 and this file was not told** — and
+   `TWO ROWS STAND AT 7 OF 8 … AND THE THIRD WAS COMMISSIONED, DRAFTED AND JUDGED ON 2026-12-01, AT 3
    OF 8` until the 2026-12-02 daily run shipped Brunei — **the SEVENTH correction of this one clause in five
    days** — and `THREE ROWS ARE IN FLIGHT … ALL THREE AT 7 OF 8` until the 2026-12-01 morning
    content run shipped Mongolia — **the SIXTH correction of this one clause in four days** — and before
@@ -78,22 +86,42 @@ Read on every run, in this order:
    442 and 432 in Table I.2.3, and one more is a figure cut into a fragment by the digit boundary. *#114's
    boundary is exact; the population it bounds is mostly not figures, and the register now says so in each
    row's own words rather than leaving a reader to infer that 28 figures went untraced.* Gate:
-   `content-drafts/verdicts/2026-12-02-brunei-pisa-2025-paragraph-only-in-malay-publish-gate.md`. Next is
-   `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter` **at 7 of 8 since the evening of 2026-11-30, its
-   flip cost measured at 86 annotation quantities, its rails naming no held slug, so it may flip on ANY
-   day** — **a piece whose finding is a RANK the chapter does not print**: Georgia tops Table I.2.6 at +38 / +10 /
+   `content-drafts/verdicts/2026-12-02-brunei-pisa-2025-paragraph-only-in-malay-publish-gate.md`. **AND
+   `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter` SHIPPED THE SAME DAY, 2026-12-02, AS EDITION 06's
+   ELEVENTH — THE THIRD TIME THIS EDITION HAS SERVED TWO PIECES IN ONE DAY, AND THE FIRST FLIP OF THE
+   EDITION WITH **ZERO RED GATES**.** Its 86 annotation quantities were on disk as 44 rows, paid on
+   2026-11-30 by a run with slack — **and this run READ the register before quoting the sentence that said
+   so**, which is the morning's Brunei lesson applied the same evening, in the affirmative. *A measurement
+   paid two cells early costs nothing at the gate; a measurement ASSUMED paid cost three red gates twelve
+   hours earlier. The edition has now run both experiments.* Of its 44 rows, **6 are figures about
+   education and 4 are this publication's own ruling numbers** — and with Uzbekistan's 1 of 12 and Brunei's
+   3 of 28 beside it, **#114's yield is now measured at roughly one row in nine over three pieces** rather
+   than inferred from one. **Its cell 7 carried a defect and it was found by LOOKING:** the still's `desc`
+   opened *Edition 06's ninth piece* and the piece is the eleventh — repaired before the flag moved, and
+   **five ALREADY-SERVED stills carry the same wrong ordinal** (UAE, Saudi, Uzbekistan, Uruguay, Mongolia),
+   repaired in a separate commit. *A `desc` is written at cell 7 and an edition ordinal is decided at cell 8
+   by whatever flips in between: an asset cannot carry a fact that is not determined until after the asset
+   is finished* — the 2026-11-27 rail amendment's lesson pointed at an SVG, and the assertable form is cheap
+   because both operands are derivable. Gate:
+   `content-drafts/verdicts/2026-12-02-georgia-pisa-2025-rank-not-in-the-chapter-publish-gate.md`. **Its
+   finding is a RANK the chapter does not print**: Georgia tops Table I.2.6 at +38 / +10 /
    +26 in a table ranked by the change in science, and on the launch day its minister announced on the
    ministry's own register that it *takes first place in the ranking among the 91 countries participating*,
    while the chapter prints no rank and names no first place — **though its cell-6 verification on 2026-11-30 found that Table I.2.1 holds exactly NINETY-ONE data rows in descending order of mean score, with Georgia 58th among them, so the minister's total is the chapter's OWN population and this desk had been about to report it absent on the evidence of a string search** (#163 again, read in the other direction: a string search cannot count rows) — and the centre that administers PISA in Georgia, which posted
    its PISA 2022 results on THAT cycle's launch day, has published nothing on this one. **It exists because a
    door this desk had called a WALL was reopened on the register's own JSON channel (#163, item 171), and
-   because a recorded `302 with no body` turned out to be a change of address.** **AND THE THIRD ROW IS
-   `2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, COMMISSIONED, DRAFTED, JUDGED AND COMPOSED IN ARABIC ON
-   2026-12-01, AT 4 OF 8** (Editor PASS with two repairs in-run; cell 4 by the evening content run), the
-   second row written under the
-   2026-11-29 binding so its rails name shipped slugs only. **AND A FOURTH ROW WAS COMMISSIONED THE SAME
-   EVENING, `2026-12-01-kurdistan-region-three-registers-one-ministry`, TAKEN TO 4 OF 8 IN THE SAME RUN, WHICH PUTS
-   THE BOARD BACK ABOVE THE PLAN'S FLOOR OF THREE — and it came out of ANOTHER PIECE'S CELL 4 rather than from a slate or a
+   because a recorded `302 with no body` turned out to be a change of address.** **SO THE WHOLE BOARD IS NOW
+   `2026-12-01-iraq-pisa-2025-one-table-of-fourteen` AND
+   `2026-12-01-kurdistan-region-three-registers-one-ministry`, BOTH AT 5 OF 8 SINCE THE 2026-12-02 DAILY
+   RUN, BOTH OWING THE VERIFIER'S VERDICT, THE STILL AND THE FLAG, AND BOTH WITH AN UNMEASURED FLIP COST** —
+   Iraq's is **stale by construction**, because its Arabic gate added a source entry after the last
+   measurement, and Kurdistan's **has never been measured by any run.** *#165's corollary, and this day's
+   two flips are the whole argument for paying it at cell 6: Georgia paid early and red nothing, Brunei
+   assumed paid and red three.* Iraq was COMMISSIONED, DRAFTED, JUDGED AND COMPOSED IN ARABIC ON 2026-12-01
+   (Editor PASS with two repairs in-run; cell 4 by the evening content run; Arabic gate by the 12-02 daily
+   run), the second row written under the
+   2026-11-29 binding so its rails name shipped slugs only. **Kurdistan WAS COMMISSIONED THE SAME
+   EVENING AND TAKEN TO 4 OF 8 IN THE SAME RUN — and it came out of ANOTHER PIECE'S CELL 4 rather than from a slate or a
    door sweep.** The Iraq row's compose-time walk of `gov.krd`, run to satisfy its own brief's ruling 4,
    found that **one ministry publishes in three languages, the three landing pages carry three different
    dates — Kurdish 10 April 2026, Arabic 23 October 2022, English 16 May 2022 — they state TWO different
@@ -191,7 +219,20 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last
-   piece to ship is `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` on 2026-12-02**, *The paragraph
+   piece to ship is `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter` on 2026-12-02**, *Georgia's first
+   place, and the table it comes from* / «المركزُ الأوّل الذي أعلنته جورجيا، والجدول الذي جاء منه» —
+   Edition 06's ELEVENTH, served by the evening content run **the same day the TENTH went out in the
+   morning**, and the edition's only flip so far with **zero red gates**. **Its finding is a rank the
+   chapter does not print:** Georgia's minister announced first place among 91 countries on the launch day,
+   on the ministry's own register; the chapter names no first place and prints no rank — **and it does order
+   the systems**, Table I.2.1 holding exactly ninety-one data rows in descending order of mean science
+   score with Georgia 58th among them, so the minister's total is the chapter's own population. *This desk
+   had been about to report that population absent on the evidence that the string `91` occurs once in the
+   document, as a bibliography page range — #163 read in the direction that COSTS a claim: a string search
+   cannot count rows.* *(Derived, per the rule below:
+   `git log -S'approved: true' --diff-filter=AM -- <file>` returns the 2026-12-02 flip commit, NOT the
+   `date:` field, which reads 2026-11-30.)* Before it, on the morning of the same day,
+   `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay`, *The paragraph
    that is only in the Malay* / «الفقرةُ التي في الملايويّة وحدها» — Edition 06's TENTH, and **the piece
    that earned ruling #163**: its own Verifier found that this publication's standing claim *a colour is
    not text* was false, the narrowing it had called untestable took four minutes, and it gives **five**
@@ -227,9 +268,10 @@ Read on every run, in this order:
    `2026-11-27-thailand-pisa-2025-fourth-list` and `2026-11-26-qatar-pisa-2025-two-of-three` on 2026-11-27
    and `2026-11-26-jordan-pisa-2025-counts-from-2022` and `2026-11-26-pisa-2025-three-lists-of-risers` on
    2026-11-26 — **so the directive's floor of one a day has been met on all SEVEN days this edition has
-   existed, and exceeded on two of them.** Edition 06 stands at **10 of 6 — THE FLOOR EXCEEDED BY FOUR, THE
-   DIRECTIVE'S TARGET OF SEVEN PASSED BY THREE, AND THE TENTH SHIPPED ON 2026-12-02 WITH FOUR DAYS OF
-   WINDOW LEFT** — *(it read `9 of 6 … THE NINTH SHIPPED ON 2026-12-01 WITH FIVE DAYS` until the 2026-12-02
+   existed, and exceeded on THREE of them.** Edition 06 stands at **11 of 6 — THE FLOOR EXCEEDED BY FIVE, THE
+   DIRECTIVE'S TARGET OF SEVEN PASSED BY FOUR, AND THE TENTH AND ELEVENTH BOTH SHIPPED ON 2026-12-02 WITH
+   FOUR DAYS OF WINDOW LEFT** — *(it read `10 of 6 … THE TENTH SHIPPED ON 2026-12-02` until the 2026-12-02
+   EVENING content run, `9 of 6 … THE NINTH SHIPPED ON 2026-12-01 WITH FIVE DAYS` until the 2026-12-02
    daily run, `8 of 6 … THE EIGHTH SHIPPED ON 2026-11-30 WITH SIX DAYS` until the 2026-12-01
    morning content run, `7 of 6 … REACHED ON 2026-11-29, WITH SEVEN DAYS` before that,
    and `6 of 6 … MET ON 2026-11-28 WITH EIGHT DAYS` before that)* — **and the fifth ship was on `main` at 03:01 UTC on 2026-11-28 and NOT SERVED

@@ -31,7 +31,7 @@ hero:
   src: "/stills/2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter.svg"
   alt: "A paper-cream page in ink. Two tall narrow combs of short horizontal ticks stand side by side, each held by a faint vertical hairline. The left comb has ninety-one ticks and its fifty-eighth tick from the top is redrawn in warm kiln-orange, thicker and longer than the others, reaching past the comb on both sides. The right comb has seventy-four ticks and the orange tick there is the very top one, reaching out in the same way. Nothing else is drawn: no axis labels, no numbers, and no line joining the two orange ticks."
   caption: "سكون · The Still · PISA 2025"
-approved: false
+approved: true
 ---
 
 
