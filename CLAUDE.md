@@ -25,9 +25,16 @@ Read on every run, in this order:
    FLIGHT, WHICH IS ONE BELOW THE PLAN'S FLOOR OF THREE, AND THE BOARD WENT BELOW IT BY SHIPPING TWICE IN
    ONE DAY RATHER THAN BY FAILING AT ANYTHING. NEITHER WAITS ON A HELD SLUG, SO THERE IS NO CHAIN AT ALL.
    THE SERIAL RAIL CHAIN WAS NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN
-   THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. **THE BOARD IS 6 AND 6: the same evening run that
-   shipped Georgia then closed BOTH VERIFIERS**, so each row owes only the still and the flag, and **both
-   flip costs are measured for the first time — Iraq 146 annotation quantities in 50 distinct tokens with 24
+   THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. **THE BOARD IS 7 AND 6: the same evening run that
+   shipped Georgia closed BOTH VERIFIERS and then took IRAQ THROUGH CELL 7**, so Iraq owes nothing but its
+   flag and Kurdistan owes the still and the flag — and **Iraq's bill is PAID AND THE PAYMENT IS PROVED**,
+   25 hand-written provenance rows plus both archive registers filled, then tested on a scratch tree with
+   `approved: true` set in both editions: `qa_annotation_figures` OK, `qa_claim_registers --check` CLEAN,
+   `qa_citation_identity --check` CLEAN. *All six `gov.krd` URLs had ZERO rows in either archive register
+   when that cell began, which is the Brunei flip's first two red gates waiting to happen — and the network
+   `--emit` halves are blind to a held piece exactly as the check halves are, so the scratch tree is how a
+   held piece's bill gets settled at all. A payment shown is one command more than a payment claimed.*
+   **Both flip costs are measured for the first time — Iraq 146 annotation quantities in 50 distinct tokens with 24
    owing provenance, Kurdistan 61 in 24 with 13 owing.** They were read by importing
    `qa_annotation_figures` and replacing only its population, which is the first time this operation has
    priced a HELD piece's bill before the flags moved. *The gate's blindness to a held piece is in its

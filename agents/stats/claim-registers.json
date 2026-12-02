@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-01",
+ "observed": "2026-12-02",
  "registers": [
   {
    "url": "http://www.ccetkuwait.org",
@@ -762,6 +762,78 @@
    "observed": "2026-11-26",
    "archived": true,
    "snapshot": "2026-04-01",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://gov.krd/arabic/search/?q=%D8%A8%D9%8A%D8%B2%D8%A7",
+   "pieces": [
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+   ],
+   "observed": "2026-12-02",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://gov.krd/english/search/?q=PISA",
+   "pieces": [
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+   ],
+   "observed": "2026-12-02",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://gov.krd/moe-ar/",
+   "pieces": [
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+   ],
+   "observed": "2026-12-02",
+   "archived": true,
+   "snapshot": "2026-10-01",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://gov.krd/moe-en/",
+   "pieces": [
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+   ],
+   "observed": "2026-12-02",
+   "archived": true,
+   "snapshot": "2026-10-18",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://gov.krd/moe-en/publications/",
+   "pieces": [
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+   ],
+   "observed": "2026-12-02",
+   "archived": true,
+   "snapshot": "2026-03-30",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://gov.krd/moe/",
+   "pieces": [
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+   ],
+   "observed": "2026-12-02",
+   "archived": true,
+   "snapshot": "2026-08-01",
    "archive_note": "200",
    "state": "archived"
   },
@@ -3859,6 +3931,8 @@
     "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
@@ -3866,7 +3940,9 @@
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
     "2026-11-28-mongolia-pisa-2025-second-cycle:ar",
     "2026-11-28-uruguay-pisa-2025-own-account:ar",
-    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar"
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
    ],
    "observed": "2026-11-28",
    "archived": true,

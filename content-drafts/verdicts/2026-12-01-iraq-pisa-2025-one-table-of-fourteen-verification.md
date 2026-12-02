@@ -239,9 +239,26 @@ the body*. *A provenance bill measured against a draft file understates itself.*
 cell 6 that measures a cost: the operand is the served body, not the file.**
 
 *On the Georgia reading — 6 of 44 rows were figures about education — a provenance bill is mostly not
-figures, and the cheapest moment to write it is the cell that created it.* **Owed at cell 7: write all 24
-rows with the register and clause each was read from, and do not let a later run read "measured" as
-"paid".**
+figures, and the cheapest moment to write it is the cell that created it.*
+
+**PAID AT CELL 7 IN THE SAME RUN, AND PROVED RATHER THAN ASSERTED.** The count moved from 24 to **25**
+once the pair gate forced a sixth `gov.krd` register into the English edition (see the cell-7 note below),
+and all **25** rows were hand-written into `agents/stats/annotation-figures.json` with the register and
+clause each token was read from. **Then the payment was TESTED**: the pair was copied to a scratch tree,
+`approved: true` set in both editions, and the three gates that red the Brunei flip run against it —
+
+| Gate | On the flags-flipped scratch tree |
+|---|---|
+| `qa_annotation_figures` | **OK** — 4,248 quantities over 58 approved pieces, every one in its own body or carrying a provenance |
+| `qa_claim_registers --check` | **CLEAN** — 405 cited registers, every one with a dated observation |
+| `qa_citation_identity --check` | **CLEAN** — 283 quotation-bearing registers, every one with a dated reading |
+
+**All six `gov.krd` URLs had NO row in either archive register when this cell started**, which is precisely
+the Brunei flip's first two red gates waiting to happen; both were filled by the network `--emit` halves run
+against the same scratch tree, because those halves are blind to a held piece in exactly the way the check
+halves are. *This is the first flip cost in this edition that has been shown paid rather than said to be
+paid, and the difference is one command.* **Nothing at cell 8 is owed on this bill. If a later run finds it
+owing, the claim to disbelieve is this table, and the way to disbelieve it is to re-run the three commands.**
 
 ## 9. The decision
 
@@ -256,5 +273,42 @@ at a superlative, and the two tables it is missing from alongside five other sys
 six the chapter's own figure note names as paper-based — one of which explains itself and one of which says
 nothing. **And the counter-example now carries the mechanism rather than contradicting it.**
 
-**Cell 6 closed. Cell 7 is next: hero still and og card, the pair placed in `web/src/content` HELD with both
-assets withheld from `dist`, and the flip cost written at the same time.**
+## 10. Cell 7, filled in the same run
+
+**Hero still** `web/public/stills/2026-12-01-iraq-pisa-2025-one-table-of-fourteen.svg`, 5,495 bytes, zero
+`<text>` elements, re-derived from its own geometry rather than read off its `desc`: **eleven horizontal
+rules** evenly spaced 38 px apart from y 110 to y 490 — one per numbered table that carries a row per system
+— with **one orange upright** crossing the topmost rule only, at **x = 536.11**, which is 85/90 of the way
+along a rule running 130 → 560 and therefore the **86th of 91**, the figure this cell corrected. Ten rules
+carry nothing, which is the drawing's claim. Beside them, **five strokes** at 95 px spacing over the same
+height — the five prose passages — **the lower two drawn at 170 px against the upper three at 90 px**,
+because the fourth and fifth in the chapter's own order are the two superlatives. Nothing joins the groups,
+because the chapter prints no relation between them. The three tables that carry no system row are **not
+drawn**, and the `desc` says why: a table with no system row can neither hold nor withhold this one, and a
+denominator of fourteen would be padded.
+
+**Og card** `web/public/og/2026-12-01-iraq-pisa-2025-one-table-of-fourteen.png`, **1,361 bytes**, generated
+FROM the still with sharp/librsvg per the 2026-08-18 rule — *the raster card is generated from the still,
+never hand-drawn twice* — and then **looked at rather than assumed**: 1200×600, five chunks, all CRCs
+correct, a nine-entry palette carrying the exact paper-cream `(250,250,247)` and kiln-orange `(217,79,42)`.
+Decoded pixel by pixel, the orange sits at **x 535–536, y 97–122**, and the page shows **thirteen**
+horizontal ink bands — which is the correct union of the eleven rule positions and the five stroke
+positions, three of which coincide. Ink is **1.70%** of the card, inside the house range (Brunei 0.30%,
+Georgia 2.31%).
+
+**And cell 7 red a gate, which is the argument for placing the pair two cells early rather than at the
+flip.** `qa_pair_frontmatter` failed: the Arabic edition cited `gov.krd/arabic/search/?q=بيزا` and the
+English edition did not — the register the Arabic Editor's gate walked on 2026-12-02. **Ruling #42 settles
+it: a register either is or is not in the record for a piece, and that is not a language question.** The
+Arabic tree is a register of the world, not a property of our Arabic edition, so it was re-queried at this
+desk (three queries — the Arabic subject, an Arabic control and a Latin query — all three **200 at an
+identical 25,945 bytes**, all three printing **the English** `"No results match your search."`, zero Arabic
+negatives) and added to the English edition with its own annotation. The Arabic annotation's clause claiming
+*no counterpart in the English edition* was amended, with the reason: **#86's bound is what Arabic can do
+and English cannot, and reading a register is not that.** Gate CLEAN afterwards, 58 pairs, 1 held.
+
+**Both assets are withheld from `dist` by `heldAssets.mjs`** — verified, not assumed: `find dist -iname
+"*2026-12-01-iraq*"` returns nothing, and `qa_held_assets` is CLEAN at 57 approved slugs. **Build exit 0.**
+
+**Cell 7 closed. The piece stands at 7 of 8 and owes nothing but its flag, with its bill paid and the
+payment tested.**

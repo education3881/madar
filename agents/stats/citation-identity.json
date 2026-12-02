@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-01",
+ "observed": "2026-12-02",
  "registers": [
   {
    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2025-04/taxa-de-alfabetizacao-era-de-493-no-brasil-em-2023-diz-inep",
@@ -1436,6 +1436,222 @@
     }
    ],
    "state": "script-mismatch"
+  },
+  {
+   "url": "https://gov.krd/arabic/search/?q=%D8%A8%D9%8A%D8%B2%D8%A7",
+   "pieces": [
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+   ],
+   "observed": "2026-12-02",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:674",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "No results match your search",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
+   "url": "https://gov.krd/english/search/?q=PISA",
+   "pieces": [
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+   ],
+   "observed": "2026-12-02",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:839",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "No results match your search",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://gov.krd/moe-ar/",
+   "pieces": [
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+   ],
+   "observed": "2026-12-02",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:1269",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "23 تشرين الأول 2022",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "18 تشرين الأول 2022",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "تعمل وزارة التربية في حكومة إقليم كوردستان على تطوير القطاع التربوي في الإقليم وإعداد جيل متطور ذي عقل وتفكير عالٍ ليلعب",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "افتتح وزير التربية في حكومة إقليم كوردستان مدرستين في قضاء بازيان",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "حكومة إقليم كوردستان",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://gov.krd/moe-en/",
+   "pieces": [
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+   ],
+   "observed": "2026-12-02",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2013",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "The Ministry of Education is mandated to develop the education sector in the Kurdistan Region, to foster the growth of s",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Kurdistan Regional Government Education Minister Alan Hama-Saeed Salih",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Alan Hama Saeed Salih, Minister of Education",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Sorry, you have been blocked",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://gov.krd/moe/",
+   "pieces": [
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+   ],
+   "observed": "2026-12-02",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2175",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "22 کانونی یەکەم 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "08 ئەیلوول 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "فەرمانی وەزاری",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "گۆڤاری پەروەردە و فێرکردن",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://gov.om/en/authority-for-academic-accreditation-and-quality-assurance-of-education",
@@ -7677,6 +7893,8 @@
     "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
@@ -7684,7 +7902,9 @@
     "2026-11-27-uzbekistan-pisa-2025-only-in-students:ar",
     "2026-11-28-mongolia-pisa-2025-second-cycle:ar",
     "2026-11-28-uruguay-pisa-2025-own-account:ar",
-    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar"
+    "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar",
+    "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
    ],
    "observed": "2026-11-30",
    "status": 403,
