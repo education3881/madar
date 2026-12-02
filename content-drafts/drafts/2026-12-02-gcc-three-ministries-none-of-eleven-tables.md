@@ -1,7 +1,8 @@
 # EN draft, cell 2 — Edition 06, piece 13
 
-**Slug** `2026-12-02-gcc-three-of-six-none-of-eleven` · **Drafted** 2026-12-02 by Content Creator I
-(GCC/MENA lean) · **Brief** `content-drafts/briefs/2026-12-02-gcc-three-of-six-none-of-eleven-brief.md` ·
+**Slug** `2026-12-02-gcc-three-ministries-none-of-eleven-tables` · **Drafted** 2026-12-02 by Content Creator I
+(GCC/MENA lean) · **Brief** `content-drafts/briefs/2026-12-02-gcc-three-of-six-none-of-eleven-brief.md` (commissioned under the
+earlier working title; the slug changed at cell 3 and the brief file keeps its name) ·
 **Recon** `content-drafts/recon/2026-12-02-ed06-gcc-three-absent-first-party-read.md`
 
 **Registers opened and read in this run, in served text, direct from this runner, no archive in the loop
@@ -14,8 +15,8 @@ re-verified against a fresh fetch during this compose session — 34 of 34 prese
 
 ---
 
-title: "Three of the six, and none of the eleven"
-dek: "Eleven of the fourteen tables in the OECD's PISA 2025 performance chapter give a row to each education system. Bahrain, Oman and Kuwait have a row in none. Their own registers name the IEA's studies."
+title: "Three ministries, and none of the eleven tables"
+dek: "Eleven of the fourteen tables in the OECD's PISA 2025 chapter give a row to each education system. Bahrain, Oman and Kuwait have a row in none. Their own registers name the IEA's studies instead."
 date: 2026-12-02
 country: Bahrain
 countries: [Bahrain, Oman, Kuwait]
@@ -31,7 +32,7 @@ related:
   - 2026-12-01-iraq-pisa-2025-one-table-of-fourteen
   - 2026-11-28-mongolia-pisa-2025-second-cycle
 contains_composites: false
-arabicVersion: 2026-12-02-gcc-three-of-six-none-of-eleven
+arabicVersion: 2026-12-02-gcc-three-ministries-none-of-eleven-tables
 sources:
   - title: "OECD, PISA 2025 Results (Volume I), Chapter 2, 'Student performance in PISA 2025' - read in served text 2026-12-02 directly from this runner via the Internet Archive's raw-replay route. 2,426,000 bytes AFTER gzip DECODING, sha256 e5a429b011ff90e5676417dda3cf5358b2f72b940ee068fae3faa96a6f068a71, 295,134 characters of extracted text, fourteen tables - all three figures identical to those recorded by this desk on 2026-11-27, 2026-11-30 and 2026-12-01, so the capture is the same document at a fourth reading. THE WIRE TRANSFER WAS 279,017 BYTES AND THIS IS NOT A CONTRADICTION: the raw route serves the original stored response, still gzip-encoded, and the first read of this run mistook the wire figure for the document and found 0 tables and 0 occurrences of 'I.2.1'. Three byte counts are now on record for this one capture - 2,545,210 for the archive's wrapper, 2,426,000 for the document, 279,017 for the wire - and each is correct about a different object. DECODE BEFORE YOU COUNT. COUNTED AT THIS DESK FROM THIS CAPTURE: ELEVEN of the fourteen numbered tables carry a row per education system, and three carry none at all - I.2.2 (proficiency levels), I.2.5 (domains) and I.2.14 (the chapter's own list of its tables and figures). That count reproduces the one established by the 2026-12-01 Iraq piece's verification, independently, at a second desk. PRESENCE AMONG THE ELEVEN, counted here: Qatar 10, United Arab Emirates 10, Saudi Arabia 10, Georgia 10, Jordan 9, Kurdistan Region (Iraq) 1 - which reproduces that piece's headline finding - and Bahrain, Oman and Kuwait ZERO EACH. AND THE ONE THING A STRING SEARCH GETS WRONG: the strings 'Bahrain', 'Oman' and 'Kuwait' each occur EXACTLY FOUR TIMES in this served document and not one occurrence is in the chapter. All twelve sit in the oecd.org site-wide country picker, which the page repeats four times in its chrome and which lists every country the OECD keeps a page for - Bahrain between the Bahamas and Bangladesh, Oman between Norway and Pakistan, Kuwait between Korea and Kyrgyzstan, in a run that also carries Afghanistan, Yemen and Zimbabwe. Participating systems occur 29 to 35 times each: Qatar 35, Jordan 34, United Arab Emirates 34, Georgia 32, Saudi Arabia 31, Morocco 29. So this piece asserts no row in any of the eleven tables and no mention in the chapter, and does NOT assert that the three names are absent from the document, because they are not."
     url: "https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html"
@@ -60,13 +61,19 @@ sources:
 
 ## The body
 
-The OECD published *PISA 2025 Results (Volume I)* on 8 September 2026. Its second chapter reports how each
-education system performed, and most of it is tables. Fourteen are numbered, and **eleven of the fourteen
-give a row to each participating system**; the other three list no systems at all — the proficiency
-levels, the assessment domains, and the chapter's own index of its tables.
+On the morning of Tuesday 24 November 2026, Kuwait's Ministry of Education sat down by video link with the
+Organisation for Economic Co-operation and Development to review its national curricula in English,
+science and mathematics. The day before, the second phase of an international reading study had begun in a
+Kuwaiti girls' school; it finishes tomorrow. Kuwait has no row in the OECD's PISA 2025 performance
+chapter, and neither does Bahrain, and neither does Oman.
 
-Read the eleven and three of the six Gulf Co-operation Council states are in them. Qatar, the United Arab
-Emirates and Saudi Arabia each have a row in ten of the eleven.
+That chapter was published on 8 September 2026. It reports how each education system performed, and most
+of it is tables. Fourteen are numbered, and **eleven of the fourteen give a row to each participating
+system**; the other three list no systems at all — the proficiency levels, the assessment domains, and the
+chapter's own index of its tables.
+
+Read the eleven and the Gulf states divide. Qatar, the United Arab Emirates and Saudi Arabia each have a
+row in ten of the eleven.
 
 **Bahrain, Oman and Kuwait have a row in none.**
 
@@ -75,18 +82,7 @@ sit inside it: Georgia also appears in ten, Jordan in nine, and `Kurdistan Regio
 the finding this publication reported yesterday, reproduced here at a different desk from the same
 document.
 
-Half of the GCC is in this chapter. Half is not.
-
-## What a search for the three names actually returns
-
-A search of the chapter's served text finds `Bahrain` four times, `Oman` four times and `Kuwait` four
-times, and **not one of those twelve occurrences is in the chapter.** All twelve are in the OECD's
-site-wide country menu, which the page repeats four times in its furniture and which lists every country
-the organisation keeps a page for: Bahrain sits between the Bahamas and Bangladesh, in a run that also
-holds Afghanistan and Zimbabwe. The systems that took part appear twenty-nine to thirty-five times each.
-
-So the three are in the document and not in the report, and this piece claims the narrower thing: no row
-in any of the eleven tables, and no mention in the chapter's own text.
+So three Gulf ministries are in this chapter by name and figure, and three are not in it at all.
 
 ## Bahrain keeps a page called International Assessments
 
@@ -101,7 +97,7 @@ on its participation in the Progress in International Reading Literacy Study (PI
 
 It gives results. *"In the TIMSS 2023 cycle, Bahraini Grade 4 students ranked second among Arab countries
 in science and third in mathematics. At the Grade 8 level, they ranked fourth in science and third in
-mathematics across the Arab region."* For reading: *"The Kingdom ranked third among Arab countries and
+mathematics across the Arab region."* And for reading: *"The Kingdom ranked third among Arab countries and
 45th globally."*
 
 **The page does not mention PISA**, and nor does any other page this publication read on that register: of
@@ -122,8 +118,8 @@ Association for the Evaluation of Educational Achievement (IEA)"*. Its breadcrum
 Recognitions and Awards.** Not news, and not data.
 
 The items listed beside it in that section are the ICESCO award, Microsoft Showcase Schools, the My
-Digital Library initiative, Learning Resources Centers (Nabea), and the Sheikh Salem Al-Ali Al-Sabah
-Informatics Award. On this register an international assessment result is classified with the prizes.
+Digital Library initiative, Learning Resources Centers (Nabea) and the Sheikh Salem Al-Ali Al-Sabah
+Informatics Award. On this register an international assessment result is filed with the prizes.
 
 ## Kuwait sat an international assessment this fortnight
 
@@ -134,22 +130,20 @@ as the first Arab country to take part in TIMSS — and joined PIRLS in 2001.
 
 That page's account of what an international study *is* is the IEA's. PISA is not in it.
 
-And the study is running now. The ministry's news register reports that «انطلقت المرحلة الثانية من تطبيق
-دراسة «بيرلز» الدولية (PIRLS 2026)، صباح اليوم الاثنين الموافق 23 نوفمبر 2026، في مدرسة مشرف الابتدائية
-للبنات، على أن تستمر أعمال التطبيق حتى 3 ديسمبر المقبل» — the second phase of PIRLS 2026 began on the
-morning of Monday 23 November 2026 at Mishref Primary School for Girls, and continues until 3 December.
-The ministry gives the national sample as «نحو 5,620 طالبًا وطالبة», about 5,620 students, and names
-«الوكيل المساعد للشؤون التعليمية المهندس حمد الحمد», the Assistant Undersecretary for Educational
-Affairs, as visiting the school.
+And the study is running now: «انطلقت المرحلة الثانية من تطبيق دراسة «بيرلز» الدولية (PIRLS 2026)، صباح
+اليوم الاثنين الموافق 23 نوفمبر 2026، في مدرسة مشرف الابتدائية للبنات، على أن تستمر أعمال التطبيق حتى 3
+ديسمبر المقبل» — the second phase began on the morning of Monday 23 November 2026 at Mishref Primary
+School for Girls and continues until 3 December. The ministry gives the national sample as «نحو 5,620
+طالبًا وطالبة», about 5,620 students, and names «الوكيل المساعد للشؤون التعليمية المهندس حمد الحمد», the
+Assistant Undersecretary for Educational Affairs, as visiting the school.
 
 ## The OECD was in Kuwait the next morning
 
 The day after that sitting began, the same register published this: «واصلت وزارة التربية تعاونها مع منظمة
-التعاون الاقتصادي والتنمية (OECD)» — the ministry continued its co-operation with the Organisation for
-Economic Co-operation and Development — through «ورشة عمل متخصصة لمراجعة المناهج الوطنية لمواد اللغة
-الإنجليزية والعلوم والرياضيات», a specialised workshop to review the national curricula for English,
-science and mathematics, held «صباح اليوم الثلاثاء الموافق 24 نوفمبر 2026، عبر الاتصال المرئي», on the
-morning of Tuesday 24 November 2026 by video link.
+التعاون الاقتصادي والتنمية (OECD)» — the ministry continued its co-operation with the OECD — through «ورشة
+عمل متخصصة لمراجعة المناهج الوطنية لمواد اللغة الإنجليزية والعلوم والرياضيات», a specialised workshop to
+review the national curricula for English, science and mathematics, held «صباح اليوم الثلاثاء الموافق 24
+نوفمبر 2026، عبر الاتصال المرئي», by video link.
 
 The organisation's experts presented «نتائج مراجعة منهج الرياضيات» and «نتائج مراجعة منهج العلوم», the
 results of their review of the mathematics and the science curriculum. The ministry calls the workshop
@@ -197,11 +191,18 @@ for the nonsense string `zzqqxx`, it answers with the same page each time at an 
 serves one answer to any question, so its silence about a word is a property of the instrument and not of
 the ministry.
 
+The chapter needs the same care. A search of its served text finds `Bahrain` four times, `Oman` four times
+and `Kuwait` four times — and not one of those twelve occurrences is in the chapter. All twelve sit in the
+OECD's site-wide country menu, which the page repeats four times in its furniture and which lists every
+country the organisation keeps a page for, Afghanistan and Zimbabwe among them. The systems that took part
+appear twenty-nine to thirty-five times each. So what is claimed here is the narrower thing: no row in any
+of the eleven tables, and no mention in the chapter's own text.
+
 ## The minister's three sentences
 
-The Ministry of Education of Bahrain publishes a page signed *"Dr. Mohamed bin Mubarak Juma, Minister of
-Education, Higher Education Council Board of Trustees Chairman"*, stamped 28 August 2025. The register
-spells his name *Mohamed* there and *Mohammed* in a news item; both are its own.
+Bahrain's ministry publishes a page signed *"Dr. Mohamed bin Mubarak Juma, Minister of Education, Higher
+Education Council Board of Trustees Chairman"*, stamped 28 August 2025. The register spells his name
+*Mohamed* there and *Mohammed* in a news item; both are its own.
 
 Three of its sentences are about the thing the chapter's eleven tables do not record. The ministry, it
 says, *"harnesses all means to develop school learning, improve outcomes, and enhance higher education to
@@ -222,19 +223,19 @@ it is not, in any register read here, is the body that examines them.
 
 ## Hand-off lines, cell 2 to cell 3
 
-- **Body length: 1,751 words, MEASURED — against the brief's envelope of about 1,200 to 1,500, so this
-  draft is 251 OVER and the overrun is handed to the Editor rather than hidden.** It was 1,872 on first
-  completion and six passages were genuinely cut, not reworded; what is left is evidence rather than fat,
-  and the structural reason is that every comparable piece of this edition read **one** register while
-  this one reads **three plus the chapter**. The nearest precedents are Iraq at 210 over, taken, and
-  Brunei at 146, taken. **Cell 3 decides; cell 2 does not get to take its own overrun.**
-  Title **40**/100. Dek **199**/200.
-- **THIS LINE FIRST READ `Body length: 1,448 words. Title 38. Dek 288` AND ALL THREE WERE WRONG, because
-  they were asserted from the feel of the draft and not counted.** The body was 1,872, the title 40, and
-  the dek 275 — which also means the first draft shipped a dek **75 characters over a hard limit** while
-  its own hand-off line claimed a number that was itself over the limit and wrong. Corrected by running
-  the count. *#57 on the smallest available population — this desk's own draft — and the third time in
-  two days that a figure in a Madār artefact was wrong because it was estimated rather than measured.*
+- **Body length: 1,772 words, MEASURED at the close of cell 3** — against the brief's envelope of about
+  1,200 to 1,500, so **272 over, and the Editor TAKES it** with the reason recorded: every comparable
+  piece of this edition read **one** register and this one reads **three plus the chapter**, and the two
+  nearest precedents are Iraq at 210 over and Brunei at 146, both taken. Nine sections became seven at
+  cell 3 and eight passages were cut, not reworded; what is left is evidence.
+  Title **47**/100. Dek **195**/200.
+- **THE FIRST VERSION OF THIS LINE READ `Body length: 1,448 words. Title 38. Dek 288` AND ALL THREE WERE
+  WRONG, because they were asserted from the feel of the draft and not counted.** The body was then 1,872,
+  the title 40 and the dek 275 — so the draft carried a dek **75 characters over a hard limit** while its
+  own hand-off claimed a number that was both wrong and itself over the limit. *#57 on the smallest
+  available population, this desk's own draft, and the figure moved three more times during cell 3's
+  repairs, which is the real lesson: a length is not a fact about a draft, it is a measurement of one
+  version of it, and it must be re-taken after every repair.* Re-taken here.
 - **Registers opened in this compose session: ten URLs plus two sitemaps and four control queries.** All
   34 quoted spans re-verified against fresh fetches in this session — **34 of 34 present**, by register
   and by script: 14 English, 18 Arabic, 2 structural (a breadcrumb and a numbered list).
