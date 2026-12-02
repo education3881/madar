@@ -76,3 +76,109 @@ assets and this log — EIGHT commits, each pushed as it closed, no staged block
 day's third ship, Brunei, belongs to the earlier run and is not this run's; the first draft of this
 sentence said three flips and nine commits, and both were wrong because they were counted from memory
 rather than from the log — #57 on the smallest possible population, this run's own.)*
+
+---
+
+# Content run — 2026-12-02 (late evening), Asia/Dubai — the THIRD run of this day
+
+**NOTHING SHIPPED, AND THAT WAS THE DECISION RATHER THAN THE OUTCOME.** This day had already served three
+pieces — Brunei, Georgia and Iraq, the first time this publication has served three — and the board it
+left behind was **ONE row deep against the plan's floor of three.** The 12-02 evening run had held
+`2026-12-01-kurdistan-region-three-registers-one-ministry` at 7 of 8 on purpose to cover 2026-12-03, and
+named what was not covered: *"the board is ONE row deep against a floor of three, and the only repair is a
+commission."* **This run executed that decision rather than re-deciding it, and spent itself on the
+repair.** *The 2026-11-29 note is the precedent and it says the same thing: re-opening a hold the previous
+run reasoned through, on a day whose floor is already met three times over, is the error the note exists
+to prevent.*
+
+**MOVED CELL, FIVE TIMES IN ONE RUN: `2026-12-02-gcc-three-ministries-none-of-eleven-tables`, from nothing
+to 5 of 8** — recon, Editor's brief, EN draft, Editor's five-test verdict, Arabic composition and Arabic
+Editor's gate. **Its cell 6 is owed by a DIFFERENT run and that is the one thing this run could not do for
+it** (the 2026-09-06 rule; drafter is not verifier). **So the board is back to TWO in flight, one below the
+floor, and 2026-12-03 is covered by Kurdistan's flag alone.**
+
+**THE PIECE.** Eleven of the fourteen numbered tables in the OECD's PISA 2025 performance chapter give a
+row to each education system, and **Bahrain, Oman and Kuwait have a row in none of the eleven**, while
+Qatar, the UAE and Saudi Arabia have ten each. **Their own registers, read this week, do not show an
+absence from international assessment — they show a different one, and they name it.** Bahrain keeps a page
+headed *International Assessments: TIMSS and PIRLS* and **files its TIMSS 2023 result under Recognitions
+and Awards**, beside the ICESCO award and Microsoft Showcase Schools. Kuwait says it joined the **IEA in
+1995 as the first Arab country to sit TIMSS**, and had **PIRLS 2026 running in Mishref Primary School for
+Girls from 23 November to 3 December 2026 — which is tomorrow.** Oman keeps a **Department of International
+Studies that numbers three, 1, 2 and 3, and all three are the IEA's.** **And on 24 November 2026, eleven
+weeks after the chapter, Kuwait's ministry sat with the OECD by video to review its English, science and
+mathematics curricula.** *The OECD is in these three systems and is not their examiner.* **1,046 register
+pages were read and PISA is named on none of them** — Bahrain 145 of 148 declared, Kuwait 39 of 43, Oman
+**862 of 15,726**, every bound stated in the body as prose. **It also re-derived another piece's central
+claim and agreed with it** — `Kurdistan Region (Iraq)` in exactly one of eleven, counted independently
+from the same capture, which is the strongest control this edition has produced.
+
+**THE DAY'S LESSON COST THE PIECE ITS TITLE AND ITS SLUG.** It arrived as *Three of the six, and none of
+the eleven* and **the six was sourced to nothing** — a completeness claim about the GCC's membership,
+carried from this desk's background knowledge into the two worst places an unsourced operand can sit, a
+title and a served slug. Two first-party routes were tried and both are client-rendered shells:
+`gcc-sg.org` answers 200 with **589 characters** and three interior paths at an identical **2,817 bytes /
+221 characters**; `abegs.org` answers 200 with **79 characters**. *A 200 with 79 characters behind it is
+this edition's Cambodia lesson at a third address.* **The count was DEMOTED, not hedged** — `six` now
+occurs zero times in the body, checked by count — and the verified comparison survives. *A set's
+membership is an enumeration, and #57 / #70 binds the ones this publication QUOTES as hard as the ones it
+builds. **No gate could have caught it, because every assertion this operation owns reads a figure against
+a register and this figure named none.*** A **ninth parking condition** was earned and written into the
+verdict. The second cell-3 repair was **Test 3**: the why-now sat in the sixth section of nine and now
+opens the piece — *the Iraq row's cell-3 repair, repeated almost exactly three days later by the same
+desk.*
+
+**AND THE ARABIC GATE CAUGHT THE PIECE'S OWN CHROME LESSON TURNED ON ITS OWN COUNT.** An Arabic-only
+section rested on occurrence counts, and taking each occurrence with its context against a chrome-sharing
+sibling page gave **Bahrain 8 occurrences of «الاختبارات الدولية» of which exactly ONE is body prose and
+SEVEN are furniture** — title, breadcrumb, the heading twice, two share labels, the nav item — against
+**Oman 4 with 2 in the body** and **Kuwait 1 with 1**. *The piece's own sweep had already established that
+the string sits in the navigation of all 145 Bahraini pages, and the passage counted it anyway — the same
+shape as its own finding that `Bahrain`, `Oman` and `Kuwait` each occur four times in the OECD chapter with
+all twelve in the country picker.* **Repaired onto the ABSENCE, which furniture cannot contaminate and
+which measures ZERO IN ALL THREE DIRECTIONS.** *A frequency claim needs its population separated from its
+furniture before it is a claim at all — met twice in one week, on an OECD report and on a ministry page.*
+
+**FIVE QUOTATION DEFECTS WERE FOUND IN THIS DESK'S OWN FRESH ARABIC AND FOUR ARE ONE CLASS: A QUOTATION
+MARK AROUND TEXT NO REGISTER WROTE.** Caught by extracting every «…» span and testing each against a fresh
+fetch — 39 spans, **34 verbatim and 5 not.** This desk's own Arabic rendering of an English table label
+inside quotation marks (repaired bare, matching the served Iraq Arabic edition, which carries it **zero**
+times inside «…»); a **spliced** span that dropped «مملكة البحرين» from the register's own sentence to fit
+a lead-in (#46); and the minister's **three** English commitments composed into Arabic inside quotation
+marks, with markdown emphasis inside the quoted text as well. *The Kurdistan row folded tashkeel INTO
+quoted spans and put two English glosses INSIDE them on 12-01; this row reproduced the second half three
+times in one paragraph on 12-02. **The class is one day old and it recurred**, which is the argument for
+running the extraction test at BOTH desks rather than once.* **And the test's own limit is recorded: it
+cannot tell a quotation from a MENTION** — «Bahrain» did not miss only because it happens to occur on the
+minister's speech page, so one of four identical constructions passed by coincidence.
+
+**The Arabic edition is the best-differentiated in the corpus**, with two passages of substance that cannot
+exist in English: **Bahrain writes «الاختبارات الدولية» and Kuwait and Oman write «الدراسات الدولية», and
+neither word appears on the other's page in any direction** — both collapse into one English phrase, so
+the distinction lives in the registers and dies in translation; and **«منصة تيمز» against «دراسة تيمز»**,
+the same three letters, the preceding noun the whole difference between a videoconferencing platform and an
+international study of mathematics and science, *which a Latin-script reader cannot see at all.* AR 1,646
+words, ratio **0.93** against the EN body's 1,772, inside the served corpus's range of 0.77 to 0.95 — the
+ratio measured against the thirteen served pairs **before** composing, which is the Kurdistan lesson
+applied in advance rather than in repair.
+
+**`main` IS GREEN: `npm run build` exit 0 with all 40 gates**, run before this log so a day that served
+three pieces cannot be un-served by this run's prose. **ELEVEN COMMITS, COUNTED FROM `git log` AND NOT FROM
+MEMORY** (the 12-02 evening run's own closing lesson), each pushed as its cell closed, no staged block at
+any point. Envelope read at the close: **~50 of 180 minutes, both axes still lit.**
+
+**NEXT, IN ORDER.** (1) **`2026-12-01-kurdistan-region-three-registers-one-ministry` owes its flag and
+nothing else, and it is 2026-12-03's ship.** (2) **`2026-12-02-gcc-three-ministries-none-of-eleven-tables`
+owes cell 6, which MUST be a different run**; its verifier brief is written into the Arabic gate — re-fetch
+everything independently, **re-count the eleven tables and every system's presence from its own fetch**
+because the spine is a count that re-derives another published piece's count, and **sweep both editions for
+any other count of a string in a served page.** Then cell 7, where the flip cost must be **measured against
+the SERVED body** and **paid and proved on a flags-flipped scratch tree** — this piece adds **nine
+first-party URLs plus two sitemaps** to both archive gates, unlike Kurdistan which inherited Iraq's.
+(3) **THE BOARD IS STILL ONE SHORT OF THE FLOOR AND 2026-12-05 AND 12-06 ARE UNCOVERED.** A third
+commission is owed. **Edition 07's slate is owed Thursday 2026-12-04 and sits at five of nine anchored**
+(`content-drafts/recon/2026-11-29-ed07-china-reachability-first-party-read.md`), and Edition 06's window
+closes Sunday 2026-12-06. **A live Ed06 candidate is left behind by this run's own recon and is NOT
+blocked by a door:** Oman's register is the largest in the pipeline at **15,726 declared URLs of which only
+862 were read**, and its **14,864 unread news and updates items** are the one population this run declared
+out of scope — a second piece could read them. The Editor's standing condition governs either.
