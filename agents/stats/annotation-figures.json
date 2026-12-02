@@ -3987,6 +3987,131 @@
       ],
       "annotation": "see the piece's sources[] entry quoted in the provenance",
       "provenance": "the OECD *PISA 2025 Results (Volume I)* Chapter 2 capture `20261104162528`, fetched TWICE at the cell-6 verification on 2026-12-02 by the RAW `id_` route and returning 2,426,000 bytes and sha256 `e5a429b011ff90e5676417dda3cf5358b2f72b940ee068fae3faa96a6f068a71` both times. Table I.2.1's own population: 91 data rows, counted by this desk's parser at cell 6 (92 table rows, one of them the header)."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "52,434",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe/ (the ministry's KURDISH landing page)",
+      "provenance": "Content-Length of https://gov.krd/moe/ on a 200 response, read in served text directly from this runner at the 2026-12-01 compose session, with no archive in the loop, and reproduced to the digit at the cell-6 verification on 2026-12-02 with the HTTP client named. No byte sha256 is declared for any gov.krd URL: the host is Cloudflare-fronted and returns a different byte hash at an identical byte length on every fetch, the whole difference sitting in the per-request __CF$cv$params object and in the email-protection cipher."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "2,748",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe/ (the ministry's KURDISH landing page)",
+      "provenance": "characters of text extracted from the 52,434 served bytes of https://gov.krd/moe/ by this desk's own extractor, read in served text directly from this runner at the 2026-12-01 compose session, with no archive in the loop, and reproduced to the digit at the cell-6 verification on 2026-12-02 with the HTTP client named. A count this publication made, not a figure the register prints; the extracted text is stable across fetches and it is the text that is declared."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "42,427",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe-ar/ (the ministry's ARABIC landing page)",
+      "provenance": "Content-Length of https://gov.krd/moe-ar/ on a 200 response, read in served text directly from this runner at the 2026-12-01 compose session, with no archive in the loop, and reproduced to the digit at the cell-6 verification on 2026-12-02 with the HTTP client named. The figure is quoted in the Kurdish page's own annotation too, as one of the four byte counts that reproduced when the client was named."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "1,679",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe-ar/ (the ministry's ARABIC landing page)",
+      "provenance": "characters of text extracted from the 42,427 served bytes of https://gov.krd/moe-ar/ by this desk's own extractor, read in served text directly from this runner at the 2026-12-01 compose session, with no archive in the loop, and reproduced to the digit at the cell-6 verification on 2026-12-02 with the HTTP client named. A count this publication made. Extracted-text sha256 7608e8bfa5f0ee82e5379712..., declared in the annotation in place of a byte hash."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "43,825",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe-en/ (the ministry's ENGLISH landing page)",
+      "provenance": "Content-Length of https://gov.krd/moe-en/ on each of four 200 responses, read in served text directly from this runner at the 2026-12-01 compose session, with no archive in the loop, and reproduced to the digit at the cell-6 verification on 2026-12-02 with the HTTP client named. Extracted-text sha256 458a70dcad4aeeb2de77f188... stable on all four while the byte hash differed on all four, which is the measured cause for declaring no byte sha256."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "2,388",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe-en/ (the ministry's ENGLISH landing page)",
+      "provenance": "characters of text extracted from the 43,825 served bytes of https://gov.krd/moe-en/ by this desk's own extractor, read in served text directly from this runner at the 2026-12-01 compose session, with no archive in the loop, and reproduced to the digit at the cell-6 verification on 2026-12-02 with the HTTP client named. A count this publication made."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "1,429",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe-en/publications/",
+      "provenance": "characters of text extracted from the 36,444 served bytes of https://gov.krd/moe-en/publications/ on each of three fetches, read in served text directly from this runner at the 2026-12-01 compose session, with no archive in the loop, and reproduced to the digit at the cell-6 verification on 2026-12-02 with the HTTP client named. A count this publication made. Extracted-text sha256 354ff2d1661e37d2ed31fd4f... stable on all three."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "403",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe/ (the ministry's KURDISH landing page)",
+      "provenance": "the HTTP status returned by all four gov.krd pages when fetched from this runner with the HTTP client's DEFAULT identification, found at the cell-6 verification on 2026-12-02. With the client named, the same four answer 200. A status about this runner's request, not a property of the register - ruling #163 pointed at a User-Agent."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "5,183",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe/ (the ministry's KURDISH landing page)",
+      "provenance": "Content-Length of the Cloudflare interstitial served with that 403, reading 'Sorry, you have been blocked', measured at the cell-6 verification on 2026-12-02. A byte count of somebody else's refusal page, not of the ministry's."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "0.20",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe/ (the ministry's KURDISH landing page)",
+      "provenance": "the FASTEST of twelve timed readings - four of each of the three landing pages - taken at the cell-6 verification on 2026-12-02, in seconds, total time to last byte from this runner. Measured because the draft's opening had stated a flat speed; the verification replaced the figure with the range it actually is."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "1.26",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe/ (the ministry's KURDISH landing page)",
+      "provenance": "the SLOWEST of those same twelve timed readings, in seconds. 0.20 to 1.26 is a sixfold spread, which is why the body now says only that the three pages answer directly and every time this publication has asked, and states no duration at all."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "100",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/moe-ar/ (the ministry's ARABIC landing page)",
+      "provenance": "a figure inside a headline QUOTED VERBATIM from https://gov.krd/moe-ar/: 'جامعة نولج تدرب 100 معلم ومدرس في وزارة التربية'. The register's own number, in the register's own sentence; this publication makes no claim about it and the piece does not use it. The ONLY figure about education among this piece's thirteen untraced annotation quantities - 1 of 13, against Uzbekistan's 1 of 12, Brunei's 3 of 28 and Georgia's 6 of 44."
+    },
+    {
+      "slug": "2026-12-01-kurdistan-region-three-registers-one-ministry",
+      "token": "163",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://gov.krd/english/search/?q=PISA",
+      "provenance": "not a figure about the world at all: this publication's own ruling number, #163 - an instrument's silence about a channel it does not extract is not evidence that the channel is absent - cited twice in these annotations, once for the search endpoint that negates every query and once for the User-Agent that turned a 200 into a 403. The fourth piece in nine days whose annotation bill includes Madar's own ruling numbers read as quantities."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

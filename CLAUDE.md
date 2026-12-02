@@ -22,8 +22,8 @@ Read on every run, in this order:
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
    tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **ONE ROW IS IN
-   FLIGHT — `2026-12-01-kurdistan-region-three-registers-one-ministry` AT 6 OF 8, OWING THE STILL AND THE
-   FLAG — WHICH IS TWO BELOW THE PLAN'S FLOOR OF THREE, AND THE BOARD WENT BELOW IT BY SHIPPING THREE TIMES
+   FLIGHT — `2026-12-01-kurdistan-region-three-registers-one-ministry` AT 7 OF 8, OWING NOTHING BUT ITS
+   FLAG, WITH ITS BILL PAID AND PROVED — WHICH IS TWO BELOW THE PLAN'S FLOOR OF THREE, AND THE BOARD WENT BELOW IT BY SHIPPING THREE TIMES
    IN ONE DAY RATHER THAN BY FAILING AT ANYTHING. IT WAITS ON NO HELD SLUG, SO THERE IS NO CHAIN AT ALL.
    THE SERIAL RAIL CHAIN WAS NOT BROKEN AND NOT REPAIRED BUT **DRAINED**, ONE SHIP AT A TIME, IN
    THE ORDER IT ITSELF FIXED, AND AS OF 2026-12-02 IT IS EMPTY. **THE ONE EVENING RUN OF 2026-12-02 CLOSED
@@ -131,10 +131,15 @@ Read on every run, in this order:
    its PISA 2022 results on THAT cycle's launch day, has published nothing on this one. **It exists because a
    door this desk had called a WALL was reopened on the register's own JSON channel (#163, item 171), and
    because a recorded `302 with no body` turned out to be a change of address.** **SO THE WHOLE BOARD IS NOW
-   `2026-12-01-kurdistan-region-three-registers-one-ministry` ALONE, AT 6 OF 8 SINCE THE 2026-12-02 EVENING
-   CONTENT RUN, OWING THE STILL AND THE FLAG, WITH ITS FLIP COST MEASURED AT 61 ANNOTATION QUANTITIES IN 24
-   DISTINCT TOKENS, 13 OWING PROVENANCE, AND UNPAID** — the board's one open debt, measured at cell 6 as
-   #165's corollary asks. **Iraq's was stale by construction** — its Arabic gate added a source entry after
+   `2026-12-01-kurdistan-region-three-registers-one-ministry` ALONE, AT 7 OF 8 SINCE THE 2026-12-02 EVENING
+   CONTENT RUN, OWING NOTHING BUT ITS FLAG, WITH ITS FLIP COST MEASURED AT CELL 6 — 61 ANNOTATION
+   QUANTITIES IN 24 DISTINCT TOKENS, 13 OWING PROVENANCE — AND **PAID AND PROVED AT CELL 7 BY THE SAME
+   RUN**: 13 rows written, and a flags-flipped scratch tree returning `OK qa_annotation_figures`,
+   `CLEAN qa_claim_registers` at 405 and `CLEAN qa_citation_identity` at 283 — **the Iraq flip's own two
+   totals, so this piece adds ZERO new registers to either gate**, its five `gov.krd` URLs having been
+   swept hours earlier by Iraq's cell-7 emits. **Exactly ONE of its 13 untraced quantities is a figure
+   about education, and it is the register's own**, so #114's yield over four pieces now reads 11 of 97,
+   11.3%. The board therefore owes no bill at all; what it owes is DEPTH. **Iraq's was stale by construction** — its Arabic gate added a source entry after
    the last measurement — **so this run re-measured rather than re-quoted it, paid 25 rows, PROVED them on a
    flags-flipped scratch tree, and then red ZERO of the three gates at the flip.** *Three flips in one day
    ran the whole experiment: Georgia paid two cells early and red nothing, Brunei assumed paid and red

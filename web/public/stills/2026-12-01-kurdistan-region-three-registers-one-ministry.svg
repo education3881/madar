@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="Three horizontal rules on one shared left upright, one for each language tree of a single ministry landing page, drawn against a common five-year axis from January 2022 to January 2027. Each rule carries an ink tick at every date its own news list prints. The Kurdish rule's newest tick stands in kiln orange at April 2026, six hundred and eighty-seven pixels to the right of the English rule's single tick at May 2022, and the three short strokes stacked above that tick are the three English news items that all carry it.">
+  <title>Three registers at one address, on one clock</title>
+  <desc>A composition for Edition 06 of Madar. Three rules, one per language tree of the Kurdistan Regional Government Ministry of Education landing page, all rising from a single ink upright at the left because all three are served from one address. The horizontal axis is time, 1 January 2022 to 1 January 2027, eight hundred and eighty pixels for one thousand eight hundred and twenty-six days, with five faint year uprights declaring the scale. Every tick is a date the register itself prints: three on the Kurdish rule, three on the Arabic, and one on the English, where all three news items carry the same date and are drawn as three short strokes stacked above it. The single orange upright is the newest item on any of the three pages, 10 April 2026 on the Kurdish tree, six hundred and eighty-six point seven five pixels to the right of the English rule’s only tick. The Arabic rule’s two October ticks stand two point four one pixels apart and merge at this scale, because the register printed those two items five days apart. No figure in this drawing is this publication’s; every one is read off a served page. Pure line, no text, no fills.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#1F2E44" fill="none" stroke-linecap="butt">
+    <g stroke-width="1" opacity="0.16">
+      <line x1="160.00" y1="150" x2="160.00" y2="450"/>
+      <line x1="335.90" y1="150" x2="335.90" y2="450"/>
+      <line x1="511.81" y1="150" x2="511.81" y2="450"/>
+      <line x1="688.19" y1="150" x2="688.19" y2="450"/>
+      <line x1="864.10" y1="150" x2="864.10" y2="450"/>
+    </g>
+    <line x1="160.00" y1="180" x2="160.00" y2="420" stroke-width="2.5"/>
+    <g stroke-width="1.6">
+      <line x1="160.00" y1="180.00" x2="1040.00" y2="180.00"/>
+      <line x1="160.00" y1="300.00" x2="1040.00" y2="300.00"/>
+      <line x1="160.00" y1="420.00" x2="1040.00" y2="420.00"/>
+    </g>
+    <g stroke-width="2">
+      <line x1="859.28" y1="171.00" x2="859.28" y2="189.00"/>
+      <line x1="808.67" y1="171.00" x2="808.67" y2="189.00"/>
+      <line x1="302.17" y1="291.00" x2="302.17" y2="309.00"/>
+      <line x1="299.76" y1="291.00" x2="299.76" y2="309.00"/>
+      <line x1="208.19" y1="291.00" x2="208.19" y2="309.00"/>
+      <line x1="225.06" y1="411.00" x2="225.06" y2="429.00"/>
+    </g>
+    <g stroke-width="2">
+      <line x1="218.06" y1="398.00" x2="232.06" y2="398.00"/>
+      <line x1="218.06" y1="389.00" x2="232.06" y2="389.00"/>
+      <line x1="218.06" y1="380.00" x2="232.06" y2="380.00"/>
+    </g>
+  </g>
+  <g stroke="#D94F2A" fill="none" stroke-linecap="butt">
+    <line x1="911.81" y1="162" x2="911.81" y2="198" stroke-width="3"/>
+  </g>
+</svg>

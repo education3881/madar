@@ -161,3 +161,124 @@ internal spelling inconsistencies, one of them in a page's own title.
 
 **Cell 6 closed. The board now stands at Iraq 6 of 8 and Kurdistan 6 of 8 — level again, and both owing only
 the still and the flag.** Cell 7 is next for both, and both bills are now written down.
+
+---
+
+## 7. CELL 7 FILLED — 2026-12-02, by the same evening content run
+
+The still, the og card, the pair in the collection HELD, and **the flip cost paid and proved before any
+flag is near moving.** Everything below was measured, not assumed.
+
+### The still
+
+`web/public/stills/2026-12-01-kurdistan-region-three-registers-one-ministry.svg`, 3,427 bytes, **19
+`<line>` elements and ZERO `<text>`**, `viewBox="0 0 1200 600"`, paper-cream ground, ink, one kiln-orange
+accent, pure line, no fills.
+
+**Its geometry is the piece's own spine and every position in it is derived from a date the register
+prints.** The horizontal axis runs 1 January 2022 to 1 January 2027 — **880 pixels for 1,826 days** —
+between x = 160 and x = 1040, and five faint uprights at the five New Years declare that scale rather than
+leaving it to be inferred. Three rules, one per language tree, at y = 180 (Kurdish), 300 (Arabic) and 420
+(English), **all three rising from a single ink upright at x = 160, because all three are served from one
+address.** Every tick is a date the page itself carries:
+
+| Rule | Ticks drawn | Dates | x |
+|---|---|---|---|
+| Kurdish | 3 | 2026-04-10 · 2025-12-22 · 2025-09-08 | 911.81 · 859.28 · 808.67 |
+| Arabic | 3 | 2022-10-23 · 2022-10-18 · 2022-04-11 | 302.17 · 299.76 · 208.19 |
+| English | 1 | 2022-05-16 | 225.06 |
+
+**The one orange upright is the newest item on any of the three pages, 10 April 2026, and it stands 686.75
+pixels to the right of the English rule's only tick** — the dek's *2026, 2022 and 2022* drawn to scale
+instead of captioned. **The English rule carries three short strokes stacked above its single tick,
+because all three of that page's news items carry that one date**, which is a finding of the piece and not
+a decoration.
+
+**Two properties were checked by reading the file rather than by trusting the generator, and the first
+draft of the `aria-label` was WRONG.** It said the orange stood *more than seven hundred pixels* to the
+right and the gap is 686.75 — a rounding-up in an asset's own served text, repaired before the file was
+placed. **And the Arabic rule's two October ticks stand 2.41 pixels apart and merge at this scale**: the
+`desc` now says so and says why — the register printed those two items five days apart. *A drawing that
+declares its scale can be caught lying by arithmetic; one that does not, cannot.*
+
+### The og card
+
+Generated FROM the still with sharp/librsvg and never drawn a second time (the 2026-08-18 rule), then
+decoded byte by byte: **1,491 bytes**, **1200×600**, bit depth 4, colour type 3, **five chunks — IHDR,
+PLTE, pHYs, IDAT, IEND — every CRC correct**, a 16-entry palette holding the exact paper-cream
+`(250,250,247)`. **The orange quantised to `(216,79,42)`, one unit off `#D94F2A` in red**, and that is
+recorded rather than chased: raising the palette ceiling to 24 and then 32 changed nothing, because the
+quantiser chose 16 entries either way, and **counted against the population, only 15 of the 58 served
+palette cards carry the accent exactly, while most of the other 43 are further off than one unit.** The
+orange sits at **x 910–912, y 162–197**, which is the still's x = 911.81 and its 162 → 198 upright arriving
+where the geometry says. Ink is **1.28%** of the card and exactly **300 of 600 rows** carry any, which is
+the drawn band y 150–449 and nothing outside it.
+
+### The pair, held
+
+Both editions placed in `web/src/content/` with **`approved: false`**, hero `src`, `alt` composed
+separately in each language, caption `سكون · The Still · Kurdistan Region`. Build **exit 0**, 26 clean
+assertions, **all 12 build-job gates green locally**, and **`find dist -iname "*kurdistan*"` returns
+nothing** — no page, no sitemap entry, no feed item, no still and no og card. `qa_pair_frontmatter` CLEAN
+with the pair counted as **1 held of 59**.
+
+### The bill, paid and proved
+
+**The cell-6 measurement held exactly when re-run against the PLACED served bodies rather than the draft
+files: 61 annotation quantities, 24 distinct tokens, 13 owing provenance** — the same three numbers, which
+is the served-body boundary correction of §4 confirming itself on the artefact it was invented for.
+
+All 13 written by hand with the register and clause each was read from. What they are:
+
+| Class | Count | Tokens |
+|---|---|---|
+| Figures about education | **1** | `100` — and it is the REGISTER's own, inside a headline quoted verbatim from the Arabic page |
+| Byte counts of served pages | 3 | `52,434` · `42,427` · `43,825` |
+| Character counts this desk extracted | 4 | `2,748` · `1,679` · `2,388` · `1,429` |
+| Facts about the instrument, not the register | 4 | `403` · `5,183` · `0.20` · `1.26` |
+| This publication's own ruling numbers | 1 | `163` |
+
+**One figure about education in thirteen.** Against Uzbekistan's 1 of 12, Brunei's 3 of 28 and Georgia's
+6 of 44, #114's yield over four pieces is now **11 of 97, 11.3%** — and for the fourth time in nine days
+the bill contains at least one of Madār's own ruling numbers read as a quantity.
+
+**Then proved, not claimed.** A scratch tree at `/tmp/scratchroot` with `approved: true` set in both
+editions and the repository's own three registers copied in unchanged:
+
+```
+OK    qa_annotation_figures   — every annotation quantity is in its own body or carries a provenance
+CLEAN qa_claim_registers      — every one of 405 cited registers has a dated observation
+CLEAN qa_citation_identity    — every one of 283 quotation-bearing registers has a dated reading
+```
+
+**405 and 283 — the same two numbers the Iraq flip printed, which means this piece adds ZERO new registers
+to either gate.** Its five `gov.krd` URLs were all swept by the Iraq cell-7 emits hours earlier, so the two
+archive gates that red the Brunei flip cannot red this one. *Two pieces from one register pay that bill
+once; the second one inherits it.*
+
+### One thing the emit found, and it is correct rather than a defect
+
+The network `--emit` reads `https://gov.krd/moe-en/` as **`partial`**: three of its four quoted tokens are
+found in the served bytes and the fourth, **`Sorry, you have been blocked`, is absent.** It is absent
+because it is not in that response — it is the Cloudflare interstitial this register serves to an
+*unnamed* client, quoted in the annotation beside the 403 that carries it, while the instrument fetched the
+200.
+
+*A citation-identity row is keyed by URL, and the whole subject of this piece is that one address can serve
+more than one document.* The instrument reports the state correctly and the annotation is correct too; what
+the pair demonstrates is the boundary of a URL-keyed identity check, which is a thing to know and not a
+thing to repair. **No edit was made to make the row go green**, because the quotation is true and hiding it
+would cost the reader the finding. The `--check` half, which is what gates, asserts coverage and is CLEAN.
+
+### Where the row stands
+
+**7 of 8. It owes its flag and nothing else**, its bill is paid and tested, its rails name shipped slugs
+only by the 2026-11-29 binding, and no held slug stands anywhere in its `related:`.
+
+**One rail was ADDED at this cell, and it could not have been added yesterday:**
+`2026-12-01-iraq-pisa-2025-one-table-of-fourteen`, now at the head of this piece's `related:` in both
+editions, which shipped a few hours before this cell began. **This row exists because of that piece — it
+came out of its cell 4, not out of a slate or a door sweep — and until this evening the edge could not be
+written without pointing an eventual approved page at a held slug.** Five rails now, all five shipped and
+served. *The 2026-11-29 binding is usually a constraint on what a new piece may name; here the day's own
+shipping turned it into a permission.*
