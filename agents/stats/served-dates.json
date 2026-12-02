@@ -278,7 +278,7 @@
   },
   "/madar/ar/articles/2026-11-27-thailand-pisa-2025-fourth-list/": {
    "changed_at": "2026-12-01T23:05:49Z",
-   "content_sha": "c9ed3e26297be2aeb7d8d8214609d008cd3a55fefe37837cedef7e01d1971e00",
+   "content_sha": "5f40fefd61ebc5e4db84fa78681861ae46949846951c0bdf1d95e065a5628a6a",
    "seeded": false
   },
   "/madar/ar/articles/2026-11-27-uzbekistan-pisa-2025-only-in-students/": {
@@ -710,7 +710,7 @@
   },
   "/madar/articles/2026-11-27-thailand-pisa-2025-fourth-list/": {
    "changed_at": "2026-12-01T23:05:49Z",
-   "content_sha": "d73f9db8086e407baf001fccd698b6fb22fc86e9f665ffcf405ce048319a7026",
+   "content_sha": "ec603de83b58ad467f5c6d043076e6218858c514c68c9bd70c73084967f8486c",
    "seeded": false
   },
   "/madar/articles/2026-11-27-uzbekistan-pisa-2025-only-in-students/": {
@@ -890,5 +890,5 @@
  },
  "restamped_2026_11_15": "137 non-seeded entries re-stamped by recomputing served_dates.stamp_for against the CORRECT chrome ceiling. --update had run at 12:17Z against a working tree whose chrome change was not yet committed, so stamp_for returned min(head, chrome) with chrome still at the 2026-11-11 commit and wrote a date FOUR DAYS BEFORE the change it was recording. --update cannot self-correct: it re-stamps only when a sha differs, and the shas were already current. No date was invented here; the tool's own function was re-run with the inputs it should have had.",
  "schema": "madar-served-dates/1",
- "updated_at": "2026-12-01T23:27:49Z"
+ "updated_at": "2026-12-02T06:10:10Z"
 }

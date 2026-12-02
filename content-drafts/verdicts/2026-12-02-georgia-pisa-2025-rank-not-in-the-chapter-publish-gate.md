@@ -165,7 +165,20 @@ with the ordinal its own `desc` claims:
 | `2026-11-28-mongolia-pisa-2025-second-cycle` | seventh | **9th** |
 
 Jordan (*second*), Thailand (*third*), Qatar (*fourth*) and Brunei (*tenth*) are correct; the first piece's
-still names no ordinal at all.
+still names no ordinal at all. All five were repaired, and all nine stills that name an ordinal now agree
+with their derived rank.
+
+**And the derivation itself went wrong once, which is worth more than the repair.** The first pass sorted
+the eleven flag commits by their ISO-8601 strings and returned **Jordan 1st, three-lists-of-risers 2nd** —
+the reverse of the truth. Exactly one commit in the whole set carries a non-UTC offset
+(`2026-11-26T16:41:31+04:00`, which is 12:41:31Z), so a lexical sort compared one *local* time against ten
+*instants* and put the earlier piece second. Re-run on `%ct`, the epoch second, the order is
+three-lists-of-risers then Jordan, which is what the ledger has always said and what Jordan's own still
+(*second*) has always said. **No repair was affected** — none of the five sits at rank 1 or 2 — *but a
+sort that agrees with itself on ten rows and disagrees with the clock on the eleventh is the same defect
+class this whole section is about: a comparison performed on the rendered form of a quantity rather than on
+the quantity.* The one row that could expose it was the one row written in a different timezone. Any
+assertion built on recommendation 1 below must compare epoch seconds, not strings.
 
 **The mechanism is structural and it is the same one §C just described.** A `desc` is written at **cell 7**;
 a piece's edition ordinal is decided at **cell 8**, by whichever pieces happen to flip in between. Under a
