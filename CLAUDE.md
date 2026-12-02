@@ -24,8 +24,9 @@ Read on every run, in this order:
    tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN
    FLIGHT AS OF THE 2026-12-02 LATE EVENING CONTENT RUN — `2026-12-01-kurdistan-region-three-registers-one-ministry`
    AT 7 OF 8, OWING NOTHING BUT ITS FLAG, WITH ITS BILL PAID AND PROVED, AND
-   `2026-12-02-gcc-three-ministries-none-of-eleven-tables` AT 3 OF 8, COMMISSIONED, DRAFTED AND JUDGED IN ONE
-   RUN — WHICH IS ONE BELOW THE PLAN'S FLOOR OF THREE AND ONE BETTER THAN THIS FILE SAID AN HOUR EARLIER. THE
+   `2026-12-02-gcc-three-ministries-none-of-eleven-tables` AT 5 OF 8, COMMISSIONED, DRAFTED, JUDGED,
+   COMPOSED IN ARABIC AND ARABIC-GATED IN ONE RUN, WITH ITS CELL 6 OWED BY A DIFFERENT RUN BECAUSE DRAFTER
+   IS NOT VERIFIER — WHICH IS ONE BELOW THE PLAN'S FLOOR OF THREE AND ONE BETTER THAN THIS FILE SAID AN HOUR EARLIER. THE
    BOARD WENT BELOW THE FLOOR BY SHIPPING THREE TIMES IN ONE DAY RATHER THAN BY FAILING AT ANYTHING, AND THE
    REPAIR WAS THE ONE THE EVENING RUN NAMED IN WRITING: A COMMISSION. **THE KURDISTAN FLAG WAS HELD
    DELIBERATELY, TWICE IN ONE DAY, TO COVER 2026-12-03** — a fourth ship on a day whose floor was already met
@@ -147,8 +148,19 @@ Read on every run, in this order:
    swept hours earlier by Iraq's cell-7 emits. **Exactly ONE of its 13 untraced quantities is a figure
    about education, and it is the register's own**, so #114's yield over four pieces now reads 11 of 97,
    11.3%. The board therefore owed no bill at all; what it owed was DEPTH — **AND THE DEPTH WAS BOUGHT THE SAME
-   DAY. `2026-12-02-gcc-three-ministries-none-of-eleven-tables` WENT FROM NOTHING TO 3 OF 8 IN THE LATE EVENING
-   CONTENT RUN:** recon, brief, EN draft and Editor verdict. **Its finding: eleven of the chapter's fourteen
+   DAY. `2026-12-02-gcc-three-ministries-none-of-eleven-tables` WENT FROM NOTHING TO 5 OF 8 IN THE LATE EVENING
+   CONTENT RUN:** recon, brief, EN draft, Editor verdict, Arabic composition and Arabic Editor's gate.
+   **ITS ARABIC GATE CAUGHT THE PIECE'S OWN CHROME LESSON TURNED ON ITS OWN COUNT** — an Arabic-only
+   section rested on occurrence counts, and **7 of Bahrain's 8 occurrences of «الاختبارات الدولية» are
+   furniture and exactly ONE is body prose**, on a register whose navigation carries that string on all 145
+   of its pages, which the piece's own sweep had already established. Repaired onto the **absence, zero in
+   all three directions.** *A frequency claim needs its population separated from its furniture before it
+   is a claim at all — met twice in one week, on an OECD report and on a ministry page.* **And FIVE
+   quotation defects were caught in this desk's own fresh Arabic, four of them one class: a quotation mark
+   around text no register wrote** — including this desk's own Arabic rendering of an English table label,
+   and a spliced span that dropped «مملكة البحرين» from the register's sentence to fit a lead-in. *The
+   Kurdistan row met the same class one day earlier from the other side; the class is one day old and it
+   recurred.* **Its finding: eleven of the chapter's fourteen
    tables carry a row per education system, and Bahrain, Oman and Kuwait have a row in NONE of the eleven,
    while Qatar, the UAE and Saudi Arabia have ten each — and the three ministries' own registers, read this
    week, name the IEA's studies instead.** Bahrain keeps a page headed *International Assessments: TIMSS and
