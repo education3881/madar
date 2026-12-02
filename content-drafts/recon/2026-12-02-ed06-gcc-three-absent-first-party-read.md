@@ -229,3 +229,70 @@ until it is done this candidate has a register and no finding.**
 Also owed: nothing may be said about **why** any of the three does not sit PISA, because nothing read here
 says. No register read today mentions PISA at all, so there is no first-party statement of a reason, and
 the absence of a reason may not be narrated as a choice.
+
+---
+
+## THE CHAPTER SIDE, VERIFIED IN THE SAME RUN — the owed job above is DONE
+
+`https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html`
+fetched direct from this runner 2026-12-02. **The capture reproduces to the byte and to the hash:
+2,426,000 bytes, sha256 `e5a429b011ff90e5676417dda3cf5358b2f72b940ee068fae3faa96a6f068a71`, 295,134
+characters of extracted text, fourteen tables** — the same three figures the 2026-11-27, 11-30 and 12-01
+desks recorded. *Three desks, three dates, one document.*
+
+> **A THIRD BYTE COUNT FOR THE SAME CAPTURE, AND IT IS NOT A CONTRADICTION.** The `id_` route transferred
+> **279,017 bytes** here, and the first read of this run mistook that for the document: 0 tables, 0
+> occurrences of `I.2.1`, 0 of `Türkiye`. The route serves the **original stored response**, still
+> `gzip`-encoded (`1f 8b 08 00`), and decompressing it yields exactly the 2,426,000 bytes and the
+> `e5a429b0…` hash on record. So this capture now has **three** correct byte counts — 2,545,210 (archive
+> wrapper), 2,426,000 (document) and 279,017 (wire) — *and the thing to declare is the one whose operand
+> you name.* The 12-01 desk's rule holds and gains a clause: **hash what you will re-fetch the same way,
+> AND decode before you count.** A 279,017-byte read that found no tables would have been reported as a
+> dead capture.
+
+### Eleven of fourteen tables carry a row per system — counted here, not carried
+
+Derived by asking of each table whether any cell holds a known system name. **Eleven do: I.2.1, I.2.3,
+I.2.4, I.2.6, I.2.7, I.2.8, I.2.9, I.2.10, I.2.11, I.2.12, I.2.13. Three do not: I.2.2 (proficiency
+levels), I.2.5 (domains), I.2.14 (the chapter's own list of tables and figures).** This is the Iraq
+piece's own eleven, reproduced independently at this desk from the same capture, and it means **no padded
+denominator is available here either.**
+
+### The three have a row in NONE of the eleven, and the controls prove the instrument
+
+| System | rows among the eleven |
+|---|---|
+| Qatar | 10 |
+| United Arab Emirates | 10 |
+| Saudi Arabia | 10 |
+| Jordan | 9 |
+| Georgia | 10 |
+| **Kurdistan Region (Iraq)** | **1** — I.2.1 only, reproducing the Iraq piece's headline at a second desk |
+| **Bahrain** | **0** |
+| **Oman** | **0** |
+| **Kuwait** | **0** |
+
+**So three of the six GCC states are in this chapter and three are not, and the split is exactly in
+half** — Qatar, the United Arab Emirates and Saudi Arabia each in ten of the eleven; Bahrain, Oman and
+Kuwait in none.
+
+### The one thing a string search gets wrong here, and it is worth the piece saying so
+
+**`Bahrain`, `Oman` and `Kuwait` each occur exactly FOUR times in the document, and not one occurrence is
+in the chapter.** All twelve sit in the **oecd.org site-wide country picker**, which the page repeats four
+times in its chrome and which lists every country the OECD keeps a page for — Bahrain between the Bahamas
+and Bangladesh, Oman between Norway and Pakistan, Kuwait between Korea and Kyrgyzstan, in a run that also
+carries Afghanistan, Yemen and Zimbabwe. By contrast the participating systems occur **29 to 35 times
+each** (Qatar 35, Jordan 34, the United Arab Emirates 34, Georgia 32, Saudi Arabia 31, Morocco 29).
+
+*A keyword sweep of this document would report that the chapter mentions Bahrain. The bytes say so and the
+chapter does not* — **#163 at the other end of the week, and the eighth register in eight days to earn
+it: an instrument's noise about a property it does not distinguish is no more evidence than its silence.*
+The piece may therefore state the absence of a **row** and the absence of any **mention in the chapter**,
+and must not state that the three strings are absent from the served document, because they are not.
+
+### Still forbidden
+
+Nothing read on either side says **why** any of the three does not sit PISA, and no register read today
+names PISA at all. **The absence may not be narrated as a decision, a refusal or a plan.** The piece
+reports what two sets of registers print and stops there.
