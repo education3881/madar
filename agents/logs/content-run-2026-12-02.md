@@ -179,6 +179,19 @@ first-party URLs plus two sitemaps** to both archive gates, unlike Kurdistan whi
 commission is owed. **Edition 07's slate is owed Thursday 2026-12-04 and sits at five of nine anchored**
 (`content-drafts/recon/2026-11-29-ed07-china-reachability-first-party-read.md`), and Edition 06's window
 closes Sunday 2026-12-06. **A live Ed06 candidate is left behind by this run's own recon and is NOT
-blocked by a door:** Oman's register is the largest in the pipeline at **15,726 declared URLs of which only
-862 were read**, and its **14,864 unread news and updates items** are the one population this run declared
-out of scope — a second piece could read them. The Editor's standing condition governs either.
+blocked by a door:** Oman's register is the largest in the pipeline at **15,726 declared URLs**, and its
+**news archive — 14,463 `topics` items, 12,568 Arabic and 1,895 English — is the one population still
+unread.** The Editor's standing condition governs either.
+
+**ONE CORRECTION TO THIS LOG, MADE BY THIS RUN AFTER WRITING IT.** The sentence above first read *"of which
+only 862 were read"* and *"14,864 unread news and updates items"*, and both numbers were stale within the
+hour because **this run then swept Oman's `updates` population as well — 379 URLs, all 379 fetched, zero
+errors, ZERO of the PISA family, and `TIMSS` found on two further pages neither earlier sweep had
+reached.** The read population across the three registers is therefore **1,425 pages, not 1,046**, and
+Oman's is **1,241 of 15,726, not 862**. It was swept because the unread remainder was the piece's only real
+exposure, and narrowing a bound before the gate is cheaper than meeting it there. **The bodies are NOT
+edited** — they say 862, which is true of the sweep they were written on, and **cell 6 owns their numbers;
+a draft whose counts change after its Arabic gate has approved them is a draft two desks signed for
+different text.** The addendum is in the recon. *And the two newly-found TIMSS pages are the lesson in
+miniature: the 862-page sweep missed two pages carrying the control string, so **a sweep's silence is
+bounded by its population and by nothing else** — #163, inside the recon of the piece that quotes it.*
