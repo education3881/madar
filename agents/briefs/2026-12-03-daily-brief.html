@@ -410,11 +410,14 @@
   <p>
     <strong>One thing this run cannot tell you, and does not pretend to.</strong> The deploy is dispatched by
     this workflow&rsquo;s publish step after the agent step ends, so <strong>no run can observe its own
-    publication</strong>. Kurdistan is on <code>origin/main</code>. The strand was <strong>nine
-    commits</strong> when this brief was written and <strong>ten</strong> at close &mdash; not the eleven this
-    sentence first predicted, because the brief and the manager status went in one commit rather than
-    two. <strong>The prediction was corrected by counting, in the commit after the one it was wrong in</strong>,
-    which is the only reason it is a footnote and not an erratum. If the deploy fails, that is tomorrow&rsquo;s first job, and the 28 and
+    publication</strong>. Kurdistan is on <code>origin/main</code>. The strand was <strong>nine commits</strong>
+    when this brief was written. <strong>Its value at close is not stated here, and that is deliberate.</strong>
+    This sentence first predicted eleven; the brief and the manager status went in one commit, so it was ten;
+    and the commit that corrected it to ten made it eleven again. <strong>A count of commits, written inside a
+    file that is itself committed, cannot be exact about its own close</strong> &mdash; each correction is one more
+    commit. So the figure is given as <em>derivable</em> rather than asserted:
+    <code>git rev-list --count 95d6b333..HEAD</code> at any moment answers it, and that command is the only honest
+    form the claim has. <strong>Two commits were spent learning this, and recording it is cheaper than a third.</strong> If the deploy fails, that is tomorrow&rsquo;s first job, and the 28 and
     30 November records both say plainly what a red build on <code>main</code> costs: a piece that has
     already shipped stops being served.
   </p>

@@ -43,7 +43,7 @@
    forbids spending content time on it.
 5. **No run can observe its own publication.** The deploy is dispatched by the workflow's publish step
    after the agent step ends; a `workflow_dispatch` attempt from this identity returns **HTTP 403**.
-   Strand **nine** at the time of writing and **ten** at close — *this file first said eleven, having assumed the brief and the manager status would be two commits; they were one. Counted, not predicted.*
+   Strand **nine** at the time of writing; **at close it is not asserted here but derived** with `git rev-list --count 95d6b333..HEAD`. *This file said eleven (predicted), then ten (counted) — and the commit that wrote the ten made it eleven. A commit count stated inside a committed file cannot be exact about its own close, because every correction is one more commit. The regress is ended by stating the command instead of the number, and that is the day's cheapest lesson: some counts must be published as derivations, not as values.*
 
 ## What the next run owes, in order
 
