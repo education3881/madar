@@ -161,3 +161,40 @@ sitemap, so no population claim in the piece rests on it and the body says so.
 **Edition 06 stands at 14 of 6 shipped — the floor exceeded by eight, the directive's target of seven
 passed by seven — with two rows in flight covering both remaining days, and the directive's floor of one a
 day met on all NINE days the edition has existed.**
+
+---
+
+## 5. ADDENDUM — the 66-minute credential death was OBSERVED, with a timestamp, for the first time
+
+**`run_envelope.py` returned `CANNOT MEASURE — gh api exit 1: gh: Bad credentials (HTTP 401)` at
+21:23Z, 64.3 minutes into a run that started at 20:18:53Z.** The same command had returned a full reading
+at **58.4 minutes**. So the `gh api` credential expired **between 58.4 and 64.3 minutes**, which brackets
+the ~66-minute figure `CLAUDE.md` carries.
+
+**That figure has been in this repository as an inference and is now a measurement.** The 2026-11-29
+weekly review derived it from the fact that the agent step's API calls stop working in a run's second hour,
+and corrected a false claim beside it — *before 2026-11-26 no run outlived the credential* — by finding
+that 2026-10-01 outlived it by eighteen minutes and nothing noticed, **because that run made no API call in
+its second hour.** *An instrument's silence is not evidence (#163).* This run made one, and the instrument
+spoke.
+
+**AND THE NEW HALF IS THE REASSURING ONE, AND IT NARROWS THE EXPOSURE: `git fetch` and `git push` STILL
+AUTHENTICATE after the `gh api` credential is dead.** At 64.3 minutes, with `gh api` returning 401,
+`git fetch origin` succeeded and `origin/main` was confirmed equal to local `HEAD` at `181df1c`. **This
+commit is itself the test of the write half** — if it reaches `origin`, then the two credentials are
+different and only the API one has a 66-minute life.
+
+**Why that matters more than the number:** `CLAUDE.md` describes the 66-minute event as *the agent step's
+API credential* dying, which reads as one credential and therefore as a threat to **#96** — *commit and
+push at the close of every standing function*. If the push credential died with the API one, #96's
+guarantee would silently expire an hour into every run, and a run's second hour could do work that reaches
+no disk anybody keeps. **The observation says otherwise: the banking rule keeps working after the
+measuring rule stops.** What is lost in the second hour is the ability to **measure the envelope**, to
+**read the deploy's conclusion**, and to **top up any register that asks the Actions API** — all
+observation, no production.
+
+*So the practical rule this run can hand forward: do the API-dependent reads EARLY — the envelope, the
+prior deploy, `--observe-turns` — because they are the only things in the run with a deadline, and the
+content work is not.* **This run did them early by habit rather than by rule.** The envelope was read at
+minute 41 and again at 54 and 58; had it been first needed at minute 70, the run would have been flying
+blind on both axes with no way to know it had been.

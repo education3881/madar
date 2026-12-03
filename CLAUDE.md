@@ -599,7 +599,21 @@ translated. Nothing ships without clearing the Editor's five-test rubric in writ
   the agent step's API credential dies at 66 minutes, and the 2026-11-29 run's stated cause, *before
   2026-11-26 no run outlived the credential*, is **FALSE**: 2026-10-01 outlived it by eighteen minutes and
   nothing noticed, because that run made no API call in its second hour. **The exposure is 59 days old, not
-  three.** *An instrument's silence is not evidence (#163) — third register in one week to say so.* **And
+  three.** **AND ON 2026-12-04 IT WAS OBSERVED FROM INSIDE A RUN FOR THE FIRST TIME, WITH A
+  TIMESTAMP:** `run_envelope.py` read the full envelope at **58.4 minutes** and returned
+  `CANNOT MEASURE — gh api exit 1: gh: Bad credentials (HTTP 401)` at **64.3 minutes**, so the credential
+  expired inside that six-minute window. **The figure in this paragraph has stopped being an inference.**
+  **AND THE SAME OBSERVATION NARROWS THE EXPOSURE, WHICH IS THE HALF WORTH ACTING ON: `git fetch` AND
+  `git push` STILL AUTHENTICATE AFTER `gh api` IS DEAD.** Both were exercised at 64.3 minutes and both
+  worked. *This paragraph said "the agent step's API credential", which reads as ONE credential and
+  therefore as a threat to #96 — if the push credential died with the API one, the banking rule would
+  silently expire an hour into every run and a second hour's work would reach no disk anybody keeps. It
+  does not: **the banking rule keeps working after the measuring rule stops.*** **What a run loses in its
+  second hour is all OBSERVATION and no PRODUCTION** — the envelope, the prior deploy's conclusion,
+  `--observe-turns`, and any register topped up from the Actions API. **So the standing practice this
+  earns is one line: do the API-dependent reads EARLY, because they are the only work in a run with a
+  deadline.** The 2026-12-04 content run did them at minutes 41, 54 and 58 by habit rather than by rule; a
+  run that first needs the envelope at minute 70 is blind on both axes with no way to know it. *An instrument's silence is not evidence (#163) — third register in one week to say so.* **And
   the CHARTER's cadence clock, which this paragraph's sibling carried by hand through four reviews, is now
   derived: `python3 agents/tools/run_envelope.py . --cadence`** (standing-queue item 115, closed
   2026-11-29).
