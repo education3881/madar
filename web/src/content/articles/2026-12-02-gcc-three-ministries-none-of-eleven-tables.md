@@ -46,7 +46,7 @@ hero:
   src: "/stills/2026-12-02-gcc-three-ministries-none-of-eleven-tables.svg"
   alt: "A paper-cream page in ink. Eleven very faint vertical hairlines stand at equal intervals across the middle of the page, one for each table in the chapter that carries a row per education system. Six horizontal rules cross them, three above a clear gap and three below it. Each of the three upper rules carries ten short upright ticks, and all three carry them at exactly the same ten hairlines, leaving the fifth hairline from the left bare on all three. The three lower rules carry no ticks at all. A single short upright in warm kiln-orange stands at the left-hand end of the three lower rules and brackets them together; nothing else on the page is orange. Nothing is labelled and there are no numbers anywhere."
   caption: "سكون · The Still · Bahrain, Oman and Kuwait"
-approved: false
+approved: true
 ---
 
 On the morning of Tuesday 24 November 2026, Kuwait's Ministry of Education sat down by video link with the

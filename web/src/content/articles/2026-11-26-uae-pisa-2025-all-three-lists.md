@@ -14,6 +14,7 @@ related:
   - 2026-05-27-uae-madrasa-tiktok
   - 2026-06-10-rak-iqra-arabic-diglossia
   - 2026-11-27-uzbekistan-pisa-2025-only-in-students
+  - 2026-12-02-gcc-three-ministries-none-of-eleven-tables
 contains_composites: false
 arabicVersion: 2026-11-26-uae-pisa-2025-all-three-lists
 sources:
