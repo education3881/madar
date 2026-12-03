@@ -21,12 +21,21 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN
-   FLIGHT AS OF THE 2026-12-02 LATE EVENING CONTENT RUN — `2026-12-01-kurdistan-region-three-registers-one-ministry`
-   AT 7 OF 8, OWING NOTHING BUT ITS FLAG, WITH ITS BILL PAID AND PROVED, AND
-   `2026-12-02-gcc-three-ministries-none-of-eleven-tables` AT 5 OF 8, COMMISSIONED, DRAFTED, JUDGED,
-   COMPOSED IN ARABIC AND ARABIC-GATED IN ONE RUN, WITH ITS CELL 6 OWED BY A DIFFERENT RUN BECAUSE DRAFTER
-   IS NOT VERIFIER — WHICH IS ONE BELOW THE PLAN'S FLOOR OF THREE AND ONE BETTER THAN THIS FILE SAID AN HOUR EARLIER. THE
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **ONE ROW IS IN
+   FLIGHT AS OF THE 2026-12-03 DAILY RUN — `2026-12-02-gcc-three-ministries-none-of-eleven-tables` AT 7 OF 8,
+   OWING NOTHING BUT ITS FLAG, WITH ITS BILL MEASURED, PAID AND PROVED — WHICH IS TWO BELOW THE PLAN'S FLOOR OF
+   THREE, AND THE BOARD IS TWO SHORT BECAUSE THIS EDITION HAS SHIPPED EVERYTHING IT COMMISSIONED, THREE DAYS BEFORE ITS
+   WINDOW CLOSES.** *(This clause read `TWO ROWS ARE IN FLIGHT AS OF THE 2026-12-02 LATE EVENING CONTENT RUN —
+   Kurdistan AT 7 OF 8 … AND GCC AT 5 OF 8` until the 2026-12-03 daily run shipped Kurdistan and took GCC from 5 to
+   7 — **the NINTH correction of this one clause in six days**, and the first in which BOTH halves of the predicate
+   moved in the same run: one row left the board by shipping and the other gained two cells. The lesson stands and has
+   stopped being news: a three-part predicate about work in flight goes stale at the speed of the work.)* **AND THE
+   2026-12-03 DAILY RUN FOUND THE EDITION'S OWN NUMBERED TABLE MISSING THE PIECE IT SHIPPED THAT DAY** — the
+   standing ledger ran 1 to 13 with GCC at 13 and Kurdistan nowhere, because that row entered the board out of another
+   piece's cell 4 rather than from the slate, so no commissioning step ever wrote its table line and four runs then
+   updated the prose beside it. Repaired, Kurdistan at 13 and GCC at 14. *#57 pointed at this operation's own ledger: a
+   table's rows are the population and the prose beside it is not — and the maintenance rule in item 4 below names
+   the in-flight ROW and the SHIP DATE, neither of which was wrong, which is #144 again.* THE
    BOARD WENT BELOW THE FLOOR BY SHIPPING THREE TIMES IN ONE DAY RATHER THAN BY FAILING AT ANYTHING, AND THE
    REPAIR WAS THE ONE THE EVENING RUN NAMED IN WRITING: A COMMISSION. **THE KURDISTAN FLAG WAS HELD
    DELIBERATELY, TWICE IN ONE DAY, TO COVER 2026-12-03** — a fourth ship on a day whose floor was already met
@@ -292,7 +301,7 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last
-   piece to ship is `2026-12-01-iraq-pisa-2025-one-table-of-fourteen` on 2026-12-02**, *One table of
+   piece to ship is `2026-12-01-kurdistan-region-three-registers-one-ministry` on 2026-12-03**, *Three registers, one ministry* — Edition 06's THIRTEENTH, shipped by the daily run with **ZERO red gates on the first build**, the second consecutive flip to cost nothing at the gate because its bill was measured at cell 6 and PAID AND PROVED at cell 7 the evening before, on a flags-flipped scratch tree that predicted 405 and 283 exactly. Its cell 8 wrote ONE reciprocal rail and **declined four at the cap of six**, one of them `2026-05-28-iraq-mosul-library`. Gate: `content-drafts/verdicts/2026-12-03-kurdistan-region-three-registers-one-ministry-publish-gate.md`. *(Derived, per the rule below: `git log -S'approved: true' --diff-filter=AM -- <file>` returns the 2026-12-03 flip commit, NOT the `date:` field, which reads 2026-12-01.)* Before it, `2026-12-01-iraq-pisa-2025-one-table-of-fourteen` on 2026-12-02, *One table of
    fourteen* / «جدولٌ واحد من أربعة عشر» — Edition 06's TWELFTH, and **the THIRD piece served on
    2026-12-02, which is the first day in this publication's history that three went out.** The same evening
    run took it from cell 5 to served: the Verifier's verdict, the still, the og card, the pair placed, the
@@ -359,7 +368,7 @@ Read on every run, in this order:
    and `2026-11-26-jordan-pisa-2025-counts-from-2022` and `2026-11-26-pisa-2025-three-lists-of-risers` on
    2026-11-26 — **so the directive's floor of one a day has been met on all SEVEN days this edition has
    existed, and exceeded on THREE of them — the last of those three by serving THREE.** Edition 06 stands at
-   **12 of 6 — THE FLOOR EXCEEDED BY SIX, THE
+   **13 of 6 — THE FLOOR EXCEEDED BY SEVEN, THE
    DIRECTIVE'S TARGET OF SEVEN PASSED BY FIVE, AND THE TENTH, ELEVENTH AND TWELFTH ALL SHIPPED ON 2026-12-02
    WITH FOUR DAYS OF WINDOW LEFT — THE FIRST DAY THIS PUBLICATION HAS SERVED THREE PIECES** — *(it read
    `11 of 6 … THE TENTH AND ELEVENTH BOTH SHIPPED` until the third ship of the same evening,
