@@ -35,7 +35,7 @@ hero:
   src: "/stills/2026-12-01-kurdistan-region-three-registers-one-ministry.svg"
   alt: "A paper-cream page in ink. Three long horizontal rules are stacked down the middle of the page, evenly spaced, and all three begin at the same point on the left, where a single short vertical stroke joins them into one spine. Five very faint vertical hairlines cross all three from top to bottom at equal intervals. Each rule carries small upright ticks along its length and no two rules carry them in the same places: the top rule's three ticks are bunched far to the right, the middle rule's are bunched far to the left with two of them almost touching, and the bottom rule has a single tick on the left with three short horizontal strokes stacked above it. One tick only is drawn in warm kiln-orange, the rightmost on the top rule. Nothing is labelled and there are no numbers anywhere."
   caption: "سكون · The Still · Kurdistan Region"
-approved: false
+approved: true
 ---
 
 

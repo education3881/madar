@@ -16,6 +16,7 @@ related:
   - 2026-11-26-jordan-pisa-2025-counts-from-2022
   - 2026-11-26-pisa-2025-three-lists-of-risers
   - 2026-05-28-iraq-mosul-library
+  - 2026-12-01-kurdistan-region-three-registers-one-ministry
 contains_composites: false
 arabicVersion: 2026-12-01-iraq-pisa-2025-one-table-of-fourteen
 sources:
