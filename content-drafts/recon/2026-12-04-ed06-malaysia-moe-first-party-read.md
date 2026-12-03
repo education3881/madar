@@ -182,3 +182,85 @@ language asymmetry is established by comparing content, never by counting paragr
 - A dated first-party item on PISA 2025 anywhere on this register, by walking `pengumuman`,
   `surat-siaran` and `media/media-cetak/penyelidikan` — **the piece does NOT need one**, because its
   finding is inside the OECD's document, but an item would turn a bounded silence into a comparison.
+
+---
+
+## 7. ADDENDUM, same run: THE REGISTER IS NOT SILENT, AND THE PIECE IS NOW THE URUGUAY SHAPE
+
+**Written after §3's bounded sweep and it REVERSES that sweep's implication.** §3 recorded `PISA` at zero
+across the press index's 38,062 characters and bounded the claim to that index. **Walking two further
+indices found PISA on this register three times over, and the ministry has published its own PISA 2025
+reading.** *§3 was true of what it measured and the inference a reader would draw from it was wrong, which
+is exactly why it was bounded; the bound did its job the same hour it was written.*
+
+| URL | Answer | Measured |
+|---|---|---|
+| `https://www.moe.gov.my/media/media-cetak/penyelidikan` | **200** | wire 13,5xx, **decoded 101,219**, 2,390 chars. `PISA` 1, `TIMSS` 1 |
+| `https://www.moe.gov.my/pemberitahuan/pengumuman` | **200** | **decoded 511,932**, 81,259 chars. `PISA` 1, `TIMSS` 3 |
+| `https://www.moe.gov.my/list-page/462` | **200** | wire **14,649** and **14,650** on two fetches, **decoded 109,619 both times, with TWO DIFFERENT byte digests** |
+| `https://www.moe.gov.my/kad-laporan-pisa-2025` | **200** | decoded 100,277. **`Hits : 1286`** |
+| `https://www.moe.gov.my/laporan-awal-pencapaian-malaysia-dalam-PISA-2025` | **200** | decoded 100,396. **`Hits : 1247`** |
+| `https://www.moe.gov.my/sitemap.xml` | **200** | decoded 246,464 and **ZERO `<loc>` elements** |
+
+**THE SITEMAP IS NOT A SITEMAP.** `/sitemap.xml` answers 200 at 246,464 bytes and declares **no `<loc>` at
+all**; its extracted text is **10,052 characters, identical to the front page's.** The address serves the
+front page. *A 200 at an `.xml` path is not a sitemap, and a desk that counted the declared URLs here would
+report a register of zero pages — the Cambodia lesson at a fifth address, and the first time this edition
+has met it on a path whose extension promises a format.* **So the population of this register is bounded by
+its own menus and by nothing else, and the body must say so.**
+
+**The research section's own topic, quoted from `list-page/462`:**
+
+> `KAJIAN PENANDAARASAN ANTARABANGSA PISA, TIMSS DAN SEA-PLM`
+
+**and under `Tajuk`, its own list of eight documents, quoted in the register's own order:**
+
+> `Kad Laporan PISA 2025` · `Laporan Awal Pencapaian Malaysia dalam PISA 2025` · `Dashboard IBe@M` ·
+> `Buku Laporan Awal SEA-PLM 2024` · `Sorotan Utama SEA-PLM 2024` ·
+> `Laporan Analisis Item Matematik TIMSS 2023` · `Laporan Analisis Item Sains TIMSS 2023`
+
+**TWO OF THE EIGHT ARE THIS CYCLE'S: a PISA 2025 report card and a preliminary report on Malaysia's own
+PISA 2025 achievement.** Each has its own wrapper page on the register, and each wrapper serves a PDF out
+of `/storage/files/shares/penerbitan_dan_jurnal/penyelidikan/pisa_timss_sea-plm/`:
+`KAD%20LAPORAN%20PISA%202025.pdf` and
+`LAPORAN%20AWAL%20PENCAPAIAN%20MALAYSIA%20DALAM%20PISA%202025...pdf`.
+
+**And the ministry STAFFS this work.** The announcements index carries, dated **04 Okt 2023**:
+
+> `Iklan Kekosongan Jawatan Mentor TIMSS Dan PISA Gred DG44 (Hakiki/KUP) Di Bahagian Pembangunan Kurikulum (BPK), Kementerian Pendidikan Malaysia`
+
+— a vacancy advertisement for a **TIMSS and PISA Mentor, Grade DG44, in the Curriculum Development
+Division.** The same index carries `Laporan Kebangsaan TIMSS 2015` and TIMSS mathematics and science
+posters.
+
+### What this does to the frame, and the brief is AMENDED by this addendum
+
+**The piece is no longer *a steepest cell and a silent ministry*. It is the URUGUAY shape: the OECD's
+account of a country beside that country's own account of itself, both read in served text** — and it is
+**the exact inverse of the GCC row of two days ago**, where three ministries named the IEA's studies
+instead. Malaysia names PISA, TIMSS and SEA-PLM in one heading, publishes its own report card for this
+cycle, and advertises a staffed post to mentor the work.
+
+**So the finding stands and gets stronger rather than changing:** the chapter gives Malaysia its own
+twelve-points-a-year rate and the steepest decade mathematics cell of all seventy-two, and never
+multiplies them — **and the ministry that would have most reason to do that arithmetic has published its
+own reading of the same cycle.** Whether its report card does the arithmetic is the drafter's question to
+answer from the PDF, **and the answer either way is a finding.**
+
+### Amendments to the brief, binding on cell 2
+
+1. **§3's zero is kept and re-scoped in the body to the press-release index alone**, with the three other
+   indices' hits named in the same passage. *A bounded absence that a later sweep contradicts must be
+   reported as the bound it was, not quietly dropped: the GCC row's `1,046 of 15,726` is the precedent.*
+2. **The two PDFs are the cell-2 job.** Read them in served text; quote the report card's own figures; and
+   if the preliminary report prints a decade or a three-year comparison, that is the piece's second half.
+   **If a PDF cannot be read from this runner, say so and bound the claim** — the finding does not depend
+   on it.
+3. **No claim that the ministry has not commented on PISA 2025.** It has published on it. The earlier
+   sweep's zero was an index's zero.
+4. **`Hits : 1286` and `Hits : 1247` are the register's own counters** and may be quoted as such. They are
+   not traffic figures of this publication's and no inference about readership may be drawn from them.
+5. **The byte-digest instability is measured here, not guessed:** `list-page/462` returned 14,649 and
+   14,650 on the wire and the identical 109,619 decoded with **two different digests**, so this register
+   joins the Cloudflare-class in its digest and not in its length. Declare the decoded length; declare no
+   byte sha256.
