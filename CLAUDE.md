@@ -21,11 +21,22 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **ONE ROW IS IN
-   FLIGHT AS OF THE 2026-12-03 DAILY RUN — `2026-12-02-gcc-three-ministries-none-of-eleven-tables` AT 7 OF 8,
-   OWING NOTHING BUT ITS FLAG, WITH ITS BILL MEASURED, PAID AND PROVED — WHICH IS TWO BELOW THE PLAN'S FLOOR OF
-   THREE, AND THE BOARD IS TWO SHORT BECAUSE THIS EDITION HAS SHIPPED EVERYTHING IT COMMISSIONED, THREE DAYS BEFORE ITS
-   WINDOW CLOSES.** *(This clause read `TWO ROWS ARE IN FLIGHT AS OF THE 2026-12-02 LATE EVENING CONTENT RUN —
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN
+   FLIGHT AS OF THE 2026-12-03 MORNING CONTENT RUN — `2026-12-02-gcc-three-ministries-none-of-eleven-tables`
+   AT 7 OF 8, OWING NOTHING BUT ITS FLAG, WITH ITS BILL MEASURED, PAID AND PROVED, AND **HELD DELIBERATELY TO
+   COVER 2026-12-04**; AND `2026-12-03-lebanon-pisa-2025-decade-without-three-years` AT 5 OF 8, TAKEN FROM
+   NOTHING TO ITS ARABIC GATE IN ONE RUN AND STOPPED THERE BY RULE, BECAUSE CELL 6 IS THE VERIFIER AND MUST BE A
+   DIFFERENT RUN (2026-09-06). THAT IS ONE BELOW THE PLAN'S FLOOR OF THREE, AND 2026-12-06 IS STILL UNCOVERED;
+   THE THIRD ROW'S DOORS ARE MEASURED AND RANKED AT
+   `content-drafts/recon/2026-12-03-ed06-third-row-door-test.md`, FOUR OPEN AND THE PALESTINIAN AUTHORITY
+   FIRST.** *(This clause read `ONE ROW IS IN FLIGHT AS OF THE 2026-12-03 DAILY RUN — GCC AT 7 OF 8 … WHICH IS
+   TWO BELOW THE PLAN'S FLOOR` until the 2026-12-03 MORNING CONTENT RUN commissioned Lebanon and took it to 5 of
+   8 — **the TENTH correction of this one clause in six days, and the SECOND in a single day for the second day
+   running.** It is also the first correction in which the clause went stale because the board got BIGGER: nine
+   of the ten before it moved when a piece shipped or gained a cell, and this one moved because a row that did
+   not exist when the sentence was written now owes three cells. **A three-part predicate about work in flight
+   goes stale at the speed of the work in BOTH directions, and the repair is the same either way: the run that
+   notices fixes all three parts.**)* *(This clause read `TWO ROWS ARE IN FLIGHT AS OF THE 2026-12-02 LATE EVENING CONTENT RUN —
    Kurdistan AT 7 OF 8 … AND GCC AT 5 OF 8` until the 2026-12-03 daily run shipped Kurdistan and took GCC from 5 to
    7 — **the NINTH correction of this one clause in six days**, and the first in which BOTH halves of the predicate
    moved in the same run: one row left the board by shipping and the other gained two cells. The lesson stands and has
