@@ -162,6 +162,33 @@ SKIPPABLE = {
 WORD_RE = re.compile(r"[A-Za-z][A-Za-z'’\-]*")
 # What may legitimately sit between two words of one name, in the raw text.
 INTERWORD_RE = re.compile(r"^[\s\-‐-―'’“”\"(),.&/]*$")
+# A name's words may be separated by a full stop — `H. E. Dr. Mohamed bin Mubarak
+# Juma` is one name with three of them — so INTERWORD_RE above has always allowed
+# one. It therefore also crossed a full stop that ENDS A SENTENCE, and on
+# 2026-12-03 that produced a false anchor in a held piece about to ship: the body
+# wrote `… and ICILS. Each is given a framework …` two sentences before `the IEA's`,
+# and `ICILS` supplying `I` with `Each` supplying `EA` reads as an expansion of IEA.
+# The repair is the same shape as the 2026-10-23 Arabic guard beside it — adjacency
+# is a property of the SOURCE TEXT — one clause further on: a full stop that ends a
+# sentence is not an inter-word separator. The discriminator is what precedes it,
+# because an abbreviating full stop follows an initial or a title and a sentence's
+# follows a whole word.
+ABBREVIATED_BEFORE_STOP = {
+    "dr", "mr", "mrs", "ms", "mme", "st", "ste", "prof", "mt", "jr", "sr", "no",
+}
+
+
+def crosses_a_sentence_end(gap, preceding_word):
+    """Does `gap` carry a full stop that ends a sentence rather than an abbreviation?
+
+    A single letter before the stop is an initial (`H.`, `E.`); a short title is an
+    abbreviation (`Dr.`, `St.`); anything else is a word, and a full stop after a
+    word closes a sentence. Returns True when the span must not be crossed.
+    """
+    if "." not in gap:
+        return False
+    w = preceding_word.strip("'’").lower()
+    return len(w) > 1 and w not in ABBREVIATED_BEFORE_STOP
 # An acronym token, hyphens included so J-PAL is one token rather than a stray PAL.
 ACRONYM_RE = re.compile(r"\b[A-Z][A-Z0-9]*(?:-[A-Z][A-Z0-9]*)*\b")
 
@@ -220,6 +247,9 @@ def anchored_expansion(acronym, text):
                     continue
                 gap = text[toks[chosen[-1]][1]:toks[ti][0]]
                 if not INTERWORD_RE.match(gap):
+                    continue
+                # ... and the light punctuation must not be a sentence ending.
+                if crosses_a_sentence_end(gap, toks[chosen[-1]][2]):
                     continue
             word = toks[ti][2]
             if chosen and word.lower() in SKIPPABLE:

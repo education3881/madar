@@ -302,3 +302,34 @@ applied to the Arabic body because a figure is not prose; this is prose.
 *If the Arabic Editor takes it, the span is on record above and in this run's own sweep output; if it
 declines, the English and Arabic editions remain equally true and the Arabic one is simply not using an
 advantage it holds.*
+
+---
+
+## 13. THE SECOND ADDITION — the ten is not *most* of the eleven, and the count says so
+
+Derived at this desk from the same capture while building §2's table, and placed in **both** bodies because
+it sharpens the central finding rather than qualifying it:
+
+```
+Qatar                 I.2.1 3 4 6 8 9 10 11 12 13      10
+United Arab Emirates  I.2.1 3 4 6 8 9 10 11 12 13      10     the IDENTICAL set
+Saudi Arabia          I.2.1 3 4 6 8 9 10 11 12 13      10
+absent from, all three                      I.2.7 alone
+```
+
+**All three are in exactly the same ten tables and absent from exactly the same one** — and I.2.7 names
+**seven** education systems in all, read off its own rows here as Austria, Brunei Darussalam, Cambodia,
+Ireland, Netherlands\*, Serbia and United States\*. It leaves out **84 of the 91.**
+
+**So the eleventh table is not a table any Gulf system could have been in**, and the division the piece
+reports is not *ten against none* — it is **every table that applies against none of them.** Reporting
+*ten of eleven* without that leaves a reader to infer a near miss where the count shows a complete
+presence. *A denominator can understate a finding as easily as it can pad one; this edition has now
+corrected both directions on one chapter — the Iraq brief forbade a padded fourteen, and this cell found a
+ten that was reading as incomplete.*
+
+**Ratification owed at cell 7:** the English sentence is this desk's and the Arabic is composed, not
+translated — the Arabic Editor ratifies it with the piece's placement, exactly as it would any new span.
+The OECD annotation now carries the eleven-table membership for all three systems, I.2.7's seven members by
+name, and the statement that the universe of ninety-one was taken from Table I.2.1's own data rows and not
+from a list.
