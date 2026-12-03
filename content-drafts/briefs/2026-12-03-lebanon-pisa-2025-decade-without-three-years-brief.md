@@ -199,3 +199,28 @@ flags-flipped scratch tree at cell 7** — the 12-02/12-03 lesson, which bought 
 zero red gates. This piece adds **four new first-party URLs** to both archive gates
 (`crdp.org`, `pisa.crdp.org` ×2, the two `mehe.gov.lb` minister pages), and `mehe.gov.lb` is already a
 cited register of this corpus.
+
+
+## ADDENDUM at cell 2, same run — what the draft added, and the one thing it CORRECTED
+
+**Added, and it is sharper than the commissioned finding:** Table I.2.6's own prose names the systems whose
+three-year decline passed 20 points in science, 20 in mathematics and 30 in reading. **Lebanon is in none of
+the three lists and its own centre's published figures clear all three bars.** Carried with the caveat in
+the same breath — I.2.6's cells are comparable change estimates, a difference of two published levels is
+not. Also added: **of the twelve figures in Lebanon's published trend series, exactly ONE (the 2025 science
+372) appears in this chapter as a Lebanese figure**, established by parsing Lebanon's four rows and not by
+searching strings.
+
+**CORRECTED:** §0 and the recon both carried *"52,438 and 52,437 bytes — one byte apart"* as a difference
+between the masculine and feminine Arabic minister URLs. Two further fetches of the feminine URL alone
+returned both numbers, so **the one-byte variance is within one address, not between two.** *Two single
+measurements of two things are not a comparison of the things.* The extracted text is 3,609 characters with
+a stable digest, and that is the operand the piece declares.
+
+**Also established at cell 2 and owed to cell 6:** three of the five Lebanese documents are
+Cloudflare-fronted, return a different byte digest on every fetch at an identical length, and have a
+**client-dependent** byte length (a constant 367-byte difference between two clients). **No byte sha256 is
+declared for any of them**; extracted-text digests are, and all are stable. **The one byte-stable document
+is `pisa.crdp.org/assets/en.js`** — the file carrying the trend figures.
+
+**Cell 3 next: the Editor's five-test verdict. Drafter is not verifier.**

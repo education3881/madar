@@ -117,7 +117,7 @@ the chapter puts that fact beside declining trends on purpose.
 | `https://www.mehe.gov.lb/sitemap.xml` | **404**, 43,951 bytes of HTML | no sitemap; the population must be bounded by the register's own pager |
 | `https://www.crdp.org/` | 200, 70,567 bytes | **OPEN.** CRDP / CERD, the Centre for Educational Research and Development |
 | `https://pisa.crdp.org/en/` | 200, 5,143 bytes | **OPEN. Lebanon's own PISA 2025 dashboard** |
-| `https://pisa.crdp.org/assets/en.js` | 200, 1,526 bytes | **OPEN, and it is where the trend figures are** |
+| `https://pisa.crdp.org/assets/en.js` | 200, 1,526 bytes | **OPEN, and it is where the trend figures are** — and the ONLY document here whose BYTES are stable: three fetches, one length, one digest |
 | `https://www.crdp.org/en` | 404, 9,308 bytes | the centre has no English tree at that path |
 | `https://www.educentre.edu.lb/` | **000**, no bytes | does not resolve for this runner |
 
@@ -235,7 +235,13 @@ were read rather than inferred:
   belongs — so the English chrome points at the new minister's page while the English body names the
   previous one.
 - `/ar/about-the-ministry/الوزير` (masculine) and `/ar/about-the-ministry/الوزيرة` (feminine) both answer
-  200 and serve **the same page**, at 52,438 and 52,437 bytes — **one byte apart.**
+  200 and serve **the same page**. **CORRECTED AT CELL 2 BY THE SAME RUN:** this line first read *"at
+  52,438 and 52,437 bytes — one byte apart"*, and the one-byte difference is **not between the two URLs**.
+  Two further fetches of the FEMININE url alone returned **52,437 and then 52,438**, so the byte length
+  varies by one byte between fetches of ONE address, and the original reading was two single fetches of two
+  addresses whose lengths happened to differ. *A difference measured once is not a difference between the
+  things measured; it is a difference between two measurements.* The **extracted text** is 3,609 characters
+  with a **stable** digest on repeated fetches, and that is what the piece declares.
 - That page's own sub-navigation reads **«رسالة الوزير»** — *the Minister's message*, masculine — on the
   page of a minister it names in the feminine throughout.
 - The English front page's single named news item is *"Minister of Education and Higher Education Dr Abbas
@@ -276,3 +282,51 @@ In scope, non-OECD register reachable and read, a named human in the present ten
 from the capture's own rows, a national account that exists and prints no figure, and a published trend the
 OECD declines to compare. **It is the Mongolia piece's inverse and the Uruguay piece's sequel, and the three
 rails it owes are to pieces this publication served in the last six days.**
+
+
+## ADDENDUM at cell 2, same run — the digests, measured rather than assumed
+
+**Three of the five Lebanese documents are Cloudflare-fronted and CANNOT carry a byte digest.** Measured,
+not guessed, which is the `gov.krd` lesson applied before the gate rather than at it:
+
+| URL | byte length | byte sha256 over 3 fetches | extracted text |
+|---|---|---|---|
+| `pisa.crdp.org/en/` | **identical** every fetch | **THREE DIFFERENT DIGESTS** | 1,182 chars, digest **stable** |
+| `crdp.org/news/…pisa-2025` | **identical** every fetch | **THREE DIFFERENT DIGESTS** | 1,739 chars, digest **stable** |
+| `crdp.org/` | **identical** every fetch | different | 4,347 chars, digest **stable** |
+| `pisa.crdp.org/assets/en.js` | 1,526 | **ONE DIGEST, `48efb040…9dbe94e`** | — |
+| `mehe.gov.lb/en/…/minister` | 45,124 | stable | 2,003 chars, digest stable |
+| `mehe.gov.lb/ar/…/الوزيرة` | **52,437 or 52,438** | — | 3,609 chars, digest stable |
+
+The whole per-fetch difference is the injected `__CF$cv$params` block. **And the byte length is
+CLIENT-DEPENDENT on all three `crdp` hosts** — 35,888 against 36,255, 5,143 against 5,510, 70,567 against
+70,934, a constant **367-byte** difference in the injected block between two clients on the same day. *A
+byte count of a Cloudflare-fronted page is a property of the request as much as of the document, so the
+extracted text is the operand and the piece says so in each annotation.*
+
+**The one byte-stable document in this piece is the one that carries the trend figures**, because it is a
+static asset with nothing injected into it. *The figures that do the most work are the only ones that can
+be hashed, which is luck rather than method — and the method is to measure which is which before quoting
+either.*
+
+## ADDENDUM at cell 2 — the sweep that bounds the ministry
+
+`mehe.gov.lb/ar/media-center/news` paginates. Walked from page 0 until it stopped yielding new items:
+**16 index pages fetched, 216 distinct news-item links collected.** Across those 16 pages `PISA`, `بيزا`,
+`OECD`, `TIMSS` and `تيمز` occur **ZERO** times and the control string `الدولي` occurs **4 times on 4
+pages.** **The 216 item BODIES were not opened**, and the body of the piece says so. *The control is the
+only thing that makes the zero a reading; without it the same output is indistinguishable from a sweep that
+fetched nothing.*
+
+## ADDENDUM at cell 2 — the threshold lists, which are the piece's sharpest fact and were not in the brief
+
+Table I.2.6 was read in full at cell 2: **75 systems in 25 rows of three.** Its steepest reading cell is
+**Latvia's −45**, then Israel −38, Guatemala −37, Malta −31, Denmark −29, Serbia −26. And the chapter's own
+prose under that table names the systems that passed its thresholds — science over 20: *"Guatemala, Hong
+Kong (China), Israel and Latvia"*; mathematics over 20: *"Israel, Latvia, Malta, Serbia and Slovenia"*;
+reading over 30: *"Latvia, Israel, Guatemala and Malta"*. **Lebanon is in none of the three, and the
+figures its own centre publishes clear all three bars** — its two published reading figures being 44 apart
+against Latvia's −45. **The comparison is admissible only with the caveat the body carries in the same
+breath: I.2.6's cells are comparable change estimates and a difference of two published levels is not the
+same quantity.** *The brief asked for the absence; the table's own prose turned it into a measured
+near-miss of a named list, and that is a stronger finding than the one commissioned.*
