@@ -107,3 +107,42 @@ debt.
 
 **Do not wait on a door.** The plan is explicit: *a piece whose primary register cannot be reached today is
 swapped for one whose register can.* Four doors are open and only one has to answer.
+
+---
+
+## ADDENDUM, 2026-12-04 (morning content run): the single next step was taken, and candidate 1 was DEFERRED
+
+**`mohe.ps` was walked exactly as §"the single next step" prescribes.** It answers this runner **200, 15,003
+bytes on the wire, 7,670 characters of extracted text, 117 distinct hrefs of which 74 are the ministry's own
+sections** — a WordPress register with a `القياس-والتقويم-والامتحانات` directorate and a minister's-address
+page. `PISA`, `بيزا`, `OECD` and `TIMSS` occur zero times on the front page; the control `الدولي` occurs
+once. **The door is OPEN and the walk could have continued.**
+
+**It was stopped on editorial grounds and candidate 1 keeps its rank.** Four of the five November 2026 items
+on that front page's own list, and an item dated **2026-12-03**, are reports of children and teachers
+killed. *A piece whose finding is a table position resting on a register read cannot read THAT register and
+report what it does not mention about an assessment: the absence would be true and the sentence would be
+indecent.* The honest alternative — the I.2.6 adjacency alone, with the register's own subject stated
+plainly and no argument built on it — is a harder piece than any this edition has run and needs a run that
+**opens** with it.
+
+**So the condition is written here rather than the rank being changed: candidate 1 is commissioned by a run
+that has it as its FIRST job.** This file said the piece would be *reviewed for tone*; the finding of the
+walk is that **tone is not a review property here, it is a COMMISSIONING property** — a brief written at
+minute fifty of a run cannot carry it.
+
+**Candidate 3, Malaysia, was commissioned instead**, its door having been measured open by this file on
+12-03 and its finding needing no absence at all. Recon
+`content-drafts/recon/2026-12-04-ed06-malaysia-moe-first-party-read.md`; brief
+`content-drafts/briefs/2026-12-04-malaysia-pisa-2025-twelve-points-a-year-brief.md`.
+
+**One correction to this file, made by the run that used it:** the Malaysia entry calls its science `-28`
+*joint third-steepest with Slovenia*, which is right **by value** (`-37`, `-29`, then `-28` twice) and
+**fourth by position**. Both are true of different axes and the brief is required to name one. **Its `-62`
+claim is confirmed and sharpened: first of all SEVENTY-TWO entries in I.2.9**, not merely ahead of the two
+named — checked against every cell of that table at a second desk.
+
+**And one measurement this file should carry: `mohe.ps` answered 15,003 bytes today against the 93,880 this
+file recorded on 12-03.** Both are dated readings of the same address by the same client; the figure is
+recorded as a pair rather than resolved, which is the Cloudflare discipline this edition set on 12-01
+applied to a register that is not behind Cloudflare.
