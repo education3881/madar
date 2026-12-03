@@ -886,6 +886,45 @@
    "state": "archived"
   },
   {
+   "url": "https://home.moe.gov.om/ar/pages/17/show/522",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://home.moe.gov.om/en/pages/3/show/3",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://home.moe.gov.om/en/pages/55/show/211",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
    "url": "https://hsrc.ac.za/press-releases/eee/department-of-basic-education-and-hsrc-release-timss-2019-grade-9-study/",
    "pieces": [
     "2026-09-14-africa-best-system-ruler:en",
@@ -1261,6 +1300,68 @@
    "observed": "2026-11-28",
    "archived": true,
    "snapshot": "2026-11-10",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://moe.gov.bh/ar/international-assessments",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://moe.gov.bh/en/bahrain-students-achieve-top-arab-rankings-in-timss-2023-mathematics-and-science-assessments",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://moe.gov.bh/en/international-assessments",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://moe.gov.bh/en/the-ministers-speech",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://moe.gov.bh/sitemap.xml",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": true,
+   "snapshot": "2026-05-01",
    "archive_note": "200",
    "state": "archived"
   },
@@ -2198,6 +2299,19 @@
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
    "observed": "2026-11-27",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "cited-as-archive"
+  },
+  {
+   "url": "https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -3589,6 +3703,30 @@
    "origin": 200,
    "origin_note": "HEAD",
    "state": "live-only"
+  },
+  {
+   "url": "https://www.moe.edu.kw/News/AllNews",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": true,
+   "snapshot": "2026-11-19",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.moe.edu.kw/Pages/pirls",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": true,
+   "snapshot": "2026-08-08",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.moe.gov.bn/blog/2026/09/08/brunei-darussalam-in-pisa-2025/",

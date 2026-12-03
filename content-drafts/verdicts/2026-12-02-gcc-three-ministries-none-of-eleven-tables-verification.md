@@ -333,3 +333,151 @@ translated — the Arabic Editor ratifies it with the piece's placement, exactly
 The OECD annotation now carries the eleven-table membership for all three systems, I.2.7's seven members by
 name, and the statement that the universe of ninety-one was taken from Table I.2.1's own data rows and not
 from a list.
+
+---
+
+## 14. CELL 7 FILLED — 2026-12-03, by the same daily run
+
+### The still
+
+`web/public/stills/2026-12-02-gcc-three-ministries-none-of-eleven-tables.svg`, **6,471 bytes, 48 `<line>`
+elements and ZERO `<text>`**, `viewBox="0 0 1200 600"`, paper-cream ground, ink, one kiln-orange element.
+
+**Its geometry is §13's table and nothing else.** Eleven faint uprights at 84-pixel intervals from x = 200
+to x = 1040, one per table that carries a row per education system. Six rules: three for Qatar, the UAE and
+Saudi Arabia at y = 150 / 215 / 280, and three for Bahrain, Oman and Kuwait at y = 370 / 435 / 500, with the
+gap between them the finding. **Each of the three upper rules carries ten ticks at the SAME ten uprights,
+leaving exactly one bare** — and the three lower rules carry none. The single orange element is a short
+upright at x = 156 bracketing the three bare rules together: *an absence cannot be drawn as a tick, so it is
+drawn as the bracket around the rules that have none.*
+
+**The `desc` was wrong on its first write and arithmetic caught it**, which is the Kurdistan still's lesson
+one day later. It said the bare upright was *the fourth hairline from the right*; I.2.7 sits at index 4 of
+11, which is the **fifth from the left** and the seventh from the right. Repaired before the file was
+placed, and then **re-derived from the file's own bytes rather than from the generator**: 11 uprights, 10
+tick columns on each present rule, exactly one bare column at x = 536.0, and that column is number 5 of 11
+from the left.
+
+### The og card
+
+Generated FROM the still with sharp/librsvg and never drawn a second time (the 2026-08-18 rule), then
+decoded byte by byte: **1,580 bytes**, **1200×600**, bit depth 4, colour type 3, **five chunks — IHDR, PLTE,
+pHYs, IDAT, IEND — every CRC correct**, an 11-entry palette holding the exact paper-cream `(250,250,247)`.
+**The orange quantised to `(217,79,42)`, which is `#D94F2A` exactly** — unlike the Kurdistan card, one unit
+off in red. Ink is **2.99%** of the card and **402 of 600 rows** carry any, which is the drawn band
+y 124–526 and nothing outside it. The orange occupies **x 155–156, y 370–499**, which is the still's
+x = 156 upright from y = 370 to y = 500 arriving where the geometry says.
+
+### The pair, held
+
+Both editions placed in `web/src/content/` with **`approved: false`**, hero `src`, `alt` composed separately
+in each language, caption `سكون · The Still · Bahrain, Oman and Kuwait` and its Arabic form. **The Arabic
+file carries ELEVEN annotations composed in Arabic, not translated**, over the same eleven URLs as the
+English — `qa_pair_frontmatter` CLEAN at **60 pairs, 59 approved and 1 held**, 888 source URLs. Build
+**exit 0**, every gate green, and **`find dist -iname "*gcc*"` returns nothing**: no page, no sitemap entry,
+no feed item, no still, no card.
+
+### A GATE RED AT THIS CELL, AND IT WAS THE INSTRUMENT RATHER THAN THE PIECE
+
+`qa_acronym_evidence` failed the build, reporting that the body *expands IEA as 'ICILS. Each'*. It is a
+false anchor and the cause is exact: the body writes *"… numbers three: TIMSS, PIRLS and ICILS. Each is
+given a framework …"* two sentences before *"All three are the IEA's"*, and `ICILS` supplying `I` with
+`Each` supplying `EA` spells the acronym. **#113's recogniser allowed a full stop in the gap between two
+words of a name — correctly, because `H. E. Dr. Mohamed bin Mubarak Juma` is one name with three of them —
+and therefore also crossed a full stop that ENDS A SENTENCE.**
+
+Repaired in the instrument and not in the prose, because the prose is true and the next piece would meet
+the same shape. The discriminator is what precedes the stop: **a single letter is an initial, a short title
+is an abbreviation, and a whole word before a full stop closes a sentence.** Proved six ways, every
+injection asserted to have changed the artefact first:
+
+```
+CONTROL 0  the repository as it stands                                     exit 0   GREEN
+BITE 1     the literal 103-day KESSHA defect re-injected                   exit 1   RED
+BITE 2     'St. Peter Qualification Board (SPQB)', unevidenced             exit 1   RED   <- the fix is not a blind spot
+BITE 3     'Regional Quality Unit (RQU)', unevidenced, sentence-internal   exit 1   RED
+CONTROL 1  an expansion followed by a sentence end                         exit 0   GREEN
+CONTROL 2  this piece's own ICILS/IEA text, verbatim, in another piece     exit 0   GREEN
+```
+
+**Bite 2 is the one that matters**: a fix that stopped crossing full stops altogether would have blinded the
+gate to every name carrying an abbreviating one, and it does not. **And bites 2 and 3 DID NOT BITE on their
+first run** — they exited 0 and read exactly like passing controls — because the injection string occurred
+in the `sources[]` annotation before it occurred in the body, so the harness changed the file **outside the
+brackets the check reads.** The 2026-10-24 lesson, met again: the harness now asserts the change against the
+**body** specifically and not against the file.
+
+*This gate is the THIRD this operation owns that is NOT blind to a held piece* — its `sweep` half reads
+every file while its `partition` half filters to `approved: true` — so a held piece's acronym bill falls due
+at cell 7 rather than at the flip. That is worth knowing in the affirmative, because every other lesson this
+edition has learned about flip costs is about gates that cannot see cell 7.
+
+### The bill, measured against the SERVED BODIES, paid, and PROVED
+
+Measured by importing `qa_annotation_figures` and replacing only its population (#165's method), against
+the **placed** bodies and not the draft files:
+
+```
+annotation quantities ....... 206     the largest bill of this edition
+distinct tokens .............  76
+already in a body of the pair  20
+OWING PROVENANCE ............  56
+```
+
+All 56 written by hand with the register and the clause each was read from. What they are:
+
+| Class | Count |
+|---|---|
+| Byte counts of served pages | 14 |
+| Character counts this desk extracted | 12 |
+| Table identifiers cut into decimals by #114's digit boundary | 13 |
+| Counts this desk made about the chapter's rows | 4 |
+| String-occurrence counts in the chapter | 5 |
+| Population counts over the three registers | 3 |
+| Facts about the instrument, not the register (302, the 50-redirect ceiling, a byte delta) | 3 |
+| URL path segments read as quantities | 2 |
+| **Register-published figures about education** | **0** |
+
+**NOT ONE of the 56 is a figure a register publishes about education.** Every educational figure this piece
+carries — the TIMSS placings, the 45th globally, the 5,620 students, the 1995 and 2001 and 2003 and 2016
+dates — is printed in a body and owes nothing. Against Uzbekistan's 1 of 12, Brunei's 3 of 28, Georgia's 6
+of 44 and Kurdistan's 1 of 13, **#114's yield over five pieces is now 11 of 153 — 7.2%**, and this is the
+first piece to return a flat zero. *The gate's subject is the annotation and this piece's annotations are
+made of measurements of documents, not of claims about schooling.*
+
+**Then proved, on a scratch tree with `approved: true` set in both editions and the repository's own three
+registers in place:**
+
+```
+OK    qa_annotation_figures   every annotation quantity is in its own body or carries a provenance
+CLEAN qa_claim_registers      416 cited registers, every one with a dated observation   (405 -> 416, +11)
+CLEAN qa_citation_identity    293 quotation-bearing registers, every one read            (283 -> 293, +10)
+```
+
+**And the archive observations were BANKED rather than left for the flip — which needed item 175's question
+answered by measurement rather than by reasoning.** Item 175 (2026-11-30) binds a run to revert a probe's
+flags before any register maintainer runs, because `served_dates --update` once wrote two held pages into a
+register describing served pages. Both `--emit` halves were therefore run **on the scratch tree and never on
+the real one**, and the 21 new rows were then copied back and the result **tested**:
+
+```
+served pages before 180   after 180   PAGES WHOSE BYTES CHANGED: 0
+find dist -iname "*gcc*" : 0
+```
+
+**Zero of 180 served pages moved, and nothing leaked.** The distinction that makes this safe is the
+register's **KEY**: `claim-registers` and `citation-identity` are keyed by **somebody else's URL** and a
+held piece's URLs are read by nothing, while `served_dates` is keyed by **our own served URL** and a held
+page has none. *Item 175's prescription is right and its scope is narrower than its wording — it binds
+maintainers of registers keyed on our own output, and the two keyed on the outside world can be topped up
+early, which is exactly what makes a flip free.* Handed to the Assertions Engineer as a narrowing of that
+row, measured here rather than argued.
+
+### Where the row stands
+
+**7 of 8. It owes its flag and nothing else**, its bill is paid and tested, its three flip-sensitive gates
+are proved green at 416 and 293, its five rails name shipped slugs only, and no held slug stands anywhere
+in its `related:` — trivially, since every other Edition 06 piece has shipped.
+
+**One thing cell 8 must still do**, named here so it is not discovered then: ratify §13's new sentence in
+the Arabic, which is the only span in either body that this cell wrote rather than verified.

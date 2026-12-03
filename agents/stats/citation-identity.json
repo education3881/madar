@@ -1698,6 +1698,129 @@
    "state": "confirmed"
   },
   {
+   "url": "https://home.moe.gov.om/ar/pages/17/show/522",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:3692",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "قسم الدراسات الدولية",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "وقد شاركت الوزارة في الدراسات الدولية الآتية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://home.moe.gov.om/en/pages/3/show/3",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:7952",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "It is also worth noting that the ministry participated last year in the TIMSS and PIRLS international studies in order t",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://home.moe.gov.om/en/pages/55/show/211",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:12906",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "منظمة التعاون والتطوير الاقتصادي",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "منظمة التعاون الاقتصادي والتنمية",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "he was Director for Education at the Organization for Economic Co-operation and Development (OECD)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "returning to Australia at the end of 2005",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "وعمل أيضا مديرا للتعليم لمنظمة التعاون والتطوير الاقتصادي قبل عودته لأستراليا بنهاية عام 2005م",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://hsrc.ac.za/press-releases/eee/department-of-basic-education-and-hsrc-release-timss-2019-grade-9-study/",
    "pieces": [
     "2026-09-14-africa-best-system-ruler:en",
@@ -2373,6 +2496,342 @@
     }
    ],
    "state": "script-mismatch"
+  },
+  {
+   "url": "https://moe.gov.bh/ar/international-assessments",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:3990",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "International Assessments",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "الاختبارات الدولية (TIMSS) و(PIRLS)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "المركز الثاني عربيًا في نتائج اختبار العلوم للصف الرابع",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "المركز الثالث عربيًا، والمركز الخامس والأربعين عالميًا",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "آخر تحديث للمحتوى: 08 ديسمبر 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "international-assessments",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "education-indicators",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "the pages read",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "الاختبارات الدولية",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "الصفحات المقروءة",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://moe.gov.bh/en/bahrain-students-achieve-top-arab-rankings-in-timss-2023-mathematics-and-science-assessments",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4568",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Bahrain Students Achieve Top Arab Rankings in TIMSS 2023 Mathematics and Science Assessments",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "Home About Recognitions and Awards",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "as announced by the International Association for the Evaluation of Educational Achievement (IEA)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Content last updated: 05 January 2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Home / About / Recognitions and Awards / Bahrain Students Achieve",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://moe.gov.bh/en/international-assessments",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4820",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "International Assessments",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Data and Statistics",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "International Assessments: TIMSS and PIRLS",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "The Kingdom of Bahrain has been participating in the Trends in International Mathematics and Science Study (TIMSS) since",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "The Kingdom of Bahrain has also placed significant importance on its participation in the Progress in International Read",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "In the TIMSS 2023 cycle, Bahraini Grade 4 students ranked second among Arab countries in science and third in mathematic",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "The Kingdom ranked third among Arab countries and 45th globally",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Content last updated: 08 December 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "الاختبارات الدولية",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "البيانات والإحصاءات",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://moe.gov.bh/en/the-ministers-speech",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:5773",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "The Minister's Speech",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "H. E. Dr. Mohamed Bin Mubarak Juma",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Dr. Mohamed bin Mubarak Juma   Minister of Education   Higher Education Council Board of Trustees Chairman",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "The Ministry of Education harnesses all means to develop school learning, improve outcomes, and enhance higher education",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "works diligently to keep pace with international trends and incorporate quality standards",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "align with first-hand international practices and quality standards",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Content last updated: 28 August 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "the-bahrain-national-commission-for-education-science-and-culture-held-its-first-meeting-chaired-by-dr-mohammed-bin-muba",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://mon.gov.ua/news/mon-zatverdylo-osoblyvosti-orhanizatsii-navchannia-u-zzso-na-2025-2026-navchalnyi-rik",
@@ -4084,6 +4543,18 @@
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": null,
+   "note": "URLError",
+   "ctype": "",
+   "state": "unreached"
   },
   {
    "url": "https://www.aa.com.tr/tr/egitim/milli-egitim-bakani-tekinden-deprem-bolgesindeki-derslik-sayisi-hedefine-iliskin-aciklama/3473826",
@@ -7253,6 +7724,180 @@
      "forms": [],
      "h1_served": false,
      "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.edu.kw/News/AllNews",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:101343",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "واصلت وزارة التربية تعاونها مع منظمة التعاون الاقتصادي والتنمية (OECD)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "ورشة عمل متخصصة لمراجعة المناهج الوطنية لمواد اللغة الإنجليزية والعلوم والرياضيات",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "صباح اليوم الثلاثاء الموافق 24 نوفمبر 2026، عبر الاتصال المرئي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "نتائج مراجعة منهج الرياضيات",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "نتائج مراجعة منهج العلوم",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "امتداداً لمسار التعاون",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "وكيل وزارة التربية الدكتور خالد الرشيد",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "المدير العام للإدارة العامة للتوجيه والبحوث والمناهج الأستاذ محمد العتيبي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "انطلقت المرحلة الثانية من تطبيق دراسة «بيرلز» الدولية (PIRLS 2026)، صباح اليوم الاثنين الموافق 23 نوفمبر 2026، في مدرسة ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "نحو 5,620 طالبًا وطالبة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "about, travels into the sentence that uses it - and",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "الوكيل المساعد للشؤون التعليمية المهندس حمد الحمد",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.edu.kw/Pages/pirls",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:3657",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "دراسة بيرلز الدولية ( PIRLS 2026 )",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "انضمت دولة الكويت إلى المنظمة الدولية لتقييم التحصيل التربوي (IEA) في عام 1995م، كأول دولة عربية تشارك في دراسة تيمز الد",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "وفي عام 2001م، شاركت دولة الكويت أيضًا في دراسة بيرلز الدولية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "الدراسات الدولية",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "is the standard Arabic transliteration of both TIMSS and Microsoft Teams, and on this ministry's FRONT page it is Teams ",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
     }
    ],
    "state": "confirmed"
