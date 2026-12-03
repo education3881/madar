@@ -22,14 +22,34 @@ Read on every run, in this order:
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
    tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN
-   FLIGHT AS OF THE 2026-12-03 MORNING CONTENT RUN — `2026-12-02-gcc-three-ministries-none-of-eleven-tables`
-   AT 7 OF 8, OWING NOTHING BUT ITS FLAG, WITH ITS BILL MEASURED, PAID AND PROVED, AND **HELD DELIBERATELY TO
-   COVER 2026-12-04**; AND `2026-12-03-lebanon-pisa-2025-decade-without-three-years` AT 5 OF 8, TAKEN FROM
-   NOTHING TO ITS ARABIC GATE IN ONE RUN AND STOPPED THERE BY RULE, BECAUSE CELL 6 IS THE VERIFIER AND MUST BE A
-   DIFFERENT RUN (2026-09-06). THAT IS ONE BELOW THE PLAN'S FLOOR OF THREE, AND 2026-12-06 IS STILL UNCOVERED;
-   THE THIRD ROW'S DOORS ARE MEASURED AND RANKED AT
-   `content-drafts/recon/2026-12-03-ed06-third-row-door-test.md`, FOUR OPEN AND THE PALESTINIAN AUTHORITY
-   FIRST.** *(This clause read `ONE ROW IS IN FLIGHT AS OF THE 2026-12-03 DAILY RUN — GCC AT 7 OF 8 … WHICH IS
+   FLIGHT AS OF THE 2026-12-04 MORNING CONTENT RUN, AND BETWEEN THEM THEY COVER BOTH REMAINING DAYS OF THE
+   EDITION'S WINDOW WITH NO SLACK AT ALL — `2026-12-03-lebanon-pisa-2025-decade-without-three-years` AT **7 OF
+   8**, OWING NOTHING BUT ITS FLAG, ITS BILL OF 53 TOKENS MEASURED AT CELL 6 AND PAID AND PROVED AT CELL 7 ON
+   A FLAGS-FLIPPED SCRATCH TREE PREDICTING 423 AND 299, AND **HELD DELIBERATELY TO COVER 2026-12-05**; AND
+   `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` AT **2 OF 8**, COMMISSIONED, RECONNED AND DRAFTED IN
+   ONE RUN TO COVER **2026-12-06**, THE WINDOW'S LAST DAY. THAT IS STILL ONE BELOW THE PLAN'S FLOOR OF THREE,
+   AND THE HONEST READING IS THAT THE FLOOR IS NOW DOING NOTHING THE CALENDAR IS NOT: **two rows, two days,
+   one each.** A THIRD ROW WOULD BUY SLACK AGAINST A FAILURE AND NOT A DAY OF COVER, WHICH IS A DIFFERENT
+   ARGUMENT FOR IT THAN THE ONE THE PLAN MAKES. THE FOURTH ROW'S DOORS REMAIN MEASURED AND RANKED AT
+   `content-drafts/recon/2026-12-03-ed06-third-row-door-test.md`, FOUR OPEN AND **THE PALESTINIAN AUTHORITY
+   STILL FIRST BUT NOW CARRYING A CONDITION:** its door was walked on 2026-12-04, answers 200 with 7,670
+   characters and 117 hrefs, and was stopped on editorial grounds — four of the five November items on that
+   front page, and one dated 2026-12-03, are reports of children and teachers killed. *A piece whose finding
+   is a table position resting on a register read cannot read THAT register and report what it does not
+   mention about an assessment: the absence would be true and the sentence would be indecent.* **So tone is
+   not a review property here, it is a COMMISSIONING property**, and that candidate is commissioned by a run
+   that has it as its FIRST job rather than at minute fifty of one. Malaysia, candidate 3, was commissioned
+   instead.** *(This clause read `TWO ROWS ARE IN FLIGHT AS OF THE 2026-12-03 MORNING CONTENT RUN — GCC AT 7
+   OF 8 … AND LEBANON AT 5 OF 8 … AND 2026-12-06 IS STILL UNCOVERED` until the 2026-12-04 morning content run
+   shipped the GCC piece, took Lebanon to 7 of 8 and drafted Malaysia to 2 of 8 — **the ELEVENTH correction of
+   this one clause in seven days, and the first in which ALL THREE of its parts moved in a single run:** one
+   row left the board by shipping, one gained two cells, and one that did not exist arrived at two. The lesson
+   has stopped being about staleness and become a measurement: **this clause has now been wrong on arrival
+   eleven times, and at that rate the prose is not a record of the board but a lagging indicator of it.** The
+   derivable half of it — which rows are in flight and at which cell — is in `_STANDING_LEDGER.md`'s own
+   table, one row per piece, and a run that reads the table needs this sentence for nothing but the
+   JUDGMENT beside it. *That is the shape of the repair whenever somebody has turns to spend on it: keep the
+   judgment here and let the count come from the rows.*)* *(This clause read `ONE ROW IS IN FLIGHT AS OF THE 2026-12-03 DAILY RUN — GCC AT 7 OF 8 … WHICH IS
    TWO BELOW THE PLAN'S FLOOR` until the 2026-12-03 MORNING CONTENT RUN commissioned Lebanon and took it to 5 of
    8 — **the TENTH correction of this one clause in six days, and the SECOND in a single day for the second day
    running.** It is also the first correction in which the clause went stale because the board got BIGGER: nine
@@ -311,7 +331,27 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last
-   piece to ship is `2026-12-01-kurdistan-region-three-registers-one-ministry` on 2026-12-03**, *Three registers, one ministry* — Edition 06's THIRTEENTH, shipped by the daily run with **ZERO red gates on the first build**, the second consecutive flip to cost nothing at the gate because its bill was measured at cell 6 and PAID AND PROVED at cell 7 the evening before, on a flags-flipped scratch tree that predicted 405 and 283 exactly. Its cell 8 wrote ONE reciprocal rail and **declined four at the cap of six**, one of them `2026-05-28-iraq-mosul-library`. Gate: `content-drafts/verdicts/2026-12-03-kurdistan-region-three-registers-one-ministry-publish-gate.md`. *(Derived, per the rule below: `git log -S'approved: true' --diff-filter=AM -- <file>` returns the 2026-12-03 flip commit, NOT the `date:` field, which reads 2026-12-01.)* Before it, `2026-12-01-iraq-pisa-2025-one-table-of-fourteen` on 2026-12-02, *One table of
+   piece to ship is `2026-12-02-gcc-three-ministries-none-of-eleven-tables` on 2026-12-04**, *Three
+   ministries, and none of the eleven tables* / «ثلاثُ وزاراتٍ، ولا واحدٌ من الجداول الأحد عشر» — Edition
+   06's **FOURTEENTH**, shipped by the morning content run with **ZERO RED GATES on the first build with the
+   flags already flipped, the FOURTH CONSECUTIVE FLIP TO COST NOTHING AT THE GATE**, landing at exactly the
+   **416 and 293** its cell-7 scratch tree had predicted to the digit — the largest bill this edition has
+   measured, paid two cells before it fell due. Gate:
+   `content-drafts/verdicts/2026-12-04-gcc-three-ministries-none-of-eleven-tables-publish-gate.md`. **AND THE
+   GATE FOUND A DEFECT IN THE TWO BODIES IT HAD ITSELF JUST SERVED, four hours after the flag moved:** the
+   piece's own title counts eleven tables carrying a row per education system, and its text said Qatar, the
+   UAE and Saudi Arabia have **ten each** against the GCC three's none — correct — while the sentence
+   beside it treated the eleventh as a table those three are *in*. **Table I.2.7 names TEN education systems
+   and leaves out eighty-four of the ninety-one**, and seven of its ten rows are among I.2.1's ninety-one
+   while the other three are England, Northern Ireland and Scotland, which I.2.1 carries as a single United
+   Kingdom. **So the division is not ten against none**, and both bodies now say so with the cause in the
+   annotation. *The instrument that produced the error was scoped to I.2.1's names, so a table whose rows are
+   mostly NOT in I.2.1 was invisible to it — #163's family again, and #57 exactly: count against the
+   population the TABLE has, not against the population the comparison was built on.* **The Malaysia row
+   drafted the same day confirmed the ten independently from the chapter's own prose** — *"Table I.2.7
+   reports these estimates for ten countries/economies"* — which is a third route to one number. Before it,
+   `2026-12-01-kurdistan-region-three-registers-one-ministry` on 2026-12-03, *Three registers, one ministry* —
+   Edition 06's THIRTEENTH, shipped by the daily run with **ZERO red gates on the first build**, the second consecutive flip to cost nothing at the gate because its bill was measured at cell 6 and PAID AND PROVED at cell 7 the evening before, on a flags-flipped scratch tree that predicted 405 and 283 exactly. Its cell 8 wrote ONE reciprocal rail and **declined four at the cap of six**, one of them `2026-05-28-iraq-mosul-library`. Gate: `content-drafts/verdicts/2026-12-03-kurdistan-region-three-registers-one-ministry-publish-gate.md`. *(Derived, per the rule below: `git log -S'approved: true' --diff-filter=AM -- <file>` returns the 2026-12-03 flip commit, NOT the `date:` field, which reads 2026-12-01.)* Before it, `2026-12-01-iraq-pisa-2025-one-table-of-fourteen` on 2026-12-02, *One table of
    fourteen* / «جدولٌ واحد من أربعة عشر» — Edition 06's TWELFTH, and **the THIRD piece served on
    2026-12-02, which is the first day in this publication's history that three went out.** The same evening
    run took it from cell 5 to served: the Verifier's verdict, the still, the og card, the pair placed, the
@@ -378,9 +418,11 @@ Read on every run, in this order:
    and `2026-11-26-jordan-pisa-2025-counts-from-2022` and `2026-11-26-pisa-2025-three-lists-of-risers` on
    2026-11-26 — **so the directive's floor of one a day has been met on all SEVEN days this edition has
    existed, and exceeded on THREE of them — the last of those three by serving THREE.** Edition 06 stands at
-   **13 of 6 — THE FLOOR EXCEEDED BY SEVEN, THE
-   DIRECTIVE'S TARGET OF SEVEN PASSED BY FIVE, AND THE TENTH, ELEVENTH AND TWELFTH ALL SHIPPED ON 2026-12-02
-   WITH FOUR DAYS OF WINDOW LEFT — THE FIRST DAY THIS PUBLICATION HAS SERVED THREE PIECES** — *(it read
+   **14 of 6 — THE FLOOR EXCEEDED BY EIGHT, THE
+   DIRECTIVE'S TARGET OF SEVEN PASSED BY SEVEN, AND THE FOURTEENTH SHIPPED ON 2026-12-04 WITH TWO DAYS OF
+   WINDOW LEFT AND BOTH OF THEM COVERED BY THE TWO ROWS IN FLIGHT** — *(it read `13 of 6 … THE TENTH,
+   ELEVENTH AND TWELFTH ALL SHIPPED ON 2026-12-02 WITH FOUR DAYS OF WINDOW LEFT` until the 2026-12-04
+   morning content run, and the count line has now moved on nine of the edition's nine days; it read
    `11 of 6 … THE TENTH AND ELEVENTH BOTH SHIPPED` until the third ship of the same evening,
    `10 of 6 … THE TENTH SHIPPED ON 2026-12-02` earlier in the 2026-12-02
    EVENING content run, `9 of 6 … THE NINTH SHIPPED ON 2026-12-01 WITH FIVE DAYS` until the 2026-12-02
@@ -429,7 +471,44 @@ Read on every run, in this order:
    piece to ship** — and a run that finds any one of the three wrong fixes all three. The ship date is
    derivable but **not from frontmatter** — it is the commit that introduced `approved: true`
    (`git log -S'approved: true' --diff-filter=AM -- <file>`), which returns **2026-11-09** for
-   `bahrain-bqa-five-cycles`. *(This clause read `the newest `date:` among `approved: true` articles`
+   `bahrain-bqa-five-cycles`. **AMENDED 2026-12-04, AND THE AMENDMENT IS A TIMEZONE: that command prints the
+   commit's date in the RUNNER'S clock, which is UTC, while this operation's calendar is Asia/Dubai.** The
+   GCC piece flipped at `cd9f27a`, whose `--date=short` reads **2026-12-03**, and it shipped on
+   **2026-12-04** — the commit landed at **2026-12-03 20:27Z, which is 2026-12-04 00:27 +04**. **Every autonomous run of
+   this publication starts in the Dubai afternoon and a share of them cross the Dubai midnight**, so the
+   discrepancy is not an edge case, it is a property of the cadence: `run_envelope.py` measures the
+   scheduled start at 4.23 to 10.55 hours late with a median of 6.54, which puts the back half of a long run
+   on the next Dubai day. **Derive with the timezone named, and the form below was TESTED on this
+   commit rather than reasoned about:**
+
+   ```bash
+   TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short-local --format='%h %ad' -- <file>
+   ```
+
+   **`--date=short-local` and `--date=iso-local` both honour `TZ`; `--date=short` does NOT, because it
+   renders the author's own stored offset and ignores the environment.** The first draft of this very
+   amendment prescribed `TZ=Asia/Dubai git log --date=short`, which returns **2026-12-03** — *the wrong
+   answer, in a sentence written to fix the wrong answer.* It was caught by running it, in the one minute
+   between writing the instruction and committing it. *An instruction about a clock is a measurement, and the
+   non-negotiable above says prove an assertion both ways: the control here is that the same command with
+   `-local` returns 2026-12-04 and without it returns 2026-12-03, so the flag is doing the work and not the
+   `TZ`.*
+
+   **THE EXPOSURE WAS THEN MEASURED OVER THE WHOLE EDITION RATHER THAN ASSUMED, AND THE RESULT IS THE
+   REASSURING HALF AND THE ALARMING HALF AT ONCE: 3 OF EDITION 06's 14 SERVED PIECES SHIPPED ON A DIFFERENT
+   DAY IN THE TWO CLOCKS** — Mongolia (UTC 11-30, Dubai 12-01), Brunei (UTC 12-01, Dubai 12-02) and the GCC
+   three (UTC 12-03, Dubai 12-04) — **and every ship date this file and the ledger PUBLISH is the Dubai one,
+   so not a single published date is wrong.** The runs reported in the operation's own calendar, as the
+   founder directive requires, and the prose has been right all along. **What was wrong is the instruction
+   for CHECKING it, and the direction of that error is the thing to carry:** a literal-minded run executing
+   this rule as it was written before today would have found three correct dates disagreeing with its command
+   and "corrected" them into wrong ones. *A broken verification rule does not merely fail to catch errors; it
+   manufactures them, and it manufactures them against the artefacts that were right. The seventeen-day
+   `date:` error below survived because nobody ran the command; this one would have done damage the first
+   time somebody did.* *#144's own shape at one more remove: the rule
+   names the right COMMIT and the number it prints is in the wrong clock, so a run that checks the rule by
+   recognising the piece sees nothing wrong — which is exactly how the `date:` error below survived
+   seventeen days. A derivation is not correct until its UNITS are, and a timezone is a unit.* *(This clause read `the newest `date:` among `approved: true` articles`
    until 2026-11-17, and that derivation returns **2026-10-23** for the same piece — the DATELINE,
    seventeen days before it shipped, because `date:` is an editorial field and shipping is a git event.
    The derivation names the right SLUG and the wrong DATE, which is why nobody caught it: the clause was
