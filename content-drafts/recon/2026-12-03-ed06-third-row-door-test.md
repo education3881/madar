@@ -69,16 +69,30 @@ eligibility is not in question and the piece is reviewed for tone and sourcing r
 
 **2. Indonesia. In scope (Asia, open list). Ten of the eleven system tables.** Absent only from I.2.7.
 I.2.1 **389**, I.2.3 389 with 384 / 394 / 380, **I.2.6 `6  7  -2`** — one of the few systems rising in both
-science and reading — and **I.2.10 `2  17  15`**, which is a large positive move in the socio-economic gap
-table. Register open and unwalked for five days. **This is the door the 11-28 test named as its own step 2.**
+science and reading — **I.2.9 `-17  -32  -24`** and **I.2.10 `2  17  15`**, a large positive move in the
+socio-economic gap table. *So Indonesia is the Malaysia shape at a smaller scale: up over three years, down
+over the decade.* Register open and unwalked for five days. **This is the door the 11-28 test named as its
+own step 2.**
 
-**3. Kazakhstan. In scope (Asia). Ten of the eleven.** I.2.1 **388**… *(to be read: this desk counted
-presence, not every cell, for candidates 2–4)*. **I.2.6 `-4  -1  -12`** and **I.2.9 present**, so unlike
-candidates 1 and 2 it is in BOTH trend tables and is not an absence story. Register open, English tree.
+**3. Malaysia. In scope (Asia). Ten of the eleven — and it carries the steepest single cell in the decade
+table.** I.2.1 **419**. **I.2.6 `3  5  -11`** — rising in science and reading over three years while
+falling eleven points in mathematics. **I.2.9 `-28  -34  -62`**, and the −62 was checked against every cell
+of that table at this desk: **it is the steepest decade fall in mathematics in the whole of I.2.9**, ahead
+of Norway* at −54 and Slovenia at −52, and its science −28 is joint third-steepest with Slovenia. *So
+Malaysia is up three years and down a decade, with the largest mathematics collapse the table prints — a
+piece that needs no absence at all.* Register open, Malay with an EN toggle, and the Malay-language
+register is a composition opportunity of the Brunei kind.
 
-**4. Malaysia. In scope (Asia). Ten of the eleven.** **I.2.6 `3  5  -11`** — rising in science and reading
-while falling eleven points in mathematics, which is a three-way split the chapter prints without comment.
-Register open, Malay with an EN toggle.
+**4. Kazakhstan. In scope (Asia). Ten of the eleven.** I.2.1 **420**. **I.2.6 `-4  -1  -12`**, **I.2.9
+`34  -3  -12`** and I.2.10 `-2  -3  -1`. **It is in BOTH trend tables**, so unlike candidates 1 and 2 it is
+not an absence story; what it has is a decade rise of 34 in science beside a three-year fall of 4. Register
+open, English tree.
+*(**CORRECTED IN THIS RUN BEFORE THE FILE WAS AN HOUR OLD:** this entry first gave Kazakhstan's I.2.1 as
+**388** with a hedge saying the cell had not been read. It is **420**. The 388 was lifted from a prose
+fragment naming Azerbaijan and Kyrgyzstan in a different table. **A hedge is not a licence for a wrong
+number** — the figure was published inside a parenthetical admitting it was unverified, which is the one
+construction that makes a wrong figure feel safe to write. #57: count against the population, and if the
+population has not been read, print nothing rather than a hedged digit.)*
 
 ## The single next step, and it is one command's worth of judgment
 
