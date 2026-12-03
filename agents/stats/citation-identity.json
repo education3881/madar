@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-02",
+ "observed": "2026-12-03",
  "registers": [
   {
    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2025-04/taxa-de-alfabetizacao-era-de-493-no-brasil-em-2023-diz-inep",
@@ -1466,7 +1466,9 @@
    "url": "https://gov.krd/english/search/?q=PISA",
    "pieces": [
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:ar"
    ],
    "observed": "2026-12-02",
    "status": 200,
@@ -1494,9 +1496,11 @@
    "url": "https://gov.krd/moe-ar/",
    "pieces": [
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:ar"
    ],
-   "observed": "2026-12-02",
+   "observed": "2026-12-03",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -1540,6 +1544,22 @@
      "standing": "running-text"
     },
     {
+     "token": "جامعة نولج تدرب 100 معلم ومدرس في وزارة التربية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "وزير التربية يستقبل وفداً من دائرة الإعلام والمعلومات في حكومة اقليم كوردستان",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
      "token": "حكومة إقليم كوردستان",
      "verdict": "found",
      "form": "title",
@@ -1557,7 +1577,9 @@
    "url": "https://gov.krd/moe-en/",
    "pieces": [
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:ar"
    ],
    "observed": "2026-12-02",
    "status": 200,
@@ -1605,9 +1627,11 @@
    "url": "https://gov.krd/moe/",
    "pieces": [
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:ar"
    ],
-   "observed": "2026-12-02",
+   "observed": "2026-12-03",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -1635,6 +1659,27 @@
      "standing": "running-text"
     },
     {
+     "token": "the three news dates exactly as the page prints them",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "ڕاگەیەندراوێکی هاوبەش لە وەزارەتەکانی خوێندنی باڵا و تویژینەوەی زانستی و پەروەردەوە",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "وەزیری پەروەردە",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
      "token": "فەرمانی وەزاری",
      "verdict": "found",
      "form": "body",
@@ -1649,6 +1694,30 @@
      "forms": [],
      "h1_served": true,
      "standing": "running-text"
+    },
+    {
+     "token": "حکومەتی هەرێمی کوردستان",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "حکومەتی هەرێمی كوردستان",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Sorry, you have been blocked",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
     }
    ],
    "state": "confirmed"
@@ -3757,6 +3826,121 @@
    "state": "unreadable-format"
   },
   {
+   "url": "https://pisa.crdp.org/en/",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:768",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Lebanon's Results in PISA 2025",
+     "verdict": "absent"
+    },
+    {
+     "token": "Science 372 points",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "OECD average : 482 - Difference : -110",
+     "verdict": "absent"
+    },
+    {
+     "token": "Mathematics 377 points",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "OECD average : 463 - Difference : -86",
+     "verdict": "absent"
+    },
+    {
+     "token": "Reading 331 points",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "OECD average : 461 - Difference : -130",
+     "verdict": "absent"
+    },
+    {
+     "token": "Learning in a Digital World - LDW 358 points",
+     "verdict": "absent"
+    },
+    {
+     "token": "OECD average : 500 - Difference : -142",
+     "verdict": "absent"
+    },
+    {
+     "token": "2015, 2018, 2022 and 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "All data and metrics displayed in this dashboard are directly sourced from the OECD PISA 2025 General Report",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Source: PISA 2025 general report and reported data from previous cycles",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Palestinian Authority",
+     "verdict": "absent"
+    },
+    {
+     "token": "Kurdistan Region - Iraq",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Kurdistan Region (Iraq)",
+     "verdict": "absent"
+    },
+    {
+     "token": "Trends in Lebanon’s scores",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://pisathailand.ipst.ac.th/news-23/",
    "pieces": [
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
@@ -4551,10 +4735,62 @@
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
    ],
    "observed": "2026-12-03",
-   "status": null,
-   "note": "URLError",
-   "ctype": "",
-   "state": "unreached"
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:228182",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Student performance in PISA 2025",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "names SEVEN education systems in all",
+     "verdict": "absent"
+    },
+    {
+     "token": "Yearly learning gain in PISA scores in ten countries and economies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "a yearly learning gain for ten named systems in Table I.2.7",
+     "verdict": "absent"
+    },
+    {
+     "token": "نتائج بيزا 2025",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أداءُ الطلبة في بيزا 2025",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "يُسمّي سبعةَ أنظمةٍ في مجموعه",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://www.aa.com.tr/tr/egitim/milli-egitim-bakani-tekinden-deprem-bolgesindeki-derslik-sayisi-hedefine-iliskin-aciklama/3473826",
@@ -5230,6 +5466,74 @@
    "note": "HTTPError",
    "ctype": "",
    "state": "walled"
+  },
+  {
+   "url": "https://www.crdp.org/",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:3308",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "أُنشىء المركز التربوي للبحوث والإنماء بموجب مشروع القانون المنفذ بالمرسوم رقم 2356 تاريخ 10/12/1971 وهو مؤسسة عامة ذات ش",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.crdp.org/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%81%D9%8A-pisa-2025",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:1151",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "نتائج لبنان في PISA 2025",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "لمعاينة نتائج لبنان في PISA 2025 يرجى الضغط على الرابط الآتي PISA 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.csmonitor.com/World/Middle-East/2025/0922/gaza-palestine-tawjihi-exams-education-undp",
@@ -7463,6 +7767,100 @@
    "state": "absent"
   },
   {
+   "url": "https://www.mehe.gov.lb/ar/about-the-ministry/%D8%A7%D9%84%D9%88%D8%B2%D9%8A%D8%B1%D8%A9",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2958",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "الوزيرة الدكتورة ريما كرامي - وزيرة التربية والتعليم العالي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "تشغل الدكتورة ريما كرامي حالياً منصب وزيرة التربية والتعليم العالي في حكومة الإصلاح والإنقاذ برئاسة دولة الرئيس نواف سلا",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.mehe.gov.lb/ar/media-center/news",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2621",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "occur ZERO times, while the control string",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
+   "url": "https://www.mehe.gov.lb/en/about-the-ministry/minister",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1610",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Minister Dr. Abbas Al-Halabi",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "identical on repeated fetches",
+     "verdict": "absent"
+    },
+    {
+     "token": "مطابقةً في الجلبات المعادة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://www.men.gov.ma/%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%AF%D8%A9",
    "pieces": [
     "2026-07-06-morocco-ecoles-pionnieres:ar"
@@ -8540,6 +8938,7 @@
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
@@ -8549,7 +8948,8 @@
     "2026-11-28-uruguay-pisa-2025-own-account:ar",
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar",
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
    ],
    "observed": "2026-11-30",
    "status": 403,
@@ -10608,11 +11008,18 @@
    "pieces": [
     "2026-07-07-yemen-teacher-pay-continuity:ar"
    ],
-   "observed": "2026-10-27",
+   "observed": "2026-12-03",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:5445",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "استدامة التعليم والتعلُّم",
@@ -10628,43 +11035,86 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-10-27",
+   "observed": "2026-12-03",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "arabic:4917",
+   "written_in": "arabic:5133",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
    "tokens": [
     {
      "token": "اعرف بالقانون شروط التقديم لنظام البكالوريا ومدته",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "نظام البكالوريا نظام اختيارياً مجانىاً",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "لا يجوز التحويل منه أو إليه من أنظمة التعليم الثانوي الأُخرى أثناء سنوات الدراسة",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "مدة الدراسة فى نظام البكالوريا ثلاث سنوات",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "يمنح الطالب بعد إتمامها شهادة تعادل شهادة إتمام دراسة الثانوية العامة",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "بما لا يجاوز مائتي جنيهاً فى كل مرة",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "للمادة الواحدة",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     },
     {
      "token": "ولوزير التربية والتعليم والتعليم الفني بعد موافقة مجلس الوزراء أن يصدر قراراً بزيادة هذا الحد تدريجياً، على ألا تتجاوز ا",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     }
    ],
    "state": "confirmed"
@@ -10699,15 +11149,29 @@
     "2026-07-07-poland-ukrainian-students:en",
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-10-28",
+   "observed": "2026-12-03",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:67513",
+   "written_in": "latin:67857",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Zmiany w 800+ dla obywateli Ukrainy",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "تغييرات في 800+ لمواطني أوكرانيا",
@@ -10723,15 +11187,28 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-10-28",
+   "observed": "2026-12-03",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:2674",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "NCEA and University Entrance attainment in 2025",
-     "verdict": "found"
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     },
     {
      "token": "تحصيلُ NCEA والقبول الجامعي في 2025",
@@ -10747,11 +11224,18 @@
     "2026-07-07-poland-ukrainian-students:en",
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-10-28",
+   "observed": "2026-12-03",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:28260",
+   "written_in": "latin:28363",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "800+ dla obywateli Ukrainy — zmiany od lutego 2026 r",

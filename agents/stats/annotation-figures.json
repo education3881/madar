@@ -4654,6 +4654,520 @@
    ],
    "annotation": "the piece's sources[] entry for https://moe.gov.bh/en/international-assessments (Bahrain, ENGLISH tree)",
    "provenance": "characters in the Arabic tree's TIMSS paragraph, counted by this desk 2026-12-02. Declared because it is the evidence that the two language trees agree in content where a paragraph COUNT had wrongly suggested they did not: the Arabic carries the same material in two longer paragraphs."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "91",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "data rows in Table I.2.1, and the count of distinct education-system names among them, counted from the capture's own markup at the cell-6 verification 2026-12-04. It is the chapter's population of systems and the denominator of the two-of-ninety-one spine. A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "69",
+   "lang_seen": [
+    "ar"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "education systems that have a row BOTH in Table I.2.9 and in at least one of the six 2022-to-2025 tables, derived at the cell-6 verification 2026-12-04 as the first term of the partition 69 + 2 + 6 + 14 = 91. Printed only in the Arabic edition, where the partition is set out in full. A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "17",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "read twice in this annotation and both are figures about education: the 17 of 27 Ukrainian regions the chapter's own row label declares, and Costa Rica's '-17' mathematics cell in Table I.2.9, quoted as a cell beside Lebanon's own row. A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "27",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "the denominator of the chapter's own row label 'Ukrainian regions (17 of 27)', quoted as the chapter prints it. A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "29",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "Denmark's reading cell in Table I.2.6, '-29', read from the table's own rows at this desk and quoted in the descending list of its steepest reading cells. A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "30",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "the score-point threshold in the chapter's own reading sentence, 'the decline in performance exceeded 30 score points', quoted verbatim. The chapter's bar for reading is thirty where its bar for science and mathematics is twenty, and the body carries both. A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "110",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/en/",
+   "provenance": "the CRDP dashboard's own science reference line, 'OECD average : 482 - Difference : -110', quoted verbatim from the card. A FIGURE ABOUT EDUCATION, and the register's own subtraction rather than this publication's."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "130",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/en/",
+   "provenance": "the same dashboard's reading reference line, 'OECD average : 461 - Difference : -130', quoted verbatim. A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "142",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/en/",
+   "provenance": "the same dashboard's Learning in a Digital World reference line, 'OECD average : 500 - Difference : -142', quoted verbatim. A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "386,384,396,372",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/assets/en.js",
+   "provenance": "NOT ONE QUANTITY BUT FOUR, and the boundary is why: the annotation quotes the served literal `Science data:[386,384,396,372]` and #114's digit boundary reads a comma as a thousands separator, so four education figures arrive as one token. They are Lebanon's published science means for 2015, 2018, 2022 and 2025, read from the byte-stable chart script and re-read at a second desk 2026-12-04. FOUR FIGURES ABOUT EDUCATION, and all four are printed individually in both bodies."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "347,353,375,331",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/assets/en.js",
+   "provenance": "the same construction for reading - the served literal `Reading data:[347,353,375,331]`, four education figures read as one token by the comma boundary. All four printed individually in both bodies; the 331 is also the dashboard's own reading card. FOUR FIGURES ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "396,393,399,377",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/assets/en.js",
+   "provenance": "the same construction for mathematics - the served literal `Mathematics data:[396,393,399,377]`. FOUR FIGURES ABOUT EDUCATION, all four printed individually in both bodies."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "24, -44",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/assets/en.js",
+   "provenance": "NOT A QUANTITY AS TOKENISED. It is the fragment '24, -44' cut out of the sentence 'the three subtractions were recomputed and give -24, -44 and -22 again' by #114's comma boundary, which reads '-24, -44' as one comma-grouped number and drops the leading minus. The three underlying figures are this publication's own subtraction of the published levels, are labelled a derivation in the sentence that carries them, and are each printed in both bodies."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "2356",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.crdp.org/",
+   "provenance": "the decree number in CRDP's own founding sentence, 'بموجب مشروع القانون المنفذ بالمرسوم رقم 2356 تاريخ 10/12/1971', quoted verbatim. An instrument identifier, not a measurement."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "163",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "this publication's own ruling number, #163 - a string search cannot prove a figure absent from a table - cited in the annotation to say which rule bounds the claim. NOT A FIGURE ABOUT LEBANON and not a measurement of anything; the fourth piece of this edition to pay provenance on one of Madar's own ruling numbers."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "12",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "NOT A QUANTITY. It is the month field of a date, read loose 25 times across these annotations in the strings 2026-12-01 through 2026-12-04 and in the Arabic decree date 10/12/1971. #114's digit boundary cannot tell a month from a count."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "2.3",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "NOT A QUANTITY. It is the fragment '2.3' cut out of the table identifier 'I.2.3' by #114's digit boundary, which reads a digit followed by a dot and a digit as a decimal. EIGHT of the chapter's fourteen identifiers are charged this way on this piece and six are not - I.2.1, I.2.2, I.2.5, I.2.6, I.2.7 and I.2.9 all occur in a body, so their fragments are in-body and owe nothing. The boundary is exact and it is not a classifier."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "2.4",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "NOT A QUANTITY. It is the fragment '2.4' cut out of the table identifier 'I.2.4' by #114's digit boundary, which reads a digit followed by a dot and a digit as a decimal. EIGHT of the chapter's fourteen identifiers are charged this way on this piece and six are not - I.2.1, I.2.2, I.2.5, I.2.6, I.2.7 and I.2.9 all occur in a body, so their fragments are in-body and owe nothing. The boundary is exact and it is not a classifier."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "2.8",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "NOT A QUANTITY. It is the fragment '2.8' cut out of the table identifier 'I.2.8' by #114's digit boundary, which reads a digit followed by a dot and a digit as a decimal. EIGHT of the chapter's fourteen identifiers are charged this way on this piece and six are not - I.2.1, I.2.2, I.2.5, I.2.6, I.2.7 and I.2.9 all occur in a body, so their fragments are in-body and owe nothing. The boundary is exact and it is not a classifier."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "2.10",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "NOT A QUANTITY. It is the fragment '2.10' cut out of the table identifier 'I.2.10' by #114's digit boundary, which reads a digit followed by a dot and a digit as a decimal. EIGHT of the chapter's fourteen identifiers are charged this way on this piece and six are not - I.2.1, I.2.2, I.2.5, I.2.6, I.2.7 and I.2.9 all occur in a body, so their fragments are in-body and owe nothing. The boundary is exact and it is not a classifier."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "2.11",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "NOT A QUANTITY. It is the fragment '2.11' cut out of the table identifier 'I.2.11' by #114's digit boundary, which reads a digit followed by a dot and a digit as a decimal. EIGHT of the chapter's fourteen identifiers are charged this way on this piece and six are not - I.2.1, I.2.2, I.2.5, I.2.6, I.2.7 and I.2.9 all occur in a body, so their fragments are in-body and owe nothing. The boundary is exact and it is not a classifier."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "2.12",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "NOT A QUANTITY. It is the fragment '2.12' cut out of the table identifier 'I.2.12' by #114's digit boundary, which reads a digit followed by a dot and a digit as a decimal. EIGHT of the chapter's fourteen identifiers are charged this way on this piece and six are not - I.2.1, I.2.2, I.2.5, I.2.6, I.2.7 and I.2.9 all occur in a body, so their fragments are in-body and owe nothing. The boundary is exact and it is not a classifier."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "2.13",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "NOT A QUANTITY. It is the fragment '2.13' cut out of the table identifier 'I.2.13' by #114's digit boundary, which reads a digit followed by a dot and a digit as a decimal. EIGHT of the chapter's fourteen identifiers are charged this way on this piece and six are not - I.2.1, I.2.2, I.2.5, I.2.6, I.2.7 and I.2.9 all occur in a body, so their fragments are in-body and owe nothing. The boundary is exact and it is not a classifier."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "2.14",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "NOT A QUANTITY. It is the fragment '2.14' cut out of the table identifier 'I.2.14' by #114's digit boundary, which reads a digit followed by a dot and a digit as a decimal. EIGHT of the chapter's fourteen identifiers are charged this way on this piece and six are not - I.2.1, I.2.2, I.2.5, I.2.6, I.2.7 and I.2.9 all occur in a body, so their fragments are in-body and owe nothing. The boundary is exact and it is not a classifier."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "200",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "an HTTP status code, not a quantity: the response this runner received from every document cited in this piece on 2026-12-03. A property of a fetch."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "403",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.crdp.org/news/نتائج-لبنان-في-pisa-2025",
+   "provenance": "an HTTP status code. The status BOTH Cloudflare-fronted CRDP HTML documents returned to this runner on 2026-12-04 at the cell-6 verification, on three fetches each, one day after each answered 200. A property of a fetch, and the reason the spans quoted from those two pages are declared as dated readings of 2026-12-03."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "404",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.mehe.gov.lb/en/about-the-ministry/minister",
+   "provenance": "an HTTP status code: the answer /sitemap.xml gives on this ministry's register, which is why the population of the site is bounded by its own pager. A property of a fetch."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "279,017",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "bytes transferred on the wire for the chapter capture, the raw-replay route serving the stored response still gzip-encoded. Re-measured at the cell-6 verification 2026-12-04 and identical. A byte count of a transfer, not a figure about education."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "2,426,000",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "the chapter capture's byte length AFTER gzip decoding, reproduced to the byte at a seventh reading on 2026-12-04 together with its sha256. A byte count."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "368,933",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "characters of text extracted from those 2,426,000 bytes by THIS runner's extractor on 2026-12-03. Declared as this reading's own because it disagrees with an earlier reading of the identical bytes; a character count is a property of the extractor."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "295,134",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture at web.archive.org/web/20261104162528id_/",
+   "provenance": "the same quantity as recorded by the 2026-12-02 reading of the identical capture by a different extractor. Both are declared so that the disagreement is visible rather than resolved by silence; the byte digest is what makes them one document."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "35,888",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.crdp.org/news/نتائج-لبنان-في-pisa-2025",
+   "provenance": "Content-Length on a 200 response from the CRDP news item to one client on 2026-12-03. Declared as one end of a client-dependent pair, not as the page's length."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "36,255",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.crdp.org/news/نتائج-لبنان-في-pisa-2025",
+   "provenance": "the same page's Content-Length to a second client in the same session, 367 bytes more - the whole difference sitting in the per-request __CF$cv$params block. Declared as the evidence that this page's byte length is client-dependent and so is not a citable identity."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "1,739",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.crdp.org/news/نتائج-لبنان-في-pisa-2025",
+   "provenance": "characters of text extracted from the CRDP news item by this desk's own extractor, 2026-12-03, identical on repeated fetches. The extracted text is what this publication declares for this page, the bytes being unstable."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "3,300",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.crdp.org/news/نتائج-لبنان-في-pisa-2025",
+   "provenance": "bytes of the Cloudflare interstitial on the first of three 403 responses this runner received from the CRDP news item at the cell-6 verification, 2026-12-04."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "3,304",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.crdp.org/news/نتائج-لبنان-في-pisa-2025",
+   "provenance": "bytes of the same interstitial on the second of those three 403 responses, 2026-12-04."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "3,305",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.crdp.org/news/نتائج-لبنان-في-pisa-2025",
+   "provenance": "bytes of the same interstitial on the third, 2026-12-04. The three lengths differ, which is the per-request injection measured on the 200 showing itself in the refusal as well."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "1,182",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/en/",
+   "provenance": "characters of text extracted from the CRDP dashboard by this desk's own extractor, 2026-12-03, stable on repeated fetches."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "5,143",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/en/",
+   "provenance": "Content-Length on a 200 response from the dashboard to one client, 2026-12-03. One end of a client-dependent pair."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "5,510",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/en/",
+   "provenance": "the same page's Content-Length to a second client, the identical constant 367-byte injected block."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "3,176",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/en/",
+   "provenance": "bytes of the Cloudflare interstitial on the first of three 403 responses this runner received from the dashboard at the cell-6 verification, 2026-12-04."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "3,178",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/en/",
+   "provenance": "bytes of the same interstitial on the second of those three, 2026-12-04."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "3,181",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/en/",
+   "provenance": "bytes of the same interstitial on the third, 2026-12-04."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "1,526",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://pisa.crdp.org/assets/en.js",
+   "provenance": "the byte length of the dashboard's chart script, identical on three fetches on 2026-12-03 and on three more at a second desk on 2026-12-04, together with its sha256. THE ONE BYTE-STABLE DOCUMENT IN THIS PIECE, and the one the twelve trend figures are read from - which is why this byte count is load-bearing where the others are context."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "3,609",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.mehe.gov.lb/ar/about-the-ministry/الوزيرة",
+   "provenance": "characters of text extracted from the Arabic minister page by this desk's own extractor, 2026-12-03, stable on repeated fetches."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "52,437",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.mehe.gov.lb/ar/about-the-ministry/الوزيرة",
+   "provenance": "the lower of two Content-Length values this ONE URL returned on 2026-12-03. Declared because an earlier note by this desk read these two numbers as a difference between two URLs and was wrong: the variation is within one address."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "52,438",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.mehe.gov.lb/ar/about-the-ministry/الوزيرة",
+   "provenance": "the higher of that pair - and the value the page returned on BOTH fetches at the cell-6 verification 2026-12-04, with two differing byte digests. So the length held still at the second desk and the digest did not, which is the measured Cloudflare cause stated as a reading rather than as a rule."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "45,124",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.mehe.gov.lb/en/about-the-ministry/minister",
+   "provenance": "Content-Length on a 200 response from the English minister page, identical on repeated fetches on 2026-12-03 and identical again on both fetches at the cell-6 verification 2026-12-04 - where the two digests differed, which is why the entry now says which quantity 'identical' means."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "2,003",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.mehe.gov.lb/en/about-the-ministry/minister",
+   "provenance": "characters of text extracted from the English minister page by this desk's own extractor, 2026-12-03."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "43,951",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.mehe.gov.lb/en/about-the-ministry/minister",
+   "provenance": "bytes of HTML served with the 404 at /sitemap.xml on this ministry's register. Cited as the evidence that the 404 is a rendered error page rather than an empty response."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "4,347",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.crdp.org/",
+   "provenance": "characters of text extracted from the CRDP front page by this desk's own extractor, 2026-12-03, stable on repeated fetches."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "70,567",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.crdp.org/",
+   "provenance": "Content-Length on a 200 response from the CRDP front page to one client, 2026-12-03. One end of a client-dependent pair."
+  },
+  {
+   "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+   "token": "70,934",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for https://www.crdp.org/",
+   "provenance": "the same page's Content-Length to a second client, the same constant 367-byte injected block - the third CRDP document to show it, which is what makes the cause measured rather than inferred from one page."
   }
  ],
  "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

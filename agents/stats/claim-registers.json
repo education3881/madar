@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-02",
+ "observed": "2026-12-03",
  "registers": [
   {
    "url": "http://www.ccetkuwait.org",
@@ -782,18 +782,24 @@
    "url": "https://gov.krd/english/search/?q=PISA",
    "pieces": [
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:ar"
    ],
-   "observed": "2026-12-02",
-   "archived": null,
-   "archive_note": "archive error: timeout",
-   "state": "archive-unknown"
+   "observed": "2026-12-03",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
   },
   {
    "url": "https://gov.krd/moe-ar/",
    "pieces": [
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:ar"
    ],
    "observed": "2026-12-02",
    "archived": true,
@@ -805,7 +811,9 @@
    "url": "https://gov.krd/moe-en/",
    "pieces": [
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:ar"
    ],
    "observed": "2026-12-02",
    "archived": true,
@@ -817,7 +825,9 @@
    "url": "https://gov.krd/moe-en/publications/",
    "pieces": [
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:ar"
    ],
    "observed": "2026-12-02",
    "archived": true,
@@ -829,7 +839,9 @@
    "url": "https://gov.krd/moe/",
    "pieces": [
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:en",
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-01-kurdistan-region-three-registers-one-ministry:ar"
    ],
    "observed": "2026-12-02",
    "archived": true,
@@ -1310,9 +1322,10 @@
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
    ],
    "observed": "2026-12-03",
-   "archived": null,
-   "archive_note": "archive error: timeout",
-   "state": "archive-unknown"
+   "archived": true,
+   "snapshot": "2025-12-10",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://moe.gov.bh/en/bahrain-students-achieve-top-arab-rankings-in-timss-2023-mathematics-and-science-assessments",
@@ -1776,6 +1789,32 @@
     "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
    "observed": "2026-11-30",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://pisa.crdp.org/assets/en.js",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://pisa.crdp.org/en/",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -2790,6 +2829,30 @@
    "state": "archived"
   },
   {
+   "url": "https://www.crdp.org/",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": true,
+   "snapshot": "2026-10-12",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.crdp.org/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%81%D9%8A-pisa-2025",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": true,
+   "snapshot": "2026-10-05",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.csefrs.ma/wp-content/uploads/2025/06/Resume_rapport_EcolesPionnieresFrancais_finale.pdf",
    "pieces": [
     "2026-07-06-morocco-ecoles-pionnieres:en",
@@ -3562,6 +3625,30 @@
    "state": "archived"
   },
   {
+   "url": "https://www.mehe.gov.lb/ar/about-the-ministry/%D8%A7%D9%84%D9%88%D8%B2%D9%8A%D8%B1%D8%A9",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": true,
+   "snapshot": "2026-10-08",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.mehe.gov.lb/ar/media-center/news",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": true,
+   "snapshot": "2026-10-08",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.mehe.gov.lb/ar/media-center/news/الوزيرة-كرامي-أصدرت-قرار-بدء-العام-الدراسي-الجديد-20252026",
    "pieces": [
     "2026-07-07-lebanon-crisis-schooling:en",
@@ -3570,6 +3657,18 @@
    "observed": "2026-11-28",
    "archived": true,
    "snapshot": "2026-10-03",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.mehe.gov.lb/en/about-the-ministry/minister",
+   "pieces": [
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+   ],
+   "observed": "2026-12-03",
+   "archived": true,
+   "snapshot": "2026-08-08",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4071,6 +4170,7 @@
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
@@ -4080,7 +4180,8 @@
     "2026-11-28-uruguay-pisa-2025-own-account:ar",
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar",
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
    ],
    "observed": "2026-11-28",
    "archived": true,

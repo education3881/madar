@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Three ink lines run across four faint uprights, the four years Lebanon's own centre publishes. A long bracket beneath them spans the whole decade, the span the report prints. A short orange bracket spans only the last two uprights, the three years it will not compare.">
+  <desc>A paper-cream page in ink. Four very faint vertical hairlines stand across the page at the spacing of the years 2015, 2018, 2022 and 2025, so the gap between the third and the fourth is the narrowest. Three ink lines run left to right across them, each touching every upright at a short cross-mark. The three never cross one another and keep the same order down the page throughout. Each of the three falls between the third upright and the fourth, and the one that falls furthest is the lowest of them. Beneath them a long horizontal bracket, closed by a short upright at each end, spans the first upright to the last. Below that a second, much shorter bracket in warm kiln-orange, closed the same way, spans only the third upright to the last. Nothing else on the page is orange. Nothing is labelled and there are no numbers anywhere.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <line x1="160.0" y1="120.0" x2="160.0" y2="452.0" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="424.0" y1="120.0" x2="424.0" y2="452.0" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="776.0" y1="120.0" x2="776.0" y2="452.0" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="1040.0" y1="120.0" x2="1040.0" y2="452.0" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="160.0" y1="215.0" x2="424.0" y2="220.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="424.0" y1="220.0" x2="776.0" y2="190.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="776.0" y1="190.0" x2="1040.0" y2="250.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160.0" y1="208.0" x2="160.0" y2="222.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="424.0" y1="213.0" x2="424.0" y2="227.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="776.0" y1="183.0" x2="776.0" y2="197.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="1040.0" y1="243.0" x2="1040.0" y2="257.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160.0" y1="312.5" x2="424.0" y2="297.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="424.0" y1="297.5" x2="776.0" y2="242.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="776.0" y1="242.5" x2="1040.0" y2="352.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160.0" y1="305.5" x2="160.0" y2="319.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="424.0" y1="290.5" x2="424.0" y2="304.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="776.0" y1="235.5" x2="776.0" y2="249.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="1040.0" y1="345.5" x2="1040.0" y2="359.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160.0" y1="190.0" x2="424.0" y2="197.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="424.0" y1="197.5" x2="776.0" y2="182.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="776.0" y1="182.5" x2="1040.0" y2="237.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160.0" y1="183.0" x2="160.0" y2="197.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="424.0" y1="190.5" x2="424.0" y2="204.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="776.0" y1="175.5" x2="776.0" y2="189.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="1040.0" y1="230.5" x2="1040.0" y2="244.5" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160.0" y1="500.0" x2="1040.0" y2="500.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160.0" y1="486.0" x2="160.0" y2="514.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="1040.0" y1="486.0" x2="1040.0" y2="514.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="776.0" y1="552.0" x2="1040.0" y2="552.0" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="776.0" y1="538.0" x2="776.0" y2="566.0" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="1040.0" y1="538.0" x2="1040.0" y2="566.0" stroke="#D94F2A" stroke-width="3.2"/>
+</svg>
