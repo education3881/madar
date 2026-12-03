@@ -235,8 +235,7 @@ Read on every run, in this order:
    DISCUSSES in five passages of prose, twice at a superlative, while giving it a row in exactly ONE of the
    **ELEVEN** tables that carry a row per system** — I.2.1, mean **352**, **86th of 91** — *(this file, the brief, the cell-3 verdict and BOTH draft bodies read **87th** until the 2026-12-02 evening content run's cell-6 verification counted the rows: 85 systems score above 352, the 352 is unique, Guatemala is 87th at 351. The cause is a header row counted as a system — 92 table rows, 91 data rows — in a paragraph whose own next clause says ninety-one. **#163's family again: the instrument that produced the 87 was a row count that did not know what a row was.**)*. *(Eleven, not
    fourteen: I.2.2, I.2.5 and I.2.14 carry no system row at all, and the brief was amended before any
-   drafting to forbid the padded denominator — the same eleven #163 found carrying the inline significance
-   colour.)* **THE MECHANISM, AND THE ASYMMETRY IS THE FINDING:** exactly two of the eleven — I.2.3, the
+   drafting to forbid the padded denominator — **NOT** the same eleven #163 found carrying the inline significance colour, which the 2026-12-04 content run derived both ways from one capture and found to share only TEN members: the significance eleven is every table but I.2.2, **I.2.7** and I.2.14, and the per-system-row eleven is every table but I.2.2, **I.2.5** and I.2.14. *Two elevens out of fourteen are a coincidence of cardinality, and this clause read it as an identity of sets*.)* **THE MECHANISM, AND THE ASYMMETRY IS THE FINDING:** exactly two of the eleven — I.2.3, the
    science competency subscales, and I.2.4, computational problem solving — drop exactly six systems from
    I.2.1's ninety-one, and the six are exactly the six the note to Figure I.2.3 names as having *used a
    paper-based version of the PISA assessment*, a set identity derived with no exception in either
