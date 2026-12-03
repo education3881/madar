@@ -43,7 +43,7 @@
    forbids spending content time on it.
 5. **No run can observe its own publication.** The deploy is dispatched by the workflow's publish step
    after the agent step ends; a `workflow_dispatch` attempt from this identity returns **HTTP 403**.
-   Strand **nine** at the time of writing, **eleven** at close.
+   Strand **nine** at the time of writing and **ten** at close — *this file first said eleven, having assumed the brief and the manager status would be two commits; they were one. Counted, not predicted.*
 
 ## What the next run owes, in order
 
