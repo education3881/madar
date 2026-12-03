@@ -439,3 +439,169 @@ said to be and is now also a named human in English, so a candidate anchored the
 not a door. Macao needs an address list before it needs anything else. **And the two cheapest-looking
 routes into Hong Kong — a dated press release and a listed policy document — are both closed, which is
 why this section exists at all.**
+
+---
+
+# §10 — THE 2026-12-03 DAILY RUN: THREE CANDIDATES ANCHORED IN THE CHAPTER, AND THE MACAO DOOR TESTED
+
+Read 2026-12-03 (Asia/Dubai). This section was written by the daily run's RESEARCH-TO-LEARN function
+against the same local capture of the PISA 2025 Volume I Chapter 2 that Editions 06's twelve pieces were
+read from, and against two live first-party reads. **It takes the slate from five anchored of nine to
+EIGHT of nine, and it does so by reading the chapter rather than by walking more doors** — which is the
+inversion §9.4 asked for in writing: *a candidate anchored there needs a document and not a door.*
+
+## §10.1 Candidate F — **the chapter contradicts itself about China, twice, and both times in its own summary**
+
+This is the strongest finding this desk has taken out of this chapter in nine days, and it is the first
+that is a defect in the OECD's own document rather than a gap between the OECD and a ministry.
+
+The chapter carries a section headed **What the data tell us**. It is the chapter's own summary of
+itself. **Two of its sentences disagree with the chapter's body and tables, and both disagreeing
+sentences are about lists that contain China.**
+
+**THE FIRST. Computational problem solving — the summary assigns three figures to the wrong three
+systems, and says "respectively" while doing it.**
+
+The summary sentence, quoted as served:
+
+> In computational problem solving, students in B-S-J-Z (China), Macao (China) and Singapore had the
+> highest mean scores (572, 563 and 560 mean score points, respectively).
+
+**Table I.2.4, read row by row from the same document:**
+
+| Mean score | Country/economy |
+|---|---|
+| 572 | Macao (China) |
+| 563 | Singapore |
+| 560 | B-S-J-Z (China) |
+
+So the three figures are a correct descending sequence and the three names are in a different order from
+the one the figures belong to. The word *respectively* makes the mapping explicit, and the mapping it
+makes explicit is wrong in all three positions: **572 is Macao's and is given to B-S-J-Z, 563 is
+Singapore's and is given to Macao, 560 is B-S-J-Z's and is given to Singapore.**
+
+**And the chapter's own body agrees with the table against its summary.** Later in the same chapter:
+
+> The highest-performing education systems are Macao (China), Singapore, B-S-J-Z (China), Japan, Chinese
+> Taipei and Hong Kong (China) (in descending order and all above 545 score points).
+
+*In descending order* — Macao, Singapore, B-S-J-Z. The body and the table say one thing twice and the
+summary says another thing once.
+
+**THE SECOND. The inclusion-and-fairness list is seven systems in the summary and eight in the body.**
+
+Summary, quoted as served:
+
+> Seven systems – B-S-J-Z (China), Canada\*, Estonia, Ireland, Japan, Korea and Macao (China) – combined
+> inclusion above 75%, less than 10% of science-performance variation associated with socio-economic
+> status, and above-OECD-average performance.
+
+Body, quoted as served:
+
+> Education systems in B-S-J-Z (China), Canada\*, Estonia, Ireland, Japan, Korea, Lithuania, and Macao
+> (China) achieved high levels of both inclusion (over 75%) and fairness (under 10% variance).
+
+The summary **names seven and counts seven**. The body **names eight, counts none, and the extra member
+is Lithuania.** The two sentences state the same two thresholds in the same two directions. Each list
+appears exactly once in the document.
+
+**THE CONTROL, AND IT IS WHAT MAKES THIS REPORTABLE.** The same summary section's science claim was
+checked against the same table by the same instrument in the same pass:
+
+> B-S-J-Z (China) had the highest mean scores in science (597 points) and mathematics (612 points)
+
+Table I.2.1's top row is **597, B-S-J-Z (China)**. **They agree.** So this desk's reading of the summary
+against the tables produces agreement where the document agrees and disagreement where it does not, and
+the two disagreements are not an artefact of how this desk reads a table. *A finding that a document
+contradicts itself is worth nothing until the same instrument has been shown to find the document
+agreeing with itself somewhere else.*
+
+**What this candidate is NOT.** It is not a claim that any figure in the tables is wrong, and not a claim
+about Chinese performance. It is a claim about **one section of one chapter**, and the piece must say so
+in its own first paragraph. The editorial interest is exact: the summary is the part of a 200-page volume
+that a ministry, a newspaper and a parent actually read, and on China it is the part that is wrong.
+
+## §10.2 Candidate G — **B-S-J-Z tops the chapter and has a row in three of eleven tables, and no note explains it**
+
+Counted by the same instrument the GCC piece used, over the same eleven tables that carry a row per
+education system:
+
+| System | Tables, of 11 | Which |
+|---|---|---|
+| **B-S-J-Z (China)** | **3** | I.2.1, I.2.3, I.2.4 |
+| Macao (China) | 10 | all but I.2.7 |
+| Hong Kong (China) | 10 | all but I.2.7 |
+| Chinese Taipei | 10 | all but I.2.7 |
+| Singapore | 10 | all but I.2.7 |
+| Japan | 10 | all but I.2.7 |
+
+**B-S-J-Z (China) has the highest mean science score in the chapter — 597, first of 91 — and sits in
+exactly the three tables that report a LEVEL.** The eight it is absent from are the trend tables. All
+five of its regional peers sit in ten.
+
+**This is the Kurdistan Region finding inverted and it is the stronger half of the pair.** Kurdistan sits
+in one of eleven at 352, 86th of 91. B-S-J-Z sits in three of eleven at 597, 1st of 91. *A table count is
+not a performance measure, and the chapter's own structure demonstrates it at both ends of its own range.*
+
+**AND THE MECHANISM IS NOT IN THE DOCUMENT.** Mongolia's absence from the decade table is explained by
+Table I.2.9's own note; Iraq's single row is explained by the paper-based note to Figure I.2.3; **the
+chapter ties no trend rule to China anywhere.** A sweep of every passage pairing a trend-eligibility
+phrase with China or B-S-J-Z returns **zero**. The nineteen B-S-J-Z passages were read in full and none
+of them says why the system has no trend row.
+
+**So the why-now is an absence whose cause this desk must establish from a source OTHER than the chapter,
+and that is a commissioning condition, not a defect in the candidate.** The obvious explanation — that
+B-S-J-Z did not sit PISA 2022 — is **NOT YET VERIFIED and must not be written until a register states
+it.** It is exactly the shape of the GCC piece's unsourced *six*: a completeness claim carried from
+background knowledge into a load-bearing position. **The ninth parking condition applies to it by name.**
+
+## §10.3 Candidate H — **Macao's education register answers 200 with a Big5 error page, at four addresses**
+
+§9.2 recorded the Macao door as **"NOT A WALL — UNTESTED"** and said so deliberately. This run tested it.
+
+`https://www.dsedj.gov.mo/` and three further paths — `/en/`, `/robots.txt`, `/sitemap.xml` and
+`/statisti/` — each answer **HTTP 200 with an identical 3,040-byte document.** It is **Big5**, not UTF-8,
+and it decodes to 526 characters reading «找不到伺服器」/「無法顯示網頁» — *Server not found / The webpage
+cannot be displayed*. A `robots.txt` that is 3,040 bytes of HTML error page is not a `robots.txt`.
+
+**And this corrects this recon's own record.** §9.2 recorded this register as serving **0 characters**.
+That was **a codec failure in this desk's instrument, not an empty page** — the bytes were always there
+and were always decodable, in a character set the reader did not try. *A reading of "0 characters" is a
+claim about a decoder until the bytes have been decoded some other way.* **This is #163 in the one
+direction it has not yet been recorded in: not an instrument silent about a property it does not extract,
+but an instrument reporting an ABSENCE that is an artefact of its own configuration.** Three registers
+in one week said an instrument's silence is not evidence; this one says an instrument's *zero* is not
+evidence either.
+
+The real host is **`portal.dsedj.gov.mo`**, which serves a genuine `robots.txt` (`Disallow:` empty,
+`Crawl-delay: 10`) and is a client-rendered shell: `?lang=en` and `?lang=pt` return **identical 83,218
+bytes**. *The Cambodia lesson at a fourth address, and the `gcc-sg.org` shape at a fifth.*
+
+**As a candidate this is a door finding, which is the weakest kind this operation commissions**, and it
+is anchored here as a candidate only because Macao is first in Table I.2.4 at 572 — the figure the
+chapter's own summary gives away to B-S-J-Z. **Candidates F and H are the same story read from the two
+ends**, and they may be one piece rather than two. That decision belongs to the Editor at commissioning
+and is not made here.
+
+## §10.4 Where the slate stands, counted against the population
+
+**EIGHT of nine anchored** — A and B (§4), C and D (§7), E (§8), **F, G and H (this section)**. **ONE
+still owed.** Edition 07 opens **Monday 2026-12-07** and the slate is due **Thursday 2026-12-04**, with
+two content runs and one daily between this section and that deadline.
+
+**What changed today is the slate's CENTRE OF GRAVITY, not only its count.** Five of the eight anchored
+candidates now rest on the OECD capture this operation has already read twelve times, and three of those
+five need no Chinese register to answer at all. **That is the §9.4 cost question settled in the cheap
+direction**: the edition's spine does not depend on a door, and the doors that are open buy depth rather
+than existence.
+
+**The three carried forward as commissioning conditions**, each of them a licence this desk is writing
+down before any brief can quote it:
+
+1. **F may not call the summary section wrong without quoting both sentences and the table rows.** The
+   claim is about three mappings and one count, and each operand must be in the body.
+2. **G may not assert why B-S-J-Z has no trend row.** The chapter does not say. The ninth parking
+   condition binds it.
+3. **H may not report `www.dsedj.gov.mo` as empty.** It is not empty; it is 3,040 bytes of Big5 error
+   page. This recon's own §9.2 is the artefact that would mislead a drafter, and it is corrected above
+   rather than left to be read.
