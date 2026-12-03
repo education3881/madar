@@ -26,8 +26,13 @@ Read on every run, in this order:
    EDITION'S WINDOW WITH NO SLACK AT ALL — `2026-12-03-lebanon-pisa-2025-decade-without-three-years` AT **7 OF
    8**, OWING NOTHING BUT ITS FLAG, ITS BILL OF 53 TOKENS MEASURED AT CELL 6 AND PAID AND PROVED AT CELL 7 ON
    A FLAGS-FLIPPED SCRATCH TREE PREDICTING 423 AND 299, AND **HELD DELIBERATELY TO COVER 2026-12-05**; AND
-   `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` AT **2 OF 8**, COMMISSIONED, RECONNED AND DRAFTED IN
-   ONE RUN TO COVER **2026-12-06**, THE WINDOW'S LAST DAY. THAT IS STILL ONE BELOW THE PLAN'S FLOOR OF THREE,
+   `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` AT **5 OF 8**, TAKEN FROM NOTHING TO ITS ARABIC
+   GATE IN ONE RUN TO COVER **2026-12-06**, THE WINDOW'S LAST DAY, AND **STOPPED THERE BY RULE RATHER
+   THAN BY TIME, BECAUSE CELL 6 IS THE VERIFIER AND MUST BE A DIFFERENT RUN (2026-09-06)** — the exact
+   trajectory the Lebanon row ran one day earlier, commission to Arabic gate in a single run, which is
+   now this edition's observed ceiling for a new row. **THREE OF ITS FIVE CLOSED CELLS WERE RUN BY ONE
+   DESK, SO THE INDEPENDENCE OF CELL 6 IS THE ONLY INDEPENDENCE THIS PIECE WILL GET**, and its Arabic
+   gate says so in writing. THAT IS STILL ONE BELOW THE PLAN'S FLOOR OF THREE,
    AND THE HONEST READING IS THAT THE FLOOR IS NOW DOING NOTHING THE CALENDAR IS NOT: **two rows, two days,
    one each.** A THIRD ROW WOULD BUY SLACK AGAINST A FAILURE AND NOT A DAY OF COVER, WHICH IS A DIFFERENT
    ARGUMENT FOR IT THAN THE ONE THE PLAN MAKES. THE FOURTH ROW'S DOORS REMAIN MEASURED AND RANKED AT
@@ -41,11 +46,15 @@ Read on every run, in this order:
    that has it as its FIRST job rather than at minute fifty of one. Malaysia, candidate 3, was commissioned
    instead.** *(This clause read `TWO ROWS ARE IN FLIGHT AS OF THE 2026-12-03 MORNING CONTENT RUN — GCC AT 7
    OF 8 … AND LEBANON AT 5 OF 8 … AND 2026-12-06 IS STILL UNCOVERED` until the 2026-12-04 morning content run
-   shipped the GCC piece, took Lebanon to 7 of 8 and drafted Malaysia to 2 of 8 — **the ELEVENTH correction of
+   shipped the GCC piece, took Lebanon to 7 of 8 and took Malaysia from nothing to 5 of 8 — **the ELEVENTH
+   correction of
    this one clause in seven days, and the first in which ALL THREE of its parts moved in a single run:** one
    row left the board by shipping, one gained two cells, and one that did not exist arrived at two. The lesson
    has stopped being about staleness and become a measurement: **this clause has now been wrong on arrival
-   eleven times, and at that rate the prose is not a record of the board but a lagging indicator of it.** The
+   eleven times, and at that rate the prose is not a record of the board but a lagging indicator of it.** **AND IT WENT STALE TWICE INSIDE THAT ONE RUN:** the repair above was written with Malaysia
+   at 2 of 8, and the same run then took it to 3, 4 and 5, so the sentence had to be corrected again
+   before the run closed. *That is the twelfth correction, and it is the first one whose cause is
+   entirely internal — no ship, no new commission, just the run's own next three cells.* The
    derivable half of it — which rows are in flight and at which cell — is in `_STANDING_LEDGER.md`'s own
    table, one row per piece, and a run that reads the table needs this sentence for nothing but the
    JUDGMENT beside it. *That is the shape of the repair whenever somebody has turns to spend on it: keep the

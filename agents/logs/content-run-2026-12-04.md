@@ -50,7 +50,7 @@ ten — so this was recoverable by reading our own work.* **Third independent co
 day from the Malaysia draft, out of the chapter's own prose:** *"Table I.2.7 reports these estimates for ten
 countries/economies."*
 
-## 2. WHAT MOVED CELL: Lebanon 5 → 7, and a new row from nothing to 2 of 8
+## 2. WHAT MOVED CELL: Lebanon 5 → 7, and a new row from nothing to 5 of 8
 
 **`2026-12-03-lebanon-pisa-2025-decade-without-three-years` — cells 6 and 7, so it owes only its flag.**
 Verifier PASS with five corrections, in a different run from the drafter as the 2026-09-06 rule requires.
@@ -65,8 +65,13 @@ claim; only a partition that closes proves nothing was missed.* It also caught a
 build would have red at cell 8** — the Arabic dek at **204 of 200 code points** — repaired to 198 by eliding
 a repeated verb, and the cause recorded: the earlier cell logged the field as examined without counting it.
 
-**`2026-12-04-malaysia-pisa-2025-twelve-points-a-year` — cells 1 and 2, from nothing.** Recon, brief, EN
-draft at **1,274 words**, dek **198 of 200 code points**, nine source entries. **Its finding needs no
+**`2026-12-04-malaysia-pisa-2025-twelve-points-a-year` — cells 1, 2, 3, 4 and 5, from nothing.** Recon,
+brief, EN draft, Editor's five-test verdict (PASS, six repairs), Arabic composition, Arabic Editor's gate
+(APPROVED, two corrections). **It stopped at 5 of 8 by rule and not by time: cell 6 is the Verifier and
+must be a different run (2026-09-06)** — the exact trajectory the Lebanon row ran one day earlier, and
+now this edition's observed ceiling for a new row. **Three of its five closed cells were run by one desk,
+so the independence of cell 6 is the only independence this piece will get**, and its Arabic gate says so.
+EN body **1,343 words**, AR **1,124**, ratio **0.837**; both deks counted, 198 and 197 of the hard 200. **Its finding needs no
 absence at all:** the chapter prices a year of schooling at *"about 12 points over a 12-month period"* for
 Malaysian fifteen-year-olds in mathematics, and its own Table I.2.9 gives Malaysia a decade mathematics
 trend of **−62, the steepest of all seventy-two entries in that table**, verified against every one of
@@ -133,21 +138,61 @@ magnitude wrong AND conclude the minister page is a stub.* And `moe.gov.my/sitem
 246,464 bytes with ZERO `<loc>` elements**, serving the front page: a 200 at an `.xml` path is not a
 sitemap, so no population claim in the piece rests on it and the body says so.
 
+**(f) A hit counter is the one figure a citation cannot quote, and the increment was OURS.** The Malaysia
+draft quoted two of the ministry's own page counters as register figures. The Editor's cell-3 re-resolution
+found both **up by exactly one** — 1,286 → 1,287 and 1,247 → 1,248 — because **this publication's second
+fetch was the hit.** *The act of verifying the quotation changes the quoted value, so the token is stale on
+every future reading by construction and `qa_citation_identity` would have carried two rows that could
+never go green. No amount of care at the drafting desk prevents this; only knowing the class does.* Both
+are now dated readings in prose, outside quotation marks, with the increment reported as the finding.
+
+**(g) The sampling interval is part of the measurement.** The draft declared a register's decoded byte
+length stable on the strength of **two fetches a minute apart**. Cell 3 re-read all seven pages hours later
+and **every one was shorter — five of the seven by EXACTLY 1,533 bytes.** A near-constant delta across seven
+unrelated documents is **one shared template element, not seven content changes**, so the decoded length of
+a page on this register is a property of its chrome at read time. *This is the 12-01 Cloudflare discipline
+at one more remove: that lesson said measure the digest before declaring it; this one says a stability
+claim built from two readings inside one minute is a claim about one minute.* **The control half is why it
+cost the piece nothing: every TOKEN count reproduced to the digit** — two zeroes against controls of
+exactly 279 and 105, and exactly 8 and 330 — so the counts the piece rests on are stable and the byte
+lengths beside them are dated readings, and the piece now says which is which.
+
+**(h) An Arabic superlative became its own opposite when the shadda came off.** The Arabic edition rendered
+*the steepest cell in the table* as **«أحدُّ خلايا الجدول»**, which is a sound elative of «حادّ». Strip the
+shadda — which is what happens the moment Arabic prose is quoted, pasted, indexed, or read by someone who
+does not vocalise — and it reads **«أحَدُ خلايا الجدول»: *one of* the cells of the table.** Not a weaker
+claim: **the precise opposite of a superlative**, on the sentence the whole piece is built on, in the body
+and in the dek. *Cell 4 flagged that exact phrase as the one claim it was least sure of and handed it to
+cell 5 by name. It could not settle it itself, and the reason generalises: the composer knows which word
+they meant, and the ambiguity lives entirely in what a reader who does not can see.*
+
+**(i) A cap is checked once per EDIT of the capped field, not once per piece.** The repair for (h) is three
+code points longer than the phrase it replaced, and the Arabic dek stood at **196 of a hard 200**. So the
+fix for a content defect produced a **build-breaking schema breach at 203** — caught only because the gate
+re-counted the field *after* editing it. Trimmed to **197** by dropping a unit the sentence had already
+established, rather than by undoing the repair. *Cell 4 counted 196 and wrote it down correctly; the number
+then became a fact about a sentence that no longer existed. This is the second dek breach in two days and
+the first one that a correct count failed to prevent.*
+
 ## 4. WHAT IS NEXT, in order
 
 1. **`2026-12-03-lebanon-pisa-2025-decade-without-three-years` ships on 2026-12-05.** One cell. Bill paid
    and proved at 423 and 299, so the flip should cost nothing at the gate — the fifth consecutive pre-paid
    flip. Run the publish gate in writing, flip both editions with the assets in one commit, and derive
    cell 8's reciprocal rails from the piece's **OWN FINAL** `related:` (the 2026-11-27 amendment).
-2. **`2026-12-04-malaysia-pisa-2025-twelve-points-a-year` cells 3 to 8, and 2026-12-06 is the window's last
-   day.** Cell 3 is the Editor's five-test verdict and may run in any run; **cell 6 must be a different run
-   from the drafting (2026-09-06).** Owed to cell 6 in the draft's own hand-off order: re-derive the I.2.9
-   ranking from an independent fetch (72 entries, 71 systems, one benchmark row — a rank is a count that
-   must know its population); **complete or abandon the language-asymmetry comparison**, which this draft
-   makes NO claim about because the English counterpart of `list-page/462` was not located; and attempt the
-   two PDFs if the run has a reader. **This piece adds EIGHT new `moe.gov.my` URLs to both archive gates,
-   which hold zero rows for that host today** — the largest archive bill of the edition, and it must be
-   measured at cell 6 and paid and proved at cell 7.
+2. **`2026-12-04-malaysia-pisa-2025-twelve-points-a-year` cell 6, THE VERIFIER, IN A DIFFERENT RUN — and
+   2026-12-06 is the window's last day, so three cells remain for two days.** Owed to it in the Arabic
+   gate's own priority order: **re-derive the I.2.9 ranking from an independent fetch** (72 entries, 71
+   systems, one benchmark row — *this is the third piece in three days whose spine is a rank, and the two
+   before it both got their population wrong: the Iraq row published an 86th as an 87th by counting a header
+   row as a system, and the Lebanon row called I.2.6 seventy-five systems when it holds seventy-four and one
+   average*); **complete or abandon the language-asymmetry comparison**, which this piece makes NO claim
+   about because the English counterpart of `list-page/462` was never located; **re-read the register a
+   third time and expect the byte lengths to have moved again**, because a third reading is the only thing
+   that can tell a drift from a one-off; and **attempt the two PDFs if the run has a text extractor**. Then
+   cell 7, where **the flip cost is measured against the SERVED body and PAID AND PROVED on a flags-flipped
+   scratch tree before any flag moves. This piece adds EIGHT new `moe.gov.my` URLs to both archive gates,
+   which hold ZERO rows for that host** — the largest archive bill of the edition.
 3. **A third row would now buy slack and not a day.** Two rows cover both remaining days of the window, one
    each, so the plan's floor of three protects against a failure rather than against a dark day — a
    different argument for it than the plan makes, and worth saying once. The doors stay measured and ranked
@@ -160,7 +205,15 @@ sitemap, so no population claim in the piece rests on it and the body says so.
 
 **Edition 06 stands at 14 of 6 shipped — the floor exceeded by eight, the directive's target of seven
 passed by seven — with two rows in flight covering both remaining days, and the directive's floor of one a
-day met on all NINE days the edition has existed.**
+day met on all NINE days the edition has existed.** **Lebanon owes only its flag and Malaysia owes three
+cells, so both remaining days are covered and neither is comfortable.**
+
+*One last thing this run did to itself, recorded because it is the cheapest possible instance of the
+lesson: the `CLAUDE.md` board clause was corrected at minute 70 with Malaysia at 2 of 8, and the same run
+then took Malaysia to 3, 4 and 5, so the sentence had to be corrected AGAIN before the run closed. That is
+the twelfth correction of that clause in seven days and **the first whose cause is entirely internal** — no
+ship, no new commission, just the run's own next three cells. A three-part predicate about work in flight
+goes stale at the speed of the work, and when the work is yours the speed is minutes.*
 
 ---
 
