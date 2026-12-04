@@ -1,0 +1,189 @@
+---
+title: "The widest gap, and the one reversal"
+dek: "Of the 89 systems the OECD reports for PISA 2025, the Palestinian Authority's science gender gap in favour of girls is the widest: 36.6 points. Both sexes fell, and the top did not move."
+date: 2026-12-04
+country: Palestine
+region: MENA
+level: K-12
+themes: [assessment, female education, learning outcomes]
+type: curated
+edition: 6
+related:
+  - 2026-12-01-iraq-pisa-2025-one-table-of-fourteen
+  - 2026-12-01-kurdistan-region-three-registers-one-ministry
+  - 2026-11-26-jordan-pisa-2025-counts-from-2022
+  - 2026-11-28-mongolia-pisa-2025-second-cycle
+  - 2026-11-26-pisa-2025-three-lists-of-risers
+  - 2026-07-07-gaza-education-continuity
+contains_composites: false
+arabicVersion: 2026-12-04-palestine-pisa-2025-widest-gap-one-reversal
+sources:
+  - title: "OECD, PISA 2025 Results (Volume I), Chapter 2, 'Student performance in PISA 2025' - read in served text 2026-12-04 from this runner through the Internet Archive's raw-replay route, which is the only route to this document that answers this runner at all; www.oecd.org has refused it http 403 since 2026-11-27 and the refusal was not routed around. The capture is dated 4 November 2026. It arrives gzip-encoded: 279,017 bytes on the wire, 2,426,000 bytes after decompression, sha256 of the decompressed document e5a429b011ff90e5676417dda3cf5358b2f72b940ee068fae3faa96a6f068a71, fourteen numbered tables. CITED FOR: the sentence 'In mathematics, boys outperformed girls on average mean scores (by 13 score points), as well as at both extremes of the performance distribution (Table I.B1.2c.3)', the sentences that follow it, and 'Only in the Palestinian Authority the gender gap is reversed'; the eight-system list 'The widest gaps in science performance in favour of girls (about 20 score points or more) were observed in North Macedonia, Jordan, Slovenia, Finland, Mongolia, Bulgaria, the Kurdistan Region (Iraq) and the Palestinian Authority, (in ascending order)'; the seven-system sentence 'In seven countries/economies, the highest-performing girls outperformed the highest-performing boys' and 'In the Kurdistan Region (Iraq) and the Palestinian Authority, they did so by more than 23 score points'; 'In Croatia, Finland, the Palestinian Authority and Slovenia, the weakest-performing girls outperformed the weakest-performing boys by more than 30 score points'; the reading list 'The widest gaps in reading performance in favour of girls (45 score points or more) were observed in Finland, Greece, Malta, Croatia, Bulgaria, Slovenia and the Palestinian Authority (in ascending order)'; 'girls performed slightly above boys in science by one score point on average across OECD countries'; 'in 54 out of the 89 countries/economies with available data'; the note to Figure I.2.18, 'Statistically significant differences are shown in a darker tone (see Annex A3)' and its ranking statement; and the Palestinian Authority's own cells in Tables I.2.1 (359), I.2.3 (359 with subscales 355, 360 and 359), I.2.4 (393), I.2.6 (-17, -6, -18), I.2.8 (+7.7 and 0.0), I.2.10 (-6, -12, -5), I.2.11 (+2.9, +7.6, 0.0, 0.0), I.2.12 (-15, -17, -2) and I.2.13 (+7.7, +6.6, 0.0, 0.0), each read from the table's own row. The chapter was published on 8 September 2026. The strings 'West Bank', 'Gaza', 'territory' and 'administered' occur zero times in it, counted over the whole extracted text; the label 'Palestinian Authority' occurs 26 times, 18 in tables and 8 in prose, and none of the 26 is a note about this system."
+    url: "https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html"
+  - title: "OECD - the underlying-data workbook for Chapter 2 of PISA 2025 Results (Volume I), reached from the 'See https://stat.link/xgs41b for the underlying data' line the chapter prints beneath Figure I.2.18. Read 2026-12-04 directly from this runner: stat.link answers this runner where www.oecd.org does not. http 301 to https://stat.link/files/73451bc5-en/xgs41b.xlsx, then http 200, 1,076,378 bytes, sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e. An Office Open XML workbook of 51 sheets, read in full with the Python standard library and no third-party dependency. CITED FOR the sheet named 'Figure I.2.18', whose own title is 'Gender gap in science performance', whose subtitle is 'Score-point difference in mean science performance between boys and girls and between low- and high-performing boys and girls (10th and 90th percentiles)', whose source line is 'OECD, PISA 2025 Database, Table I.B1.2c.1', and whose ranking statement is 'Countries and economies are ranked in descending order of the mean score-point difference in science related to gender (boys minus girls)'. Its three merged header pairs read '10th percentile', 'Mean' and '90th percentile', and within each pair the two columns are headed 'Significant' and 'Non-significant'. Every data row populates exactly one column of each pair. The sheet holds 90 data rows: 89 education systems and one row labelled 'OECD average'. The Palestinian Authority's row gives -36.61428 at the mean, -32.873 at the 10th percentile and -34.60568 at the 90th, all three in the 'Significant' column. The Kurdistan Region (Iraq) gives -25.86932 and -23.41267. The OECD average row gives -1.20088, in the 'Significant' column. Figures quoted in this piece are rounded to one decimal place from these values."
+    url: "https://stat.link/xgs41b"
+  - title: "Ministry of Education and Higher Education, Palestine - the school-education sector's own register, read in served text 2026-12-04 directly from this runner. http 200, 7,602 bytes on the wire, 27,586 stored, 1,316 characters of extracted text. Reached one link in from the ministry's landing page at www.moe.edu.ps, which serves 260 characters and two sector links. CITED FOR the ministry's own contact block, which prints its address as 'رام الله/الماصيون - قرب المجلس التشريعي' - Ramallah / al-Masyoun, near the Legislative Council - its telephone as '2983200 2(00970)' and its electronic mail as 'info@moe.edu.ps'; and for the six dated items on its news list, 2026-12-04 'إطلاق أسراب البراعم الكشفية الإرشادية', 2026-12-03 'توقيع مذكرة تفاهم مع الهند لتعزيز التعاون التعليمي', 2026-12-02 'فوز فلسطين بأربع ميداليات بأولمبياد الرياضيات العربي', 2026-11-30 'تنظيم فعالية للتوعية بالسكري والسمنة', 2026-11-29 'إطلاق الدبلوم المهني المتخصص في التعليم' and 2026-11-29 'لقاء مع منظمة العمل الدولية لبحث دعم تعافي التعليم'. The register also carries standing sections headed 'انتهاكات الاحتلال' and 'التعليم الإلكتروني - غزة'; this piece names its items and dates and does not characterise the register as a whole."
+    url: "https://www.moe.edu.ps/homemoe"
+  - title: "Ministry of Education and Higher Education, Palestine - the ministry's own list of its ministers, read in served text 2026-12-04 directly from this runner. http 200, 4,072 bytes on the wire, 517 characters of extracted text. CITED FOR one line: 'د.أمجد برهم' against the term '2024- الآن', which is '2024 - now'. The page lists eleven names in all, back to 'أ. ياسر عمرو' against '1994 - 1996'. Of the eleven, 'د. صبري صيدم' is the only name with no term printed beside it; that is recorded here and nothing in this piece rests on it."
+    url: "https://www.moe.edu.ps/category/content/202265"
+  - title: "Ministry of Education and Higher Education, Palestine - 'فوز فلسطين بأربع ميداليات بأولمبياد الرياضيات العربي', the ministry's own announcement, read in served text 2026-12-04 directly from this runner. http 200, 6,072 bytes on the wire, 1,916 characters of extracted text. The page prints its own date twice: 'نشر بتاريخ: 02/12/2026' and 'آخر تحديث: 02/12/2026 الساعة: 18:37:38'. Filed by 'الإعلام التربوي'. CITED FOR: four medals, one silver and three bronze, at the fifth Arab Mathematics Olympiad ('الأولمبياد العربي الخامس في الرياضيات') organised by ALECSO ('المنظمة العربية للتربية والثقافة والعلوم') in Tunisia with fifteen Arab states taking part; the invitation coming through the Palestinian National Commission for Education, Culture and Science; the preparation by the ministry's 'الإدارة العامة للإبداع والتميز'; five students representing Palestine, chosen after screening across the directorates and trained in an intensive programme with mathematics supervisors; and the four named medallists with their directorates, 'الطالبة دينا عبد الله نيروخ' of 'مديرية الخليل', 'الطالبة بتول عميد زكريا' of 'مديرية نابلس', 'الطالبة لين أحمد العرعر' of 'مديرية شمال الخليل' and 'الطالبة سما يوسف الشنطي' of 'مديرية قلقيلية'. The register names four of the five and does not name the fifth student or state that student's sex."
+    url: "https://www.moe.edu.ps/c/30862"
+hero:
+  src: "/stills/2026-12-04-palestine-pisa-2025-widest-gap-one-reversal.svg"
+  alt: "PENDING - cell 7"
+  caption: "سكون · The Still · PISA 2025"
+approved: false
+---
+
+Near the end of its section on gender, the OECD's performance chapter for PISA 2025 makes a claim about
+one education system and no other. It is reporting mathematics, at the top of the distribution, where
+boys are ahead almost everywhere:
+
+**"At the upper end of the distribution, boys outperformed the highest-performing girls on average across
+OECD countries (by 24 score points) and in most countries/economies. Only in the Palestinian Authority the
+gender gap is reversed."**
+
+The chapter was published on 8 September 2026. The capture this publication reads it from is a month old,
+taken on 4 November 2026, and it was read here on 4 December 2026.
+
+## The sentence with no number beside it
+
+That sentence carries no figure, and this publication cannot supply one. The chapter attributes the
+underlying data to Table I.B1.2c.3, which sits in Annex B1 and is not part of this chapter. **This desk
+has not read that table.** So what can be reported is the claim's shape and its author: in the
+highest-performing tenth of students, in mathematics, of all the systems the report covers, the
+Palestinian Authority is the only one where the girls are ahead of the boys. How far ahead is a number the
+OECD has published somewhere this reading did not reach.
+
+Science is a different matter, because for science the chapter publishes a figure — and then, through a
+door it prints in its own caption, the numbers behind it.
+
+## A picture, and the spreadsheet under the picture
+
+Figure I.2.18 is called *Gender gap in science performance*. In the served chapter it is an image file. Its
+note says **"Statistically significant differences are shown in a darker tone (see Annex A3)"**, which is
+an instruction to a reader looking at a picture and no use at all to a reader parsing text. Under the
+figure the chapter prints a line: *See https://stat.link/xgs41b for the underlying data.*
+
+That link answers. It redirects once and serves a 1,076,378-byte workbook of fifty-one sheets — every
+numbered table of the chapter, every numbered figure, and ten further tables the chapter itself does not
+contain. One of its sheets is named `Figure I.2.18`, and in it the distinction the figure draws in ink is
+written in words: three pairs of columns headed **10th percentile**, **Mean** and **90th percentile**, and
+inside each pair one column headed **Significant** and one headed **Non-significant**. Every system's
+value sits in exactly one of the two.
+
+The sheet says how it is ordered — *"Countries and economies are ranked in descending order of the mean
+score-point difference in science related to gender (boys minus girls)"* — and it holds ninety rows:
+eighty-nine education systems and one row labelled *OECD average*. Because the difference is boys minus
+girls, a negative number means the girls are ahead.
+
+## Three numbers, and all three significant
+
+The Palestinian Authority's row is the last one.
+
+| | Score-point difference, boys minus girls | Column |
+|---|---|---|
+| Mean | **−36.6** | Significant |
+| 10th percentile | **−32.9** | Significant |
+| 90th percentile | **−34.6** | Significant |
+
+Read against the other eighty-eight systems, that row is **first at the mean, first at the 90th percentile
+and second at the 10th**, behind Slovenia's −37.2. The second-widest gap at the mean belongs to the
+Kurdistan Region (Iraq), at −25.9: the Palestinian Authority's is **10.7 points wider, which is 41.5%
+wider than the next system's**. At the 90th percentile the runner-up is again the Kurdistan Region, at
+−23.4, and the margin is 11.2 points.
+
+The *OECD average* row in the same sheet reads **−1.2**, in the Significant column — the figure the
+chapter renders in prose as *"girls performed slightly above boys in science by one score point on average
+across OECD countries."*
+
+**The ranking of eighty-nine is this publication's own count**, made over the sheet's own rows with its own
+*OECD average* row set aside. The chapter prints no rank and names no widest. What it prints is a list, and
+it says how the list is ordered: **"The widest gaps in science performance in favour of girls (about 20
+score points or more) were observed in North Macedonia, Jordan, Slovenia, Finland, Mongolia, Bulgaria, the
+Kurdistan Region (Iraq) and the Palestinian Authority, (in ascending order)."**
+
+In the workbook those eight, taken in the chapter's own printed sequence, read −20.0, −20.1, −21.0, −22.2,
+−23.5, −25.6, −25.9, −36.6. The order holds for all eight. Reading behaves the same way: the chapter's
+list of gaps of **"45 score points or more"** is *Finland, Greece, Malta, Croatia, Bulgaria, Slovenia and
+the Palestinian Authority*, again ascending, again ending in the same place.
+
+## What fell
+
+A lead of thirty-six points invites a sentence about girls doing well. The same chapter's other tables do
+not support it.
+
+Table I.2.6 gives the change between 2022 and 2025. The Palestinian Authority's row reads **−17 in science,
+−6 in reading, −18 in mathematics**. Table I.2.12 splits the science figure by sex: **girls −15, boys −17**,
+and the gender gap itself moved by **−2**.
+
+So the gap did not open in these three years; it was already there, and it widened by two points while
+both halves of the cohort fell.
+
+Table I.2.8 reports the change in the share of low and top performers in science. For the Palestinian
+Authority the share of low performers rose by **7.7 percentage points** and the share of top performers
+changed by **0.0**. Table I.2.13 splits that by sex: low performers **+7.7 for girls and +6.6 for boys**,
+top performers **0.0 and 0.0**. Table I.2.11 splits it by socio-economic quarter: low performers **+2.9
+among disadvantaged students and +7.6 among advantaged students**, top performers **0.0 and 0.0** again.
+
+Five separate cells across three tables report the change in the share of top performers, cut by sex and
+by socio-economic quarter, and every one of them is zero. **The lead is wide because of where the boys
+are, not because the girls rose.** Table I.2.10 adds the one movement that looks like progress and is not:
+disadvantaged students fell **6** points and advantaged students fell **12**, so the socio-economic gap
+narrowed by **5** — the gap closed because the top of it came down.
+
+## Nine tables of eleven
+
+Eleven of the chapter's fourteen numbered tables give a row to each education system. The Palestinian
+Authority has a row in nine, missing Table I.2.7, the ten-system table of yearly learning gains, and
+Table I.2.9, the decade. Its science mean in Table I.2.1 is **359**. Table I.2.3 gives the same 359 with
+subscales of **355, 360 and 359**, and Table I.2.4 gives **393** in computational problem solving, the
+assessment's new computer-delivered domain — so this is a system that sat the test on screen.
+
+## The ministry, and four names from last Wednesday
+
+The register for the system the OECD calls the Palestinian Authority is the Ministry of Education and
+Higher Education, whose school-education sector publishes at `moe.edu.ps` and prints its own address in its
+own contact block: **رام الله/الماصيون - قرب المجلس التشريعي**, Ramallah / al-Masyoun, near the Legislative
+Council. Its own list of its ministers names **د.أمجد برهم** — Dr Amjad Barham — against the term
+**2024- الآن**, *2024 – now*.
+
+On **2 December 2026**, two days before this reading, that register published an announcement. Its students
+had won four medals — one silver and three bronze — at the fifth Arab Mathematics Olympiad, held in Tunisia
+and organised by the Arab Organization for Education, Culture and Science, with fifteen Arab states taking
+part. The ministry's General Directorate of Creativity and Excellence had prepared five students to
+represent Palestine, chosen after screening across the directorates and put through an intensive programme
+with mathematics supervisors.
+
+The ministry names four of the five, and the word it uses for each of the four is **الطالبة**, the feminine
+form:
+
+| Medal | As the register writes the name | Directorate |
+|---|---|---|
+| Silver | الطالبة دينا عبد الله نيروخ — Dina Abdullah Nayrukh | مديرية الخليل — Hebron |
+| Bronze | الطالبة بتول عميد زكريا — Batoul Ameed Zakaria | مديرية نابلس — Nablus |
+| Bronze | الطالبة لين أحمد العرعر — Leen Ahmad al-Ar'ar | مديرية شمال الخليل — North Hebron |
+| Bronze | الطالبة سما يوسف الشنطي — Sama Youssef al-Shanti | مديرية قلقيلية — Qalqilya |
+
+The fifth student is not named and that student's sex is not stated.
+
+**These four are not the cohort in the tables above.** They are a different set of students, selected on
+different criteria, in a different year, sitting a different examination in another country. The OECD's
+figures describe a sample of fifteen-year-olds; this is a delegation of five. Neither document explains the
+other, and this publication does not join them. What can be said is only what both registers say: in the
+OECD's reading of this system, the girls are ahead by more than anywhere else it measures; and in the same
+week, the ministry that runs the system published the names of four girls who had won its mathematics
+medals.
+
+## What the chapter does not say
+
+The chapter names the Palestinian Authority twenty-six times — eighteen times in its tables, eight times in
+its prose. Not one of those twenty-six is a note about this system. Across the whole of the chapter's
+extracted text, the words *West Bank*, *Gaza* and *territory* do not appear at all, and neither does
+*administered*.
+
+So the chapter that reports these figures does not state which schools its sample was drawn from, which
+territory they stand in, or when the assessment was taken. Those facts exist; Volume I has annexes this
+reading did not open. But they are not beside the numbers, and the numbers are what gets quoted. A gap of
+thirty-six score points is a precise measurement of a population the document describing it never
+describes.
