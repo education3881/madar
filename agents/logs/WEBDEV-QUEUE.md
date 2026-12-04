@@ -27,6 +27,57 @@ answerable by looking rather than by arguing — **and one week later it answere
 **The rule: an item raised for the Web Developer is written here in the same run that
 raises it.** An item that lives only in a QA log is not queued; it is mentioned.
 
+## The daily record for 2026-12-04 (daily run)
+
+**NO HEAD WAS TAKEN, and the reason is the founder directive rather than the ordering.** The DEFECT bucket
+is empty, so #116 puts the head at the oldest OPEN; every live OPEN row asks for an instrument or a census,
+and the 2026-11-26 directive forbids both *unless a served page is wrong now*. **No served page is wrong
+now** — verified in `agents/logs/qa-2026-12-04.md` §1 to §3. The last run to take a head was the 2026-11-30
+daily. Three content runs (12-01 to 12-03) and this daily have since left the board where it was.
+
+**Board read from the newest reconciliation and NOT from the live heading.** The `## Open` heading reads
+*EIGHTY-ONE … reconciled against disk 2026-11-22*; the 2026-11-29 weekly reconciliation above it closes at
+**ONE HUNDRED — ZERO DEFECT, NINETY-SEVEN OPEN, THREE BLOCKED**, and the RUNBOOK's *a dated section is
+history* rule makes that the state. **This run had to actively decline the trap the 11-29 review caught the
+11-29 daily in**, which is the second instance in six days of a stale head-naming being read as state.
+
+### ITEM 176 RAISED AT OPEN'S HEAD — a census of ordering constraints, because three of today's turned out to be gated already and nothing says which are
+
+**Raised** 2026-12-04 · **[AE]** · **OPEN** · the previous run's forward question, entering where #116 puts it.
+
+**HOW MANY HAND-CARRIED ORDERING CONSTRAINTS ARE ALREADY HELD BY A GATE, AND HOW MANY ARE THE ONLY THING
+STANDING BETWEEN A RUN AND A DEFECT?** `_STANDING_LEDGER.md` and `CLAUDE.md` carry a dozen sentences of the
+form *X may not happen before Y* — the Uruguay ordering constraint, the Brunei-after-Mongolia rail order,
+*cell 6 must be a different run*, *revert the flags before running a register maintainer* (item 175),
+*measure the bill at cell 6*, *run `qa_register_shape` before committing a table*. **Some are asserted by a
+named gate, some are preconditions somebody must remember to run, some are prose and nothing else, and no
+artefact says which is which.** Today's probe settled one of them by testing it: *do not flip a piece before
+the piece its rails name* has been carried in prose by four artefacts for six days and **`qa_body_links`
+has enforced it all along** (bite red, control green, injection asserted to have changed the artefact).
+**The ask is a census and explicitly NOT an instrument** — an instrument built before the census would
+assert what is already asserted and miss the (c) rows, which are the whole yield. **NOT a DEFECT:** #116
+requires N > 0 artefacts wrong now and this row cannot name one; the count is exactly what it would measure.
+
+### MEASURED, NOT RAISED — the reciprocal-rail bill is the one flip cost that cannot be pre-paid
+
+Both held rows carry six rails and **none of their ten distinct targets rails back**; **four targets have
+room and six are at the cap of six.** `qa_body_links` reds the build on a rail from a served file to a held
+slug, so the cell-6/cell-7 pre-payment technique that has made four consecutive flips cost nothing at the
+gate **cannot be applied to rails at all** — they fall due in the flip commit or after it. What was pre-paid
+today is the arithmetic: Lebanon's cell 8 may write **at most three** reciprocal rails, Malaysia's **at most
+one**. Table and probe in `agents/logs/qa-2026-12-04.md` §5. **No row raised** — nothing is wrong, and the
+constraint is already gated.
+
+### REPAIRED, NOT RAISED — `served-dates.json` was stale by ten pages including this morning's ship
+
+`served_dates --check` printed **ten pages in `dist` with no register entry**, both editions of
+`2026-12-02-gcc-three-ministries-none-of-eleven-tables` among them, so for ten URLs `<lastmod>` was falling
+back to git provenance. `--update` added 10, dropped 0; re-check clean; rebuilt green. **No row raised** —
+the gate declines to assert this by design (a build that reds until a side-effecting tool is re-run would
+red the deploy job), so the staleness is repaired by whichever run reads the print, and today it had gone
+ten pages deep.
+
+
 ## The daily record for 2026-11-30 (daily run)
 
 ### ITEM 172 MEASURED AND NARROWED — the credential's lifetime is 66 minutes and it does not touch `git push`
