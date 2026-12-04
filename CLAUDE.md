@@ -26,16 +26,46 @@ Read on every run, in this order:
    EDITION'S WINDOW WITH NO SLACK AT ALL — `2026-12-03-lebanon-pisa-2025-decade-without-three-years` AT **7 OF
    8**, OWING NOTHING BUT ITS FLAG, ITS BILL OF 53 TOKENS MEASURED AT CELL 6 AND PAID AND PROVED AT CELL 7 ON
    A FLAGS-FLIPPED SCRATCH TREE PREDICTING 423 AND 299, AND **HELD DELIBERATELY TO COVER 2026-12-05**; AND
-   `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` AT **5 OF 8**, TAKEN FROM NOTHING TO ITS ARABIC
-   GATE IN ONE RUN TO COVER **2026-12-06**, THE WINDOW'S LAST DAY, AND **STOPPED THERE BY RULE RATHER
-   THAN BY TIME, BECAUSE CELL 6 IS THE VERIFIER AND MUST BE A DIFFERENT RUN (2026-09-06)** — the exact
-   trajectory the Lebanon row ran one day earlier, commission to Arabic gate in a single run, which is
-   now this edition's observed ceiling for a new row. **THREE OF ITS FIVE CLOSED CELLS WERE RUN BY ONE
-   DESK, SO THE INDEPENDENCE OF CELL 6 IS THE ONLY INDEPENDENCE THIS PIECE WILL GET**, and its Arabic
-   gate says so in writing. THAT IS STILL ONE BELOW THE PLAN'S FLOOR OF THREE,
+   `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` AT **7 OF 8**, OWING NOTHING BUT ITS FLAG, TAKEN
+   **FROM NOTHING TO SEVEN OF EIGHT IN ONE DAY** TO COVER **2026-12-06**, THE WINDOW'S LAST DAY — which
+   **BREAKS THE CEILING THIS CLAUSE RECORDED HOURS EARLIER.** *(It read `AT **5 OF 8** … STOPPED THERE BY
+   RULE RATHER THAN BY TIME, BECAUSE CELL 6 IS THE VERIFIER AND MUST BE A DIFFERENT RUN (2026-09-06) — the
+   exact trajectory the Lebanon row ran one day earlier, commission to Arabic gate in a single run, which is
+   now this edition's observed ceiling for a new row` until the 2026-12-04 DAILY run closed cells 6 and 7.
+   **THE THIRTEENTH CORRECTION OF THIS ONE CLAUSE IN EIGHT DAYS, AND THE SECOND WHOSE CAUSE IS A CEILING
+   THE CLAUSE ITSELF ASSERTED.** The rule it invoked was read correctly and the inference from it was wrong:
+   2026-09-06 says the verifier must be a different RUN, and the morning content run and this daily run are
+   two runs on one day, so the rule bounded the run and not the DAY. **A constraint on the drafter is not a
+   constraint on the calendar, and a ceiling derived from one run's reach is a measurement of that run.**)*
+   **ITS CELL 6 RETURNED `FAIL WITH ITEMS` ON THE PIECE'S OWN CENTRAL SUPERLATIVE AND SEVEN CORRECTIONS WERE
+   APPLIED IN-RUN**: the −62 is the steepest cell in that table's MATHEMATICS COLUMN, not in the table, and
+   two reading cells fall further — Iceland's −64 and the Netherlands' −62. **It was caught by ranking all
+   216 cells and NOT by comparing the two editions, which carried the same false claim and were therefore
+   silent** — #49's two scopes, and parity is no control when both editions are wrong the same way. Its bill
+   of **74 TOKENS WAS MEASURED, PAID AND PROVED AT CELL 7** on a flags-flipped tree predicting 431 and 305.
+   **THREE OF ITS FIVE CELLS CLOSED BEFORE CELL 6 WERE RUN BY ONE DESK, SO THE INDEPENDENCE OF CELL 6 WAS
+   THE ONLY INDEPENDENCE THIS PIECE WAS GOING TO GET**, its Arabic gate said so in writing, and **cell 6
+   then spent that independence on the central claim**, which is the argument for the 2026-09-06 rule
+   arriving as evidence rather than as doctrine. THAT IS STILL ONE BELOW THE PLAN'S FLOOR OF THREE,
    AND THE HONEST READING IS THAT THE FLOOR IS NOW DOING NOTHING THE CALENDAR IS NOT: **two rows, two days,
    one each.** A THIRD ROW WOULD BUY SLACK AGAINST A FAILURE AND NOT A DAY OF COVER, WHICH IS A DIFFERENT
-   ARGUMENT FOR IT THAN THE ONE THE PLAN MAKES. THE FOURTH ROW'S DOORS REMAIN MEASURED AND RANKED AT
+   ARGUMENT FOR IT THAN THE ONE THE PLAN MAKES. **AND BOTH ROWS OWE A BILL NEITHER CAN PRE-PAY: THE
+   RECIPROCAL RAILS.** Measured by the 2026-12-04 daily over all ten distinct rail targets of the two rows:
+   **both rows carry six rails and NOT ONE of the ten targets rails back; four targets have room and SIX ARE
+   AT THE CAP OF SIX.** So Lebanon's cell 8 may write **at most THREE** reciprocal rails — Kurdistan at 5,
+   Uruguay at 5, and `2026-07-07-lebanon-crisis-schooling` at **2**, the same country 149 days earlier — and
+   Malaysia's **at most ONE**, Georgia at 3. **Declining at the cap is the Kurdistan precedent (one written,
+   four declined) and is not a defect.** **AND THE REASON IT CANNOT BE PRE-PAID IS NOW TESTED RATHER THAN
+   REASONED:** a rail to the held Malaysia slug injected into the SERVED Georgia piece **reds
+   `qa_body_links`**, one of the twelve build-job gates, with the control green either side and the injection
+   asserted to have changed the artefact — and the held slug reached `dist` zero times throughout. *The first
+   attempt red `qa_pair_frontmatter` instead, on the two editions' rail lists disagreeing, which is a probe
+   that reds for the wrong reason and reads exactly like one that worked.* **So the sentence four artefacts
+   have carried for six days — flipping a piece before the pieces its rails name would publish a rail to a
+   404 — is TRUE and has been enforced by a gate all along**, and the technique that has made four
+   consecutive flips cost nothing at the gate **cannot reach this bill at all**: the annotation bill is
+   payable at cell 7 and the rail bill is payable only in the flip commit or after it. **What CAN be pre-paid
+   is the arithmetic, and it is, in the table above.** THE FOURTH ROW'S DOORS REMAIN MEASURED AND RANKED AT
    `content-drafts/recon/2026-12-03-ed06-third-row-door-test.md`, FOUR OPEN AND **THE PALESTINIAN AUTHORITY
    STILL FIRST BUT NOW CARRYING A CONDITION:** its door was walked on 2026-12-04, answers 200 with 7,670
    characters and 117 hrefs, and was stopped on editorial grounds — four of the five November items on that
@@ -330,7 +360,22 @@ Read on every run, in this order:
    and the 12 Uzbekistan cost.** *(The same run found the #163 colour claim still live in FOUR hero stills,
    three of them already served, because the 11-29 defect sweep cleared five served BODIES and never asked
    an SVG. All four repaired. An asset is served bytes too.)* Edition 07 (China) opens
-   Monday 2026-12-07 and its slate is owed by Thursday 2026-12-04 — **its REACHABILITY HALF is settled
+   Monday 2026-12-07 and **ITS SLATE IS DELIVERED, NINE CANDIDATES, AT
+   `content-drafts/recon/2026-12-04-ed07-slate.md`** — *(this clause read `its slate is owed by Thursday
+   2026-12-04` until the 2026-12-04 daily run delivered it and checked the weekday: **2026-12-04 is a
+   FRIDAY.** The plan's rule is *by each Thursday*, so the slate was owed on **2026-12-03** and no run
+   delivered it; this one is a day late against the rule and three days early against the edition's
+   opening. **The date was right and the weekday was wrong, which is the pairing that made the deadline
+   unreadable** — a run checking the rule by recognising the date sees nothing wrong, which is the
+   2026-12-04 timezone amendment's own lesson at one more remove: a derivation is not correct until its
+   UNITS are, and a weekday is a unit.)* **Of the nine, THREE of today's four are commissionable on Monday
+   and ONE IS NOT** — candidate G has one strong register and one index — and **FOUR OF THE NINE REST ON
+   ONE HOST**, `moe.gov.cn`, two of whose listing paths did not answer this runner on 12-04 while its apex
+   and four other paths did. **Candidate F, Hong Kong's enrolment series, is complete as it stands**: the
+   EDB's own workbook read in full with the standard library, pre-primary falling 166.8 → 115.3 thousand
+   across six school years while post-secondary rises 305.2 → 354.7, **both rising figures flagged
+   PROVISIONAL by the workbook itself** and two of the four rows on a different clock from the other two.
+   Its REACHABILITY HALF is settled
    (`content-drafts/recon/2026-11-29-ed07-china-reachability-first-party-read.md`): every China register the edition
    needs answers this runner DIRECT, `https://www.moe.gov.cn/` 302s to the http form so the http URL is the citable
    one, front pages are shells while article pages are whole (the exact mirror of `eec.mn`, and a front-page keyword
