@@ -55,7 +55,24 @@ Read on every run, in this order:
    AT THE CAP OF SIX.** So Lebanon's cell 8 may write **at most THREE** reciprocal rails — Kurdistan at 5,
    Uruguay at 5, and `2026-07-07-lebanon-crisis-schooling` at **2**, the same country 149 days earlier — and
    Malaysia's **at most ONE**, Georgia at 3. **Declining at the cap is the Kurdistan precedent (one written,
-   four declined) and is not a defect.** **AND THE REASON IT CANNOT BE PRE-PAID IS NOW TESTED RATHER THAN
+   four declined) and is not a defect.** **AMENDED BY THE 2026-12-04 EVENING CONTENT RUN, AND THE AMENDMENT
+   TURNS A PERMISSION INTO A DUTY: the cap bounds the MAXIMUM and a build gate sets the MINIMUM at ONE PER
+   EDITION.** `qa_body_links` carries an INBOUND limb — `agents/tools/qa_body_links.py:217` builds `inbound`
+   over approved pieces ONLY and fails any approved piece with `inbound == 0`, printing *no piece points at
+   it* — so a row flipped with nothing railing back reds one of the twelve build-job gates and strands the
+   day. **PROVED BY FLIPPING BOTH HELD PAIRS IN THE WORKING TREE AND BUILDING: `qa_body_links` exit 1 with
+   exactly FOUR rows, `[en]` and `[ar]` for both slugs**, against the same commit's control green on all
+   forty gates with the flags false, and the injection asserted to have changed the artefact — the sitemap
+   went **190 to 196 URLs**. *So the sentence above is true of declining the SURPLUS and false of declining
+   them ALL, and a run that read it as permission would have red the build on a piece it had just served.*
+   **THE RECORDED PROBE AND THIS ONE ARE TWO DIFFERENT LIMBS OF ONE GATE:** the 12-04 daily's experiment,
+   written three sentences below, railed FORWARD at a held slug and red on the dead end; this one flips a
+   piece nothing rails back AT and reds on the orphan. *A gate measured in one direction was recorded as
+   measured.* **AND BOTH ROWS CAN PAY, re-counted today over both editions rather than carried from the
+   morning — Kurdistan room 1, Uruguay room 1, `2026-07-07-lebanon-crisis-schooling` room 4, Georgia room 3,
+   identical in EN and AR as the twin limb requires.** Lebanon has three permissible targets and **Malaysia
+   has exactly ONE**, so Malaysia's flip has no margin at all: if anything spends Georgia's room before it,
+   that row cannot be flipped without reding the build. **AND THE REASON IT CANNOT BE PRE-PAID IS NOW TESTED RATHER THAN
    REASONED:** a rail to the held Malaysia slug injected into the SERVED Georgia piece **reds
    `qa_body_links`**, one of the twelve build-job gates, with the control green either side and the injection
    asserted to have changed the artefact — and the held slug reached `dist` zero times throughout. *The first

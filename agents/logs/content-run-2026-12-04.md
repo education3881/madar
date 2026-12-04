@@ -414,3 +414,85 @@ build step, and it is the gate that red three times on the Brunei flip.
 *One thing deliberately NOT banked: the citation emit also refreshed sixty-odd existing rows on the scratch
 tree with today's observations. They are real, but they are a different concern from this bill, and mixing
 them into this commit would have made the diff unauditable. Left for a run that means to bank them.*
+
+---
+
+## Closing addendum, evening content run: a rehearsal of tomorrow's two flips, and the duty it found
+
+The run had reached its ceiling on row 17 (cell 6 is the Verifier and must be a different run; this run
+drafted it, so drafter is not verifier rules it out twice over). What was left was to protect the two ships
+the calendar already depends on. Three things were checked and one of them found a defect.
+
+**1. `main` builds green.** `npm ci && npm run build`, exit 0, all forty gates, including the twelve
+build-job gates via `build_job_gates`. The 2026-11-28 failure mode — a content run's closing commit reding
+the build on `main` and stranding fourteen commits — is not live tonight.
+
+**2. Both held rows' flip bills survive today's register edit, re-proved rather than carried.** This run
+moved `agents/stats/citation-identity.json` from 307 rows to 310, and the two 7-of-8 rows carry *predicted*
+post-flip totals measured before that edit. Re-proved on a fresh scratch tree in the flip order the board
+intends: Lebanon alone gives `qa_claim_registers` **423** and `qa_citation_identity` **299**, both exit 0;
+Malaysia chained on top gives **431** and **305**, both exit 0. Four numbers, four digits each, all four as
+predicted. *Adding rows to a coverage register can only widen coverage, which is why this was expected — but
+expected is not measured, and the whole point of #57 is that a number agreeing with itself is not a check.*
+
+**3. THE FIND: flipping either row with no reciprocal rail REDS THE BUILD, and the rule as written in
+CLAUDE.md read as permission to skip it.**
+
+`qa_body_links` carries an **inbound** limb at `agents/tools/qa_body_links.py:217`. It builds `inbound` over
+**approved pieces only** and fails any approved piece whose `inbound` is zero, printing *no piece points at
+it*. So the reciprocal rail is not a tidiness duty discharged at cell 8 — it is a **precondition of the flip
+commit**, and because a held piece's own rails sit outside the `inbound` population by construction, it is
+payable **only in the flip commit or after it**.
+
+Proved both ways, at one commit, in the working tree rather than on a scratch tree, because the sitemap's
+`lastmod` resolver needs real git history:
+
+- **bite** — all four files flipped to `approved: true`, `npm run build` exit **1**, `qa_body_links` exit 1
+  with exactly **four** rows: `[en]` and `[ar]` for both slugs, each *no piece points at it*.
+- **control** — the same commit, flags `false`, exit **0** on all forty gates.
+- **the injection is asserted to have changed the artefact** — the sitemap went **190 to 196 URLs**, six new
+  pages, so the bite is reading a tree that really did move. *An injection that fails to change the artefact
+  reads exactly like a passing control.*
+- **reverted** — `git checkout --` on the four files, `git status` clean, four `approved: false`, and `dist`
+  rebuilt green at the held state so nothing is left serving a held piece.
+
+**What was wrong, and it was wrong in the file every run reads first.** CLAUDE.md said Lebanon's cell 8
+*may write at most THREE* reciprocal rails and Malaysia's *at most ONE*, and then: *Declining at the cap is
+the Kurdistan precedent (one written, four declined) and is not a defect.* That is true of declining the
+**surplus** and false of declining them **all**. The cap bounds the maximum; the gate sets the minimum at
+**one per edition**. A literal-minded run reading that clause as permission would have flipped a piece and
+red the build on the day it served it.
+
+The standing ledger's own binding was already correct — *every slug the shipping piece points at gets the
+reciprocal edge in the same commit, both editions, cap 6* — so this is not a rule that was missing, it is a
+rule that was **weakened in transit** into the file with the widest readership. Both files now carry the
+gate and the proof; both in-flight rows carry it in their own flag cell.
+
+**And this is a DIFFERENT LIMB from the one the 12-04 daily measured.** That run's probe injected a rail
+*at* the held Malaysia slug into the served Georgia piece and red on the **dead end** — the forward
+direction. This one flips a piece nothing rails back at and reds on the **orphan** — the inbound direction.
+Same gate, same twelve build-job steps, two limbs, and the morning's artefact recorded the gate as
+*measured*. *A gate measured in one direction was recorded as measured* — which is #163's shape pointed at
+our own instrument instead of somebody else's register: the probe's silence about the limb it did not
+exercise was read as the gate having no such limb.
+
+**Both rows can pay, re-counted today over both editions rather than carried from the morning:** Kurdistan
+room 1, Uruguay room 1, `2026-07-07-lebanon-crisis-schooling` room 4, Georgia room 3 — identical in EN and
+AR, as the twin limb requires. So Lebanon has three permissible targets and **Malaysia has exactly one**.
+*Malaysia's flip therefore has no margin at all: if anything spends Georgia's room before 12-06, that row
+cannot be flipped without reding the build.* That is a sharper reason to leave Georgia alone than any the
+board had before tonight.
+
+**4. The claim-registers bill is still owed and still blocked.** `archive.org/wayback/available` returned
+**502, nginx/1.26.3, 157 bytes** on every query, re-probed twice more tonight, while `web.archive.org`'s
+replay route answers 200 in the same minute. One of the host's two services, not the archive. Row 17 must
+not be flipped until those four rows exist.
+
+### State at close
+
+- Board at **three in flight**, the plan's floor met: Lebanon **7 of 8** (held for 12-05), Malaysia **7 of
+  8** (held for 12-06), Palestine **5 of 8**.
+- Nothing shipped tonight, deliberately. 2026-12-04's floor was met and served this morning by the GCC row.
+- `main` green, working tree clean, everything on `origin`.
+- **Next run's first jobs, in order:** Palestine's cell 6 (Verifier; the independent route is named in the
+  Arabic gate verdict); then Lebanon's flip **with at least one reciprocal rail in the flip commit**.
