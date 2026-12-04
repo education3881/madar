@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-03",
+ "observed": "2026-12-04",
  "registers": [
   {
    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2025-04/taxa-de-alfabetizacao-era-de-493-no-brasil-em-2023-diz-inep",
@@ -4732,9 +4732,11 @@
    "url": "https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
    ],
-   "observed": "2026-12-03",
+   "observed": "2026-12-04",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
@@ -4775,6 +4777,98 @@
      "verdict": "absent"
     },
     {
+     "token": "in the OVERALL SCIENCE SCALE column with the three competency subscales",
+     "verdict": "absent"
+    },
+    {
+     "token": "(Explain Phenomena Scientifically)",
+     "verdict": "absent"
+    },
+    {
+     "token": "(Evaluate Designs for Scientific Enquiry) and",
+     "verdict": "absent"
+    },
+    {
+     "token": "for science, reading and mathematics; I.2.8",
+     "verdict": "absent"
+    },
+    {
+     "token": "OECD average-35",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "). RANKED BY THE MATHEMATICS CELL, MALAYSIA'S",
+     "verdict": "absent"
+    },
+    {
+     "token": "IS THE STEEPEST OF ALL SEVENTY-TWO, ahead of Norway*",
+     "verdict": "absent"
+    },
+    {
+     "token": "is FOURTH of the seventy-two BY POSITION (Iceland",
+     "verdict": "absent"
+    },
+    {
+     "token": "then Slovenia and Malaysia both at",
+     "verdict": "absent"
+    },
+    {
+     "token": ") and its reading",
+     "verdict": "absent"
+    },
+    {
+     "token": "The average yearly learning gain of students around the age of 15 (e.g. between their 15th and their 16th birthday), can",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "estimated to amount to 20 score points, on average across 30 countries and economies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Table I.2.7 reports these estimates for ten countries/economies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "In many cases, the drop observed over just three years exceeded 20 score points, i.e. the yearly gain in test scores tha",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "This means that 15-year-olds in these countries in 2025 scored at or below the level expected of 14-year-olds in 2022",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Among countries and economies where the gender gap narrowed (i.e. in favour of boys), in Malaysia, girls",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
      "token": "نتائج بيزا 2025",
      "verdict": "script-mismatch",
      "token_script": "arabic"
@@ -4788,6 +4882,15 @@
      "token": "يُسمّي سبعةَ أنظمةٍ في مجموعه",
      "verdict": "script-mismatch",
      "token_script": "arabic"
+    },
+    {
+     "token": "الثالثةُ مناصفةً",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "Among countries and economies where the gender gap narrowed (i.e. in favour of boys), in Malaysia, girls' performance di",
+     "verdict": "absent"
     }
    ],
    "state": "partial"
@@ -8505,6 +8608,389 @@
    "state": "partial"
   },
   {
+   "url": "https://www.moe.gov.my/kad-laporan-pisa-2025",
+   "pieces": [
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
+   ],
+   "observed": "2026-12-04",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2105",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "KAD LAPORAN PISA 2025",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.gov.my/laporan-awal-pencapaian-malaysia-dalam-PISA-2025",
+   "pieces": [
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
+   ],
+   "observed": "2026-12-04",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2177",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "LAPORAN AWAL PENCAPAIAN MALAYSIA DALAM PISA 2025",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.gov.my/list-page/462",
+   "pieces": [
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
+   ],
+   "observed": "2026-12-04",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2755",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "KAJIAN PENANDAARASAN ANTARABANGSA PISA, TIMSS DAN SEA-PLM",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Kad Laporan PISA 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Laporan Awal Pencapaian Malaysia dalam PISA 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Dashboard IBe@M",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Buku Laporan Awal SEA-PLM 2024",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Sorotan Utama SEA-PLM 2024",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Laporan Analisis Item Matematik TIMSS 2023",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Laporan Analisis Item Sains TIMSS 2023",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Laporan Kebangsaan PISA 2022",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Prep Kit Literasi Sains PISA 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Prep Kit Literasi Matematik PISA 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Prep Kit Literasi Bacaan PISA 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Laporan Awal Pencapaian Malaysia Dalam TIMSS 2023 versi Mac",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Kad Laporan Pencapaian Malaysia Dalam TIMSS 2023",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Compendium of SEA-PLM Items (Matematik dan Bacaan)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "SEA-PLM Compendium of Released Items",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Laporan Kebangsaan PISA 2018 (Interaktif)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Laporan Analisis Item Matematik TIMSS 2019",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Laporan Analisis Item Sains TIMSS 2019",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Laporan Awal Pencapaian Malaysia Dalam PISA 2022 (Dengan Kemaskini Ralat)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Kad Laporan Pencapaian Malaysia Dalam PISA 2022",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Laporan Kebangsaan SEA-PLM 2019 (Interaktif)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.gov.my/media/media-cetak/kenyataan-media",
+   "pieces": [
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
+   ],
+   "observed": "2026-12-04",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:30290",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Kenyataan Media",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.gov.my/menteri-dan-timbalan-menteri",
+   "pieces": [
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
+   ],
+   "observed": "2026-12-04",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2112",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "MENTERI PENDIDIKAN",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "DATUK SERI FADHLINA BINTI SIDEK",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "TIMBALAN MENTERI PENDIDIKAN",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "YB WONG KAH WOH",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "فاضلينا بنت سيدق",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.gov.my/pemberitahuan/pengumuman",
+   "pieces": [
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
+   ],
+   "observed": "2026-12-04",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:60834",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Iklan Kekosongan Jawatan Mentor TIMSS Dan PISA Gred DG44 (Hakiki/KUP) Di Bahagian Pembangunan Kurikulum (BPK), Kementeri",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Laporan Kebangsaan TIMSS 2015",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.moe.gov.sg/news/parliamentary-replies/20250108-secondary-1-posting-outcome",
    "pieces": [
     "2026-07-07-singapore-psle-sbb:en",
@@ -8938,7 +9424,6 @@
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
-    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
@@ -8948,8 +9433,7 @@
     "2026-11-28-uruguay-pisa-2025-own-account:ar",
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar",
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
-    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
    ],
    "observed": "2026-11-30",
    "status": 403,

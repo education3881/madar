@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A single tall ink bracket stands alone on the left. On the right, five equal rungs stack across exactly the same height, so the five together measure the one. Between them an orange line is drawn in from each side and stops short, leaving the join open.">
+  <desc>A paper-cream page in ink. On the left a single tall bracket stands upright, closed by a short horizontal rule at its top and at its foot, enclosing one unbroken span. On the right, held between two very faint vertical hairlines, six horizontal rules stack one above another at equal intervals, so that five equal gaps fill exactly the same height the bracket encloses. The five and the one are the same height and are never joined. Across the gap between them, at half the page's height, a warm kiln-orange rule runs in from the bracket and stops; a second orange rule of the same weight runs in from the stack and stops; a clear channel of cream is left between their two blunt ends. Nothing else on the page is orange. Nothing is labelled and there are no numerals anywhere.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <line x1="700.0" y1="102.0" x2="700.0" y2="498.0" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="940.0" y1="102.0" x2="940.0" y2="498.0" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="260.0" y1="120.0" x2="260.0" y2="480.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="234.0" y1="120.0" x2="286.0" y2="120.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="234.0" y1="480.0" x2="286.0" y2="480.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="700.0" y1="120.0" x2="940.0" y2="120.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="700.0" y1="192.0" x2="940.0" y2="192.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="700.0" y1="264.0" x2="940.0" y2="264.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="700.0" y1="336.0" x2="940.0" y2="336.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="700.0" y1="408.0" x2="940.0" y2="408.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="700.0" y1="480.0" x2="940.0" y2="480.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="300.0" y1="300.0" x2="430.0" y2="300.0" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="570.0" y1="300.0" x2="700.0" y2="300.0" stroke="#D94F2A" stroke-width="3.2"/>
+</svg>
