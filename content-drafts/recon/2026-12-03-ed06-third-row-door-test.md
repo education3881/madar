@@ -146,3 +146,54 @@ named — checked against every cell of that table at a second desk.
 file recorded on 12-03.** Both are dated readings of the same address by the same client; the figure is
 recorded as a pair rather than resolved, which is the Cloudflare discipline this edition set on 12-01
 applied to a register that is not behind Cloudflare.
+
+---
+
+## SECOND ADDENDUM, 2026-12-04 (evening content run): candidate 1 was COMMISSIONED, and this file's
+## reading of its register was WRONG about the one thing it never asked
+
+**The condition the morning addendum wrote was met: this run opened with candidate 1 as its first job**, and
+the candidate is commissioned as `2026-12-04-palestine-pisa-2025-thirty-six-points-one-reversal`. Recon:
+`content-drafts/recon/2026-12-04-ed06-palestine-pisa-gender-first-party-read.md`.
+
+**The correction, and it is the consequential one.** This file's door table calls `https://www.mohe.ps/`
+*"Palestine's Ministry of Education and Higher Education"* and ranks it `the best remaining candidate`; the
+morning addendum walked it. **It is the ministry IN GAZA, and it says so in its own footer** — address
+`مدينة غزة، تل الهوا، الرمال الجنوبي، شارع بيروت`, telephones on the `+972-8` Gaza code, directorates that
+are North Gaza, East Gaza, West Gaza, Central, Khan Younis, East Khan Younis and Rafah and nothing else, and
+news items that write `في قطاع غزة` and `بغزة` in words. **Two runs measured that register's bytes, its
+character count, its href count and its front-page keyword set, and neither asked whose register it is.**
+
+**And this file's other Palestinian verdict is wrong in the opposite direction.** It calls
+`https://www.moe.edu.ps/` a **`WALL, and a splash rather than a register — two sector links and a copyright
+line`** and concludes **`The apex is not the register; mohe.ps is`**. The 260 characters are right and the
+inference is backwards: **those two sector links ARE the register.**
+`https://www.moe.edu.ps/homemoe` answers this runner **200, 7,602 bytes on the wire**, and names its own
+address as **`رام الله/الماصيون`**, Ramallah, on the `00970-2` code — the authority whose entry the OECD
+calls the Palestinian Authority. It carries six dated news items from 2026-11-29 to **2026-12-04**, a
+ministers page naming **`د.أمجد برهم`** against **`2024- الآن`**, and a statistics and publications index.
+
+> **This edition's own standing rule was available to both runs and was applied to the wrong host.** *A
+> register is a document, not a page* was written on 2026-11-27, when the OECD chapter turned out to be one
+> link inside a page this desk had hashed three times across two days. Here the same sentence was needed
+> twice at once: `mohe.ps` was read as a document and credited to the wrong body, and `moe.edu.ps` was read
+> as a page and declared empty. **A front page's character count is a measurement of the front page**, and
+> the question a door test must ask alongside *does it answer?* is ***whose is it?*** — which the footer
+> answers, for free, on both hosts.
+
+**Re-tested today under #159, and the results are recorded so nobody re-tests them for nothing:**
+`www.moehe.gov.ps`, `moehe.gov.ps` and `mohe.gov.ps` time out (curl exit 28, 35 s, 0 bytes);
+`www.mohe.pna.ps/main` times out (curl exit 28, 60 s); **`www.pcbs.gov.ps` fails on SSL chain verification
+(curl exit 60), which is a DIFFERENT failure from the `000` this file recorded on 12-03 and a more specific
+one.** `www.moe.edu.ps` and `moe.edu.ps` both answer 200.
+
+**The byte-count pair this file's morning addendum left open is RESOLVED.** It recorded `mohe.ps` at 93,880
+bytes on 12-03 and 15,003 on 12-04 and said the figure was *recorded as a pair rather than resolved*. Both
+are correct and they measure different things: **15,003 is the compressed wire and 94,062 is the document**,
+measured within the same minute today. *A byte count is not a measurement until it says whether it counts
+the wire or the document* — and the same hour produced the same lesson on the OECD chapter capture, whose
+2026-11-27 sha256 reproduces to the digit once the operand is the decompressed bytes.
+
+**Candidates 2 (Indonesia), 3 (Malaysia, now shipped) and 4 (Kazakhstan) are untouched by any of this.**
+Indonesia is the oldest open debt on this list and `kemendikdasmen.go.id` has been measured open and
+unwalked for six days.
