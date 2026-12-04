@@ -72,13 +72,36 @@ each against the registers, which is the work this cell did not do. And read the
 least sure of: whether **«أحدُّ خلايا الجدول»** is the right superlative for *the steepest cell in the
 table*, or whether an Arabic reader wants **«أشدُّ»** or a periphrasis.
 
+**CELL 6 ANSWERED THAT QUESTION AND THE ANSWER WAS NOT ABOUT THE WORD.** The adjective was fine; the
+**population** was wrong. «أشدُّ خلايا الجدول كلِّه هبوطًا» is false — the table's 216 figure cells
+include Iceland's reading at −64 and the Netherlands' at −62, so the −62 is neither the steepest cell in
+the table nor unique in it. Repaired to the **mathematics column**, first of seventy-two, in the body and
+in the dek, with the two reading cells named in the body so the scope is stated rather than implied. *A
+hand-off that flags its least-certain WORD can still carry a false SCOPE, because the doubt was about
+rendering a claim whose truth nobody had re-derived.* See
+`content-drafts/verdicts/2026-12-04-malaysia-pisa-2025-twelve-points-a-year-verification.md` §3.
+
+**BINDING ON CELL 7, WHICH COMPOSES THIS EDITION'S `sources[]` (ruling #86, clause 2).** This edition
+makes **two** gender determinations about real people and only one of them has a register behind it.
+**DATUK SERI FADHLINA BINTI SIDEK** is rendered feminine — «وزيرتَها», «وزيرةً للتربية» — and that is read
+from the register's own words, because the register prints **BINTI**, *daughter of*, inside the name as
+published. **YB WONG KAH WOH is rendered masculine, «نائبًا», and the register carries no gendered element
+for him at all**: `YB` (*Yang Berhormat*) is ungendered and the page's 2,464 characters hold no pronoun
+and no gendered title. Arabic has no neutral agreement for «نائب» in this construction, so this edition
+cannot abstain — which is exactly the case #86 clause 2 governs: **the determination is written down in
+the annotation as this edition's own, with its date.** Cell 7 writes that line into the minister page's
+source entry. It is **not** written anywhere today — not in this draft, not in the Arabic gate, not in
+the hand-off — and it is a condition of the flip, not a preference. *#86 was earned by nineteen
+determinations made by one edition alone, two of which were wrong and both of which had been read off how
+the name sounds.*
+
 ---
 
 ---
 
 
 title: "اثنتا عشرةَ نقطةً في السنة"
-dek: "يُقدّر الفصلُ سنةَ الدراسةِ بنحو اثنتي عشرةَ نقطةً في رياضيّات ماليزيا، ثمّ يمنحها هبوطًا عشريًّا مقدارُه اثنتان وستّون في المادّة نفسها، وهو أشدُّ خلايا جدوله هبوطًا. ولا يَقسم إحداهما على الأخرى."
+dek: "يُقدّر الفصلُ سنةَ الدراسةِ بنحو اثنتي عشرةَ نقطةً في رياضيّات ماليزيا، ثمّ يمنحها هبوطًا عشريًّا مقدارُه اثنتان وستّون، أشدَّ خلايا عمودِ الرياضيّات هبوطًا. ولا يَقسم إحداهما على الأخرى."
 date: 2026-12-04
 country: Malaysia
 region: Asia
@@ -106,8 +129,9 @@ approved: false
 سنوات. والفصلُ لا يضع أحدهما إلى جانب الآخر، ولا يَقسم الثاني على الأوّل، مع أنّه يُجري هذه القسمةَ
 بعينها على جدولٍ آخر وبسعرٍ آخر.
 
-والفصلُ عمرُه شهر. النسخةُ المحفوظةُ التي تُقرأ هنا مؤرَّخةٌ في 4 تشرين الثاني/نوفمبر 2026، فالوثيقةُ
-كانت علنيّةً قبل ذلك التاريخ، وقُرئت في هذا المكتب في 4 كانون الأوّل/ديسمبر 2026. والرقمان متاحان لأيّ
+ونُشر الفصلُ في 8 أيلول/سبتمبر 2026. والنسخةُ المحفوظةُ التي تُقرأ هنا عمرُها شهر، مؤرَّخةٌ في
+4 تشرين الثاني/نوفمبر 2026، فالوثيقةُ كانت علنيّةً قبل ذلك التاريخ، وقُرئت في هذا المكتب في
+4 كانون الأوّل/ديسمبر 2026. والرقمان متاحان لأيّ
 قارئٍ طولَ هذا الشهر.
 
 ## سعرُ الصرف
@@ -144,13 +168,15 @@ between PISA 2015 and PISA 2025, calculated by a linear regression"* — الم�
 وصفُّ ماليزيا فيه: **−28، −34، −62**.
 
 وقد قرأت هذه المجلّةُ مدخلاتِ ذلك الجدول كلَّها: اثنان وسبعون مدخلًا، منها واحدٌ وسبعون نظامًا تعليميًّا
-ومدخلٌ واحدٌ هو صفُّ المقارنة لمتوسّط الدول الخمس والثلاثين في المنظّمة. **و−62 الماليزيّةُ في
-الرياضيّات هي أشدُّ خلايا الجدول كلِّه هبوطًا.** تليها النرويج بـ−54، وسلوفينيا بـ−52، وأيسلندا بـ−46، ثمّ
-ألمانيا وفنلندا بـ−45. وعلومُها −28 رابعةٌ بين الاثنين والسبعين، وقراءتُها −34 حاديةٌ وعشرون. وصفُّ
+ومدخلٌ واحدٌ هو صفُّ المقارنة لمتوسّط الدول الخمس والثلاثين في المنظّمة. **و−62 الماليزيّةُ هي أشدُّ خلايا
+عمودِ الرياضيّات في ذلك الجدول هبوطًا — الأولى بين الاثنين والسبعين، والـ−62 الوحيدةُ فيه.** تليها
+النرويج بـ−54، وسلوفينيا بـ−52، وأيسلندا بـ−46، ثمّ ألمانيا وفنلندا بـ−45. وفي الجدول نفسه خليّتا قراءةٍ
+أشدُّ هبوطًا منها — أيسلندا بـ−64 وهولندا بـ−62 — فالترتيبُ هنا داخل الرياضيّات، وهذا مقولٌ لا مُضمَر. وعلومُها −28 رابعةٌ بين الاثنين والسبعين، وقراءتُها −34 حاديةٌ وعشرون. وصفُّ
 المقارنة في الجدول نفسه: −7، −27، −24.
 
 فالرياضيّاتُ وحدَها هي المادّةُ الهابطةُ على ساعتَي التقرير كلتيهما — إحدى عشرةَ نقطةً في ثلاث سنوات،
-واثنتان وستّون في عشر — وفي العشر تهبط هبوطًا لا يبلغه الجدولُ في أيّ موضعٍ آخر.
+واثنتان وستّون في عشر — وفي العشر تهبط في الرياضيّات هبوطًا لا تبلغه رياضيّاتُ الجدول في أيّ
+موضعٍ آخر.
 
 ## الحسابُ الذي يجريه الفصل، والذي لا يجريه
 
@@ -175,10 +201,15 @@ below the level expected of 14-year-olds in 2022"*. تصير النقاطُ سن
 
 لقسم البحوث في وزارة التربية الماليزيّة موضوعٌ خاصٌّ به، وعنوانُ الموضوع بالملايويّة
 *Kajian Penandaarasan Antarabangsa PISA, TIMSS dan SEA-PLM* — دراساتُ المقارنةِ المرجعيّةِ الدوليّة،
-والثلاثةُ مسمّاةٌ معًا. وتحته تُدرج الوزارةُ ثمانيَ وثائق، اثنتان منها من هذه الدورة: *Kad Laporan PISA
-2025*، وهي بطاقةُ تقريرٍ عن PISA 2025، و*Laporan Awal Pencapaian Malaysia dalam PISA 2025*، وهو تقريرٌ
-أوّليٌّ عن إنجاز ماليزيا في PISA 2025. والباقي لوحةُ بيانات، وتقريران عن SEA-PLM 2024، وتحليلا مفرداتٍ
-من TIMSS 2023 في الرياضيّات وفي العلوم.
+والثلاثةُ مسمّاةٌ معًا. وتحته تُدرج الوزارةُ إحدى وعشرين وثيقةً، **خمسٌ منها من هذه الدورة**:
+*Kad Laporan PISA 2025*، وهي بطاقةُ تقريرٍ عن PISA 2025؛ و*Laporan Awal Pencapaian Malaysia dalam PISA
+2025*، وهو تقريرٌ أوّليٌّ عن إنجاز ماليزيا في PISA 2025؛ وثلاثُ وثائقِ *Prep Kit* لقرائيّات PISA 2025،
+واحدةٌ في العلوم وواحدةٌ في الرياضيّات وواحدةٌ في القراءة. وتسعٌ من الإحدى والعشرين تُسمّي PISA في سنةٍ
+ما، منها تقريران وطنيّان عن PISA 2022 وPISA 2018 وبطاقةُ تقريرٍ عن PISA 2022. والباقي لوحةُ بيانات،
+وتقاريرُ SEA-PLM ومجاميعُ مفرداتها، وتحليلا مفرداتٍ من TIMSS 2019 و2023.
+
+وهذه القائمةُ مُقدَّمةٌ كاملةً وقُرئت هنا كاملةً، وهو ما يستحقّ جملةً واحدةً لأنّه كاد لا يكون: فالصفحةُ
+تُعرَض بجدولٍ يعمل في المتصفّح، يُظهر صفوفَه الأولى ويُبقي بقيّتها وراء نقرة، فمن عدّ المرسومَ عدّ سبعًا.
 
 والعملُ مُوظَّفٌ أيضًا. ففي فهرس إعلانات الوزارة، بتاريخ 4 تشرين الأوّل/أكتوبر 2023، إعلانُ وظيفةٍ
 عنوانُه *Iklan Kekosongan Jawatan Mentor TIMSS Dan PISA Gred DG44* — وظيفةُ مُوجِّهٍ لـTIMSS وPISA،
