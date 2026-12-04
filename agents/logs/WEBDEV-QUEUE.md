@@ -41,6 +41,30 @@ daily. Three content runs (12-01 to 12-03) and this daily have since left the bo
 history* rule makes that the state. **This run had to actively decline the trap the 11-29 review caught the
 11-29 daily in**, which is the second instance in six days of a stale head-naming being read as state.
 
+### ITEM 172 — THIRD OBSERVATION, AND THE FIRST ON A RUN THAT HAD ALREADY FINISHED ITS WORK
+
+**Measured 2026-12-04 by the daily run, from inside it.** `run_envelope.py` answered the full envelope at
+**60.1 min** and returned `CANNOT MEASURE — gh api exit 1: gh: Bad credentials (HTTP 401)` after the closing
+commit; `gh run list` returned the same 401. **Third consecutive observation of a ~66-minute expiry** (11-29
+inferred, 11-30 at 65.8 min, 12-04 between 60.1 and close), so the fixed-TTL reading now has three points
+and no counter-example.
+
+**The narrowing held a third time and was exercised rather than assumed:** `git push` succeeded with the
+closing commit and `git fetch origin main` exited **0** *after* `gh api` was dead, with `HEAD` and
+`origin/main` at the same SHA and a clean tree. **What a run loses in its second hour is all observation and
+no production.**
+
+**What this run could NOT do, named rather than skipped:** the skill's last duty is *check the
+`astro-pages.yml` run is green before finishing*, and that is impossible from here for two independent
+reasons — the deploy is dispatched by step 9 **after** the agent step ends, so no run has ever observed its
+own publication (item 31's finding), and the credential that would read a *previous* one is dead. **The
+API-dependent reads were therefore done at minutes 41, 50 and 60 by rule.** The honest substitute is the
+local gate set: **`npm run build` exit 0 four times on this tree**, `build_job_gates` CLEAN on all twelve, so
+the pushed tree is green against the deploy's own gate set rather than against two-thirds of it.
+
+*The one-integer repair the row proposes — cache `run_started_at` on first success — would have kept the
+wall clock readable through this entire run. Still not built, under the directive.*
+
 ### ITEM 176 RAISED AT OPEN'S HEAD — a census of ordering constraints, because three of today's turned out to be gated already and nothing says which are
 
 **Raised** 2026-12-04 · **[AE]** · **OPEN** · the previous run's forward question, entering where #116 puts it.
