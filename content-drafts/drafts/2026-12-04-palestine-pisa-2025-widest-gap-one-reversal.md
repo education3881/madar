@@ -1,6 +1,6 @@
 ---
 title: "The widest gap, and the one reversal"
-dek: "Of the 89 systems the OECD reports for PISA 2025, the Palestinian Authority's science gender gap in favour of girls is the widest: 36.6 points. Both sexes fell, and the top did not move."
+dek: "Of the 89 systems in the OECD's own gender figure for PISA 2025, the Palestinian Authority's science gap in favour of girls is the widest: 36.6 points. Both sexes fell, and the top did not move."
 date: 2026-12-04
 country: Palestine
 region: MENA
@@ -20,7 +20,7 @@ arabicVersion: 2026-12-04-palestine-pisa-2025-widest-gap-one-reversal
 sources:
   - title: "OECD, PISA 2025 Results (Volume I), Chapter 2, 'Student performance in PISA 2025' - read in served text 2026-12-04 from this runner through the Internet Archive's raw-replay route, which is the only route to this document that answers this runner at all; www.oecd.org has refused it http 403 since 2026-11-27 and the refusal was not routed around. The capture is dated 4 November 2026. It arrives gzip-encoded: 279,017 bytes on the wire, 2,426,000 bytes after decompression, sha256 of the decompressed document e5a429b011ff90e5676417dda3cf5358b2f72b940ee068fae3faa96a6f068a71, fourteen numbered tables. CITED FOR: the sentence 'In mathematics, boys outperformed girls on average mean scores (by 13 score points), as well as at both extremes of the performance distribution (Table I.B1.2c.3)', the sentences that follow it, and 'Only in the Palestinian Authority the gender gap is reversed'; the eight-system list 'The widest gaps in science performance in favour of girls (about 20 score points or more) were observed in North Macedonia, Jordan, Slovenia, Finland, Mongolia, Bulgaria, the Kurdistan Region (Iraq) and the Palestinian Authority, (in ascending order)'; the seven-system sentence 'In seven countries/economies, the highest-performing girls outperformed the highest-performing boys' and 'In the Kurdistan Region (Iraq) and the Palestinian Authority, they did so by more than 23 score points'; 'In Croatia, Finland, the Palestinian Authority and Slovenia, the weakest-performing girls outperformed the weakest-performing boys by more than 30 score points'; the reading list 'The widest gaps in reading performance in favour of girls (45 score points or more) were observed in Finland, Greece, Malta, Croatia, Bulgaria, Slovenia and the Palestinian Authority (in ascending order)'; 'girls performed slightly above boys in science by one score point on average across OECD countries'; 'in 54 out of the 89 countries/economies with available data'; the note to Figure I.2.18, 'Statistically significant differences are shown in a darker tone (see Annex A3)' and its ranking statement; and the Palestinian Authority's own cells in Tables I.2.1 (359), I.2.3 (359 with subscales 355, 360 and 359), I.2.4 (393), I.2.6 (-17, -6, -18), I.2.8 (+7.7 and 0.0), I.2.10 (-6, -12, -5), I.2.11 (+2.9, +7.6, 0.0, 0.0), I.2.12 (-15, -17, -2) and I.2.13 (+7.7, +6.6, 0.0, 0.0), each read from the table's own row. The chapter was published on 8 September 2026. The strings 'West Bank', 'Gaza', 'territory' and 'administered' occur zero times in it, counted over the whole extracted text; the label 'Palestinian Authority' occurs 26 times, 18 in tables and 8 in prose, and none of the 26 is a note about this system."
     url: "https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html"
-  - title: "OECD - the underlying-data workbook for Chapter 2 of PISA 2025 Results (Volume I), reached from the 'See https://stat.link/xgs41b for the underlying data' line the chapter prints beneath Figure I.2.18. Read 2026-12-04 directly from this runner: stat.link answers this runner where www.oecd.org does not. http 301 to https://stat.link/files/73451bc5-en/xgs41b.xlsx, then http 200, 1,076,378 bytes, sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e. An Office Open XML workbook of 51 sheets, read in full with the Python standard library and no third-party dependency. CITED FOR the sheet named 'Figure I.2.18', whose own title is 'Gender gap in science performance', whose subtitle is 'Score-point difference in mean science performance between boys and girls and between low- and high-performing boys and girls (10th and 90th percentiles)', whose source line is 'OECD, PISA 2025 Database, Table I.B1.2c.1', and whose ranking statement is 'Countries and economies are ranked in descending order of the mean score-point difference in science related to gender (boys minus girls)'. Its three merged header pairs read '10th percentile', 'Mean' and '90th percentile', and within each pair the two columns are headed 'Significant' and 'Non-significant'. Every data row populates exactly one column of each pair. The sheet holds 90 data rows: 89 education systems and one row labelled 'OECD average'. The Palestinian Authority's row gives -36.61428 at the mean, -32.873 at the 10th percentile and -34.60568 at the 90th, all three in the 'Significant' column. The Kurdistan Region (Iraq) gives -25.86932 and -23.41267. The OECD average row gives -1.20088, in the 'Significant' column. Figures quoted in this piece are rounded to one decimal place from these values."
+  - title: "OECD - the underlying-data workbook for Chapter 2 of PISA 2025 Results (Volume I), reached from the 'See https://stat.link/xgs41b for the underlying data' line the chapter prints beneath Figure I.2.18. Read 2026-12-04 directly from this runner: stat.link answers this runner where www.oecd.org does not. http 301 to https://stat.link/files/73451bc5-en/xgs41b.xlsx, then http 200, 1,076,378 bytes, sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e. An Office Open XML workbook of 51 sheets, read in full with the Python standard library and no third-party dependency. CITED FOR the sheet named 'Figure I.2.18', whose own title is 'Gender gap in science performance', whose subtitle is 'Score-point difference in mean science performance between boys and girls and between low- and high-performing boys and girls (10th and 90th percentiles)', whose source line is 'Source: OECD, PISA 2025 Database, Table I.B1.2c.1.', and whose ranking statement is 'Countries and economies are ranked in descending order of the mean score-point difference in science related to gender (boys minus girls)'. THE CHAPTER'S OWN NOTE UNDER THE SAME FIGURE WORDS THAT DIFFERENTLY - 'Countries and economies are ranked in descending order of the score-point difference for the mean in science related to gender (boys minus girls)' - so the two registers state one fact in two sentences, and this piece quotes the workbook's because the workbook is where the ordering was verified. Its three merged header pairs read '10th percentile', 'Mean' and '90th percentile', and within each pair the two columns are headed 'Significant' and 'Non-significant'. Every data row populates exactly one column of each pair. The sheet holds 90 data rows: 89 education systems and one row labelled 'OECD average'. The Palestinian Authority's row gives -36.61428 at the mean, -32.873 at the 10th percentile and -34.60568 at the 90th, all three in the 'Significant' column. The Kurdistan Region (Iraq) gives -25.86932 and -23.41267. The OECD average row gives -1.20088, in the 'Significant' column. Figures quoted in this piece are rounded to one decimal place from these values."
     url: "https://stat.link/xgs41b"
   - title: "Ministry of Education and Higher Education, Palestine - the school-education sector's own register, read in served text 2026-12-04 directly from this runner. http 200, 7,602 bytes on the wire, 27,586 stored, 1,316 characters of extracted text. Reached one link in from the ministry's landing page at www.moe.edu.ps, which serves 260 characters and two sector links. CITED FOR the ministry's own contact block, which prints its address as 'رام الله/الماصيون - قرب المجلس التشريعي' - Ramallah / al-Masyoun, near the Legislative Council - its telephone as '2983200 2(00970)' and its electronic mail as 'info@moe.edu.ps'; and for the six dated items on its news list, 2026-12-04 'إطلاق أسراب البراعم الكشفية الإرشادية', 2026-12-03 'توقيع مذكرة تفاهم مع الهند لتعزيز التعاون التعليمي', 2026-12-02 'فوز فلسطين بأربع ميداليات بأولمبياد الرياضيات العربي', 2026-11-30 'تنظيم فعالية للتوعية بالسكري والسمنة', 2026-11-29 'إطلاق الدبلوم المهني المتخصص في التعليم' and 2026-11-29 'لقاء مع منظمة العمل الدولية لبحث دعم تعافي التعليم'. The register also carries standing sections headed 'انتهاكات الاحتلال' and 'التعليم الإلكتروني - غزة'; this piece names its items and dates and does not characterise the register as a whole."
     url: "https://www.moe.edu.ps/homemoe"
@@ -44,16 +44,22 @@ OECD countries (by 24 score points) and in most countries/economies. Only in the
 gender gap is reversed."**
 
 The chapter was published on 8 September 2026. The capture this publication reads it from is a month old,
-taken on 4 November 2026, and it was read here on 4 December 2026.
+taken on 4 November 2026, and it was read here on 4 December 2026. **What is new is not the sentence; it is
+that the figures underneath it can now be read.** The chapter states the science half of this finding in a
+picture, and marks the part a reader most needs — whether a difference is statistically significant — as a
+shade of ink. Beneath the picture it prints a link, and the link serves a spreadsheet in which the same
+distinction is a column heading in words.
 
 ## The sentence with no number beside it
 
 That sentence carries no figure, and this publication cannot supply one. The chapter attributes the
 underlying data to Table I.B1.2c.3, which sits in Annex B1 and is not part of this chapter. **This desk
-has not read that table.** So what can be reported is the claim's shape and its author: in the
-highest-performing tenth of students, in mathematics, of all the systems the report covers, the
-Palestinian Authority is the only one where the girls are ahead of the boys. How far ahead is a number the
-OECD has published somewhere this reading did not reach.
+has not read that table.** So what can be reported is the claim's shape and its author, and no more
+than the sentence carries: in the highest-performing tenth of students, in mathematics, boys are ahead on
+the OECD average and, in the chapter's words, *"in most countries/economies"* — and the Palestinian
+Authority is the one it names as running the other way. **The chapter gives no count of those
+countries/economies here, and this piece does not supply one.** How far the gap runs the other way is a
+number the OECD has published somewhere this reading did not reach.
 
 Science is a different matter, because for science the chapter publishes a figure — and then, through a
 door it prints in its own caption, the numbers behind it.
@@ -95,13 +101,14 @@ wider than the next system's**. At the 90th percentile the runner-up is again th
 
 The *OECD average* row in the same sheet reads **−1.2**, in the Significant column — the figure the
 chapter renders in prose as *"girls performed slightly above boys in science by one score point on average
-across OECD countries."*
+across OECD countries"*
 
 **The ranking of eighty-nine is this publication's own count**, made over the sheet's own rows with its own
 *OECD average* row set aside. The chapter prints no rank and names no widest. What it prints is a list, and
 it says how the list is ordered: **"The widest gaps in science performance in favour of girls (about 20
 score points or more) were observed in North Macedonia, Jordan, Slovenia, Finland, Mongolia, Bulgaria, the
-Kurdistan Region (Iraq) and the Palestinian Authority, (in ascending order)."**
+Kurdistan Region (Iraq) and the Palestinian Authority, (in ascending order)"** — and the chapter's
+sentence does not end there, it runs on with a semicolon into the widest gaps in favour of boys.
 
 In the workbook those eight, taken in the chapter's own printed sequence, read −20.0, −20.1, −21.0, −22.2,
 −23.5, −25.6, −25.9, −36.6. The order holds for all eight. Reading behaves the same way: the chapter's
@@ -127,8 +134,15 @@ top performers **0.0 and 0.0**. Table I.2.11 splits it by socio-economic quarter
 among disadvantaged students and +7.6 among advantaged students**, top performers **0.0 and 0.0** again.
 
 Five separate cells across three tables report the change in the share of top performers, cut by sex and
-by socio-economic quarter, and every one of them is zero. **The lead is wide because of where the boys
-are, not because the girls rose.** Table I.2.10 adds the one movement that looks like progress and is not:
+by socio-economic quarter, and every one of them is zero.
+
+**What these tables can and cannot explain is worth stating exactly.** They give changes, not levels: the
+chapter publishes the Palestinian Authority's 2022-to-2025 movement and not its 2022 gender gap, so
+**nothing here explains why the gap is thirty-six points rather than ten.** What they do explain is the two
+points it moved, and that movement came from the boys falling further than the girls. **In none of these
+tables does any measure of Palestinian girls' science performance rise.**
+
+Table I.2.10 adds the one movement that looks like progress and is not:
 disadvantaged students fell **6** points and advantaged students fell **12**, so the socio-economic gap
 narrowed by **5** — the gap closed because the top of it came down.
 
@@ -137,8 +151,10 @@ narrowed by **5** — the gap closed because the top of it came down.
 Eleven of the chapter's fourteen numbered tables give a row to each education system. The Palestinian
 Authority has a row in nine, missing Table I.2.7, the ten-system table of yearly learning gains, and
 Table I.2.9, the decade. Its science mean in Table I.2.1 is **359**. Table I.2.3 gives the same 359 with
-subscales of **355, 360 and 359**, and Table I.2.4 gives **393** in computational problem solving, the
-assessment's new computer-delivered domain — so this is a system that sat the test on screen.
+subscales of **355, 360 and 359**, and Table I.2.4 gives **393** in computational problem solving. The note
+to Figure I.2.3 names the six systems that *"used a paper-based version of the PISA assessment"* —
+Cambodia, Dushanbe (Tajikistan), the Kurdistan Region (Iraq), Mauritius, Rwanda and Zambia — and the
+Palestinian Authority is not among them.
 
 ## The ministry, and four names from last Wednesday
 
