@@ -36,6 +36,10 @@ sources:
     url: "https://www.moe.gov.my/sitemap.xml"
   - title: "Ministry of Education Malaysia - the ministry's own front page, and its ENGLISH tree, both read in served text 2026-12-04 directly from this runner. Malay front page: http 200, wire 24,740 bytes, 10,052 characters of extracted text, 149 distinct hrefs. ENGLISH tree at /en/: http 200, 104,118 bytes DECODED, and only 2,479 characters of extracted text. 'PISA', 'OECD' and 'TIMSS' occur zero times on either front page. CITED FOR WHAT IT DOES NOT ESTABLISH, which is the point of the entry: NO LANGUAGE-ASYMMETRY CLAIM IS MADE ANYWHERE IN THIS PIECE. These are two FRONT PAGES, and the English counterpart of the research topic page was not located, so this desk does not know whether that section exists in English. The Brunei piece of 2026-11-29 found a real asymmetry by comparing two renderings of ONE page; the GCC piece of 2026-12-02 fabricated one from a paragraph count and had to withdraw it before drafting. An asymmetry claim needs the counterpart page in hand, and this one is not in hand."
     url: "https://www.moe.gov.my/"
+hero:
+  src: "/stills/2026-12-04-malaysia-pisa-2025-twelve-points-a-year.svg"
+  alt: "A paper-cream page in ink. On the left a single tall bracket stands upright, closed by a short horizontal rule at its top and at its foot, enclosing one unbroken span. On the right, held between two very faint vertical hairlines, six horizontal rules stack one above another at equal intervals, so that five equal gaps fill exactly the same height the bracket encloses. The five and the one are the same height and are never joined. Across the gap between them, at half the page's height, a warm kiln-orange rule runs in from the bracket and stops; a second orange rule of the same weight runs in from the stack and stops; a clear channel of cream is left between their two blunt ends. Nothing else on the page is orange. Nothing is labelled and there are no numerals anywhere."
+  caption: "سكون · The Still · Malaysia"
 approved: false
 ---
 

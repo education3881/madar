@@ -394,3 +394,78 @@ in §4 include national reports for **PISA 2022** and **PISA 2018** and a **PISA
 the register holds a published Malaysian reading of two earlier cycles. That is a candidate of its own —
 *what a ministry published about the cycle before the one everybody is reading* — and it is not this
 piece.
+
+---
+
+# CELL 7, by the same run — and it found three flip costs this edition had never priced
+
+Cell 6 and cell 7 are different cells and not different runs; the rule that is structural is **drafter is
+not verifier** (2026-09-06), which this run satisfies. Recorded here rather than in a separate file
+because the second half of cell 7 is a measurement of the first half's own output.
+
+**Done:** hero still drawn in the house style (pure line, one orange accent, no numerals and **no edition
+ordinal in the `desc`** — the Georgia lesson, an ordinal is decided at cell 8 and an asset is finished at
+cell 7); og card rendered at 1200×600 and **looked at** rather than assumed (2026-08-18); the pair placed
+in the collection HELD; both slugs confirmed 404 on the origin.
+
+**The bill, measured against the SERVED bodies and not the draft files: 169 annotation quantities in 74
+distinct tokens, every one owing provenance — the largest this edition has measured.** Paid as 74
+hand-written rows and proved on a flags-flipped tree at **`OK` / `CLEAN` 431 / `CLEAN` 305**, the totals
+predicted with **both** held rows flipped, because Malaysia ships the day after Lebanon and will meet a
+corpus that already contains it.
+
+**#114's yield: 11 of the 74 are figures about education** — Table I.2.3's `420` and `415`, Brunei's four
+control cells, I.2.9's `37` and `29`, I.2.1's `91`, and I.2.8/I.2.11/I.2.13's Malaysia cells. Over six
+pieces the running yield is **25 of 227, 11.0%**. And **11 of the 74 are not quantities at all**, every one
+a fragment of a table identifier `I.2.N` cut out by #114's digit boundary — the GCC row's class, at the
+same chapter, reproducing exactly.
+
+## The three costs, and why they were invisible until today
+
+**This is the first cell 7 of this edition to run the WHOLE BUILD against flipped flags.** Every one
+before it proved the three offline gates — `qa_annotation_figures`, `qa_claim_registers --check`,
+`qa_citation_identity --check` — on a `/tmp` copy. That copy **cannot** run the build: the sitemap
+`lastmod` resolver refuses outside a git work tree, correctly and by design. So the proof was run in
+place, flags flipped and restored in the same command, and three gates red that no scratch tree could
+have reached.
+
+1. **`og:image MISSING` on both editions — `qa_consumer_surface` and `qa_jsonld`.** The share card is
+   emitted from a **`hero:` frontmatter block**, not from the PNG on disk: the route reads
+   `piece.data.hero.src` and rewrites `/stills/…svg` to `/og/…png`. Both files existed and were correct,
+   and neither edition declared them. *An asset on disk is not an asset the page knows about* — the
+   2026-08-18 consumer-format rule one step further back, where the file resolves and nothing points at
+   it. Written now in both editions, with the alt **composed separately in each language** rather than
+   translated.
+2. **`qa_emitted_dates`: `dateModified 2026-12-03 is BEFORE datePublished 2026-12-04`.** An **untracked**
+   file has no git provenance, so the resolver fell back to `max(own file, chrome)` with the own-file term
+   absent, giving the newest chrome date — one day older than the piece's own `date:`. **Committing the
+   pair held cleared it**, and the diagnosis was confirmed by re-running the build rather than reasoned
+   about. *A gate that reads git provenance cannot be satisfied by a file git has never seen, and every
+   piece is in exactly that state for the hour between being written and being committed.*
+3. **`qa_body_links`: no piece points at the new slug, in either edition.** This one **cannot be paid
+   early and is correctly cell 8's**: the reciprocal rail must be added to a **served** piece, and a served
+   piece pointing at a **held** slug is a held-slug leak. It is a cost that is structurally payable only in
+   the commit that moves the flag.
+
+**Proved end to end.** With both rows flipped, both heroes in place and one reciprocal rail each,
+**`npm run build` exited 0**. The tree was then restored: flags back to `false`, the simulated rails
+reverted, and `git status` clean but for the intended hero blocks.
+
+## Owed to cell 8, now priced rather than guessed
+
+- **The flag, in both editions, in one commit with its reciprocal rail.**
+- **One reciprocal rail is REQUIRED, not optional** — the build is red without it. **Both held rows have
+  ZERO inbound rails today**, and the three obvious hosts (Brunei, Iraq, Mongolia) are all **at the cap of
+  six**. Hosts with room, measured today: Georgia (3 rails), Uruguay's own-account piece (5), the GCC row
+  (5), Kurdistan (5), the Philippines reversal (5). The flip proof used **Georgia** for Malaysia and
+  **Uruguay** for Lebanon, and both built clean — but the editorial choice is cell 8's to make, not this
+  cell's to impose.
+- **Expect `CLEAN` at 431 and 305 and `npm run build` exit 0 on the first attempt.** If either number
+  differs, something changed between today and ship day and the difference is the finding.
+
+## AND THE SAME COSTS ARE UNPAID ON THE ROW THAT SHIPS TOMORROW
+
+`2026-12-03-lebanon-pisa-2025-decade-without-three-years` stands at 7 of 8 and ships **2026-12-05**. Its
+`hero:` block **is** present and its pair **is** committed, so costs 1 and 2 do not touch it. **Cost 3
+does: it has zero inbound rails in both editions**, and its flip is red without one. Named here so
+tomorrow's run reads it before it builds rather than after.
