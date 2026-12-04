@@ -4248,6 +4248,62 @@
    "state": "confirmed"
   },
   {
+   "url": "https://stat.link/xgs41b",
+   "pieces": [
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:en",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:ar"
+   ],
+   "observed": "2026-12-04",
+   "status": 200,
+   "note": "",
+   "ctype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "written_in": "latin:230324",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "See https://stat.link/xgs41b for the underlying data",
+     "verdict": "absent"
+    },
+    {
+     "token": "Gender gap in science performance",
+     "verdict": "absent"
+    },
+    {
+     "token": "Score-point difference in mean science performance between boys and girls and between low- and high-performing boys and ",
+     "verdict": "absent"
+    },
+    {
+     "token": "Source: OECD, PISA 2025 Database, Table I.B1.2c.1",
+     "verdict": "absent"
+    },
+    {
+     "token": "Countries and economies are ranked in descending order of the mean score-point difference in science related to gender (",
+     "verdict": "absent"
+    },
+    {
+     "token": "Countries and economies are ranked in descending order of the score-point difference for the mean in science related to ",
+     "verdict": "absent"
+    },
+    {
+     "token": "10th percentile",
+     "verdict": "absent"
+    },
+    {
+     "token": "90th percentile",
+     "verdict": "absent"
+    },
+    {
+     "token": "Non-significant",
+     "verdict": "absent"
+    },
+    {
+     "token": "Palestinian Authority",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
    "url": "https://sultanhani.meb.gov.tr/www/deprem-sebebiyle-lgs-yks-sinav-konularinda-ve-deprem-bolgesinde-okula-devam-devamsizlik-durumlarinda-duzenleme/icerik/371",
    "pieces": [
     "2026-07-07-turkiye-earthquake-school-recovery:en",
@@ -8399,6 +8455,236 @@
      "token": "is the standard Arabic transliteration of both TIMSS and Microsoft Teams, and on this ministry's FRONT page it is Teams ",
      "verdict": "script-mismatch",
      "token_script": "latin"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.edu.ps/c/30862",
+   "pieces": [
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:en",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:ar"
+   ],
+   "observed": "2026-12-04",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:1546",
+   "forms_read": [
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "فوز فلسطين بأربع ميداليات بأولمبياد الرياضيات العربي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "نشر بتاريخ: 02/12/2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "آخر تحديث: 02/12/2026 الساعة: 18:37:38",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "الإعلام التربوي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "الأولمبياد العربي الخامس في الرياضيات",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "المنظمة العربية للتربية والثقافة والعلوم",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "الإدارة العامة للإبداع والتميز",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "الطالبة دينا عبد الله نيروخ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "الطالبة بتول عميد زكريا",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "الطالبة لين أحمد العرعر",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "مديرية شمال الخليل",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "الطالبة سما يوسف الشنطي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "مديرية قلقيلية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "المنظمة العربية للتربية والثقافة والعلوم (الألكسو)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.edu.ps/homemoe",
+   "pieces": [
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:en",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:ar"
+   ],
+   "observed": "2026-12-04",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:992",
+   "forms_read": [
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "رام الله/الماصيون - قرب المجلس التشريعي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "2983200 2(00970)",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "info@moe.edu.ps",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "إطلاق أسراب البراعم الكشفية الإرشادية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "توقيع مذكرة تفاهم مع الهند لتعزيز التعاون التعليمي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "فوز فلسطين بأربع ميداليات بأولمبياد الرياضيات العربي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "تنظيم فعالية للتوعية بالسكري والسمنة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "إطلاق الدبلوم المهني المتخصص في التعليم",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "لقاء مع منظمة العمل الدولية لبحث دعم تعافي التعليم",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "انتهاكات الاحتلال",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "التعليم الإلكتروني - غزة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     }
    ],
    "state": "confirmed"

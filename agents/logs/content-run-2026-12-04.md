@@ -251,3 +251,166 @@ prior deploy, `--observe-turns` — because they are the only things in the run 
 content work is not.* **This run did them early by habit rather than by rule.** The envelope was read at
 minute 41 and again at 54 and 58; had it been first needed at minute 70, the run would have been flying
 blind on both axes with no way to know it had been.
+
+---
+
+# EVENING CONTENT RUN, 2026-12-04 (started 17:04Z = 21:04 Dubai, so the Dubai date is still 12-04)
+
+**Shipped: nothing, deliberately.** The day's floor was met and served before this run began — the GCC
+piece went out in the morning run with zero red gates — and both rows at 7 of 8 are held on purpose:
+Lebanon covers **2026-12-05** and Malaysia covers **2026-12-06**, the last day of Edition 06's window.
+**Flipping either tonight would have bought a few hours of earlier visibility and spent a day's cover.**
+*Holding strictly dominates: it defers the day that must be filled from nothing to 2026-12-07, and the
+piece needed on 12-07 is an Edition 07 piece this operation needs anyway.*
+
+**Moved: `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal`, from NOTHING to 5 OF 8** — recon, the
+Editor's brief, the EN draft, the Editor's five-test verdict, the Arabic composition and the Arabic
+Editor's gate, each committed and pushed on its own. **That is this edition's one-day ceiling matched for
+the third time in three days** (Lebanon 12-03, Malaysia 12-04 morning, this row 12-04 evening), and the
+board now stands at **three in flight, which is the plan's floor met for the first time since 2026-12-01.**
+
+**Next: cell 6, the Verifier, and it must be a different run** (2026-09-06) — this run drafted the piece,
+so drafter ≠ verifier rules it out twice over. The flip order is Lebanon 12-05, Malaysia 12-06, this row
+12-06 as a second ship or 12-07 as Edition 07's opening cover. **Either landing is a win and the decision
+is recorded in the brief so no later run re-litigates it.**
+
+## The candidate was the one two runs had deferred, and its condition was discharged by opening with it
+
+The 12-03 door test ranked the Palestinian Authority **first**; the 12-04 morning addendum walked its
+register, stopped on editorial grounds, and **kept the rank while writing a condition**: *tone is not a
+review property here, it is a COMMISSIONING property … candidate 1 is commissioned by a run that has it as
+its FIRST job.* **This run opened with it, at minute eight.** *A deferral that records what would lift it
+is worth more than a park, and this is the first time this operation has cashed one.*
+
+## THE FINDING THAT MATTERS MOST IS A SOURCING CORRECTION, AND IT IS WHY THE PIECE IS DECENT
+
+**`mohe.ps` is the Ministry of Education and Higher Education IN GAZA and two of our own artefacts called
+it *Palestine's Ministry of Education and Higher Education*.** Its own footer gives its address as
+`مدينة غزة، تل الهوا، الرمال الجنوبي، شارع بيروت`, its telephones on the `+972-8` Gaza code, and its seven
+directorates are all in Gaza. Its news items write `في قطاع غزة` and `بغزة` in words.
+
+**And `moe.edu.ps`, which the same door test called a `WALL, and a splash rather than a register`, is the
+RAMALLAH register one link in.** `moe.edu.ps/homemoe` answers 200 and prints its address as
+`رام الله/الماصيون - قرب المجلس التشريعي`, its phone on the `00970-2` code, six dated news items running to
+2026-12-04, and a ministers page naming `د.أمجد برهم` against `2024- الآن`.
+
+> **Two runs measured that door's bytes, its character count, its href count and its front-page keyword set,
+> and neither asked whose register it is.** The question a door test must ask beside *does it answer?* is
+> ***whose is it?*** — and the footer answers it for free, on both hosts.
+
+**No gate of this operation could have caught it**, and that is the part worth keeping: every citation
+instrument we own compares a quotation against the bytes at a URL, and the bytes at that URL were exactly
+what we would have quoted. **It is #57 pointed at an attribution rather than at a count.**
+
+**The editorial consequence is the whole reason the piece runs.** The morning run's tone objection was
+sound *for the register it read*: four of five November items on the Gaza ministry's front page, and one
+dated 2026-12-03, are reports of children and teachers killed, and a piece reporting a table position
+cannot read that register and report what it omits about an assessment. **The register the PISA entry
+actually belongs to published, two days before this commission, four named girls' medals at the Fifth Arab
+Mathematics Olympiad.** *The indecency was an artefact of the misattribution. Correcting the source
+dissolved the editorial problem rather than arguing it away.*
+
+## A DOOR NOBODY HAD OPENED: `stat.link`, and the chapter's whole underlying data
+
+`https://stat.link/xgs41b` → 301 → `xgs41b.xlsx`, **200, 1,076,378 bytes**, read in full with the standard
+library. **`stat.link` answers this runner where `www.oecd.org` has refused it 403 for eight days.** It is
+**51 sheets: all fourteen numbered tables, all twenty-three numbered figures, ten online-only tables the
+served chapter does not contain, and `About this file`.**
+
+**It dissolves #163 for the figures rather than easing it.** Figure I.2.18's note says significance is shown
+*"in a darker tone"* and the figure is a PNG. **In the workbook the same distinction is a column heading in
+words** — three merged pairs, `Significant` / `Non-significant`. *Nine pieces of this edition have read this
+chapter through a parser that cannot see a figure, and the numbers behind the figures were one printed link
+away the whole time.*
+
+**And six of the chapter's own counts were re-derived from it and all six landed exactly** — 17 / 35 / 37
+for the three-way split of the 89 systems (which sums to 89 with nothing left over), the seven systems
+where the top girls lead and their names, the four beyond 30 points at the bottom and their names, the two
+beyond 23, **the eight-system list in the chapter's own printed ascending order**, and the OECD average at
+−1.20 against the prose's *"one score point"*. *A control is worth what its independence is worth, and
+these were computed from a file the chapter's prose was not written from.*
+
+## A BYTE COUNT IS NOT A MEASUREMENT UNTIL IT SAYS WIRE OR DOCUMENT — and it closed two open pairs in one hour
+
+The chapter capture arrived **279,017 bytes on the wire and 2,426,000 after `gunzip`**, and the
+decompressed bytes hash to **`e5a429b0…f068a71`** — the 2026-11-27 figure, **to the digit.** The 12-01
+Kurdistan recon had concluded that *the 11-27 recon's own hash should not be treated as the chapter's
+identity*; it is half right and now fully explained. **The chapter DOES have a stable identity hash, over
+the decompressed bytes, and it has held across three readings and eight days.**
+
+**The same rule closed the `mohe.ps` pair the 12-04 addendum left open** — 93,880 bytes on 12-03 against
+15,003 on 12-04, *recorded as a pair rather than resolved*. **15,003 is the wire and 94,062 is the
+document**, measured within one minute today. Nothing at that address changed at all.
+
+*First caught by an extraction reporting **0 tables and 0 occurrences of `Palestinian`** on a 279,017-byte
+file. A truncation and a compression are identical in a byte count and opposite in a parse.*
+
+## WHAT THIS RUN GOT WRONG, AND THE SECOND ONE IS A GATE DEFEAT
+
+**1. A fabricated defect, caught before it was committed.** The Arabic composition's hand-off note asserted
+that the English body conflated the chapter's figure note with the workbook's. **It does not and never
+did** — the body attributes the ranking statement to *the sheet*. Checked, retracted, and **the retraction
+kept in the artefact rather than the claim deleted.** *An Arabic composer's cheapest deliverable is a defect
+in the edition upstream, and 2026-11-01's rule — a manufactured defect reads exactly like a found one — now
+has an instance at a second desk. A cell that finds nothing says so.*
+
+**2. A RED GATE REACHED `origin` BECAUSE THE GATE WAS RUN THROUGH A PIPE.** `CLAUDE.md`'s binding of
+2026-11-28 says a run that edits a hand-maintained table runs `qa_register_shape` **before it commits**.
+This run ran it — as `python3 … | tail -1 && git commit …`. **A pipeline's exit status is the LAST
+command's, so `tail` returned 0 over a FAIL and the `&&` chain committed and pushed a malformed ledger
+row**: thirteen pipe-fields against a twelve-field header, caused by an earlier cell's note being orphaned
+into a new field. Repaired in the next commit, about two minutes on `origin`.
+
+> **The rule was obeyed and the verdict was discarded.** *A gate run through a pipe is a gate you have
+> decided not to hear.* The habit this earns is one line and this run adopted it for every gate afterwards:
+> **`set -o pipefail`, or redirect to a file and test `$?`, and never `| tail` a gate inside an `&&`
+> chain.** The 11-28 binding stops a stray `|` inside a table cell; nothing stopped a `|` inside the
+> command that checks for them.
+
+**3. A measurement that was wrong by one, and the cause is a ruling.** Cell 5 measured the archive bill as
+**four new registers in both gates.** On the scratch tree `qa_claim_registers --check` demands four and
+**`qa_citation_identity --check` demands three**: the ministers page is not counted, because its quotations
+are Arabic, and **#112 found that 128 of 134 declined identity tokens are Arabic.** *The bill was measured
+against the wrong one of two populations that usually agree — and the reason they differ here is a known,
+filed incapacity of the Arabic edition.*
+
+## THE FLIP BILL IS MEASURED, PROVED TO BITE, AND **CANNOT BE PAID TONIGHT**
+
+Measured at **cell 5**, two cells earlier than any row of this edition has managed, and then **proved on a
+flags-flipped scratch tree**: with the pair placed and both flags `true`, `qa_claim_registers --check`
+exits 1 naming four URLs and `qa_citation_identity --check` exits 1 naming three. **Both bites confirmed,
+both controls green on the real tree at 416 and 293.**
+
+**The payment failed, and not through anything we did.** `qa_claim_registers --emit` asked the archive for
+all four and reported `CANNOT MEASURE — archive returned nothing usable for all 4 registers asked; register
+left as it was`, **declining to write a row it could not stand behind.** Probed directly:
+
+- **`https://archive.org/wayback/available?url=…` returns `502 Bad Gateway` (nginx/1.26.3), 157 bytes, on
+  every query.**
+- **`https://web.archive.org/web/…id_/…` returns 200 and 279,017 bytes in the same minute.**
+
+**So the archive is not down: one of its two endpoints is**, and the one this edition's whole OECD reading
+depends on is healthy. *That distinction is the difference between a bill that waits a few hours and an
+edition that cannot cite anything.*
+
+**THE CITATION HALF WAS THEN PAID AND PROVED INSIDE THIS RUN, because its `--emit` reads the live
+register and not an archive.** Three rows written from direct reads dated 2026-12-04, imported into
+`agents/stats/citation-identity.json` (307 → 310), and **proved: the real register on a flags-flipped tree
+returns `CLEAN qa_citation_identity … 296`, exit 0, with the control still CLEAN at 293 on the real tree.**
+
+**And the gate did more than cover the corpus — it confirmed this desk's Arabic against somebody else's
+bytes.** `رام الله/الماصيون - قرب المجلس التشريعي` and `فوز فلسطين بأربع ميداليات بأولمبياد الرياضيات العربي`
+both came back **`verdict: found`, `form: body`** from the live registers. *That is an external control on
+two quotations this run had only ever checked against its own captures.* `stat.link` reads `absent` on every
+token and that is correct rather than a defect: its content type is the spreadsheet MIME type, so there are
+no HTML forms to read.
+
+**Handed forward, exactly: the claim half still owes FOUR rows and this row must not be flipped until they
+exist.** The next run that finds `archive.org/wayback/available` answering runs `qa_claim_registers --emit`
+on a flags-flipped scratch tree, copies the four rows back, and re-proves `--check` on both trees. **That is
+a harder constraint than the rails** — the rails cost two edges inside the flip commit; this costs a gated
+build step, and it is the gate that red three times on the Brunei flip.
+
+*One thing deliberately NOT banked: the citation emit also refreshed sixty-odd existing rows on the scratch
+tree with today's observations. They are real, but they are a different concern from this bill, and mixing
+them into this commit would have made the diff unauditable. Left for a run that means to bank them.*

@@ -114,10 +114,50 @@ appears only when the flag moves. Counted today against the registers on disk:
 | `https://www.moe.edu.ps/category/content/202265` | **0** | **0** |
 | `https://www.moe.edu.ps/c/30862` | **0** | **0** |
 
-**So the flip adds FOUR new registers to both gates: `qa_claim_registers` goes 416 → 420 and
-`qa_citation_identity` 293 → 297**, since all four carry quotations. Current state verified today: both
-`--check` halves exit 0, CLEAN at 416 and 293. **This is the Brunei flip's first two red gates, named
-three cells before they could fire.**
+**CORRECTED BY THE SCRATCH TREE, AND THE CORRECTION IS A RULING RATHER THAN AN ARITHMETIC SLIP.** The
+sentence above first read *the flip adds FOUR new registers to both gates … `qa_citation_identity`
+293 → 297*. Run with both flags flipped, `qa_claim_registers --check` demands **four** and
+`qa_citation_identity --check` demands **three**: the ministers page is not counted at all, **because its
+quotations are Arabic, and #112 found that 128 of 134 declined identity tokens are Arabic.** *The bill was
+measured against the wrong one of two populations that usually agree, and the reason they diverge here is a
+filed incapacity of the Arabic edition rather than a miscount.* So: `qa_claim_registers` **416 → 420** and
+`qa_citation_identity` **293 → 296**.
+
+### PAID IN PART, PROVED, AND THE REST IS BLOCKED BY SOMEBODY ELSE'S 502
+
+**Both bites were proved first**, which is the non-negotiable: on a flags-flipped scratch tree with the pair
+placed, `qa_claim_registers --check` exits 1 naming four URLs and `qa_citation_identity --check` exits 1
+naming three, with both controls green on the real tree at 416 and 293.
+
+**`qa_citation_identity` IS PAID AND THE PAYMENT IS PROVED.** Its `--emit` half reads the live register
+rather than an archive, so it ran: three rows written from direct reads dated 2026-12-04 and imported into
+`agents/stats/citation-identity.json`, which now holds 310. **Proof: the real register on a flags-flipped
+tree returns `CLEAN qa_citation_identity … 296`, exit 0**, and the same register on the real tree still
+returns CLEAN at 293. *And the gate did more than cover the corpus — it independently confirmed two of this
+edition's Arabic quotations against the live bytes:* `رام الله/الماصيون - قرب المجلس التشريعي` and
+`فوز فلسطين بأربع ميداليات بأولمبياد الرياضيات العربي` both came back **`verdict: found`, `form: body`**.
+*(`stat.link` reads `absent` on every token, correctly: its content type is the spreadsheet MIME type, so
+there are no HTML forms to read. An honest row, not a defect.)*
+
+**`qa_claim_registers` CANNOT BE PAID TONIGHT AND THE CAUSE IS NOT OURS.** Its `--emit` asked the archive
+for all four and returned `CANNOT MEASURE — archive returned nothing usable for all 4 registers asked;
+register left as it was`, **declining to write a row it could not stand behind.** Probed directly, twice,
+minutes apart:
+
+- `https://archive.org/wayback/available?url=…` → **502 Bad Gateway, nginx/1.26.3, 157 bytes, every query**
+- `https://web.archive.org/web/…id_/…` → **200, 279,017 bytes, in the same minute**
+
+**The archive is not down: one of its two endpoints is**, and the one this edition's entire OECD reading
+depends on is healthy. *A 502 on an availability API and a 200 on a replay are one host and two services,
+and reporting the first as "the archive is down" would have retired a door this edition cannot do without.*
+
+**So THIS ROW MUST NOT BE FLIPPED until four rows exist in `claim-registers.json`**, and that is a harder
+constraint than the rails: the rails cost two edges in the flip commit, this costs a gated build step. The
+next run that finds the availability API answering runs `qa_claim_registers --emit` on a flags-flipped
+scratch tree, copies the four rows back, and re-proves with `--check` on both trees.
+
+**Only one bill is left unmeasured and it is named, not estimated:** `qa_annotation_figures`, measured at
+cell 7 against the SERVED body on a flags-flipped tree or not at all (12-02).
 
 ### Bill 2 — the annotation provenance, NOT yet measured and the method named
 
