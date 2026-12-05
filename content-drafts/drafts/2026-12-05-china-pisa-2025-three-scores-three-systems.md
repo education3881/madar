@@ -131,9 +131,10 @@ Here is the first of the three, whole, and it is why any of the above can be rep
 > reading in PISA 2025. B-S-J-Z (China) had the highest mean scores in science (597 points) and
 > mathematics (612 points), while Singapore performed the highest in reading (535 points).
 
-Table I.2.1 is *Comparing countries' and economies' performance in science*. It holds 91 data rows. Its
-top row is **597, B-S-J-Z (China)**, with an empty significance cell; its second is **560, Singapore**,
-also empty.
+Table I.2.1 is *Comparing countries' and economies' performance in science*. It has 92 rows, of which 91
+are data and one is the header — counted the same way as I.2.4 above, and counted that way because this
+publication once published a rank off a row count that counted the header. Its top row is **597, B-S-J-Z
+(China)**, with an empty significance cell; its second is **560, Singapore**, also empty.
 
 The summary and the table agree, and they agree in the same reading, by the same method, in the same pass
 as the disagreement above.
