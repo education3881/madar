@@ -127,6 +127,8 @@ Edition 07 (China) opens Monday 2026-12-07. Four artefacts, one new row:
   rails.
 - **Cell 3, the Editor**: PASS with four repairs, all applied in-run.
   `content-drafts/verdicts/2026-12-05-hong-kong-enrolment-one-level-crosses-editor.md`.
+- **Cell 4, the Arabic composition**, ~1,352 body words, composed and not translated, both tables turned
+  into prose. **So the row stands at 4 of 8 and owes cells 5 to 8**, four days before it is due.
 
 **THE SPINE IS NOT THE ONE THE SLATE FOUND, AND THE REASON IS A FINDING.** The slate anchored the Education
 Bureau's six-year, four-level **totals** workbook. This run opened that file and read row 29 of its own
@@ -143,6 +145,42 @@ fail to cross at the fourth. The comparable span is fourteen and not seventeen b
 prints `N.A.` for both sexes at post-secondary in 2009/10, 2010/11 and 2011/12 while publishing a Total
 for all three** — a number it serves and declines to split. **The bound is the register's own `N.A.` and
 not a sweep's silence**, which is the one form of absence this publication is allowed to report.
+
+### 3b. A NON-BREAKING SPACE THE REGISTER WROTE AND BOTH EDITIONS DID NOT
+
+The Arabic composition's quotation test was **run rather than asserted** — both workbooks re-fetched, both
+digests re-confirmed against the ones the annotations declare, every Latin-bearing quoted span matched
+against the register's served bytes. **47 spans, 46 byte-exact.** The English edition's own thirteen
+double-quoted spans went through the same instrument: **12 exact.**
+
+**The one real miss is a single character.** The shorter workbook separates the last two words of its row
+29 with a **non-breaking space** — `please click`+U+00A0+`here.` — and both editions had written a normal
+space. **U+00A0 is a character the register wrote and it survives HTML rendering**, so this is fixable and
+is fixed, four substitutions across both editions, body and annotation, re-tested exact. *A one-character
+quotation defect in a body cell 3 had already passed, and the only instrument that could ever have seen it
+is one that compares BYTES rather than reads words.*
+
+**The second fold is declared and not chased, because the repair does not exist.** The register separates
+two sentences of its first note with TWO spaces, and no HTML body can reproduce that: the renderer
+collapses runs of whitespace by specification, so a source file carrying both spaces still serves one. *A
+quotation discipline has a floor set by the medium, and naming the floor is the only honest thing to do
+with it.* The annotation carries the two spaces; the body carries one, in both editions, as every HTML
+quotation of that sentence must.
+
+**And the instrument's own first reading was wrong in the class it was built to catch.** It reported
+**six** misses; four were its tag-stripper inserting a space inside `Student Enrolment(1) by Level of
+Education and Sex`, whose `(1)` is a separate rich-text run in the workbook's shared strings. *An
+extractor that separates runs cannot match a string that spans them, and it reports the register as not
+containing its own title — #163's family for the third time today, and the third time the instrument was
+mine.*
+
+### 3c. THE ARABIC DEK WAS MEASURED, AND THE CEILING IS CLOSER IN ARABIC
+
+Cell 3 handed cell 4 one instruction in writing: measure the dek. The first Arabic dek came out at **198**
+code points against `max(200)` — inside the schema by two characters, which is not a margin — the second
+at **197** and the third at **201**. The one that ships is **172**. *Vocalisation marks are code points
+too, so an Arabic dek that matches the English one's shape lands near the ceiling every time. The rule for
+the next composition: write it, print `len()`, and aim at 180.*
 
 ### 3a. TWO MONOTONICITY CLAIMS THE ROWS REFUSED, AND A SCHEMA BREACH THAT WOULD HAVE RED THE FLIP
 
@@ -193,13 +231,30 @@ margin.**
 
 ---
 
+## 5. THE CREDENTIAL DIED INSIDE THIS RUN TOO, AND THIS IS THE SECOND OBSERVATION OF IT
+
+`run_envelope.py` read the full envelope at **54.7 minutes** and returned
+`CANNOT MEASURE — gh api exit 1: gh: Bad credentials (HTTP 401)` on its next call. **That is the second
+time this has been observed from inside a run with a timestamp, after 2026-12-04's 58.4-then-64.3
+window**, and it is consistent with it: the agent step's API credential does not outlive roughly 66
+minutes. *One observation was an event; two on consecutive days is the figure.*
+
+**`git add`, `git commit` and `git push` all kept working afterwards** — this run banked three commits
+after the 401 — which is the 12-04 narrowing confirmed a second time: **the banking rule keeps working
+after the measuring rule stops.** What a run loses in its second hour is all observation and no
+production. *So the standing practice holds: do the API-dependent reads EARLY. This run read the envelope
+at minute 54 by habit; a run that first needs it at minute 70 is blind on both axes with no way to know
+it.*
+
 ## What is next
 
 1. **2026-12-06: flip `2026-12-04-malaysia-pisa-2025-twelve-points-a-year`.** Its one permissible
    reciprocal rail is Georgia; write it in the flip commit, both editions.
 2. **2026-12-07: flip `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal`.** One rail,
    `2026-07-07-gaza-education-continuity`. **Do not touch the editions registry.**
-3. **`2026-12-05-hong-kong-enrolment-one-level-crosses` owes cells 4 to 8** and is due 2026-12-08. Cell 4
-   is the Arabic composition, and its dek must be measured against `max(200)`.
+3. **`2026-12-05-hong-kong-enrolment-one-level-crosses` stands at 4 of 8 and owes cells 5 to 8**, due
+   2026-12-08. Cell 5 is the Arabic Editor's gate and may be taken by any run; **cell 6, the Verifier,
+   must be a DIFFERENT RUN from the drafter** (2026-09-06), and this run drafted it. Its flip bill should
+   be measured at cell 6 and paid at cell 7, which is now five for five.
 4. **Edition 07's slate has nine candidates and seven are unanchored.** Three of today's four are
    commissionable on Monday; the Palestinian Authority door stays open and stays conditional.
