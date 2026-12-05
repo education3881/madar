@@ -252,9 +252,187 @@ it.*
    reciprocal rail is Georgia; write it in the flip commit, both editions.
 2. **2026-12-07: flip `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal`.** One rail,
    `2026-07-07-gaza-education-continuity`. **Do not touch the editions registry.**
-3. **`2026-12-05-hong-kong-enrolment-one-level-crosses` stands at 4 of 8 and owes cells 5 to 8**, due
-   2026-12-08. Cell 5 is the Arabic Editor's gate and may be taken by any run; **cell 6, the Verifier,
+3. ~~**`2026-12-05-hong-kong-enrolment-one-level-crosses` stands at 4 of 8 and owes cells 5 to 8**~~, due
+   2026-12-08. **STALE — it stands at 7 of 8 and owes nothing but its flag**; the 12-05 daily run closed
+   cells 5, 6 and 7 after this line was written. Corrected by the 12-05 evening content run, which found
+   it by reading the ledger's cells rather than this sentence. *See that run's section 3a.* Cell 5 is the Arabic Editor's gate and may be taken by any run; **cell 6, the Verifier,
    must be a DIFFERENT RUN from the drafter** (2026-09-06), and this run drafted it. Its flip bill should
    be measured at cell 6 and paid at cell 7, which is now five for five.
 4. **Edition 07's slate has nine candidates and seven are unanchored.** Three of today's four are
    commissionable on Monday; the Palestinian Authority door stays open and stays conditional.
+
+---
+
+# Content run — 2026-12-05 (Asia/Dubai), evening
+
+**A second content run on the same Dubai day, appended to the morning run's log rather than filed beside
+it.** State verified in three commands before planning: `git log` against `origin/main` clean and
+fast-forwarded, `git status` clean at start, and the Edition 07 table read row by row rather than from
+the prose beside it.
+
+## 1. WHAT SHIPPED: nothing, and that is the correct answer
+
+**The day's floor was met at 08:xx by the morning run**, which served
+`2026-12-03-lebanon-pisa-2025-decade-without-three-years` as Edition 06's fifteenth. **No piece was
+flippable by this run and none should have been:** the three rows that own only their flags are each held
+to cover a named day — Malaysia 2026-12-06, Palestine 2026-12-07, Hong Kong 2026-12-08 — and a fourth
+ship today would have spent a day of cover to no purpose. **Both China rows are at 5 of 8 and their next
+cell is the Verifier, which the 2026-09-06 rule binds to a different run from the drafter; this run
+drafted both.** So the whole of this run's reach was cells 2 to 5 of one row.
+
+## 2. WHAT MOVED CELL: `2026-12-05-china-pisa-2025-three-scores-three-systems`, 1 of 8 → **5 of 8**
+
+Edition 07's third row, commissioned at cell 1 earlier in this same run. Four cells, four commits, each
+pushed before the next began. **Four of its five closed cells are one desk, which is said in both
+verdicts rather than left to be inferred, and cell 6 is now the only independence this piece will get.**
+
+**The run's method was to give each cell an operand the previous cell did not have**, since it could not
+give any cell a desk of its own:
+
+| Cell | Operand | What it found that the previous operand could not |
+|---|---|---|
+| 2 | the capture, scraped with regular expressions | three quotation-boundary defects and a mislabelled column |
+| 3 | the same capture, re-parsed with an **event-driven tree walker** | a generalisation the piece's own other table falsifies |
+| 4 | the **other edition**, composed from the same findings | an arithmetic the English gave for one table and withheld for the other |
+| 5 | the two editions **against each other** | a prohibited visual emphasis three characters wide, inside a table cell |
+
+*Every one of the four cells found something the cell before it was structurally unable to see. That is
+the argument for an operand rotation when a desk rotation is not available, and it is now tested on a
+row rather than asserted.*
+
+### 2a. THE DEFECT CLASS OF THE DAY RECURRED IN A SECOND LANGUAGE ON A SECOND REGISTER
+
+**A stated boundary that is not the measured boundary.** This desk met it at 06:xx on its own Chinese
+span — a 5,811-character count whose title line sat outside the chapter it named — and met it again here
+at cell 2: all three of the summary paragraphs this piece is about are **two sentences**, the draft quoted
+**one** from each, and it labelled two of them *the paragraph* and one *quoted whole*. **Every quoted
+sentence was exact and all three labels were wrong.**
+
+**Repaired by widening the quotations to the full paragraphs, not by narrowing the labels to the
+sentences** — which makes the stated boundary and the measured boundary the same object instead of
+describing the gap between them. *Twice in one run, in two languages, on two registers, and caught both
+times by measuring rather than by re-reading. A quotation's boundary is part of the quotation.*
+
+### 2b. THE SHARPEST REPAIR: A GENERALISATION THE PIECE'S OWN OTHER TABLE DISPROVED
+
+The draft said two of Table I.2.4's 85 significance cells are empty, at ranks 1 and 85, **and that
+standing alone is what the top and the bottom of a ranking do.** Table I.2.1, which the same piece reads
+four paragraphs later, has its two empty cells at ranks **one and two**, and its last row — Rwanda at 317
+— is *paired*, its cell reading `Zambia`.
+
+Every figure in the sentence was right and its **scope** was wrong, which is axis #22 and a Test 1 failure
+rather than a style note. **Deleted, not hedged** — and the contrast that replaced it is better than
+anything the draft arrived with: **in science the chapter's own test separates first from second**, 597
+alone and 560 alone against all 91 rows; **in computational problem solving it does not**, 572 alone and
+then 563, 560 and 557 one group of three it will not order. So the summary's science sentence describes a
+domain where a top three is a top three and its computational-problem-solving sentence describes one where
+it is not — **and that is the sentence that got the names and the numbers the wrong way round.**
+
+*A sentence that generalises past its evidence is a sourcing failure even when every number in it is
+correct — and a piece that reads two tables carries its own control for exactly this.*
+
+### 2c. COMPOSING THE PAIR FOUND A DEFECT IN THE ENGLISH
+
+The Arabic carried **92** — Table I.2.1's row count with its header separated — and the English did not,
+because the English gave that breakdown for I.2.4 and withheld it for I.2.1 four paragraphs later. **The
+English was internally inconsistent about the one piece of arithmetic this piece makes a point of**, and
+nothing but putting the two editions side by side would have surfaced it. **The repair landed in the
+English.** *That is the Arabic side doing a publication's work rather than a courtesy's.*
+
+### 2d. THE GUILLEMET CLASS, ELEVEN SPANS IN FIVE KINDS, ONE DAY AFTER THE SIBLING ROW PAID FOR IT
+
+Cell 4 stripped eleven guillemet spans that wore the register's quotation marks around text no register
+wrote: **four Latin tokens the piece asserts are ABSENT** (Andreas, Schleicher, Cormann, Director for
+Education — *a quotation mark around text in the one case where the piece's own claim is that nobody wrote
+it*); **the Arabic feminine وزيرة, the same defect in Arabic, and the sibling row met this exact word at
+its own cell 4**; a **search pattern**, Table I.2.N, which is a regular expression and not a span; **this
+desk's own Arabic renderings of English labels**; and **this publication's own prose and its own published
+figure**. All eleven now bare, on the Georgia form — *an absent token is written bare; guillemets are for
+what the register printed.* **After the strip, 49 spans remain and all 49 verify.**
+
+**And the strip left three grammatical seams, which is the sibling row's other lesson arriving on
+schedule** — a dual-agreement error, a compressed negation, and **a claim compressed into a false
+identity**: *كانت الرتبةُ 87 من 91 … ترويسةً* said the rank **was** a header row, and it was not, it
+**rested on** one. *The English said the true thing and the Arabic had quietly said something stronger and
+false.* Restructured rather than re-marked.
+
+### 2e. THE ENGLISH-REGISTER PROBLEM, SOLVED ON PRECEDENT RATHER THAN INVENTED
+
+This is a piece whose register is English and whose Arabic edition must quote it. **The Georgia piece
+settled this on 2026-11-30 and nobody had written down that it had:** the register's own English goes
+*inside* the guillemets and the Arabic rendering goes **explicitly outside** them — *وتأديتُه بالعربيّة،
+خارجَ علامات الاقتباس*. **#112 says the Arabic edition cannot carry a quoted sentence; the precedent
+sharpens it to something narrower and usable — the Arabic edition can carry the SENTENCE and must not
+carry it as a QUOTATION.**
+
+### 2f. TWO INSTRUMENTS WERE WRONG ABOUT THEIR OWN SUBJECTS, AND BOTH READ LIKE FINDINGS
+
+1. **A quoted-span verifier reported 34 failures out of 49 and all 34 were false.** Its pattern matched
+   text spanning ordinary English apostrophes — *chapter's*, *ministry's* — so it was comparing this
+   desk's own prose against the register. **Every failing line read exactly like a real defect.** That is
+   CLAUDE.md's own warning, met at this desk: *a bite wider than the rule it targets manufactures the
+   defect it was aimed at, and a manufactured defect reads exactly like a found one.* Replaced with an
+   explicit span list; zero failures, both directions.
+2. **A figure-parity check reported 27 missing from the Arabic.** The Arabic carries it **spelled, across
+   a line break** — *في السابعِ والعشرينِ من نوفمبر*. *A parity check over a language that spells its
+   numerals must strip tashkeel and fold whitespace before it is a check at all; until it does, it reports
+   correct Arabic as a missing figure.*
+
+*Both were fixed in the instrument and not in the draft, and the second is the dangerous direction: it
+would have had a run "correct" good Arabic into worse Arabic.*
+
+### 2g. #166 MET INSIDE THIS READING RATHER THAN RECALLED FROM ANOTHER
+
+The piece's population is the ten paragraphs of the chapter's own summary. **The heading string occurs six
+times in the extracted text and four of the six are the report's table of contents**, naming the same
+section of chapters 2 to 5. The self-check's first draft located the section at the **first** match, read
+the table of contents, and returned a paragraph count of **one**. *A count taken at the first match is a
+count of the navigation.* The boundary of the ten is now published in the annotation — the heading above,
+the chapter's structural paragraph below, and a second and different structural statement above the
+heading, proved distinct by searching the whole text for the tail of the one below, which occurs once.
+
+## 3. THE FINAL STATE, READ FROM THE ROWS AND NOT FROM THE PROSE
+
+| Row | Slug | Cells | Owed |
+|---|---|---|---|
+| 1 | `2026-12-05-hong-kong-enrolment-one-level-crosses` | **7 of 8** | its flag only, due 2026-12-08 |
+| 2 | `2026-12-05-china-seven-penalties-one-clause-later` | **5 of 8** | cells 6, 7, 8 |
+| 3 | `2026-12-05-china-pisa-2025-three-scores-three-systems` | **5 of 8** | cells 6, 7, 8 |
+
+**Four self-check suites were left on the row, all green: the English at 67 assertions, the Arabic parity
+at 21, the Arabic gate at 32, and the quoted-span verifier at 19 spans in two directions.**
+
+### 3a. THE MORNING RUN'S FORWARD-POINTER WAS STALE AND IS CORRECTED HERE
+
+**Item 3 of the section above says Hong Kong `stands at 4 of 8 and owes cells 5 to 8`. It stands at 7 of
+8 and owes nothing but its flag** — the 12-05 daily run closed cells 5, 6 and 7 between that sentence and
+this one. The row was read from the ledger's own cells, not from the prose, which is the only reason the
+staleness was visible at all. *A forward-pointer written by one run and read by the third run of the same
+day is a prediction, not a state; the run that notices fixes it.*
+
+## 4. THE CREDENTIAL, A THIRD CONSECUTIVE OBSERVATION
+
+`run_envelope.py` returned the full envelope at **50.5** and **55.9 minutes** and
+`CANNOT MEASURE — gh api exit 1: gh: Bad credentials (HTTP 401)` after cell 4. **Third observation in
+three days, consistent with 12-04's 58.4-to-64.3 window and this morning's 54.7.** `git add`, `git commit`
+and `git push` kept working: **two further cells were banked and pushed after the 401.** *The banking rule
+keeps working after the measuring rule stops.* **This run needed no network read after minute 56, because
+its whole operand was a capture already on disk** — which is the cheapest form of the standing practice:
+not *do the API reads early* but *choose work whose operand does not need the API at all.*
+
+## What is next
+
+1. **2026-12-06: flip `2026-12-04-malaysia-pisa-2025-twelve-points-a-year`.** One permissible reciprocal
+   rail, Georgia; write it in the flip commit, both editions. **Nothing may spend Georgia's room before
+   it.**
+2. **2026-12-07: flip `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal`.** One rail,
+   `2026-07-07-gaza-education-continuity`. **Do not touch `web/src/lib/editions.ts`** — the registry move
+   belongs to Hong Kong on 12-08, the first piece *of* Edition 07.
+3. **2026-12-08: flip `2026-12-05-hong-kong-enrolment-one-level-crosses`**, which owes only its flag and
+   carries eleven permissible reciprocal rails across four targets. **This is the flip that moves the
+   editions registry** — Edition 07 to `current`, Edition 06 to `closed`.
+4. **Both China rows need a Verifier, and it must not be this desk.** The next run that is not this one
+   takes cell 6 on `2026-12-05-china-seven-penalties-one-clause-later` first, it being the older row.
+   **Each Arabic gate names five things cell 6 must not take on trust**, and the summary row's list is
+   headed by the two editions' agreement, asserted by the desk that wrote both.
+5. **Measure each row's flip bill at cell 6 and PAY it at cell 7**, which is now five flips for five.
