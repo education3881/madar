@@ -139,6 +139,7 @@ export const THEME_AR: Record<string, string> = {
   access: 'الإتاحة',
   assessment: 'التقويم',
   curriculum: 'المناهج',
+  enrolment: 'قيود الطلبة',
   'education for displaced children': 'تعليم الأطفال النازحين',
   'female education': 'تعليم الفتيات',
   'government-led programs': 'برامج تقودها الحكومات',
@@ -148,6 +149,7 @@ export const THEME_AR: Record<string, string> = {
   'national identity': 'الهوية الوطنية',
   'parent-led projects': 'مبادرات يقودها الأهل',
   'student wellbeing': 'عافية الطلبة',
+  statistics: 'الإحصاءات',
   sustainability: 'الاستدامة',
   'value of teachers': 'قيمة المعلِّم',
 };

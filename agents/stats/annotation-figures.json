@@ -6554,6 +6554,240 @@
       ],
       "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
       "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. The left-hand side of this publication's own subtraction, the Palestinian Authority's mean less the Kurdistan Region (Iraq)'s, recomputed at the Verifier's desk. TWO FIGURES ABOUT EDUCATION fused by the minus sign."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "161.9",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H17: the post-secondary MALE figure for 2012/13, in thousands of students. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "160.5",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H23: the post-secondary MALE figure for 2014/15, in thousands of students. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "161.0",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H26: the post-secondary MALE figure for 2015/16, in thousands of students. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "159.7",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H29: the post-secondary MALE figure for 2016/17, in thousands of students. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "157.0",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H32: the post-secondary MALE figure for 2017/18, in thousands of students. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "154.0",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H35: the post-secondary MALE figure for 2018/19, in thousands of students. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "153.1",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H38: the post-secondary MALE figure for 2019/20, in thousands of students. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "150.9",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H41: the post-secondary MALE figure for 2020/21, in thousands of students. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "149.6",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H44: the post-secondary MALE figure for 2021/22, in thousands of students. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "148.5",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H47: the post-secondary MALE figure for 2022/23, in thousands of students. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "151.5",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H50: the post-secondary MALE figure for 2023/24, in thousands of students. The cell carries the file's revised mark, '*'. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "161.1",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. Cell H53: the post-secondary MALE figure for 2024/25, in thousands of students. It is printed in the English edition's table of fourteen pairs and NOT in the Arabic body, because the Arabic edition turned that table into prose at cell 4 and told its reader in its own text that the annotation holds all fourteen pairs. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "10.4",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. The post-secondary TOTAL's year-on-year movement into 2011/12, cells H13 and H16, 306.5 to 296.1, a fall of 10.4 thousand. It is this publication's own subtraction of two published cells and is labelled as one in the annotation; the Bureau prints no movement anywhere. Cited as the fourth largest of the sixteen intervals in that row, ranked at this desk. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "21.2",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the Education Bureau's own 'Student Enrolment(1) by Level of Education and Sex' workbook, re-fetched independently at 15,311 bytes with sha256 3f750abc68ff91b5c72709aaff31b73da8e3beb74b0119b353755fc08fac061f - byte-identical to the commissioning run's reading hours earlier - and parsed from its raw sheet XML with the Python standard library by code written at that desk, into a grid keyed by cell reference with all 76 populated rows printed in full before any claim was tested. The post-secondary TOTAL's year-on-year movement into 2024/25, cells H52 and H55, 309.0 to 330.2, a rise of 21.2 thousand. This publication's own subtraction of two published cells, labelled as one, cited as the third largest of the sixteen intervals in that row. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "15,311",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "MEASURED AT THE VERIFIER'S DESK ON 2026-12-05 as the byte length of the workbook as served, re-fetched from this runner and confirmed at 15,311 bytes with the sha256 above. It appears as digits in the English body and NOT in the Arabic body, because the Arabic composition spells the figure out in words. NOT A FIGURE ABOUT EDUCATION - it is a property of the fetch."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "67",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "COUNTED AT THE VERIFIER'S DESK ON 2026-12-05 from the workbook's own xl/sharedStrings.xml: 67 shared-string items, counted by parsing that part with the Python standard library. NOT A FIGURE ABOUT EDUCATION - it is a count of a file's internal parts."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "13,772",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's shorter 'Student Enrolment(1) by Level of Education' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publication-stat/figures/enrol-by-level.xlsx",
+      "provenance": "MEASURED AT THE VERIFIER'S DESK ON 2026-12-05 as the byte length of the shorter workbook as served, re-fetched from this runner at 13,772 bytes with sha256 a196f8384f8c3baaf8ec013e6de300e9824d8d681c0e5df33deb494c99fe2d9d, byte-identical to the readings of 2026-12-04 and of the commissioning run. NOT A FIGURE ABOUT EDUCATION - a property of the fetch."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "344,710",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's English front page at https://www.edb.gov.hk/en/",
+      "provenance": "MEASURED AT THE VERIFIER'S DESK ON 2026-12-05 at 17:36 Dubai time as the byte length of the Bureau's English front page as served to this runner, 344,710 bytes with sha256 55804f5aed5af63a73128d85b23a5ab68d6de224e693ab8c7950b9e14fe24132. Three consecutive fetches inside that run returned the identical digest; the figure is declared in the annotation as that reading's own, because it is the THIRD different byte length this one URL has served this operation. NOT A FIGURE ABOUT EDUCATION - a property of the fetch, and the annotation now says the digest is one too."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "344,089",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's English front page at https://www.edb.gov.hk/en/",
+      "provenance": "QUOTED FROM THIS DESK'S OWN EARLIER READING of the same URL on the morning of 2026-12-05, recorded in the commissioning run's brief and re-stated in the annotation as a reading rather than as a fact about the page. It no longer reproduces: see the 344,710 row. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "55,075",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's English front page at https://www.edb.gov.hk/en/",
+      "provenance": "QUOTED FROM THIS DESK'S OWN READING of the same URL on 2026-12-04, recorded in Edition 07's slate recon and carried into the annotation expressly as a disagreement with the later readings. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "24,493",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's English front page at https://www.edb.gov.hk/en/",
+      "provenance": "MEASURED AT THE COMMISSIONING DESK ON 2026-12-05 as the character count of the text extracted from the front page, and declared in the annotation as that extractor's own figure. An independent extractor at the Verifier's desk returned 27,598 characters from the 344,710-byte reading, which is a measurement of the tag-stripping and not of the page. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "24,491",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's English front page at https://www.edb.gov.hk/en/",
+      "provenance": "QUOTED FROM THIS DESK'S OWN READING of 2026-12-04, the character count of the text extracted from the front page that day, carried into the annotation only to state the two-character difference against 24,493 behind a six-fold difference in bytes. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "282,109",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Figures and Statistics' index at https://www.edb.gov.hk/en/about-edb/publications-stat/figures/index.html",
+      "provenance": "MEASURED AT THE COMMISSIONING DESK ON 2026-12-05 as the byte length of the Bureau's 'Figures and Statistics' index page as served. That page is cited only to establish that the two workbooks are published by the Bureau on its own site rather than reached by guessing an address, and NO FIGURE IN EITHER EDITION IS TAKEN FROM IT. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "163",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's 'Student Enrolment(1) by Level of Education and Sex' workbook at https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+      "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #163, cited in the Arabic annotation beside the statement that the fourteen-year bound is the register's own 'N.A.' and not a silence found by a sweep. It is readable at agents/guidebook/INDEX.md section 3. NOT A FIGURE ABOUT EDUCATION - it is a reference to this operation's own register of rulings, read as a quantity by the digit boundary (#114)."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "86",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's English front page at https://www.edb.gov.hk/en/",
+      "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #86, cited in both annotations where the Secretary for Education's gender is declared as this edition's determination of 2026-12-05 rather than as a reading of any register. Readable at agents/guidebook/INDEX.md section 3. NOT A FIGURE ABOUT EDUCATION - a reference to this operation's own ruling register."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

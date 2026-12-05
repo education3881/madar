@@ -4828,9 +4828,7 @@
    "url": "https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
-    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:ar"
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
    ],
    "observed": "2026-12-05",
    "status": 200,
@@ -4873,102 +4871,6 @@
      "verdict": "absent"
     },
     {
-     "token": "In mathematics, boys outperformed girls on average mean scores (by 13 score points), as well as at both extremes of the ",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "Only in the Palestinian Authority the gender gap is reversed",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "The widest gaps in science performance in favour of girls (about 20 score points or more) were observed in North Macedon",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "In seven countries/economies, the highest-performing girls outperformed the highest-performing boys",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "In the Kurdistan Region (Iraq) and the Palestinian Authority, they did so by more than 23 score points",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "In Croatia, Finland, the Palestinian Authority and Slovenia, the weakest-performing girls outperformed the weakest-perfo",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "The widest gaps in reading performance in favour of girls (45 score points or more) were observed in Finland, Greece, Ma",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "girls performed slightly above boys in science by one score point on average across OECD countries",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "in 54 out of the 89 countries/economies with available data",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "Statistically significant differences are shown in a darker tone (see Annex A3)",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "Palestinian Authority",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "PISA 2025 figures and tables in Chapter 2",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
      "token": "نتائج بيزا 2025",
      "verdict": "script-mismatch",
      "token_script": "arabic"
@@ -4982,14 +4884,6 @@
      "token": "يُسمّي سبعةَ أنظمةٍ في مجموعه",
      "verdict": "script-mismatch",
      "token_script": "arabic"
-    },
-    {
-     "token": "Countries and economies are ranked in descending order of the score-point difference for the mean in science related to ",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
     }
    ],
    "state": "partial"
@@ -5940,6 +5834,106 @@
     }
    ],
    "state": "absent"
+  },
+  {
+   "url": "https://www.edb.gov.hk/attachment/en/about-edb/publication-stat/figures/enrol-by-level.xlsx",
+   "pieces": [
+    "2026-12-05-hong-kong-enrolment-one-level-crosses:en",
+    "2026-12-05-hong-kong-enrolment-one-level-crosses:ar"
+   ],
+   "observed": "2026-12-05",
+   "status": 200,
+   "note": "",
+   "ctype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://www.edb.gov.hk/attachment/en/about-edb/publications-stat/figures/enrol-by-level-sex_EN.xlsx",
+   "pieces": [
+    "2026-12-05-hong-kong-enrolment-one-level-crosses:en",
+    "2026-12-05-hong-kong-enrolment-one-level-crosses:ar"
+   ],
+   "observed": "2026-12-05",
+   "status": 200,
+   "note": "",
+   "ctype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://www.edb.gov.hk/en/",
+   "pieces": [
+    "2026-12-05-hong-kong-enrolment-one-level-crosses:en",
+    "2026-12-05-hong-kong-enrolment-one-level-crosses:ar"
+   ],
+   "observed": "2026-12-05",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "latin:19988",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Welcome to the web page of the Education Bureau",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Dr Choi Yuk-lin, JP",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Secretary for Education",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.edb.gov.hk/en/about-edb/publications-stat/figures/index.html",
+   "pieces": [
+    "2026-12-05-hong-kong-enrolment-one-level-crosses:en",
+    "2026-12-05-hong-kong-enrolment-one-level-crosses:ar"
+   ],
+   "observed": "2026-12-05",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "latin:19513",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Figures and Statistics",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.education.gov.za/Portals/0/Documents/Reports/2024/TIMSS%202024.pdf",

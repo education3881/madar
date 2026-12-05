@@ -108,7 +108,7 @@ sources:
     url: "https://www.edb.gov.hk/en/about-edb/publications-stat/figures/index.html"
 hero:
   src: "/stills/2026-12-05-hong-kong-enrolment-one-level-crosses.svg"
-  alt: "PENDING - cell 7"
+  alt: "خمسةٌ وستّون خطًّا قصيرًا تمتدّ من قائمٍ باهتٍ هو الصفر، خطٌّ لكلِّ عامٍ دراسيٍّ يقسمه السِّجلُّ على الجنس. الخطوطُ الواحدُ والخمسون لمستويات المدرسة الثلاثة تمتدّ كلُّها يمينًا، والخطوطُ الأربعةَ عشرَ لما بعد المدرسة تمتدّ كلُّها يسارًا وهي البرتقاليّةُ وحدها. ولا خطَّ يعبُر القائم."
   caption: "سكون · الصورة الثابتة · هونغ كونغ"
 approved: false
 ---

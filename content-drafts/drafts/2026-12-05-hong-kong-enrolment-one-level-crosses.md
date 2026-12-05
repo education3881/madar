@@ -28,7 +28,7 @@ sources:
     url: "https://www.edb.gov.hk/en/about-edb/publications-stat/figures/index.html"
 hero:
   src: "/stills/2026-12-05-hong-kong-enrolment-one-level-crosses.svg"
-  alt: "PENDING - cell 7"
+  alt: "Sixty-five short lines run out from a faint zero upright, one for each school year the register splits by sex. The fifty-one lines of the three school levels all reach right; the fourteen post-secondary lines all reach left and are the only orange ones. None crosses the upright."
   caption: "سكون · The Still · Hong Kong"
 approved: false
 ---
