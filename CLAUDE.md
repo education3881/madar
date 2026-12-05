@@ -21,13 +21,25 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **TWO ROWS ARE IN
-   FLIGHT AS OF THE 2026-12-04 MORNING CONTENT RUN, AND BETWEEN THEM THEY COVER BOTH REMAINING DAYS OF THE
-   EDITION'S WINDOW WITH NO SLACK AT ALL — `2026-12-03-lebanon-pisa-2025-decade-without-three-years` AT **7 OF
-   8**, OWING NOTHING BUT ITS FLAG, ITS BILL OF 53 TOKENS MEASURED AT CELL 6 AND PAID AND PROVED AT CELL 7 ON
-   A FLAGS-FLIPPED SCRATCH TREE PREDICTING 423 AND 299, AND **HELD DELIBERATELY TO COVER 2026-12-05**; AND
-   `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` AT **7 OF 8**, OWING NOTHING BUT ITS FLAG, TAKEN
-   **FROM NOTHING TO SEVEN OF EIGHT IN ONE DAY** TO COVER **2026-12-06**, THE WINDOW'S LAST DAY — which
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THE BOARD IS TWO ROWS AS OF THE 2026-12-05 MORNING CONTENT RUN, AND THE COUNT NOW COMES FROM
+   `_STANDING_LEDGER.md`'s OWN TABLE RATHER THAN FROM THIS SENTENCE — the repair this clause has
+   prescribed for itself twice and is finally applying.** Read the rows for which pieces are at which
+   cell; what belongs here is the JUDGMENT beside them. **The judgment: Malaysia at 7 of 8 covers
+   2026-12-06, the window's last day, and it has EXACTLY ONE permissible reciprocal rail — Georgia, at 3 —
+   so that flip has NO MARGIN AT ALL, and any run that spends Georgia's room before 12-06 strands the
+   edition's last day. The 12-05 Lebanon flip wrote three rails and deliberately spent none of it.**
+   `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal` at 5 of 8 is the board's only slack.
+   **THE FOURTEENTH CORRECTION OF THIS ONE CLAUSE IN NINE DAYS, AND THE FIRST THAT MAKES IT SHORTER.**
+   The thirteen before it each added a sentence explaining why the last one was wrong; the clause has now
+   been wrong on arrival fourteen times, which has stopped being a staleness problem and become a
+   measurement — a three-part predicate about work in flight goes stale at the speed of the work, and
+   under a directive that ships daily that speed is hours. *(It read `TWO ROWS ARE IN FLIGHT AS OF THE
+   2026-12-04 MORNING CONTENT RUN … Lebanon AT 7 OF 8 … HELD DELIBERATELY TO COVER 2026-12-05; AND
+   Malaysia AT 7 OF 8 … TO COVER 2026-12-06, THE WINDOW'S LAST DAY` until the 2026-12-05 morning content
+   run SHIPPED Lebanon as Edition 06's FIFTEENTH. **And it was wrong on a FOURTH thing from the moment it
+   was written:** a third row, the Palestine piece above, was commissioned and taken to 5 of 8 by the
+   12-04 EVENING run, and this sentence never knew it existed — so the clause undercounted the board while
+   its own next paragraph worried about the floor of three.)* — which
    **BREAKS THE CEILING THIS CLAUSE RECORDED HOURS EARLIER.** *(It read `AT **5 OF 8** … STOPPED THERE BY
    RULE RATHER THAN BY TIME, BECAUSE CELL 6 IS THE VERIFIER AND MUST BE A DIFFERENT RUN (2026-09-06) — the
    exact trajectory the Lebanon row ran one day earlier, commission to Arabic gate in a single run, which is
@@ -402,7 +414,27 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last
-   piece to ship is `2026-12-02-gcc-three-ministries-none-of-eleven-tables` on 2026-12-04**, *Three
+   piece to ship is `2026-12-03-lebanon-pisa-2025-decade-without-three-years` on 2026-12-05**, *A decade,
+   and the three years the report will not compare* / «عقدٌ من الزمن، وثلاثُ سنواتٍ لا يقارنها التقرير» —
+   Edition 06's **FIFTEENTH**, shipped by the morning content run with **ZERO RED GATES on the first build
+   with the flags already flipped, the FIFTH CONSECUTIVE FLIP TO COST NOTHING AT THE GATE**, landing at
+   exactly the **423 and 299** its cell-7 scratch tree had predicted the day before. All THREE permissible
+   reciprocal rails were written in the flip commit, both editions — Kurdistan 5 to 6, Uruguay 5 to 6, and
+   `2026-07-07-lebanon-crisis-schooling` 2 to **3**, the same country 149 days earlier — which is the
+   12-04 gate limb paid at three times its minimum. **AND ITS GATE FOUND A DEFECT IN THREE SERVED
+   ARTEFACTS, ALL OF THEM ASSET PROSE:** the still's `<desc>` and both editions' `hero.alt` said the four
+   uprights stand at the years' spacing *so the gap between the third and the fourth is the narrowest* —
+   and the uprights are at x = 160, 424, 776, 1040, so the gaps are **264, 352 and 264** and the third is
+   EQUAL to the first. The spacing is exactly **88 pixels to the year**, 3, 4 and 3; the superlative is
+   the one relation the drawing does not hold. *The drawing was RIGHT and the sentence about it was wrong
+   — it renders all twelve of CRDP's published figures on ONE scale at 2.5 px per score point with ONE
+   common origin — so believing the sentence would have bent a true chart to fit a false description of
+   itself.* **THIRD CELL 8 IN FOUR DAYS TO FIND A DEFECT IN A STILL OR A CARD** (Georgia's wrong ordinal
+   12-02, Malaysia's missing `hero:` block 12-04), and the class is now stable: **an asset's description
+   is the only served prose in this pipeline that NO editorial cell is pointed at** — cells 3, 5 and 6
+   test the body against the registers and nothing tests a `desc` against the drawing. Gate:
+   `content-drafts/verdicts/2026-12-05-lebanon-pisa-2025-decade-without-three-years-publish-gate.md`.
+   Before it, `2026-12-02-gcc-three-ministries-none-of-eleven-tables` on 2026-12-04, *Three
    ministries, and none of the eleven tables* / «ثلاثُ وزاراتٍ، ولا واحدٌ من الجداول الأحد عشر» — Edition
    06's **FOURTEENTH**, shipped by the morning content run with **ZERO RED GATES on the first build with the
    flags already flipped, the FOURTH CONSECUTIVE FLIP TO COST NOTHING AT THE GATE**, landing at exactly the
@@ -489,9 +521,12 @@ Read on every run, in this order:
    and `2026-11-26-jordan-pisa-2025-counts-from-2022` and `2026-11-26-pisa-2025-three-lists-of-risers` on
    2026-11-26 — **so the directive's floor of one a day has been met on all SEVEN days this edition has
    existed, and exceeded on THREE of them — the last of those three by serving THREE.** Edition 06 stands at
-   **14 of 6 — THE FLOOR EXCEEDED BY EIGHT, THE
-   DIRECTIVE'S TARGET OF SEVEN PASSED BY SEVEN, AND THE FOURTEENTH SHIPPED ON 2026-12-04 WITH TWO DAYS OF
-   WINDOW LEFT AND BOTH OF THEM COVERED BY THE TWO ROWS IN FLIGHT** — *(it read `13 of 6 … THE TENTH,
+   **15 of 6 — THE FLOOR EXCEEDED BY NINE, THE
+   DIRECTIVE'S TARGET OF SEVEN PASSED BY EIGHT, AND THE FIFTEENTH SHIPPED ON 2026-12-05 WITH ONE DAY OF
+   WINDOW LEFT AND THAT DAY COVERED BY THE ONE ROW THAT OWES ONLY ITS FLAG** — *(it read `14 of 6 … THE
+   FOURTEENTH SHIPPED ON 2026-12-04 WITH TWO DAYS OF WINDOW LEFT AND BOTH OF THEM COVERED BY THE TWO ROWS
+   IN FLIGHT` until the 2026-12-05 morning content run, and the count line has now moved on TEN of the
+   edition's ten days; it read `13 of 6 … THE TENTH,
    ELEVENTH AND TWELFTH ALL SHIPPED ON 2026-12-02 WITH FOUR DAYS OF WINDOW LEFT` until the 2026-12-04
    morning content run, and the count line has now moved on nine of the edition's nine days; it read
    `11 of 6 … THE TENTH AND ELEVENTH BOTH SHIPPED` until the third ship of the same evening,
