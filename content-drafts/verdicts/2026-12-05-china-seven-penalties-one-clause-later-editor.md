@@ -166,9 +166,29 @@ finding about the ministry.
 1. **The minister's name and post are QUOTED, not transliterated** — «هواي جينبنغ» and
    «وزير التربية والتعليم» from `ar.moe.gov.cn`, and the ministry's own Arabic name
    «وزارة التربية والتعليم بجمهورية الصين الشعبية». Nothing else from that page.
-2. **No gendered construction for the minister in the Arabic.** No register read today prints a gendered
-   title, pronoun or morpheme for him; #86 clause 2 therefore binds the composer as it binds the drafter,
-   and the hand-off's `0 of 1` is a limit on the Arabic and not only a note about the English.
+2. **THE GENDER IS READ OFF THE REGISTER, AND THIS CELL CORRECTS CELL 2'S HAND-OFF LINE ON IT.** Cell 2
+   declared `named humans — gender read from register: 0 of 1` and that is **wrong**. It is **1 of 1**, and
+   the register that answers is the Arabic one: `ar.moe.gov.cn` prints the post as **«وزير التربية
+   والتعليم»**, the masculine form, and **«وزيرة» occurs zero times on the page**. *This is #86 clause 1 as
+   amended by #134 — a morpheme the register prints — and not clause 2's declaration by this desk.*
+
+   **And the asymmetry is the finding: the gender is readable in exactly ONE of the ministry's three
+   languages, and it is the one this publication also composes in.** The Chinese carries none — `部长`
+   and `怀进鹏` have no gender morpheme by construction. The English carries none either: its only
+   occurrence of the name is the headline *Huai Jinpeng meets with Russian education minister*, with **no
+   pronoun, no honorific and no gendered title anywhere on the page**, checked for ` he `, ` his `, ` him `,
+   `Mr` and finding none.
+
+   *Ruling #112 found that the Arabic edition's incapacity to carry a quoted SENTENCE is structural, which
+   makes it the forced control for a NAME and a poor one for evidence. This is the mirror: Arabic's
+   grammatical gender makes the Arabic register the ONLY one of three that can answer #86 without a
+   declaration, and the two registers a desk would reach for first are both silent.*
+
+   **So the Arabic composition uses masculine agreement throughout, and it is quoted rather than
+   determined.** The composer takes it from the post's own printed form and takes **nothing** from the
+   biography that surrounds it: the page's masculine pronoun and masculine verb sit in sentences about
+   birth month, ethnicity and party membership, and those sentences stay out of both editions. *Reading a
+   grammatical property off a sentence is not publishing the sentence.*
 3. **The instrument's title is rendered by the composer with the Chinese beside it**, per the brief's §7.7.
    This publication's English rendering is its own and the Arabic one will be too; neither may be presented
    as the ministry's.
