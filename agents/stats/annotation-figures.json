@@ -5869,6 +5869,691 @@
       ],
       "annotation": "the piece's sources[] entry for https://www.moe.gov.my/menteri-dan-timbalan-menteri",
       "provenance": "NOT A QUANTITY ABOUT THE WORLD. This publication's own ruling number #86, cited four times in the Arabic minister entry, which carries the two gender determinations that ruling governs and declares the undated one as this edition's own."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "27",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture",
+      "provenance": "A DATE, '27 تشرين الثاني/نوفمبر 2026', written in the Arabic entry in the Arabic month form that licence (a)'s English month list cannot see. NOT a figure about education; it is the date www.oecd.org began refusing this runner, and it is the same date the English entry prints as 2026-11-27."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "30",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture",
+      "provenance": "A THRESHOLD IN THE CHAPTER'S OWN QUOTED PROSE: 'the weakest-performing girls outperformed the weakest-performing boys by more than 30 score points', in Croatia, Finland, the Palestinian Authority and Slovenia. A FIGURE ABOUT EDUCATION, quoted and not computed, and the four-system set reproduces exactly from the workbook's 10th-percentile column at the Verifier's desk."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "38",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://www.moe.edu.ps/c/30862",
+      "provenance": "A fragment of the timestamp the announcement prints for itself, 'آخر تحديث: 02/12/2026 الساعة: 18:37:38' - the seconds. NOT a figure about education; it is a clock reading the date licence does not reach."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "51",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "The number of SHEETS in the workbook, counted from workbook.xml at the Verifier's desk and partitioned there without remainder: 13 numbered Tables, 23 numbered Figures, 10 'o' Tables, 3 'o' Figures, 'TOC' and 'About this file'. NOT a figure about education; it is a property of a file."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "140",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. The ROW NUMBER of the Palestinian Authority's record in the 'Figure I.2.18' sheet, cited in the Arabic entry so a reader can re-open the cell by reference. NOT a figure about education: a spreadsheet coordinate."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "163",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "NOT A QUANTITY ABOUT THE WORLD. This publication's own ruling number #163, cited because a first sweep at the Verifier's desk was scoped to column A and reported Tables I.2.1 and I.2.4 as having no Palestinian Authority row, when both carry the system name in column C."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "2.5",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "A FRAGMENT OF A TABLE IDENTIFIER, 'I.2.5', cut out of the enumeration of the four tables with no Palestinian Authority row. NOT a quantity at all; #114's digit boundary over-collecting, the GCC and Malaysia rows' class exactly."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "200",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "An HTTP STATUS CODE, returned by stat.link for the workbook after its redirect, re-observed independently on 2026-12-05. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "260",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://www.moe.edu.ps/homemoe",
+      "provenance": "The characters of extracted text served by the ministry's landing page at www.moe.edu.ps, one link out from the register cited here. NOT a figure about education; it is a reachability measurement about this runner."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "301",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "An HTTP STATUS CODE, the single redirect stat.link serves before the .xlsx, re-observed on 2026-12-05. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "403",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture",
+      "provenance": "An HTTP STATUS CODE, www.oecd.org's refusal of this runner since 2026-11-27, which is why the chapter is read through an archive capture. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "517",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://www.moe.edu.ps/category/content/202265",
+      "provenance": "The characters of extracted text on that page, re-measured at a second desk on 2026-12-05 and identical. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "2.23",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture",
+      "provenance": "A FRAGMENT OF A FIGURE IDENTIFIER, 'I.2.23', cut out of the sentence enumerating the chapter's figure identifiers from I.2.1 to I.2.23. NOT a quantity at all."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "0.000",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.11', the Palestinian Authority's own row, top performers among disadvantaged students. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "0.002",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.8', the Palestinian Authority's own row, the change in the percentage of top performers in science, negative - the figure both editions report as 0.0. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "0.006",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.11', the Palestinian Authority's own row, top performers among advantaged students - and the same value appears for top-performing girls in 'Table I.2.13'. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "0.016",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.13', the Palestinian Authority's own row, top performers, boys, negative - the figure both editions report as 0.0. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "00970",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://www.moe.edu.ps/homemoe",
+      "provenance": "The international dialling code inside the same quoted telephone string. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "1,316",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://www.moe.edu.ps/homemoe",
+      "provenance": "The characters of extracted text on that register, re-measured at a second desk on 2026-12-05 and identical. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "1,916",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://www.moe.edu.ps/c/30862",
+      "provenance": "The characters of extracted text on that announcement, re-measured at a second desk on 2026-12-05 and identical. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "1.754",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.12', the Palestinian Authority's own row, the movement of the gender gap itself, negative, under the heading 'Gender gap (Boys - Girls)'. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "2.895",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.11', the Palestinian Authority's own row, low performers among disadvantaged students. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "4,072",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://www.moe.edu.ps/category/content/202265",
+      "provenance": "The wire length in bytes of the ministry's list of its ministers, 2026-12-04. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "41.54",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. THIS PUBLICATION'S OWN DIVISION, 10.74496 over 25.86932, expressed as a percentage and recomputed at the same desk. A FIGURE ABOUT EDUCATION, and a derivation rather than a published figure."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "5.441",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.10', the Palestinian Authority's own row, the change in the socio-economic gap, negative, under the heading 'Socio-economic gap'. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "5.818",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.6', the Palestinian Authority's own row, the change in reading between 2022 and 2025, negative. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "6,072",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://www.moe.edu.ps/c/30862",
+      "provenance": "The wire length in bytes of the ministry's Arab Mathematics Olympiad announcement, 2026-12-04. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "6.388",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.10', the Palestinian Authority's own row, the change for disadvantaged students, negative, under the heading 'Disadvantaged students'. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "6.560",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.13', the Palestinian Authority's own row, low performers, boys. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "7,602",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://www.moe.edu.ps/homemoe",
+      "provenance": "The wire length in bytes of the school-education sector register, 2026-12-04. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "7.597",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.11', the Palestinian Authority's own row, low performers among advantaged students. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "7.657",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.8', the Palestinian Authority's own row, the change in the percentage of low performers in science. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "7.735",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.13', the Palestinian Authority's own row, low performers, girls. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "11.829",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.10', the Palestinian Authority's own row, the change for advantaged students, negative, under the heading 'Advantaged students'. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "15.258",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.12', the Palestinian Authority's own row, the change in science for girls, negative, under the heading 'Girls'. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "16.942",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.6', the Palestinian Authority's own row, the change in science between 2022 and 2025, negative. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "17, -6",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture",
+      "provenance": "READ IN SERVED TEXT from the chapter's own Table I.2.6 row for the Palestinian Authority, the science and reading changes between 2022 and 2025 as the chapter prints them, fused into one token by the comma boundary. TWO FIGURES ABOUT EDUCATION. Both reproduce from the OECD workbook at -16.942 and -5.818."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "17.013",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.12', the Palestinian Authority's own row, the change in science for boys, negative, under the heading 'Boys'. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "17.765",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.6', the Palestinian Authority's own row, the change in mathematics between 2022 and 2025, negative. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "27,586",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://www.moe.edu.ps/homemoe",
+      "provenance": "The stored length in bytes of the same response, re-measured independently on 2026-12-05 at 27,586. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "32.873",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Figure I.2.18', the Palestinian Authority's 10th-percentile score-point difference, in the 'Significant' column. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "37.248",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Figure I.2.18', Slovenia's 10th-percentile score-point difference, the only one of the 89 wider than the Palestinian Authority's at that percentile. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "6, -12",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture",
+      "provenance": "READ IN SERVED TEXT from the chapter's own Table I.2.10 row, the changes for disadvantaged and advantaged students, fused by the comma boundary. TWO FIGURES ABOUT EDUCATION. Both reproduce from the OECD workbook at -6.388 and -11.829."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "1.20088",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Figure I.2.18', the sheet's own 'OECD average' row at the mean, in the 'Significant' column - the figure the chapter renders in prose as 'slightly above boys ... by one score point'. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "15, -17",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture",
+      "provenance": "READ IN SERVED TEXT from the chapter's own Table I.2.12 row, the changes in science for girls and for boys, fused by the comma boundary. TWO FIGURES ABOUT EDUCATION. Both reproduce from the OECD workbook at -15.258 and -17.013, with the column headings 'Girls' and 'Boys' read before the figures were trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "279,017",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture",
+      "provenance": "The WIRE length in bytes of the Internet Archive raw-replay response for the chapter, re-measured independently on 2026-12-05 and identical. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "2983200",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for https://www.moe.edu.ps/homemoe",
+      "provenance": "Part of the telephone number the register prints in its own contact block, '2983200 2(00970)', quoted as found. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "355.360",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.3', the Palestinian Authority's own row, the 'Explain Phenomena Scientifically' subscale. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "358.740",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.1', the Palestinian Authority's own row, its science mean, 359 as the chapter rounds it, and the same value the 'Table I.2.3' sheet carries. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "359.407",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.3', the Palestinian Authority's own row, the 'Evaluate Scientific Information for Decision Making' subscale. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "360.319",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.3', the Palestinian Authority's own row, the 'Evaluate Designs for Scientific Enquiry' subscale. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "393.452",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Table I.2.4', the Palestinian Authority's own row, its mean in computational problem solving. A FIGURE ABOUT EDUCATION. Every column heading above it was read before the figure under it was trusted."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "10.74496",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. THIS PUBLICATION'S OWN SUBTRACTION of two figures in that sheet, 36.61428 minus 25.86932, recomputed at the Verifier's desk on 2026-12-05 and labelled as a derivation in the body that carries its rounded form. A FIGURE ABOUT EDUCATION, and not the OECD's statistic."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "11.19301",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. THIS PUBLICATION'S OWN SUBTRACTION at the 90th percentile, 34.60568 minus 23.41267, recomputed at the same desk. A FIGURE ABOUT EDUCATION, and not the OECD's statistic."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "23.41267",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Figure I.2.18', the Kurdistan Region (Iraq)'s 90th-percentile score-point difference, the runner-up at that percentile. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "25.86932",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Figure I.2.18', the Kurdistan Region (Iraq)'s mean score-point difference, the second widest in favour of girls of the 89. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "34.60568",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Figure I.2.18', the Palestinian Authority's 90th-percentile score-point difference, in the 'Significant' column. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "36.61428",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Figure I.2.18', the Palestinian Authority's mean score-point difference in science, boys minus girls, in the 'Significant' column. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "2,426,000",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD PISA 2025 Volume I Chapter 2 capture",
+      "provenance": "The length in bytes of the same response AFTER gzip decoding, re-measured on 2026-12-05 and identical. NOT a figure about education."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "2.10 -6.388",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. A fused token: the tail of the table identifier 'I.2.10' and the first of that table's three figures, joined because the digit boundary does not know where an identifier ends. CARRIES ONE FIGURE ABOUT EDUCATION - the change for disadvantaged students in Table I.2.10."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "2.6 -16.942",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. The same fusion at 'I.2.6'. CARRIES ONE FIGURE ABOUT EDUCATION - the change in science between 2022 and 2025."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "20.0, -20.1",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. Two of the chapter's own eight widest science gaps in favour of girls, North Macedonia and Jordan, rounded to one decimal place from that sheet and fused into one token by the comma boundary. TWO FIGURES ABOUT EDUCATION. Read in the chapter's own printed sequence and confirmed ascending at the Verifier's desk."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "21.0, -22.2",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. Two of the chapter's own eight widest science gaps in favour of girls, Slovenia and Finland, rounded to one decimal place from that sheet and fused into one token by the comma boundary. TWO FIGURES ABOUT EDUCATION. Read in the chapter's own printed sequence and confirmed ascending at the Verifier's desk."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "23.5, -25.6",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. Two of the chapter's own eight widest science gaps in favour of girls, Mongolia and Bulgaria, rounded to one decimal place from that sheet and fused into one token by the comma boundary. TWO FIGURES ABOUT EDUCATION. Read in the chapter's own printed sequence and confirmed ascending at the Verifier's desk."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "25.9, -36.6",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. Two of the chapter's own eight widest science gaps in favour of girls, the Kurdistan Region (Iraq) and the Palestinian Authority, rounded to one decimal place from that sheet and fused into one token by the comma boundary. TWO FIGURES ABOUT EDUCATION. Read in the chapter's own printed sequence and confirmed ascending at the Verifier's desk."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "2.12 -15.258",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. The same fusion at 'I.2.12'. CARRIES ONE FIGURE ABOUT EDUCATION - the change in science for girls."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "36.61428, -32.873",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Figure I.2.18', the Palestinian Authority's mean and 10th-percentile differences, read as one token because the digit boundary fuses a comma-separated pair. TWO FIGURES ABOUT EDUCATION in one token, and the fusion is #114's under-collection recorded again. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "32.873000000000005",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. The IEEE-754 repr of cell B140 of the 'Figure I.2.18' sheet, quoted unrounded in the Arabic entry's cell-reference re-derivation to show the cell was read by reference and not by name. A FIGURE ABOUT EDUCATION, printed at the precision the file stores it."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "36.614280000000001",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. The IEEE-754 repr of cell D140 of the same sheet, quoted for the same reason. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "25.86932, -25.02333",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. From the sheet named 'Figure I.2.18', the Kurdistan Region (Iraq)'s mean and 10th-percentile differences, fused by the same comma boundary. TWO FIGURES ABOUT EDUCATION in one token. A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "34.60568 - 23.41267",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. The left-hand side of the same subtraction at the 90th percentile, recomputed at the Verifier's desk. TWO FIGURES ABOUT EDUCATION fused by the minus sign."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "36.61428 - 25.86932",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD Chapter 2 underlying-data workbook at https://stat.link/xgs41b",
+      "provenance": "READ AT THE VERIFIER'S DESK ON 2026-12-05 from the OECD's own Chapter 2 underlying-data workbook, re-fetched independently at 1,076,378 bytes with sha256 745b87d5fade4c7502a6fe788ec8f50e67f2922e7caeda6d72a749bf758e196e - byte-identical to the 2026-12-04 reading - and parsed from its raw sheet XML with the Python standard library by code written at that desk. The left-hand side of this publication's own subtraction, the Palestinian Authority's mean less the Kurdistan Region (Iraq)'s, recomputed at the Verifier's desk. TWO FIGURES ABOUT EDUCATION fused by the minus sign."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
