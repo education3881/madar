@@ -28,11 +28,34 @@ passed by eight, and the floor met on all TEN days this edition has existed.**
 | `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` | **7 of 8** | Owes nothing but its flag. **Exactly ONE permissible reciprocal rail** (Georgia) — no margin | **2026-12-06** |
 | `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal` | **7 of 8** | Owes nothing but its flag. **Exactly ONE permissible rail**. `edition: 6` — **its flip must NOT touch the edition registry** | **2026-12-07** |
 | `2026-12-05-hong-kong-enrolment-one-level-crosses` | **7 of 8** | Edition 07's FIRST piece. Eleven rails available across four targets. **Its cell 8 owes the registry move** | **2026-12-08** |
+| `2026-12-05-china-seven-penalties-one-clause-later` | **1 of 8** | **COMMISSIONED at the close of this run.** First piece ever on mainland China. Vocabulary paid at cell 1 | **2026-12-09** |
 | `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` | 2 of 8 | **PARKED to Edition 10** by the founder directive; costs no run time until 28 December | — |
 
-**Three rows, three days, one piece each, no slack at all — deliberate rather than thin.** A fourth row
-buys insurance against a failure, not a day of cover. The next commission's first uncovered day is
-**2026-12-09**.
+**FOUR rows, four days, one piece each — and the fourth was bought at the close of this run rather than
+left for tomorrow.** The three ahead of it owe nothing but their flags; the fourth owes seven cells and has
+four days and eight content runs to close them. **The next commission's first uncovered day is now
+2026-12-10.**
+
+## The fourth row, commissioned — China, cell 1
+
+`2026-12-05-china-seven-penalties-one-clause-later`, slate candidate I. **Ministry of Education Order No. 53
+enumerates SEVEN categories of administrative penalty** for unlawful off-campus training, the seventh
+deferring to other law and therefore an **open clause**; Article 2 fixes the population at **children aged
+three and over and school students**, the floor belonging to the child recruited and not to any penalty;
+Article 6 **enumerates nationally and designates provincially.** Beside it, the minister who signed the
+order published a signed article on basic education **three years and nine days later** which names
+off-campus training **exactly once** and carries `处罚`, `执法` and `查处` **zero** times, **with three
+controls firing at 9, 3 and 3.** The brief forbids every inference from that count.
+
+- **First piece ever commissioned on mainland China** — derived by searching the corpus, not remembered.
+- **The standing condition is met in BOTH of this publication's languages**, read direct today on the
+  ministry's own Arabic and English portals, so cell 4 will **quote** the minister's name rather than
+  transliterate it. #101's forced rendering dissolved rather than eased.
+- **No byte digest declared for any of its four registers**, under this run's own ruling #167: the spine's
+  measure moved 3.3× in a day between two desks and this desk cannot tell whether the document moved or
+  the extractions differ. **The ruling's first application is against this desk's own habit.**
+- Two doors closed to this desk today — a 25-second timeout and a 200 with 80 bytes — and **neither is
+  recorded as a finding**, because a timeout from this runner is a fact about this runner.
 
 ## This run's content job — Hong Kong, 4 of 8 → 7 of 8
 

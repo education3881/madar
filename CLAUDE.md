@@ -23,10 +23,21 @@ Read on every run, in this order:
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
    tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THE COUNT OF ROWS AND THEIR CELLS COMES FROM `_STANDING_LEDGER.md`'s OWN TABLES AND NOT FROM
    THIS SENTENCE.** Read the rows; what belongs here is the JUDGMENT beside them. **The judgment as of the
-   2026-12-05 DAILY run: three rows, one per day, each covering the next uncovered day and each owing
-   nothing but its flag — Malaysia 12-06, Palestine 12-07, Hong Kong 12-08. The board has no slack at all
-   and that is deliberate rather than thin: a fourth row buys a day only if it is commissioned, and the
-   next commission's first uncovered day is 2026-12-09.** **THE RAIL ROOM IS THE ASYMMETRY TO CARRY:
+   CLOSE of the 2026-12-05 DAILY run: FOUR rows, one per day, each covering the next uncovered day —
+   Malaysia 12-06, Palestine 12-07, Hong Kong 12-08, each owing nothing but its flag, and CHINA 12-09 at
+   one of eight. *(This clause read `three rows … the board has no slack at all and that is deliberate
+   rather than thin: a fourth row buys a day only if it is commissioned, and the next commission's first
+   uncovered day is 2026-12-09` until the SAME RUN commissioned it — **the SIXTEENTH correction of this
+   one clause in ten days, and the SECOND whose cause is entirely internal**, after the twelfth. The
+   fifteenth deleted the per-row cell states to stop the clause going stale at the speed of the work, and
+   it still went stale within the hour, because what moved this time was not a CELL but the SIZE OF THE
+   BOARD. A sentence that names a count of rows is a sentence about work in flight however few of its
+   properties it names — and the fifteenth's own last clause was an instruction to the next run, which
+   this run then followed, so the clause was made stale BY ITS OWN ADVICE. The honest form, if a later run
+   has turns for it: name no number here at all and let `_STANDING_LEDGER.md`'s rows be the count.)*
+   **The slack is now one day deep and it was bought rather than found: the fourth row is the first piece
+   this publication has commissioned on mainland China, and its brief forbids more sentences than it
+   licenses.** **THE RAIL ROOM IS THE ASYMMETRY TO CARRY:
    Malaysia has EXACTLY ONE permissible reciprocal rail (Georgia, at 3) and Palestine exactly one
    (`2026-07-07-gaza-education-continuity`, at 2), so neither flip has any margin and a run that spends
    either target's room before its day strands that day; Hong Kong has ELEVEN across four targets, because
