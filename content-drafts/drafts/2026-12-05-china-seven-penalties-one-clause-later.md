@@ -23,6 +23,8 @@ sources:
     url: "http://ar.moe.gov.cn/"
   - title: "Ministry of Education of the People's Republic of China - the ministry's own English portal, read in served text 2026-12-05 directly from this runner. http 200, 21,241 bytes on the wire, 2,496 characters of extracted text. NO BYTE DIGEST, per ruling #167. CITED FOR TWO SPANS: the page titles itself 'Ministry of Education of the People's Republic of China' and carries 'Huai Jinpeng' in a press-release headline. The English rendering of the ministry's name used in the body is the ministry's own, taken from here and not composed by this desk. NO FIGURE IN THIS PIECE IS TAKEN FROM THIS PAGE. The English rendering of the instrument's title, the Interim Measures for Administrative Penalties in Off-Campus Training, is THIS PUBLICATION'S OWN and is labelled as such in the body - no page read today prints an English title for Order No. 53."
     url: "http://en.moe.gov.cn/"
+  - title: "Ministry of Education of the People's Republic of China - 'Laws and Policies', the English register's own documents listing, READ IN FULL ACROSS ALL FOUR OF ITS PAGES at this desk 2026-12-05 directly from this runner. http 200 on every page: the landing page 13,421 bytes, 'index_1.html' 14,277, 'index_2.html' 13,744, 'index_3.html' 13,881. NO BYTE DIGEST, per ruling #167. ADDED AT THE EDITOR'S PASS, AND THE REASON IT IS HERE IS A DEFECT IT PREVENTED: the landing page lists TEN items and looks like the whole register, and the figure four is not in any served cell - it is 'var countPage = 4;' inside a client-side script that writes the pagination links with 'document.write'. A desk that read the first page and stopped would have published a population of ten (ruling #163: the first page of a JavaScript-paginated listing is not the listing). THE POPULATION, ENUMERATED AND NOT SEARCHED: 38 dated items, 38 distinct, the newest 'China issues action plan to improve basic education' dated 2023-08-31 and the oldest 'Provisions of the Ministry of Education of the People's Republic of China on t...' dated 1999-05-15. CITED FOR ONE ABSENCE AND THE ABSENCE IS BOUNDED BY THAT ENUMERATION: Ministry of Education Order No. 53 is not among the 38, and no one of the 38 titles contains 'off-campus', 'penalt', 'training' or 'tutor' - the four needles run over the titles AFTER the population was listed in full, as a check on the enumeration and not as a substitute for it. THE NEWEST ITEM IS DATED EIGHT DAYS AFTER THE ORDER'S SIGNATURE and is a different instrument. THE POPULATION'S UPPER BOUNDARY WAS TESTED AND NOT ASSUMED FROM THE SCRIPT THAT DECLARES IT: 'index_0.html', 'index_4.html' and 'index_5.html' each answer 302 with 138 bytes and carry no dated item, while the landing page and 'index_1' to 'index_3' each answer 200 with a full body - so four pages is the register's own boundary and not this desk's reading of a variable. THIS ENTRY SUPPORTS THE BODY'S STATEMENT THAT THE ENGLISH RENDERING OF THE ORDER'S TITLE IS THIS PUBLICATION'S OWN. It supports nothing else: no figure about Chinese schooling is taken from it, and it is NOT evidence that the ministry has published no English version of the order anywhere, only that this register's own documents listing does not carry one. AND A FIFTH DOOR IS RECORDED AS A FACT ABOUT THIS FETCH: 'http://en.moe.gov.cn/documents/' answers 200 with EIGHTY-TWO BYTES - a 200 is not an answer, a body is, which is the fourth address in three weeks to say so after 'moeys.gov.kh' at 266 bytes, 'gcc-sg.org' at 589 and this ministry's own 'jyb_sjzl/sjzl_zcfg/' at 80."
+    url: "http://en.moe.gov.cn/documents/laws_policies/"
 hero:
   src: "/stills/2026-12-05-china-seven-penalties-one-clause-later.svg"
   alt: "PENDING - cell 7"
@@ -33,13 +35,26 @@ approved: false
 The Ministry of Education of the People's Republic of China publishes a regulation on its own register
 under the number 中华人民共和国教育部令第53号 — Ministry of Education Order No. 53. Its title is
 《校外培训行政处罚暂行办法》, which this publication renders as the Interim Measures for Administrative
-Penalties in Off-Campus Training; no page read here prints an English title for it. The register files it
+Penalties in Off-Campus Training; the ministry's own English register does not print an English title for
+it, on the evidence of the thirty-eight items enumerated in this piece's sources rather than of a
+keyword search. The register files it
 under the information index `360A02-03-2023-0031-1`, names the issuing body as 中华人民共和国教育部, and
 classifies it as 部门规章 — a departmental regulation.
 
-It is six chapters and forty-four articles, 5,811 Chinese characters from the opening of its first chapter
-to the end of its last article. One of those articles is a list, and the list is why the rest is worth
-reading.
+It is six chapters and forty-four articles — the article headings run 第一条 to 第四十四条 with no gap and
+no repetition — and **5,811 Chinese characters** from the title line that heads its text to the end of its
+last article. Measured from the first chapter instead, leaving that title line out, it is 5,799; the
+twelve-character difference is the title itself, 校外培训行政处罚暂行办法. Both readings are published here
+because a length is only reproducible if its boundary is stated.
+
+One of those forty-four articles is a list, and the list is why the rest is worth reading.
+
+**Why read it now.** The order sets a date it takes effect and no date it stops. Three months ago, on 1
+September 2026, the man who signed it published a signed article on basic education on the same register,
+and that article names this order's subject **once** in 5,101 Chinese characters. Both documents answered
+this desk today. And a reader who comes to the ministry's own English register for the order will not find
+it: the English *Laws and Policies* listing was read in full here, across all four of its pages, and holds
+**thirty-eight items** dated from 15 May 1999 to 31 August 2023, of which this is not one.
 
 ## Four dates on one instrument
 
@@ -179,7 +194,8 @@ eighth of each other in length. Counted over that body at this desk:
 The last four rows are controls, and they are in the table for one reason. A search that finds nothing is a
 statement about the thing searched for, and the only way to show it is not a statement about the search is
 to run the same search for something else over the same characters. 教师, teacher, returns twenty. 处罚,
-the word that occurs **seventy-one times** in the order this man signed, returns none.
+the word that occurs **seventy-one times** in the order this man signed — seventy times in its articles and
+once more in its own title — returns none.
 
 The single occurrence is inside one sentence, and here it is whole:
 统筹落实“双减”政策和提升教育教学质量，强化学校育人主阵地作用，持续提升校外培训治理水平 — *implement the
@@ -194,8 +210,8 @@ for heavier 治理 of 超时学习、违规补课、频繁考试 — over-long s
 frequent testing — in order to reduce excessive academic burden on students.
 
 Two documents are two documents. One enumerates a ladder of penalties across forty-four articles; the
-other, signed by the same man three years later and almost exactly as long, names that ladder's subject
-once and uses none of its vocabulary. This publication reports both and joins them no further.
+other, signed by the same man three years later and within an eighth of its length, names that ladder's
+subject once and uses none of its vocabulary. This publication reports both and joins them no further.
 
 ## What is not here
 
