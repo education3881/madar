@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-04",
+ "observed": "2026-12-05",
  "registers": [
   {
    "url": "http://www.ccetkuwait.org",
@@ -67,14 +67,11 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-04",
+   "observed": "2026-12-05",
    "archived": true,
-   "archive_note": "200",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "archived",
    "snapshot": "2026-11-04",
-   "caused_by_us": true
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://almasdare.com/302388-2/",
@@ -732,14 +729,11 @@
     "2026-06-08-sierra-leone-tsc-teacher-matching:en",
     "2026-06-08-sierra-leone-tsc-teacher-matching:ar"
    ],
-   "observed": "2026-11-04",
+   "observed": "2026-12-05",
    "archived": true,
-   "archive_note": "200",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "archived",
    "snapshot": "2026-11-04",
-   "caused_by_us": true
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://github.com/fergal-turner/2025_SCUK_SLEIC_Results",
@@ -2100,6 +2094,19 @@
    "state": "archived"
   },
   {
+   "url": "https://stat.link/xgs41b",
+   "pieces": [
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:en",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:ar"
+   ],
+   "observed": "2026-12-05",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
    "url": "https://study.ekb.eg/",
    "pieces": [
     "2026-05-27-egypt-ekb-decade:en",
@@ -2348,9 +2355,9 @@
    "url": "https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:en",
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
-    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:ar"
    ],
    "observed": "2026-12-03",
    "archived": false,
@@ -3830,6 +3837,43 @@
    "state": "archived"
   },
   {
+   "url": "https://www.moe.edu.ps/c/30862",
+   "pieces": [
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:en",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:ar"
+   ],
+   "observed": "2026-12-05",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.moe.edu.ps/category/content/202265",
+   "pieces": [
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:en",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:ar"
+   ],
+   "observed": "2026-12-05",
+   "archived": true,
+   "snapshot": "2026-11-18",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.moe.edu.ps/homemoe",
+   "pieces": [
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:en",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:ar"
+   ],
+   "observed": "2026-12-05",
+   "archived": true,
+   "snapshot": "2026-11-18",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.moe.gov.bn/blog/2026/09/08/brunei-darussalam-in-pisa-2025/",
    "pieces": [
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
@@ -4271,6 +4315,7 @@
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:en",
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
@@ -4280,7 +4325,8 @@
     "2026-11-28-uruguay-pisa-2025-own-account:ar",
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar",
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar",
-    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar"
+    "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
    ],
    "observed": "2026-11-28",
    "archived": true,
