@@ -49,6 +49,7 @@ export const COUNTRY_AR: Record<string, string> = {
   Chile: 'تشيلي',
   Egypt: 'مصر',
   Ghana: 'غانا',
+  'Hong Kong (China)': 'هونغ كونغ (الصين)',
   India: 'الهند',
   Indonesia: 'إندونيسيا',
   Iraq: 'العراق',

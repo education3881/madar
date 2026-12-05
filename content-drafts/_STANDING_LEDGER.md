@@ -331,6 +331,35 @@ called unreachable yesterday is re-tested before it is called unreachable again 
 same directive. Its four repairs are made in the Ed10 lead-in week. Until then it is parked and costs no run
 time. Its cells are unchanged and its record below stands.
 
+## Edition 07 (China) · 7 to 13 December 2026 · founder directive of 2026-11-26
+
+**Opened on paper by the 2026-12-05 morning content run, two days before its window.** Slate:
+`content-drafts/recon/2026-12-04-ed07-slate.md`, nine candidates; reachability record:
+`content-drafts/recon/2026-11-29-ed07-china-reachability-first-party-read.md`. The eight cells are
+unchanged. **No piece here may ship before Monday 2026-12-07**, and the edition's registry row goes into
+`web/src/lib/editions.ts` with `status: 'current'` in the flip commit of whichever piece ships first, with
+Edition 06 moving to `'closed'` — it has fifteen pieces against a floor of six, so that move is owed and
+not conditional.
+
+**The scope rule binds every row here and is not negotiable: report what the state and its registers say,
+with named voices, and take no editorial posture on the political system.**
+
+| # | Piece | Brief | EN | Editor | AR | AR gate | Verifier | Still + og | Flag |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **One level where the girls outnumber the boys** · `2026-12-05-hong-kong-enrolment-one-level-crosses` | 2026-12-05, **and its table line was written AT CELL 1**, the fourth consecutive row to do so. Slate candidate F, which that file ranked strongest and called complete. **COMMISSIONED TO COVER 2026-12-08**, the first day no Edition 06 row covers. **AND ITS SPINE IS NOT THE SLATE'S:** the slate anchored the six-year four-level TOTALS workbook; this run opened that file and read row 29 of its own worksheet, *For Student Enrolment by Level of Education and Sex, please click here*, whose target in the sheet's relationship part serves a **SEVENTEEN-year series split by sex** — three times the span and a dimension the slate did not have. *A workbook's own hyperlinks are part of the register, and a recon that reads only its cells has read half of it; #163's family in its cheapest form, because a hyperlink is not a cell VALUE.* **VOCABULARY COST PAID AT CELL 1 RATHER THAN DISCOVERED AT CELL 8:** `web/src/lib/i18n-geo.ts` held no Arabic for this country, so `'Hong Kong (China)': 'هونغ كونغ (الصين)'` went in with the brief — the form the OECD chapter uses and the Lebanon body already serves — and `region: Asia` was checked against the thirteen pieces that carry it, where the brief's first draft said `East Asia`, which is not in the map and would have red `qa_geo_fields`. *The Iraq flip of 12-02 red `qa_ar_language` on exactly this class, because nothing before cell 8 builds the Arabic page.* | — | — | — | — | — | — | **1 of 8** |
+
+**The finding, so a later run need not re-derive it:** in all **51** level-years at pre-primary, primary
+and secondary the boys outnumber the girls; in all **14** comparable years at post-secondary the girls
+outnumber the boys, by between **+3.4** and **+12.3** thousand. The sexes never cross at the three school
+levels and never fail to cross at the fourth. **The comparable span is fourteen and not seventeen because
+the register prints `N.A.` for both sexes at post-secondary in 2009/10, 2010/11 and 2011/12 while
+publishing a Total for all three** — a number it serves and declines to split. Subordinate and capped: the
+totals peak in sequence, pre-primary 2015/16, primary 2019/20, secondary troughing 2022/23, and
+pre-primary's 2025/26 figure of **115.3** is the series low and **26.7 below its own first year**. **The
+brief FORBIDS the cohort sentence**: the register supplies no cohort, no births and no explanation, and a
+draft that explains why a level moved is cut at cell 3.
+
+
 ## In flight
 
 > **THE GATE DEPENDENCY WAS A THREE-DEEP CHAIN AND AS OF 2026-12-01 IT IS GONE. NEITHER REMAINING ROW
