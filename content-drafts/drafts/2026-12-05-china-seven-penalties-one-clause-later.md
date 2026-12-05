@@ -188,10 +188,11 @@ eighth of each other in length. Counted over that body at this desk:
 | 查处 investigate and handle | **0** |
 | 中小学 primary and secondary | 9 |
 | 治理 governance | 3 |
+| 学前 pre-school | 3 |
 | 教师 teacher | 20 |
 | 公平 fairness | 17 |
 
-The last four rows are controls, and they are in the table for one reason. A search that finds nothing is a
+The last five rows are controls, and they are in the table for one reason. A search that finds nothing is a
 statement about the thing searched for, and the only way to show it is not a statement about the search is
 to run the same search for something else over the same characters. 教师, teacher, returns twenty. 处罚,
 the word that occurs **seventy-one times** in the order this man signed — seventy times in its articles and
