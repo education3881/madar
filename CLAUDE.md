@@ -21,15 +21,20 @@ Read on every run, in this order:
    first) sets Editions 06 to 10, one a week, six pieces minimum each, one shipped every day. **It answers
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
-   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THE BOARD IS TWO ROWS AS OF THE 2026-12-05 MORNING CONTENT RUN, AND THE COUNT NOW COMES FROM
-   `_STANDING_LEDGER.md`'s OWN TABLE RATHER THAN FROM THIS SENTENCE — the repair this clause has
-   prescribed for itself twice and is finally applying.** Read the rows for which pieces are at which
-   cell; what belongs here is the JUDGMENT beside them. **The judgment: Malaysia at 7 of 8 covers
-   2026-12-06, the window's last day, and it has EXACTLY ONE permissible reciprocal rail — Georgia, at 3 —
-   so that flip has NO MARGIN AT ALL, and any run that spends Georgia's room before 12-06 strands the
-   edition's last day. The 12-05 Lebanon flip wrote three rails and deliberately spent none of it.**
-   `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal` at 5 of 8 is the board's only slack.
-   **THE FOURTEENTH CORRECTION OF THIS ONE CLAUSE IN NINE DAYS, AND THE FIRST THAT MAKES IT SHORTER.**
+   tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THE COUNT OF ROWS AND THEIR CELLS COMES FROM `_STANDING_LEDGER.md`'s OWN TABLES AND NOT FROM
+   THIS SENTENCE.** Read the rows; what belongs here is the JUDGMENT beside them. **The judgment as of the
+   2026-12-05 DAILY run: three rows, one per day, each covering the next uncovered day and each owing
+   nothing but its flag — Malaysia 12-06, Palestine 12-07, Hong Kong 12-08. The board has no slack at all
+   and that is deliberate rather than thin: a fourth row buys a day only if it is commissioned, and the
+   next commission's first uncovered day is 2026-12-09.** **THE RAIL ROOM IS THE ASYMMETRY TO CARRY:
+   Malaysia has EXACTLY ONE permissible reciprocal rail (Georgia, at 3) and Palestine exactly one
+   (`2026-07-07-gaza-education-continuity`, at 2), so neither flip has any margin and a run that spends
+   either target's room before its day strands that day; Hong Kong has ELEVEN across four targets, because
+   cell 1 did the arithmetic before the drafting.** **And the 12-07 flip must NOT touch
+   `web/src/lib/editions.ts`** — Palestine is an `edition: 6` piece shipping on Edition 07's opening
+   Monday, and the registry move belongs to the first piece OF the edition, which is Hong Kong on 12-08.
+   *A tag is not a deadline.*
+   **THE FIFTEENTH CORRECTION OF THIS ONE CLAUSE IN NINE DAYS, AND THE SECOND CONSECUTIVE ONE THAT MAKES IT SHORTER — the fourteenth deleted the count and this one deletes the per-row cell states too, leaving only what no table can hold.** *The fourteenth's repair worked and was incomplete in a way only its own next failure could show: it moved the COUNT to the ledger and kept naming each row's CELL, so it went stale within hours when the 12-05 daily took Hong Kong from 4 of 8 to 7 of 8 and the 12-05 morning run had already taken Palestine from 5 to 7. A sentence that names a cell is a sentence about work in flight however short it is.*
    The thirteen before it each added a sentence explaining why the last one was wrong; the clause has now
    been wrong on arrival fourteen times, which has stopped being a staleness problem and become a
    measurement — a three-part predicate about work in flight goes stale at the speed of the work, and
