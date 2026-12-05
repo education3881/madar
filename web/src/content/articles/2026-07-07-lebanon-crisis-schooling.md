@@ -11,6 +11,7 @@ type: curated
 related:
   - 2026-07-07-yemen-teacher-pay-continuity
   - 2026-06-16-vietnam-tuition-free-public-school
+  - 2026-12-03-lebanon-pisa-2025-decade-without-three-years
 contains_composites: false
 arabicVersion: 2026-07-07-lebanon-crisis-schooling
 sources:

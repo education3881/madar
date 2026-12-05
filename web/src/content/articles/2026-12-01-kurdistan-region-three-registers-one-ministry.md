@@ -16,6 +16,7 @@ related:
   - 2026-11-26-jordan-pisa-2025-counts-from-2022
   - 2026-11-28-mongolia-pisa-2025-second-cycle
   - 2026-11-27-uzbekistan-pisa-2025-only-in-students
+  - 2026-12-03-lebanon-pisa-2025-decade-without-three-years
 contains_composites: false
 arabicVersion: 2026-12-01-kurdistan-region-three-registers-one-ministry
 sources:

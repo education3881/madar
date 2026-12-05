@@ -14,6 +14,7 @@ related:
   - 2026-11-26-pisa-2025-three-lists-of-risers
   - 2026-11-28-mongolia-pisa-2025-second-cycle
   - 2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter
+  - 2026-12-03-lebanon-pisa-2025-decade-without-three-years
 contains_composites: false
 englishVersion: 2026-11-28-uruguay-pisa-2025-own-account
 sources:

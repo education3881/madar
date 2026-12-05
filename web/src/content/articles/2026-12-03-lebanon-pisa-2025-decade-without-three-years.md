@@ -36,9 +36,9 @@ sources:
     url: "https://www.crdp.org/"
 hero:
   src: "/stills/2026-12-03-lebanon-pisa-2025-decade-without-three-years.svg"
-  alt: "A paper-cream page in ink. Four very faint vertical hairlines stand across the page at the spacing of the years 2015, 2018, 2022 and 2025, so the gap between the third and the fourth is the narrowest. Three ink lines run left to right across them, each touching every upright at a short cross-mark; the three never cross one another, and each of them falls between the third upright and the fourth. Beneath them a long horizontal bracket, closed by a short upright at each end, spans the first upright to the last. Below that a second, much shorter bracket in warm kiln-orange, closed the same way, spans only the third upright to the last. Nothing else on the page is orange. Nothing is labelled and there are no numbers anywhere."
+  alt: "A paper-cream page in ink. Four very faint vertical hairlines stand across the page at the spacing of the years 2015, 2018, 2022 and 2025, eighty-eight pixels to the year, so the middle gap is the widest and the two outer gaps are equal. Three ink lines run left to right across them, each touching every upright at a short cross-mark; the three never cross one another, and each of them falls between the third upright and the fourth. Beneath them a long horizontal bracket, closed by a short upright at each end, spans the first upright to the last. Below that a second, much shorter bracket in warm kiln-orange, closed the same way, spans only the third upright to the last. Nothing else on the page is orange. Nothing is labelled and there are no numbers anywhere."
   caption: "سكون · The Still · Lebanon"
-approved: false
+approved: true
 ---
 
 There are two official accounts of how Lebanese fifteen-year-olds did in PISA 2025, and they are both
