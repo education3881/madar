@@ -1,6 +1,6 @@
 ---
 title: "One level where the girls outnumber the boys"
-dek: "Hong Kong's Education Bureau publishes enrolment by level and sex for seventeen school years. At pre-primary, primary and secondary the boys lead in every year. At post-secondary the girls lead in every year the file can split."
+dek: "Hong Kong's Education Bureau publishes enrolment by level and sex for seventeen years. At the three school levels the boys lead in all 51 pairs. At post-secondary the girls lead in all 14."
 date: 2026-12-05
 country: Hong Kong (China)
 region: Asia
@@ -34,10 +34,14 @@ approved: false
 ---
 
 Hong Kong's Education Bureau publishes a spreadsheet called *Student Enrolment(1) by Level of Education
-and Sex*. It is fifteen thousand bytes. It holds seventeen school years, four levels of education, and
+and Sex*. It is 15,311 bytes. It holds seventeen school years, four levels of education, and
 three rows for each year — male, female and total.
 
 Read in full, it says one thing twice, in opposite directions.
+
+Its last row is **2025/26**, the school year now running, and that row is why this is worth reading today.
+It is the third consecutive year in which the youngest level stands below where it stood in 2009/10, and
+it is the year in which the two oldest levels post rises that the Bureau itself marks **provisional**.
 
 ## The partition
 
@@ -177,7 +181,9 @@ is assembled, and it says so.
 ## What is not here
 
 The Bureau's own front page names **Dr Choi Yuk-lin, JP**, as **Secretary for Education**, in its welcome
-message, in the present tense. Neither that page nor either workbook comments on the figures above.
+message, in the present tense. That is the only named person this piece has, and the reason is the
+subject: neither that page nor either workbook comments on the figures above, and no official in Hong
+Kong is quoted here because none was found saying anything about this series.
 
 There is no commentary attached to this series at all — no accompanying note, no interpretation, no
 target. A reader gets four levels, seventeen school years, three rows for each year of which two are sexes, and
