@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Seven ink rules stack on the left. One upright crosses them near their right ends: six stop at it and the seventh runs past it and ends in open page. Far to the right a single shorter upright stands alone, with one orange mark across its middle.">
+  <desc>A paper-cream page in ink. On the left, seven horizontal rules stack one above another at equal intervals, all beginning at one common margin. A single upright crosses them near their right ends, and six of the seven stop at it. The seventh, the lowest of them, crosses that upright and runs on, ending in open page with no stop of any kind. On the right, far from the stack, one tall upright stands alone: its foot is level with the lowest of the seven rules, and its head is lower than the topmost of them, so it is a little shorter than the seven rules are tall. One short warm kiln-orange rule crosses that upright at its exact middle. Nothing else on the page is orange. One orange mark stands against seven ink rules. Nothing is labelled and there are no numerals anywhere.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <line x1="160" y1="120" x2="520" y2="120" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160" y1="180" x2="520" y2="180" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160" y1="240" x2="520" y2="240" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160" y1="300" x2="520" y2="300" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160" y1="360" x2="520" y2="360" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160" y1="420" x2="520" y2="420" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="160" y1="480" x2="700" y2="480" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="520" y1="120" x2="520" y2="480" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="1000" y1="164" x2="1000" y2="480" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="960" y1="322" x2="1040" y2="322" stroke="#D94F2A" stroke-width="3.2"/>
+</svg>

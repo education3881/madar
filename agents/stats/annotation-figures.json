@@ -6788,6 +6788,408 @@
       ],
       "annotation": "the piece's sources[] entry for the Education Bureau's English front page at https://www.edb.gov.hk/en/",
       "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #86, cited in both annotations where the Secretary for Education's gender is declared as this edition's determination of 2026-12-05 rather than as a reading of any register. Readable at agents/guidebook/INDEX.md section 3. NOT A FIGURE ABOUT EDUCATION - a reference to this operation's own ruling register."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "12,388",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for Ministry of Education Order No. 53, 《校外培训行政处罚暂行办法》, at http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+      "provenance": "MEASURED AS THE GZIP-ENCODED WIRE LENGTH of the order page. Recorded by this publication's own recon on 2026-12-04 and reproduced exactly at cell 6 on 2026-12-06 by fetching the same URL with an Accept-Encoding offer. It is cited here only to correct an earlier claim that this page had changed size: it had not, and this figure and the 40,824 beside it are one document measured on two sides of one transfer encoding. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "40,824",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for Ministry of Education Order No. 53, 《校外培训行政处罚暂行办法》, at http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+      "provenance": "MEASURED AS THE UNCOMPRESSED LENGTH of the same order page, by fetching it from this runner with no Accept-Encoding offer, on 2026-12-05 at the drafting desk and again on 2026-12-06 at cell 6. Both readings agree and both decode to one sha256. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "40824",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for Ministry of Education Order No. 53, 《校外培训行政处罚暂行办法》, at http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+      "provenance": "QUOTED FROM THE SERVER'S OWN RESPONSE HEADER, `Content-Length: 40824`, read from this runner on 2026-12-06. It is the same quantity as the 40,824 above, without the thousands separator, because it is reproduced as the header prints it. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "3.3",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for Ministry of Education Order No. 53, 《校外培训行政处罚暂行办法》, at http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+      "provenance": "THIS PUBLICATION'S OWN WITHDRAWN CLAIM, quoted inside the correction that withdraws it. The annotation previously reported a '3.3-fold difference' between the recon's reading and the draft's, and cell 6 on 2026-12-06 showed the two figures are not comparable. The figure is retained only so a reader can see what was corrected. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "6,242",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for Ministry of Education Order No. 53, 《校外培训行政处罚暂行办法》, at http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+      "provenance": "COUNTED AT THIS DESK as the number of CJK ideographs in the whole extracted text of the order page, on 2026-12-05 at the drafting desk and independently on 2026-12-06 at cell 6 with a separately written extractor. Both readings returned 6,242. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "6,656",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for Ministry of Education Order No. 53, 《校外培训行政处罚暂行办法》, at http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+      "provenance": "COUNTED AT THIS DESK as the total characters of the instrument's own span, from 第一章 总则 to the end of 第四十四条, on 2026-12-05 and reproduced at cell 6 on 2026-12-06. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "7,427",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for Ministry of Education Order No. 53, 《校外培训行政处罚暂行办法》, at http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+      "provenance": "COUNTED AT THIS DESK as the characters of extracted text from the order page, by the drafting desk's extractor on 2026-12-04 and 2026-12-05. It is a property of that extractor and is declared as such; a second extractor at the same desk returned 8,147 from identical bytes. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "8,147",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for Ministry of Education Order No. 53, 《校外培训行政处罚暂行办法》, at http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+      "provenance": "COUNTED AT THIS DESK on 2026-12-05 by a SECOND extractor over the same 40,824 bytes, and cited only to show that a character measure is this reading's own rather than a handle a reader can re-check. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "720",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for Ministry of Education Order No. 53, 《校外培训行政处罚暂行办法》, at http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+      "provenance": "ARITHMETIC AT THIS DESK: the difference between the two character counts above, 8,147 minus 7,427, stated in the annotation that reports both. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "167",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for Ministry of Education Order No. 53, 《校外培训行政处罚暂行办法》, at http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+      "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #167, read as a quantity by the digit boundary (#114). Readable at agents/guidebook/INDEX.md section 3. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "12,131",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the signed article on basic education dated 2026-09-01 at http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
+      "provenance": "MEASURED AS THE GZIP-ENCODED WIRE LENGTH of the 2026-09-01 article page. Recorded by this publication's own recon on 2026-12-04 and reproduced exactly at cell 6 on 2026-12-06. Cited to correct the same false movement as the order page's pair. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "30,808",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the signed article on basic education dated 2026-09-01 at http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
+      "provenance": "MEASURED AS THE UNCOMPRESSED LENGTH of the same article page, fetched from this runner with no Accept-Encoding offer on 2026-12-05 and again on 2026-12-06. Both decode to one sha256. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "5,310",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the signed article on basic education dated 2026-09-01 at http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
+      "provenance": "COUNTED AT THIS DESK as the CJK ideographs in the whole extracted text of the article, on 2026-12-05 and independently at cell 6 on 2026-12-06 with a separately written extractor. Both returned 5,310. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "5,689",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the signed article on basic education dated 2026-09-01 at http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
+      "provenance": "COUNTED AT THIS DESK as the total characters of the article's body span, from the byline 怀进鹏 through the end of the author note. The boundary is declared INCLUSIVE because cell 6 found on 2026-12-06 that the exclusive reading gives a different figure. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "6,119",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the signed article on basic education dated 2026-09-01 at http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
+      "provenance": "COUNTED AT THIS DESK as the characters of extracted text from the article page on 2026-12-05, by the drafting desk's extractor and declared as that extractor's reading. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "166",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the signed article on basic education dated 2026-09-01 at http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
+      "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #166, read as a quantity by the digit boundary (#114). Readable at agents/guidebook/INDEX.md section 3. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "1,376",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's Arabic portal at http://ar.moe.gov.cn/",
+      "provenance": "COUNTED AT THIS DESK as the Arabic-script characters in the extracted text of the ministry's Arabic portal, on 2026-12-05 and reproduced to the digit at cell 6 on 2026-12-06. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "1,757",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's Arabic portal at http://ar.moe.gov.cn/",
+      "provenance": "COUNTED AT THIS DESK as the characters of extracted text from the ministry's Arabic portal on 2026-12-05, declared as that extractor's reading. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "21,636",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's Arabic portal at http://ar.moe.gov.cn/",
+      "provenance": "MEASURED AS THE UNCOMPRESSED LENGTH of the ministry's Arabic portal, fetched from this runner on 2026-12-05 and reproduced to the byte at cell 6 on 2026-12-06. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "5,431",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's Arabic portal at http://ar.moe.gov.cn/",
+      "provenance": "MEASURED AT CELL 6 ON 2026-12-06 as the gzip-encoded wire length of the same Arabic portal page, recorded beside the uncompressed figure so that no later desk reads the pair as a change. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "134",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's Arabic portal at http://ar.moe.gov.cn/",
+      "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #134, read as a quantity by the digit boundary (#114). Readable at agents/guidebook/INDEX.md section 3. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "86",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's Arabic portal at http://ar.moe.gov.cn/",
+      "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #86, read as a quantity by the digit boundary (#114). Readable at agents/guidebook/INDEX.md section 3. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "2,496",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's English portal at http://en.moe.gov.cn/",
+      "provenance": "COUNTED AT THIS DESK as the characters of extracted text from the ministry's English portal on 2026-12-05. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "21,241",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's English portal at http://en.moe.gov.cn/",
+      "provenance": "MEASURED AS THE UNCOMPRESSED LENGTH of the ministry's English portal, fetched from this runner on 2026-12-05 and reproduced to the byte at cell 6 on 2026-12-06. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "4,968",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's English portal at http://en.moe.gov.cn/",
+      "provenance": "MEASURED AT CELL 6 ON 2026-12-06 as the gzip-encoded wire length of the same English portal page. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "13,421",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "MEASURED AS THE UNCOMPRESSED LENGTH of the 'Laws and Policies' landing page, fetched 2026-12-05 and reproduced to the byte at cell 6 on 2026-12-06. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "14,277",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "MEASURED AS THE UNCOMPRESSED LENGTH of 'index_1.html' of the same listing, fetched 2026-12-05 and reproduced to the byte at cell 6 on 2026-12-06. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "13,744",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "MEASURED AS THE UNCOMPRESSED LENGTH of 'index_2.html' of the same listing, fetched 2026-12-05 and reproduced to the byte at cell 6 on 2026-12-06. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "13,881",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "MEASURED AS THE UNCOMPRESSED LENGTH of 'index_3.html' of the same listing, fetched 2026-12-05 and reproduced to the byte at cell 6 on 2026-12-06. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "3,654",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "MEASURED AT CELL 6 ON 2026-12-06 as the gzip-encoded wire length of the 'Laws and Policies' landing page. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "3,558",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "MEASURED AT CELL 6 ON 2026-12-06 as the gzip-encoded wire length of 'index_1.html'. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "3,631",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "MEASURED AT CELL 6 ON 2026-12-06 as the gzip-encoded wire length of 'index_2.html'. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "3,816",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "MEASURED AT CELL 6 ON 2026-12-06 as the gzip-encoded wire length of 'index_3.html'. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "302",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "AN HTTP STATUS CODE, read from this runner on 2026-12-05 and again at cell 6 on 2026-12-06 for 'index_0.html', 'index_4.html' and 'index_5.html' of the same listing. It is the register's own answer and bounds the listing at four pages. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "138",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "MEASURED AS THE BODY LENGTH of each of those three 302 responses, identical on all three, read 2026-12-05 and reproduced at cell 6 on 2026-12-06. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "266",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "CARRIED FROM THIS PUBLICATION'S OWN EARLIER READING, recorded on 2026-12-01: 'moeys.gov.kh' answered 200 with a 266-byte 'Request Rejected' body. It is cited here as one member of a comparison and no claim about Cambodia rests on it in this piece. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "589",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "CARRIED FROM THIS PUBLICATION'S OWN EARLIER READING, recorded on 2026-12-02 for the GCC piece: 'gcc-sg.org' answered 200 with 589 characters of extracted text. Cited here as one member of the same comparison. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "80",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "MEASURED AT THIS DESK as the body length of 'http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/', read 2026-12-05 and reproduced at cell 6 on 2026-12-06, where the body was also read in full and found to be a client-side redirect rather than an empty page. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "21,575",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "MEASURED AT CELL 6 ON 2026-12-06 as the byte length of 'http://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/moe_418/', the target of that redirect, opened to establish that it carries no mention of off-campus training. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "300",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "A BOUND STATED AT THIS DESK on 2026-12-06, not a reading: both short bodies compared in that sentence measure under three hundred bytes, which is the point the sentence makes about byte length as a classifier. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "163",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #163, read as a quantity by the digit boundary (#114). Readable at agents/guidebook/INDEX.md section 3. NOT A FIGURE ABOUT EDUCATION."
+    },
+    {
+      "slug": "2026-12-05-china-seven-penalties-one-clause-later",
+      "token": "38",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
+      "provenance": "COUNTED AT THIS DESK by enumerating every dated item across all four pages of the 'Laws and Policies' listing, on 2026-12-05 and independently at cell 6 on 2026-12-06 with a separately written parser, both returning 38 items and 38 distinct. THIS IS THE ONE FIGURE IN THIS PIECE'S BILL THAT IS ABOUT EDUCATION: it is the size of a ministry's own English documents register, and the piece's claim that Order No. 53 is not among them is bounded by it."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
