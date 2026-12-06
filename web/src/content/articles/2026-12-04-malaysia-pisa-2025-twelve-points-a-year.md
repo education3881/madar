@@ -38,9 +38,9 @@ sources:
     url: "https://www.moe.gov.my/"
 hero:
   src: "/stills/2026-12-04-malaysia-pisa-2025-twelve-points-a-year.svg"
-  alt: "A paper-cream page in ink. On the left a single tall bracket stands upright, closed by a short horizontal rule at its top and at its foot, enclosing one unbroken span. On the right, held between two very faint vertical hairlines, six horizontal rules stack one above another at equal intervals, so that five equal gaps fill exactly the same height the bracket encloses. The five and the one are the same height and are never joined. Across the gap between them, at half the page's height, a warm kiln-orange rule runs in from the bracket and stops; a second orange rule of the same weight runs in from the stack and stops; a clear channel of cream is left between their two blunt ends. Nothing else on the page is orange. Nothing is labelled and there are no numerals anywhere."
+  alt: "A paper-cream page in ink. On the left a single tall bracket stands upright, closed by a short horizontal rule at its top and at its foot, enclosing one unbroken span. On the right, held between two very faint vertical hairlines, six horizontal rules stack one above another at equal intervals, so that five equal gaps fill exactly the same height the bracket encloses. The five and the one are the same height and are never joined. Across the gap between them, at half the page's height, a warm kiln-orange rule stands clear of the bracket and runs in toward the stack, then stops; a second orange rule of the same weight begins at the stack's own edge and runs in toward the bracket, then stops; a clear channel of cream is left between their two blunt ends. Nothing else on the page is orange. Nothing is labelled and there are no numerals anywhere."
   caption: "سكون · The Still · Malaysia"
-approved: false
+approved: true
 ---
 
 Somewhere in the OECD's performance chapter for PISA 2025, between a table and a figure, the report stops
