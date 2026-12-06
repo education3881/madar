@@ -73,11 +73,35 @@ const issueExcerpts: { ar: string; en: string }[] = [];
 // that edition; surface previous (closed) editions in the strip below.
 // ---------------------------------------------------------------------------
 const editionPieces = sortedAr.filter((p) => p.data.edition === currentEdition.number);
-const edNum = String(currentEdition.number).padStart(2, '0');
-const edLabelAr = `الإصدار ${currentEdition.number}`;
+/* Arabic-Indic numerals, and the reason this helper exists rather than a
+   literal. `SiteFooter.astro` has converted the edition number with
+   `toLocaleString('ar-EG')` since it was written, so the footer of this very
+   page serves «الإصدار ٠٦» — while the page body served 23 Latin numerals in
+   running Arabic text (18 edition numbers and 5 piece counts), each one beside
+   a period label the registry writes in Arabic-Indic. Measured on the LIVE
+   page at the 2026-12-06 weekly review, not inferred from the source. One
+   convention, honoured in one component and missed in this one: the same shape
+   as the 2026-10-25 slanted-Arabic defect, where a rule stated twice per
+   component never reached its third instance. */
+const arNum = (n: number): string => n.toLocaleString('ar-EG', { useGrouping: false });
+
+/* An Arabic count agrees with its counted noun by NUMBER: one takes the
+   singular, two the dual, three to ten the plural, and ELEVEN AND UP the
+   singular again. The previous code was `count === 1 ? 'مادة' : 'مواد'`, which
+   is right for the 6, 8 and 10 served today and wrong from eleven — and
+   Edition 06 enters this strip at SIXTEEN pieces the moment Edition 07 opens.
+   So this was not a hypothetical: it was a defect dated for tomorrow. */
+function piecesAr(count: number): string {
+  if (count === 1) return 'مادة واحدة';
+  if (count === 2) return 'مادتان';
+  if (count <= 10) return `${arNum(count)} موادّ`;
+  return `${arNum(count)} مادة`;
+}
+
+const edLabelAr = `الإصدار ${arNum(currentEdition.number)}`;
 /* إطار الصفحة ليس إطار قسم الإصدار. داخل القسم `edLabelAr` صحيح؛ على مستوى الصفحة لا.
    Growth, 2026-11-17 — والعنوان العربي لم يكن يدّعي إصدارًا أساسًا، فالنسختان كانتا متعارضتين. */
-const edPageLabelAr = hasOpenEdition ? edLabelAr : `أحدث إصدار ${currentEdition.number}`;
+const edPageLabelAr = hasOpenEdition ? edLabelAr : `أحدث إصدار ${arNum(currentEdition.number)}`;
 
 const previousEditions = editions
   .filter((e) => e.status === 'closed')
@@ -141,14 +165,29 @@ function editionPieceCount(n: number): number {
       <span class="section__meta" lang="ar" dir="rtl">{edLabelAr} · {currentEdition.periodAr}</span>
     </div>
 
+    {/* The Arabic twin of the English home's zero-piece branch, repaired at the
+        2026-12-06 weekly review for the same reason and in the same build.
+        It read «لم يصدر بعد عددٌ عربيٌّ مكتمل» — no complete Arabic edition has
+        been issued yet — and then sent the reader to the ENGLISH page, over a
+        corpus of 106 served Arabic pieces. That is worse than the English
+        defect it mirrors: the CHARTER says the Arabic edition is COMPOSED, not
+        translated, and this branch demoted it to a pending translation of the
+        English one. Composed fresh, not translated from the English repair.
+        True whether or not anything has ever shipped, so no second branch. */}
     {editionPieces.length === 0 && (
       <div class="placeholder">
         <p lang="ar" dir="rtl" class="placeholder__lead">
-          لم يصدر بعد عددٌ عربيٌّ مكتمل. حتى ذلك الحين، يمكنك قراءة المقالات الإنجليزية على
-          <a href={withBase('/')}>الصفحة الإنجليزية</a>.
+          لم يَصدُر من هذا الإصدار مقالٌ بعد.
         </p>
         <p lang="ar" dir="rtl" class="muted">
-          النسخةُ العربيّةُ من هذا الإصدار قيدُ الإعداد. سَتظهرُ هنا حالَ اكتمالِها.
+          {edLabelAr} · {currentEdition.periodAr}. تَظهرُ مقالاتُه هنا كلَّما اجتازَ واحدٌ منها
+          بوّابةَ التحرير، ولا يُنشَرُ مقالٌ قبل أن يجتازَها.
+          {previousEditions.length > 0 && (
+            <>
+              {' '}وكلُّ ما نشرته مدار موجودٌ في{' '}
+              <a href={withBase('/ar/editions/')}>أرشيف الإصدارات</a>.
+            </>
+          )}
         </p>
       </div>
     )}
@@ -195,24 +234,23 @@ function editionPieceCount(n: number): number {
       </div>
       <ul class="prev-editions__grid">
         {previousEditions.map((ed) => {
-          const n = String(ed.number).padStart(2, '0');
           const count = editionPieceCount(ed.number);
           return (
             <li class="prev-edition">
-              <a href={withBase('/ar/editions/')} class="prev-edition__link" aria-label={`الإصدار ${ed.number} — ${ed.periodAr}`}>
+              <a href={withBase('/ar/editions/')} class="prev-edition__link" aria-label={`الإصدار ${arNum(ed.number)} — ${ed.periodAr}`}>
                 <span class="prev-edition__cover">
                   <img
                     src={withBase('/covers/' + ed.cover)}
-                    alt={`مدار — غلاف الإصدار ${ed.number}`}
+                    alt={`مدار — غلاف الإصدار ${arNum(ed.number)}`}
                     loading="lazy"
                     width="160"
                     height="207"
                   />
                 </span>
                 <span class="prev-edition__meta" lang="ar" dir="rtl">
-                  <span class="prev-edition__num">الإصدار {ed.number}</span>
+                  <span class="prev-edition__num">الإصدار {arNum(ed.number)}</span>
                   <span class="prev-edition__period">{ed.periodAr}</span>
-                  <span class="prev-edition__count">{count} {count === 1 ? 'مادة' : 'مواد'}</span>
+                  <span class="prev-edition__count">{piecesAr(count)}</span>
                 </span>
               </a>
             </li>

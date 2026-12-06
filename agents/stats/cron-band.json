@@ -1,35 +1,35 @@
 {
-  "measured_at": "2026-11-29T14:39:30+00:00",
+  "measured_at": "2026-12-06T14:38:30+00:00",
   "offset_change": "2026-09-15",
   "per_workflow": {
     "madar-daily.yml": {
       "cron": "23 4 * * *",
-      "n": 75,
-      "min_h": 4.23,
-      "max_h": 10.55,
-      "median_h": 6.6,
-      "inside_four_hours": 0,
-      "earliest_date": "2026-10-17",
-      "latest_date": "2026-11-24"
+      "n": 81,
+      "min_h": 0.91,
+      "max_h": 23.53,
+      "median_h": 6.74,
+      "inside_four_hours": 1,
+      "earliest_date": "2026-12-04",
+      "latest_date": "2026-12-03"
     },
     "madar-weekly.yml": {
       "cron": "23 5 * * 0",
-      "n": 11,
+      "n": 12,
       "min_h": 4.32,
-      "max_h": 9.0,
-      "median_h": 6.08,
+      "max_h": 9.13,
+      "median_h": 6.3,
       "inside_four_hours": 0,
       "earliest_date": "2026-10-18",
-      "latest_date": "2026-11-29"
+      "latest_date": "2026-12-06"
     }
   },
   "all": {
-    "n": 86,
-    "min_h": 4.23,
-    "max_h": 10.55,
-    "median_h": 6.54,
-    "inside_four_hours": 0,
-    "earliest_date": "2026-10-17",
-    "latest_date": "2026-11-24"
+    "n": 93,
+    "min_h": 0.91,
+    "max_h": 23.53,
+    "median_h": 6.61,
+    "inside_four_hours": 1,
+    "earliest_date": "2026-12-04",
+    "latest_date": "2026-12-03"
   }
 }

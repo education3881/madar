@@ -174,14 +174,35 @@ function kickerFor(piece: typeof sorted[number], i: number): string {
       </div>
     </div>
 
+    {/* The zero-piece branch of the featured edition. It said "Pre-launch — the
+        publication has not yet published its first piece" and "when the Editor's
+        seed pieces are approved by the founder" from 2026-05-25 until the
+        2026-12-06 weekly review, and it was DEAD CODE for every one of those
+        195 days: an edition has never been 'current' with no pieces in it.
+        Monthly editions made that condition unreachable in practice. The
+        founder directive of 2026-11-26 made editions WEEKLY, so an edition now
+        opens every Monday and its first piece may not clear its gate until
+        later that day — which is the exact state this branch renders, and it
+        would have rendered three false sentences over a 106-piece corpus,
+        under a kicker reading "Current edition", one of them crediting the
+        founder with an approval the CHARTER says only the Editor makes.
+        Measured, not reasoned: the review built the tree with Edition 07 open
+        and empty and read the three sentences out of dist/index.html.
+        The wording below is true whether or not anything has ever shipped, so
+        there is no second branch to go stale — the lesson of the first one. */}
     {placeholder && (
       <div class="placeholder">
-        <p class="uppercase muted">Pre-launch</p>
-        <h2>The publication has not yet published its first piece.</h2>
+        <p class="uppercase muted">In composition</p>
+        <h2>This edition has not published its first piece yet.</h2>
         <p class="muted measure">
-          When the Editor's seed pieces are approved by the founder, they appear here.
-          Until then, this page is a deliberate blank — a reminder that nothing ships
-          before it passes the quality bar.
+          {edLabel} runs {currentEdition.periodEn}. Its pieces appear here as each one
+          clears the Editor's gate, and nothing ships before it does.
+          {previousEditions.length > 0 && (
+            <>
+              {' '}Everything Madār has published is in{' '}
+              <a href={withBase('/editions/')}>the editions archive</a>.
+            </>
+          )}
         </p>
       </div>
     )}
