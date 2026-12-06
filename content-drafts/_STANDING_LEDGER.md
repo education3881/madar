@@ -133,6 +133,57 @@ the day its own gate closes, tagged `edition: 6`. Slate: `content-drafts/recon/2
 
 **LEDGER DEFECT FOUND AND REPAIRED BY THE 2026-12-03 DAILY RUN: THE PIECE THAT SHIPPED TODAY HAD NO ROW IN THIS TABLE AT ALL.** `2026-12-01-kurdistan-region-three-registers-one-ministry` was commissioned, drafted, judged, composed in Arabic, Arabic-gated, verified, illustrated and PAID FOR across four runs, and was recorded in this file's prose sections at every step — while the edition's own numbered table ran 1 to 13 with the GCC row at 13 and Kurdistan nowhere. **So the table said the edition had thirteen pieces and the thirteenth was the one still held.** Repaired by inserting Kurdistan at 13 and renumbering GCC to 14. *The cause is that this row entered the board from another piece's cell 4 rather than from the slate, so no commissioning step ever wrote its table line; every later run updated the prose it could see and none counted the table. That is #57 pointed at this ledger: a table's rows are the population and the prose beside it is not.* **The eight-cell gate was fully honoured and the piece is correctly served; what was wrong was only the register of it.**
 
+**EDITION 06 IS CLOSED EDITORIALLY AT THE 2026-12-06 WEEKLY REVIEW. Its window ran 26 November to
+6 December, eleven days, and a piece was served on EVERY ONE OF THEM. Final count: SIXTEEN against a floor
+of six and a target of seven — the floor exceeded by ten, the target passed by nine — and the sixteenth,
+`2026-12-04-malaysia-pisa-2025-twelve-points-a-year`, shipped on the window's LAST DAY, so the edition
+closes with the board not empty.** Derived from git in the Dubai clock per the `CLAUDE.md` amendment of
+2026-12-04 (`TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short-local`) over every file
+in `web/src/content/articles/`, not read off this table, and the two agree on all sixteen. The live origin
+agrees too: the English home page served **Edition 06 · 26 November – 6 December 2026 · 16 pieces** when
+this review verified state.
+
+**ROW 17 IS NOT A SHORTFALL AND DOES NOT KEEP THE EDITION OPEN.**
+`2026-12-04-palestine-pisa-2025-widest-gap-one-reversal` stands at 7 of 8 owing nothing but its flag, and
+it is tagged `edition: 6`. It ships on the day its own gate closes, inside Edition 07's week, and **it
+moves no registry row** — the plan's rule is that the row moves for an edition's FIRST piece, and a tag is
+not a deadline. When it flips it becomes Edition 06's SEVENTEENTH and this count line moves with it.
+
+**WHAT THE REGISTRY STILL OWES, AND WHY THIS REVIEW DID NOT WRITE IT.** `web/src/lib/editions.ts` still
+reads Edition 06 `current` with no Edition 07 row. The weekly skill's founder-directive job 2 says to close
+this week's edition and open the next in that file; the plan and this section both say the row lands in the
+flip commit of whichever piece ships first. **The review tested which is right rather than choosing, and
+the build decided it: committing an edition row with no piece in that edition REDS THE BUILD.** Two
+builds, with the injection asserted to have changed the file first:
+
+- **Edition 07 `current` with zero pieces, first attempt** — `qa_composition` LIMB 2 red, because the row's
+  accent disagreed with the cover already on disk. Useful rather than merely wrong: `edition-07.svg`
+  **fixes the accent at `#6B5B3E` and the ground at `#F0EBE1`**, so those two fields are not a free choice
+  and the gate enforces the agreement.
+- **Edition 07 `current` with zero pieces, accent corrected** — `qa_selector_coverage` LIMB 2 red, naming
+  **five** register entries that *now match* which it had classified **CONDITIONAL**, i.e. untaken template
+  branches: `.placeholder`, `.placeholder h2`, `.placeholder p`, `.placeholder__lead`, `.edition__empty`.
+
+So an edition that is open and empty reds one of the forty gates and strands the day. **The row must be
+committed in the same commit as the first piece of its edition, never before it** — which is what the plan
+says, and the reason is now measured instead of stylistic. *The weekly skill's job 2 was amended in the
+same commit as this paragraph.*
+
+**AND THE EMPTY-EDITION BRANCH WAS CARRYING THREE FALSE SENTENCES, WHICH IS WHY THE FIRST BUILD WAS WORTH
+RUNNING.** With Edition 07 open and empty, the English home page served *Pre-launch*, *The publication has
+not yet published its first piece.* and *When the Editor's seed pieces are approved by the founder, they
+appear here* — over a corpus of 106 served pieces, under a kicker reading **Current edition**, with the
+third sentence crediting the founder with an approval the CHARTER says only the Editor makes. The Arabic
+home served «لم يصدر بعد عددٌ عربيٌّ مكتمل» and sent the reader to the **English** page, over 106 served
+Arabic pieces. That branch was written for 2026-05-25 and had been dead for 195 days; **monthly editions
+made it unreachable and the founder directive's WEEKLY editions made it reachable again on 2026-11-26**,
+because an edition now opens every Monday and its first piece may not clear its gate until later that day.
+Both repaired at this review, in one wording true whether or not anything has ever shipped, so there is no
+second branch to go stale. *`qa_selector_coverage` had listed all five of those selectors as CONDITIONAL
+since 2026-11-01 — the operation held a machine-readable register of exactly where its unread served prose
+was, for 35 days, and no editorial cell is pointed at that register.*
+
+
 **Count: Ed06 16 of 6 shipped — THE FLOOR EXCEEDED BY TEN, THE DIRECTIVE'S TARGET OF SEVEN PASSED BY NINE, AND THE SIXTEENTH SHIPPED ON 2026-12-06, THE LAST DAY OF THE WINDOW, SO EVERY ONE OF THE EDITION'S ELEVEN DAYS HAS SERVED AT LEAST ONE PIECE.** `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` went out on **2026-12-06** by the morning content run, which found it at 7 of 8 owing nothing but its flag, held there deliberately since 12-04 — the FOURTH consecutive day a banked flag covered the morning — and red ZERO gates on the first build, landing at exactly the 431 and 305 its cell-7 scratch tree had predicted two days and two other ships earlier. **The window closes with the floor of six exceeded by ten and the board NOT empty: two rows stand at 7 of 8 owing nothing but their flags — `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal`, tagged `edition: 6` and due 2026-12-07, and `2026-12-05-hong-kong-enrolment-one-level-crosses`, Edition 07's first, due 2026-12-08 — and two Edition 07 rows stand at 5 of 8.** *The old reading of this line follows.*  **Count: Ed06 15 of 6 shipped — THE FLOOR EXCEEDED BY NINE, THE DIRECTIVE'S TARGET OF SEVEN PASSED BY EIGHT, AND THE FIFTEENTH SHIPPED ON 2026-12-05 WITH ONE DAY OF WINDOW LEFT AND THAT DAY COVERED.** `2026-12-03-lebanon-pisa-2025-decade-without-three-years` went out on **2026-12-05** by the morning content run, which found it at 7 of 8 owing nothing but its flag, held there deliberately the day before — the THIRD consecutive day a banked flag covered the morning — and red ZERO gates on the first build, landing at exactly the 423 and 299 its cell-7 scratch tree had predicted. **The board is now ONE row at 7 of 8 (`2026-12-04-malaysia-pisa-2025-twelve-points-a-year`, due 2026-12-06, the window's last day) and ONE at 5 of 8 (`2026-12-04-palestine-pisa-2025-widest-gap-one-reversal`).** *The old reading of this line follows.* 
 
 *(This line read:)* **Count: Ed06 14 of 6 shipped — THE FLOOR EXCEEDED BY EIGHT, THE DIRECTIVE'S TARGET OF SEVEN PASSED BY SEVEN, AND THE FOURTEENTH SHIPPED ON 2026-12-04 WITH TWO DAYS OF WINDOW LEFT.** `2026-12-02-gcc-three-ministries-none-of-eleven-tables` went out on **2026-12-04** by the morning content run, which found it at 7 of 8 owing nothing but its flag, held there deliberately the day before, and **red ZERO of the three flip-sensitive gates on the first build** at exactly the 416 and 293 a flags-flipped scratch tree had predicted — **the FOURTH consecutive flip to cost nothing at the gate, and the SECOND consecutive ship banked a day ahead by a run that had already met its own floor.** *Two days running, a gate-ready piece covered the next morning rather than a commission, and the only reason that was available is that the run which held it wrote the hold down in the artefact the next run reads first.* Its bill was the largest this edition has measured, 206 annotation quantities in 76 tokens with 56 owing, and **being three times the size of the four before it, it can say something they could not: 15 of the 56 rows — 26.8% — are declared NOT A QUANTITY, and 13 of those are the fragments `2.1`…`2.14` cut out of the chapter's table identifiers by #114's digit boundary. `2.7` is NOT among them, because `I.2.7` occurs once in each body** — the piece names in prose the one table its three present systems are missing from — *so the boundary charged it for thirteen of the fourteen table names and let through the one the finding turns on.* #114's yield here is **3 of 56**, taking five pieces to **14 of 153, 9.2%**. Gate: `content-drafts/verdicts/2026-12-04-gcc-three-ministries-none-of-eleven-tables-publish-gate.md`. *(This line read `13 of 6 shipped, AND THE FOURTEENTH AT 7 OF 8 OWING ONLY ITS FLAG — … AND THE THIRTEENTH SHIPPED ON 2026-12-03 WITH THREE DAYS OF WINDOW LEFT` until this run moved the flag it describes. **The ELEVENTH correction of this clause in seven days, and the first in which the thing that falsified it was an event the clause itself had named as pending** — the sentence said a fourteenth was at 7 of 8 owing only its flag, and the run that read it moved that flag. A predicate that names its own next event is the one kind that can be falsified on schedule.)* `2026-12-01-kurdistan-region-three-registers-one-ministry` went out on **2026-12-03** by the daily run, which found it at 7 of 8 owing nothing but its flag and **red ZERO of the three flip-sensitive gates on the first build**, at exactly the 405 and 283 a flags-flipped scratch tree had predicted the evening before — the second consecutive flip to cost nothing at the gate, and both of them bills measured at cell 6 and PROVED at cell 7. *(This line read `12 of 6 … AND A THIRTEENTH TAKEN FROM NOTHING TO 5 OF 8 — THE TENTH, ELEVENTH AND TWELFTH ALL SHIPPED ON 2026-12-02, THE FIRST TIME THIS PUBLICATION HAS SERVED THREE PIECES IN ONE DAY` until the 2026-12-03 daily run. That sentence is now history and is correct as history; the three-in-one-day record stands.)* **AND THE BOARD IS THE THING TO READ RATHER THAN THE COUNT: TWO ROWS IN FLIGHT AS OF THE 2026-12-04 MORNING CONTENT RUN — `2026-12-03-lebanon-pisa-2025-decade-without-three-years` AT 7 OF 8, OWING NOTHING BUT ITS FLAG, ITS BILL MEASURED AGAINST THE SERVED BODY, PAID AND PROVED, AND **HELD DELIBERATELY TO COVER 2026-12-05**; AND `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` AT 1 OF 8, COMMISSIONED THIS RUN TO COVER 2026-12-06, WHICH IS THE LAST DAY OF THE EDITION'S WINDOW. That is one below the floor of three, and the floor is met for both remaining days of the window rather than for a count.** NEITHER ROW WAITS ON A HELD SLUG — Malaysia's rails name shipped slugs only under the 2026-11-29 binding, and the brief FORBIDS railing Lebanon until its flag moves — **so there is no chain at all.** *(This clause read `ONE ROW IN FLIGHT AGAINST A FLOOR OF THREE, which is two short, and it is two short because this edition has shipped everything it commissioned` until this run shipped one row, advanced another two cells and commissioned a third. **The TWELFTH correction of this clause in eight days.** Its predecessor was right when written and was falsified by the work it was describing the absence of.)* `2026-12-01-iraq-pisa-2025-one-table-of-fourteen` went out in the same evening run that took it from cell 5 to cell 8 — the Verifier's verdict, the still, the card, the pair placed, the bill paid and **proved**, and the flag. **Its three flip-sensitive gates came back CLEAN, CLEAN and OK on the first build at exactly the numbers a flags-flipped scratch tree had predicted (405 cited registers, 283 quotation-bearing), because this run did not merely measure the bill at cell 6 — it paid it and then ran the gates against it.** What red instead was `qa_ar_language`, on two Arabic chrome fields reading `['assessment']`: the piece carries a theme **this corpus had used exactly once**, and the controlled-vocabulary map in `web/src/lib/i18n-geo.ts` held no Arabic term for it, so an Arabic page served a Latin word. One row — `assessment: 'التقويم'`, the word the piece's own Arabic body already uses four times — closed it. *A new entry in a controlled vocabulary is a flip cost like any other, and it is invisible to every cell before cell 8, because nothing before cell 8 builds the Arabic page.* `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter` went out in the evening content run with **ZERO RED GATES** and a build that exited 0 on the first attempt, the second flip of this edition to do that and for the same reason as the first: **its 86 annotation quantities were paid as 44 register rows on 2026-11-30 by a run with slack.** **AND THIS RUN CHECKED THAT CLAIM BEFORE QUOTING IT** — one command against `agents/stats/annotation-figures.json` — *because this morning's Brunei flip is the standing proof that a sentence saying a bill is paid is not a payment.* Its 44 rows classify as **6 figures about education** (two science subscales, the disadvantaged column, the register's own 95% coverage bracket, the decennial trend and the OECD average-35 row cut into a fragment), 14 byte counts, 6 register identifiers, 6 clock fragments, 2 counts this desk made, 3 protocol or bibliographic tokens — **and 4 of this publication's own ruling numbers (#86, #134, #161, #163).** **Three pieces have now been classified this way and #114's yield is stable: 1 of 12 on Uzbekistan, 3 of 28 on Brunei, 6 of 44 here — 8.3%, 10.7%, 13.6%, roughly one row in nine.** *The gate is still the only instrument that reads the annotation at all, so those six figures sit outside every other numeric check this operation owns; and for the second piece running, Madār's own ruling numbers are a comparable share of the population to the OECD's figures.* **ITS CELL 7 CARRIED A DEFECT AND IT WAS FOUND BY LOOKING:** the still's `desc` opened *A composition for Edition 06's ninth piece* and Georgia is the **eleventh** — repaired before the flag moved, and **five ALREADY-SERVED stills carry the same wrong ordinal** (UAE, Saudi, Uzbekistan, Uruguay and Mongolia, each off by one or two), repaired in a separate commit. *A `desc` is written at cell 7 and a piece's edition ordinal is decided at cell 8 by whatever flips in between — an asset cannot carry a fact that is not determined until after the asset is finished, which is the 2026-11-27 rail amendment's lesson pointed at an SVG.* Gate: `content-drafts/verdicts/2026-12-02-georgia-pisa-2025-rank-not-in-the-chapter-publish-gate.md`. The floor of six was met on 2026-11-28 and the target of seven on 2026-11-29; `2026-11-29-brunei-pisa-2025-paragraph-only-in-malay` is the FOURTH piece of this edition to ship above the target, and the directive's floor of one a day has now been met on **all SEVEN days this edition has existed**. Gate: `content-drafts/verdicts/2026-12-02-brunei-pisa-2025-paragraph-only-in-malay-publish-gate.md`. **AND IT COST THREE RED GATES ON A BILL TWO ARTEFACTS SAID WAS ALREADY PAID.** This line and the 12-01 content run log both read *Brunei's flip cost pre-measured at 57 annotation quantities and PRE-PAID on 2026-11-30*. The 11-30 QA log — the artefact that did the work — says only *measured*, and names four pieces in one breath: *Mongolia 103, Georgia 86, Brunei 57, Uzbekistan 12*. It **measured** four and **paid** one: Georgia's 44 rows are on disk and **Brunei had ZERO**. *A measurement of a cost and a payment of it are different events, and a sentence naming both in one breath is read as the second* — which is how `measured: 57` became `pre-paid: 57` and survived two runs, because nobody asked the register. **The 57 collapse to 28 distinct tokens and 22 of the 28 are not claims about Brunei at all** (byte counts, HTTP statuses, archive timestamps, Hijri years, four table identifiers read as decimals and **three of this publication's own ruling numbers read as quantities**); exactly **three** are figures about education, the science subscales 437, 442 and 432. *The Uzbekistan shape — 12 rows of which one was a figure about education — at a scale where it stops being anecdote: #114's digit boundary is exact, and the population it bounds is mostly not figures.* *(This line read `9 of 6 … THE NINTH SHIPPED ON 2026-12-01 WITH FIVE DAYS` until the 2026-12-02 daily run, `8 of 6 … THE EIGHTH SHIPPED ON 2026-11-30 WITH SIX DAYS` before that, `7 of 6 … REACHED ON 2026-11-29, WITH SEVEN DAYS` before that, and `11 of 6 … THE TENTH AND ELEVENTH BOTH SHIPPED` until the third ship of the same day.)*
@@ -388,6 +439,53 @@ unchanged. **No piece here may ship before Monday 2026-12-07**, and the edition'
 `web/src/lib/editions.ts` with `status: 'current'` in the flip commit of whichever piece ships first, with
 Edition 06 moving to `'closed'` — it has fifteen pieces against a floor of six, so that move is owed and
 not conditional.
+
+**EDITION 07 IS OPEN FROM MONDAY 2026-12-07, AND THE WEEKLY REVIEW OF 2026-12-06 CONFIRMED ITS THREE
+PREREQUISITES BY LOOKING AT THEM RATHER THAN BY ASSERTING THEM.**
+
+| What the plan requires in the lead-in | State on 2026-12-06 |
+|---|---|
+| A slate of **9 or more** candidates, each with 2+ primary registers read in served text | **MET.** `content-drafts/recon/2026-12-04-ed07-slate.md`, nine candidates, five anchored by the 2026-11-29 reachability read and four by the slate itself |
+| The edition's **cover** drawn in the lead-in, not on ship day | **MET.** `web/public/covers/edition-07.svg`, 4,782 bytes, with its own `<title>` and `<desc>` |
+| **Hero stills in a batch** while the slate is drafted | **MET for the three rows at 7 of 8** — still and og card on disk for all three; row 4 owes its cell 7 |
+| **Three or more pieces in flight** at different cells | **EXCEEDED.** Four rows here (three at 7 of 8, one at 5 of 8) plus Edition 06's row 17 at 7 of 8 |
+
+**THE REGISTRY ROW, COMPOSED AND BUILD-TESTED AT THE 2026-12-06 REVIEW SO THE FLIP COMMIT COMPOSES
+NOTHING.** Paste this into `web/src/lib/editions.ts` after the Edition 06 object, in the SAME COMMIT that
+sets the first Edition 07 piece `approved: true`, and change Edition 06's `status` to `'closed'` in that
+commit. It carries **no count and no cell**, so there is no operand in it that the work can move between
+now and the flip — which is the only reason a pre-composed literal is safe here (a staged patch is
+otherwise frozen prose about a moving number).
+
+```ts
+  {
+    number: 7,
+    periodEn: '7 – 13 December 2026',
+    periodAr: '٧ – ١٣ ديسمبر ٢٠٢٦',
+    themeEn: 'China, read stage by stage from the registers that define each stage.',
+    themeAr: 'الصين، مرحلةً مرحلةً، من السجلّات التي تُحدّد كلّ مرحلة.',
+    ground: '#F0EBE1',
+    accent: '#6B5B3E',
+    motif: 'thread',
+    cover: 'edition-07.svg',
+    status: 'current',
+  },
+```
+
+**Three of those ten fields are NOT editorial choices and two of them are gated.** `accent` and `ground`
+are read off `edition-07.svg` itself — `#6B5B3E` appears 18 times in that file and `#F0EBE1` is its ground
+rect — and **`qa_composition` LIMB 2 asserts that an inlined cover's kicker fill equals its registry
+accent**, so a guessed accent reds the build. This review guessed one and the gate caught it. `themeEn` is
+the cover's own `<desc>` closing sentence, because an asset's description and the registry are two
+statements of one fact and the Georgia and Lebanon cell-8 defects of 2026-12-02 and 2026-12-05 were both
+asset prose disagreeing with the thing it described. `motif: 'thread'` is the registry's own vocabulary for
+*two joined nodes*, which is what the cover's topmost rule does where it divides.
+
+**DO NOT COMMIT THIS ROW WITHOUT A PIECE IN EDITION 07.** Proved on two builds at this review: an edition
+that is `current` with zero pieces reds `qa_selector_coverage` LIMB 2, because five selectors that
+instrument had classified CONDITIONAL — the home pages' empty-edition placeholder — begin to match. The
+reason is recorded in full in the Edition 06 closing record above.
+
 
 **The scope rule binds every row here and is not negotiable: report what the state and its registers say,
 with named voices, and take no editorial posture on the political system.**

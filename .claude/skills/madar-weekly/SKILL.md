@@ -19,8 +19,18 @@ UTC date to **Asia/Dubai** before dating anything.
 Read `content-drafts/_EDITIONS_06_10_PLAN.md`. The review's first three jobs, in order:
 1. **Count the week's pieces shipped** (both languages, on `origin`, served) against the plan: one a day,
    six per edition. A short week is named in the first paragraph.
-2. **Close the week's edition and open the next** in `web/src/lib/editions.ts` and the ledger, and confirm
-   the next edition's slate (9+ candidates, primaries read) and its cover and hero batch are ready.
+2. **Close the week's edition and open the next** in the **ledger**, and confirm the next edition's slate
+   (9+ candidates, primaries read) and its cover and hero batch are ready. **AMENDED 2026-12-06: do NOT
+   write the next edition's row into `web/src/lib/editions.ts` at the review.** This clause said to, and
+   the 2026-12-06 review tested it instead of obeying it: an edition that is `current` with **zero pieces
+   reds the build** on `qa_selector_coverage` LIMB 2, because five selectors that instrument classifies
+   CONDITIONAL — the two home pages' empty-edition placeholder — begin to match. It would also have served
+   three false sentences on the English front door and sent Arabic readers to the English page, which is
+   what the first of the two test builds found. **The registry row belongs in the same commit as the first
+   piece of its edition, which is what `_EDITIONS_06_10_PLAN.md` always said.** The review's job is to make
+   that commit a paste: compose the row, build-test it, and record the literal in the ledger's section for
+   the incoming edition. Note that `accent` and `ground` are **read off the cover SVG, not chosen** —
+   `qa_composition` LIMB 2 asserts the cover's kicker fill equals the registry accent.
 3. **Team:** if the week shipped fewer than six, add the persona or run the bottleneck needs. No asking.
 Everything else in this file (guidebook consolidation, gate counts, patch re-reads) gets what time is left.
 

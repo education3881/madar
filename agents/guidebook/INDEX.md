@@ -699,6 +699,31 @@ tools and not a lapse of attention:
 *A ruling does not inoculate the run that reads it, and the file for #166 now says so with this review's
 own two instances in it.*
 
+### CANDIDATE RULING, DELIBERATELY NOT FILED: an instruction that names WHEN to edit is a claim about the states in between
+
+The weekly skill's founder-directive job 2 told this review to open the next edition in
+`web/src/lib/editions.ts`. `content-drafts/_EDITIONS_06_10_PLAN.md` and the standing ledger both put that
+row in the **flip commit of the edition's first piece**. Two binding instructions, one edit, two different
+moments — and the difference is not style: **the state between the two moments is an edition that is open
+and empty, and that state reds one of the forty gates** (`qa_selector_coverage` LIMB 2, five CONDITIONAL
+selectors beginning to match) **and serves three false sentences on the English front door.** Proved on two
+builds, the injection asserted to have changed the file first.
+
+The general form is worth keeping: *an instruction that names the moment of an edit is implicitly a claim
+that every state the artefact passes through on the way is a legal state — and where a gate has already
+ruled on one of those states, the gate is the answer and the instruction is the stale one.* That is the
+sentence `CLAUDE.md` already applies to the gate ratio and the RUNBOOK's third amendment applies to the
+range's homes, earned here a third time against an instruction about **timing** rather than about a number.
+
+**It is NOT filed as #169, and the reason is the directive rather than doubt.** The founder directive of
+2026-11-26 says a new numbered ruling is filed only when **a piece's verdict** earns one, and this came out
+of a review's own procedure. Filing it would move five count homes and spend the review's turns on register
+maintenance the directive explicitly subordinated to content. It is recorded here, and the behaviour it
+binds is written in the two places that actually bind behaviour — the skill's job 2 and the ledger's
+Edition 06 closing record. **The trigger that would file it:** a second instance in a different lane, or
+the first weekly review after Edition 10 closes on 2027-01-03, whichever comes first.
+
+
 ### What this section does NOT claim
 
 The two long-form files written here were composed from the register rows, the QA logs of 2026-12-02,
