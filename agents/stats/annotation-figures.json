@@ -7319,6 +7319,316 @@
       ],
       "annotation": "the piece's sources[] entry for the OECD's PISA 2025 Results (Volume I), Chapter 2, read from a dated Internet Archive snapshot at https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
       "provenance": "A CROSS-REFERENCE TO A FIGURE MEASURED FOR ANOTHER PIECE THE SAME DAY, carried here as the evidence for a method warning and not as a claim of this piece: it is the character count of the Chinese span in 2026-12-05-china-seven-penalties-one-clause-later, whose first reading put a title line outside the chapter it named - the stated boundary that was not the measured boundary. Its own provenance row sits under that slug in this register; this row exists because the figure is printed in THIS piece's annotation too, and a figure is cited as read in every annotation that prints it."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "237,841",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "MEASURED at this desk 2026-12-06 and RE-MEASURED independently at cell 6 the same day; the byte length of the served response for the Hunan Measures, read direct with no archive in the loop. Reproduced to the byte on a third reading at cell 6."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "8,614",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "MEASURED at this desk 2026-12-06 and RE-MEASURED independently at cell 6 the same day; the character count of the DRAFTER's tag-stripping extraction of that page. NOT a property of the document: cell 6's independently written reader gives 8,371 and the 2026-11-29 recon gave 8,836 over byte-identical bytes. Published as this reading's own, and the annotation says so."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "8,836",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "QUOTED from this publication's own recon of 2026-11-29, cited in the annotation as the EARLIER reading that disagrees with the drafter's on identical bytes. A figure about this operation's instrument, not about Hunan."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "045528",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the value of the register's own 索引号 field, read 2026-12-06 and confirmed at cell 6: 430S00/2026-045528. A document identifier."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "03006",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the nine-department notice on idle rural campuses, 湘教发〔2026〕16号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202605/t20260511_33973514.html",
+      "provenance": "the tail of the 统一登记号 field of 湘教发〔2026〕16号, HNPR－2026－03006, read from the register 2026-12-06. A registration identifier."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "202608",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the directory segment of the Hunan Measures' own URL path, cited in the annotation AS THE EVIDENCE that the path date is not the document date. Not used as a date anywhere in either body."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "202605",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the nine-department notice on idle rural campuses, 湘教发〔2026〕16号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202605/t20260511_33973514.html",
+      "provenance": "the directory segment of the idle-campus notice's own URL path, cited as the second of the two data points behind the date rule. Not used as a date anywhere in either body."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "23,027",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Ministry of Education notice issuing the Guidelines for the Assessment of Care and Education Quality in Kindergartens, 教基〔2022〕1号, at http://www.moe.gov.cn/srcsite/A06/s3327/202202/t20220214_599198.html",
+      "provenance": "MEASURED at this desk 2026-12-06 and RE-MEASURED independently at cell 6 the same day; the byte length of the served response for the MOE notice 教基〔2022〕1号. Reproduced to the byte at cell 6."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "3,225",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Ministry of Education notice issuing the Guidelines for the Assessment of Care and Education Quality in Kindergartens, 教基〔2022〕1号, at http://www.moe.gov.cn/srcsite/A06/s3327/202202/t20220214_599198.html",
+      "provenance": "MEASURED at this desk 2026-12-06 and RE-MEASURED independently at cell 6 the same day; the character count of this desk's extraction of that notice. A property of the reader; cell 6's reader gives 3,297."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "40,083",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the annex to 教基〔2022〕1号 at http://www.moe.gov.cn/srcsite/A06/s3327/202202/W020220214624072515868.docx",
+      "provenance": "MEASURED at this desk 2026-12-06 and RE-MEASURED independently at cell 6 the same day; the byte length of the served .docx annex. Reproduced to the byte at cell 6."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "23",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the annex to 教基〔2022〕1号 at http://www.moe.gov.cn/srcsite/A06/s3327/202202/W020220214624072515868.docx",
+      "provenance": "the number of zip members in the annex .docx, counted with the standard library 2026-12-06 and reproduced at cell 6 at 23."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "3,419",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the annex to 教基〔2022〕1号 at http://www.moe.gov.cn/srcsite/A06/s3327/202202/W020220214624072515868.docx",
+      "provenance": "MEASURED at this desk 2026-12-06 and RE-MEASURED independently at cell 6 the same day; the character count of the annex's extracted text, paragraphs joined by newline. REPRODUCED TO THE DIGIT at cell 6 by an independently written reader, after that reader's own first attempt returned 6,605 on a regex that also matched table cells."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "73",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the annex to 教基〔2022〕1号 at http://www.moe.gov.cn/srcsite/A06/s3327/202202/W020220214624072515868.docx",
+      "provenance": "the number of non-empty paragraphs in the annex, counted 2026-12-06 and reproduced at cell 6 at 73. One of the three operands of 73 - 5 - 20 = 48."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "34,653",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the nine-department notice on idle rural campuses, 湘教发〔2026〕16号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202605/t20260511_33973514.html",
+      "provenance": "MEASURED at this desk 2026-12-06 and RE-MEASURED independently at cell 6 the same day; the byte length of the served response for the idle-campus notice. Reproduced to the byte at cell 6, and byte-identical to the 2026-11-29 reading."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "4,880",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the nine-department notice on idle rural campuses, 湘教发〔2026〕16号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202605/t20260511_33973514.html",
+      "provenance": "MEASURED at this desk 2026-12-06 and RE-MEASURED independently at cell 6 the same day; the character count of this desk's extraction of the idle-campus notice. A property of the reader; cell 6's reader gives 4,947."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "180,686",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the byte length of the served response for the province's clean-up notice of 2025-09-19, read in full 2026-12-06 to establish that it does not name 湘教发〔2019〕49号. Re-fetched at cell 6 and identical."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "552",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the byte length of the response from the national law database flk.npc.gov.cn for the Preschool Education Law query, read 2026-12-06. Re-fetched at cell 6: 200, 552 bytes, an empty application shell."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "200",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the HTTP status of every register fetch behind this piece, read 2026-12-06. Re-fetched at cell 6: 200 on all four registers plus the index and the clean-up notice."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "13",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the number of Part Two item 13, liability and food-safety insurance, worth 3, quoted in the annotation’s list of the twelve all-or-nothing items. Read from the annex 2026-12-06 and reproduced item for item at cell 6, where the token was also LOCATED in the served annotation to confirm it is the item number and nothing else: it occurs exactly once."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "18",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the number of Part Two item 18, health checks, worth 4, quoted in the annotation's list of the twelve all-or-nothing items. Read from the annex 2026-12-06 and reproduced item for item at cell 6."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "21",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the number of Part Two item 21, two-line accounting, worth 2, from the same list. Reproduced at cell 6."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "24",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the number of Part Two item 24, play as the basic activity, worth 5, from the same list. Reproduced at cell 6."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "28",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the number of Part Two item 28, the in-house research system, worth 4, the last of the twelve. Reproduced at cell 6."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "44",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the sum of the twelve all-or-nothing items' own stated point values, 4+3+3+3+4+3+2+3+5+5+5+4. Counted from the annex 2026-12-06 and REPRODUCED ITEM FOR ITEM at cell 6 by a fourth independent route."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "65",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the number of table rows in the Hunan Measures' served page, read by the EDITOR at cell 3 as a second route to every point value, and cited in the annotation as that route's operand."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "265",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the number of table cells in the same page, the Editor's cell-3 route. Cited as the operand of a derivation, not as a claim about kindergartens."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "5-1",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "a fragment of the staffing ratio 1:5-1:7 in Part Two item 6, cut by the digit boundary of ruling #114. The register prints 全园教职工与幼儿比为1:5-1:7; quoted verbatim and reproduced at cell 6."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "7-1",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "a fragment of the staffing ratio 1:7-1:9 in the same item, cut by the same boundary. The register prints 全园保教人员与幼儿比为1:7-1:9; quoted verbatim and reproduced at cell 6."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "222",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Measures for the Accreditation and Management of Inclusive-Fee Private Kindergartens in Hunan Province, 湘教发〔2026〕43号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
+      "provenance": "the DIFFERENCE between two of this operation's own extracted-character counts of one byte-identical page, 8,836 minus 8,614. A figure about two readers, stated in the annotation as such. Cell 6 added a third reading at 8,371, so the spread is now 465."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "68",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Ministry of Education notice issuing the Guidelines for the Assessment of Care and Education Quality in Kindergartens, 教基〔2022〕1号, at http://www.moe.gov.cn/srcsite/A06/s3327/202202/t20220214_599198.html",
+      "provenance": "the sum of the Hunan sheet's two heaviest categories, 办园规范 34 plus 保教科学 34, cited in the annotation as the arithmetic that makes the fairness paragraph a finding rather than a hedge. Both operands read from the annex 2026-12-06 and reproduced at cell 6."
+    },
+    {
+      "slug": "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty",
+      "token": "0020",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Hunan Measures, 湘教发〔2026〕43号, in the marked-emendation sentence added at cell 7",
+      "provenance": "a UNICODE CODE POINT and not a quantity: U+0020, the plain space the register serves between the two halves of Part One's heading, named in the annotation so the emendation in the Part Two quotation (where the register serves U+2002, an EN SPACE, as the entity &ensp;) is marked rather than invisible. Both separators were read from the RAW SERVED BYTES at cell 7 on 2026-12-06: the byte at that offset in Part One is 0x20, and Part Two's is the entity &ensp;. Row B of the trace, quotation, requires an emendation to be marked or the boundary to move; this one is marked."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
