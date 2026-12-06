@@ -98,11 +98,18 @@ knew the row existed.* Carried as the standing note on this bucket.
 - **Item 52** — re-bucketed 2026-11-25 after a four-route re-test at 27 days; the Kenyan register refuses
   this runner. Nothing this operation holds changes that. No change this week.
 - **Item 32** — forty cited registers exist in one copy with no archive snapshot, 12 of them already
-  refusing us. **This is the one row in the bucket whose blocker may be softer than its cell says**, since
-  `qa_claim_registers --emit` already asks an archive and is budgeted across runs; whether a *save* request
-  is inside that budget is a question for the Assertions Engineer, not a credential nobody holds. Flagged
-  for the next review rather than re-bucketed here, because re-bucketing on a guess is what put item 45 and
-  item 77 where they were.
+  refusing us. **CORRECTLY BLOCKED, and this bullet is the struck first version of itself.** It read: *this
+  is the one row in the bucket whose blocker may be softer than its cell says, since
+  `qa_claim_registers --emit` already asks an archive and is budgeted across runs; whether a save request is
+  inside that budget is a question for the Assertions Engineer, not a credential nobody holds.* **It is a
+  founder word, and the issue that holds it was open on this board the whole time I wrote that sentence:
+  issue #12, `Founder decision — may the operation ask an archive to keep our citations`, open 43 days.**
+  The row's own Evidence cell names it. *The blocker was not softer than the cell says; I had read the cell's
+  subject and not its owner, which is the exact defect this item's 2026-10-24 amendment was written to
+  record — a run read the item for its subject and not for its owner cell, and sent five URLs without
+  authority.* **The row is the one in the bucket whose defect is MOST clearly a founder word**, because the
+  distinction my struck sentence collapsed — asking an archive what it HOLDS versus asking it to KEEP
+  something — is the entire subject of the issue. Unchanged, re-asked on the issue at this review.
 
 ### A bookkeeping defect this review found and did NOT patch by guess
 
@@ -556,7 +563,7 @@ empty table, now a table under-reported itself to its heading. Both times the ro
 | **45** | **issue #13 — what the next piece is an edition of** | **CLOSED.** The founder answered on 2026-11-26 and closed the issue; `_EDITIONS_06_10_PLAN.md` sets five editions to 3 January, Edition 06 is `current`, seven pieces have shipped under it. The row printed `BLOCKED` for three more days |
 | 22 | a `.github/workflows/**` write | **AMENDED, and both its claims had moved.** Its literal read `--max-turns 180`; the cap has been **400** since 2026-11-26. Its second half — the `run-failure` issue carrying neither `subtype` nor `num_turns` — was dissolved by **ruling #136** on 2026-11-08 and `run-turns.jsonl` now holds 61 rows naming all five cap deaths by subtype. **One thing is still blocked: writing those fields into the issue body** |
 | 52 | the world — `kjsea.knec.ac.ke`, `www.knec.ac.ke`, `knec.ac.ke` all 000, `nation.africa` 403 | **Unchanged and correctly blocked.** No re-test owed before 2026-12-27; four routes were walked on 2026-11-25 |
-| 32 | issue #12 — permission to ask an archive to keep our citations | **Unchanged.** Default B-prime applied 2026-11-11, re-confirmed on the issue 2026-11-26. 36 days open, commented at this review's founder block |
+| 32 | issue #12 — permission to ask an archive to keep our citations | **Unchanged.** Default B-prime applied 2026-11-11, re-confirmed on the issue 2026-11-26. **43 days open** (2026-10-24; this cell first read *36 days*, which was arithmetic on the wrong month). Re-asked on the issue at this review, carrying the correction of the bullet above |
 | *77* | *issue #7 (closed as a block 2026-11-26)* | *Row retained with its closure written in; not counted in the three* |
 
 **Item 45 is the case for the re-read rule and against it at the same time.** A BLOCKED row is read at the
