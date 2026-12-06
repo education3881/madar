@@ -207,5 +207,18 @@ days wrong.*
 4. **Candidate C stays open and is now cheaper**, because its register was re-read today and is
    byte-identical. Its one clause that touches this row — closed rural schools' buildings go **first** to
    rural preschool provision — is available to this piece as context and is not its subject.
+   **CORRECTED AT CELL 6 ON 2026-12-06, AND THE CORRECTION IS THIS FILE'S OWN DEFECT: THAT CLAUSE IS NOT
+   WHAT THE REGISTER RANKS FIRST.** The notice sets out **eight** modes of reuse, numbered `（五）` to
+   `（十二）`, and the first is `优先用于教育事业` — priority use for the education cause. Rural preschool
+   is the **first-named member of an open list inside that heading**,
+   `用于发展乡村学前教育、校外教育、教职员工周转宿舍等`, and the list ends in `等`. **Two spans this file's
+   reading produced do not occur on the register at all:** `优先用于农村学前教育` (zero occurrences — the
+   register's wording is `乡村学前教育`, not `农村学前教育`, which is also zero) and
+   `适龄农村儿童就近入园入学` (zero — the register prints `农村适龄儿童`, the two words the other way round).
+   Both were carried into the brief and into both served bodies and were repaired at cell 6, searched over
+   the **raw served bytes** and not only over extracted text. *A recon's paraphrase is read by every later
+   cell as a quotation; this one was, three cells running, and no cell before the Verifier re-opened the
+   document it came from. The rule the §4 correction below states about a DATE applies to a CLAUSE: take it
+   from the register's own field, never from a reading of it.*
 5. **The slate's own outstanding job is still outstanding:** candidate G needs a second substantive
    register, and G and I must stop sharing one index. Not done today; content took the run.

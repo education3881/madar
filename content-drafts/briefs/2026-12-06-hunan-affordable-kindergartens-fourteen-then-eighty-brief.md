@@ -240,6 +240,11 @@ interesting than a complaint would have been.*
    `…/202605/t20260511_33973514.html`, http 200, **34,653 bytes**, sha256 `b60b358f…` — **also byte-identical
    to the 11-29 reading**, and read today only to establish §4. Its relevance here is one clause: it ranks
    **rural preschool provision first** among the uses for a closed school's buildings.
+   **FALSE, AND CORRECTED AT CELL 6 ON 2026-12-06.** The notice ranks **eight** modes of reuse, `（五）` to
+   `（十二）`, and the first is `优先用于教育事业`, education generally; rural preschool is the first-named
+   member of an **open** list inside it (`用于发展乡村学前教育、校外教育、教职员工周转宿舍等`). The two
+   Chinese spans this clause produced occur **zero** times on the register. Carried from the recon into both
+   bodies and repaired at cell 6.
 
 **The sha256 of a page this desk fetched is a claim about bytes and is cited as such.** Three documents on
 two hosts, two of them byte-identical to a reading seven days older.
