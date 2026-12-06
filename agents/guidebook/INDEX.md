@@ -1,7 +1,9 @@
 # Guidebook — index of durable working knowledge
 
 **Maintained by:** the Manager (consolidated in the weekly review); **Section 1 owned by the Researcher** from 2026-06-14.
-**Last consolidation:** 2026-11-29 (weekly review, covering 2026-11-23 → 2026-11-29 — **the register was true on arrival for the twelfth and thirteenth consecutive weeks, derived #1–#163 by `qa_register_shape` before a line was read. Seven rulings, #157–#163, one a day for seven days, and the range moved on all four homes at each point of filing. Five of the seven are one thread — the gap between an instrument's reach and a document's content — named as a thread and NOT as a family, because nine families here carry a count and the gate can read two of their lists (#156). #162 and #163 are the same proposition from its two ends, filed on consecutive days, neither run knowing it wrote the other's converse. The 11-15 section rolled to archive.**)
+**Last consolidation:** 2026-12-06 (weekly review, covering 2026-11-30 → 2026-12-06 — **the register was true on arrival for the FOURTEENTH and FIFTEENTH consecutive weeks, derived #1–#168 by `qa_register_shape` before a line was read, and for the first time in six weeks it arrived carrying a DEBT — in a column the gate has never read.** Five rulings, #164–#168, five for five on the range; and TWO of the five, #165 and #166, had **no long-form file at all**, one carrying an em-dash and one a sibling list in the cell where a file reference belongs. Both written here. The pointer column was then swept over all 168 rows and holds **SEVEN distinct forms** — 58 bare dates, 57 backticked filenames that are not links, 31 markdown links, and four more shapes — with **ZERO rulings resolving to nothing** once the two were repaired. No gate is being built for it: the founder directive forbids a new assertion unless a served page needs one, so it is QUEUED, and normalising 58 cells by hand at a review is the 2026-06-07 drift defect in a new costume. The week's thread is three rulings of the five — #165, #166, #168 — saying one thing in three lanes: **a plausible value from a convenience is read as the subject**, which is the one failure mode this operation's instruments cannot see, because every one of them comes back looking like the answer. This review produced the ninth and tenth instances of #166 while consolidating it, and they are recorded in its file. The 11-22 section rolled to archive.)
+
+**Prior consolidation:** 2026-11-29 (weekly review, covering 2026-11-23 → 2026-11-29 — **the register was true on arrival for the twelfth and thirteenth consecutive weeks, derived #1–#163 by `qa_register_shape` before a line was read. Seven rulings, #157–#163, one a day for seven days, and the range moved on all four homes at each point of filing. Five of the seven are one thread — the gap between an instrument's reach and a document's content — named as a thread and NOT as a family, because nine families here carry a count and the gate can read two of their lists (#156). #162 and #163 are the same proposition from its two ends, filed on consecutive days, neither run knowing it wrote the other's converse. The 11-15 section rolled to archive.**)
 
 **Prior consolidation:** 2026-11-22 (weekly review, covering 2026-11-16 → 2026-11-22 — **the register was true on arrival for the TENTH and ELEVENTH consecutive weeks**: `qa_register_shape` derived #1–#154 from §3's own rows and confirmed all four homes before a line was read; **ten rulings, #145–#154, ten for ten on the range**; §0 unchanged at 8 and 8; the 11-08 section rolled to archive, found by reading the 11-15 section's own owed list. **And for the third consecutive week the false thing was a count beside the register — except that this week the gate was not holding it, it could not SEE it.** **Ruling #156: a coverage count is not a coverage list.** `qa_register_shape` limb 3 promises in its own header that an unread family is *reported as unchecked by name, never silently passed*, and prints `2 declared membership list(s) read` over **nine** families that carry a count. Both of the morning's real defects were in the seven it did not name: the **non-numeric family declaring TWENTY-THREE over a list of twenty-two** — #153 moved the count word on 11-21, said in its own commit subject that the list moved with it, and left it, which is limb 3 of the 10-04 amendment failing in the one place a list exists so limb 3 would have something to attach to — and **this family's ratio numerator reading sixty-three over a header and list of sixty-two**. The cause is a parser boundary: the count word and the cue must be adjacent and a parenthetical grew between them, so the family left the checked set on a date nobody can name. The **2026-11-22 daily raised the tie and correctly declined to resolve it**, and its hypothesis (*the list is short, the missing member is probably #152*) was wrong — #152 is an **enumeration**-family ruling, which keeps no count, so applying it would have added a wrong member and made both numbers agree at the wrong value. **Ruling #155, the owed one, filed rather than carried a fourth time: a composed name reads exactly like a quoted one.** Twelve family placements across ten rulings; assertion discipline 57 → **63**, non-numeric 21 → **24**, operating cost 6 → **7**, and #152 into enumeration, which keeps no count. **No new family, eight weeks and 72 rulings running. Owed to 2026-11-29, written in the section:** the 11-15 section's roll; #156's repair, handed to the Assertions Engineer and not made here; item 90's gate for a section's own absence, now 14 days old and **which would NOT have fired today**, which is why it is still open; and three of #144's four maintenance rules, #156 having answered the fourth.)
 
@@ -464,8 +466,8 @@ Per-draft caveat: Test 1 is re-run per draft. The index pre-clears the *landscap
 | 162 | A claim of absence inherits its enumeration | **A PUBLISHED CLAIM THAT A REGISTER DOES NOT CONTAIN SOMETHING IS A CLAIM ABOUT EVERYTHING THE DRAFTER DID NOT LOOK AT.** A positive claim is bounded by the span quoted and one comparison settles it; a negative claim is bounded by the drafter's enumeration, which the sentence never states, so it ships at the width of the register and is true only at the width of the search. `2026-11-27-uzbekistan-pisa-2025-only-in-students` said Chapter 2 prints no score-point change for Uzbekistan, having opened **I.2.6** and **I.2.9** — the two tables that print a single all-system change, both genuinely empty, both gated on something other than science — and not **I.2.12** (girls +85, boys +80) or **I.2.10** (disadvantaged +85, advantaged +87), each of which prints that change split, and in each of which Uzbekistan is the largest row. Every figure in the piece was right and every quotation verbatim in two captures: **a negative claim has no second operand**, so no comparison this operation owns can reach it, and a search never run reads exactly like a search that returned nothing (#151 one step out). Binding: a claim of absence is published with its enumerated population in `sources[]` or not published; the hand-off carries `claims of absence: N, each with its enumerated population: ☐`; and for a piece whose spine is an absence, **enumerating the population IS the verification**. | [`2026-11-28-a-claim-of-absence-inherits-its-enumeration.md`](2026-11-28-a-claim-of-absence-inherits-its-enumeration.md) |
 | 163 | An instrument's silence about a property it does not extract | **AN INSTRUMENT'S SILENCE ABOUT A PROPERTY IT DOES NOT EXTRACT IS NOT EVIDENCE THAT THE PROPERTY IS ABSENT.** Five Edition 06 pieces, three of them SERVED, printed that the OECD chapter marks statistical significance by a table cell's colour and that *a colour does not survive into served text*, and each used it to decline a question in print. The mark is an inline `background-color` on every figure cell, in **eleven of the chapter's fourteen tables** — bytes this operation had already hashed six times. No desk was careless and no gate failed: **every desk read the chapter through a table parser that extracts cell TEXT**, and a parser that extracts text does not report an attribute as absent, it reports nothing about it, and nothing is what *absent* looks like from the inside. *The claim was never a reading of the register's bytes; it was a reading of the parser's output.* #57 locates the silence in the document and #162 in the drafter's enumeration; **this locates it in the TOOL**, which is the worst of the three because a parser's enumeration is invisible even to the person running it. The colour-to-meaning mapping genuinely is not text (the legend's three swatches are PNGs), so it was **derived from the table** — over I.2.9's 216 figure cells, 33 carry one colour and all 33 are positive, 133 carry another and all 133 are negative, 50 carry none and hold both signs, no exception — **and then validated against a count the chapter prints in words**, eight improvers on I.2.6. Three published open questions closed: the UAE IS one of the eight, Saudi Arabia is NOT, and none of Qatar's three cells is marked. Binding: a claim of absence is made only after the raw bytes have been looked at by something other than the extractor the figures came from; a non-text channel is cited WITH its reading method (#159 on a normalisation ledger, applied to a channel); a mapping recovered from presentation is declared with its validation; and the correction goes into the piece's own annotation for that register (#101 clause 4). | [`2026-11-29-an-instruments-silence-about-a-property-it-does-not-extract.md`](2026-11-29-an-instruments-silence-about-a-property-it-does-not-extract.md) |
 | 164 | An observation register that gates nothing can still be served | **A REGISTER THIS OPERATION WRITES FOR ITS OWN MEASUREMENT CAN BE A PUBLICATION INPUT, AND THEN REFRESHING IT CHANGES SERVED BYTES WITH NO EDITORIAL ACT ANYWHERE.** Clearing a red gate for a HELD piece, the daily run ran `qa_claim_registers --emit` — the half whose own header says it *gates nothing* — and `served_dates --update` then moved **152 of 168** page dates. One moved page was fetched from the origin and was **byte-identical** to this build, so the register was not wrong but behind, and the cause is printed on the page: every article page prints the archive snapshot date of every register it cites, read out of `claim-registers.json`. **This run changed 96 served ARTICLE pages that way — 57% of the corpus, measured against the live origin — doing nothing editorial at all, for two pieces that are not published.** `CLAUDE.md` classifies every tool by ONE axis — does it gate the build — and that axis cannot ask this question: a tool can be powerless over the build and still be upstream of the bytes. Binding: every register under `agents/stats/` declares in its header whether a template reads it; a run that refreshes a publication-input register reports the number of served pages it moved; **'bytes changed since ship' is NOT a correction detector** and the 11-29 forward question's surface may not be built on it until the body/archive-date split is made; and held-invisibility (#18) is a property of a piece's own bytes, not of the work done to prepare it. #163's sibling on the output side: *an instrument's inability to fail a build is not evidence that its output is inert.* | [`2026-11-30-an-observation-register-that-gates-nothing-can-still-be-served.md`](2026-11-30-an-observation-register-that-gates-nothing-can-still-be-served.md) |
-| 165 | A measured cost is not a paid cost | **A RUN THAT MEASURES WHAT A FUTURE STEP WILL OWE HAS NOT PAID IT, AND A SENTENCE THAT NAMES THE MEASUREMENT AND THE PAYMENT IN ONE BREATH WILL BE READ AS THE PAYMENT.** The 2026-11-30 daily run measured four flip costs in one clause — *`qa_annotation_figures` owes 86 annotation quantities their provenance: Mongolia 103, Georgia 86, Brunei 57, Uzbekistan 12* — and PAID one, Georgia's 44 rows. The standing ledger and the 12-01 content run log both compressed that into *Brunei's cost pre-measured at 57 and **pre-paid** on 2026-11-30*, and the compression survived two runs because nobody opened the register, where Brunei had **zero rows**. The 12-02 flip red three gates on a bill two artefacts called settled. **The repair is a reading habit, not a tool: a cost is paid when the artefact that pays it is on disk, and the only proof is that artefact.** Corollary, and it is the operational half: **any measured cost is stale the moment anything is added to its subject** — the Iraq row's cell-5 gate added a `sources[]` entry the same day, so its ~64-token estimate must be re-measured and not re-quoted. *Sibling of #144: a maintenance rule attached to a sentence licenses the whole sentence, and here a measurement attached to a payment licensed the payment.* | — |
-| 166 | A sweep's zero is a claim about its own needle | **AN INSTRUMENT THAT REPORTS *ZERO OCCURRENCES* HAS MADE A CLAIM ABOUT ITS NEEDLE AND ITS DECODER, AND IT IS EVIDENCE ABOUT THE DOCUMENT ONLY AFTER BOTH HAVE BEEN VARIED.** #163 bounds the case where an instrument never opens a channel; this is the case where it opens the right channel, extracts correctly, and still returns zero — because the string it looked for is not the string the register writes, or because the bytes were decoded in the wrong character set. **Three instances in one day, 2026-12-03, in three lanes.** (1) The GCC piece's absence sweep reported the OECD absent from an Omani page that names it: the register renders it «منظمة التعاون والتطوير الاقتصادي» and the needle carried the standard «منظمة التعاون الاقتصادي والتنمية». The repair was not one synonym but a **rendering family**, which then forced the PISA sweep over **twelve** renderings before 1,449 pages could be called silent. (2) `www.dsedj.gov.mo` was recorded by the Edition 07 recon on 2026-11-29 as serving **0 characters**; it serves **3,040 bytes of Big5** decoding to 526 characters of *Server not found*, at four paths including `robots.txt`. The zero was this desk's decoder, not Macao's page. (3) The Bahrain frequency claim's own count — 8 occurrences, of which **7 are navigation furniture and 1 is body prose** — is the same defect with the needle right and the population wrong. **The discipline is one line: an absence is publishable when the sweep has been shown to FIND the thing somewhere.** A control query that must succeed is the cheapest instrument this operation owns, and it is the one that caught all three. *A zero and a failure are the same byte on the way out.* | #163 (the converse), #151, #162 |
+| 165 | A measured cost is not a paid cost | **A RUN THAT MEASURES WHAT A FUTURE STEP WILL OWE HAS NOT PAID IT, AND A SENTENCE THAT NAMES THE MEASUREMENT AND THE PAYMENT IN ONE BREATH WILL BE READ AS THE PAYMENT.** The 2026-11-30 daily run measured four flip costs in one clause — *`qa_annotation_figures` owes 86 annotation quantities their provenance: Mongolia 103, Georgia 86, Brunei 57, Uzbekistan 12* — and PAID one, Georgia's 44 rows. The standing ledger and the 12-01 content run log both compressed that into *Brunei's cost pre-measured at 57 and **pre-paid** on 2026-11-30*, and the compression survived two runs because nobody opened the register, where Brunei had **zero rows**. The 12-02 flip red three gates on a bill two artefacts called settled. **The repair is a reading habit, not a tool: a cost is paid when the artefact that pays it is on disk, and the only proof is that artefact.** Corollary, and it is the operational half: **any measured cost is stale the moment anything is added to its subject** — the Iraq row's cell-5 gate added a `sources[]` entry the same day, so its ~64-token estimate must be re-measured and not re-quoted. *Sibling of #144: a maintenance rule attached to a sentence licenses the whole sentence, and here a measurement attached to a payment licensed the payment.* | [`2026-12-02-a-measured-cost-is-not-a-paid-cost.md`](2026-12-02-a-measured-cost-is-not-a-paid-cost.md) |
+| 166 | A sweep's zero is a claim about its own needle | **AN INSTRUMENT THAT REPORTS *ZERO OCCURRENCES* HAS MADE A CLAIM ABOUT ITS NEEDLE AND ITS DECODER, AND IT IS EVIDENCE ABOUT THE DOCUMENT ONLY AFTER BOTH HAVE BEEN VARIED.** #163 bounds the case where an instrument never opens a channel; this is the case where it opens the right channel, extracts correctly, and still returns zero — because the string it looked for is not the string the register writes, or because the bytes were decoded in the wrong character set. **Three instances in one day, 2026-12-03, in three lanes.** (1) The GCC piece's absence sweep reported the OECD absent from an Omani page that names it: the register renders it «منظمة التعاون والتطوير الاقتصادي» and the needle carried the standard «منظمة التعاون الاقتصادي والتنمية». The repair was not one synonym but a **rendering family**, which then forced the PISA sweep over **twelve** renderings before 1,449 pages could be called silent. (2) `www.dsedj.gov.mo` was recorded by the Edition 07 recon on 2026-11-29 as serving **0 characters**; it serves **3,040 bytes of Big5** decoding to 526 characters of *Server not found*, at four paths including `robots.txt`. The zero was this desk's decoder, not Macao's page. (3) The Bahrain frequency claim's own count — 8 occurrences, of which **7 are navigation furniture and 1 is body prose** — is the same defect with the needle right and the population wrong. **The discipline is one line: an absence is publishable when the sweep has been shown to FIND the thing somewhere.** A control query that must succeed is the cheapest instrument this operation owns, and it is the one that caught all three. *A zero and a failure are the same byte on the way out.* *Siblings: #163 (the converse), #151, #162, #168 — and the long form records FOUR more instances from 2026-12-06, all in needles pointed at this operation own files, plus a FIFTH produced by the 2026-12-06 weekly review while consolidating this very row.* | [`2026-12-03-a-sweeps-zero-is-a-claim-about-its-own-needle.md`](2026-12-03-a-sweeps-zero-is-a-claim-about-its-own-needle.md) |
 | 167 | A digest promises reproducibility and a page that moves cannot keep it | **A `sha256` PRINTED BESIDE A CITATION IS NOT A DESCRIPTION OF THE FETCH; IT IS AN OFFER TO THE READER TO REPRODUCE IT, AND A DOCUMENT THAT CHANGES BETWEEN READINGS CANNOT KEEP THAT OFFER.** This publication's annotations have declared byte digests since 2026-11-26, and the Hong Kong commission of 2026-12-05 declared three in one brief: two static workbooks and one bureau front page. **The two workbooks reproduced to the digit at a second desk hours later; the front page did not.** **AMENDED 2026-12-06 BY THE MORNING CONTENT RUN, AND THE AMENDMENT STRIKES THIS ROW'S HEADLINE EVIDENCE WHILE STRENGTHENING ITS RULE.** This row read *it had already failed once before anybody looked for it - the slate read 55,075 bytes on 12-04, the brief read 344,089 on 12-05, and the extracted TEXT differed by two characters out of 24,493*, and went on to call three readings three byte lengths. **TWO OF THOSE THREE LENGTHS ARE ONE READING ON TWO ROUTES.** Measured on 2026-12-06 by fetching `https://www.edb.gov.hk/en/` twice within one second: **55,168 bytes with an encoding offered, 344,710 with none, and ONE IDENTICAL sha256 from both.** The slate offered gzip and the brief did not. **So a byte length is not evidence that a page moved, and this row was using one as its first exhibit.** What survives, and is sufficient on its own, is the EXTRACTED TEXT moving by two characters between 12-04 and 12-05 and the same uncompressed route returning 344,089 in the morning of 12-05 and 344,710 that evening with two different digests - a comparable pair, hours apart. **The binding is unchanged and its TEST is now exact: instability is shown by a digest of DECODED bytes, or by the extracted text, and NEVER by a byte length, which differs by transfer encoding rather than by day.** The amendment was earned at a third register the same morning: the China penalties piece declined digests for two `moe.gov.cn` pages on the strength of a *3.3-fold difference* between 12,388 and 40,824 bytes, which is the same artefact, and its cell 6 found both. *A ruling filed on a measurement inherits that measurement's defects, and this one was filed and falsified inside twenty-four hours by a desk doing something else.* Three readings, three byte lengths, one document. **And the trap is that instability is invisible to the obvious control: three consecutive fetches inside one run returned ONE identical digest**, because a page assembled per request is stable over seconds and unstable over days, so a run that verifies its own digest by re-fetching proves the wrong proposition. The boundary is not static-versus-dynamic and not `Content-Length`; it is **whether the publisher serves the SAME bytes to a later reader**, which a run can only bound by reading twice far apart or by reasoning about what the bytes are for: an `.xlsx` attachment is a file, a landing page is a render. Binding: a digest is declared for an attachment-like register, and a page whose digest has ever moved is cited with its date and its extracted-text measure and NO digest, with the instability stated as the reading's own. *A measurement becomes a promise the moment it is served beside somebody else's URL — #38's hierarchy pointed at the evidence rather than at the source.* | [`2026-12-05-a-digest-promises-reproducibility-and-a-moving-page-cannot-keep-it.md`](2026-12-05-a-digest-promises-reproducibility-and-a-moving-page-cannot-keep-it.md) |
 | 168 | A self-dating URL can date the wrong thing | **A DATE SUPPLIED BY A URL IS A PROPERTY OF THE PAGE, NOT OF THE DOCUMENT THE PAGE CARRIES, AND A REGISTER THAT PUTS DATES IN ITS PATHS HAS NOT THEREBY MADE ITS CITATIONS SELF-DATING.** Earned against this operation's own recon record: the 2026-11-29 reading of `jyt.hunan.gov.cn` wrote *paths carry their date, so a citation is self-dating*, and it is false on both of the two documents it can be tested on, in the same direction both times — 湘教发〔2026〕16号 has a path of `202605/t20260511` against its own `发文日期` of **2026-04-30**, eleven days earlier, and 湘教发〔2026〕43号 has `202608/t20260818` against **2026-07-30**, nineteen days earlier. **Both documents were re-fetched on 2026-12-06 and both are BYTE-IDENTICAL to the 11-29 reading**, so the disagreement is not drift: it was there when the sentence was written and the sentence did not look. **Why it survived seven days is the whole lesson: the path date is RIGHT about something.** It is a correct date for the page's own record, it sits a few days either side of the document's, and an identifier wrong by nineteen days looks exactly like one that is right where an identifier wrong by a year does not. **This is #163's family from the one direction it had not been recorded in** — #163 is an instrument silent about a property, the 12-03 Macao reading is an instrument reporting a zero that was its own decoder, #166 is a sweep's zero as a claim about its needle, and **this is an instrument supplying a number that is ABOUT SOMETHING ELSE**, which is the hardest of the four because the other three produce an absence and this one produces evidence. **What it would have cost is exact:** the piece commissioned on this recon rests on a clock — signed, issued, in force from issue, valid five years, accreditation three years, rectification three months — and a desk taking the path date would have published 18 August and derived an expiry of 2031-08-18, **a perfectly ordinary number no register prints**, with every downstream date nineteen days wrong in a piece whose subject is deadlines. **And it would have been unfalsifiable from inside the piece**, the rest of the clock being internally consistent. **The class is a DERIVED OPERAND THAT IS CORRECT ABOUT A DIFFERENT SUBJECT, and this operation has met it three times in eight days:** the ship date, where `git log -S'approved: true'` returns the commit's date in the runner's UTC clock while the calendar is Asia/Dubai; the slate deadline, where 2026-12-04 was the right date and the wrong weekday against a rule reading *by each Thursday*; and this. **A derivation is not correct until its SUBJECT is, and a plausible value is the hardest wrong value to find** — the test is one sentence long: name what this number is a number OF, and check that it is the thing the sentence is about. Binding: a citation's date comes from a field the document prints; a path date is quoted as the path's or not at all, and **never as a fallback when the document is silent — a document that prints no date is undated, and saying so is cheaper than being wrong.** | [`2026-12-06-a-self-dating-url-can-date-the-wrong-thing.md`](2026-12-06-a-self-dating-url-can-date-the-wrong-thing.md) |
 
@@ -601,6 +603,112 @@ covered **two** weeks because the 2026-11-08 review's fifth commit never landed,
 that the derived cron band needed no edit for the first time while the clock column beside it went stale —
 **the defect that was finally closed on 2026-11-29 by deleting that column** (standing-queue item 115).
 
+## Consolidation — 2026-12-06 (weekly review; covers 2026-11-30 → 2026-12-06)
+
+**The register was true on arrival for the FOURTEENTH and FIFTEENTH consecutive weeks — and for the first
+time in six weeks it arrived carrying a DEBT, in a column the gate has never read.** `qa_register_shape`
+derived **#1–#168** from §3's own rows and confirmed all four homes of the range — §3's heading, the
+series-integrity line, §1's count line in word and numeral, and `CLAUDE.md`'s non-negotiables — before a
+line of this file was read. Five rulings this week, **#164–#168**, and the range moved at every point of
+filing: five for five, no debt on the range.
+
+**The debt was in the pointer.** Two of the five arrived with **no long-form file at all**: #165
+(*a measured cost is not a paid cost*) carried an **em-dash** in its pointer cell, and #166 (*a sweep's
+zero is a claim about its own needle*) carried a **sibling list** — `#163 (the converse), #151, #162` —
+sitting in the cell where a file reference belongs. Both files were written at this consolidation, which is
+the 2026-09-20 split working as designed: the filing run owes the range and the row on the fast clock, the
+weekly owes the canonical one-liner, the family placement and the long form. What is new is that nothing
+told this review the two were owed. It found them by sweeping the column.
+
+### The measurement: SEVEN forms in one pointer column, and nothing that resolves to nothing
+
+Counted over all 168 rows of §3 rather than sampled:
+
+| Form of the pointer cell | Rows |
+|---|---|
+| A bare date in backticks | 58 |
+| A backticked filename with no `.md` and no link | 57 |
+| A markdown link to a `.md` file | 31 |
+| A bare date, unbackticked | 6 |
+| `**Filed <date>**` prose | 5 |
+| A pointer to a section of this index (`§3b·N`) | 4 |
+| Seven one-offs — five backticked `.md` names that are not links, one path-prefixed name, and #124's `**BINDING**` | 7 |
+
+**And the mandate is met: ZERO of the 168 resolve to nothing**, after this review's two repairs. Every
+ruling reaches either a file on disk or a named section of this index. #124 is the odd one and is not a
+hole: its file reference sits in cell **2** and its cell 3 holds `**BINDING**`, so its four columns do not
+mean what its neighbours' four columns mean. *The row is well-formed and its cells are not the same cells.*
+
+### Why the gate was silent, and why no gate is being built for it
+
+`qa_register_shape` asserts two things about this table: that **every data row matches the header that
+governs it** — a count of cells — and that the **range** agrees across its four homes. It has never
+asserted that the pointer resolves, and it could not have: teaching it to would mean teaching it all seven
+forms first. An em-dash is a perfectly well-formed cell.
+
+That is **#156** pointed at this register from one step further in — *a coverage count is not a coverage
+list* — and **#163** again: an instrument's silence about a property it does not extract is not evidence
+the property is absent. The gate read the rows and printed CLEAN while two rulings had nowhere to be read.
+
+**No assertion was built for it, deliberately.** The founder directive of 2026-11-26 is explicit: *no new
+assertion is built unless a defect on a served page needs one*, and the guidebook is not a served page.
+The instrument is **queued** instead — one limb asserting that every §3 row carries a pointer resolving to
+a file on disk or a section of this index, which would have to normalise seven forms before it could
+assert one. Normalising 58 bare dates by hand at a review is the 2026-06-07 drift defect in a new costume:
+correct the day it is done and silently wrong at the next filing.
+
+### The week's thread: THREE OF THE FIVE RULINGS ARE ONE PROPOSITION — a plausible value from a convenience is read as the subject
+
+Not named as a family, because the three sit in two different families already. Named as a thread, because
+three lanes filed it in five days without any of them citing the others:
+
+- **#165 (2026-12-02, content lane)** — a measurement named beside a payment is read as the payment. Four
+  flip costs measured in one clause, one of them paid, and the clause's verb governed the list: the 12-02
+  Brunei flip red **three gates** on a bill two artefacts called settled, while Brunei's register held
+  **zero rows**.
+- **#166 (2026-12-03, content lane)** — a count produced by a tool's default unit is read as the
+  population. `grep -c` counts lines; a substring matches prose about a word; a non-greedy regex stops at a
+  nested tag; a 34-character preview is read as a cell.
+- **#168 (2026-12-06, research lane)** — a date supplied by a URL is a property of the page and not of the
+  document the page carries.
+
+**What makes it one proposition rather than three instances is the failure mode, and it is the opposite of
+the one this operation is good at catching.** Every one of the three returns a value that is **plausible**.
+A broken link 404s, a missing figure is absent, a red gate is red — this operation has instruments for all
+of those. A measurement that reads as a payment, a count of lines that reads as a count of matches, and a
+URL's date that reads as a document's date all come back looking exactly like the answer. #166's own
+instance (6) was caught *by implausibility rather than by method*: `1` was absurd. Had the sitemap been
+pretty-printed, nothing would have noticed.
+
+**The cheap discipline the three converge on is one line, and it is #168's:** name what a value is a value
+**of**, and check that it is the thing the sentence is about.
+
+### This review produced the ninth and tenth instances of #166 while consolidating it
+
+Recorded rather than quietly fixed, because it is the strongest evidence the class is a property of the
+tools and not a lapse of attention:
+
+1. **Verifying the live site**, this review ran `curl .../sitemap-0.xml | grep -c '<loc>'` and got **1** —
+   instance (6) of #166 exactly, same file, same command, same wrong operand, within the hour of reading
+   the ruling about it. Re-run as `grep -o | wc -l` it returns **196**.
+2. **Sweeping this very register**, it twice scoped a row query by *cell count and numeric id* and caught
+   the **wrong tables** — the eight trace axes at lines 36–43 and §3b at 293–300 share both properties
+   with §3 — producing first "8 rows carry no date" and then "4 rulings resolve to no file", both of which
+   were claims about the needle. The register was complete in both readings.
+
+*A ruling does not inoculate the run that reads it, and the file for #166 now says so with this review's
+own two instances in it.*
+
+### What this section does NOT claim
+
+The two long-form files written here were composed from the register rows, the QA logs of 2026-12-02,
+2026-12-03 and 2026-12-06, and the standing ledger — all artefacts of this repository. **No register was
+re-opened for them and no figure in them is new.** Where a file states a figure it is the figure its own
+filing run recorded; nothing was re-derived, and nothing was rounded.
+
+The 2026-11-22 section rolled to `ARCHIVE-2026-11-16_2026-11-22-consolidation-section.md` in the same
+commit, making the live cycles 2026-12-06 and 2026-11-29.
+
 ## Consolidation — 2026-11-29 (weekly review; covers 2026-11-23 → 2026-11-29)
 
 **THE REGISTER WAS TRUE ON ARRIVAL FOR THE TWELFTH AND THIRTEENTH CONSECUTIVE WEEKS, AND IT WAS TRUE
@@ -697,141 +805,11 @@ is *true* is not a defect.
 
 ## Consolidation — 2026-11-22 (weekly review; covers 2026-11-16 → 2026-11-22)
 
-**The register was true on arrival for the TENTH and ELEVENTH consecutive weeks, and for the THIRD
-consecutive week the false thing was a count beside it that a green gate was holding — except that this
-week the gate was not holding it. The gate could not see it.** `qa_register_shape` derived **#1–#154** from
-§3's own rows and confirmed all four homes of the range before a line of prose was read. **Ten rulings
-filed across the week, #145 through #154** — three on 11-16, two on 11-17, one on each of 11-18 through
-11-22 — every one arriving with its one-liner, its §1 row, its family placement and its conditional fifth
-home moved by the run that earned it. **Ten for ten on the range; one of the ten left a debt on the fifth
-home, and that debt is this week's ruling.** §0 unchanged at eight numeric axes and eight non-numeric rows.
-
-### What was false — and BOTH halves were in the part of the register the gate does not reach
-
-**The 2026-11-22 daily run raised the disagreement and declined to resolve it, which was correct.** It
-found the assertion-discipline family stating its size as **SIXTY-TWO** in a header and a membership list
-and **sixty-three** in a ratio three paragraphs on, and wrote: *"Reconcile it against the membership list
-and not against either number, and if the list is the one that is short, the missing member is probably
-#152."* Counted against the population this morning:
-
-| Family | Declared | Enumerated | True against the population | Verdict |
-|---|---|---|---|---|
-| Assertion discipline | SIXTY-TWO | **62** | **62** | the **ratio numerator** was the false number |
-| Non-numeric | TWENTY-THREE | **22** | **23** | the **membership list** was the false one |
-| Operating cost | SEVEN | 7 | 7 | true — reconciled by the 11-22 daily against its population, not incremented |
-
-**The daily's hypothesis was wrong, and the way it was wrong is worth more than the repair.** #152's own
-file reads `**Family:** enumeration …, which keeps no running member count`, so #152 is not a member of the
-assertion-discipline family and never should have joined its list. Had the hypothesis been applied, it
-would have **added a wrong member and made both numbers agree at the wrong value** — a state no limb of
-any gate we own could then have told apart from a repair. *A tie between two numbers is resolved by the
-population and never by the more plausible of the two.*
-
-**The non-numeric defect is limb 3 of the 2026-10-04 second amendment failing for the second time, in the
-one place a list exists specifically so limb 3 would have something to attach to.** #153 was filed on
-2026-11-21, moved the count word TWENTY-TWO → TWENTY-THREE, **stated in its own commit subject that the
-membership list moved with it**, and left the list at twenty-two. Appended here, with #155 beside it.
-
-### Ruling #156 — a coverage count is not a coverage list
-
-`qa_register_shape` limb 3's header promises, in writing, that *a family with no declared list is reported
-as unchecked by name, never silently passed (the silent-pass trap, 08-16)*. It prints
-`2 declared membership list(s) read` over **nine** families that carry a count, and names neither the seven
-it skipped nor why. The promise is kept as a **number**, and the number is true.
-
-The cause is a **parser boundary and not a scope decision**: limb 3 needs the `<word> members` claim and
-one of its three cues adjacent, and the non-numeric family's parenthetical grew with every member added
-until the declaration stopped matching — so the family left the checked set on a date nobody can name, and
-the gate reported its own loss of reach as a smaller figure. **#106** (a check decays toward silence)
-meeting **#143** (an enforcement inherits the unit of its selector) exactly where **#135** stopped: #135
-made the gate compare a family's two adjacent statements of its own size and left the gate's own *reach* as
-the uncounted quantity. It is also **standing-queue item 123 limb 1 earned a second time by a different
-instrument**: *a probe set, fixed or inferred, declares a population a reader otherwise infers from a
-green light.*
-
-**And the wrong number was about to become right by itself.** #156 joins the assertion-discipline family
-and takes it to sixty-three. Had nobody counted this morning the ratio would have read correctly tomorrow,
-with five days of stale numerator and its own evidence erased. *#57 read in the other direction: count
-against the population, because yesterday's number sometimes arrives at the right answer for no reason.*
-
-### Ruling #155 — the owed one, filed rather than carried a fourth time
-
-The 11-15 section recorded it as **earned and not yet filed**, deliberately, *because a ruling written in
-the last ten minutes of an envelope is a ruling nobody re-reads.* **A composed name reads exactly like a
-quoted one, and nothing in the served bytes distinguishes them.** Ofsted publishes nothing in Arabic, so
-the eleven grade names in the Arabic England piece are this operation's own compositions — and two of
-them, `غير ملائم` and `جيد`, already stand in our served corpus on `2026-10-23-bahrain-bqa-five-cycles` as
-the **BQA's own published Arabic grade names**, read out of that regulator's Arabic CSV. One string, two
-opposite evidential statuses, identical to the byte, one challengeable.
-
-**Measured today and the measurement widened the ruling:** `غير ملائم` on two served pieces, `جيد` on
-**five** — and a string match cannot separate the grade *name* from the ordinary adjective *good*. The
-class has no textual boundary at all, which is #113 arriving where the name carries no acronym to supply
-one, and it is why #155 **asserts nothing** (#93): a corpus gate would red every Arabic piece that uses
-the word *good*, or pass the defect, with no floor between.
-
-### Family movement across the week
-
-Twelve placements across ten rulings (two rulings joined families that keep no count):
-
-| Family | Movement | Of the ten |
-|---|---|---|
-| Assertion discipline | 57 → **63** (#145, #146, #147, #148, #150, **#156**) | six |
-| Non-numeric | 21 → **24** (#149, #151, #153, **#155**) | four *(and #153's append performed here, a day late)* |
-| Operating cost | 6 → **7** (#154) | one |
-| Enumeration | #152 — **keeps no count, so no fifth home exists** | one |
-
-**No new family named — eight weeks and 72 rulings running**, and the shape of the week is the same shape
-as the fortnight before it: **six of ten rulings are about how this operation's own instruments earn
-trust**, which is now **sixty-three of one hundred fifty-six**, better than one in three of everything the
-operation has written down. The assertion-discipline family's third movement — *what is this check's
-answer actually about* — gained its first member about a gate's own **reach** rather than its comparison.
-
-### Archive roll, executed
-
-The **2026-11-08** section rolled verbatim to
-[`ARCHIVE-2026-11-02_2026-11-08-consolidation-section.md`](ARCHIVE-2026-11-02_2026-11-08-consolidation-section.md).
-**Found by reading the 11-15 section's own owed list** — the third consecutive roll located that way rather
-than by reading a review HTML, which is the practice the 11-08 consolidation invented after the 11-01
-review's roll was found in last week's artefact. The two cycles live here are now **11-15** and **11-22**.
-
-### Owed to the 2026-11-29 consolidation, written HERE and not only in the review
-
-1. **The roll due at 11-29 is the 2026-11-15 section** — one cycle old after today, two at that review.
-2. **#156's repair is handed over, not made**: limb 3's matcher and its coverage print are `agents/tools/`
-   work and therefore the **Assertions Engineer's** — *a fix that changes an instrument is theirs even when
-   the consolidation found the defect*, the mirror of the rule that a fix changing served bytes is the Web
-   Developer's. Raised on the standing queue with the measurement in it: nine families, two read, seven
-   unnamed.
-3. **A consolidation section's own absence is STILL not gated** — standing-queue item **90**, raised
-   2026-11-08, now **14 days old**. Both sides stay on disk and derivable: this file's `Last consolidation:`
-   date against the newest file in `agents/reviews/`. **It would have fired on 2026-11-15 and would not
-   fire today**, because `agents/reviews/` now holds a 2026-11-22 file — which is precisely why it is still
-   open: *a gate for an absence cannot be motivated by a week in which nothing is absent.*
-4. **#144's forward question is still owed and is now narrowed by #156.** It asked: for every maintenance
-   rule this operation has written into prose, what is its predicate, and which claims in its sentence can
-   the predicate not falsify? **#156 answers it for one of the four** — limb 3's predicate is *a
-   declaration the matcher can parse*, and what sits in its sentence unfalsifiable is **every family the
-   matcher cannot reach**. Three remain: `CLAUDE.md` item 4, item 5's binding-queue clause, and the
-   CHARTER's cadence table.
-5. **The numerator is still not derivable** (#90, #135's closing paragraph): nothing can tell the gate that
-   a ruling *should* have joined a counted family and did not. **#156 is the nearer half of the same
-   problem** — before the gate can ask whether a family's membership is complete it has to be able to read
-   the membership at all, and this week it could read two of nine.
-6. **A RULING IS EARNED AND DELIBERATELY NOT FILED, recorded here so it is not lost — proposed family:
-   assertion discipline, which would take it SIXTY-THREE → SIXTY-FOUR.** **#117 clause 3's forward-date
-   mandate is keyed on a STATED date, so an editorial future carrying no date can never enter its window,
-   and that is the half of the class that actually expires.** Executed this morning: 17 dates arrived in
-   the window and all 17 were this operation's own provenance timestamps; the one unshielded editorial
-   future in the served corpus — `2026-07-07-sudan-exam-continuity`, *"as of this writing, are not yet
-   announced"* — has **no date at all**, which is why four reviews of a date-keyed window never reached
-   it. That is **#57 and #70 pointed at #117**: a mandate's selector is narrower than its class, and its
-   green light covers the difference — which is also **#143**'s unit argument and **#156**'s own shape,
-   one desk over, on a *rule* instead of on a *gate*. Standing-queue item **155**. *Filed as owed rather
-   than as a number for the same reason #155 was last week: a ruling written in the last twenty minutes of
-   an envelope is a ruling nobody re-reads (#96's reasoning applied to prose).*
-
-*The **2026-11-08** consolidation section was rolled verbatim to [`ARCHIVE-2026-11-02_2026-11-08-consolidation-section.md`](ARCHIVE-2026-11-02_2026-11-08-consolidation-section.md) at the 2026-11-22 review under the two-cycle rule. It was found by reading the 11-15 section's own owed list, which is where the 11-08 consolidation decided such obligations belong — the third consecutive roll located that way rather than by reading a review HTML.*
+**ARCHIVED 2026-12-06** → `agents/guidebook/ARCHIVE-2026-11-16_2026-11-22-consolidation-section.md`
+(11,554 bytes). Rolled out at the 2026-12-06 weekly review, which made it the third-newest cycle. Its
+headline was ruling #156 — a coverage count is not a coverage list — and this cycle earned that ruling
+again one step further in: `qa_register_shape` counts the cells of every §3 row and has never read the
+pointer inside one, so two rulings sat with nowhere to be read under a CLEAN gate.
 
 ## Consolidation — 2026-11-01 — **NO SECTION WAS EVER WRITTEN**
 
