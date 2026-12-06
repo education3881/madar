@@ -89,6 +89,20 @@ class is not a lapse of attention, it is a property of the tools. `grep -c` is t
 many", and it answers a different question than the one asked. A ruling does not inoculate the run that
 reads it.*
 
+**And a THIRD, in prose rather than in a command, by the same review an hour later.** Writing up the
+empty-edition repair, it stated the defect as *three false sentences over a 106-piece corpus* in four
+artefacts — two served templates, the guidebook index and the standing ledger. **The corpus is 62
+pieces**, served in both languages, 124 article pages; the content directories, the sitemap and the origin
+all say so. The `106` was lifted out of `CLAUDE.md`'s record of `post_ship_changes.py` — *90 of 106 served
+article FILES have changed since they shipped* — where the unit is **files across both editions at an
+earlier date**, not pieces. A number was taken from a register that labelled its own unit correctly, and
+the unit was dropped in the taking.
+
+*This is the class's purest form, because no tool was involved: the needle was a sentence, the population
+was somebody else's unit, and the value was plausible to within a factor of two. #165's corollary covers
+the rest of it — the figure was also STALE, since the same tool would now say 124. All four artefacts were
+corrected in the commit that added this paragraph.*
+
 ---
 
 ## What the two halves say together
