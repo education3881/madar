@@ -7190,6 +7190,16 @@
       ],
       "annotation": "the piece's sources[] entry for the English register's 'Laws and Policies' documents listing at http://en.moe.gov.cn/documents/laws_policies/",
       "provenance": "COUNTED AT THIS DESK by enumerating every dated item across all four pages of the 'Laws and Policies' listing, on 2026-12-05 and independently at cell 6 on 2026-12-06 with a separately written parser, both returning 38 items and 38 distinct. THIS IS THE ONE FIGURE IN THIS PIECE'S BILL THAT IS ABOUT EDUCATION: it is the size of a ministry's own English documents register, and the piece's claim that Order No. 53 is not among them is bounded by it."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "55,168",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the piece's sources[] entry for the Education Bureau's English front page at https://www.edb.gov.hk/en/",
+      "provenance": "MEASURED AT THIS DESK ON 2026-12-06 as the GZIP-ENCODED WIRE LENGTH of the Bureau's English front page, fetched from this runner with an Accept-Encoding offer within one second of the same page fetched without one, which returned 344,710 bytes. Both routes decoded to one identical sha256. The figure was added to this annotation on 2026-12-06 to correct an earlier reading that compared a compressed length against an uncompressed one and reported a six-fold change in the page. NOT A FIGURE ABOUT EDUCATION - it is a property of one transfer."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

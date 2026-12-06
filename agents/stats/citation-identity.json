@@ -1,6 +1,544 @@
 {
- "observed": "2026-12-05",
+ "observed": "2026-12-06",
  "registers": [
+  {
+   "url": "http://ar.moe.gov.cn/",
+   "pieces": [
+    "2026-12-05-china-seven-penalties-one-clause-later:en",
+    "2026-12-05-china-seven-penalties-one-clause-later:ar"
+   ],
+   "observed": "2026-12-06",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "arabic:1418",
+   "forms_read": [
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "وزارة التربية والتعليم بجمهورية الصين الشعبية",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": false,
+     "standing": "warning-no-h1-served"
+    },
+    {
+     "token": "وزير التربية والتعليم",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "http://en.moe.gov.cn/",
+   "pieces": [
+    "2026-12-05-china-seven-penalties-one-clause-later:en",
+    "2026-12-05-china-seven-penalties-one-clause-later:ar"
+   ],
+   "observed": "2026-12-06",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "latin:2312",
+   "forms_read": [
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Ministry of Education of the People's Republic of China",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": false,
+     "standing": "warning-no-h1-served"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "http://en.moe.gov.cn/documents/laws_policies/",
+   "pieces": [
+    "2026-12-05-china-seven-penalties-one-clause-later:en",
+    "2026-12-05-china-seven-penalties-one-clause-later:ar"
+   ],
+   "observed": "2026-12-06",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "latin:1291",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Laws and Policies",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "var countPage = 4",
+     "verdict": "absent"
+    },
+    {
+     "token": "document.write",
+     "verdict": "absent"
+    },
+    {
+     "token": "Provisions of the Ministry of Education of the People's Republic of China on t",
+     "verdict": "absent"
+    },
+    {
+     "token": "China issues action plan to improve basic education",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "China releases plan for reemployment of retired teachers",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "http://en.moe.gov.cn/documents/",
+     "verdict": "absent"
+    },
+    {
+     "token": "jyb_sjzl/sjzl_zcfg/",
+     "verdict": "absent"
+    },
+    {
+     "token": "text/javascript",
+     "verdict": "absent"
+    },
+    {
+     "token": "/laws_policies/",
+     "verdict": "absent"
+    },
+    {
+     "token": "أحدثُها 'China issues action plan to improve basic education' بتاريخ 2023-08-31",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "script type=\\\"text/javascript\\\">window.location.href=\\\"./laws_policies/\\\";</script",
+     "verdict": "absent"
+    },
+    {
+     "token": "window.location.replace('./moe_418/')",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
+   "pieces": [
+    "2026-12-05-china-seven-penalties-one-clause-later:en",
+    "2026-12-05-china-seven-penalties-one-clause-later:ar"
+   ],
+   "observed": "2026-12-06",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:5310",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "深入推进基础教育高质量发展（深入学习贯彻习近平新时代中国特色社会主义思想）",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "off-campus training 1",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "double reduction 1",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "training in any compound 2",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "supplementary classes 1",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "law enforcement 0",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "investigate and handle 0. THE CONTROLS, OVER THE SAME CHARACTERS AND IN THE SAME READING",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "primary and secondary 9",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "artificial intelligence 5",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "private 1. THE ZEROS ARE PUBLISHED ONLY BECAUSE THE CONTROLS FIRE, which is ruling #166: a sweep's zero is a claim about",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "- the word beside off-campus training there is 治理, governance. THE ARTICLE DOES REACH THE CONDUCT THE ORDER IS ABOUT and",
+     "verdict": "absent"
+    },
+    {
+     "token": "THE ARTICLE'S OWN AUTHOR NOTE READS",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "and its responsible editor is named as",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "أي التدريب خارج المدرسة، مرّةً واحدة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي التخفيف المزدوج، مرّةً واحدة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "في أيّ تركيبٍ مرّتين",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي الدروس التعويضيّة، مرّةً واحدة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي العقوبة، ولا مرّة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي التنفيذ، ولا مرّة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي التحقيق والمعالجة، ولا مرّة. والضوابطُ، على الحروف نفسِها وفي القراءة نفسِها",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي الابتدائيّ والثانويّ، تسعًا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي الضبطَ والتنظيم، ثلاثًا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي ما قبل المدرسة، ثلاثًا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي المعلِّم، عشرين",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي العدل، سبعَ عشرة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي الذكاء الاصطناعيّ، خمسًا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي الاختبار، مرّتين",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي غير الحكوميّ، مرّةً واحدة. والأصفارُ لا تُنشَر إلّا لأنّ الضوابطَ تُجيب، وذلك هو الحكمُ رقم 166: صفرُ المسح قولٌ في ب",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "— والكلمةُ المجاورةُ للتدريب خارج المدرسة فيها 治理، أي الضبطُ والتنظيم. والمقالةُ تَبلُغ السلوكَ الذي عنه اللائحة ولا تُس",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "ونسبةُ المقالة إلى كاتبها تقرأ",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "ومحرِّرُها المسؤول",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "قرأ استطلاعُ هذه المجلة العنوانَ نفسه عند 12,131 بايتًا في 2026-12-04 في مقابل 30,808 اليوم",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+   "pieces": [
+    "2026-12-05-china-seven-penalties-one-clause-later:en",
+    "2026-12-05-china-seven-penalties-one-clause-later:ar"
+   ],
+   "observed": "2026-12-06",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:6242",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "carries the value",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "中华人民共和国教育部令第53号",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "a departmental regulation. IT CARRIES FOUR DATES AND THEY ARE FOUR DIFFERENT DAYS, counted on the page",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "(reviewed and passed at the ministry's executive meeting, 20 July 2023); the signature block",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "发布日期：2023-09-12",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "本办法自2023年10月15日起施行",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "校外培训行政处罚的种类包括：",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "罚款、没收违法所得、没收非法财物",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "法律、行政法规规定的其他行政处罚",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "自然人、法人或者其他组织面向社会招收3周岁以上学龄前儿童、中小学生，违法开展校外培训，应当给予行政处罚的，适用本办法。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "校外培训主管部门由省级人民政府根据国家有关规定确定",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "本办法第五条第（三）（四）（五）（六）项行政处罚",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "对自然人处3万元以上、对法人或者其他组织处10万元以上的罚款",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "本办法中“以上”“以下”含本数，“五日”“七日”的规定是指工作日，不含法定节假日",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "and the sixth is",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "第十四条 lists FIVE in which it",
+     "verdict": "absent"
+    },
+    {
+     "token": "第十五条 lists FOUR in which",
+     "verdict": "absent"
+    },
+    {
+     "token": "初次违法且危害后果轻微并及时改正的，可以不予处罚。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "应当依法给予行政处罚而未依法处罚的",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "occurs 71 times. THE PAGE ALSO NAMES ITS RESPONSIBLE EDITOR",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "AND ITS SOURCE",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "أي لائحةً وزاريّة. وتحمل الصفحةُ أربعةَ تواريخَ وهي أربعةُ أيّامٍ مختلفة، معدودةً عليها",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أي النظرُ فيها وإقرارُها في اجتماع الوزارة التنفيذيّ في 20 يوليو 2023؛ وسطرُ التوقيع",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "و第十四条 تُعدِّد خمسًا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "و第十五条 تُعدِّد أربعًا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "و第四十条 تُوجب نظامًا للتقرير الإحصائيّ عن القضايا المخالفة ورفعَ تحليل الوضع ووقوعِ القضايا ومعالجتِها صاعدًا مستوًى بعد م",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "إحدى وسبعين مرّة. وتُسمّي الصفحةُ كذلك محرِّرَها المسؤول",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "قرأ استطلاعُ هذه المجلة العنوانَ نفسه عند 12,388 بايتًا في 2026-12-04، ويُجيب اليوم عند 40,824",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "Content-Length: 40824",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "partial"
+  },
   {
    "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2025-04/taxa-de-alfabetizacao-era-de-493-no-brasil-em-2023-diz-inep",
    "pieces": [
@@ -4828,9 +5366,11 @@
    "url": "https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
    ],
-   "observed": "2026-12-05",
+   "observed": "2026-12-06",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
@@ -4871,6 +5411,98 @@
      "verdict": "absent"
     },
     {
+     "token": "in the OVERALL SCIENCE SCALE column with the three competency subscales",
+     "verdict": "absent"
+    },
+    {
+     "token": "(Explain Phenomena Scientifically)",
+     "verdict": "absent"
+    },
+    {
+     "token": "(Evaluate Designs for Scientific Enquiry) and",
+     "verdict": "absent"
+    },
+    {
+     "token": "for science, reading and mathematics; I.2.8",
+     "verdict": "absent"
+    },
+    {
+     "token": "OECD average-35",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "). RANKED BY THE MATHEMATICS CELL, MALAYSIA'S",
+     "verdict": "absent"
+    },
+    {
+     "token": "IS THE STEEPEST OF ALL SEVENTY-TWO, ahead of Norway*",
+     "verdict": "absent"
+    },
+    {
+     "token": "is FOURTH of the seventy-two BY POSITION (Iceland",
+     "verdict": "absent"
+    },
+    {
+     "token": "then Slovenia and Malaysia both at",
+     "verdict": "absent"
+    },
+    {
+     "token": ") and its reading",
+     "verdict": "absent"
+    },
+    {
+     "token": "The average yearly learning gain of students around the age of 15 (e.g. between their 15th and their 16th birthday), can",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "estimated to amount to 20 score points, on average across 30 countries and economies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Table I.2.7 reports these estimates for ten countries/economies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "In many cases, the drop observed over just three years exceeded 20 score points, i.e. the yearly gain in test scores tha",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "This means that 15-year-olds in these countries in 2025 scored at or below the level expected of 14-year-olds in 2022",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Among countries and economies where the gender gap narrowed (i.e. in favour of boys), in Malaysia, girls",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
      "token": "نتائج بيزا 2025",
      "verdict": "script-mismatch",
      "token_script": "arabic"
@@ -4884,6 +5516,15 @@
      "token": "يُسمّي سبعةَ أنظمةٍ في مجموعه",
      "verdict": "script-mismatch",
      "token_script": "arabic"
+    },
+    {
+     "token": "الثالثةُ مناصفةً",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "Among countries and economies where the gender gap narrowed (i.e. in favour of boys), in Malaysia, girls' performance di",
+     "verdict": "absent"
     }
    ],
    "state": "partial"

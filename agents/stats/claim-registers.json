@@ -1,6 +1,42 @@
 {
- "observed": "2026-12-05",
+ "observed": "2026-12-06",
  "registers": [
+  {
+   "url": "http://ar.moe.gov.cn/",
+   "pieces": [
+    "2026-12-05-china-seven-penalties-one-clause-later:en",
+    "2026-12-05-china-seven-penalties-one-clause-later:ar"
+   ],
+   "observed": "2026-12-06",
+   "archived": true,
+   "snapshot": "2026-11-08",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "http://en.moe.gov.cn/",
+   "pieces": [
+    "2026-12-05-china-seven-penalties-one-clause-later:en",
+    "2026-12-05-china-seven-penalties-one-clause-later:ar"
+   ],
+   "observed": "2026-12-06",
+   "archived": true,
+   "snapshot": "2026-12-03",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "http://en.moe.gov.cn/documents/laws_policies/",
+   "pieces": [
+    "2026-12-05-china-seven-penalties-one-clause-later:en",
+    "2026-12-05-china-seven-penalties-one-clause-later:ar"
+   ],
+   "observed": "2026-12-06",
+   "archived": true,
+   "snapshot": "2026-10-22",
+   "archive_note": "200",
+   "state": "archived"
+  },
   {
    "url": "http://www.ccetkuwait.org",
    "pieces": [
@@ -10,6 +46,31 @@
    "observed": "2026-11-21",
    "archived": true,
    "snapshot": "2026-10-24",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
+   "pieces": [
+    "2026-12-05-china-seven-penalties-one-clause-later:en",
+    "2026-12-05-china-seven-penalties-one-clause-later:ar"
+   ],
+   "observed": "2026-12-06",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
+   "pieces": [
+    "2026-12-05-china-seven-penalties-one-clause-later:en",
+    "2026-12-05-china-seven-penalties-one-clause-later:ar"
+   ],
+   "observed": "2026-12-06",
+   "archived": true,
+   "snapshot": "2026-08-27",
    "archive_note": "200",
    "state": "archived"
   },
@@ -2355,7 +2416,9 @@
    "url": "https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
    ],
    "observed": "2026-12-03",
    "archived": false,
