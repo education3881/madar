@@ -438,8 +438,10 @@ time. Its cells are unchanged and its record below stands.
 `content-drafts/recon/2026-11-29-ed07-china-reachability-first-party-read.md`. The eight cells are
 unchanged. **No piece here may ship before Monday 2026-12-07**, and the edition's registry row goes into
 `web/src/lib/editions.ts` with `status: 'current'` in the flip commit of whichever piece ships first, with
-Edition 06 moving to `'closed'` — it has fifteen pieces against a floor of six, so that move is owed and
-not conditional.
+Edition 06 moving to `'closed'` — it has **SIXTEEN** pieces against a floor of six, so that move is owed
+and not conditional. *(This sentence read `fifteen` until the 2026-12-06 weekly review; Malaysia shipped as
+the sixteenth that morning, on the last day of the window, and the count line in `CLAUDE.md` moved while
+this one did not.)*
 
 **EDITION 07 IS OPEN FROM MONDAY 2026-12-07, AND THE WEEKLY REVIEW OF 2026-12-06 CONFIRMED ITS THREE
 PREREQUISITES BY LOOKING AT THEM RATHER THAN BY ASSERTING THEM.**
@@ -513,6 +515,59 @@ draft that explains why a level moved is cut at cell 3.
 
 
 ## In flight
+
+> **RE-READ FROM DISK AT THE 2026-12-06 WEEKLY REVIEW, AND THE BOARD IS FOUR ROWS — THE DIRECTIVE'S FLOOR
+> OF THREE MET AND EXCEEDED FOR THE FIRST TIME SINCE 2026-12-02, AND MET BY COMMISSIONING RATHER THAN BY
+> SLACK.** Every block below this one is history: the table it holds names Edition 06 pieces that have all
+> shipped, and it has said *the two rows that remain* since 2026-12-02. **The live board is this table**,
+> computed over the `related:` blocks of all 66 English source files, four held and sixty-two approved:
+>
+> | Held row | Rails | Rails naming a HELD slug | Unresolved rails | So it cannot flip before |
+> |---|---|---|---|---|
+> | `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal` | 6 | **none** | none | **nothing** |
+> | `2026-12-05-china-pisa-2025-three-scores-three-systems` | 5 | **none** | none | **nothing** |
+> | `2026-12-05-china-seven-penalties-one-clause-later` | 3 | **none** | none | **nothing** |
+> | `2026-12-05-hong-kong-enrolment-one-level-crosses` | 6 | **none** | none | **nothing** |
+>
+> **THE GATE DEPENDENCY IS EMPTY: four rows, twenty rails, ZERO edges between held pieces, and zero rails
+> that resolve to nothing.** So the four can flip in any order and the three-in-flight rule's worst case —
+> a serial chain satisfying its letter and delivering the protection of one — cannot arise on this board.
+> *That is the 2026-11-29 binding working at cell 1 rather than a table working at cell 8: all four rows
+> were commissioned under it, so this check could only ever have come back empty, and it was still run.*
+>
+> **AND THE RECIPROCAL-RAIL BILL IS MEASURED HERE RATHER THAN AT THE FLIP, over every one of the twenty
+> targets, in the only unit that matters — room under the cap of six, which is `6 − the target's own
+> outbound count`:**
+>
+> | Held row | Targets with room | Its permissible reciprocal rails | Margin |
+> |---|---|---|---|
+> | `palestine-pisa-2025-widest-gap-one-reversal` | `2026-07-07-gaza-education-continuity` room **4** | **1** | five of six targets at the cap; the one open target has room for four, so **no single spend can strand it** |
+> | `china-pisa-2025-three-scores-three-systems` | `gcc-three-ministries` room **1**, `georgia-pisa-2025-rank-not-in-the-chapter` room **2** | **2** | two independent targets |
+> | `china-seven-penalties-one-clause-later` | `2026-11-12-england-ofsted-exempt-cohort` room **3** | **1** | one target, room three |
+> | `hong-kong-enrolment-one-level-crosses` | `gcc-three-ministries` room **1**, `australia-naplan-reset` room **3**, `chile-simce-return` room **4**, `ghana-cbe-curriculum` room **3** | **4** | the deepest row on the board |
+>
+> **SO EVERY ROW CAN PAY `qa_body_links`'s INBOUND LIMB — the minimum is one and the minimum is available
+> four times over — and for the first time this fortnight NO ROW IS AT ZERO MARGIN.** The Malaysia row of
+> 12-06 and the Lebanon row of 12-05 each flipped with exactly one permissible target holding exactly the
+> slot they needed, protected only by the preceding gate writing down the slot it had declined to spend.
+> **The thing that bought this margin is depth: four rows instead of two.** *A rail cap is a property of the
+> board on the day and not of a piece — and the board got safer this week by being commissioned wider, which
+> is the same sentence `CLAUDE.md` has carried for three days arriving as a measurement.*
+>
+> **ONE SLOT IS CONTESTED AND IT IS WORTH NAMING BEFORE A FLIP MEETS IT:
+> `2026-12-02-gcc-three-ministries-none-of-eleven-tables` has room for exactly ONE more rail and TWO held
+> rows want it** — `china-pisa-2025-three-scores-three-systems` and `hong-kong-enrolment-one-level-crosses`.
+> Whichever flips first takes it and the second must decline at the cap. **Neither is harmed**, because each
+> holds other open targets; this is recorded so that the second row's cell 8 writes *declined at the cap,
+> slot taken by the earlier flip* rather than discovering it at the gate. *A contested slot is the first
+> thing a four-row board has that a two-row board did not, and the instrument that finds it is arithmetic
+> over `related:` and not any gate.*
+>
+> **AND THE GCC PIECE IS ALSO ONE OF THE THREE LEAST REACHABLE PIECES IN THE PUBLICATION, at ONE inbound
+> rail** — the figure this week's growth bet is set on. Both held rows rail AT it, so its own inbound goes
+> **1 → 3** when they flip, with no cap involved in that direction at all. *The cap throttles what a new
+> piece can be reached FROM, never what an old piece can be reached BY, and the two directions were
+> conflated in this operation's prose until they were counted separately today.*
 
 > **THE GATE DEPENDENCY WAS A THREE-DEEP CHAIN AND AS OF 2026-12-01 IT IS GONE. NEITHER REMAINING ROW
 > WAITS ON A HELD SLUG.** Read off the rails at the 2026-11-29 weekly review and written down here because

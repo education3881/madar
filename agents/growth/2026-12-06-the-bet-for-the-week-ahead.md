@@ -128,3 +128,40 @@ by design and cannot measure a reader's return**, so the causal half is unmeasur
 asserted. What is asserted is narrower and entirely ours: **the rail is the only internal path that exists,
 and a piece reachable from one page of sixty-two is less reachable than one reachable from eight.** The bet
 is read on reachability, which we own, and not on traffic, which we do not.
+
+---
+
+## 3. The bet's first reading is available before the week starts, and it is a PRE-reading of the mechanism
+
+**Added at the close of the same review, after the edition ledger's gate-dependency duty was discharged.**
+Reconciling the in-flight board turned up the four held rows and their twenty rails, and that arithmetic is
+the same arithmetic this bet is read on. So the bet can state, today, what each Edition 07 piece's
+**reciprocal** inbound ceiling is before any of them flips:
+
+| Held row | Permissible reciprocal rails under the cap | Against the bet's target of **3** |
+|---|---|---|
+| `2026-12-05-hong-kong-enrolment-one-level-crosses` | **4** | reachable on reciprocals alone |
+| `2026-12-05-china-pisa-2025-three-scores-three-systems` | **2** | **short by one** |
+| `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal` | **1** | **short by two** |
+| `2026-12-05-china-seven-penalties-one-clause-later` | **1** | **short by two** |
+
+**Three of the four cannot reach three inbound rails from reciprocals while the cap is obeyed.** They can
+reach it from *later* pieces railing at them — which is the other half of the mechanism and is free, because
+a new commission's own rails cost nothing at the cap. So the bet resolves into two distinguishable paths,
+and that is better than it was an hour ago:
+
+1. **The cap path.** Cell 8 writes the seventh rail into a target that editorially deserves it, naming the
+   displacement. Available immediately, costs one frontmatter line per edition.
+2. **The sequence path.** Later Edition 07 commissions rail at the earlier ones. Free, but it only helps the
+   pieces that ship early in the week and does nothing for the last piece of the edition — **which is
+   exactly where the defect was found**: the two least reachable pieces in the publication are Edition 06's
+   last two ships.
+
+*So the bet's own pre-reading predicts that the sequence path alone leaves the week's final piece at one
+inbound rail, which is the thing the bet was set to stop. If the cap is obeyed and the distribution still
+comes back at 3 or more on 12-13, the hypothesis is wrong and that is a clean result.*
+
+**One number to add to the two already named.** Of the twenty rails the four held rows carry, **thirteen
+targets are at the cap of six** — 65%. On 11-29 the corpus-wide figure was 17 pieces at the cap and today it
+is 29. *The pressure this bet is about is not a forecast; it is 65% of the rails of the work in flight right
+now.*
