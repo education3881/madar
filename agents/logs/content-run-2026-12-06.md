@@ -143,7 +143,7 @@ this runner at 200/200 in both editions rather than assumed from a green build. 
 and each is held by a decision written down in its own gate**, covering 12-07 through 12-10. Spending one
 tonight would have bought a day that was already paid for and emptied a board that has nothing beneath it.
 
-**WHAT MOVED CELL — FOUR cells on two rows, and the evening's work was all in cells nothing else tests.** *(This line read THREE until cell 4 closed after it was written. The close was banked before the last cell deliberately, the turn axis being dark and five runs having died at the cap; the correction is the cost of that choice and it is cheaper than the alternative.)*
+**WHAT MOVED CELL — SIX cells on two rows, and the evening's work was all in cells nothing else tests.** *(This line read THREE, then FOUR, before cells 4 and 5 both closed after it was written. The close was banked before the last cell deliberately, the turn axis being dark and five runs having died at the cap; the correction is the cost of that choice and it is cheaper than the alternative.)*
 
 1. **`2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty`, cells 6 and 7 → 7 of 8, owing only
    its flag.** Cell 6 returned **FAIL WITH ITEMS with six corrections**, two of them quoted Chinese spans
@@ -170,6 +170,16 @@ tonight would have bought a day that was already paid for and emptied a board th
    #141 governs all of them. **Checked rather than claimed: 100 CJK runs in the Arabic file, exactly five
    absent from both registers, and all five are spans the annotation ASSERTS occur zero times.**
 
+   **AND ITS ARABIC EDITOR'S GATE CLOSED IN THE SAME RUN, taking it to 5 OF 8 — the edition's
+   observed ceiling for a new row, matched for the second time.** It is **STOPPED BY RULE AND NOT BY
+   TIME**: cell 6 is the Verifier and the 2026-09-06 rule requires a different run, and with cells 1 to 5
+   all run by one desk that is the only independence this piece will get — so the gate names in writing the
+   three claims cell 6 must spend it on. **Its own finding: all 43 guillemet spans in the file contain ZERO
+   Arabic characters**, so the defect class that bit the GCC row five ways and the China summary eleven is
+   absent here by codepoint rather than by care. And a numeral system was unified against a measurement of
+   all 62 served Arabic bodies — 59 of them Western-only — after which the one file carrying two stray
+   Arabic-Indic digits turned out to be a still CAPTION serial, **which this gate declined to report as a
+   defect.**
 **WHAT IS NEXT: Palestine's flag on 2026-12-07.** `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal`
 stands at 7 of 8 and is the one row whose only remaining cell is its flag and whose day is tomorrow. Its
 one permissible reciprocal rail is `2026-07-07-gaza-education-continuity`, and **no gate since 12-05 has
