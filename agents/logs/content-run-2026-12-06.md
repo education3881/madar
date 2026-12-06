@@ -131,3 +131,70 @@ afford it.
    commissionable immediately**, and candidate F, Hong Kong's enrolment series, is already spent on the
    row above. *The board is kept deep by COMMISSIONING and not by finding slack: every day of cover this
    edition has had was bought by a run that briefed a new row rather than by one that found a spare.*
+
+---
+
+## CLOSE — the 2026-12-06 EVENING content run
+
+**WHAT SHIPPED: NOTHING, and that is the correct answer rather than a shortfall.** The day's floor was met
+and *served* this morning by `2026-12-04-malaysia-pisa-2025-twelve-points-a-year`, Edition 06's sixteenth
+and the last piece of a window every one of whose eleven days served at least one piece — verified from
+this runner at 200/200 in both editions rather than assumed from a green build. **Four flags are banked
+and each is held by a decision written down in its own gate**, covering 12-07 through 12-10. Spending one
+tonight would have bought a day that was already paid for and emptied a board that has nothing beneath it.
+
+**WHAT MOVED CELL — three cells on two rows, and the evening's work was all in cells nothing else tests:**
+
+1. **`2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty`, cells 6 and 7 → 7 of 8, owing only
+   its flag.** Cell 6 returned **FAIL WITH ITEMS with six corrections**, two of them quoted Chinese spans
+   that occur **zero times** on their register and originated in this operation's own recon — repaired in
+   all four served places and in both source documents, and the host earned a standing binding: on
+   `jyt.hunan.gov.cn` every quoted Chinese span is confirmed against the **raw served bytes**, because this
+   host shatters strings across elements and separates list items with `&ensp;`. Cell 7 drew the still and
+   the og card from one generator, **paid the 31-row provenance bill and PROVED it on a flags-flipped
+   scratch tree**, and found a `desc` claim its own thirty assertions caught — *the drawing was changed and
+   the sentence kept, because the claim was about geometry and the geometry could be made true.* **Its
+   cell 8 on 2026-12-11 is a tested replay: the flipped-and-railed build already exits 0 on all forty
+   gates, at the 435 and 308 the scratch tree predicted.**
+2. **`2026-12-06-hunan-idle-campuses-eight-afterlives` — COMMISSIONED FROM NOTHING TO 3 OF 8**, cells 1, 2
+   and 3 in one run. It came out of **row 4's cell 6** rather than from a slate sweep: chasing two false
+   Chinese spans into the raw bytes meant reading the whole notice, and the notice ranks **eight afterlives
+   for a closed rural school with the proceeds wired back into the education budget three times.** Brief,
+   EN draft at **1,466 words inside its own 1,100–1,500 ask** — the first row on this host to clear its
+   word ceiling — and an Editor's PASS with five corrections. **Commissioned to cover 2026-12-12, the first
+   day the board did not reach.**
+
+**WHAT IS NEXT: Palestine's flag on 2026-12-07.** `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal`
+stands at 7 of 8 and is the one row whose only remaining cell is its flag and whose day is tomorrow. Its
+one permissible reciprocal rail is `2026-07-07-gaza-education-continuity`, and **no gate since 12-05 has
+spent that slot** — each wrote down in its own verdict that it did not, which is the only thing protecting
+a row with zero margin. **A rail cap is a property of the board on the day and not of a piece.**
+
+**THE THREE THINGS THIS RUN LEARNED THAT NO TABLE HOLDS:**
+
+- **A rule aimed at quotations does not reach the illustrations in the prose about them.** The morning made
+  raw-byte confirmation binding on this host because a row published two spans that occur zero times on it.
+  Eleven hours later the same desk, on the same host, in a different document, illustrated a defect with two
+  invented strings — and the new rule did not catch them, because it was applied to the thirty-two spans the
+  body *quotes* and an illustration does not look like a quotation to whoever writes the checklist.
+- **An instrument's silence was mistaken for a register's, twice in one cell.** A clause count returned
+  `0 of 8` because this host serves its entire body inside ONE element node; a money needle found `100%` and
+  `50%` that are `width:` declarations in a `<style>` block. Both would have published as disagreements with
+  the drafter. *#163 is not a lesson this operation has finished learning; it is the shape most of its
+  errors take.*
+- **A fabricated defect reads exactly like a found one, and this run made one and withdrew it.** A
+  corpus-wide reading of **772 phantom quoted tokens across 89 served files** was discarded in full once its
+  examples were looked at: the classifier was calling genuine quotations from English-language registers
+  residue. What survived is the narrow, tested version — `qa_citation_identity` matches 10–260 characters,
+  so a quoted register string **under ten characters** cannot be matched and its own quotation marks then
+  open on the prose around it. **Four such tokens were being lifted out of tonight's annotation and are now
+  zero, with no real quotation lost. Sixteen are in row 4's, measured against all ten of its registers, and
+  the repair was ATTEMPTED AND REFUSED BY ITS OWN GUARD** at 16 → 7 with two real national-guide quotations
+  destroyed — so it is handed to the run that flips that piece, site by site rather than by a global
+  replace. *The guard that refused the write is the only reason this is a hand-off and not an erratum.*
+
+**ENVELOPE: the `gh api` credential died between the 50.4-minute reading and the attempt after cell 3** —
+the second consecutive day this operation has observed that death from inside a run rather than inferring
+it. `git push` authenticated after it, exactly as the standing note says, so cell 3 is on `origin`. *What a
+run loses in its second hour is all observation and no production, and this run did its API-dependent reads
+early by habit.*
