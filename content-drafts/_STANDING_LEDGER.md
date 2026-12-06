@@ -172,9 +172,10 @@ same commit as this paragraph.*
 **AND THE EMPTY-EDITION BRANCH WAS CARRYING THREE FALSE SENTENCES, WHICH IS WHY THE FIRST BUILD WAS WORTH
 RUNNING.** With Edition 07 open and empty, the English home page served *Pre-launch*, *The publication has
 not yet published its first piece.* and *When the Editor's seed pieces are approved by the founder, they
-appear here* — over a corpus of 106 served pieces, under a kicker reading **Current edition**, with the
+appear here* — over a corpus of **62 pieces served in both languages, 124 article pages**, under a kicker
+reading **Current edition**, with the
 third sentence crediting the founder with an approval the CHARTER says only the Editor makes. The Arabic
-home served «لم يصدر بعد عددٌ عربيٌّ مكتمل» and sent the reader to the **English** page, over 106 served
+home served «لم يصدر بعد عددٌ عربيٌّ مكتمل» and sent the reader to the **English** page, over 62 served
 Arabic pieces. That branch was written for 2026-05-25 and had been dead for 195 days; **monthly editions
 made it unreachable and the founder directive's WEEKLY editions made it reachable again on 2026-11-26**,
 because an edition now opens every Monday and its first piece may not clear its gate until later that day.
