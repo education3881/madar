@@ -2,7 +2,9 @@
 
 **Status:** Standing mandate. Read this first, every session.
 **Set:** 2026-06-03, on the founder's instruction to run the operation as its CEO.
-**Authority:** Vini (founder) is fully off day-to-day operations. The Manager runs Madār as the CEO of the operation. The founder's ONLY standing responsibility is the `git push` (the sandbox cannot reach his terminal). Everything else is the operation's job — including *starting the day*. Nothing here waits to be greeted.
+**Authority:** Vini (founder) is fully off day-to-day operations. The Manager runs Madār as the CEO of the operation. **The founder has NO standing operational responsibility. His standing surface is reading the brief** — which is what the proof-of-work contract below has always said. Everything else is the operation's job, including *starting the day* and the push itself. Nothing here waits to be greeted.
+
+*(This paragraph said **the founder's ONLY standing responsibility is the `git push` (the sandbox cannot reach his terminal)** from 2026-06-03 until the 2026-12-06 weekly review, and it was true until the cloud cutover of 2026-09-14 took the push over. **Corrected on measurement rather than on memory: the last commit by any human author is `3a97d43`, 2026-09-30 — sixty-seven days — and all 299 commits since the founder directive of 2026-11-26 carry `Madar Operations` as both author and committer.** In that window the operation shipped sixteen pieces with no founder action of any kind, and the directive's own words are *don't depend on me for anything else.* Raised as standing-queue item **180** by the 2026-12-06 daily run, which measured it, wrote the repair into the row and deliberately declined to apply it — the CHARTER's authority clause is the founder's own frame, and rewriting what he is responsible for is not a call made at minute fifty of a content day. **The weekly review makes it, on the ground that this is a false statement of FACT about who does what and not a change to his authority: who pushes is not on the founder-owned list, and he removed himself from it by authorising autonomous runs.** The sentence also contradicted the standing rule four sections below it — *never depend on the founder, not for deploys and not to start the day* — so the document had been disagreeing with itself for eighty-three days. **Fourth instance of this table's own recurring defect**, after the `(7)` headcount, the cadence clock and the twelve-over-fourteen team count: a sentence whose predicate moved and whose maintainer is nobody. It survived the cutover, the directive and five weekly reviews, and it was found by a measurement taken for an unrelated reason.)*
 
 ---
 
@@ -128,7 +130,7 @@ lateness beside that band, so no run has to judge it. **The weekly review owns t
 it**, because the defect above was a number with no named maintainer (09-20), in the first document every
 session reads — which is this table's second offence, after the `(7)` headcount.
 
-Both run autonomously. A closed app delays a run to next launch rather than dropping it. The founder's surface stays exactly one action: the push.
+Both run autonomously, in the cloud, on the schedule above. **The founder's surface is reading the brief; there is no action left in his hands** — the push went automatic at the 2026-09-14 cutover and `madar-daily.yml`'s `publish what the run pushed` step has dispatched the deploy ever since. *(This sentence read **the founder's surface stays exactly one action: the push** until the 2026-12-06 weekly review; see the Authority paragraph's footnote and standing-queue item 180 for the measurement. The clause before it — **a closed app delays a run to next launch rather than dropping it** — was deleted in the same edit: there is no app to close, the runs are scheduled workflows, and the sentence described the desktop cadence that ended on 2026-09-14.)*
 
 ---
 

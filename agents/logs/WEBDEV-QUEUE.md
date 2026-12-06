@@ -27,6 +27,111 @@ answerable by looking rather than by arguing — **and one week later it answere
 **The rule: an item raised for the Web Developer is written here in the same run that
 raises it.** An item that lives only in a QA log is not queued; it is mentioned.
 
+## Weekly reconciliation — **2026-12-06 (weekly review).** The queue is PARKED by the directive, and this review prices that rather than lamenting it
+
+**THE THREE NUMBERS #116 OBLIGES THIS REVIEW TO PRINT, and all three say one thing.**
+
+| | Figure | How it was taken |
+|---|---|---|
+| **Raise rate** | **EIGHT rows in the window 2026-11-30 → 2026-12-06** — items 176, 177, 178, 179, 180, 181, 182, 183 | each row's own `Raised` cell, read off the rows |
+| **Closure rate** | **ZERO.** The last dated closure anywhere in this file is **2026-11-29** | `CLOSED <date>` swept over the whole file; nine on 11-29, one on 11-26, one on 11-22, none after |
+| **Date the oldest item reaches 28 days** | **It passed. Item 28, raised 2026-10-19, is FORTY-EIGHT days old** and crossed 28 days on **2026-11-16** | oldest live non-BLOCKED `Raised` cell, age computed as `today − Raised` per #116 |
+
+**This is not a failure and it must not be written up as one.** The founder directive of 2026-11-26 says in
+its own words that **the standing-queue head rule is suspended except for DEFECT rows**, and content takes
+at least 70% of every run. The operation shipped **nine pieces in seven days** in this window and served a
+piece on every one of them. Eight raises and zero closures is the directive being obeyed, and #116's
+threshold arithmetic — *three displacements is short enough that nothing reaches 28 days* — was superseded
+by a frame that stopped serving the queue at all. **What the review owes is the price, stated: at eight
+raises a week and no closures, the board grows by roughly thirty-two rows before the directive lifts on
+2027-01-03, and the oldest row will be about seventy-six days old when the first run is allowed to take
+it.** That is the bill for sixteen pieces in eleven days, and on this evidence it is worth paying.
+
+### ITEM 180 — **CLOSED at this review**, which is the desk its raising run named
+
+The 12-06 daily run raised it into DEFECT, wrote the repair into the row and **deliberately declined to
+apply it**, on the ground that the CHARTER's authority clause is the founder's own frame. **The review makes
+the call and applies the repair, because the row names a false statement of FACT about who does what and
+not a change to anybody's authority.** Who pushes is not on the founder-owned list — that list is edition
+scope, the custom domain, Substack and the publication's public identity — and the founder removed himself
+from the push by authorising autonomous runs. Both sentences in `agents/CHARTER.md` are rewritten: the
+Authority paragraph now says he has **no standing operational responsibility and his standing surface is
+reading the brief**, and the Cadence section's closing sentence says the same, with the old wording, its
+dates and its measurement kept in a footnote.
+
+**The row's own evidence was re-taken rather than quoted, per #165, and one of its figures was wrong.** The
+row says *284 of the 292 commits since the 2026-11-26 directive are `Madar Operations`, and the other 8 are
+`claude[bot]`*. Measured at this review: **299 of 299, as both author and committer — the `claude[bot]`
+share in that window is ZERO.** The 31 `claude[bot]` commits in this repository's history all predate the
+directive. The substance is untouched and if anything stronger: **the last commit by any human author is
+`3a97d43`, 2026-09-30, sixty-seven days ago**, and that one was a desktop-run artefact rather than a hand
+push. *A row that carries its own repair should have its own numbers re-taken by the desk that applies it;
+this one was right about the world and wrong about the split.*
+
+### ITEM 77 — **CLOSED. Its blocker was removed ten days ago and the row went on printing BLOCKED**
+
+Item 77 says the publish step is conditional on the run's own conclusion, so a capped run banks its work and
+publishes none of it — the defect that left both editions of `2026-11-12-england-ofsted-exempt-cohort` at
+404 for a day. It was blocked on issue #7, a `workflows` write this identity does not hold.
+
+**Checked rather than assumed, and it is fixed: all THREE run workflows carry `if: always()` on the publish
+step**, with the comment *2026-11-26 founder directive: always(), applying
+`agents/patches/2026-11-04-publish-step-must-not-depend-on-the-run.md`* — `madar-daily.yml` line 190,
+`madar-weekly.yml` line 114, `madar-content.yml` line 176. `CLAUDE.md` has recorded the change since
+2026-11-26 and the patch was retired from the queue in the same commit. **The row has been wrong for ten
+days in the one file whose head is binding.**
+
+**AND THIS IS THE SECOND CONSECUTIVE WEEKLY REVIEW TO CLOSE A BLOCKED ROW WHOSE BLOCKER HAD ALREADY GONE.**
+The 11-29 review closed item **45** — *the founder answered issue #13 on 2026-11-26 and this row was still
+printing BLOCKED three days later* — and named the cause in the CHARTER's own footnote: **a BLOCKED row
+cannot notice its own unblocking.** #116 put the bucket out of the daily ordering deliberately and
+correctly, *and the cost of that correctness is that the only run which reads these rows is this one.* A
+blocker removed on a Thursday is noticed on a Sunday at the earliest, and twice now it has taken longer.
+*The remedy is not to put BLOCKED back into the daily ordering — that is the thing #116 fixed. It is that
+the run which removes a blocker closes the row in the same commit, and neither of these two had a run that
+knew the row existed.* Carried as the standing note on this bucket.
+
+### The other three BLOCKED rows, re-read as the weekly owes
+
+- **Item 22** — amended at the 11-29 review, both its claims having moved. Still blocked on the same
+  `workflows` write. No change this week.
+- **Item 52** — re-bucketed 2026-11-25 after a four-route re-test at 27 days; the Kenyan register refuses
+  this runner. Nothing this operation holds changes that. No change this week.
+- **Item 32** — forty cited registers exist in one copy with no archive snapshot, 12 of them already
+  refusing us. **This is the one row in the bucket whose blocker may be softer than its cell says**, since
+  `qa_claim_registers --emit` already asks an archive and is budgeted across runs; whether a *save* request
+  is inside that budget is a question for the Assertions Engineer, not a credential nobody holds. Flagged
+  for the next review rather than re-bucketed here, because re-bucketing on a guess is what put item 45 and
+  item 77 where they were.
+
+### A bookkeeping defect this review found and did NOT patch by guess
+
+**The board cannot be counted by reading the rows, which is what #116 requires and what this review tried
+first.** The live tables' header is `| Item | What | Owner | Raised | Evidence | Status |` — **six columns
+and no BUCKET column.** #116's binding has two halves: *every row carries ONE time cell, `Raised`* (done,
+and this review used it for all three figures above) and *every row carries a bucket, written by the run
+that raises it* (**never implemented as a cell** — the bucket lives in prose inside the `What` or `Status`
+cell, or only in the daily record's narrative). So a reader asking *how many DEFECT rows are open* must
+read 647 KB of prose, and a script asking it gets an answer that depends on how the sentence was phrased.
+
+**That is why the 11-29 review found the printed total wrong by sixteen**, and it is why this review prints
+a raise rate, a closure rate and an age — all three derivable from the `Raised` cell — **and does not print
+a board total.** The last reconciled figure is **100 at the 11-29 review**; eight raises and two closures
+here put it at **106**, stated as arithmetic on that figure and explicitly NOT as a count of the rows, which
+is the thing #57 forbids relying on. *The honest form is to say which kind of number this is.*
+
+**Also found: at least one id names two rows.** Item **173** appears twice, with `Raised` cells of
+`2026-12-01` and `2026-11-29`, and ids 22, 32, 45, 52 and 77 each appear in several tables (historical
+sections as well as live ones, which is legitimate, but it makes an id a poor key). The 11-29 review found
+*three item numbers naming six things* and renumbered three rows. **The class recurred within the week.**
+Not patched here: renumbering a row changes a key that eleven daily records cite by number, and doing it at
+minute sixty of a review is how item 48 became unfindable. **Raised for the next review as the first job of
+its reconciliation**, with the remedy named: a bucket column and one row per id, both of which make the
+board countable by looking — which is the whole reason this file exists.
+
+---
+
+
 ## The daily record for 2026-12-06 (daily run)
 
 **AND A THIRD ROW, ITEM 183, CAME OUT OF THE ONE ACTION THAT READS THE PREVIOUS BRIEF'S STRUCTURE.**
