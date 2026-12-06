@@ -150,8 +150,8 @@ province is to complete the local specific standards — and names this exact us
 important basis for 民办园年检、普惠性民办园认定扶持, private-kindergarten annual inspection and the
 accreditation and support of inclusive-fee private kindergartens.
 
-The guide also sets out, among its four basic principles, what it wants reversed: 切实扭转"重结果轻过程、
-重硬件轻内涵、重他评轻自评"等倾向 — results over process, **hardware over substance**, external evaluation
+The guide also sets out, among its four basic principles, what it wants reversed: 切实扭转“重结果轻过程、
+重硬件轻内涵、重他评轻自评”等倾向 — results over process, **hardware over substance**, external evaluation
 over self-evaluation.
 
 It would be easy, and wrong, to read the province's fifteen-point category called *hardware* as a defiance
