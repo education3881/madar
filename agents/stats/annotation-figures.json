@@ -7200,6 +7200,125 @@
       ],
       "annotation": "the piece's sources[] entry for the Education Bureau's English front page at https://www.edb.gov.hk/en/",
       "provenance": "MEASURED AT THIS DESK ON 2026-12-06 as the GZIP-ENCODED WIRE LENGTH of the Bureau's English front page, fetched from this runner with an Accept-Encoding offer within one second of the same page fetched without one, which returned 344,710 bytes. Both routes decoded to one identical sha256. The figure was added to this annotation on 2026-12-06 to correct an earlier reading that compared a compressed length against an uncompressed one and reported a six-fold change in the page. NOT A FIGURE ABOUT EDUCATION - it is a property of one transfer."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "14",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD's PISA 2025 Results (Volume I), Chapter 2, read from a dated Internet Archive snapshot at https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+      "provenance": "COUNTED AT THIS DESK TWO INDEPENDENT WAYS ON 2026-12-05 AND RE-DERIVED AT CELL 6 ON 2026-12-06 FROM THE SAME CAPTURE WITH A SEPARATELY WRITTEN PARSER, all three readings returning fourteen: the distinct set of 'Table I.2.N' strings in the extracted text is exactly 1 to 14 with no gap and no repetition, and an event-driven HTML parser finds exactly fourteen top-level table elements. TWO POPULATIONS - a string in prose and an element in markup - ONE NUMBER. THIS IS THE ONE FIGURE IN THIS PIECE'S BILL THAT IS A COUNT OF THE CHAPTER ITSELF, and it is the denominator every claim of the form 'in N of the chapter's tables' in this publication rests on. It is absent from both bodies only because both spell it in words."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "87",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD's PISA 2025 Results (Volume I), Chapter 2, read from a dated Internet Archive snapshot at https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+      "provenance": "THIS PUBLICATION'S OWN CORRECTED ERRATUM, NOT A FIGURE READ TODAY: it is the rank '87th of 91' that 2026-12-01-iraq-pisa-2025-one-table-of-fourteen published and that its own cell 6 corrected to 86th on 2026-12-02, after counting the rows and finding a header row read as a system. It is quoted in this annotation as the reason this piece counts its own header rows separately and says so. IT IS IN THE BILL IN ARABIC ONLY, and the cause is the boundary test rather than any difference of content: the English annotation writes '87th', whose numeral touches a letter, so licence (b) masks it as an identifier, while the Arabic writes the numeral free-standing. A FIGURE'S VISIBILITY TO THIS GATE IS A PROPERTY OF THE ORTHOGRAPHY AROUND IT."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "200",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD's PISA 2025 Results (Volume I), Chapter 2, read from a dated Internet Archive snapshot at https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html and the ministry entry; the token occurs in both",
+      "provenance": "AN HTTP STATUS CODE READ AS A QUANTITY, not a figure about anything. Observed at this desk: 200 from the archive snapshot of the OECD chapter on 2026-11-27 and on eight days since, latest 2026-12-06; 200 from http://www.moe.gov.cn/, http://en.moe.gov.cn/ and http://ar.moe.gov.cn/ on 2026-12-05. #114's boundary is exact and this is on the wrong side of its subject."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "16",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD's PISA 2025 Results (Volume I), Chapter 2, read from a dated Internet Archive snapshot at https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+      "provenance": "THE HOUR FIELD OF THE ARCHIVE SNAPSHOT'S TIMESTAMP, 2026-11-04 16:25:28 UTC, as the Internet Archive prints it. A clock reading, not a figure about education."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "28",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD's PISA 2025 Results (Volume I), Chapter 2, read from a dated Internet Archive snapshot at https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+      "provenance": "THE SECONDS FIELD OF THE SAME ARCHIVE TIMESTAMP, 2026-11-04 16:25:28 UTC. A clock reading, and the third field of one timestamp appears in this bill as two separate tokens because the digit boundary cuts a time the way it cuts anything else."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "06",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD's PISA 2025 Results (Volume I), Chapter 2, read from a dated Internet Archive snapshot at https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+      "provenance": "A CALENDAR AND EDITION ORDINAL, NOT A MEASUREMENT: the day field of 2026-12-06, the date this entry's ninth re-reading and its corrected count were taken, and the ordinal in 'Edition 06'. Both are this operation's own bookkeeping in the Asia/Dubai calendar the founder directive sets."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "10.1787",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD's PISA 2025 Results (Volume I), Chapter 2, read from a dated Internet Archive snapshot at https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+      "provenance": "THE DOI PREFIX OF THE REPORT, QUOTED AS THE PAGE'S OWN METADATA FIELD: the page's 'DOI' field reads 'https://doi.org/10.1787/73451bc5-en', and 10.1787 is the OECD's registrant prefix. IT IS AN IDENTIFIER THAT HAPPENS TO PARSE AS A DECIMAL, which is the class #114's own filing named: four table identifiers read as decimals in the Brunei bill."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "166",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD's PISA 2025 Results (Volume I), Chapter 2, read from a dated Internet Archive snapshot at https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+      "provenance": "ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, cited in the annotation because the ruling is met inside this reading: a count taken at the first match of 'What the data tell us' would have been a count of the report's table of contents. #166 is in agents/guidebook/INDEX.md. A ruling number is a reference, not a quantity."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "167",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD's PISA 2025 Results (Volume I), Chapter 2, read from a dated Internet Archive snapshot at https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html and the ministry entry; the token occurs in both",
+      "provenance": "ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, and the piece carries it on BOTH SIDES OF ITS OWN LINE: the OECD entry declares a byte digest under #167 because a dated archive snapshot has reproduced to the digit across nine days and two desks, and the ministry entry declines one under the same ruling because those are rendered pages whose measures have moved between readings. #167 was itself amended on 2026-12-06 by the run that paid this bill. A ruling number is a reference, not a quantity."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "21,241",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Ministry of Education of the People's Republic of China and its English and Arabic portals at http://en.moe.gov.cn/",
+      "provenance": "MEASURED AT THIS DESK ON 2026-12-05 as the byte length of http://en.moe.gov.cn/ fetched directly from this runner with no archive in the loop, and RE-FETCHED when the Arabic annotation was written, returning the same number with no transformation. IT IS A BYTE LENGTH OF A RENDERED PAGE AND NO DIGEST IS DECLARED BESIDE IT, under #167 as amended on 2026-12-06: a length is evidence of what was fetched, never of stability between fetches."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "21,636",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the Ministry of Education of the People's Republic of China and its English and Arabic portals at http://en.moe.gov.cn/",
+      "provenance": "MEASURED AT THIS DESK ON 2026-12-05 as the byte length of http://ar.moe.gov.cn/ fetched directly from this runner, the Arabic portal that titles itself in Arabic and prints the minister's name and post in Arabic. Same standing as the English portal's length above, and no digest is declared beside it."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "5,811",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the OECD's PISA 2025 Results (Volume I), Chapter 2, read from a dated Internet Archive snapshot at https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+      "provenance": "A CROSS-REFERENCE TO A FIGURE MEASURED FOR ANOTHER PIECE THE SAME DAY, carried here as the evidence for a method warning and not as a claim of this piece: it is the character count of the Chinese span in 2026-12-05-china-seven-penalties-one-clause-later, whose first reading put a title line outside the chapter it named - the stated boundary that was not the measured boundary. Its own provenance row sits under that slug in this register; this row exists because the figure is printed in THIS piece's annotation too, and a figure is cited as read in every annotation that prints it."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

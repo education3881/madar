@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Three short rules on the left and three on the right, at the same three heights. Three faint hairlines join them straight across. Three orange rules join them differently: two run parallel, and one runs the other way and twice as far, crossing them both.">
+  <desc>A paper-cream page in ink. On the left three short horizontal rules are stacked at equal intervals, the gap between them one hundred and twenty pixels; on the right three more rules sit at exactly the same three heights, so the two stacks are level row for row. Between the two stacks an open channel of cream runs three hundred and sixty pixels wide. Three very faint hairlines cross that channel dead level, joining each left rule to the right rule beside it. Three warm kiln-orange rules of the same weight cross the same channel and join the stacks differently: the top left rule to the bottom right one, the middle left rule to the top right one, and the bottom left rule to the middle right one. The second and third of those are parallel, each falling one hundred and twenty pixels over the channel's three hundred and sixty; the first rises two hundred and forty over the same width, so it is exactly twice as steep and runs the other way. The three displacements sum to zero. The long orange rule crosses each of the other two once, and the two parallel ones never meet. Each orange rule begins on the blunt end of one stack's rule and ends on the blunt end of the other's, touching both. Nothing else on the page is orange. Nothing is labelled and there are no numerals anywhere.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <line x1="420.0" y1="180.0" x2="780.0" y2="180.0" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="420.0" y1="300.0" x2="780.0" y2="300.0" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="420.0" y1="420.0" x2="780.0" y2="420.0" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="200.0" y1="180.0" x2="420.0" y2="180.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="200.0" y1="300.0" x2="420.0" y2="300.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="200.0" y1="420.0" x2="420.0" y2="420.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="780.0" y1="180.0" x2="1000.0" y2="180.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="780.0" y1="300.0" x2="1000.0" y2="300.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="780.0" y1="420.0" x2="1000.0" y2="420.0" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="420.0" y1="180.0" x2="780.0" y2="420.0" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="420.0" y1="300.0" x2="780.0" y2="180.0" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="420.0" y1="420.0" x2="780.0" y2="300.0" stroke="#D94F2A" stroke-width="3.2"/>
+</svg>

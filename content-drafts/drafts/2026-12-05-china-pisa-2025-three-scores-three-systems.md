@@ -23,7 +23,7 @@ sources:
     url: "http://en.moe.gov.cn/"
 hero:
   src: "/stills/2026-12-05-china-pisa-2025-three-scores-three-systems.svg"
-  alt: "PENDING - cell 7"
+  alt: "Three short ink rules stacked at equal intervals on the left, and three more at exactly the same three heights on the right, with an open channel of cream three hundred and sixty pixels wide between them. Three faint hairlines cross the channel dead level, joining each left rule to the right rule beside it. Three kiln-orange rules cross the same channel and join the stacks differently: top left to bottom right, middle left to top right, bottom left to middle right. The last two are parallel, each falling one hundred and twenty pixels across the channel's three hundred and sixty; the first rises two hundred and forty over the same width, twice as steep and the other way, and it crosses each of the other two once while they never meet. The three displacements sum to zero. No labels and no numerals."
   caption: "سكون · The Still · PISA 2025"
 approved: false
 ---
