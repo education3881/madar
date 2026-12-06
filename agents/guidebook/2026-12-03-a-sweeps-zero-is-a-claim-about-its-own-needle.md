@@ -2,7 +2,7 @@
 
 **Filed 2026-12-03 by the content run, from three instances in three lanes on one day. Long form written
 at the 2026-12-06 weekly review, per the 2026-09-20 split, and it reports FOUR MORE instances the filing
-run could not have known about — all four from 2026-12-06, plus a fifth produced by this review itself.**
+run could not have known about — all four from 2026-12-06, plus FOUR MORE produced by the 2026-12-06 weekly review itself — TWELVE in four days.**
 Family: **how a check earns trust** (assertion discipline). Siblings: **#163**, of which this is the
 converse; **#151**; **#162** (a claim of absence inherits its enumeration); **#168** (a self-dating URL can
 date the wrong thing).
@@ -141,3 +141,29 @@ and not about the subject, and it will be read as the subject because it reads p
    one line that would have caught all eight.
 5. **Never correct an artefact against a truncated view of another artefact.** Open the thing itself. The
    four instances of 2026-12-06 cost nothing only because each disagreement was noticed before a write.
+
+---
+
+## The twelfth, in the same review's state verification, and it is the first that returned a 404
+
+Verifying the live origin before planning, the 2026-12-06 weekly review asked for **`/feed.xml`** and
+**`/ar/feed.xml`** and got **404 / 404**. That reads exactly like a published defect on both feeds of a
+bilingual publication, and it would have been the sharpest finding in the review.
+
+**This publication has never served those paths.** Its feeds are `/rss.xml` and `/ar/rss.xml`, built from
+`web/src/pages/rss.xml.ts` and `web/src/pages/ar/rss.xml.ts`, and **declared in the `<head>` of every served
+page** as `<link rel="alternate" type="application/rss+xml">`. Both answer **200**, with **62 items each**
+against 62 approved pieces. The 404 was a claim about `feed.xml`, which is a convention of other
+publications.
+
+*This is the class inverted and it is worth the paragraph for that reason alone. The eleven instances above
+all returned a plausible number or a zero that flattered the document — a sweep that found nothing where
+something was. This one returned a **failure** where there was none, and a false 404 is far more likely to
+be acted on than a false zero: it looks urgent, it looks like a regression, and the obvious next action is to
+go and repair a feed that is working.* **An instrument pointed at a URL nobody serves reports the
+publication broken, and the control that settles it costs one line: read the alternates the page declares
+instead of guessing the convention.** The document had been telling the truth about its own feeds in every
+`<head>` the whole time.
+
+*Binding 1 above is widened by this instance from the absence case to the PRESENCE case: a published claim
+that something is MISSING carries, in the verdict, the query that found the thing where it actually lives.*
