@@ -94,7 +94,13 @@ empty-edition finding was **recorded and deliberately not filed**, per the direc
 step's API credential**, which dies at roughly 66 minutes (observed from inside a run on 2026-12-04: full
 envelope at 58.4 min, `gh: Bad credentials` at 64.3). `git push` keeps working; `gh api` does not. **So this
 review cannot confirm its own deploy**, and that confirmation lives in the next run's state verification,
-which is `qa_prior_publication`'s whole subject. **The API-dependent reads were done before minute 62 by
+which is `qa_prior_publication`'s whole subject. **Observed, not predicted: the credential died at minute
+73** — `gh api` returned `Bad credentials (HTTP 401)` on a call that had answered fifteen minutes earlier,
+while `git fetch` and `git ls-remote` in the same minute confirmed `origin/main` at `982494b`. **The live
+origin was then polled for eight minutes and had not moved** — the repaired Mosul sentence absent, newest
+served `<lastmod>` still `2026-12-06T01:24:47Z`, and `qa_prior_publication` reading the strand at **14**.
+The publish step that dispatches the deploy runs after the agent step ends, so this is structural: a run is
+never present for its own publication. Since 2026-11-26 that step carries `if: always()`. **The API-dependent reads were done before minute 62 by
 rule**: the run list, the envelope, the four issue bodies and the four comments.
 
 **And one experiment was refused rather than worked around.** Testing whether a scheduled run can write
