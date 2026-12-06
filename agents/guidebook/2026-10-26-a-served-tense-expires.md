@@ -144,3 +144,71 @@ is forced to answer · [`#102`](2026-10-16-a-name-is-a-claim-about-now.md) a nam
 [`#112`](2026-10-22-a-quotation-mark-is-a-claim-about-somebody-elses-bytes.md) ·
 [`#113`](2026-10-23-an-acronym-is-a-boundary-its-name-does-not-have.md) ·
 [`#116`](2026-10-25-age-is-not-severity.md) the DEFECT bucket that made this item reachable.*
+
+---
+
+## AMENDMENT, 2026-12-06 (weekly review) — AN EDITORIAL FUTURE CAN CARRY NO FUTURE VERB, AND THIS RULING'S OWN DETECTOR IS BLIND TO THAT KIND
+
+The weekly review executed clause 3 — *re-read every editorial future in the SERVED corpus whose date has
+arrived since the last review* — and the honest result has two halves.
+
+**The half that is reassuring.** Over all 62 served English bodies, **zero** sentences carry both a date in
+the window (2026-11-30 → 2026-12-06) and a future marker (`will · shall · is to · are to · is due · is
+expected · is set to · from <month> 2026 · by <month> 2026`). Over all 62 served Arabic bodies, **`سوف` + a
+verb occurs ZERO times in the entire corpus**, and the bound-prefix probe returns **365 candidates** which
+is this ruling's clause 4 exactly: a count that is reporting its own blindness. Narrowed to the nine Arabic
+bodies that name a date in the window, the 59 candidates reduce to **24 distinct tokens**, and reading them
+leaves nothing: they are nouns (`سنوات` 26 times, `سياسة`, `سنوي`, `سيرة`), passives and derived forms
+(`تُستخرَج`, `مُستبعَد`, `تستشير`), and **past counterfactuals** — `كانت ستكون`, `كانت ستتضمّن`,
+`كانتا ستنفعان`, *would have been · was to have included · would have served* — which are the Arabic
+shield this ruling's shielded-claims list never named.
+
+**The half that is a defect, and it was found by reading rather than by matching.** The oldest piece in the
+corpus, `2026-05-28-iraq-mosul-library`, carried **THREE** unshielded served futures on a date that arrived
+**seventeen months ago**, in each edition — six in all — and **the 2026-10-26 sweep that filed this ruling
+did not count any of them among its eighteen.** The reason is the thing to carry:
+
+> **The open question is what the catalogue looks like at the end of July 2025, when the UNESCO
+> sub-project closes out.**
+
+**There is no future verb in that sentence.** *Is* and *looks* and *closes out* are all present tense; the
+futurity is carried **entirely by the date**, and the detector this ruling's clause 4 describes — assert
+the EN half by matching future markers — is structurally incapable of seeing it. A reader in December 2026
+is told that the shape of a catalogue in July 2025 is *the open question*, in the present, as though the
+date were ahead.
+
+The other two on the same piece: *has been running from 2024 to 31 July 2025* (a present perfect over a
+span that closed), and *The library that reopens its catalogue in 2025 will be a different library* (a
+present-for-future plus `will`, which the matcher *should* have caught and did not, because the 10-26 sweep
+was scoped to dates it considered recent). **And the Arabic was strictly worse than the English in the
+first of the three:** «يَجري مشروعٌ فرعيٌّ … من 2024 وحتَّى 31 يوليو 2025» is a bare present — *a
+sub-project IS running* — where the English present perfect at least tolerates having ended. This inverts
+the pair asymmetry this ruling recorded: there, the edition that was not forced to commit was the one still
+right; here, the edition with no perfect aspect available committed harder.
+
+All six repaired in the run that found them, **tense only, no finding touched**, and the repair obeys this
+ruling's own form — the question is restated as one whose date has passed and whose answer this publication
+has not read: *The open question was what the catalogue would look like when the UNESCO sub-project's term
+ended on 31 July 2025, and this publication has not read a register that answers it.* Reading that register
+for what actually happened remains a separate queue row, per this ruling's own note that an announcement
+correctly labelled as an announcement is not a measurement.
+
+**What this amends.**
+
+1. **Clause 3's window is wrong in one direction and it is the direction that hides things.** *Arrived since
+   the last review* is a window on the CALENDAR; the population at risk is every served sentence whose date
+   has arrived at all, and a date that arrived **before this ruling was written** falls in nobody's window.
+   The sweep is therefore over **the whole served corpus**, not over the week, and its cost is bounded by
+   the corpus rather than by the gap between reviews.
+2. **Clause 4's detector is amended in its subject.** A future marker is sufficient but not necessary. The
+   detectable shape is **a date in the past standing in a sentence whose main verb is present or future** —
+   which is a relation between a date and a tense, not a string. Until an instrument can hold that, the
+   sweep is a READ and the review must say so rather than reporting a matcher's zero.
+3. **The shielded list gains a member: the past counterfactual.** `كانت ستكون` and *would have been* are
+   not futures and must not be repaired into the past; the 24-token read above would have produced three
+   false repairs without it.
+
+*General form, and it is #163's: a detector that defines its subject by a surface feature cannot find an
+instance that carries the meaning without the feature. This ruling said in its own last line that no
+comparison of two bytes can see a tense. It is narrower than that — no comparison of two bytes can see a
+tense, and no match on a verb can see one either.*
