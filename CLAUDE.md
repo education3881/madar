@@ -22,29 +22,30 @@ Read on every run, in this order:
    issue #13 and supersedes the "no edition at all" state this line held from 2026-11-08**, when option B
    was applied by silence. What B bought is kept: a piece ships **the day its own eight-cell gate closes**,
    tagged `edition: N`, with no wave flip, so Edition 05's 71 held days cannot recur. **THE COUNT OF ROWS AND THEIR CELLS COMES FROM `_STANDING_LEDGER.md`'s OWN TABLES AND NOT FROM
-   THIS SENTENCE.** Read the rows; what belongs here is the JUDGMENT beside them. **The judgment as of the
-   CLOSE of the 2026-12-05 DAILY run: FOUR rows, one per day, each covering the next uncovered day —
-   Malaysia 12-06, Palestine 12-07, Hong Kong 12-08, each owing nothing but its flag, and CHINA 12-09 at
-   one of eight. *(This clause read `three rows … the board has no slack at all and that is deliberate
-   rather than thin: a fourth row buys a day only if it is commissioned, and the next commission's first
-   uncovered day is 2026-12-09` until the SAME RUN commissioned it — **the SIXTEENTH correction of this
-   one clause in ten days, and the SECOND whose cause is entirely internal**, after the twelfth. The
-   fifteenth deleted the per-row cell states to stop the clause going stale at the speed of the work, and
-   it still went stale within the hour, because what moved this time was not a CELL but the SIZE OF THE
-   BOARD. A sentence that names a count of rows is a sentence about work in flight however few of its
-   properties it names — and the fifteenth's own last clause was an instruction to the next run, which
-   this run then followed, so the clause was made stale BY ITS OWN ADVICE. The honest form, if a later run
-   has turns for it: name no number here at all and let `_STANDING_LEDGER.md`'s rows be the count.)*
-   **The slack is now one day deep and it was bought rather than found: the fourth row is the first piece
-   this publication has commissioned on mainland China, and its brief forbids more sentences than it
-   licenses.** **THE RAIL ROOM IS THE ASYMMETRY TO CARRY:
-   Malaysia has EXACTLY ONE permissible reciprocal rail (Georgia, at 3) and Palestine exactly one
-   (`2026-07-07-gaza-education-continuity`, at 2), so neither flip has any margin and a run that spends
-   either target's room before its day strands that day; Hong Kong has ELEVEN across four targets, because
-   cell 1 did the arithmetic before the drafting.** **And the 12-07 flip must NOT touch
-   `web/src/lib/editions.ts`** — Palestine is an `edition: 6` piece shipping on Edition 07's opening
-   Monday, and the registry move belongs to the first piece OF the edition, which is Hong Kong on 12-08.
-   *A tag is not a deadline.*
+   THIS SENTENCE.** Read the rows; what belongs here is the JUDGMENT beside them. **The judgment as of the CLOSE of the
+   2026-12-06 MORNING CONTENT RUN, and it names NO COUNT OF ROWS AND NO CELL OF ANY ROW — which is the
+   SEVENTEENTH correction of this one clause in eleven days and the first that leaves an eighteenth nothing
+   to correct.** *(The sixteen before it each moved because a number in them moved: a row shipped, a row
+   gained a cell, or a row that did not exist arrived. The fourteenth deleted the count, the fifteenth
+   deleted the per-row cell states, the sixteenth went stale inside the hour anyway because what moved was
+   the SIZE of the board, and its own last clause prescribed this repair for whichever run had turns for it.
+   This run had them. **A predicate about work in flight goes stale at the speed of the work, and under a
+   directive that ships daily that speed is hours — so the only durable sentence here is one with no operand
+   the work can move.** The rows, their count and their cells are in `_STANDING_LEDGER.md`'s own tables,
+   which the run that moves them updates in the same commit.)*
+   **WHAT BELONGS HERE IS THE JUDGMENT NO TABLE CAN HOLD, AND IT IS THIS: A RAIL CAP IS A PROPERTY OF THE
+   BOARD ON THE DAY AND NOT OF A PIECE.** A row whose rail targets are all at the cap of six except one has
+   ZERO margin, and it survives only because the gates that could have spent its slot write down in their
+   own verdicts that they did not. **That mechanism has now been executed twice in two days and it is the
+   only thing that has protected either row** — the 12-05 Lebanon gate recorded that its three rails did not
+   touch Georgia, which is the one slot Malaysia had, and the 12-06 Malaysia gate recorded that its one rail
+   did not touch `2026-07-07-gaza-education-continuity`, which is the one slot Palestine has. *A run that
+   spends a held row's only target before its day strands that day, and nothing in the build will warn it
+   beforehand: `qa_body_links`'s inbound limb reds at the FLIP, which is the one moment the day cannot
+   afford it.* **The board is kept deep by COMMISSIONING and not by finding slack** — every day of cover
+   this edition has had was bought by a run that briefed a new row rather than by one that found a spare.
+   **And a flip must not touch `web/src/lib/editions.ts` unless it is the FIRST piece OF an edition** — an
+   `edition: 6` piece shipping inside Edition 07's week moves no registry row. *A tag is not a deadline.*
    **THE FIFTEENTH CORRECTION OF THIS ONE CLAUSE IN NINE DAYS, AND THE SECOND CONSECUTIVE ONE THAT MAKES IT SHORTER — the fourteenth deleted the count and this one deletes the per-row cell states too, leaving only what no table can hold.** *The fourteenth's repair worked and was incomplete in a way only its own next failure could show: it moved the COUNT to the ledger and kept naming each row's CELL, so it went stale within hours when the 12-05 daily took Hong Kong from 4 of 8 to 7 of 8 and the 12-05 morning run had already taken Palestine from 5 to 7. A sentence that names a cell is a sentence about work in flight however short it is.*
    The thirteen before it each added a sentence explaining why the last one was wrong; the clause has now
    been wrong on arrival fourteen times, which has stopped being a staleness problem and become a
@@ -429,8 +430,27 @@ Read on every run, in this order:
    rather than easing it. Two candidates anchored, SEVEN still owed, nothing blocked by a door.** The one other row, `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled,
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
-   **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last
-   piece to ship is `2026-12-03-lebanon-pisa-2025-decade-without-three-years` on 2026-12-05**, *A decade,
+   **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
+   `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` on 2026-12-06**, *Twelve points a year* /
+   «اثنتا عشرةَ نقطةً في السنة» — Edition 06's **SIXTEENTH**, the only piece served on the LAST DAY of the
+   edition's window, shipped by the morning content run with **ZERO RED GATES on the first build with the
+   flags already flipped, the SIXTH CONSECUTIVE FLIP TO COST NOTHING AT THE GATE**, landing at exactly the
+   **431 and 305** its cell-7 scratch tree had predicted on 2026-12-04 — **the longest-dated of the six
+   predictions, made with BOTH held rows flipped and surviving Lebanon's own flip and three reciprocal rails
+   in between.** Its ONE permissible reciprocal rail was written in both editions (Georgia 3 to 4) and FIVE
+   were declined at the cap of six; **the margin was ZERO and it held only because the gate twelve hours
+   earlier wrote down the slot it did not spend.** **AND ITS CELL 8 FOUND A DEFECT IN THREE SERVED
+   ARTEFACTS — THE FOURTH IN FIVE DAYS, AND THE FIRST TO RECUR AFTER THE CLASS WAS NAMED IN WRITING:** the
+   still's `<desc>` and both `hero.alt` fields described the two orange rules identically, and the
+   coordinates refuse the symmetry — the right rule ends EXACTLY on the stack's hairline at x = 700 and the
+   left rule stands **fourteen pixels clear** of the bracket's arms at x = 286, touching nothing. Repaired
+   in all three with the measurement put into the prose, and **the drawing was NOT changed**, because its
+   one measurement — a 360-pixel bracket against five stacked gaps of 72 — is exact and is untouched by
+   where the orange starts. *The Lebanon rule read in the other direction: the one made of measurements
+   wins, and when the disagreement is about a part that measures nothing, the prose loses and a re-render
+   nothing requires is a new chance to break what works.* Gate:
+   `content-drafts/verdicts/2026-12-06-malaysia-pisa-2025-twelve-points-a-year-publish-gate.md`. Before it,
+   `2026-12-03-lebanon-pisa-2025-decade-without-three-years` on 2026-12-05, *A decade,
    and the three years the report will not compare* / «عقدٌ من الزمن، وثلاثُ سنواتٍ لا يقارنها التقرير» —
    Edition 06's **FIFTEENTH**, shipped by the morning content run with **ZERO RED GATES on the first build
    with the flags already flipped, the FIFTH CONSECUTIVE FLIP TO COST NOTHING AT THE GATE**, landing at
@@ -537,9 +557,12 @@ Read on every run, in this order:
    and `2026-11-26-jordan-pisa-2025-counts-from-2022` and `2026-11-26-pisa-2025-three-lists-of-risers` on
    2026-11-26 — **so the directive's floor of one a day has been met on all SEVEN days this edition has
    existed, and exceeded on THREE of them — the last of those three by serving THREE.** Edition 06 stands at
-   **15 of 6 — THE FLOOR EXCEEDED BY NINE, THE
-   DIRECTIVE'S TARGET OF SEVEN PASSED BY EIGHT, AND THE FIFTEENTH SHIPPED ON 2026-12-05 WITH ONE DAY OF
-   WINDOW LEFT AND THAT DAY COVERED BY THE ONE ROW THAT OWES ONLY ITS FLAG** — *(it read `14 of 6 … THE
+   **16 of 6 — THE FLOOR EXCEEDED BY TEN, THE
+   DIRECTIVE'S TARGET OF SEVEN PASSED BY NINE, AND THE SIXTEENTH SHIPPED ON 2026-12-06, THE LAST DAY OF THE
+   WINDOW, SO EVERY ONE OF THE EDITION'S ELEVEN DAYS SERVED AT LEAST ONE PIECE AND THE WINDOW CLOSES WITH
+   THE BOARD NOT EMPTY** — *(it read `15 of 6 … THE FIFTEENTH SHIPPED ON 2026-12-05 WITH ONE DAY OF WINDOW
+   LEFT AND THAT DAY COVERED BY THE ONE ROW THAT OWES ONLY ITS FLAG` until the 2026-12-06 morning content
+   run, and the count line has now moved on ELEVEN of the edition's eleven days; it read `14 of 6 … THE
    FOURTEENTH SHIPPED ON 2026-12-04 WITH TWO DAYS OF WINDOW LEFT AND BOTH OF THEM COVERED BY THE TWO ROWS
    IN FLIGHT` until the 2026-12-05 morning content run, and the count line has now moved on TEN of the
    edition's ten days; it read `13 of 6 … THE TENTH,
