@@ -525,6 +525,33 @@ asset prose disagreeing with the thing it described. `motif: 'thread'` is the re
 
 **AMENDED 2026-12-07 BY THE DAILY RUN, WHICH ADDED ROW 6 AND THEN RAN THE WHOLE ORDER AS A SIMULATION RATHER THAN AS SIX INDEPENDENT READINGS — AND THE SIMULATION IS WHAT FOUND THE SECOND CONTESTED TARGET.** A per-row reading asks *what has room today*; the flips happen in sequence and each one SPENDS room, so the only honest question is what has room **at that row's turn**. Run that way over all six rows, **every row has at least one permissible target and NO DAY STRANDS** — but two facts fall out that six independent readings cannot produce. **FIRST, THERE ARE TWO CONTESTED TARGETS, NOT ONE.** `2026-12-02-gcc-three-ministries-none-of-eleven-tables` is wanted by Hong Kong on 12-08 and by the China PISA row on 12-10, with room for one; **and `2026-09-27-rwanda-teacher-certification` is wanted by the Hunan affordable row on 12-11 and by the preschool-records row on 12-13, also with room for one.** The second collision is invisible to a per-row reading because Rwanda has room on every day of the week until 12-11 spends it. **The resolution is the same in both cases and it is NOT symmetrical: the EARLIER row declines, because the later row has fewer alternatives.** Hong Kong has three other permissible targets and the China PISA row has one besides, so **HONG KONG DECLINES GCC on 12-08**; the Hunan affordable row has two others and the preschool row has one besides, so **12-11 MAY take Rwanda and 12-13 declines it** — that one is safe either way, and it is written down so the 12-13 run does not discover it. **SECOND, TWO ROWS HAVE ZERO MARGIN AND ONLY ONE WAS NAMED:** `china-seven-penalties-one-clause-later` on 12-09 has exactly ONE permissible target, England Ofsted, **and `china-pisa-2025-three-scores-three-systems` on 12-10 is reduced to exactly ONE, Georgia, the moment Hong Kong spends GCC.** *So the recommendation two sentences above is not tidiness: it is the thing that keeps 12-10 off zero.* **The cap was verified rather than assumed — 31 of the 69 served English pieces already carry six rails and NONE carries seven — and every count is identical in EN and AR, asserted rather than eyeballed.** *(The previous reading of this paragraph is kept below because its advice was right and its scope was five rows: EXACTLY ONE TARGET IS CONTESTED AND IT HAS ROOM FOR ONE: `2026-12-02-gcc-three-ministries-none-of-eleven-tables`, wanted by Hong Kong on 12-08 and by the China PISA row after it.** Hong Kong has three other targets and the China PISA row has one besides, so **Hong Kong should decline GCC and spend Australia, Chile or Ghana** — the mechanism CLAUDE.md names, a gate writing down the slot it did not spend, applied the day before the slot is wanted rather than the morning of. **AND `china-seven-penalties-one-clause-later` HAS EXACTLY ONE PERMISSIBLE TARGET IN EITHER EDITION, `2026-11-12-england-ofsted-exempt-cohort` at room 3** — no other held row names it, so the slot is safe, and that is true only because it was counted. *A row with one target and a target with three slots is not the same risk as a row with one target and a target with one, and nothing in the build distinguishes them: `qa_body_links` reds at the FLIP, which is the one moment the day cannot afford it.* **Declining at the cap is the Kurdistan precedent and is not a defect.** )*
 
+**THE WHOLE REMAINING SHIP ORDER, RE-SIMULATED FROM DISK ON 2026-12-08 AFTER THE OPENING FLIP, AND
+NO DAY STRANDS.** Run as a simulation and not as five independent readings — each flip SPENDS room, so the
+only honest question is what has room **at that row's turn**:
+
+| day | row | rails | permissible reciprocal targets, with room AT ITS TURN | declined |
+|---|---|---|---|---|
+| **12-09** | 3 · `china-pisa-2025-three-scores-three-systems` | 5 | **2** — GCC **1**, Georgia 2 | 3, all at the cap |
+| 12-10 | 4 · `hunan-affordable-kindergartens-fourteen-then-eighty` | 5 | **3** — Bahrain public grades 2, Rwanda 1, Morocco 4 | 2, at the cap |
+| 12-11 | 5 · `hunan-idle-campuses-eight-afterlives` | 4 | **3** — Lebanon 3, Chad 4, Bo 3 | 1, at the cap |
+| 12-12 | 6 · `china-preschool-records-thirteen-grounds` | 3 | **3** — India PARAKH 3, Bahrain public grades 1, Rwanda 1 | 0 |
+| 12-13 | 7 · `china-ai-literacy-framework-two-warnings` | 6 | **6** — penalties 3, Egypt 2, UAE 3, India PARAKH 2, Singapore 2, Netherlands 2 | 0 |
+
+**THE SHIP ORDER IS SHIFTED ONE DAY EARLIER THAN THE TAGS AND THAT IS DELIBERATE: a tag is not a deadline.**
+The opening flip spent two rows on 2026-12-08 because the registry row has a floor of two, so row 3 — which
+four artefacts call *commissioned to cover 12-10* — **ships on 12-09**, and each row after it moves up a
+day. **Edition 07 then reaches SEVEN pieces, the plan's target and not merely its floor of six**, and every
+day of the window from 12-08 to 12-13 serves at least one piece.
+
+**AND THE 12-07 DAILY'S RECOMMENDATION WAS EXECUTED AND BOUGHT EXACTLY WHAT IT WAS WRITTEN TO BUY.** That
+run wrote: *`china-pisa-2025-three-scores-three-systems` is reduced to exactly ONE, Georgia, the moment Hong
+Kong spends GCC … so the recommendation is not tidiness: it is the thing that keeps 12-10 off zero.* **Hong
+Kong declined GCC and row 3 keeps BOTH targets.** Re-counted today, **no target on this board is contested
+any more**: GCC is named by row 3 and by no other held row, and Rwanda and Bahrain public grades are named
+by rows 4 and 6, each of which has three. *A slot written down the day before it is wanted, by a run that
+did not need it, is the cheapest protection this operation has found — and it has now worked twice, on the
+12-05 Lebanon gate and on this one.*
+
 **DO NOT COMMIT THIS ROW WITHOUT A PIECE IN EDITION 07.** Proved on two builds at this review: an edition
 that is `current` with zero pieces reds `qa_selector_coverage` LIMB 2, because five selectors that
 instrument had classified CONDITIONAL — the home pages' empty-edition placeholder — begin to match. The
