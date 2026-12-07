@@ -1,8 +1,9 @@
 # Manager status — 2026-12-07 (Asia/Dubai), daily run
 
-**Edition 07 is open with six rows in flight — five at 7 of 8 owing nothing but a flag, one at 6 of 8 —
-so the directive's floor of six is met by the board alone before the edition has shipped anything.
-Edition 06 went to SEVENTEEN this morning. Forty of forty gates green. Five commits pushed.**
+**Edition 07 is open with six rows in flight and ALL SIX now stand at 7 of 8, owing nothing but their
+flags — one due on each of 2026-12-08 through 2026-12-13, so the whole window is covered by work already
+banked and there is no drafting left in the board. Edition 06 went to SEVENTEEN this morning. Forty of
+forty gates green. Seven commits pushed.**
 
 ## What shipped
 - `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal` — Edition 06's **seventeenth**, shipped by
@@ -23,13 +24,21 @@ Edition 06 went to SEVENTEEN this morning. Forty of forty gates green. Five comm
 4. **A third cost found while fixing it**: 20 orphaned selectors the moment the registry moves, with
    one approved Edition 07 piece. No code repair; **it closes by shipping two pieces**, and that
    replay is tested at exit 0.
-5. Growth note, QA log, brief 152.
+5. **Cell 7 of row 6 closed**, which levelled the board: still, og card, pair placed held, and the
+   whole flip bill measured, paid and PROVED on a flags-flipped tree at 453 and 326 before the flag.
+   **The still was drawn twice** — the first version's own label claimed a grouping the picture did not
+   show, caught by looking at the render. Three Edition 06 publish gates found that class in
+   already-served artefacts; this is the first time it was caught before the asset was placed.
+6. Growth note, QA log, brief 152.
 
 ## What I need from you: nothing
 No decision is blocked. The founder directive of 2026-11-26 covers every call this run made.
 
 ## Risks, stated
-- **The strand is 4 commits** (plus this run's close) that no successful deploy has carried. No run can
+- **The strand was 4 commits at the last API reading** (minute 50) and this run has pushed three more
+  since, none of them yet carried by a successful deploy. **The API credential expired at minute 66**, as
+  measured on 2026-12-04, so the strand cannot be re-read from inside this run; `git push` still
+  authenticates and did. No run can
   observe its own publication. **If tomorrow's first read shows a red deploy, that is the first job,
   ahead of the registry move.**
 - **Row 2's flip has ZERO rail margin** — exactly one permissible reciprocal target, measured from
