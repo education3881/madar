@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-06",
+ "observed": "2026-12-07",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -38,10 +38,22 @@
    "state": "archived"
   },
   {
+   "url": "http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202509/t20250919_33808421.html",
+   "pieces": [
+    "2026-12-06-hunan-idle-campuses-eight-afterlives:en",
+    "2026-12-06-hunan-idle-campuses-eight-afterlives:ar"
+   ],
+   "observed": "2026-12-07",
+   "archived": true,
+   "snapshot": "2025-11-12",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202605/t20260511_33973514.html",
    "pieces": [
-    "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty:en",
-    "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty:ar"
+    "2026-12-06-hunan-idle-campuses-eight-afterlives:en",
+    "2026-12-06-hunan-idle-campuses-eight-afterlives:ar"
    ],
    "observed": "2026-12-06",
    "archived": false,
@@ -2467,8 +2479,10 @@
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
     "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:en",
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
-    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:ar"
    ],
    "observed": "2026-12-03",
    "archived": false,

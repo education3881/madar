@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-06",
+ "observed": "2026-12-07",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -153,11 +153,49 @@
    "state": "partial"
   },
   {
+   "url": "http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202509/t20250919_33808421.html",
+   "pieces": [
+    "2026-12-06-hunan-idle-campuses-eight-afterlives:en",
+    "2026-12-06-hunan-idle-campuses-eight-afterlives:ar"
+   ],
+   "observed": "2026-12-07",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:3385",
+   "forms_read": [
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "430S00/2025-162117",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "HNPR-2025-03008",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "继续有效的规范性文件目录（62件）",
+     "verdict": "absent"
+    },
+    {
+     "token": "决定废止/宣布失效的规范性文件目录（4件）",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
    "url": "http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202605/t20260511_33973514.html",
    "pieces": [
-    "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty:en"
+    "2026-12-06-hunan-idle-campuses-eight-afterlives:en",
+    "2026-12-06-hunan-idle-campuses-eight-afterlives:ar"
    ],
-   "observed": "2026-12-06",
+   "observed": "2026-12-07",
    "status": 200,
    "note": "",
    "ctype": "text/html",
@@ -168,12 +206,17 @@
    ],
    "tokens": [
     {
+     "token": "430S00/2026-024545",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
      "token": "HNPR－2026－03006",
      "verdict": "script-mismatch",
      "token_script": "latin"
     },
     {
-     "token": "（含教学点、幼儿园，下同）因生源减少、办学效益降低及布局调整等被撤并，部分校园校舍闲置",
+     "token": "时间：2026-04-30 08:15",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -181,47 +224,119 @@
      "standing": "running-text"
     },
     {
-     "token": "the first being quoted",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
+     "token": "随着我省新型城镇化加速推进，农村人口不断向城镇流动和聚集",
+     "verdict": "absent"
     },
     {
-     "token": "- priority use for the education cause - inside which the first-named use is quoted",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
+     "token": "一些农村公办中小学校（含教学点、幼儿园，下同）因生源减少、办学效益降低及布局调整等被撤并，部分校园校舍闲置",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
-     "token": "developing rural preschool education, out-of-school education, staff rotation dormitories and suchlike, an OPEN list who",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
+     "token": "用于发展乡村学前教育、校外教育、教职员工周转宿舍等",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
-     "token": "TWO SPANS PREVIOUSLY QUOTED IN THIS ENTRY AND IN THE BODY DO NOT EXIST ON THIS REGISTER AND WERE REPAIRED AT CELL 6 ON 2",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
+     "token": "保障农村适龄儿童就近入园入学",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
-     "token": "occurs ZERO times - the register's heading is",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
+     "token": "用于乡村养老院、文化场所、农家书屋、卫生室、托育机构、留守儿童关爱中心、农村社区服务设施、流动供销服务点、乡村全民健身中心（站、点）等农村公益事业",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
-     "token": "and its preschool wording is",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
+     "token": "属于国有部分的资产所得收益作为政府非税收入上缴县级财政，严格按照收支两条线原则，统筹用于教育事业发展",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
-     "token": "which also occurs zero times - and",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
+     "token": "建立盘活处置收益用于教育事业的情况与相关教育转移支付资金安排挂钩的奖补机制",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
-     "token": "occurs zero times because the register prints",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
+     "token": "盘活利用工作将作为省级分配相关教育资金的因素",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "严格学校新建项目的论证审批，从源头上严防新的闲置",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "核销的学校应在全国教育事业机构代码管理系统里撤销学校机构代码",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "物随生流、合理调配、集中使用",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "尊重历史、着眼长远、因地制宜、综合利用",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "本通知自2026年5月6日起施行，有效期5年",
+     "verdict": "absent"
+    },
+    {
+     "token": "审计部门依法对农村中小学校闲置校园校舍盘活利用的合规性、真实性及效益性开展审计监督",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "共青团组织负责协助做好闲置希望小学清查事宜的沟通协调",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     }
    ],
-   "state": "confirmed"
+   "state": "partial"
   },
   {
    "url": "http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
@@ -5714,10 +5829,12 @@
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
     "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:en",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:en",
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
-    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar"
+    "2026-12-04-malaysia-pisa-2025-twelve-points-a-year:ar",
+    "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal:ar"
    ],
-   "observed": "2026-12-06",
+   "observed": "2026-12-07",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
@@ -5850,6 +5967,102 @@
      "standing": "running-text"
     },
     {
+     "token": "In mathematics, boys outperformed girls on average mean scores (by 13 score points), as well as at both extremes of the ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Only in the Palestinian Authority the gender gap is reversed",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "The widest gaps in science performance in favour of girls (about 20 score points or more) were observed in North Macedon",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "In seven countries/economies, the highest-performing girls outperformed the highest-performing boys",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "In the Kurdistan Region (Iraq) and the Palestinian Authority, they did so by more than 23 score points",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "In Croatia, Finland, the Palestinian Authority and Slovenia, the weakest-performing girls outperformed the weakest-perfo",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "The widest gaps in reading performance in favour of girls (45 score points or more) were observed in Finland, Greece, Ma",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "girls performed slightly above boys in science by one score point on average across OECD countries",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "in 54 out of the 89 countries/economies with available data",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Statistically significant differences are shown in a darker tone (see Annex A3)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Palestinian Authority",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "PISA 2025 figures and tables in Chapter 2",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
      "token": "نتائج بيزا 2025",
      "verdict": "script-mismatch",
      "token_script": "arabic"
@@ -5872,6 +6085,14 @@
     {
      "token": "Among countries and economies where the gender gap narrowed (i.e. in favour of boys), in Malaysia, girls' performance di",
      "verdict": "absent"
+    },
+    {
+     "token": "Countries and economies are ranked in descending order of the score-point difference for the mean in science related to ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     }
    ],
    "state": "partial"
