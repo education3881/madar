@@ -37,12 +37,28 @@ chapters and twenty-seven articles. That shape is not an estimate from either si
 press item states 五章，共27条, and the instrument carries exactly five chapter markers and exactly
 twenty-seven article markers, counted here one by one.
 
+The reason to read it this month is in its own last two articles. Article 27 puts it in force
+自印发之日起, from the day of issue — no transition period — and it states no expiry for itself: the string
+有效期 does not occur anywhere in it, although it is headed as a trial. So December 2026 is the month in
+which its first year closes. And Article 26 leaves the next step to someone else: 省级教育行政部门根据本办法
+制订学籍管理实施细则, provincial education administrative departments are to draw up implementing rules under
+these Measures. A national instrument with no end date and a provincial rulebook still being written is at
+its most legible in the year before the rulebooks arrive.
+
 ## What the record is for, and what is in it
 
 Article 4 says what the record does: it is the recording, verification and processing of a child's
 入园、转园、离园、毕业、升学 — entering a kindergarten, transferring, leaving, graduating, going up to school —
 and it exists to support planning, the allocation of resources and the regulation of how kindergartens
 operate.
+
+Its scope is stated in Article 2 as 三周岁到入小学前儿童, children from three years of age to entry into
+primary school, and the question-and-answer page says that is what keeps the Measures
+与学前教育法保持一致, consistent with the Preschool Education Law. The reach then extends downward, but by
+reference rather than by rule: Article 25 says 幼儿园招收2—3岁幼儿的，幼儿信息参照本办法管理 — where a
+kindergarten admits two-to-three-year-olds, their information is managed **by reference to** these
+Measures. Both ministry pages single that sentence out; the press item quotes the 参照本办法管理 clause on
+its own.
 
 Article 3 says what is held, and it says it in one sentence. The basic information is fixed centrally, by
 the education administrative department of the State Council, and
@@ -113,9 +129,7 @@ desk can settle, and it does not try.
 ## What is not there
 
 The Measures carry no figure about any child, any kindergarten or any sum of money: every numeral in them
-is a clause number, a period, a level count or a register identifier. They state no expiry for themselves —
-the string 有效期 does not appear — although they are headed as a trial, and they took effect
-自印发之日起, from the day of issue.
+is a clause number, a period, a level count or a register identifier.
 
 One figure about education does appear, on the Q&A page and only there: 学前三年毛入园率已经达到92%, the gross
 enrolment ratio for the three preschool years has reached 92 per cent, after four phases of preschool action
