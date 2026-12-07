@@ -87,12 +87,25 @@ register prints `《中共中央 国务院关于学前教育深化改革规范�
 the register's space is what separates them**, so the published form named a single issuer for a jointly
 issued document. Derived repair verified present in `r2`. **Two defective spans.**
 
-**(c) THREE PAGE TITLES WRAPPED IN OUTER 《》 THE REGISTER DOES NOT PRINT.** All three titles occur in the
-registers' bytes **bare** — the first two in all three registers, the third in `r3` — and the
-guillemeted form occurs in **none**. **Six defective spans, and this class is four days old in this
-edition:** the penalties row's cell 3 caught *the signed article's title wrapped in 《》 the register does
-not print around it* on 2026-12-05 and repaired it. **It recurred on the next row.** *A correction reaches
-the instance it was sent to; only an instrument reaches the class — #101's sentence, earned again.*
+**(c) THREE PAGE TITLES CARRYING A NESTED TITLE MARK, AND THE CLASS IS NOT THE ONE IT FIRST LOOKED
+LIKE.** The annotations published `《教育部关于印发《全国学前儿童学籍管理办法（试行）》的通知》` and two more of
+the same shape. All three occur in the registers' bytes **bare** — the first two in all three registers,
+the third in `r3` — and the wrapped form occurs in **none**. **Six defective spans**, and the penalties
+row's cell 3 caught the same shape on 2026-12-05 and repaired it, so **it recurred on the next row.**
+
+**The first reading of this was `an outer 《》 the register does not print`, and that reading is WRONG in a
+way that would have damaged two other rows** — see the board sweep below. 《》 is the Chinese book-title
+mark and a register uses it for a document's name as a matter of course: **measured over all nine Chinese
+registers this runner read today, across three hosts, there are 140 simple title marks.** A 《》 around a
+document title is therefore the registers' own convention and not a quotation claim. **What occurs ZERO
+times in those 140 is a NESTED one** — `《… 《…》 …》` — which is not standard Chinese typography either,
+the convention for a title inside a title being single angle brackets. **So the class is the NESTING, not
+the guillemet**, and the repair direction follows from it: the outer mark comes off and the inner one
+stays, leaving exactly the string the register prints, verified present in its bytes.
+
+*A defect correctly found and incorrectly named is the more expensive kind, because the name is what the
+next sweep is pointed at. The sweep that found these three would have condemned six more spans on two
+other rows; the measurement of 140-against-0 is what separated them.*
 
 **After the repairs, re-run: EN annotation 95 distinct spans with ONE absent, AR 93 with ONE absent, and in
 both it is `有效期`.** Both bodies unchanged at one. **Eighteen for eighteen.**
@@ -223,6 +236,46 @@ status. #114's yield on this piece is **0 of 12**.
 - **The why-now holds on the calendar:** the instrument is signed 2025年12月22日 and Article 27 puts it in
   force `自印发之日起`, so *December 2026 is the month in which its first year closes* is true on 2026-12-07,
   and *in force for not quite a year* is true of every day of this month.
+
+---
+
+## THE CLASS WAS THEN SWEPT ACROSS THE WHOLE HELD BOARD, BEFORE ANY OF IT SHIPS — AND THE BOARD IS CLEAN
+
+This cell's forward question is about a surface, so the cheap thing to do with it was to point it at every
+other piece that could carry the same defect. **Five Edition 07 rows stand at 7 of 8 and ship on 12-08 to
+12-12. Three of them carry CJK** — the penalties row (2,793 characters), the Hunan affordable-kindergartens
+row (3,808) and the Hunan idle-campuses row (3,150); Hong Kong and the China PISA summary carry none. **No
+SERVED piece in this corpus carries any CJK at all**, so the class is confined to held pieces and nothing a
+reader is being served is wrong.
+
+All ten of those three rows' Chinese registers were fetched at this desk — nine HTML pages and one `.docx`,
+whose bytes a reader gets are the XML inside the zip, so that is what was searched — and every CJK span in
+both surfaces of both editions of all three rows was swept against them. **53 absent spans. Zero defects.**
+
+| row | absent | markup artefact | asserted absence | register's own convention | **defect** |
+|---|---|---|---|---|---|
+| `china-seven-penalties-one-clause-later` | **0** | — | — | — | **0** |
+| `hunan-affordable-kindergartens-fourteen-then-eighty` | 32 | 24 | 6 | 2 | **0** |
+| `hunan-idle-campuses-eight-afterlives` | 21 | 9 | 8 | 4 | **0** |
+
+- **33 MARKUP ARTEFACTS, every one on `jyt.hunan.gov.cn`.** Each is present in that register's
+  tag-stripped text and absent from its raw bytes, which is the shattering both Hunan rows' own verdicts
+  recorded for this host. *An absence on a shattering host is not evidence of a wrong quotation, and the
+  brief for row 6 said in writing that the `moe.gov.cn` host is the opposite case — which is why row 6's
+  twenty absences could be read as findings and these thirty-three cannot.*
+- **14 ASSERTED ABSENCES, and this sweep independently CONFIRMED every one.** The idle-campuses annotation
+  states that no individual signs either register and that `厅长`, `主任`, `部长` and `书记` each return zero
+  occurrences — confirmed, all four, both registers. The affordable-kindergartens annotation states that
+  `优先用于农村学前教育`, `适龄农村儿童就近入园入学` and `农村学前教育` occur zero times, having been repaired at
+  its own cell 6 — confirmed, all three. *A second desk re-ran seven zero-claims and got seven zeros.*
+- **6 ARE THE REGISTERS' OWN TITLE-MARK CONVENTION** — three document titles in 《》, none nested, against
+  a register that uses 《》 for a document name **54 times in prose on one page alone.** Correct as they
+  stand, and the first reading of row 6's class (c) would have called all six defects.
+
+**So the eighteen-span class is row 6's alone, the five rows due 12-08 to 12-12 carry nothing of it, and
+the thing that kept three rows out of trouble is that the instrument was made to classify rather than to
+accuse.** *A bite wider than the rule it targets manufactures the defect it was aimed at — the 2026-11-01
+lesson, met here on the measurement side rather than on the injection side.*
 
 ## WHAT CELL 7 INHERITS
 
