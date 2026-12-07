@@ -488,6 +488,17 @@ statements of one fact and the Georgia and Lebanon cell-8 defects of 2026-12-02 
 asset prose disagreeing with the thing it described. `motif: 'thread'` is the registry's own vocabulary for
 *two joined nodes*, which is what the cover's topmost rule does where it divides.
 
+**AND ON 2026-12-07 THE ROW WAS BUILT RATHER THAN QUOTED, AND IT IS COMPOSED CORRECTLY AND NOT GREEN.** This section said the row is *composed and build-tested in that section so the flip commit composes nothing*; the morning content run read that sentence instead of quoting it — the 12-02 Brunei lesson — and put it on four scratch trees, control first and control last. `content-drafts/verdicts/2026-12-07-ed07-registry-move-flip-cost.md`.
+
+| tree | `npm run build` | red gates |
+|---|---|---|
+| **control**, Ed06 `current`, Hong Kong held | **exit 0**, 202 sitemap URLs | none, 40 of 40 |
+| **Hong Kong flipped**, registry untouched | **exit 1**, 204 URLs | **1** — `qa_body_links` inbound, `[en]` and `[ar]`, the known un-pre-payable rail bill |
+| **registry moved**, Hong Kong held | **exit 1** | **1** — `qa_font_payload` **limb 2** |
+| **registry moved + Hong Kong flipped** | **exit 1** | **2** — both |
+
+**The two costs are independent and only one was known. The new one is caused by the registry move ALONE:** with Edition 07 `current`, all seventeen Edition 06 cards leave the Arabic home page, and the page's 33,820-byte Latin Cairo fetch loses the last thing justifying it. **In the control that same fetch is justified by FOUR punctuation marks and not one letter, and `qa_font_payload` PRINTS it instead of asserting it** — so the registry move does not create the waste, it takes four to zero and moves the row from the paragraph the gate prints into the limb it asserts. *A fetch justified by punctuation alone is measured and not asserted because a floor above today's reality reds every build (#93), and the printed row reads the same at 4 characters as at 400 — nothing warns before the last one leaves.* **Hong Kong's own card does not rescue it:** its Arabic dek carries `51` and `14` inside the Latin subset's `unicode-range` and the combined build still reds, so those digits are painted in a run whose DECLARED stack does not name Cairo, which the tool's own header states as a limit. **The ten fields are fine** — `accent` and `ground` were re-read off `edition-07.svg` and `qa_composition` limb 2 is green on them. **Raised as standing-queue item 184, owner [WD], NOT a DEFECT today** — nothing served is wrong and the gate's row is a measurement — **and it BLOCKS the commit that moves Edition 07 to `current`, which is Edition 07's first ship.** *The choice is tomorrow's and is stated rather than decided here: flipping Hong Kong WITHOUT the registry move is green but for the rail bill it pays anyway, at the cost of Edition 06 staying `current` while an Edition 07 piece is served; flipping both strands the day unless one rule lands in the same commit.*
+
 **DO NOT COMMIT THIS ROW WITHOUT A PIECE IN EDITION 07.** Proved on two builds at this review: an edition
 that is `current` with zero pieces reds `qa_selector_coverage` LIMB 2, because five selectors that
 instrument had classified CONDITIONAL — the home pages' empty-edition placeholder — begin to match. The
