@@ -535,6 +535,58 @@
    "state": "unreached"
   },
   {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261109_1457659.html",
+   "pieces": [
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:en",
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:ar"
+   ],
+   "observed": "2026-12-07",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:1301",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "2026-11-10　来源：教育部",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "《通知》对做好乡村振兴专项工作，提出了五方面要求。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "本人具有户籍所在地县级举办的高级中等教育层次学校连续学籍并实际就读；户籍、学籍及实际就读年限至高考当年不得少于3年。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "各地要严格资格审核，健全联合审核的工作机制，严防弄虚作假行为。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html",
    "pieces": [
     "2026-12-08-china-ai-literacy-framework-two-warnings:en",
@@ -790,6 +842,97 @@
    "note": "TimeoutError",
    "ctype": "",
    "state": "unreached"
+  },
+  {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261109_1457665.html",
+   "pieces": [
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:en",
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:ar"
+   ],
+   "observed": "2026-12-07",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:2992",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "报考条件从强调学生的农村身份调整为强调学生在同一县中享受同等教育资源，更好地促进教育公平。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "不再强调考生的农村身份标签，同一县中就读的城乡学生均可报考。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "- whose reason is given as",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "whose mechanism is",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "THE THREE UNITIES ARE NAMED HERE AND ONLY HERE",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "THE COUNTY COUNTS ARE THIS DOCUMENT'S AND CARRY ITS OWN SCOPE IN ITS OWN SENTENCE",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "按照“三年早知道”原则，乡村振兴专项从2027年高一入学新生开始，2030年高考招生时落地实施。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "严防非正常学籍迁移、空挂学籍、违规落户、提供虚假学籍证明材料等弄虚作假行为",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "违规落户、非正常学籍迁移、空挂学籍、提供虚假学籍证明材料等",
+     "verdict": "absent"
+    },
+    {
+     "token": "- وسببُه معطًى بِـ",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "والوَحَداتُ الثلاثُ مُسمّاةٌ هنا وهنا وحدَها",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "وأعدادُ الأقضيةِ من هذه الوثيقةِ وتحمل نطاقَها في جملتِها نفسِها",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "http://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261130_1460034.html",
@@ -1488,6 +1631,129 @@
      "forms": [],
      "h1_served": true,
      "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "http://www.moe.gov.cn/srcsite/A15/moe_776/s3258/202611/t20261109_1457655.html",
+   "pieces": [
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:en",
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:ar"
+   ],
+   "observed": "2026-12-07",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:2769",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "360A15-07-2026-0012-1",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "Its signature block reads",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "发布日期：2026-11-10　来源：教育部",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "and the address it is served at carries the token",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "which is not a date the register states. ITS ADDRESSEES, QUOTED IN FULL",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "THE ELIGIBILITY CLAUSE, ITEM 4, QUOTED IN FULL AND IT IS THE PIECE'S SPINE",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "THE FOUR NAMED FRAUDS, ITEM 5, QUOTED VERBATIM WITH THE OPEN RESIDUE INTACT",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "“双一流”建设高校录取分数原则上不低于特殊类型招生控制分数线",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "政策调整设置三年过渡期，2027—2029年，现行专项计划继续执行，各地要进一步完善招生录取办法；2030年高校招生起，乡村振兴专项有关招生工作按照本文件要求执行。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "实施方案经省级人民政府审议同意后报教育部备案，并于2027年5月前向社会公布。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "不得指定局部地区生源范围招生",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "严格遵守高校招生“30个不得”“八项基本要求”等工作纪律",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "وكتلةُ التوقيعِ تقرأ",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "والعنوانُ الذي يُخدَم عنده يحمل الرمزَ",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "وهو ليس تاريخًا يذكرُه السجل. والمُوجَّهُ إليهم، منقولًا بتمامِه",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "وبندُ الأهليّةِ، البندُ الرابعُ، منقولًا بتمامِه وهو عمودُ هذه المادّة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "وطرقُ التزييفِ الأربعُ المُسمّاةُ، البندُ الخامسُ، منقولةً حرفًا بحرفٍ ومعها بقيّتُها المفتوحةُ سليمة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
     }
    ],
    "state": "confirmed"

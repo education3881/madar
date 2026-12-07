@@ -7936,6 +7936,86 @@
       ],
       "annotation": "the piece's sources[] entry for the ministry's question-and-answer item on the same framework, at http://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261130_1460034.html",
       "provenance": "TWO CAUSES IN ONE TOKEN, and both are #114's digit boundary rather than an untraced figure. In the Q&A annotation it is this publication's own ruling number #86, beside #101, in the same declaration. In the Shanghai annotation the same two digits are a FRAGMENT CUT OUT OF A HASH - the twenty-four hex digits '2386b82c2441f666fefdc935' of the joined body text's sha256 - so the token is not a number the annotation states in any sense. Recorded rather than suppressed, because the count of what the boundary catches is the measurement."
+    },
+    {
+      "slug": "2026-12-08-china-rural-admissions-three-proofs-four-fakes",
+      "token": "23,394",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the three-ministry notice itself, 教学〔2026〕3号, at http://www.moe.gov.cn/srcsite/A15/moe_776/s3258/202611/t20261109_1457655.html",
+      "provenance": "The byte length of the response body this runner received for that URL on 2026-12-08, measured at this desk with the standard library and recorded beside the byte sha256 of the same bytes. A fact about one transfer and not a figure about Chinese education."
+    },
+    {
+      "slug": "2026-12-08-china-rural-admissions-three-proofs-four-fakes",
+      "token": "4,227",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the three-ministry notice itself, 教学〔2026〕3号, at http://www.moe.gov.cn/srcsite/A15/moe_776/s3258/202611/t20261109_1457655.html",
+      "provenance": "The character count of the text this desk's own extractor produced from those same bytes on 2026-12-08. It is a property of this desk's instrument applied to one document, which is why it is printed beside the byte count rather than instead of it - the 2026-12-07 piece on the same register family found two extractors disagreeing by 5 characters on one document, so this number is NOT a property of the document."
+    },
+    {
+      "slug": "2026-12-08-china-rural-admissions-three-proofs-four-fakes",
+      "token": "23,580",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's question-and-answer item on the same notice, at http://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261109_1457665.html",
+      "provenance": "The byte length of the response body this runner received for that URL on 2026-12-08, measured at this desk with the standard library and recorded beside the byte sha256 of the same bytes. A fact about one transfer and not a figure about Chinese education."
+    },
+    {
+      "slug": "2026-12-08-china-rural-admissions-three-proofs-four-fakes",
+      "token": "4,468",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's question-and-answer item on the same notice, at http://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261109_1457665.html",
+      "provenance": "The character count of the text this desk's own extractor produced from those same bytes on 2026-12-08. It is a property of this desk's instrument applied to one document, which is why it is printed beside the byte count rather than instead of it - the 2026-12-07 piece on the same register family found two extractors disagreeing by 5 characters on one document, so this number is NOT a property of the document."
+    },
+    {
+      "slug": "2026-12-08-china-rural-admissions-three-proofs-four-fakes",
+      "token": "17,591",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's own news release on the same notice, at http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261109_1457659.html",
+      "provenance": "The byte length of the response body this runner received for that URL on 2026-12-08, measured at this desk with the standard library and recorded beside the byte sha256 of the same bytes. A fact about one transfer and not a figure about Chinese education."
+    },
+    {
+      "slug": "2026-12-08-china-rural-admissions-three-proofs-four-fakes",
+      "token": "2,568",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the ministry's own news release on the same notice, at http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261109_1457659.html",
+      "provenance": "The character count of the text this desk's own extractor produced from those same bytes on 2026-12-08. It is a property of this desk's instrument applied to one document, which is why it is printed beside the byte count rather than instead of it - the 2026-12-07 piece on the same register family found two extractors disagreeing by 5 characters on one document, so this number is NOT a property of the document."
+    },
+    {
+      "slug": "2026-12-08-china-rural-admissions-three-proofs-four-fakes",
+      "token": "200",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the three-ministry notice itself, 教学〔2026〕3号, at http://www.moe.gov.cn/srcsite/A15/moe_776/s3258/202611/t20261109_1457655.html",
+      "provenance": "The HTTP status this runner received, recorded three times in this annotation because three registers were read direct with no archive in the loop. A status code is a property of one request at one time and is in the annotation so a reader knows what kind of reading produced the piece."
+    },
+    {
+      "slug": "2026-12-08-china-rural-admissions-three-proofs-four-fakes",
+      "token": "4",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the piece's sources[] entry for the three-ministry notice itself, 教学〔2026〕3号, at http://www.moe.gov.cn/srcsite/A15/moe_776/s3258/202611/t20261109_1457655.html",
+      "provenance": "TWO CAUSES IN ONE TOKEN, and neither is an untraced figure. The register's OWN list numeral, the fullwidth-bracketed （4）, inside the verbatim quotation of item 4's four eligibility conditions - quoted because the body's whole argument is what that item does and does not close - and the LEADING DIGIT of a sha256, 4ce083bd..., cut out by ruling #114's digit boundary. The same shape as this day's other row, whose #86 token was at once a ruling reference and a hash fragment."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

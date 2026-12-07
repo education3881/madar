@@ -100,6 +100,18 @@
    "state": "archived"
   },
   {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261109_1457659.html",
+   "pieces": [
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:en",
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:ar"
+   ],
+   "observed": "2026-12-07",
+   "archived": true,
+   "snapshot": "2026-11-19",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html",
    "pieces": [
     "2026-12-08-china-ai-literacy-framework-two-warnings:en",
@@ -135,6 +147,18 @@
    "archived": null,
    "archive_note": "archive error: timeout",
    "state": "archive-unknown"
+  },
+  {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261109_1457665.html",
+   "pieces": [
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:en",
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:ar"
+   ],
+   "observed": "2026-12-07",
+   "archived": true,
+   "snapshot": "2026-11-18",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "http://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261130_1460034.html",
@@ -207,6 +231,18 @@
    "observed": "2026-12-07",
    "archived": true,
    "snapshot": "2026-10-19",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "http://www.moe.gov.cn/srcsite/A15/moe_776/s3258/202611/t20261109_1457655.html",
+   "pieces": [
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:en",
+    "2026-12-08-china-rural-admissions-three-proofs-four-fakes:ar"
+   ],
+   "observed": "2026-12-07",
+   "archived": true,
+   "snapshot": "2026-11-19",
    "archive_note": "200",
    "state": "archived"
   },
