@@ -536,12 +536,46 @@ only honest question is what has room **at that row's turn**:
 | 12-11 | 5 · `hunan-idle-campuses-eight-afterlives` | 4 | **3** — Lebanon 3, Chad 4, Bo 3 | 1, at the cap |
 | 12-12 | 6 · `china-preschool-records-thirteen-grounds` | 3 | **3** — India PARAKH 3, Bahrain public grades 1, Rwanda 1 | 0 |
 | 12-13 | 7 · `china-ai-literacy-framework-two-warnings` | 6 | **6** — penalties 3, Egypt 2, UAE 3, India PARAKH 2, Singapore 2, Netherlands 2 | 0 |
+| *spare* | 8 · `china-rural-admissions-three-proofs-four-fakes` | 6 | **6** — penalties 3, India PARAKH 3, Bahrain public grades 2, Syria 3, Morocco 4, Chad 4 | 0 |
 
 **THE SHIP ORDER IS SHIFTED ONE DAY EARLIER THAN THE TAGS AND THAT IS DELIBERATE: a tag is not a deadline.**
 The opening flip spent two rows on 2026-12-08 because the registry row has a floor of two, so row 3 — which
 four artefacts call *commissioned to cover 12-10* — **ships on 12-09**, and each row after it moves up a
 day. **Edition 07 then reaches SEVEN pieces, the plan's target and not merely its floor of six**, and every
 day of the window from 12-08 to 12-13 serves at least one piece.
+
+**AND THE 2026-12-08 MORNING CONTENT RUN DECLINED A THIRD FLIP, DELIBERATELY, AND WRITES DOWN WHAT IT DID
+NOT SPEND.** Four rows stood at 7 of 8 owing nothing but their flags when this run closed, and the day's
+floor had already been met TWICE. Flipping row 3 today would have left five days — 12-09 to 12-13 — against
+five rows, of which TWO (rows 7 and 8) owe a Verifier that **must be another run** under 2026-09-06. That is
+zero slack on exactly the two rows with an external dependency. Holding leaves six rows for five days: one
+spare, the edition still reaching the target of seven, and the two Verifier-dependent rows no longer load-
+bearing for any date. **A floor is not a cap, and a third ship on a day already served twice buys a number
+and sells the board's depth.** *The mechanism this operation uses for rails — a run records the slot it did
+not spend — applied to a FLAG for the first time.*
+
+**RE-DERIVED FROM DISK AT THE CLOSE OF THE 2026-12-08 MORNING CONTENT RUN, AFTER BOTH NEW ROWS REACHED
+CELL 7, AND THE ROW 8 LINE ADDED ABOVE AS A SPARE.** Row 8 is not on a day: with rows 3 to 7 covering 12-09
+to 12-13 the edition already reaches the plan's TARGET of seven, so row 8 is insurance against one failure
+and not cover for a date. **EVERY ONE OF THE TWELVE TARGETS IN THE TWO NEW ROWS WAS CONFIRMED `approved:
+true` WITH EN AND AR RAIL COUNTS IDENTICAL**, which the twin limb requires, and the two targets the rows
+share — penalties and India PARAKH — both sit at room 3, so whichever flips first leaves the other at 2 and
+neither can strand the other.
+
+**AND THE INSTRUMENT THAT MEASURED ALL OF THIS WAS WRONG ABOUT THE CORPUS, EXACTLY ONCE, AND THE BOUND IS
+EXACT.** A frontmatter read as `text.split("---")[1]` reported
+`2026-07-07-netherlands-doorstroomtoets` — one of row 7's six rails — as **HELD**, which if believed would
+have read as a breach of the 2026-11-29 binding on a piece this desk had just taken to cell 7. **The piece
+is `approved: true` in both editions and has been since it shipped.** The cause is in the Dutch ministry's
+own URL: `…-overgang-po-vo-schooljaar-2025---2026-vastgesteld` carries **three hyphens**, so a non-anchored
+split cuts the frontmatter mid-annotation, 3 characters before `approved:`. **Bounded by counting rather
+than by reasoning: of 284 content files exactly TWO contain an inner `---`, both of them that pair; ZERO
+are truncated before `related:`, and those TWO are truncated before `approved:`.** So **every rail count
+and every room figure this run committed is correct** — the truncation falls after the rails and before the
+flag — and the only reading it corrupted is the one that does not feed the arithmetic. *The lesson is the
+direction of the error: an instrument reading somebody else's URL as its own delimiter is silent about
+everything past it, and that silence reads as a fact about the piece (#163). Parse frontmatter
+line-anchored, `^---\n(.*?)\n---\n`, and never on the first three hyphens in the file.*
 
 **AND THE 12-07 DAILY'S RECOMMENDATION WAS EXECUTED AND BOUGHT EXACTLY WHAT IT WAS WRITTEN TO BUY.** That
 run wrote: *`china-pisa-2025-three-scores-three-systems` is reduced to exactly ONE, Georgia, the moment Hong
