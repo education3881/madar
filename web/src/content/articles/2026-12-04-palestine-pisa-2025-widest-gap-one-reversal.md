@@ -32,7 +32,7 @@ hero:
   src: "/stills/2026-12-04-palestine-pisa-2025-widest-gap-one-reversal.svg"
   alt: "A paper-cream page in ink. One very faint vertical hairline stands a little right of centre; it is zero. From it, eighty-nine short horizontal lines run out, one for each education system, stacked top to bottom in the order the source ranks them. Thirty-four reach right and fifty-five reach left; the turn comes a little over a third of the way down, and the lines shorten towards it and lengthen again below it. The last line, at the very bottom, is the longest of all and it is the only one in warm kiln-orange; it reaches further left than the ink line above it by about a tenth of the page's width, with clear paper between the two ends. Nothing else on the page is orange. Nothing is labelled and there are no numbers anywhere."
   caption: "سكون · The Still · PISA 2025"
-approved: false
+approved: true
 ---
 
 Near the end of its section on gender, the OECD's performance chapter for PISA 2025 makes a claim about
