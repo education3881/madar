@@ -88,6 +88,18 @@
    "state": "archived"
   },
   {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202512/t20251226_1424649.html",
+   "pieces": [
+    "2026-12-07-china-preschool-records-thirteen-grounds:en",
+    "2026-12-07-china-preschool-records-thirteen-grounds:ar"
+   ],
+   "observed": "2026-12-07",
+   "archived": true,
+   "snapshot": "2026-05-16",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
    "pieces": [
     "2026-12-05-china-seven-penalties-one-clause-later:en",
@@ -99,6 +111,17 @@
    "origin": 200,
    "origin_note": "HEAD",
    "state": "live-only"
+  },
+  {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/s271/202512/t20251226_1424652.html",
+   "pieces": [
+    "2026-12-07-china-preschool-records-thirteen-grounds:en",
+    "2026-12-07-china-preschool-records-thirteen-grounds:ar"
+   ],
+   "observed": "2026-12-07",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
   },
   {
    "url": "http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
@@ -133,6 +156,18 @@
    "observed": "2026-12-06",
    "archived": true,
    "snapshot": "2026-10-05",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "http://www.moe.gov.cn/srcsite/A06/s3327/202512/t20251226_1424622.html",
+   "pieces": [
+    "2026-12-07-china-preschool-records-thirteen-grounds:en",
+    "2026-12-07-china-preschool-records-thirteen-grounds:ar"
+   ],
+   "observed": "2026-12-07",
+   "archived": true,
+   "snapshot": "2026-10-19",
    "archive_note": "200",
    "state": "archived"
   },

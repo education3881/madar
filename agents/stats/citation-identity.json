@@ -519,6 +519,18 @@
    "state": "partial"
   },
   {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202512/t20251226_1424649.html",
+   "pieces": [
+    "2026-12-07-china-preschool-records-thirteen-grounds:en",
+    "2026-12-07-china-preschool-records-thirteen-grounds:ar"
+   ],
+   "observed": "2026-12-07",
+   "status": null,
+   "note": "TimeoutError",
+   "ctype": "",
+   "state": "unreached"
+  },
+  {
    "url": "http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
    "pieces": [
     "2026-12-05-china-seven-penalties-one-clause-later:en",
@@ -702,6 +714,18 @@
     }
    ],
    "state": "partial"
+  },
+  {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/s271/202512/t20251226_1424652.html",
+   "pieces": [
+    "2026-12-07-china-preschool-records-thirteen-grounds:en",
+    "2026-12-07-china-preschool-records-thirteen-grounds:ar"
+   ],
+   "observed": "2026-12-07",
+   "status": null,
+   "note": "TimeoutError",
+   "ctype": "",
+   "state": "unreached"
   },
   {
    "url": "http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
@@ -992,6 +1016,211 @@
     },
     {
      "token": "重结果轻过程、重硬件轻内涵、重他评轻自评",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "http://www.moe.gov.cn/srcsite/A06/s3327/202512/t20251226_1424622.html",
+   "pieces": [
+    "2026-12-07-china-preschool-records-thirteen-grounds:en",
+    "2026-12-07-china-preschool-records-thirteen-grounds:ar"
+   ],
+   "observed": "2026-12-07",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:3361",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Accept-Encoding: gzip",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "360A06-05-2025-0036-1",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "发布日期：2025-12-29",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "本办法适用于幼儿园等学前教育机构（以下简称幼儿园）中三周岁到入小学前儿童的学籍管理",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "幼儿园招收2—3岁幼儿的，幼儿信息参照本办法管理",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "凡在依法举办的幼儿园就读的学前儿童均须建立学籍",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "基础信息由国务院教育行政部门统一确定，主要包括学前儿童的居民身份信息、在园身份信息及其他必要信息",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "非基础信息由各省级教育行政部门统一确定并报国务院教育行政部门备案",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "MAINLY INCLUDES",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "学籍号由学前儿童学籍系统按照有关规则自动生成并分配，一人一号，小学学段接续使用，终身不变",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "学籍档案形式以电子档案为主，原则上不建纸质学籍档案",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "学籍变动管理实行“一人一籍、籍随人走”制度",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "转园、离园、毕业、升学、缓学留园及注销等",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "分别在10个工作日内完成学前儿童学籍转接的核办工作",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "学前儿童死亡的，幼儿园应报所在地县级教育行政部门注销其学籍",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "学前儿童学籍系统与国家中小学生学籍信息管理系统（以下简称中小学生学籍系统）应实现数据共享",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "中央、省、市、县、幼儿园五级应用模式",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "半年以上未使用的账号应予以封存",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "除法律法规有明确规定或经县级以上人民政府批准的，任何学前儿童学籍信息不得向外提供",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "向外提供的学前儿童学籍信息应依法依规进行脱敏或匿名化处理",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "(Article 27); and",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "(Article 26). CITED FOR THE PROHIBITION in Article 8, quoted",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "根据《中华人民共和国教育法》《中华人民共和国学前教育法》《幼儿园工作规程》等法律法规，制订本办法",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "省级教育行政部门根据本办法制订学籍管理实施细则",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "幼儿园不得使用虚假信息给学前儿童建立学籍，不得重复建立、空挂学籍",
      "verdict": "found",
      "form": "body",
      "forms": [],

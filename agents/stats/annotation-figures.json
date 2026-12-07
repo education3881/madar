@@ -7749,11 +7749,130 @@
    ],
    "annotation": "the piece's sources[] entry for the Hunan department's normative-document clean-up announcement, 湘教发〔2025〕32号, at http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202509/t20250919_33808421.html",
    "provenance": "A MEASUREMENT THIS DESK MADE: the document-number strings the same pattern finds in the clean-up announcement's extracted text before de-duplication, 58 found of which 56 are distinct, reproduced at the Verifier's desk on 2026-12-07. Like 56 it also matches as a fragment inside the notice's sha256 digest, and like 56 it is published only to explain why the body quotes the register's 62 and 4 instead."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "200",
+   "lang_seen": [
+    "en",
+    "ar"
+   ],
+   "annotation": "the piece's sources[] entry for the Measures themselves, 教基〔2025〕8号, at http://www.moe.gov.cn/srcsite/A06/s3327/202512/t20251226_1424622.html",
+   "provenance": "A MEASUREMENT THIS DESK MADE: the HTTP status all three registers returned to this runner on 2026-12-07, fetched direct with no archive in the loop. Re-fetched at the Verifier's desk the same day and all three returned 200 again. It is not a figure about education and is not a figure about any document's contents; it is a property of three transfers."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "25,879",
+   "lang_seen": [
+    "en",
+    "ar"
+   ],
+   "annotation": "the piece's sources[] entry for the Measures themselves, 教基〔2025〕8号, at http://www.moe.gov.cn/srcsite/A06/s3327/202512/t20251226_1424622.html",
+   "provenance": "A MEASUREMENT THIS DESK MADE AND REPRODUCED AT A SECOND DESK THE SAME DAY: the uncompressed response body of the Measures, in bytes, with sha256 540655f2c8f501f2ff4ab81eb107a7a3fda1305a0f722e245e83885c80b1e5c3. The annotation states what it measures because the recon found the same host's URLs reading 12,131 and 30,808 three days apart with their text unchanged - prohibition 11. Requested twice, once with no Accept-Encoding and once with 'Accept-Encoding: gzip', identical both ways and no Content-Encoding header in either response. Byte count and digest both reproduce to the digit."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "19,363",
+   "lang_seen": [
+    "en",
+    "ar"
+   ],
+   "annotation": "the piece's sources[] entry for the ministry's question-and-answer item on the same Measures, at http://www.moe.gov.cn/jyb_xwfb/s271/202512/t20251226_1424652.html",
+   "provenance": "A MEASUREMENT THIS DESK MADE AND REPRODUCED AT A SECOND DESK THE SAME DAY: the uncompressed response body of the Q&A item, in bytes, with sha256 3c5cb28aad3eb8a0bf391e425b1c98050f3059d1dad6218de52f57e50f1d06b3. Same two-way encoding test as the row above, identical both ways. Reproduces to the digit."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "15,450",
+   "lang_seen": [
+    "en",
+    "ar"
+   ],
+   "annotation": "the piece's sources[] entry for the ministry's own press item on the same Measures, at http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202512/t20251226_1424649.html",
+   "provenance": "A MEASUREMENT THIS DESK MADE AND REPRODUCED AT A SECOND DESK THE SAME DAY: the uncompressed response body of the press item, in bytes, with sha256 7cbb665b73782349b422feb75c184c0b2c9cc7980aa708fe2b590bebd52f4c2f. Same two-way encoding test, identical both ways. Reproduces to the digit."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "12,131",
+   "lang_seen": [
+    "en",
+    "ar"
+   ],
+   "annotation": "the piece's sources[] entry for the Measures themselves, 教基〔2025〕8号, at http://www.moe.gov.cn/srcsite/A06/s3327/202512/t20251226_1424622.html",
+   "provenance": "A MEASUREMENT THE RECON MADE AND THE REASON PROHIBITION 11 EXISTS ON THIS PIECE: one of two readings of the SAME moe.gov.cn URL taken three days apart with the page's text unchanged, the other being 30,808. One reading was gzip-encoded and the other decoded. It is published here as the EVIDENCE that a byte count is a measurement of a transfer, not as a fact about the document, and the annotation says so in its own words."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "30,808",
+   "lang_seen": [
+    "en",
+    "ar"
+   ],
+   "annotation": "the piece's sources[] entry for the Measures themselves, 教基〔2025〕8号, at http://www.moe.gov.cn/srcsite/A06/s3327/202512/t20251226_1424622.html",
+   "provenance": "The second of the two recon readings described in the 12,131 row above, same URL, same unchanged text, three days apart. Published for the same reason and with the same scope statement."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "3,882",
+   "lang_seen": [
+    "en",
+    "ar"
+   ],
+   "annotation": "the piece's sources[] entry for the Measures themselves, 教基〔2025〕8号, at http://www.moe.gov.cn/srcsite/A06/s3327/202512/t20251226_1424622.html",
+   "provenance": "A FIGURE THIS DESK'S OWN EXTRACTOR PRODUCED AND NOT A PROPERTY OF THE DOCUMENT, and the annotation says exactly that: characters of rendered text with whitespace stripped, from the Measures. A SECOND, SEPARATELY WRITTEN EXTRACTOR RUN AT THE VERIFIER'S DESK ON THE SAME BYTE-IDENTICAL BYTES RETURNS 3,860 - a spread of 22. The byte count and the sha256 for these bytes reproduced to the digit at both desks and the character count did not, which is ruling #167's distinction met in a second lane: a byte count is a property of the fetch and a character count is a property of the extractor."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "3,860",
+   "lang_seen": [
+    "en",
+    "ar"
+   ],
+   "annotation": "the piece's sources[] entry for the Measures themselves, 教基〔2025〕8号, at http://www.moe.gov.cn/srcsite/A06/s3327/202512/t20251226_1424622.html",
+   "provenance": "The Verifier's own extractor reading of the SAME bytes as the 3,882 row above, published beside it rather than instead of it. Derived at this desk on 2026-12-07 from the stored response body, whose sha256 matches the drafter's."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "2,182",
+   "lang_seen": [
+    "en",
+    "ar"
+   ],
+   "annotation": "the piece's sources[] entry for the ministry's question-and-answer item on the same Measures, at http://www.moe.gov.cn/jyb_xwfb/s271/202512/t20251226_1424652.html",
+   "provenance": "THE SAME CLASS AS THE 3,882 ROW: the drafter's extractor count of rendered characters in the Q&A item. The Verifier's extractor returns 2,177 on byte-identical bytes, a spread of 5. Not a property of the document and labelled as such in the annotation."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "2,177",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the Measures themselves, 教基〔2025〕8号, at http://www.moe.gov.cn/srcsite/A06/s3327/202512/t20251226_1424622.html",
+   "provenance": "The Verifier's own extractor reading of the Q&A item's rendered characters, published in the English annotation beside the drafter's 2,182. Derived at this desk on 2026-12-07."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "926",
+   "lang_seen": [
+    "en",
+    "ar"
+   ],
+   "annotation": "the piece's sources[] entry for the ministry's own press item on the same Measures, at http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202512/t20251226_1424649.html",
+   "provenance": "THE SAME CLASS AGAIN: the drafter's extractor count of rendered characters in the press item, the shortest of the three registers. The Verifier's extractor returns 921, a spread of 5. Not a property of the document."
+  },
+  {
+   "slug": "2026-12-07-china-preschool-records-thirteen-grounds",
+   "token": "921",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the Measures themselves, 教基〔2025〕8号, at http://www.moe.gov.cn/srcsite/A06/s3327/202512/t20251226_1424622.html",
+   "provenance": "The Verifier's own extractor reading of the press item's rendered characters, published in the English annotation beside the drafter's 926. Derived at this desk on 2026-12-07."
   }
  ],
  "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
  "licence_a2_added": "2026-10-24 — the trailing MM-DD fragments of a date list were being read as quantities; four seeded entries removed. Found by running this gate BY HAND on the Bahrain draft during the same run's content function, which is the inverse of 2026-10-23's finding: that morning's gate could not see the afternoon's draft, and this morning's gate was carried to it deliberately.",
  "licence_a3_added": "2026-10-27 — the first register entries whose disposition is NOT A QUANTITY rather than a provenance. An annotation may cite this operation's own ruling numbers, and `#86` reads as a figure to any instrument that counts digits. Recorded rather than silenced: the alternative was a tool-side exclusion for `#NN`, which would also hide a real figure a drafter happened to prefix with a hash.",
  "licence_a4_added": "2026-10-28 — the first register entries whose provenance is a POSITIVE read rather than a seeded UNTRACED or a NOT A QUANTITY disposition: two figures read out of a served register the same morning, by the run that cited them, and deliberately left out of the body because the body prints the other half of the same pair. #114 clause 2 offers two ways to satisfy the gate and until today only one of them had ever been used on a fresh citation.",
- "licence_a5_added": "2026-11-30 - the first flip whose provenance rows are MAJORITY POSITIVE READS rather than apparatus. Six of this piece's twenty-six rows are figures read out of a served register by the run that cited them (four byte lengths of the four Uruguayan registers, the executive report's page count, and its sha256-bearing length), against sixteen rows of provenance apparatus and four comma-split or identifier fragments. The reason is in the piece: it is the first of Edition 06 whose national register ANSWERS, so its citations describe documents this desk fetched rather than captures it had to settle for. Licence a4's class, at scale."
+ "licence_a5_added": "2026-11-30 - the first flip whose provenance rows are MAJORITY POSITIVE READS rather than apparatus. Six of this piece's twenty-six rows are figures read out of a served register by the run that cited them (four byte lengths of the four Uruguayan registers, the executive report's page count, and its sha256-bearing length), against sixteen rows of provenance apparatus and four comma-split or identifier fragments. The reason is in the piece: it is the first of Edition 06 whose national register ANSWERS, so its citations describe documents this desk fetched rather than captures it had to settle for. Licence a4's class, at scale.",
+ "licence_a6_added": "2026-12-07 - THE FIRST FLIP WHOSE PROVENANCE ROWS ARE TWELVE OF TWELVE POSITIVE READS AND ZERO OF TWELVE A FIGURE ABOUT EDUCATION. The piece cites three Chinese registers and the instrument they carry states no figure about any child, any kindergarten or any sum of money: every number in it is a clause number, a period or a level count, all of which this gate's licences already strip. So the whole annotation bill is apparatus about the FETCH - one HTTP status, five byte counts and six character counts - and six of the twelve exist only because the piece publishes BOTH desks' readings of the same bytes side by side. #114's yield reaches its limit here rather than its average: the measured rate over the five pieces before this one was roughly one row in nine being a figure about education, and on this piece it is zero in twelve. A register that enumerates everything except quantities produces an annotation made entirely of measurements of itself."
 }
