@@ -119,14 +119,34 @@ export const editions: Edition[] = [
     accent: '#3D4F8F',
     motif: 'throughline',
     cover: 'edition-06.svg',
+    status: 'closed',
+  },
+  // Ed07 (founder directive, 2026-11-26): China. Row composed at the 2026-12-06
+  // weekly review and build-tested there; `accent` and `ground` are READ off
+  // edition-07.svg rather than chosen (qa_composition limb 2 asserts the accent
+  // against the inlined cover's kicker fill), and `themeEn` is the cover's own
+  // <desc> closing sentence, because an asset's description and the registry are
+  // two statements of one fact. Moved to 'current' on 2026-12-08 in the flip
+  // commit of this edition's first two pieces.
+  {
+    number: 7,
+    periodEn: '7 – 13 December 2026',
+    periodAr: '٧ – ١٣ ديسمبر ٢٠٢٦',
+    themeEn: 'China, read stage by stage from the registers that define each stage.',
+    themeAr: 'الصين، مرحلةً مرحلةً، من السجلّات التي تُحدّد كلّ مرحلة.',
+    ground: '#F0EBE1',
+    accent: '#6B5B3E',
+    motif: 'thread',
+    cover: 'edition-07.svg',
     status: 'current',
   },
 ];
 
 /**
- * Whether any edition is actually open. False from 2026-10-31: Edition 05
- * closed on 2026-10-13 and nothing has been commissioned to follow it (issue
- * #13). Consumers must not print the word "current" over the fallback.
+ * Whether any edition is actually open. TRUE from 2026-11-26, when the founder
+ * directive of that date set Editions 06 to 10 and answered issue #13; Edition
+ * 07 has carried it since 2026-12-08. Consumers must not print the word
+ * "current" over the fallback, which is why this is derived and never stated.
  */
 export const hasOpenEdition: boolean = editions.some((e) => e.status === 'current');
 

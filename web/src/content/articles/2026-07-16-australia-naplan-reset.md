@@ -12,6 +12,7 @@ related:
   - 2026-07-07-us-naep-honesty-gap
   - 2026-07-07-nz-ncea-corequisite
   - 2026-06-20-oman-school-performance-ratings
+  - 2026-12-05-hong-kong-enrolment-one-level-crosses
 contains_composites: false
 arabicVersion: 2026-07-16-australia-naplan-reset
 sources:

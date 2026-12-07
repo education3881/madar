@@ -29,7 +29,7 @@ hero:
   src: "/stills/2026-12-05-china-seven-penalties-one-clause-later.svg"
   alt: "A paper-cream page in ink. On the left seven horizontal rules stack one above another at equal intervals, all beginning at one common margin. A single upright crosses them near their right ends and six of the seven stop at it; the seventh, the lowest, crosses that upright and runs on, ending in open page with no stop of any kind. Far to the right one tall upright stands alone, its foot level with the lowest of the seven rules and its head below the topmost, so it is a little shorter than the seven rules are tall. One short warm kiln-orange rule crosses that upright at its exact middle. Nothing else on the page is orange, and one orange mark stands against seven ink rules. Nothing is labelled and there are no numerals anywhere."
   caption: "سكون · The Still · China"
-approved: false
+approved: true
 ---
 
 The Ministry of Education of the People's Republic of China publishes a regulation on its own register

@@ -11,6 +11,7 @@ type: curated
 related:
   - 2026-06-25-brazil-crianca-alfabetizada
   - 2026-06-20-oman-school-performance-ratings
+  - 2026-12-05-hong-kong-enrolment-one-level-crosses
 contains_composites: false
 arabicVersion: 2026-07-07-chile-simce-return
 sources:
