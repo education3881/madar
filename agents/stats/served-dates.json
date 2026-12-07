@@ -324,6 +324,18 @@
    "seeded": false,
    "seeded_from": "first-served"
   },
+  "/madar/ar/articles/2026-12-05-china-seven-penalties-one-clause-later/": {
+   "changed_at": "2026-12-07T22:07:24Z",
+   "content_sha": "7d68ae2aad5f7a249d8608d26bcf448a7a4f9353f3d8f705fcd8ab58285059f0",
+   "seeded": false,
+   "seeded_from": "first-served"
+  },
+  "/madar/ar/articles/2026-12-05-hong-kong-enrolment-one-level-crosses/": {
+   "changed_at": "2026-12-07T22:07:24Z",
+   "content_sha": "920f9c8ab5d7650ab049b1b3294d6f0dccae8898cf4967dd6af34a708a87d8ce",
+   "seeded": false,
+   "seeded_from": "first-served"
+  },
   "/madar/ar/browse/": {
    "changed_at": "2026-12-03T21:29:58Z",
    "content_sha": "16b3c7e429262e2bccaced88c101567bc0a3ed3425b94084f7d016fc6162ed9e",
@@ -797,6 +809,18 @@
   "/madar/articles/2026-12-02-gcc-three-ministries-none-of-eleven-tables/": {
    "changed_at": "2026-12-03T21:29:58Z",
    "content_sha": "e042e94c728de020bc71234ba4c6dfd55e67883325e27349b9c04a93d9f4ca29",
+   "seeded": false,
+   "seeded_from": "first-served"
+  },
+  "/madar/articles/2026-12-05-china-seven-penalties-one-clause-later/": {
+   "changed_at": "2026-12-07T22:07:24Z",
+   "content_sha": "ed69dbc9902443334d9143790eddfd653560737d80108b6bf83d81acf4cf8bef",
+   "seeded": false,
+   "seeded_from": "first-served"
+  },
+  "/madar/articles/2026-12-05-hong-kong-enrolment-one-level-crosses/": {
+   "changed_at": "2026-12-07T22:07:24Z",
+   "content_sha": "d6786d36b589ea6af4f6262561d4afc72f07bda6e9cdeb820a0b47418936c908",
    "seeded": false,
    "seeded_from": "first-served"
   },
