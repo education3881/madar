@@ -100,6 +100,19 @@
    "state": "archived"
   },
   {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html",
+   "pieces": [
+    "2026-12-08-china-ai-literacy-framework-two-warnings:en",
+    "2026-12-08-china-ai-literacy-framework-two-warnings:ar"
+   ],
+   "observed": "2026-12-07",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
    "url": "http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
    "pieces": [
     "2026-12-05-china-seven-penalties-one-clause-later:en",
@@ -124,6 +137,19 @@
    "state": "archive-unknown"
   },
   {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261130_1460034.html",
+   "pieces": [
+    "2026-12-08-china-ai-literacy-framework-two-warnings:en",
+    "2026-12-08-china-ai-literacy-framework-two-warnings:ar"
+   ],
+   "observed": "2026-12-07",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
    "url": "http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
    "pieces": [
     "2026-12-05-china-seven-penalties-one-clause-later:en",
@@ -134,6 +160,19 @@
    "snapshot": "2026-08-27",
    "archive_note": "200",
    "state": "archived"
+  },
+  {
+   "url": "http://www.moe.gov.cn/srcsite/A06/jcys_jyzb/202611/t20261126_1459657.html",
+   "pieces": [
+    "2026-12-08-china-ai-literacy-framework-two-warnings:en",
+    "2026-12-08-china-ai-literacy-framework-two-warnings:ar"
+   ],
+   "observed": "2026-12-07",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
   },
   {
    "url": "http://www.moe.gov.cn/srcsite/A06/s3327/202202/W020220214624072515868.docx",
@@ -581,6 +620,19 @@
    "snapshot": "2026-03-11",
    "archive_note": "200",
    "state": "archived"
+  },
+  {
+   "url": "https://edu.sh.gov.cn/xwzx_gnxw/20261130/4348e5eb5dc34e4e95abb3b3d2fb4a69.html",
+   "pieces": [
+    "2026-12-08-china-ai-literacy-framework-two-warnings:en",
+    "2026-12-08-china-ai-literacy-framework-two-warnings:ar"
+   ],
+   "observed": "2026-12-07",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
   },
   {
    "url": "https://education3881.github.io/madar/ar/articles/2026-05-26-bahrain-bqa-public-grades/",

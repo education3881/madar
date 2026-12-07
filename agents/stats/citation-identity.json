@@ -71,7 +71,7 @@
     "2026-12-05-china-seven-penalties-one-clause-later:en",
     "2026-12-05-china-seven-penalties-one-clause-later:ar"
    ],
-   "observed": "2026-12-06",
+   "observed": "2026-12-07",
    "status": 200,
    "note": "",
    "ctype": "text/html",
@@ -129,7 +129,7 @@
      "verdict": "absent"
     },
     {
-     "token": "text/javascript",
+     "token": "JSON-LD does not parse",
      "verdict": "absent"
     },
     {
@@ -147,6 +147,10 @@
     },
     {
      "token": "window.location.replace('./moe_418/')",
+     "verdict": "absent"
+    },
+    {
+     "token": "text/javascript",
      "verdict": "absent"
     }
    ],
@@ -531,6 +535,66 @@
    "state": "unreached"
   },
   {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261130_1460032.html",
+   "pieces": [
+    "2026-12-08-china-ai-literacy-framework-two-warnings:en",
+    "2026-12-08-china-ai-literacy-framework-two-warnings:ar"
+   ],
+   "observed": "2026-12-07",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:733",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "2026-11-30　来源：教育部",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "构建了包含价值观、知识、技能、思维四个维度、共12项指标的素养体系",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "以“人机协同中的人类主导”为核心理念",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "小学阶段注重感知体验、初中阶段注重理解应用、高中阶段注重综合创新",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "避免人工智能技术的误用、滥用",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "http://www.moe.gov.cn/jyb_xwfb/moe_176/202609/t20260901_1448494.html",
    "pieces": [
     "2026-12-05-china-seven-penalties-one-clause-later:en",
@@ -726,6 +790,92 @@
    "note": "TimeoutError",
    "ctype": "",
    "state": "unreached"
+  },
+  {
+   "url": "http://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261130_1460034.html",
+   "pieces": [
+    "2026-12-08-china-ai-literacy-framework-two-warnings:en",
+    "2026-12-08-china-ai-literacy-framework-two-warnings:ar"
+   ],
+   "observed": "2026-12-07",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:2647",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "5.问：请问推动《素养框架》有效落地的过程中，各地各校应重点把握哪些问题？",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "its four headings",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "各地各校可结合实际探索人工智能与学科教学融合的具体路径，但切忌将素养框架窄化为技能培训清单，功利化和简单化推进实施。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "要鼓励各地各校采用表现性评价方式，在过程和实践结果中综合考察学生的人工智能综合素养，切忌将学段要求演变为新的应试指标，加重学生负担。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "素养目标不清晰、学段要求不明确、教学实施缺依据",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "价值观、知识、技能和思维四位一体",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "2024年11月，教育部办公厅印发《关于加强中小学人工智能教育的通知》",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "2026年4月，教育部等五部门发布《“人工智能+教育”行动计划》",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "عناوينِها الأربعة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
@@ -925,6 +1075,118 @@
      "token": "Content-Length: 40824",
      "verdict": "script-mismatch",
      "token_script": "latin"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "http://www.moe.gov.cn/srcsite/A06/jcys_jyzb/202611/t20261126_1459657.html",
+   "pieces": [
+    "2026-12-08-china-ai-literacy-framework-two-warnings:en",
+    "2026-12-08-china-ai-literacy-framework-two-warnings:ar"
+   ],
+   "observed": "2026-12-07",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:1257",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "360A06-05-2026-0018-1",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "Its addressees are",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "Its signature block reads",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "发布日期：2026-11-27　来源：教育部",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "THE FOUR NUMBERED REQUIREMENTS, QUOTED BY THEIR OWN HEADINGS: 一、抓好组织实施; 二、系统推进培养; 三、完善评价机制; 四、强化资源建设. THE SPANS THIS PIE",
+     "verdict": "absent"
+    },
+    {
+     "token": "鼓励各地各校采用表现性评价方式，以真实问题情境为载体，通过任务驱动、案例分析与人机协作实践等形式，在过程和实践成果中综合考查学生的价值观念、知识掌握、技能应用和思维发展。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "避免人工智能技术的误用、滥用",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "各地各校可结合实际开发校本课程和教学案例，探索人工智能与学科教学融合的具体路径。",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "鼓励教师依据各学段指标要求，创新教学模式",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "建立健全教育行政部门牵头，教研、电教、装备、督导等机构协同参与的工作机制",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "中小学生人工智能素养框架（2026年版）",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "والقوسُ قوسُ السجلِّ نفسِه. وكتلةُ التوقيع",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "المطالبُ الأربعةُ المرقَّمةُ بعناوينها: 一、抓好组织实施؛ 二、系统推进培养؛ 三、完善评价机制؛ 四、强化资源建设. والمقاطعُ المنقولةُ في هذه القراءة حرفيً",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "إطار كفايات الذكاء الاصطناعيّ لطلبة المرحلتين الابتدائيّة والثانويّة (إصدار 2026)",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
     }
    ],
    "state": "partial"
@@ -1974,6 +2236,34 @@
      "token": "مركز تقييم وتعليم الطفل (CCET): شريكٌ عالميٌّ لِـ IDA في قلب الجزيرة العربية",
      "verdict": "script-mismatch",
      "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://edu.sh.gov.cn/xwzx_gnxw/20261130/4348e5eb5dc34e4e95abb3b3d2fb4a69.html",
+   "pieces": [
+    "2026-12-08-china-ai-literacy-framework-two-warnings:en",
+    "2026-12-08-china-ai-literacy-framework-two-warnings:ar"
+   ],
+   "observed": "2026-12-07",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "cjk:759",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "发布日期：2026-11-30",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     }
    ],
    "state": "confirmed"
@@ -7303,7 +7593,7 @@
     "2026-12-05-hong-kong-enrolment-one-level-crosses:en",
     "2026-12-05-hong-kong-enrolment-one-level-crosses:ar"
    ],
-   "observed": "2026-12-05",
+   "observed": "2026-12-07",
    "status": 200,
    "note": "",
    "ctype": "text/html",
@@ -7337,6 +7627,16 @@
      "forms": [],
      "h1_served": true,
      "standing": "running-text"
+    },
+    {
+     "token": "سجَّل هذا المكتب 55,075 بايت",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "حرفان من النصِّ فرقًا خلف فرقٍ في البايت يبلغ ستّةَ أمثال",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
     }
    ],
    "state": "confirmed"
