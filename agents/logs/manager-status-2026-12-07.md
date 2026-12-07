@@ -41,6 +41,8 @@ No decision is blocked. The founder directive of 2026-11-26 covers every call th
   authenticates and did. No run can
   observe its own publication. **If tomorrow's first read shows a red deploy, that is the first job,
   ahead of the registry move.**
-- **Row 2's flip has ZERO rail margin** — exactly one permissible reciprocal target, measured from
-  disk. A run that spends it before 12-09 strands that day, and the build gives no warning until the
-  flip.
+- **TWO rows have zero rail margin, not one.** Re-measured tonight as a simulation of the whole ship
+  order rather than six separate readings: the 12-09 row has exactly one permissible reciprocal target,
+  and the 12-10 row is reduced to exactly one the moment the 12-08 row spends the target they share.
+  **No day strands if the order is followed**, and the order is written into the ledger. The build gives
+  no warning until the flip.
