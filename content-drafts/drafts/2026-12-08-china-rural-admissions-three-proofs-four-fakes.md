@@ -56,9 +56,10 @@ calls them the **three unities** — 三统一.
 
 ## The four ways of faking them
 
-Item 5 tells the provincial education, public security and agriculture departments to run joint verification
-of a candidate's household registration, student record and actual attendance, and it names what they are
-guarding against:
+Item 5 tells the provincial education, public security and agriculture **and other** departments —
+省级教育、公安、农业农村**等**部门, the 等 again — to run joint verification of a candidate's household
+registration, student record and actual attendance **and other** application qualifications, and it names
+what they are guarding against:
 
 > 严防违规落户、非正常学籍迁移、**空挂学籍**、提供虚假学籍证明材料**等**弄虚作假行为
 
@@ -67,7 +68,10 @@ Irregular household registration; abnormal transfer of a student record; **a stu
 certification.
 
 The sentence ends in 等, a residue clause, so **four is a count of what the notice names and not a closed
-set.** The question-and-answer item lists the same four with the same residue and in a different order,
+set.** **And the same clause opens the proofs as well**: it tells the departments to verify a candidate's
+household registration, student record, actual attendance **and other** qualifications — 户籍、学籍、实际就读
+等报考资格. So the three proofs are a closed list of four conditions in item 4 and an open list in item 5,
+in one document, two items apart. The question-and-answer item lists the same four with the same residue and in a different order,
 putting the abnormal transfer first and the irregular registration third; the two lists were compared term
 by term and the sets are identical while the sequences are not.
 
@@ -117,14 +121,17 @@ own sentence scopes both figures to the **central and western regions**.
 
 Admissions run as a separately listed plan inside the relevant undergraduate batch, and the score floor is
 hedged in the same word as the eligibility list: a *double first-class* university's admitting score is
-**in principle** not to be lower than the province's special-type admissions control line. Universities
+**in principle** not to be lower than the special-type admissions control line. **The notice names no
+province there; the question-and-answer item and the news release both write 各省（区、市）, the province's
+own line.** The three documents carry one sentence at three widths, and this publication reports which is
+which rather than merging them. Universities
 must admit from all eligible candidates across the implementation area in the source province and
 **不得指定局部地区生源范围招生** — they may not designate a partial catchment inside it.
 
-Both documents say the notice requires strict compliance with the admissions disciplines known as the
-*thirty must-nots* and the *eight basic requirements*. **Neither document enumerates either list**, and
-neither does the release, so this publication reports that they are invoked and makes no claim about what
-is in them.
+The notice and the question-and-answer item both say the notice requires strict compliance with the
+admissions disciplines known as the *thirty must-nots* and the *eight basic requirements* — once each, and
+zero times in the news release. **Neither document enumerates either list**, so this publication reports
+that they are invoked and makes no claim whatever about what is in them.
 
 ## When it starts, and where the three years start
 
@@ -158,7 +165,7 @@ the pages say he is; nothing read today says he holds a view, and none is attrib
 
 ## Hand-off to the Editor
 
-1. **Body words, MEASURED: 1,205.**
+1. **Body words, MEASURED: 1,323** after the four cell-3 repairs. *(1,205 before them.)*
 2. **Dek code points, MEASURED: 173** against `z.string().max(200)`.
 3. **Title characters: 55.** *It was written here as 54 — the THIRD time in one run that this one field
    has been stated from the eye, by a drafter who had just written two verdicts about the other two. The dek
@@ -168,25 +175,33 @@ the pages say he is; nothing read today says he holds a view, and none is attrib
    is 高等教育. **Not one sentence of this body is about higher education** — no graduate numbers, no
    admission counts, no claim the plan works. The subject is the three-year school record that gates it, and
    every sentence that mentions a university does so to say what the school record must prove to it.
-5. **What the brief forbade and the body does not do:** four is stated as a count of what is NAMED with the
+5. **FOUR REPAIRS WERE APPLIED AT CELL 3 IN-RUN.** (a) The departments list in item 5 was closed to three
+   and the register writes 省级教育、公安、农业农村**等**部门 — restored, with the 等. (b) The score floor's
+   *the province's* was attributed to the notice, and the notice names no province: 各省（区、市）is the
+   question-and-answer item's and the release's, so the three documents carry one sentence at three widths
+   and the body now says which is which. (c) A true sentence the drafter had and did not use: item 5's
+   verification clause **also** ends the three proofs in 等, so they are a closed list of four conditions in
+   item 4 and an open list in item 5, two items apart in one document. (d) *Both documents* was written where
+   three were under discussion; the two are now named and the release's zero is stated.
+6. **What the brief forbade and the body does not do:** four is stated as a count of what is NAMED with the
    等 quoted; the thirty must-nots and the eight basic requirements are reported as invoked and not
    characterised; the three reasons are the Q&A's three with no fourth inferred; 160 and 390 carry the
    central-and-western scope in the sentence that uses them; there is no posture on household registration,
    on rural policy or on the political system; and nothing says which document binds.
-6. **The hedge travels.** 原则上 occurs twice in the notice and governs both the eligibility list and the
+7. **The hedge travels.** 原则上 occurs twice in the notice and governs both the eligibility list and the
    score floor, and the body carries *in principle* at both. 等 is quoted in the fraud list and explained.
    不得 is rendered *may not* at both of its load-bearing occurrences.
-7. **Rails: six, every one shipped.** Room verified from disk at cell 1 — total 19, none contested — and
+8. **Rails: six, every one shipped.** Room verified from disk at cell 1 — total 19, none contested — and
    **two of the six are also row 6's permissible targets**, so this row's cell 8 re-counts rather than
    quoting that line.
-8. **THE THROUGHLINE SENTENCE IS DELIBERATELY ABSENT AND THAT IS NOT AN OVERSIGHT.** The brief allows one
+9. **THE THROUGHLINE SENTENCE IS DELIBERATELY ABSENT AND THAT IS NOT AN OVERSIGHT.** The brief allows one
    sentence linking this 学籍 to row 6's — the record created in a kindergarten under 一人一号 … 终身不变 —
    **only if row 6 has shipped by this row's cell 8.** Row 6 is held and due 12-12, so the sentence and its
    rail are both withheld. **A later cell adds both or neither.**
-9. **Chinese spans swept in both served channels: body 20 distinct, 20 present verbatim in the raw decoded
-   bytes of the three documents, 0 absent; annotation 70 distinct, 70 present, 0 absent.** Run against the
+10. **Chinese spans swept in both served channels: body **24** distinct, **24** present verbatim in the raw decoded
+   bytes of the three documents, **0** absent; annotation **70** distinct, **70** present, **0** absent — **re-run AFTER the four repairs, and the body count moved from 20 to 24**.** Run against the
    raw bytes and not the extracted text. **The Editor re-runs it after any repair**, because the count moves
    with the body.
-10. **What the drafter could not do and is not hiding:** 《县域普通高中振兴行动计划》 is named twice by the
+11. **What the drafter could not do and is not hiding:** 《县域普通高中振兴行动计划》 is named twice by the
    Q&A and was not opened, so nothing rests on it; the thirty-item and eight-item lists were not found in any
    document read today; and no outcome of the plan it replaces is available in these three registers.
