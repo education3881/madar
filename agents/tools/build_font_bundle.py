@@ -70,6 +70,37 @@ UA = (
     "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 )
 
+# DECLARED EXCLUSION — the mirror is a mirror MINUS this named set.
+#
+# Added 2026-12-07 by the daily run, on a measurement rather than a preference,
+# and declared here rather than hand-cut out of the stylesheet because the
+# generated file's own header says *do not hand-edit* and a silent hand-cut would
+# be restored by the next re-run with nobody told.
+#
+# WHAT WAS MEASURED. Cairo's `latin` and `latin-ext` subsets are requested by
+# ARABIC pages only — no English page in the corpus fetches either, measured over
+# /, /articles/<slug>/ and /editions/ — and on the three Arabic pages that do
+# fetch `latin` it paints 4, 2 and 20 characters, every one of them punctuation,
+# a digit or a symbol, and NOT ONE LETTER. 33,820 bytes per Arabic page for at
+# most twenty marks.
+#
+# WHY RANGE SURGERY CANNOT FIX IT, tested and not reasoned. The fetch is not
+# driven by a painted code point at all: a page holding ONE Arabic word and no
+# space in a Cairo stack requests `cairo-...-latin.woff2`, and adding U+0020 —
+# or U+0020 with the comma, full stop, colon, nbsp, both guillemets and both
+# dashes — to the Cairo `arabic` subset's own unicode-range does NOT stop it.
+# Chrome resolves a first-available-font for the line box, and that resolution
+# lands on this subset whatever its range says. Dropping the DECLARATION is
+# therefore the only lever, and it works: the request disappears on all three
+# Arabic pages and no new file takes its place.
+#
+# WHAT IT COSTS. A Latin mark or a Western digit inside a Cairo-set Arabic
+# headline is painted by the next family in the stack, Amiri, which every Arabic
+# page already downloads. At most twenty-six characters across the three probed
+# pages, against 33,820 bytes on each of them.
+EXCLUDE_SUBSETS = {("Cairo", "latin"), ("Cairo", "latin-ext")}
+
+
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 OUT_DIR = ROOT / "web" / "public" / "fonts"
@@ -135,6 +166,15 @@ def main() -> int:
     if not recs:
         print("FAIL — no @font-face blocks parsed out of the css2 response.")
         return 1
+
+    # The declared exclusion, applied here so that the dropped faces are neither
+    # downloaded nor emitted. Printed, because a mirror that silently omits a
+    # block is not a mirror.
+    kept = [r for r in recs if (r["family"], r["subset"]) not in EXCLUDE_SUBSETS]
+    if len(kept) != len(recs):
+        print(f"  declared exclusion: {len(recs) - len(kept)} block(s) dropped "
+              f"({', '.join(sorted(f + ' ' + sub for f, sub in EXCLUDE_SUBSETS))})")
+    recs = kept
 
     # One filename per distinct remote file. A variable font is served once and
     # declared at several weights, so the same URL legitimately appears in
