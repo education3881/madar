@@ -431,7 +431,40 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` on 2026-12-06**, *Twelve points a year* /
+   `2026-12-05-china-pisa-2025-three-scores-three-systems` on 2026-12-09** — *Three scores, three systems,
+   respectively* / «ثلاثُ درجاتٍ وثلاثةُ أنظمة، على التوالي» — **EDITION 07's THIRD**, shipped by the
+   morning content run with **ZERO RED GATES on the first build with the flags already flipped**, sitemap
+   206 to 210. **BOTH its permissible reciprocal rails were spent, GCC to the cap and Georgia to five, and
+   it stranded nothing** because no held row on the board names either target, re-counted from disk before
+   the flip; it arrived with two targets instead of one only because the 12-08 flip declined GCC and wrote
+   down the slot it did not spend. **ITS CELL 8 FOUND THE FIFTH ASSET-PROSE DEFECT IN EIGHT DAYS AND THE
+   CAUSE IS A UNIT: the still's `<desc>` and both `hero.alt` fields had the direction of all three orange
+   rules INVERTED.** The first falls 240 over the channel's 360 and the two parallels each rise 120; all
+   three artefacts said the opposite. Repaired in three places, **the drawing untouched** — and the cause
+   is in the cell-7 bill's own line 37, `rises +240, −120, −120`, because the geometry was derived by
+   script from the file's coordinates, where **`+dy` is DOWNWARD**. *A derivation is not correct until its
+   UNITS are, and the direction of a y-axis is a unit* — the 2026-12-04 timezone amendment at one more
+   remove, with a sign in place of a clock, and the reason every OTHER claim in that prose is exact.
+   **AND ITS CELL-7 PREDICTION WAS RIGHT AS A DELTA AND STALE AS AN ABSOLUTE, WHICH AMENDS THE PRACTICE
+   THE FIVE FLIPS BELOW ESTABLISHED:** not one of its five predicted absolutes is today's number, because
+   rows 1 and 2 shipped BETWEEN the prediction and its due date and all five are counts over the whole
+   approved corpus — while all three testable DELTAS reproduced exactly, sitemap +4, approved pages +2, and
+   annotation quantities **+147**, the bill's own measured bill landing to the digit on a corpus 500
+   quantities larger. *A flip cost is a property of the PIECE and belongs on the record as a delta; an
+   absolute is a prediction about every other run's work too, and under a directive that ships daily it
+   goes stale at the speed of the cadence.* **THE TWO CLOCKS DISAGREE ON THIS SHIP, which makes it the
+   fourth such ship and the first in Edition 07:** the flag commit `dfd3ff2` reads **2026-12-08** in UTC
+   and **2026-12-09** in Dubai, and the published date is the Dubai one. Derived with the prescribed form
+   and its control — `--date=short-local` returns 12-09, the same command without `-local` returns 12-08,
+   so the FLAG is doing the work and not the `TZ`. Gate:
+   `content-drafts/verdicts/2026-12-09-china-pisa-2025-three-scores-three-systems-publish-gate.md`.
+   Before it, `2026-12-05-hong-kong-enrolment-one-level-crosses` and
+   `2026-12-05-china-seven-penalties-one-clause-later` **BOTH on 2026-12-08, Edition 07's FIRST and SECOND,
+   and the pair was not a choice**: the registry row has a floor of TWO, because a `current` edition
+   holding exactly one approved piece reds `qa_selector_coverage` limb 1 and holding none reds limb 2. *An
+   edition cannot be opened with one piece and cannot be opened with none.* Both are served in both
+   editions, checked by fetching all four URLs at this desk. Before them,
+   `2026-12-04-malaysia-pisa-2025-twelve-points-a-year` on 2026-12-06, *Twelve points a year* /
    «اثنتا عشرةَ نقطةً في السنة» — Edition 06's **SIXTEENTH**, the only piece served on the LAST DAY of the
    edition's window, shipped by the morning content run with **ZERO RED GATES on the first build with the
    flags already flipped, the SIXTH CONSECUTIVE FLIP TO COST NOTHING AT THE GATE**, landing at exactly the
