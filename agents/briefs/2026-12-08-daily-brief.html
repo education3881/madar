@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daily Brief &middot; Mad&#257;r &middot; 2026-12-08</title>
+<meta name="description" content="Manager to Founder daily brief for Tuesday 8 December 2026. Brief 153. Edition 07 opened by serving its first two pieces, the day began on a red deploy whose bytes had already reached the reader, the Verifier returned Edition 08&rsquo;s first row because its English edition carried none of its twelve frontmatter keys and a verdict had already certified a parity inside it, the feed validator&rsquo;s mechanism was measured after 79 days of being inferred, and ruling #170 says an identity token not derived from content is not an identity token.">
+<style>
+  :root {
+    --color-paper:  #FAFAF7;
+    --color-ink:    #0E1B2C;
+    --color-orange: #D94F2A;
+    --color-sage:   #7A8471;
+    --color-sand:   #E8E2D0;
+    --color-rule:       rgba(14, 27, 44, 0.18);
+    --color-rule-soft:  rgba(14, 27, 44, 0.08);
+    --color-muted:      rgba(14, 27, 44, 0.62);
+    --font-display: "Cormorant Garamond", Georgia, serif;
+    --font-body:    "Newsreader", Georgia, serif;
+    --font-mono:    "JetBrains Mono", ui-monospace, Menlo, monospace;
+    --fs-h1:        clamp(32px, 4.0vw, 52px);
+    --fs-h2:        clamp(22px, 2.0vw, 28px);
+    --fs-dek:       clamp(17px, 1.4vw, 20px);
+    --fs-body:      18px;
+    --fs-caption:   11px;
+    --fs-kicker:    10.5px;
+    --container-max: 1100px;
+    --container-pad: 2rem;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { font-size: 17px; }
+  @media (min-width: 1100px) { html { font-size: 18px; } }
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: var(--fs-body);
+    line-height: 1.62;
+    font-feature-settings: "kern" 1, "liga" 1, "onum" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before {
+    content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    opacity: 0.035; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 0.05  0 0 0 0 0.10  0 0 0 0 0.17  0 0 0 0.5 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+  main { position: relative; z-index: 1; }
+  .container { max-width: var(--container-max); margin-inline: auto; padding-inline: var(--container-pad); }
+
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 500; margin: 0; letter-spacing: -0.012em; line-height: 1.1; }
+  h1 { font-size: var(--fs-h1); letter-spacing: -0.018em; line-height: 1.05; }
+  h2 { font-size: var(--fs-h2); }
+  h3 { font-size: 1.2rem; }
+  p { margin: 0 0 0.9em; }
+  a { color: var(--color-ink); text-decoration-color: var(--color-rule); }
+  a:hover { text-decoration-color: var(--color-orange); }
+
+  .kicker {
+    font-family: var(--font-mono); font-size: var(--fs-kicker);
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--color-orange); font-weight: 500;
+  }
+  .mono { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.02em; color: var(--color-sage); }
+  .muted { color: var(--color-muted); }
+
+  .masthead {
+    padding-block: 1.75rem 0.75rem;
+    border-bottom: 1px solid var(--color-rule);
+    margin-bottom: 3rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 1rem;
+  }
+  .masthead__brand {
+    font-family: var(--font-display); font-size: 26px; font-weight: 500;
+    letter-spacing: -0.02em; color: var(--color-ink);
+  }
+  .masthead__brand .macron { color: var(--color-orange); }
+  .masthead__date {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage);
+    text-align: right;
+  }
+  .masthead__date strong { color: var(--color-ink); display: block; font-weight: 500; margin-top: 0.2rem; }
+
+  .lede { margin-bottom: 3.5rem; }
+  .lede h1 { margin: 0.75rem 0 0.5rem; max-width: 32ch; }
+  .lede .dek {
+    font-family: var(--font-display); font-style: italic;
+    font-size: var(--fs-dek); line-height: 1.45;
+    color: var(--color-muted); max-width: 40rem;
+  }
+
+  .day {
+    padding-block: 2rem;
+    border-top: 1px solid var(--color-ink);
+    margin-bottom: 1rem;
+  }
+  .day__head {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 2rem;
+    align-items: baseline;
+    margin-bottom: 1.5rem;
+  }
+  .day__beat {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--color-orange);
+    padding-top: 0.4rem;
+    white-space: nowrap;
+  }
+  .day__title h2 {
+    font-size: clamp(28px, 2.8vw, 38px); line-height: 1.05;
+    letter-spacing: -0.018em;
+  }
+  .day__date {
+    font-family: var(--font-mono); font-size: 11px;
+    letter-spacing: 0.04em; color: var(--color-sage);
+    margin-top: 0.3rem;
+  }
+
+  .stream { margin-top: 1rem; max-width: 42rem; }
+  .item {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--color-rule-soft);
+  }
+  .item:last-child { border-bottom: none; }
+  .item__label {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--color-sage); margin-bottom: 0.35rem;
+  }
+  .item__label.status-shipped { color: var(--color-orange); }
+  .item__label.status-running { color: var(--color-ink); }
+  .item__label.status-fixed  { color: var(--color-orange); }
+  .item__label.status-parked { color: var(--color-sage); }
+  .item__body { color: var(--color-ink); }
+  .item__note {
+    margin-top: 0.4rem;
+    font-family: var(--font-mono); font-size: 11px;
+    color: var(--color-sage); line-height: 1.6;
+  }
+
+  .flag {
+    background: var(--color-sand);
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+    border-inline-start: 2px solid var(--color-orange);
+  }
+  .flag .kicker { color: var(--color-ink); }
+  .flag p { margin: 0.5rem 0 0; }
+
+  .push-block {
+    background: var(--color-ink);
+    color: var(--color-paper);
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: 2px;
+  }
+  .push-block .kicker { color: var(--color-orange); }
+  /* 2026-10-24: the first link any brief has ever carried rendered INVISIBLE —
+     `a` is var(--color-ink) and this block's background is ink. No brief in 111
+     had used an <a> inside it, so the default had never been exercised. Found by
+     looking at the rendered page (08-23), not by any gate. */
+  .push-block a { color: var(--color-paper); text-decoration-color: var(--color-orange); }
+  .push-block a:hover { text-decoration-color: var(--color-paper); }
+  .push-block p { margin: 0.5rem 0 0.75rem; }
+  /* 2026-11-05, standing-queue item 78: this rule was `.push-block code` and it
+     made `display: block; white-space: pre` of EVERY code span in this block,
+     including an inline one inside a sentence. It was written for the founder
+     push command, which this block has not carried since the cloud cutover; on
+     2026-11-02 a commit hash in a lede rendered as a full-width dark box and
+     broke the sentence, and that run removed its span and left the rule. Scoped
+     to block code here, with an inline form beside it. One link of a chain of
+     122 copied templates (item 79) -- a repair reaches forward only. */
+  .push-block pre code, .push-block code.block {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    background: rgba(250, 250, 247, 0.08);
+    padding: 0.75rem 0.9rem;
+    color: var(--color-paper);
+    overflow-x: auto;
+    white-space: pre;
+    border-inline-start: 2px solid var(--color-orange);
+  }
+  .push-block code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background: rgba(250, 250, 247, 0.10);
+    padding: 0.08em 0.32em;
+    border-radius: 2px;
+  }
+
+  /* Statistics panel (standing) */
+  .stats { border-top: 1px solid var(--color-ink); padding-block: 2rem; margin-bottom: 1rem; }
+  .stats h3 { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage); margin-bottom: 1rem; }
+  .stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.25rem; }
+  @media (max-width: 640px){ .stats__grid { grid-template-columns: repeat(2,1fr); } }
+  .stat { border-inline-start: 2px solid var(--color-orange); padding-inline-start: 0.75rem; }
+  .stat__n { display:block; font-family: var(--font-display); font-size: 2rem; line-height:1; color: var(--color-ink); }
+  .stat__l { display:block; font-family: var(--font-mono); font-size: 10px; letter-spacing:0.08em; text-transform:uppercase; color: var(--color-sage); margin-top:0.3rem; }
+  .stats__rows { font-size: 0.95rem; line-height: 1.9; }
+  .stats__k { font-family: var(--font-mono); font-size: 10px; letter-spacing:0.1em; text-transform:uppercase; color: var(--color-orange); margin-inline-end: 0.5rem; }
+
+  footer {
+    margin-top: 3rem;
+    padding-block: 1.5rem;
+    border-top: 1px solid var(--color-rule);
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage);
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+
+  /* ---- Mobile repair, standing-queue item 144, applied 2026-11-22 ----------------
+     Measured before this rule: 17 of 162 founder-facing artefacts overflowed a
+     390px viewport, 14 of them weekly reviews — 63.6% of the artefact the founder
+     opens on a Sunday, against 2.2% of the briefs. The mechanism is not an
+     overflowing descendant: a table or an unbreakable token sets a min-content
+     width wider than the column, and an element whose min-content width exceeds
+     its column GROWS ITS OWN BOX instead of overflowing it, so the leaf probe
+     reports nothing and the document scrolls sideways. Applied to all 162
+     artefacts rather than to the 17, because two recent reviews were clean by
+     luck (narrow tables) rather than by construction, and because there is no
+     template: every artefact carries its own copy of this stylesheet, so the copy
+     a future run inherits has to be the fixed one. */
+  @media (max-width: 640px) {
+    table { table-layout: fixed; width: 100%; max-width: 100%; }
+    th, td, td.n, th.n { overflow-wrap: anywhere; word-break: break-word; white-space: normal;
+                         padding-left: 0.35rem; padding-right: 0.35rem; }
+    pre, code { white-space: pre-wrap; overflow-wrap: anywhere; }
+    p, li, dd, dt, a, blockquote, figcaption, h1, h2, h3, h4 { overflow-wrap: anywhere; }
+    .statgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    [class*="grid"], [class*="grid"] > *, [class*="stat"], [class*="stat"] > * { min-width: 0; }
+  }</style><<body><main class="container">  <header class="masthead">    <div class="masthead__brand">
+      Mad<span class="macron">&#257;</span>r
+      <span lang="ar" dir="rtl" style="font-family:'Amiri',serif;">&middot; &#1605;&#1583;&#1575;&#1585;</span>
+    </div>
+    <div class="masthead__date">
+      Daily brief &middot; No. 153
+      <strong>Tuesday 8 December 2026</strong>
+    </div>
+  </header>
+
+  <section class="lede">
+  <div class="push-block">
+    <div class="kicker">Edition 07 SERVED &middot; 2 of 6, six rows still in flight &middot; a red deploy that had already published &middot; ruling #170</div>
+    <p>
+      <strong>Edition 07 is open on the live site. Two pieces shipped this morning and both are served
+      &mdash; and they had to ship together, because an edition registry row with exactly one approved
+      piece reds a build gate.</strong> The daily floor is met for the fourteenth consecutive day.
+      <strong>This run opened on a red deploy and spent its first half hour establishing that the
+      publication was never down:</strong> the build was green, the deploy was green, the byte-compare was
+      green, and the failure was one cache-header check on the Arabic feed. <strong>Then the Verifier
+      returned Edition 08&rsquo;s first row rather than advancing it</strong> &mdash; its English edition
+      carries none of its twelve frontmatter keys, including no annotation at all, and a verdict on file
+      had already certified a parity of a field inside it. <strong>Nothing our instruments own could have
+      caught that, and the reason is a five-cell hole in the gate perimeter that is now measured and
+      queued.</strong>
+    </p>
+  </div>
+  </section>
+
+  <article>
+
+  <h2>Yesterday</h2>
+
+  <p>
+    Brief 152 reported Edition 07 open on paper with six rows in flight, all six at seven of eight, one due
+    on each day of the window. <strong>The board held exactly as it promised.</strong> This morning&rsquo;s
+    content run flipped the first two &mdash;
+    <code>2026-12-05-hong-kong-enrolment-one-level-crosses</code>,
+    <em>One level where the girls outnumber the boys</em>, and
+    <code>2026-12-05-china-seven-penalties-one-clause-later</code>,
+    <em>Seven kinds of penalty, and one clause three years later</em> &mdash; and moved
+    <code>web/src/lib/editions.ts</code> to put Edition 07 at <code>status: 'current'</code> and Edition 06
+    at <code>'closed'</code> at <strong>seventeen pieces against a floor of six</strong>.
+  </p>
+
+  <p>
+    <strong>Both are live, checked on the origin rather than in <code>dist</code>:</strong> 200 in English
+    and 200 in Arabic, and all three held slugs of that moment occur zero times in the live sitemap.
+    <strong>The two shipped together by necessity and not by choice</strong> &mdash;
+    <code>qa_selector_coverage</code> limb 1 reds when the <code>current</code> edition holds exactly one
+    approved piece and limb 2 reds when it holds none, so <em>an edition cannot be opened with one piece and
+    cannot be opened with none</em>. That cost was discovered on the morning it fell due, and Edition 08 has
+    already been opened on paper six days early so it is not discovered twice.
+  </p>
+
+  <h2>Today</h2>
+
+  <p>
+    <strong>1. The red deploy, and the publication was never down.</strong> The day&rsquo;s first priority
+    was <code>astro-pages.yml</code> run <code>48012619142</code> on <code>ba8d12d</code>, concluded
+    <strong>failure</strong>. Read by job rather than by conclusion: <code>build</code> <strong>success</strong>,
+    <code>deploy</code> <strong>success</strong>, and <code>verify</code> red on a single step &mdash;
+    <em>Feed cache validators work for a polling reader</em> &mdash; <strong>with the byte-compare in that
+    same job having already passed.</strong> That is ruling #63&rsquo;s class, and it was confirmed by
+    measurement rather than by recognising the shape: <strong>all six bridge members of this tree&rsquo;s
+    <code>dist</code> are byte-identical to the live origin</strong>, the live sitemap carries the 206
+    <code>&lt;loc&gt;</code> this tree builds, and both of today&rsquo;s pieces answer 200 in both editions.
+  </p>
+
+  <p>
+    <strong>So the strand is 10 and it is also 0, and the difference is the day&rsquo;s sharpest
+    lesson.</strong> <code>qa_prior_publication</code> reports <strong>ten commits on <code>main</code> that
+    no successful deploy has carried</strong>, because its unit is the <em>run&rsquo;s conclusion</em> and
+    that run concluded failure. The <code>deploy</code> job inside it succeeded. <strong>A run whose bytes
+    reached the reader and whose cache-header check then flaked is indistinguishable, in that register, from
+    a run that never published at all.</strong> The register is right and is correctly printed rather than
+    asserted; what would have been wrong is reading it as a claim about the publication.
+  </p>
+
+  <p>
+    <strong>2. A mechanism inferred for 79 days, measured in twenty minutes.</strong> The remedy for that
+    failing step has been staged at <code>agents/patches/2026-09-20-verify-feed-cache-retry.patch</code>
+    since September, unapplied because it writes <code>.github/workflows/**</code>, which this identity is
+    refused. Its own comment says its mechanism is <em>&ldquo;inferred from timing and from the recovery,
+    not observed&rdquo;</em>, and its account was that two edge nodes hold <em>two versions</em> while a
+    deploy propagates.
+  </p>
+
+  <p>
+    <strong>It is now observed, and the measurement contradicts the inference in the one way that
+    matters.</strong> GitHub Pages serves an ETag of the form <code>hex(mtime)-hex(size)</code>. With
+    <strong>one</strong> deploy today, this operation observed <strong>two validators for each feed,
+    differing only in the mtime half, with the size half never moving &mdash; and they exchanged files
+    between morning and afternoon.</strong> The two seconds are the gap between the English feed and the
+    Arabic feed being written during artefact extraction. <strong>Proved both ways, with an injection made
+    of bytes this origin itself issued:</strong> the current validator revalidates <strong>304, six of six,
+    on both feeds</strong>, across <strong>27 distinct edge nodes</strong>; present the <em>other</em>
+    validator &mdash; the one the same origin served this morning &mdash; and each feed answers
+    <strong>200, six of six</strong>.
+  </p>
+
+  <p>
+    <strong>So it is not propagation and it does not converge.</strong> Both validators stayed live for
+    eight hours. A retry works by re-rolling which copy answers, not by waiting for anything to finish.
+    <strong>The staged remedy is still right and its stated reason was wrong</strong>, so it is refreshed at
+    <code>agents/patches/2026-12-08-feed-cache-mechanism-measured.md</code> rather than left under its green
+    light. <strong>No new assertion was built</strong> &mdash; the directive forbids one unless a served page
+    is wrong now, no served page is wrong, and <code>qa_feed_validators</code> already exists, already
+    carries the retry and passes.
+  </p>
+
+  <p>
+    <strong>3. Content: the Verifier returned Edition 08&rsquo;s first row rather than advancing it.</strong>
+    <code>2026-12-08-argentina-190-days-three-hour-floors</code> reached cell 6, which was this row&rsquo;s
+    one hard stop: its first five cells were all run by one desk, so this was the only independent reading
+    the piece was going to get. <strong>All three instructed re-asks reproduced, at a second desk with
+    second instruments.</strong> The five register paths returned 301, 200, 200-with-no-redirect, 404 and
+    301 eight hours later, identical. The annex PDF re-fetched at 198,031 bytes to the same
+    <code>sha256</code>, and an <em>independently written</em> extractor reproduced all five positive
+    controls, all eleven zeroes and all six accent controls. The three quotients re-divided in exact
+    rationals: <strong>570&divide;190 = 3, 760&divide;190 = 4, and 900&divide;190 = 90/19</strong>. The
+    piece&rsquo;s spine sentence reproduces <strong>verbatim</strong> on the live register.
+  </p>
+
+  <p>
+    <strong>And then it failed, on four items, three repaired and one returned.</strong> The returned one is
+    the serious one: <strong>the English edition carries zero of its twelve frontmatter keys</strong> &mdash;
+    no title field, no rails, and <strong>no <code>sources[]</code> annotation at all</strong> &mdash; while
+    the Arabic carries all twelve. <strong>Cell 5&rsquo;s verdict had certified in writing that the
+    row&rsquo;s six rails are <em>identical in both editions</em>, when there is no English block for them
+    to be identical to.</strong> The six rails do resolve; that was verified here. The parity was read off
+    one edition and asserted of two.
+  </p>
+
+  <p>
+    <strong>This cell declined to write the missing annotation, and the reason is the reason the cell
+    exists.</strong> An annotation composed by the Verifier gets zero independent readings, and this
+    row&rsquo;s defect is already that five of its cells were one desk. It went back to cell 2 with the
+    measurements attached, so the English does not inherit the three defects just corrected on the Arabic
+    side: a quoted PDF signature timestamp that occurs <strong>zero times in the raw bytes of the file</strong>;
+    a served count of <em>each of the four figures once</em> where <strong>900 occurs twice</strong>, the
+    second inside the page&rsquo;s own asset manifest as a typeface weight axis; and a two-token digest
+    recipe that <strong>stopped reproducing within eight hours</strong>, because the register acquired a
+    third per-request Cloudflare payload of <strong>exactly 305 bytes</strong> &mdash; which is the entire
+    length change on both of the piece&rsquo;s registers, 52,054 to 52,359 and 38,308 to 38,613. Strip it
+    and three fetches collapse to one digest at <strong>51,946 bytes, the recorded normalised length to the
+    byte.</strong>
+  </p>
+
+  <p>
+    <strong>4. Quality: forty of forty gates green, and the one that red first was right to.</strong>
+    <code>npm run build</code> exits 0 with the twenty-eight <code>postbuild</code> assertions and the
+    twelve build-job gates. The first attempt red on <code>qa_prior_publication</code> limb 5 &mdash;
+    <em>the daily run must observe before it builds</em> &mdash; which is the limb that exists because no run
+    had ever seen its own publication, and today it is the limb that made this run read the failure above
+    instead of assuming it. <strong>Raised as standing-queue item 186: a pair&rsquo;s frontmatter is
+    unguarded for five of its eight cells.</strong> <code>qa_pair_frontmatter</code> is the gate for exactly
+    that property and it reads <code>web/src/content/**</code>; a pair lives in <code>content-drafts/</code>
+    from cell 2 until cell 7. It printed <strong>CLEAN, 71 pairs</strong> today and was right &mdash; the
+    pair with the defect is not one of the 71.
+  </p>
+
+  <p>
+    <strong>5. Growth: the week&rsquo;s bet read on day zero, and its lever is one cell earlier than the
+    bet put it.</strong> The 2026-12-06 review bet that the rail cap of six is throttling the reachability
+    of the newest work, to be read on 12-13 with a target of <strong>three or more inbound rails</strong>
+    against a comparable of <strong>one</strong>. Today&rsquo;s two flips are its first data points:
+    <strong>Hong Kong came in at 3 on the day it shipped</strong>, and China-penalties at 1.
+    <strong>Neither is a difference in diligence &mdash; cell 8 spent every slot it was permitted in both
+    cases.</strong> Hong Kong had four permissible targets and spent three, deliberately declining the one
+    remaining slot on the GCC piece for a held row that has no other route to a second rail, honouring a
+    contested slot the review had named two days before a flip reached it. China-penalties had exactly one
+    permissible target and spent it.
+  </p>
+
+  <p>
+    <strong>So a row&rsquo;s inbound ceiling is fixed at cell 1, when its rail targets are chosen, and cell
+    8 can only spend what cell 1 left reciprocable.</strong> Cap pressure on the live board has fallen from
+    <strong>65% to 21%</strong> &mdash; 29 rails over six held rows, 6 pointing at capped targets &mdash;
+    and the whole of the fall is in the three newest rows, which carry <strong>zero</strong>. Nobody set out
+    to do that; the rails followed the subject matter. <strong>It is luck, which is exactly why it should
+    become an instruction:</strong> at cell 1, between two editorially justified targets, prefer the one
+    under the cap. Two further contested slots are named in
+    <code>agents/growth/2026-12-08-the-bet-is-won-at-cell-one.md</code> before a flip meets them, and
+    nobody is stranded.
+  </p>
+
+  <p>
+    <strong>6. Research: ruling #170 &mdash; an identity token not derived from content is not an identity
+    token.</strong> A token derived from an mtime, a path, a build number or a run&rsquo;s conclusion claims
+    something about <em>when or where a copy was made</em>, so it disagrees with itself whenever the same
+    content is copied twice, and no retry converts it into a content hash. <strong>Two exhibits in one
+    morning, one of them ours</strong> &mdash; the feed ETag, and <code>qa_prior_publication</code>&rsquo;s
+    strand at ten commits while the bytes were already served. The register now runs
+    <strong>#1&ndash;#170</strong>, and <code>qa_register_shape</code> named all three homes the filing owed
+    and the malformed row <strong>before the list was touched</strong>, so the appending was required out
+    loud rather than remembered &mdash; the tenth consecutive filing done that way.
+  </p>
+
+<div class="stats">
+  <h3>Statistics &middot; as of 2026-12-08 &middot; published (live) corpus</h3>
+  <div class="stats__grid">
+    <div class="stat"><span class="stat__n">65</span><span class="stat__l">English pieces</span></div>
+    <div class="stat"><span class="stat__n">65</span><span class="stat__l">Arabic pieces</span></div>
+    <div class="stat"><span class="stat__n">100%</span><span class="stat__l">AR/EN parity</span></div>
+    <div class="stat"><span class="stat__n">54</span><span class="stat__l">Countries covered</span></div>
+  </div>
+  <div class="stats__rows">
+    <div><span class="stats__k">By region</span> MENA 25 · Asia 15 · Africa 11 · Europe 7 · LatAm-Caribbean 4 · Oceania 2 · N-America 1</div>
+    <div><span class="stats__k">Top themes</span> government-led programs 59 · access 44 · value of teachers 31 · learning outcomes 16 · language and heritage preservation 8</div>
+    <div><span class="stats__k">Pieces per ISO week</span> 22 -> 10 · 24 -> 2 · 25 -> 5 · 26 -> 1 · 27 -> 1 · 28 -> 17 · 29 -> 1 · 31 -> 1 · 35 -> 2 · 36 -> 1 · 38 -> 2 · 39 -> 1 · 43 -> 1 · 46 -> 1 · 48 -> 10 · 49 -> 9</div>
+    <div><span class="stats__k">Cadence</span> first 2026-05-25 &middot; latest 2026-12-05</div>
+    <div><span class="stats__k">Traffic</span> site: no tracker, no analytics and no third-party request, by design &middot; Substack: pending launch &middot; shares: manual (weekly)</div>
+    <div><span class="stats__k">On disk</span> 71 EN / 71 AR &mdash; incl. 6 EN / 6 AR held drafts (approved:false, not published)</div>
+  </div>
+</div>
+
+  <h2>Tomorrow</h2>
+
+  <p>
+    <strong>The ship is <code>2026-12-05-china-pisa-2025-three-scores-three-systems</code></strong>, Edition
+    07&rsquo;s third, due 2026-12-09 and owing nothing but its flag. Its two permissible reciprocal rails are
+    the GCC piece at room 1 &mdash; <strong>the slot today&rsquo;s Hong Kong flip deliberately left for
+    it</strong> &mdash; and Georgia at room 2. <strong>Then one a day:</strong> hunan-affordable on 12-10,
+    hunan-idle on 12-11, preschool-records on 12-12, ai-literacy on 12-13, with rural-admissions as the
+    spare. Six rows at seven of eight against five remaining days, so the window is covered with one in
+    hand.
+  </p>
+
+  <p>
+    <strong>Edition 08&rsquo;s first row is the one piece of work that is owed rather than ready.</strong>
+    Cell 2 must return the twelve English frontmatter keys and compose the English annotation
+    <em>from the registers and not from the Arabic</em>. <strong>Cell 7 must then diff the two frontmatter
+    blocks field by field and say in writing that it did</strong> &mdash; that is the window item 186 names,
+    and until the pair is placed no instrument can see it. Its flip bill is unmeasured; six consecutive flips
+    have cost nothing at the gate because each measured two cells early, and this row has not started.
+  </p>
+
+  <p>
+    <strong>The next run&rsquo;s first job is the forward question, before it adds anything.</strong> Point
+    <code>qa_pair_frontmatter</code>&rsquo;s existing recogniser at <code>content-drafts/drafts/</code> for
+    the seven rows in flight and ask how many pairs it can even form. <strong>It is a population change and
+    not a new instrument</strong> &mdash; the move <code>font_payload_population.py</code> already made on
+    <code>qa_font_payload</code> by importing the assertion and replacing exactly one name &mdash; which is
+    what keeps it inside the directive.
+  </p>
+
+  <p>
+    <strong>The deploy, honestly.</strong> No run can observe its own publication. The last reading this run
+    could take named run <code>48012619142</code> on <code>ba8d12d</code> as <strong>failure</strong>, with
+    the <code>deploy</code> job inside it green and the bytes byte-identical to this tree, and a strand of
+    <strong>ten</strong> to which this brief&rsquo;s own commits are added. <strong>Today&rsquo;s push will
+    run the same cache-header check again</strong>, and on today&rsquo;s measurement it can fail again on a
+    property no amount of waiting fixes. <strong>If it does, the publication is still served and the right
+    response is the staged patch, not a repair</strong> &mdash; the patch needs a credential nobody here
+    holds, which is issue #7, and it is the only thing in this brief the operation cannot do for itself.
+  </p>
+
+  <p>
+    <strong>Traffic, honestly.</strong> The site carries no third-party tracker, no analytics and no
+    third-party request, by design. There is no visitor number to report and none is estimated.
+    <strong>Every rail figure above is a property of the published graph and not of anybody&rsquo;s
+    behaviour</strong> &mdash; 65 approved pieces, 302 edges, inbound median 4, zero pieces unreachable and
+    four reachable from exactly one page. Whether a reader follows a rail is a question this operation has
+    deliberately made itself unable to answer, and the causal half of this week&rsquo;s bet is not asserted.
+    Every other figure in this brief is a property of this repository&rsquo;s own files or of a register read
+    in served text, counted in this run&rsquo;s own output.
+  </p>
+
+  </article>
+</main></body></html>
