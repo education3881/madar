@@ -663,24 +663,37 @@ publication's subject, and it is the frame to brief against rather than a coinci
 
 ## In flight
 
-> **RE-READ FROM DISK AT THE 2026-12-06 WEEKLY REVIEW, AND THE BOARD IS FOUR ROWS — THE DIRECTIVE'S FLOOR
-> OF THREE MET AND EXCEEDED FOR THE FIRST TIME SINCE 2026-12-02, AND MET BY COMMISSIONING RATHER THAN BY
-> SLACK.** Every block below this one is history: the table it holds names Edition 06 pieces that have all
-> shipped, and it has said *the two rows that remain* since 2026-12-02. **The live board is this table**,
-> computed over the `related:` blocks of all 66 English source files, four held and sixty-two approved:
+> **RE-DERIVED FROM DISK BY THE 2026-12-09 MORNING CONTENT RUN, AND THE BOARD IS SIX ROWS — the directive's
+> floor of three doubled.** *(The block below this paragraph said **The live board is this table** over a
+> four-row table, and by this morning **every one of those four had shipped**: Palestine, then Hong Kong and
+> the penalties row together on 12-08, then the China PISA row today. **A table that declares itself live
+> and names a population the work has emptied is worse than a stale table that admits its date**, because
+> the sentence certifying it is the thing that stops the next run checking — and this one certified itself
+> three days before the last of its rows left. Its dated amendments are kept below as history and are
+> correct as that.)*
 >
-> | Held row | Rails | Rails naming a HELD slug | Unresolved rails | So it cannot flip before |
-> |---|---|---|---|---|
-> | `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal` | 6 | **none** | none | **nothing** |
-> | `2026-12-05-china-pisa-2025-three-scores-three-systems` | 5 | **none** | none | **nothing** |
-> | `2026-12-05-china-seven-penalties-one-clause-later` | 3 | **none** | none | **nothing** |
-> | `2026-12-05-hong-kong-enrolment-one-level-crosses` | 6 | **none** | none | **nothing** |
+> **Computed over the `related:` blocks of all 71 English source files, 66 approved and 5 held:**
 >
-> **THE GATE DEPENDENCY IS EMPTY: four rows, twenty rails, ZERO edges between held pieces, and zero rails
-> that resolve to nothing.** So the four can flip in any order and the three-in-flight rule's worst case —
+> | Held row | Ed | Rails | Rails naming a HELD slug | Unresolved rails | So it cannot flip before |
+> |---|---|---|---|---|---|
+> | `2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty` | 7 | 5 | **none** | none | **nothing** |
+> | `2026-12-06-hunan-idle-campuses-eight-afterlives` | 7 | 4 | **none** | none | **nothing** |
+> | `2026-12-07-china-preschool-records-thirteen-grounds` | 7 | 3 | **none** | none | **nothing** |
+> | `2026-12-08-china-ai-literacy-framework-two-warnings` | 7 | 6 | **none** | none | **nothing** |
+> | `2026-12-08-china-rural-admissions-three-proofs-four-fakes` | 7 | 6 | **none** | none | **nothing** |
+>
+> **AND A SIXTH ROW IS ON THE BOARD THAT THIS SWEEP CANNOT SEE, FOR THE SAME REASON IT MISSED A ROW ON
+> 2026-12-06:** `2026-12-08-argentina-190-days-three-hour-floors`, Edition 08, at **6 of 8** after this run
+> completed its cell 2 — its pair is still in `content-drafts/drafts/` and this sweep reads
+> `web/src/content/**`. *The limitation is structural and is now stated in the table's own paragraph rather
+> than discovered by the next run: a board derived from the collection cannot see a row that has not reached
+> the collection, so the count is always the sweep's count PLUS the rows at cells 1 to 6.*
+>
+> **THE GATE DEPENDENCY IS EMPTY: six rows, twenty-four rails in the collection, ZERO edges between held
+> pieces, and zero rails that resolve to nothing.** So the four can flip in any order and the three-in-flight rule's worst case —
 > a serial chain satisfying its letter and delivering the protection of one — cannot arise on this board.
-> *That is the 2026-11-29 binding working at cell 1 rather than a table working at cell 8: all four rows
-> were commissioned under it, so this check could only ever have come back empty, and it was still run.*
+> *That is the 2026-11-29 binding working at cell 1 rather than a table working at cell 8: every one of these rows
+> was commissioned under it, so this check could only ever have come back empty, and it was still run.*
 >
 > **AMENDED BY THE 2026-12-06 EVENING CONTENT RUN: THE BOARD IS FIVE ROWS, NOT FOUR, AND THE FIFTH JOINED IT
 > AFTER THIS TABLE WAS WRITTEN.** `2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty` was at 5 of
