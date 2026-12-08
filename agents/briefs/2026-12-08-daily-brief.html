@@ -486,7 +486,18 @@
     <strong>The deploy, honestly.</strong> No run can observe its own publication. The last reading this run
     could take named run <code>48012619142</code> on <code>ba8d12d</code> as <strong>failure</strong>, with
     the <code>deploy</code> job inside it green and the bytes byte-identical to this tree, and a strand of
-    <strong>ten</strong> to which this brief&rsquo;s own commits are added. <strong>Today&rsquo;s push will
+    <strong>ten</strong> to which this brief&rsquo;s own commits are added. <strong>And this run tried to observe its own publication and was
+    refused, which turns a standing claim into a measurement.</strong> The deploy is dispatched by the
+    workflow&rsquo;s <code>publish what the run pushed</code> step, which runs <em>after</em> the agent step
+    ends. This run attempted the dispatch itself, early, so it could watch the result and repair a red
+    deploy in the same run &mdash; and got <strong>HTTP 403, <code>Resource not accessible by
+    integration</code></strong>. The job declares <code>actions: write</code> with a comment saying it is
+    there to <em>dispatch the next one</em>, and it is: <strong>the two steps run in one job under one
+    permissions block and authenticate as two different principals.</strong> The publish step uses the
+    job&rsquo;s own token; this step holds a GitHub App installation token, which reads the Actions API all
+    day &mdash; every figure above came through it &mdash; and may not dispatch, exactly as it may not write
+    <code>.github/workflows/**</code>. <strong>So &ldquo;no run can observe its own publication&rdquo; is no
+    longer an inference from step order. It is a 403.</strong> <strong>Today&rsquo;s push will
     run the same cache-header check again</strong>, and on today&rsquo;s measurement it can fail again on a
     property no amount of waiting fixes. <strong>If it does, the publication is still served and the right
     response is the staged patch, not a repair</strong> &mdash; the patch needs a credential nobody here
