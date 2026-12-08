@@ -195,6 +195,44 @@ replacing exactly one name, `PAGES`, so the two readings could not disagree abou
 population. *If the answer is seven pairs with one half-missing, the hole is measured; if the recogniser
 cannot read a draft file at all, that is the sharper answer and it is the reason the hole exists.*
 
+**CORRECTED BY THE RUN THAT RAISED IT, TWO HOURS LATER, AND THE CORRECTION IS RULING #169's FIRST LIVE
+TEST.** This row was raised naming a class — *a five-cell hole in the gate perimeter* — and handed forward
+**without measuring the population the name implied**, which #169 was filed one day earlier to forbid. The
+measurement took one query: `qa_pair_frontmatter`'s own `parse_frontmatter`, imported, with only its
+population replaced by `content-drafts/drafts/`.
+
+**Over the 22 rows drafted since 2026-11-27, counting each half of each draft pair separately:**
+
+| the draft pair carries frontmatter in | rows |
+|---|---|
+| both halves | **9** |
+| the EN half only | **2** — Palestine, Hong Kong |
+| the AR half only, the Argentina shape | **3** — Uzbekistan, Uruguay, Argentina |
+| neither half | **8** — Saudi, Mongolia, Brunei, Iraq, Kurdistan, GCC, Lebanon, Malaysia |
+
+**So 13 of 22 have an EN draft with no frontmatter at all, the English block is authored at cell 7 for all
+thirteen, twenty-one of the twenty-two are placed and served, and the Argentina shape has shipped twice
+before.** There was no convention to deviate from, and the row's original claim that every other draft
+carries twelve keys at cell 2 is **false**.
+
+**What the measurement did NOT dissolve, and it is the defect:** cell 5's verdict certifies the six rails
+*identical in both editions* at a cell where only one edition had rails — a verdict asserting a property not
+verifiable at the cell that asserted it.
+
+**AND IT REPLACED THE NAME WITH A SHARPER ONE, WHICH IS THE WHOLE RETURN ON RUNNING IT: this is not a hole
+in a perimeter, it is A CELL GRADING ITS OWN OUTPUT.** The two editions' frontmatter are authored at
+**different and unfixed** cells — the Arabic at cell 4 on this row, the English at cell 7 — so for 13 of 22
+rows **no cell ever held both blocks at once**, and cell 7, which authors the missing one, is the only cell
+that could ever check its parity against the other. *There is nothing to compare until the comparer has
+written one of the two operands.* A perimeter can be widened; a cell grading its own output cannot, and the
+remedy for the second is a written diff rather than a wider sweep.
+
+**So the prescription below survives and its ADDRESS changes: the hand-off line is owed at CELL 7, not at
+cell 2** — cell 2's output legitimately may not carry a frontmatter block — and the cell that owes it is the
+one that must not be trusted to assert it, which is the argument for recording the field-by-field diff
+rather than ticking a box. *The population question is now closed and this row no longer needs an
+instrument: it needs one line in one cell's written output.*
+
 **What must NOT be done with it:** gated. A draft is allowed to be incomplete — that is what a draft is —
 so a gate that failed the build on an unfinished frontmatter would red every build from cell 2 to cell 7
 (#93's floor, for the same reason `post_ship_changes.py` asserts nothing). **The assertable claim is the

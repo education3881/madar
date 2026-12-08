@@ -247,3 +247,64 @@ two frontmatter blocks field by field before it places the pair, and say in writ
    this row has not started.**
 4. **One reciprocal rail is the minimum** (`qa_body_links`'s inbound limb). Room on the six targets is
    unmeasured as of this cell.
+
+---
+
+# CORRECTION TO ITEM 1, by the same run, two hours later — the defect was correctly FOUND and wrongly NAMED
+
+**This is ruling #169's first live test, and the run that filed it committed its defect the next day.** #169
+was filed 2026-12-07 and says: *when a sweep finds a defect, the finding is the instance and the name is a
+hypothesis about the class — and before the class is swept, measure the population the NAME implies.* Item 1
+above named a class and then handed it forward as item 186 **without measuring that population.** Measured
+now, with `qa_pair_frontmatter`'s own `parse_frontmatter` imported and only its population replaced:
+
+## What item 1 claimed, and what is true
+
+Item 1 states: *"Every other draft in Editions 07 and 08 carries all of them in its cell-2 file."* **That is
+FALSE.** Over the **22** rows drafted since 2026-11-27, counting each half of each draft pair separately:
+
+| the draft pair carries frontmatter in | rows |
+|---|---|
+| **both halves** | **9** |
+| **the EN half only** | **2** — Palestine, Hong Kong |
+| **the AR half only — the Argentina shape** | **3** — Uzbekistan, Uruguay, **Argentina** |
+| **neither half** | **8** — Saudi, Mongolia, Brunei, Iraq, Kurdistan, GCC, Lebanon, Malaysia |
+
+**So 13 of 22 recent rows have an EN draft file with no frontmatter at all, and the Argentina shape has
+occurred twice before — Uzbekistan as Edition 06's seventh and Uruguay as its eighth. Both shipped.** Twenty-one
+of the twenty-two are placed and served; Argentina is the only one still in the window.
+
+**There is no convention here to deviate from.** A draft file's format varies freely across 22 consecutive
+rows, and the English frontmatter is authored at **cell 7** for 13 of them. *Item 1's second paragraph — "the
+English half carries none" — is the instance and is correct. Its first paragraph, which turned that into a
+deviation from a norm, invented the norm.*
+
+## What survives unchanged, and it is the defect
+
+**Cell 5's verdict certifies that the row's six rails are *identical in both editions* at a cell where only
+one edition had rails.** That is unaffected by any convention: it is a verdict asserting a property that was
+not verifiable at the cell that asserted it, read off one edition and stated of two. **Confirmed, and it
+remains the item returned.** The English frontmatter and annotation are still owed before cell 7 places the
+pair, and this cell still declines to compose the annotation, for the reason already given.
+
+## And the measurement produced a SHARPER structural finding than the name it replaces
+
+Item 1 called this *a five-cell hole in the gate perimeter*. **It is not a hole. It is a cell grading its own
+output.**
+
+The two editions' frontmatter are authored at **different and unfixed cells** — the Arabic at cell 4 here, the
+English at cell 7 — so **for 13 of the last 22 rows there was no cell at any point at which both blocks
+existed and could be compared.** And the cell that authors the missing block, cell 7, is **the only cell that
+could ever check its parity with the other.** *The author is the checker.* That is why no instrument catches
+it and why no instrument could: there is nothing to compare until the comparer has written one of the two
+operands.
+
+**So item 186's prescription survives and its ADDRESS changes.** The hand-off line
+`frontmatter: 12 of 12 keys present in BOTH editions, rails identical: [ ]` is owed **at cell 7 and not at
+cell 2** — cell 2's output legitimately may not carry it — and the only cell that can honour it is the one
+that must not be trusted to, which is the argument for writing the diff down rather than for asserting it.
+
+*Recorded here rather than silently amended above, because item 1's wrong name is the evidence for #169 and
+deleting it would delete the evidence. The instance was right, the repair was right, and the generalisation
+cost nothing only because the population was one query away and somebody had written down, the day before,
+that it must be run.*
