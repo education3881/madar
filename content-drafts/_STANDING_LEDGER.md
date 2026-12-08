@@ -683,12 +683,20 @@ publication's subject, and it is the frame to brief against rather than a coinci
 > | `2026-12-08-china-ai-literacy-framework-two-warnings` | 7 | 6 | **none** | none | **nothing** |
 > | `2026-12-08-china-rural-admissions-three-proofs-four-fakes` | 7 | 6 | **none** | none | **nothing** |
 >
-> **AND A SIXTH ROW IS ON THE BOARD THAT THIS SWEEP CANNOT SEE, FOR THE SAME REASON IT MISSED A ROW ON
-> 2026-12-06:** `2026-12-08-argentina-190-days-three-hour-floors`, Edition 08, at **6 of 8** after this run
-> completed its cell 2 — its pair is still in `content-drafts/drafts/` and this sweep reads
-> `web/src/content/**`. *The limitation is structural and is now stated in the table's own paragraph rather
-> than discovered by the next run: a board derived from the collection cannot see a row that has not reached
-> the collection, so the count is always the sweep's count PLUS the rows at cells 1 to 6.*
+> **THIS SWEEP IS NOT THE BOARD AND CANNOT BE, AND THE REASON IS STRUCTURAL RATHER THAN A MISTAKE
+> ANYBODY MADE: IT READS `web/src/content/**`, AND A ROW REACHES THE COLLECTION ONLY AT CELL 7.** So the
+> sweep sees the rows at cells 7 and 8 and is blind to every row at cells 1 to 6 by construction. **The
+> board is the sweep's rows PLUS the Edition 08 table's rows above, and that table is the one maintained in
+> the same commit as the work** — read it, not this paragraph.
+>
+> *(This paragraph previously named one row, its cell and its directory, and all three went wrong within a
+> day: the 2026-12-09 morning content run closed that row's cell 7, which moved its cell AND moved its
+> pair into the collection, and commissioned a second Edition 08 row the sentence had never heard of. It
+> had already gone stale once on 2026-12-06 in the same way. **A sentence that names a cell is a sentence
+> about work in flight, and under a directive that ships daily it goes stale in hours** — so this one now
+> names no row, no cell and no count, which leaves the next run nothing to correct. CLAUDE.md's own
+> in-flight clause reached the same shape after seventeen corrections; this is that lesson applied one
+> artefact further in, at the first recurrence rather than the seventeenth.)*
 >
 > **THE GATE DEPENDENCY IS EMPTY: six rows, twenty-four rails in the collection, ZERO edges between held
 > pieces, and zero rails that resolve to nothing.** So the four can flip in any order and the three-in-flight rule's worst case —
