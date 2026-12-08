@@ -161,6 +161,56 @@ inference** — see `agents/patches/2026-12-08-feed-cache-mechanism-measured.md`
 `agents/logs/qa-2026-12-08.md` §2. *A BLOCKED row cannot be closed by anybody here, and that is not a reason
 to leave its diagnosis wrong: what the operation owns is the reasoning, and the reasoning was free.*
 
+### ITEM 187 RAISED AS A DEFECT — today's ship is `approved: true`, on `origin`, and NOT SERVED, so by the plan's own definition the floor is not met
+
+**Raised** 2026-12-09. **Bucket: DEFECT** — it names served artefacts that are wrong **now**, which under
+#116 puts it at the head of the whole queue. **Owner [WD].** Raised by the morning content run, at the end
+of its own work, by checking the live origin rather than the build log.
+
+**The finding, measured at this desk on 2026-12-09.**
+`2026-12-05-china-pisa-2025-three-scores-three-systems` shipped this morning as Edition 07's third:
+`approved: true` in both editions, flip commit on `origin/main`, **local build exit 0 with all forty gates
+green and all twelve build-job gates green**, local sitemap **210** URLs. The origin serves:
+
+| probe | result |
+|---|---|
+| `/madar/articles/2026-12-05-china-pisa-2025-three-scores-three-systems/` | **404** |
+| `/madar/ar/articles/2026-12-05-china-pisa-2025-three-scores-three-systems/` | **404** |
+| the origin's own `sitemap-0.xml` | **206** URLs, and the slug occurs **zero** times in it |
+| `/madar/`, `/madar/sitemap-0.xml`, two older articles | 200 |
+
+**So the site is up and the origin is serving the PRE-SHIP build.** The publication is four URLs behind
+`main`, and this run's own build log carries the prior observation that says why it was already behind
+before today: `qa_prior_publication --check` printed *it recorded deploy 48012619142 failure, strand 10*,
+observed 2026-12-08T15:51:56Z by the daily run.
+
+**What this run could and could not establish.** Everything inside the build is green, so the blocker is
+**downstream of the build job** — and that is as far as this run can see, because the agent step's
+`gh api` credential had already expired (item 172's 66-minute lifetime, observed again today: a full
+envelope read at 58.4 minutes and `HTTP 401` after it). `gh run list --workflow=astro-pages.yml` returns
+**401 Bad credentials**, so no run on this workflow could be read. **`git fetch` and `git push` still
+authenticate**, exactly as item 172 recorded, so every commit of this run reached `origin`.
+
+**Why it is a DEFECT and not an OPEN.** #96's guarantee ends at `origin` and the reader is one step further
+out. The 2026-11-21 precedent is exact: both editions of a shipped piece returned 404 for a day while a
+brief told the founder the piece had shipped. **The plan's own definition of shipped is `approved: true` in
+both editions AND on origin with the deploy green**, so a day whose floor was met on `main` has not met its
+floor — and today's floor is one piece, which is this one.
+
+**What the next run with a live credential owes, in this order.** (1) `gh run list --workflow=astro-pages.yml`
+and read which JOB failed, not which workflow — **ruling #63 is the trap here**: a red `verify` with a green
+deploy is a check being wrong, and a red `deploy` is the publication being behind, and the two look
+identical in a run list. The 404s and the 206-URL sitemap say it is the second, but the job is the operand.
+(2) If the build job is implicated, the local gate set is the deploy's gate set since 2026-10-21 and it is
+green here, so suspect the steps the agent identity cannot write.
+(3) Re-run the deploy and re-probe the four URLs above, not the build log.
+
+**And a measurement this row makes available for free:** the strand is the number this operation cannot see
+in `git log` by construction, and today it is at least **the day's content commits plus the ten already
+recorded**. `qa_prior_publication`'s network half is the instrument for it and it needs the credential, so
+**the observation must be taken EARLY in a run** — which is the standing practice item 172 earned and which
+this run followed for its envelope reads and did not follow for this one.
+
 ### ITEM 186 RAISED AT OPEN'S HEAD — a pair's frontmatter is unguarded for FIVE of its eight cells, and today that window held an edition with no frontmatter at all
 
 **Raised** 2026-12-08. **Bucket: OPEN**, and the boundary is #116's own: no served artefact is wrong, so it

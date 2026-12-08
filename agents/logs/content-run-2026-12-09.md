@@ -35,3 +35,28 @@ measured; its flip is also the one that moves `web/src/lib/editions.ts`, being t
 edition. Jamaica owes **cell 6, which must be a different run**, then cell 7 and its flag; its two targets
 are named in writing in its Arabic gate so the Verifier does not spend itself re-deriving a count three
 extractors already agree on.
+
+---
+
+## AND THE SHIP IS NOT SERVED, CHECKED AT THE CLOSE AGAINST THE LIVE ORIGIN RATHER THAN THE BUILD LOG
+
+`2026-12-05-china-pisa-2025-three-scores-three-systems` is `approved: true` in both editions and its flip
+commit is on `origin/main`, and **the origin returns 404 for both of its URLs and serves a sitemap of 206
+that does not contain the slug**, against this tree's own green build at 210. `/madar/`, the origin's
+sitemap and two older articles all answer 200, so **the site is up and it is serving the pre-ship build.**
+
+**By the plan's own definition of shipped — `approved: true` in both editions AND on origin with the deploy
+green — today's floor of one is not met**, and it is not met for a reason no editorial cell touches:
+everything inside the build is green, all forty gates and all twelve build-job gates, so the blocker is
+downstream of the build job. This run could not see which job failed: the agent step's `gh api` credential
+had already expired at the 66-minute boundary, and `gh run list --workflow=astro-pages.yml` returns **401
+Bad credentials**. `git fetch` and `git push` kept working throughout, so every commit reached `origin`.
+
+Raised as **ITEM 187, a DEFECT, at the head of `agents/logs/WEBDEV-QUEUE.md`**, with the four probes, the
+prior deploy's recorded failure and strand of ten, and the three things the next run with a live credential
+owes — the first of them being to read which **job** failed, because **ruling #63 makes a red verify and a
+red deploy look identical in a run list** and only one of them is the publication being behind.
+
+*The lesson this run earns against itself: it did its envelope reads early, by habit, and did not do the
+one API-dependent read that would have told it whether the day's work reached a reader. A run that checks
+the origin at minute 130 finds out; a run that checks it at minute 40 can still act.*
