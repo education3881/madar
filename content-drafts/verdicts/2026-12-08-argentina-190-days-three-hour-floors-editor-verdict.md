@@ -42,8 +42,8 @@ and are tabulated in the draft's hand-off.
 **AND TEST 1 FOUND A REGISTER THE DRAFT NEVER READ, WHICH TURNS OUT TO CARRY THE PIECE'S CENTRAL
 PROHIBITION.** The 2026 calendar page's closing line is *Información suministrada por las jurisdicciones*
 followed by a link this desk followed: **`rcfe_508-25-6-calendario.pdf`, HTTP 200, 198,031 bytes,
-`application/pdf`, sha256 `bc5a17f36318b6cf…`, titled `RESOLUCIÓN CFE N° 508/2025 — CALENDARIO ESCOLAR AÑO
-2026`.** So the published predecessor is not a web table at all: it is a Federal Council resolution with an
+`application/pdf`, sha256 `bc5a17f36318b6cf…`, whose first two heading lines read `RESOLUCIÓN CFE N° 508/2025` and `CALENDARIO ESCOLAR AÑO 2026`,
+with no connector between them.** So the published predecessor is not a web table at all: it is a Federal Council resolution with an
 annex, and the annex is what is linked.
 
 **Read in full with a zlib extractor written for it — 29 streams, 57,474 characters — the annex states NO

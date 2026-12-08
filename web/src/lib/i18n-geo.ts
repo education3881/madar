@@ -41,6 +41,7 @@
 
 /** Country → Arabic. Keys are the exact `country:` values used in frontmatter. */
 export const COUNTRY_AR: Record<string, string> = {
+  Argentina: 'الأرجنتين',
   Australia: 'أستراليا',
   Bahrain: 'البحرين',
   Bangladesh: 'بنغلاديش',

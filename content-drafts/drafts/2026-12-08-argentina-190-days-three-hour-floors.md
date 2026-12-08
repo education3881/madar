@@ -21,8 +21,20 @@ brief were first readings. Re-fetched today over fresh connections:
 time.** The cause was isolated by subtraction rather than guessed: the page carries two Cloudflare
 email-obfuscation payloads — a `data-cfemail` attribute and an `/cdn-cgi/l/email-protection#` fragment —
 **re-keyed on every request with a different key of the same length**, so the length cannot move.
-**Normalise those two tokens out and all five fetches collapse to ONE digest, `ea400bcffac3794cfe64…`** —
-108 differing byte positions in a 183-byte span, and not one byte different anywhere else.
+**Normalise those two tokens out and the digest collapses** — 108 differing byte positions, and not one
+byte different anywhere else.
+
+**AND THAT COLLAPSE WAS RE-PROVED AT CELL 3 UNDER A STATED RECIPE, BECAUSE THE FIRST STATEMENT OF IT WAS
+NOT A HANDLE.** This hand-off first recorded the collapsed digest as `ea400bcffac3794cfe64…` and gave no
+recipe; cell 3 normalised the same page by **emptying** the two tokens rather than deleting them and got
+`c4e978114b7493e7…`, a different digest that is equally correct. *A normalised digest is a function of the
+recipe, and a digest quoted without its recipe is not reproducible — which is the whole property it was
+introduced to supply.* **Stated so it can be re-run:** replace `data-cfemail="…"` with `data-cfemail=""`
+and truncate `email-protection#…` to `email-protection#`, and the page's sha256 is
+**`c4e978114b7493e727a9613d8ee662a4652ee1b8444d9db24b2a866785891ce3`** at a normalised length of 51,946
+bytes from a served 52,054. **Four further fetches at cell 3 returned FOUR distinct raw digests and ONE
+normalised digest** — so across both cells the page has now been read **ten** times, has returned **ten**
+distinct raw digests, and has never once varied in length.
 
 *So for this register a whole-page digest is not a handle and a byte length is not a warning: the length is
 stable precisely because the obfuscation is. The honest handle is a digest over the served text with the CDN
@@ -87,8 +99,8 @@ de clases en todas las provincias y en la Ciudad Autónoma de Buenos Aires* — 
 end of classes, province by province — and closes with the line *Información suministrada por las
 jurisdicciones*, information supplied by the jurisdictions.
 
-That line carries a link, and the link is the instrument itself: **`RESOLUCIÓN CFE N° 508/2025 — CALENDARIO
-ESCOLAR AÑO 2026`**, a PDF the register serves at 198,031 bytes, fetched and read here today. So the
+That line carries a link, and the link is the instrument itself: a resolution whose first two heading lines read **`RESOLUCIÓN CFE N° 508/2025`** and
+**`CALENDARIO ESCOLAR AÑO 2026`**, a PDF the register serves at 198,031 bytes, fetched and read here today. So the
 published form of an Argentine school calendar is a Federal Council resolution with an annex of dates, and
 the annex is what the page links.
 
