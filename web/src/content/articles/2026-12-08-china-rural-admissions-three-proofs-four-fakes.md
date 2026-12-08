@@ -40,8 +40,8 @@ The notice's own filing category is **higher education**. Its operand is a schoo
 
 ## The three proofs
 
-Item 4 sets out what a candidate must, **in principle** — 原则上 — meet at the same time. There are four
-conditions and three of them are statements about schooling:
+Item 4 sets out what a candidate must, **in principle** — 原则上 — meet at the same time, and the register
+calls them **basic** conditions, 基本条件. There are four and three of them are statements about schooling:
 
 - a **current-year** secondary-school graduate who meets that year's conditions for registering for the
   unified examination;
@@ -75,7 +75,8 @@ The sentence ends in 等, a residue clause, so **four is a count of what the not
 set.** **And the same clause opens the proofs as well**: it tells the departments to verify a candidate's
 household registration, student record, actual attendance **and other** qualifications — 户籍、学籍、实际就读
 等报考资格. So the three proofs are a closed list of four conditions in item 4 and an open list in item 5,
-in one document, two items apart. The question-and-answer item lists the same four with the same residue and in a different order,
+in one document, in **consecutive** items under one shared heading — 严格报考资格，健全审核机制, tighten
+eligibility and strengthen the verification mechanism — with nothing between them. The question-and-answer item lists the same four with the same residue and in a different order,
 putting the abnormal transfer first and the irregular registration third; the two lists were compared term
 by term and the sets are identical while the sequences are not.
 
@@ -121,14 +122,20 @@ tells them **不得擅自扩大范围** — they may not widen the scope on thei
 
 The counts are in neither the notice nor the release. The question-and-answer item gives them:
 **160** national-level and **390** provincial-level rural-revitalisation key assistance counties, and its
-own sentence scopes both figures to the **central and western regions**.
+own sentence scopes both figures to the **central and western regions**. That sentence also says whose
+counts they are, and they are not this notice's: they were determined under a Party Centre and State
+Council document establishing a normalised mechanism against relapse into poverty, in the period of the
+fifteenth five-year plan.
 
 Admissions run as a separately listed plan inside the relevant undergraduate batch, and the score floor is
 hedged in the same word as the eligibility list: a *double first-class* university's admitting score is
 **in principle** not to be lower than the special-type admissions control line. **The notice names no
 province there; the question-and-answer item and the news release both write 各省（区、市）, the province's
-own line.** The three documents carry one sentence at three widths, and this publication reports which is
-which rather than merging them. Universities
+own line.** So there are **two** readings of whose line it is, not three, and the difference between the
+binding document and the two documents about it is exactly **seven characters**: insert 各省（区、市） into
+the notice's sentence and you have the news release's sentence, with nothing else changed. The
+question-and-answer item carries the same seven characters in a sentence it splits in two. This publication
+reports which document says which rather than merging them. Universities
 must admit from all eligible candidates across the implementation area in the source province and
 **不得指定局部地区生源范围招生** — they may not designate a partial catchment inside it.
 
