@@ -84,7 +84,9 @@ falsified the central claim by one character. The two were separated and counted
 
 ---
 
-## Draft body — 1,398 words by whitespace split over the whole body including its two tables, COUNTED after cell 3
+## Draft body — **1,444 words** by whitespace split over the whole body including its two tables, RE-COUNTED after cell 4's masthead repair
+
+*(It read 1,398 after cell 3. Cell 4's span check found the `·` in the masthead quotation to be fabricated — U+00B7 occurs **zero** times in the extracted text of any of the five pages — and the exact replacement costs **46 words**, taking the body from 98 over the brief's 1,300-word cap to **144 over**. The overrun is TAKEN rather than paid for by cutting the correction, which is the Brunei cell-7 precedent: an envelope does not outrank a repair to a quotation around text no register wrote.)*
 
 Jamaica's Ministry of Education keeps a register at `moey.gov.jm`, and it is a live site: all five pages
 read for this piece carry the date **8 December 2026**, the day before this reading. The page it keeps for
@@ -110,9 +112,12 @@ which has no such heading, prints *December, 8 2026*.
 
 The first two differ by one word. *Ministry of Education and Youth* is a different name.
 
-**The name the register wears on all five pages appears in the body text of none of them.** Each of its six
-occurrences is the masthead rule reading *Government of Jamaica · Ministry of Education, Skills, Youth &
-Information*, or the page title that repeats it. Where the register writes a sentence about itself, it uses
+**The name the register wears on all five pages appears in the body text of none of them.** Five of its six
+occurrences are the masthead, one on each page, standing under a separate line reading *Government of
+Jamaica* — with **no separator character between the two**, and the middle dot this desk first wrote
+there appearing **nowhere on any of the five pages**. The sixth is the front page's own `<title>`, which
+reads *Ministry of Education, Skills, Youth & Information, Jamaica*; the four interior pages title
+themselves by their own names. Where the register writes a sentence about itself, it uses
 one of the other two.
 
 The division is visible in what each name is used to say. The front page describes its own structure in the
