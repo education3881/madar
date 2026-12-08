@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Three horizontal rules of different lengths from one left-hand edge, crossing a field of six evenly spaced faint verticals. The top two rules stop dead on a vertical; the longest one stops short, and a single orange rule carries it the rest of the way.">
+  <desc>A paper-cream page in ink. Six faint vertical hairlines stand at equal intervals of one hundred and ninety pixels, the first at x = 130 and the last at x = 1080, each running from y = 150 down to y = 450. Three horizontal ink rules begin together on the first of those verticals and run rightward at y = 200, y = 300 and y = 400, so they are stacked at equal intervals of one hundred pixels and get longer downward. The first is five hundred and seventy pixels long and ends at x = 700, which is the fourth vertical, touching it exactly. The second is seven hundred and sixty pixels long and ends at x = 890, which is the fifth vertical, touching it exactly. The third is nine hundred pixels long and ends at x = 1030, which is not a vertical at all: it stops fifty pixels short of the sixth and last one, touching nothing. A single warm kiln-orange rule, heavier than the ink, lies along that same fifty-pixel gap at y = 400, running from the blunt end of the longest ink rule to the sixth vertical and closing the distance. The orange span is fifty pixels against the hairlines&#39; spacing of one hundred and ninety, so it is a little over a quarter of one interval. The longest rule is the only one of the three that does not end on a vertical, and the orange is the only colour on the page. Nothing is labelled and there are no numerals anywhere.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <line x1="130" y1="150" x2="130" y2="450" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="320" y1="150" x2="320" y2="450" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="510" y1="150" x2="510" y2="450" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="700" y1="150" x2="700" y2="450" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="890" y1="150" x2="890" y2="450" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="1080" y1="150" x2="1080" y2="450" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="130" y1="200" x2="700" y2="200" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="130" y1="300" x2="890" y2="300" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="130" y1="400" x2="1030" y2="400" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="1030" y1="400" x2="1080" y2="400" stroke="#D94F2A" stroke-width="3.2"/>
+</svg>

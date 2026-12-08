@@ -153,7 +153,7 @@ found is in the body, and what it did NOT find is stated as five paths asked rat
 
 ---
 
-## Draft body — 1,373 words, 73 OVER the brief's cap, and the overrun is declared below
+## Draft body — **1,482 words of SERVED body**, counted at cell 7 over the file placed in the collection, and the overrun is declared below
 
 On 6 November 2026 Argentina's Ministry of Capital Humano published a note on the 157th assembly of the
 **Consejo Federal de Educación**, the body through which the national government and the provinces agree
@@ -298,7 +298,7 @@ register names none of them.
 - **dek** — *Argentina's Federal Council approved a 2027 school calendar as 190 days or an equivalent floor
   in clock hours. Two of the three levels divide exactly and the third does not.* · **173 of 200** code
   points, counted (**not** the 188 first written here).
-- **body** — **1,483 words by whitespace split over the whole body including its one table**, counted
+- **body** — **1,482 words by whitespace split over the whole body including its one table**, re-counted at cell 7 over the SERVED file rather than over this draft; the 1,483 this line held from cell 2 counted the draft segment's closing `---` separator, which is not served. *The operand for a body count is the served body — the Brunei provenance lesson in the opposite direction, where a draft-file measurement OVERstated by one.* First counted
   2026-12-09 and the METHOD stated because the earlier figure in this line, 1,373, is not reproducible by
   any method this desk can name: the same body measured the same way the day before gives **1,382**, and
   excluding the table gives 1,344. *A count whose method is not written down cannot be re-taken, which is

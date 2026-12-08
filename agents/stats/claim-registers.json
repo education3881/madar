@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-07",
+ "observed": "2026-12-08",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -16,7 +16,9 @@
   {
    "url": "http://en.moe.gov.cn/",
    "pieces": [
+    "2026-12-05-china-pisa-2025-three-scores-three-systems:en",
     "2026-12-05-china-seven-penalties-one-clause-later:en",
+    "2026-12-05-china-pisa-2025-three-scores-three-systems:ar",
     "2026-12-05-china-seven-penalties-one-clause-later:ar"
    ],
    "observed": "2026-12-06",
@@ -2869,6 +2871,67 @@
    "state": "walled-no-snapshot"
   },
   {
+   "url": "https://www.argentina.gob.ar/capital-humano/educacion",
+   "pieces": [
+    "2026-12-08-argentina-190-days-three-hour-floors:en",
+    "2026-12-08-argentina-190-days-three-hour-floors:ar"
+   ],
+   "observed": "2026-12-08",
+   "archived": true,
+   "snapshot": "2026-11-13",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/capital-humano/educacion/calendario-escolar-2026",
+   "pieces": [
+    "2026-12-08-argentina-190-days-three-hour-floors:en",
+    "2026-12-08-argentina-190-days-three-hour-floors:ar"
+   ],
+   "observed": "2026-12-08",
+   "archived": true,
+   "snapshot": "2026-10-13",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/educacion/consejofederal",
+   "pieces": [
+    "2026-12-08-argentina-190-days-three-hour-floors:en",
+    "2026-12-08-argentina-190-days-three-hour-floors:ar"
+   ],
+   "observed": "2026-12-08",
+   "archived": true,
+   "snapshot": "2026-09-05",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/noticias/nuevo-consejo-federal-de-educacion",
+   "pieces": [
+    "2026-12-08-argentina-190-days-three-hour-floors:en",
+    "2026-12-08-argentina-190-days-three-hour-floors:ar"
+   ],
+   "observed": "2026-12-08",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.argentina.gob.ar/sites/default/files/rcfe_508-25-6-calendario.pdf",
+   "pieces": [
+    "2026-12-08-argentina-190-days-three-hour-floors:en",
+    "2026-12-08-argentina-190-days-three-hour-floors:ar"
+   ],
+   "observed": "2026-12-08",
+   "archived": true,
+   "snapshot": "2026-01-05",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.asu.edu.eg/8965/news/the-ministry-of-higher-education-and-the-ministry-of-education-announce-details-of-the-faculties-and-university-majors-available-for-the-various-tracks-in-the-new-baccalaureate-system",
    "pieces": [
     "2026-09-19-egypt-baccalaureate-published-first:en",
@@ -4612,6 +4675,7 @@
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:en",
     "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",
+    "2026-12-05-china-pisa-2025-three-scores-three-systems:en",
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar",
@@ -4622,7 +4686,8 @@
     "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay:ar",
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar",
     "2026-12-01-iraq-pisa-2025-one-table-of-fourteen:ar",
-    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar"
+    "2026-12-03-lebanon-pisa-2025-decade-without-three-years:ar",
+    "2026-12-05-china-pisa-2025-three-scores-three-systems:ar"
    ],
    "observed": "2026-11-28",
    "archived": true,
