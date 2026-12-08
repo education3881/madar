@@ -17,6 +17,7 @@ related:
   - 2026-11-27-saudi-pisa-2025-two-clocks-disagree
   - 2026-12-01-iraq-pisa-2025-one-table-of-fourteen
   - 2026-11-28-mongolia-pisa-2025-second-cycle
+  - 2026-12-05-china-pisa-2025-three-scores-three-systems
 contains_composites: false
 englishVersion: 2026-12-02-gcc-three-ministries-none-of-eleven-tables
 sources:
