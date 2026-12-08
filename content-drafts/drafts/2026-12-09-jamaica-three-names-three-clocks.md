@@ -84,18 +84,21 @@ falsified the central claim by one character. The two were separated and counted
 
 ---
 
-## Draft body — 1,265 words by whitespace split over the whole body including its two tables, COUNTED
+## Draft body — 1,398 words by whitespace split over the whole body including its two tables, COUNTED after cell 3
 
-Jamaica's Ministry of Education keeps a register at `moey.gov.jm`. It is a live site: every one of the five pages
-read for this piece carried the date **8 December 2026**, the day before this reading — though not in the
-same words. The four interior pages print it *December 8, 2026* in a block headed *Latest Posts*; the front
-page, which carries no such block, prints it *December, 8 2026*. All five also print *08 Dec*. It is also a
-register that writes its own name three different ways, and the three are not scattered — they divide by
-where on the page they sit.
+Jamaica's Ministry of Education keeps a register at `moey.gov.jm`, and it is a live site: all five pages
+read for this piece carry the date **8 December 2026**, the day before this reading. The page it keeps for
+examination results says of itself that it was last changed in **June 2022**. Both halves are only visible
+on the same day, which is why this is a reading of December 2026 and not a standing fact about Jamaica.
 
-Five of its pages were read in served text at this desk on 9 December 2026, each three times: the front
-page, the *About the Ministry* page, the *External Exam Results* page, the *Grade 4 Literacy and Numeracy
-Tests* page, and the page the address `moey.gov.jm/minister/` resolves to.
+It is also a register that writes its own name three different ways, and the three are not scattered — they
+divide by where on the page they sit.
+
+Five pages were read in served text at this desk on 9 December 2026, four times each, the fourth reading at
+a second desk: the front page, *About the Ministry*, *External Exam Results*, *Grade 4 Literacy and Numeracy
+Tests*, and the page `moey.gov.jm/minister/` resolves to. Even the shared date is not written the same way
+twice: the four interior pages print *December 8, 2026* under a heading *Latest Posts*, and the front page,
+which has no such heading, prints *December, 8 2026*.
 
 ## Three names, divided by function
 
@@ -112,20 +115,22 @@ occurrences is the masthead rule reading *Government of Jamaica · Ministry of E
 Information*, or the page title that repeats it. Where the register writes a sentence about itself, it uses
 one of the other two.
 
-The division is visible in what each name is used to say. The front page describes its own structure twice
-with the third form — *The Education Division of the Ministry of Education and Youth has direct
-responsibility for all public education institutions across the island*, and *The Youth Division of the
-Ministry of Education and Youth comprises the Youth & Adolescents Policy Division* — and writes its news
-items in the second — *The Ministry of Education, Skills, Youth and Information has underscored that as the
-demand for special education grows*. The *External Exam Results* page opens in the third.
+The division is visible in what each name is used to say. The front page describes its own structure in the
+third form — *The Education Division of the Ministry of Education and Youth has direct responsibility for
+all public education institutions across the island* — and writes its news in the second: *The Ministry of
+Education, Skills, Youth and Information has underscored that as the demand for special education and
+related services continues to grow*. The *External Exam Results* page opens in the third.
 
 These counts are over **body text with the page furniture separated out first**, and the separation is not
-a nicety. The *External Exam Results* page carries a related-content block whose contents change between
-requests: in one of three readings it added a paragraph about the Youth and Adolescents Policy Division,
-which carries the third name, and the page's count of that name went from one to two. The sentence the page
-is about — its opening line — gave one occurrence in all three readings. A count taken once over everything
-the page serves is not a count this desk could reproduce an hour later, and it would not have been wrong in
-a way anybody could see.
+a nicety. This register serves a related-content block whose contents change between requests, and that
+block carries the third name. On the *External Exam Results* page it appeared in one reading of four, in a
+paragraph about the Youth and Adolescents Policy Division, and took that page's count of the third name
+from one to two. On the `/minister/` page it appeared in a different reading, in a paragraph about the
+Human Resource Management and Administration Division, and took that page's count from zero to one. The
+sentences the pages are *about* did not move in any reading.
+
+So a count taken once over everything one of these pages serves is not one this desk could reproduce an
+hour later. Only the body is a stable operand.
 
 ## One office, three renderings
 
@@ -195,10 +200,14 @@ Jamaica's legal instruments were not read for this piece and no source outside t
 so there is nothing here that could adjudicate. The ministry's own acronym, **MOESYI**, appears on all five
 pages and belongs to the masthead form — the one that appears in no body.
 
-What is reportable is the shape: a live public register, publishing daily, in which the name on the
-masthead, the name in the news, the name in the administration and the name at the address marked
-*minister* are four different things, and the oldest of them is the one a reader looking for this year's
-examination results will find at the top of the page that is supposed to hold them.
+What is reportable is the shape. A live public register, publishing daily, writes its own name one way on
+the masthead of every page, a second way when it writes news about itself, and a third way when it
+describes its own divisions — and the third is the one at the top of the page that publishes examination
+results, above a document from 2021. The address marked *minister* resolves to that same third name, in an
+item from 2022.
+
+Nothing here says what the ministry ought to have published, or when. Three of its own names, four counting
+the historical one, and the dates each of them travels with: that is the whole of it.
 
 
 ---
@@ -212,10 +221,12 @@ examination results will find at the top of the page that is supposed to hold th
   re-read and there are FOUR** — the body's 2021 download, the page's own June 2022 modification, the
   navigation's 2023 eBooks and the sidebar's 8 December 2026 posts. The section heading said three and the
   sentence under it said four, inside one draft; the heading and the dek were corrected to four.
-- **body** — **1,307 words** whole-body by whitespace split including both tables, **the method stated
-  because the Argentina row's 1,373 is not reproducible by any method this desk can name.** It was 1,265
-  and inside the brief's 1,000 to 1,300 ask when the body was finished; the date-format correction below
-  added 42, so it is now **7 over**, and the 7 are a register reading. *An envelope protects the reader from
+- **body** — **1,398 words** whole-body by whitespace split including both tables, **the method stated
+  because the Argentina row's 1,373 is not reproducible by any method this desk can name.** The trail, kept
+  because each step was a correction and not a drift: **1,265** at hand-off and inside the brief's 1,000 to
+  1,300 ask; **1,307** after the date-format correction; **1,574** after cell 3's four repairs; **1,398**
+  after cell 3 compressed its own prose by 176 words rather than cut a register reading. So it is **98
+  over**, declared, and under two-thirds of the Brunei overrun taken on the same principle. *An envelope protects the reader from
   padding; it does not outrank a register* — the Brunei precedent at a twentieth of its size.
 - **Two tables.** If either will not render as prose in Arabic, **both editions carry both as prose** (the
   Hong Kong precedent).
