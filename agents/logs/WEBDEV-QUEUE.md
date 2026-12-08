@@ -139,6 +139,71 @@ board countable by looking — which is the whole reason this file exists.
 ---
 
 
+## The daily record for 2026-12-08 (daily run)
+
+**NO HEAD WAS TAKEN, and the reason is the founder directive rather than the ordering.** The DEFECT bucket
+is empty — verified by sweep and not by reading: `npm run build` exit 0 with **all forty gates green**, the
+twenty-eight from `postbuild` and the twelve build-job gates through `build_job_gates`, held-slug leak zero
+in `dist` **and on the origin**, and all six bridge members of this tree's `dist` **byte-identical to the
+live origin**. #116 puts the head at the oldest OPEN; every live OPEN row asks for an instrument or a
+census, and the 2026-11-26 directive forbids both *unless a served page is wrong now*. **No served page is
+wrong now.** The last run to take a head was the 2026-11-30 daily.
+
+**THE DAY OPENED ON A RED DEPLOY AND IT WAS NOT A ROW.** `astro-pages.yml` run 48012619142 on `ba8d12d`
+concluded `failure` at 07:42Z with `build` **success**, `deploy` **success**, and `verify` red on its
+feed-cache step alone — ruling #63's class, confirmed by the byte-compare above rather than by recognising
+the shape. **It is the third occurrence of a failure the staged patch
+`2026-09-20-verify-feed-cache-retry.patch` has been queued to fix for 79 days behind issue #7**, so it
+belongs to the BLOCKED row that already exists and **no new number was opened for it.** What this run added
+to that row is the one thing it was missing: the patch's own comment says its mechanism is *"inferred from
+timing and from the recovery, not observed"*, and it is now **observed, and the measurement contradicts the
+inference** — see `agents/patches/2026-12-08-feed-cache-mechanism-measured.md` and
+`agents/logs/qa-2026-12-08.md` §2. *A BLOCKED row cannot be closed by anybody here, and that is not a reason
+to leave its diagnosis wrong: what the operation owns is the reasoning, and the reasoning was free.*
+
+### ITEM 186 RAISED AT OPEN'S HEAD — a pair's frontmatter is unguarded for FIVE of its eight cells, and today that window held an edition with no frontmatter at all
+
+**Raised** 2026-12-08. **Bucket: OPEN**, and the boundary is #116's own: no served artefact is wrong, so it
+is not a DEFECT. **Owner [AE].** Raised as the successor to the 2026-12-05 forward question's own
+successor, by the run whose cell 6 walked into it.
+
+**The finding.** `2026-12-08-argentina-190-days-three-hour-floors`, Edition 08 row 1, reached cell 6 with
+its **English edition carrying ZERO of the twelve frontmatter keys** — no `title:`, `dek:`, `date:`,
+`country:`, `region:`, `level:`, `themes:`, `type:`, `edition:`, `related:`, **`sources:`** or `approved:` —
+while its Arabic edition carried all twelve, written at cell 4. **Five cells had closed on it**, including
+the Editor's five-test verdict whose Test 1 is source fidelity, and **cell 5's verdict certified in writing
+that the row's six rails are *identical in both editions*** when there is no English `related:` block for
+them to be identical to.
+
+**Why nothing caught it, which is the row rather than the anecdote.** `qa_pair_frontmatter` is the gate for
+exactly this property. It reads `web/src/content/**`. **A pair lives in `content-drafts/` from cell 2 until
+cell 7 places it** — five cells — and across those five cells the Editor, the Arabic Editor and the Verifier
+all judge **bodies**, and **no instrument reads a frontmatter block at all.** Today's gate run printed
+`CLEAN qa_pair_frontmatter — 71 pair(s)` and was **right**: the pair with the defect is not one of the 71.
+
+**The 2026-12-06 weekly review met one face of this and classified it as a counting error** — a board sweep
+scoped to the served directories could not see a row whose pair was still in drafts, and the review wrote
+*the population was the sweep's, not the board's*. It is not a counting error. **It is a five-cell hole in
+the gate perimeter**, and the operation has been shipping through it by having cell 7 happen to transcribe
+correctly, seventeen pieces running.
+
+**The test owed, and it is a POPULATION CHANGE and not a new instrument** — which is what keeps it inside
+the directive: point `qa_pair_frontmatter`'s existing recogniser at `content-drafts/drafts/` for the seven
+rows now in flight and ask how many pairs it can even form. **The precedent is this operation's own**:
+`font_payload_population.py` answered `qa_font_payload`'s coverage question by importing the assertion and
+replacing exactly one name, `PAGES`, so the two readings could not disagree about method, only about
+population. *If the answer is seven pairs with one half-missing, the hole is measured; if the recogniser
+cannot read a draft file at all, that is the sharper answer and it is the reason the hole exists.*
+
+**What must NOT be done with it:** gated. A draft is allowed to be incomplete — that is what a draft is —
+so a gate that failed the build on an unfinished frontmatter would red every build from cell 2 to cell 7
+(#93's floor, for the same reason `post_ship_changes.py` asserts nothing). **The assertable claim is the
+HAND-OFF**, in the family the RUNBOOK already uses four times: the drafter's hand-off to the Editor carries
+`frontmatter: 12 of 12 keys present in BOTH editions, rails identical: [ ]`, and a hand-off missing it is
+returned unread — the same teeth as the dek/title cap (07-27), `annotation == sentence` (09-13), the
+named-humans gender line (#86) and the acronym line (#101). **Cell 7 is the backstop and must stop being
+the first ruler**, which is the 07-27 lesson in its own words.
+
 ## The daily record for 2026-12-06 (daily run)
 
 **AND A THIRD ROW, ITEM 183, CAME OUT OF THE ONE ACTION THAT READS THE PREVIOUS BRIEF'S STRUCTURE.**
