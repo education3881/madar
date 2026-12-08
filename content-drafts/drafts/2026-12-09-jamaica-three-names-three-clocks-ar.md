@@ -83,8 +83,8 @@ either edition, and no view attributed to any official.
 
 وهو سجلٌّ يَكتُب اسمَه هو على ثلاثةِ أشكال، والثلاثةُ ليست متفرّقة — بل تَقسِم بحسبِ مَوضعِها من الصفحة.
 
-قُرِئت خمسُ صفحاتٍ نصًّا كما تُخدَم من هذا المكتب في التاسعِ من كانونَ الأوّل 2026، أربعَ مرّاتٍ كلُّ
-واحدةٍ، والقراءةُ الرابعةُ من مكتبٍ ثان: الصفحةُ الأولى، و«About the Ministry» أي عن الوزارة، و«External
+قُرِئت خمسُ صفحاتٍ نصًّا كما تُخدَم من هذا المكتب في التاسعِ من كانونَ الأوّل 2026، **ستَّ مرّاتٍ كلُّ
+واحدةٍ**، وكلُّ عددٍ أدناه ممّا **تتّفِق عليه ثلاثُ أدواتٍ استخراجٍ مختلفةِ البِنية**: مُجرّدٌ بالتعابير النمطيّة، ومشٍ لشجرةِ العناصر بالأحداث، وماسحٌ مكتوبٌ باليد لا يستعمل واحدًا منهما. والصفحاتُ هي الصفحةُ الأولى، و«About the Ministry» أي عن الوزارة، و«External
 Exam Results» أي نتائجُ الامتحاناتِ الخارجيّة، و«Grade 4 Literacy and Numeracy Tests» أي اختباراتُ القراءةِ
 والحسابِ للصفِّ الرابع، والصفحةُ التي يَنتهي إليها العنوانُ `moey.gov.jm/minister/`. وحتّى التاريخُ المشتركُ
 لا يُكتَب على وجهٍ واحدٍ مرّتَين: الصفحاتُ الداخليّةُ الأربعُ تَطبع «December 8, 2026» تحتَ عنوانٍ يقرأ
@@ -103,9 +103,9 @@ Exam Results» أي نتائجُ الامتحاناتِ الخارجيّة، و�
 
 **الاسمُ الذي يَلبسُه السجلُّ في صفحاتِه الخمسِ كلِّها لا يَظهر في متنِ واحدةٍ منها.** خمسٌ من وُرودِه الستِّ هي الترويسةُ، واحدةٌ في
 كلِّ صفحة، تحتَ سطرٍ مُفرَدٍ يقرأ «Government of Jamaica» — ولا **حرفَ فاصلًا بينَ الاثنَين**، والنقطةُ
-الوُسطى التي كتَبها هذا المكتبُ هناك أوّلَ مرّةٍ **لا تَظهر في أيٍّ من الصفحاتِ الخمس**. والسادسُ هو
+الوُسطى التي كتَبها هذا المكتبُ هناك أوّلَ مرّةٍ **لا تَظهر في ترويسةِ أيِّ صفحةٍ من الخمس**؛ والسجلُّ يستعملُها في الخمسِ كلِّها مرّةً واحدةً بالتمام، فاصلًا بين بندين في قائمةِ بنىً تحتيّةٍ على صفحةِ «About the Ministry». والسادسُ هو
 عنوانُ الصفحةِ الأولى نفسِها، ويقرأ «Ministry of Education, Skills, Youth & Information, Jamaica»؛ أمّا
-الصفحاتُ الداخليّةُ الأربعُ فتُعنوِن نفسَها بأسمائِها هي. وحيثَ يَكتُب السجلُّ جملةً عن نفسِه فهو يَستعمل أحدَ
+الصفحاتُ الداخليّةُ الأربعُ فتُعنوِن نفسَها بأسمائِها هي. وحيثُ يَكتُب السجلُّ جملةً عن نفسِه فهو يَستعمل أحدَ
 الشكلَين الآخَرَين.
 
 والقِسمةُ تُرى في ما يُقالُ بكلِّ اسم. الصفحةُ الأولى تَصِف بناءَها بالشكلِ الثالث — «The Education Division
@@ -117,10 +117,13 @@ grow». وصفحةُ «External Exam Results» تَفتتح بالشكلِ ال�
 
 وهذه الأعدادُ مأخوذةٌ على **المتنِ بعدَ فصلِ أثاثِ الصفحةِ عنه أوّلًا**، والفصلُ ليس تَرَفًا. فهذا السجلُّ
 يَخدُم كُتلةَ محتوًى مقترَحٍ تتغيّر بين طلبٍ وطلب، وتلك الكُتلةُ تَحمل الاسمَ الثالث. على صفحةِ «External
-Exam Results» ظهَر في قراءةٍ من أربع، في فقرةٍ عن شُعبةِ سياسةِ الشبابِ والناشئين، فنقلَ عددَ الاسمِ
+Exam Results» ظهَر في قراءةٍ من الستِّ، في فقرةٍ عن شُعبةِ سياسةِ الشبابِ والناشئين، فنقلَ عددَ الاسمِ
 الثالثِ على تلك الصفحةِ من واحدةٍ إلى اثنتَين. وعلى صفحةِ `/minister/` ظهَر في قراءةٍ أخرى، في فقرةٍ عن
-شُعبةِ إدارةِ الموارِدِ البشريّةِ والشؤونِ الإداريّة، فنقلَ عددَها هناك من صِفرٍ إلى واحدة. أمّا الجُملُ
-التي الصفحاتُ **عنها** فلم تتحرّك في قراءةٍ من القراءات.
+شُعبةِ إدارةِ الموارِدِ البشريّةِ والشؤونِ الإداريّة، فنقلَ عددَها هناك من صِفرٍ إلى واحدة. وعلى صفحةِ «About the Ministry»
+ظهَر في قراءةٍ سادسةٍ، حاملًا الجملةَ الأولى من صفحةِ «External Exam Results» إلى صفحةٍ عن تاريخِ
+الوزارة، فنقلَ عددَها من ثلاثٍ إلى أربع. **فثلاثٌ من الصفحاتِ الخمسِ رُئيت حتّى الآن تَخدُم الاسمَ
+الثالثَ في أثاثِها، في ثلاثِ قراءاتٍ مختلفة.** أمّا الجُملُ
+التي الصفحاتُ **عنها** فلم تتحرّك في قراءةٍ من الستِّ.
 
 فالعدُّ المأخوذُ مرّةً واحدةً على كلِّ ما تَخدُمه إحدى هذه الصفحاتِ ليس عددًا يَستطيع هذا المكتبُ أن يُعيدَه
 بعدَ ساعة. والمتنُ وحدَه مُعطًى ثابت.
@@ -214,7 +217,7 @@ Secondary Education Certificate (CSEC) Examination.» — أي إنّ وزارة
 | `country` / `region` / `level` / `themes` / `type` / `edition` | identical to the EN pair | a pair's non-prose frontmatter must agree (`qa_pair_frontmatter`) |
 | `related` | the same five slugs in the same order | the pair's rails must be identical in both editions |
 | `sources` | five entries, Arabic, same five URLs in the same order | every quoted Latin span re-checked against the served bytes after writing |
-| body | **1,309 words** by whitespace split over the whole body including its two tables | counted after the masthead repair, not estimated; the first writing of this row read 1,043 and was a figure composed from a pattern rather than counted, corrected within the cell |
+| body | **1,396 words** by whitespace split over the whole body including its two tables | counted after the masthead repair, not estimated; the first writing of this row read 1,043 and was a figure composed from a pattern rather than counted, corrected within the cell |
 
 ---
 
@@ -225,7 +228,7 @@ Secondary Education Certificate (CSEC) Examination.» — أي إنّ وزارة
    codepoint by codepoint, because three ASCII-folding defects were found in this run's own earlier cells.
 2. **Three of the four personal-name renderings are `PROVISIONAL`** and every one of the four carries its
    Latin form beside the Arabic, so no claim in this piece rests on a rendering.
-3. **The Arabic body is 135 words shorter than the English** (1,309 against 1,444), and both counts are by whitespace split over the whole body including its tables. Nothing was dropped: the English carries its
+3. **The Arabic body is 153 words shorter than the English** (1,396 against 1,549, both re-counted after cell 5's three repairs), and both counts are by whitespace split over the whole body including its tables. Nothing was dropped: the English carries its
    register counts inline in prose where the Arabic carries them in the same two tables, and Arabic states
    the same relation in fewer words. The Arabic gate should check the **claims**, not the length — the
    English body's claim inventory and this one's are intended to be identical, and the one place they

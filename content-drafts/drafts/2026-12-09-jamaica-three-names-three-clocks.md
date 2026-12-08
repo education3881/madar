@@ -84,9 +84,9 @@ falsified the central claim by one character. The two were separated and counted
 
 ---
 
-## Draft body — **1,444 words** by whitespace split over the whole body including its two tables, RE-COUNTED after cell 4's masthead repair
+## Draft body — **1,549 words** by whitespace split over the whole body including its two tables, RE-COUNTED after cell 5's three repairs
 
-*(It read 1,398 after cell 3. Cell 4's span check found the `·` in the masthead quotation to be fabricated — U+00B7 occurs **zero** times in the extracted text of any of the five pages — and the exact replacement costs **46 words**, taking the body from 98 over the brief's 1,300-word cap to **144 over**. The overrun is TAKEN rather than paid for by cutting the correction, which is the Brunei cell-7 precedent: an envelope does not outrank a repair to a quotation around text no register wrote.)*
+*(It read 1,398 after cell 3. **Cell 4's span check found the `·` in the masthead quotation to be FABRICATED** — the register puts no separator between `Government of Jamaica` and the ministry's name — and the exact replacement cost **46 words**. **Cell 5 then added 105 more, and one of its three repairs was to cell 4's own repair:** cell 4 had written that U+00B7 occurs *nowhere on any of the five pages*, and a third extractor at a sixth reading found it **once**, as a bullet separator in an infrastructure list on *About the Ministry*. The true claim — none in any masthead — is the one the body needs and is narrower than the one cell 4 wrote. *A count taken over a wider population than the claim requires can return a zero that is almost right and wrong as written.* Cell 5 also widened the rotating-furniture finding from two pages to THREE and replaced the reading count with the one three extractors agree on, so the body stands at **1,549 words, 249 over the brief's 1,300-word cap**. The overrun is TAKEN rather than paid for by cutting the corrections, which is the Brunei cell-7 precedent: an envelope does not outrank a repair to a quotation around text no register wrote.)*
 
 Jamaica's Ministry of Education keeps a register at `moey.gov.jm`, and it is a live site: all five pages
 read for this piece carry the date **8 December 2026**, the day before this reading. The page it keeps for
@@ -96,8 +96,10 @@ on the same day, which is why this is a reading of December 2026 and not a stand
 It is also a register that writes its own name three different ways, and the three are not scattered — they
 divide by where on the page they sit.
 
-Five pages were read in served text at this desk on 9 December 2026, four times each, the fourth reading at
-a second desk: the front page, *About the Ministry*, *External Exam Results*, *Grade 4 Literacy and Numeracy
+Five pages were read in served text at this desk on 9 December 2026, **six times each**, and every count
+below is one that **three structurally different extractors agree on**: a regular-expression stripper, an
+event-driven walk of the element tree, and a hand-rolled scanner that uses neither. The pages are the front
+page, *About the Ministry*, *External Exam Results*, *Grade 4 Literacy and Numeracy
 Tests*, and the page `moey.gov.jm/minister/` resolves to. Even the shared date is not written the same way
 twice: the four interior pages print *December 8, 2026* under a heading *Latest Posts*, and the front page,
 which has no such heading, prints *December, 8 2026*.
@@ -114,8 +116,9 @@ The first two differ by one word. *Ministry of Education and Youth* is a differe
 
 **The name the register wears on all five pages appears in the body text of none of them.** Five of its six
 occurrences are the masthead, one on each page, standing under a separate line reading *Government of
-Jamaica* — with **no separator character between the two**, and the middle dot this desk first wrote
-there appearing **nowhere on any of the five pages**. The sixth is the front page's own `<title>`, which
+Jamaica*, with **no separator character between the two**. The middle dot this desk first wrote there is in
+**no masthead on any of the five pages**; the register uses one exactly once in all five, as a bullet
+separator in an infrastructure list on *About the Ministry*. The sixth is the front page's own `<title>`, which
 reads *Ministry of Education, Skills, Youth & Information, Jamaica*; the four interior pages title
 themselves by their own names. Where the register writes a sentence about itself, it uses
 one of the other two.
@@ -128,11 +131,14 @@ related services continues to grow*. The *External Exam Results* page opens in t
 
 These counts are over **body text with the page furniture separated out first**, and the separation is not
 a nicety. This register serves a related-content block whose contents change between requests, and that
-block carries the third name. On the *External Exam Results* page it appeared in one reading of four, in a
+block carries the third name. On the *External Exam Results* page it appeared in one of the six readings, in a
 paragraph about the Youth and Adolescents Policy Division, and took that page's count of the third name
 from one to two. On the `/minister/` page it appeared in a different reading, in a paragraph about the
-Human Resource Management and Administration Division, and took that page's count from zero to one. The
-sentences the pages are *about* did not move in any reading.
+Human Resource Management and Administration Division, and took that page's count from zero to one. And on
+*About the Ministry* it appeared in a sixth reading, carrying the *External Exam Results* page's own opening
+sentence onto a page about the ministry's history, and took that page's count from three to four. **Three of
+the five pages have now been seen serving the third name in furniture, in three different readings.** The
+sentences the pages are *about* did not move in any of the six.
 
 So a count taken once over everything one of these pages serves is not one this desk could reproduce an
 hour later. Only the body is a stable operand.
