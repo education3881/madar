@@ -1,0 +1,203 @@
+# EN draft — `2026-12-08-argentina-190-days-three-hour-floors`
+
+**Cell 2. Content Creator, 2026-12-08 (Asia/Dubai), EVENING content run.** Brief:
+`content-drafts/briefs/2026-12-08-argentina-190-days-three-hour-floors-brief.md`. Edition 08, Latin
+America and public education. **Not for the collection: the pair enters `web/src/content/` at cell 7.**
+
+---
+
+## Hand-off: what cell 2 did before it wrote a sentence
+
+**THE BRIEF'S FIRST INSTRUCTION WAS TO RE-FETCH, AND IT PAID FOR ITSELF TWICE.** All three readings in the
+brief were first readings. Re-fetched today over fresh connections:
+
+| register | reading 1 | reading 2 | reproduces? |
+|---|---|---|---|
+| the assembly item, `/noticias/nuevo-consejo-federal-de-educacion` | 200, 38,308 B | 200, 38,308 B | **YES**, sha256 `69bb2c67dbbf7c30f71ea09e…` identical |
+| the education apex, `/capital-humano/educacion` | 200, 52,054 B | 200, 52,054 B | **the LENGTH reproduces and the DIGEST does not** |
+
+**THE SECOND ROW IS AN INSTRUMENT FINDING AND IT IS PROVED IN BOTH DIRECTIONS.** The apex page was fetched
+**five** times today and returned **five different whole-page digests at an identical 52,054 bytes every
+time.** The cause was isolated by subtraction rather than guessed: the page carries two Cloudflare
+email-obfuscation payloads — a `data-cfemail` attribute and an `/cdn-cgi/l/email-protection#` fragment —
+**re-keyed on every request with a different key of the same length**, so the length cannot move.
+**Normalise those two tokens out and all five fetches collapse to ONE digest, `ea400bcffac3794cfe64…`** —
+108 differing byte positions in a 183-byte span, and not one byte different anywhere else.
+
+*So for this register a whole-page digest is not a handle and a byte length is not a warning: the length is
+stable precisely because the obfuscation is. The honest handle is a digest over the served text with the CDN
+payload normalised away, and that is what this piece cites.* Recorded here rather than in the body: it is a
+fact about reading the register, not about Argentine schooling.
+
+**And one prohibition in the brief was discharged by checking rather than by obeying.** The brief said *cell
+6 must CHECK whether the resolution has been published, because that is the one thing about this row the
+world can change.* **The item is dated 2026-11-06 and promises the resolution *se publicará en diciembre* —
+and December arrived eight days ago.** So the check could not wait for cell 6 and was done here. **What it
+found is in the body, and what it did NOT find is stated as five paths asked rather than as an absence.**
+
+---
+
+## Draft body — 1,223 words
+
+On 6 November 2026 Argentina's Ministry of Capital Humano published a note on the 157th assembly of the
+**Consejo Federal de Educación**, the body through which the national government and the provinces agree
+education policy. The assembly met at the seat of the Secretaría de Educación with *los titulares de las
+carteras provinciales* — the heads of the provincial portfolios — and it approved, among other things, the
+resolution for the 2027 school year's calendar.
+
+The resolution itself was not published with the note. *Se publicará en diciembre*, the register says: it
+will be published in December.
+
+What the note does publish is the floor the resolution will carry, and the floor is stated in two units at
+once:
+
+> Las jurisdicciones deberán garantizar calendarios anuales que contemplen 190 días de clase o su
+> equivalente como piso mínimo de 760 horas reloj para nivel primario, 570 horas para nivel inicial y 900
+> horas para nivel secundario.
+
+The jurisdictions are to guarantee annual calendars providing for **190 days of class, or their
+equivalent**, as a minimum floor of **760 clock hours** for primary level, **570 hours** for the initial
+level, and **900 hours** for secondary.
+
+## The division
+
+*Días de clase* and *horas reloj* are two units for one quantity, and the sentence gives the conversion
+itself: 190 days, or the equivalent in hours. So the equivalence can be checked, and it is one division.
+
+| level | hour floor | divided by 190 days |
+|---|---|---|
+| inicial | 570 | **3 hours** exactly |
+| primario | 760 | **4 hours** exactly |
+| secundario | 900 | **4.7368…** hours |
+
+Two of the three floors are exactly 190 school days at a whole number of hours a day. The third is not: 190
+days at five hours would be 950, and the secondary floor is fifty hours below that.
+
+The register gives no reason for it. It names no earlier figure the 900 replaces, does not say the three
+floors were set by one method, and does not say what a secondary school day is expected to be. This
+publication therefore reports the arithmetic and the silence, and offers no explanation for the third
+number — not a rounding, not a compromise, not a carry-over. The three quotients above are derived here from
+the register's own four figures and from nothing else.
+
+## What the calendar the register does publish looks like
+
+The only school calendar on the register is the previous year's, and it is a different kind of document
+altogether. The page for the **2026** calendar carries *fechas de inicio, receso invernal y finalización de
+clases en todas las provincias y en la Ciudad Autónoma de Buenos Aires* — start dates, winter recess and end
+of classes, province by province — under the line *Información suministrada por las jurisdicciones*,
+information supplied by the jurisdictions.
+
+**It states no day count and no hour floor at all.** The strings 190, 180, *días de clase* and *horas reloj*
+each occur zero times on it, counted over its whole served text at this desk. So the published calendar is a
+table of dates the provinces supplied, and the thing approved in November is a floor the provinces must
+meet — two different instruments, and only the older one is on the register today.
+
+Five paths were asked for the 2027 resolution on 8 December, and here is exactly what each returned.
+`/educacion` answers **301**, permanently redirected, with a `Location` header naming
+`/capital-humano/educacion`. That apex answers **200**. `/educacion/consejofederal`, the Federal Council's
+own secretariat page, answers **200 with no redirect at all** — still under the old prefix — while
+`/capital-humano/educacion/consejofederal`, the same page under the new one, answers **404**. And
+`/educacion/consejofederal/calendario-escolar-2026` answers **301** into the new prefix.
+
+So one of the two children moved with the parent and the other did not, and the new prefix returns 404 for
+the one that stayed. None of the five paths carried a 2027 resolution. **That is a statement about five
+paths asked on one afternoon and not a claim that the resolution is unpublished**: this publication does not
+know where else it may sit, and a path that does not answer is a fact about the asking.
+
+## One programme, two names
+
+The same assembly approved the continuation of a programme for lengthening the school day, and the register
+calls it two different things on two of its own pages.
+
+The assembly note writes *Hacia la universalización de la jornada completa o extendida* — towards the
+universalisation of the full or extended day — and says the new phase from 2027 will turn the concept of
+*tiempo extendido* into *tiempo estratégico*, strategic time, with the additional hours used for literacy
+and mathematics learning.
+
+The Federal Council's own secretariat page, listing what it coordinates, writes *Programa Hacia la
+Universalización de la Jornada Extendida - Una Hora Más* — towards the universalisation of the extended
+day, **One More Hour**.
+
+Counted over the served text of both pages: the first form occurs once on the assembly note and zero times
+on the council page; the second occurs once on the council page and zero times on the assembly note. The
+overlap is empty. One of the two names drops *completa*, the full day, and the other adds a quantity — one
+hour — that the first does not mention.
+
+## What else the assembly did, and what this piece will not say about it
+
+The note lists more. The assembly approved unanimously a new normative framework for the Modalidad de
+Educación Especial, whose first stated axis is that *se elimina de forma definitiva la certificación
+diferenciada* — differentiated certification is definitively eliminated — for students with disabilities who
+attend ordinary schools, with graduation and titling accredited by the institution the student actually
+attends. That is a substantial instrument and it is not this piece's subject; it is reported here as the
+same assembly's other unanimous act and nothing more.
+
+Ministers and officials also *trabajaron sobre los avances* — worked on the progress — of the Plan Nacional
+de Alfabetización and the Compromiso Federal por la Matemática. The register reports that a discussion
+happened and gives no figure from it, so neither does this publication. The note also records reference
+frameworks approved for technical and vocational qualifications, a strategic plan for the national
+educational information system, and the state of budget execution.
+
+## Who is named
+
+Two people are named on the register with their posts, in the present tense, and no view on any figure is
+attributed to either.
+
+**Carlos Horacio Torrendell** is the **Secretario de Educación**, named with a photograph and a line that
+reads *Doctor en Educación y profesor de Política Educativa e Historia de la Educación*. **José Manuel
+Thomas** is **Secretario General del Consejo Federal de Educación**, described as a *Licenciado en
+Tecnologías Educativas* who was director general of schools of the Province of Mendoza between 2019 and
+2023.
+
+Argentina's education ministry is not a ministry. It is a Secretaría inside the **Ministerio de Capital
+Humano**, and the register proves it rather than stating it: the address `/educacion` returns a permanent
+redirect to `/capital-humano/educacion`, measured today in one hop.
+
+The provincial ministers are named in the note only as a group. This piece names none of them, because the
+register names none of them.
+
+---
+
+## Fields, counted before they were written
+
+- **title** — *A hundred and ninety days, and the floor that is not a round number* · **67 of 100** code
+  points, counted (**not** the 63 first written here).
+- **dek** — *Argentina's Federal Council approved a 2027 school calendar as 190 days or an equivalent floor
+  in clock hours. Two of the three levels divide exactly and the third does not.* · **173 of 200** code
+  points, counted (**not** the 188 first written here).
+- **body** — **1,223 words** counted over everything, **1,146** with the three-level table and the block
+  quotation excluded, inside the brief's 1,000 to 1,300 ask on both readings. *The material would have
+  supported more and the ceiling was respected: the redirect matrix and the two programme names are each
+  stated once and not developed.* **This line read 1,287 until it was counted, and the draft had asserted
+  the figure in two places before any instrument produced it** — an estimate wearing a measurement's
+  clothes, in a draft whose own subject is a division. Both occurrences repaired from the count.
+- **Spanish spans carried in Spanish with diacritics intact** — *días*, *mínimo*, *Educación*,
+  *Alfabetización*, *Matemática*, *N.° 157* — the Uruguay flip's lesson, where an English annotation had
+  folded the diacritics out of its Spanish.
+- **One table, the three-level one.** If it will not render as prose in Arabic, both editions carry it as
+  prose.
+
+## For cell 3, stated rather than hidden
+
+0. **THREE FIELD MEASUREMENTS IN THIS FILE WERE WRITTEN BEFORE THEY WERE TAKEN AND ALL THREE WERE WRONG** —
+   the word count in two places (1,287 against a true 1,223), the title length (63 against 67) and the dek
+   length (188 against 173). Repaired from the counts in the same cell, and recorded rather than quietly
+   corrected, because the brief's own instruction was to count the dek **before** writing it and this draft
+   did the opposite and then asserted the result. *Every one of the three errors was in the SAFE direction
+   by luck and not by method: the title and dek came in under their caps anyway.* No figure in the BODY was
+   estimated — all four register figures are quoted and all three quotients are divisions shown.
+
+1. **Every figure in this draft comes from one sentence of one register, and the three quotients are
+   derived.** The division is shown in the body. Nothing is composed from a pattern.
+2. **The brief forbade explaining the 900 and the draft does not.** Please check the paragraph beginning
+   *The register gives no reason* against that prohibition specifically — it is the one place a sentence
+   could drift.
+3. **The five-path result is written as five paths asked.** Please check it has not become an absence
+   claim anywhere, which is #163's direction.
+4. **No count of Argentina's jurisdictions appears in this draft**, in any form, because no register read
+   today states one. The word used is *las jurisdicciones*, the register's own.
+5. **The special-education framework is one paragraph and is handed to Edition 09**, whose theme it is.
+6. **One defect in the register's own served text was seen and deliberately NOT used:** the note's
+   special-education section carries *articulación fl uida* — the word *fluida* broken by a space, a
+   ligature artefact in the served bytes. It belongs to the section this piece declines, so it is recorded
+   for the Edition 09 run rather than spent here.
