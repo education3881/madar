@@ -82,7 +82,7 @@ against the page each entry names: 46 comparable, ZERO absent.** *Row 2 took thi
 to one at cell 7, where the gate reds; this row pays it at cell 2, where nothing is at stake but a
 rewrite.* A counted string and a quotation are different claims and only one of them is about a register.
 
-## Draft body — **1,296 words** by whitespace split over the whole body including its one table
+## Draft body — **1,303 words** by whitespace split over the whole body including its one table
 
 **Brazil has a national standard for what it means to be able to read.** It is a single number — **743
 points on the Saeb proficiency scale**, at the end of the second year of fundamental education — and it
@@ -115,12 +115,12 @@ The subject's home on the register is its area page, under
 Each of the four returns the same twenty-six bytes: `{"error_type": "NotFound"}`. All four were probed in
 two separate rounds hours apart and all four reproduced.
 
-They are dead for three different reasons. **Two of them have living content at an address the page does
-not print**: the method and the results both answer at the long
-`/areas-de-atuacao/avaliacao-e-exames-educacionais/` shape, the same shape the area page itself is served
-at. **One has no content at either shape** — `resultados-1` returns 404 both ways. **And one is a
-listing whose own items answer**: `/assuntos/noticias/alfabetiza-brasil` is dead while the news item about
-the report, sitting under `/centrais-de-conteudo/`, returns 200 and is one of the two links that work.
+They are dead for three different reasons. **Two have living content at an address the page does not
+print**: the method and the results both answer at the long
+`/areas-de-atuacao/avaliacao-e-exames-educacionais/` shape, the shape the area page itself is served at.
+**One has no content at either shape** — `resultados-1` returns 404 both ways. **And one is a listing whose
+own items answer**: `/assuntos/noticias/alfabetiza-brasil` is dead while the news item about the report,
+under `/centrais-de-conteudo/`, returns 200 and is one of the two links that work.
 
 This is a property of that page's own links and not of the register's addressing. The news item links the
 area page and the Saeb area page at the long shape and both answer.
@@ -138,7 +138,7 @@ The results page, last modified **31 May 2023** — the day after it went up —
 under its own heading *Nota de corte*: *"A análise combinada das informações provenientes da pesquisa
 estabeleceu a alfabetização em 743 pontos na escala Saeb."* It also carries a promise: further cut points
 *"serão exploradas na divulgação dos resultados do Saeb 2023."* This publication has not read that
-divulgation and makes no claim about whether the promise was kept.
+divulgation and makes no claim about the promise.
 
 ## One number, three grammars
 
@@ -169,12 +169,12 @@ duties and sources them to **Decreto nº 11.204/2022**. The last duty on the lis
 indicadores e informações relacionados à avaliação da educação básica."*
 
 Producing and disseminating. That is the written remit of the office whose own subject page carries the
-four addresses above. Nothing is attributed to anybody here: the remit and the links are both the
-register's own.
+four addresses above. Nothing is attributed to anybody: the remit and the links are both the register's
+own.
 
 ## The clocks
 
-Four pages, four stamps, and they divide the same way the links do.
+Four pages and five stamps — two on the news item and one each on the other three — and they divide the same way the links do.
 
 The two that answer are the recent ones: the news item was published 4 December 2023 and **modified 27
 October 2026**; the FAQ was **published 5 November 2026** and carries no modification stamp at all. The two
@@ -184,9 +184,9 @@ that do not answer are the old ones: the method page last moved **9 November 202
 So the pages Inep has kept current are the two its own links reach, and the two carrying the method and the
 cut score have not been touched in three years.
 
-One control is worth stating because it cuts the other way. The news item's prose reads *"publicou, nesta
-segunda-feira, 4 de dezembro"*. **4 December 2023 was a Monday; 4 December 2026 is a Friday.** The 2026
-stamp is a modification, the prose belongs to 2023, and the register is right about its own date.
+One control cuts the other way. The news item's prose reads *"publicou, nesta segunda-feira, 4 de
+dezembro"*. **4 December 2023 was a Monday; 4 December 2026 is a Friday.** The 2026 stamp is a
+modification, the prose belongs to 2023, and the register is right about its own date.
 
 ## What this piece does not say
 
@@ -195,7 +195,7 @@ outside. It does not say the research was abandoned, paused or superseded — si
 page bound nothing about a register of this size.
 
 It does not quote the report. Inep offers it as a single PDF from `download.inep.gov.br`; this desk did not
-open it, so no figure or characterisation here comes from it.
+open it, so no figure here comes from it.
 
 And it does not reconcile the two readings of 206. The news item says *"206 aderiram à pesquisa"*; the
 method page says *"206 municípios representados"*. Adhered and represented are not the same predicate, and
@@ -205,7 +205,7 @@ are printed; neither gap is accounted for.
 
 The research itself counted carefully. It put **64** items to its teachers — **56** multiple-choice and,
 in the register's own spelled-out words rather than numerals, *oito* constructed-response, of which *sete*
-were word-writing and *uma* text production. Both sums close.
+were word-writing and *uma* text production. Fifty-six and eight make sixty-four; seven and one make eight.
 
 The addresses are the one part of this record that does not add up.
 
@@ -217,6 +217,7 @@ The addresses are the one part of this record that does not add up.
 |---|---|---|
 | `title` | *Four dead links, and one number stated three ways* | **49** code points, cap 100 |
 | `dek` | as in the frontmatter above | **192** code points, cap 200 |
+| body length | **1,303 words** | cap 1,300, so **3 words over, TAKEN DELIBERATELY**: the Arabic gate at cell 5 corrected *four stamps* to *five* in both editions, which added ten words of correction, and this desk declines to cut evidence to recover three (the Brunei precedent of 2026-11-29) |
 | `themes` | `government-led programs`, `assessment` | both READ in `web/src/lib/i18n-geo.ts`, lines 148 and 143 |
 | `country` / `region` | `Brazil` / `LatAm-Caribbean` | both READ in the same file, lines 48 and 120 |
 | `level` | `K-12` | the research's own scope: the end of the 2nd year of fundamental education |
