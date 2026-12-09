@@ -9458,6 +9458,394 @@
    "state": "walled"
   },
   {
+   "url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/alfabetiza-brasil",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:21605",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Alfabetiza Brasil",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Publicado em 05/11/2026 11h40",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "A pesquisa subsidiou a definição de 743 pontos na escala de proficiência do Saeb como o ponto de corte do padrão naciona",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "O que significa atingir 743 pontos? Significa alcançar o padrão nacional utilizado para caracterizar o estudante como al",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Onde consultar os resultados e publicações? Os documentos estão disponíveis na área de resultados do Alfabetiza Brasil, ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "área de resultados",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "three share buttons and its own address",
+     "verdict": "absent"
+    },
+    {
+     "token": "O Alfabetiza Brasil é uma prova aplicada todos os anos? Não. O Alfabetiza Brasil foi uma pesquisa realizada em 2023 para",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Ele não deve ser confundido com a Avaliação da Alfabetização realizada desde 2019 pelo Saeb e posteriormente, também, pe",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "ألفابيتيزا برازيل",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "أزرارَ المشاركةِ الثلاثةَ وعنوانَها",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/alfabetiza-brasil",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:18152",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ألفابيتيزا برازيل",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/alfabetiza-brasil/a-pesquisa",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:20458",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Publicado em 30/05/2023 16h54",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Atualizado em 09/11/2023 12h29",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "A Pesquisa Alfabetiza Brasil foi realizada pelo Inep para determinar o ponto de corte que indica a alfabetização de uma ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "A primeira etapa foi aplicada entre 15 e 23 de abril, quando Inep e Ministério da Educação (MEC) consultaram professoras",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Método de análises por juízes, denominado Angoff",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Características da aplicação: 251 professoras alfabetizadoras. 206 municípios representados. Aplicações concentradas em ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Segunda etapa reuniu nos dias 22 e 23 de maio, em Brasília/DF, especialistas da área de alfabetização para analisar os r",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "representantes das organizações de gestores públicos da educação (Consed e Undime)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/alfabetiza-brasil/resultados",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:19709",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Publicado em 30/05/2023 16h53",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Atualizado em 31/05/2023 10h19",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "A análise combinada das informações provenientes da pesquisa estabeleceu a alfabetização em 743 pontos na escala Saeb",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "As definições de pontos de corte adicionais, que permitirão aprimorar a informação sobre o cenário da alfabetização no B",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Criança alfabetizada",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Os estudantes estão alfabéticos. Leem pequenos textos, formados por períodos curtos e localizam informações na superfíci",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/alfabetiza-brasil/inep-publica-relatorio-da-pesquisa-alfabetiza-brasil",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:22946",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Inep publica relatório da pesquisa Alfabetiza Brasil",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Publicado em 04/12/2023 18h29",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Atualizado em 27/10/2026 15h15",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "publicou, nesta segunda-feira, 4 de dezembro",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "a pesquisa concluiu que a referência que distingue estudantes alfabetizados e não alfabetizados é o ponto 743 da escala ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "O Inep selecionou, para participar da primeira etapa da pesquisa, uma amostra composta por 341 professoras alfabetizador",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Dos 291 municípios convidados, 206 aderiram à pesquisa, o que resultou na participação efetiva de 251 professoras alfabe",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Os docentes analisaram um conjunto de 64 itens elaborados em atendimento à Matriz de Referência de língua portuguesa do ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Entre eles, 56 eram itens objetivos, de múltipla escolha",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Os outros oito eram itens de resposta construída: sete de escrita de palavra e uma de produção textual",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/avaliacao-da-alfabetizacao/brasil-e-20-unidades-da-federacao-alcancam-meta-de-alfabetizacao",
    "pieces": [
     "2026-06-25-brazil-crianca-alfabetizada:en",
@@ -9493,6 +9881,158 @@
      "token": "البرازيل و20 وحدة اتحادية تبلغ هدف الإلمام بالقراءة",
      "verdict": "script-mismatch",
      "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/composicao/diretoria-de-avaliacao-da-educacao-basica/competencias",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:19141",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Publicado em 21/07/2020 11h46",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Atualizado em 08/04/2026 17h04",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Decreto nº 11.204/2022",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Produzir e disseminar indicadores e informações relacionados à avaliação da educação básica",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Apoiar os Estados, o Distrito Federal e os Municípios no desenvolvimento de projetos e de sistemas de avaliação da educa",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Realizar as avaliações comparadas, em articulação com instituições nacionais e organismos internacionais",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/composicao/quem-e-quem",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:40673",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Manuel Fernando Palacios da Cunha e Melo",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Presidente do Inep",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Ricardo Magalhaes Dias Cardozo",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Eduardo Carvalho Sousa",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Diretor de Avaliação da Educação Básica",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Waleska Karinne Soares Coutinho Souto",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Publicado em 21/07/2020 09h54",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Atualizado em 19/03/2024 17h12",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
     }
    ],
    "state": "confirmed"

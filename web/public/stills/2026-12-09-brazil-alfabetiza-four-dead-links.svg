@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="One upright rule with six horizontal lines leaving it. Two run the whole way and end on an ink tick. Four stop short at the same place. Two of the four short lines have an orange tick standing in the far column they never reach; the other two have nothing there at all.">
+  <desc>A paper-cream page in ink. One upright ink rule stands at x = 200, four hundred and thirty-two pixels tall from y = 84 to y = 516. Six horizontal lines leave it rightward at equal intervals of seventy-two pixels, at y = 120, 192, 264, 336, 408 and 480. The top two are long: each runs eight hundred pixels to x = 1000 and ends there on a short upright ink tick twenty-eight pixels tall. The lower four are short: each runs three hundred and sixty pixels and stops at x = 560, leaving four hundred and forty pixels of empty page between its end and the column where the long lines finish. In that far column, on the rows of the third and fourth lines only, stands a warm kiln-orange upright tick of exactly the same twenty-eight-pixel height as the ink ticks, at x = 1000 — so the orange marks are separated from the short lines that should have reached them by the full four hundred and forty pixels. The fifth and sixth rows carry nothing whatever in that column. The orange is heavier in stroke than any ink line, it is the only colour on the page, and no orange mark touches any line. Every tick in the drawing is the same height, so what distinguishes a reached end from an unreached one is which line arrives, never the size of the mark. Nothing is labelled and there are no numerals anywhere.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <line x1="200" y1="84" x2="200" y2="516" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="200" y1="120" x2="1000" y2="120" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="200" y1="192" x2="1000" y2="192" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="200" y1="264" x2="560" y2="264" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="200" y1="336" x2="560" y2="336" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="200" y1="408" x2="560" y2="408" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="200" y1="480" x2="560" y2="480" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="1000" y1="106" x2="1000" y2="134" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="1000" y1="178" x2="1000" y2="206" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="1000" y1="250" x2="1000" y2="278" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="1000" y1="322" x2="1000" y2="350" stroke="#D94F2A" stroke-width="3.2"/>
+</svg>

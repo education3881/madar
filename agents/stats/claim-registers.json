@@ -3663,6 +3663,66 @@
    "state": "archived"
   },
   {
+   "url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/alfabetiza-brasil",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2026-11-18",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/alfabetiza-brasil",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2026-12-05",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/alfabetiza-brasil/a-pesquisa",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2026-11-17",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/alfabetiza-brasil/resultados",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2024-04-14",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/alfabetiza-brasil/inep-publica-relatorio-da-pesquisa-alfabetiza-brasil",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2026-02-11",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/noticias/avaliacao-da-alfabetizacao/brasil-e-20-unidades-da-federacao-alcancam-meta-de-alfabetizacao",
    "pieces": [
     "2026-06-25-brazil-crianca-alfabetizada:en",
@@ -3671,6 +3731,30 @@
    "observed": "2026-11-28",
    "archived": true,
    "snapshot": "2026-03-26",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/composicao/diretoria-de-avaliacao-da-educacao-basica/competencias",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2026-12-08",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.gov.br/inep/pt-br/composicao/quem-e-quem",
+   "pieces": [
+    "2026-12-09-brazil-alfabetiza-four-dead-links:en",
+    "2026-12-09-brazil-alfabetiza-four-dead-links:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2026-08-07",
    "archive_note": "200",
    "state": "archived"
   },

@@ -82,7 +82,7 @@ against the page each entry names: 46 comparable, ZERO absent.** *Row 2 took thi
 to one at cell 7, where the gate reds; this row pays it at cell 2, where nothing is at stake but a
 rewrite.* A counted string and a quotation are different claims and only one of them is about a register.
 
-## Draft body — **1,364 words** by whitespace split over the whole body including its one table *(1,303 at cell 5; cell 6 added 61 words of correction)*
+## Draft body — **1,368 words**, counted at cell 7 on the SERVED segment *(1,303 at cell 5; cell 6 added 65 words of correction)*
 
 **Brazil has a national standard for what it means to be able to read.** It is a single number — **743
 points on the Saeb proficiency scale**, at the end of the second year of fundamental education — and it
@@ -222,7 +222,7 @@ The addresses are the one part of this record that does not add up.
 |---|---|---|
 | `title` | *Four dead links, and one number stated three ways* | **49** code points, cap 100 |
 | `dek` | as in the frontmatter above | **192** code points, cap 200 |
-| body length | **1,364 words** at the close of cell 6, from 1,303 at cell 5 | cap 1,300, so **64 words over, TAKEN DELIBERATELY**: the Arabic gate at cell 5 corrected *four stamps* to *five* in both editions, which added ten words of correction, and this desk declines to cut evidence to recover three (the Brunei precedent of 2026-11-29) |
+| body length | **1,368 words**, the SERVED segment counted at cell 7, from 1,303 at cell 5 | cap 1,300, so **68 words over, TAKEN DELIBERATELY**: the Arabic gate at cell 5 corrected *four stamps* to *five* in both editions, which added ten words of correction, and this desk declines to cut evidence to recover three (the Brunei precedent of 2026-11-29) |
 | `themes` | `government-led programs`, `assessment` | both READ in `web/src/lib/i18n-geo.ts`, lines 148 and 143 |
 | `country` / `region` | `Brazil` / `LatAm-Caribbean` | both READ in the same file, lines 48 and 120 |
 | `level` | `K-12` | the research's own scope: the end of the 2nd year of fundamental education |

@@ -8506,6 +8506,512 @@
    ],
    "annotation": "the piece's sources[] entry for the register FRONT PAGE, https://moey.gov.jm/",
    "provenance": "ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, not a figure about the world at all. Ruling #167 is the rule this annotation is obeying - do not quote a digest for a page whose bytes move between readings - and it is named in all five of this piece's entries so a reader can see which rule produced the four withheld digests. The fifth register family this operation has had to trace a ruling number through #114's digit boundary."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "32,297",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the AREA PAGE",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the `main id=\"main-content\"` region of the area page as cells 2 and 3 measured it this morning, stable across seven readings on two independently routed clients. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "32,372",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the AREA PAGE",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the SAME region re-measured by cell 6 at about 18:30 UTC the same day, stable across four fresh readings one minute apart - the pair 32,297 / 32,372 is the evidence that a region digest is a dated handle and not a permanent one. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "17,426",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the NEWS ITEM",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the news item's `main id=\"main-content\"` region as cells 2 and 3 measured it this morning, seven readings agreeing. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "17,634",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the NEWS ITEM",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the same region re-measured by cell 6 twelve hours later. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "11,176",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the METHOD page",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the method page's `main id=\"main-content\"` region as cells 2 and 3 measured it this morning, four readings agreeing. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "11,273",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the METHOD page",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the same region re-measured by cell 6 twelve hours later. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "10,122",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the RESULTS page",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the results page's `main id=\"main-content\"` region as cells 2 and 3 measured it this morning, four readings agreeing. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "10,198",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the RESULTS page",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the same region re-measured by cell 6 twelve hours later. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "16,087",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the FAQ",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the FAQ's `main id=\"main-content\"` region as cells 2 and 3 measured it this morning, three readings agreeing. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "16,224",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the FAQ",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the same region re-measured by cell 6 twelve hours later. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "335,464",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the LEADERSHIP register",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the leadership register's `main id=\"main-content\"` region as cells 2 and 3 measured it this morning, three readings agreeing on the canonical address. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "336,685",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the LEADERSHIP register",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the same region re-measured by cell 6 twelve hours later. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "9,263",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the COMPETENCES page",
+   "provenance": "A BYTE LENGTH OF A REGION OF SOMEBODY ELSE'S SERVED DOCUMENT, not a figure about education: the `main id=\"main-content\"` region of the Daeb competences page, read once on a second independently routed client at cell 3. The region is the operand this piece uses throughout because every one of these pages' WHOLE-document lengths moves between readings, which is ruling #167 applied by narrowing the operand rather than by dropping the claim."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "226,041",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the COMPETENCES page",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the COMPETENCES page taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "227,254",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the RESULTS page",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the RESULTS page taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "228,314",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the METHOD page",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the METHOD page taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "229,485",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the METHOD page",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the METHOD page taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "229,491",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the METHOD page",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the METHOD page taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "232,805",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the FAQ",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the FAQ taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "232,811",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the FAQ",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the FAQ taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "234,020",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the FAQ",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the FAQ taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "234,026",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the FAQ",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the FAQ taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "234,523",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the NEWS ITEM",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the NEWS ITEM taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "235,745",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the NEWS ITEM",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the NEWS ITEM taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "237,053",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the NEWS ITEM",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the NEWS ITEM taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "237,059",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the NEWS ITEM",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the NEWS ITEM taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "249,518",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the AREA PAGE",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the AREA PAGE taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "249,603",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the AREA PAGE",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the AREA PAGE taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "250,758",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the AREA PAGE",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the AREA PAGE taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "552,660",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the LEADERSHIP register",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the LEADERSHIP register taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "552,666",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the LEADERSHIP register",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the LEADERSHIP register taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "553,737",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the LEADERSHIP register",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the LEADERSHIP register taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "554,983",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the LEADERSHIP register",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the LEADERSHIP register taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "554,989",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the LEADERSHIP register",
+   "provenance": "A WHOLE-DOCUMENT BYTE LENGTH OF SOMEBODY ELSE'S SERVED PAGE, quoted as one reading in a declared RANGE and never as a figure: this is one of the readings of the LEADERSHIP register taken at this desk on 2026-12-09. The annotation quotes these lengths precisely to show that they MOVE, and declares no digest for any page on that ground (#167)."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "52",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the LEADERSHIP register",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S RESPONSE BODY: the 302 'Moved Temporarily' body returned by `/acesso-a-informacao/institucional/quem-e-quem` before the hop to `/composicao/quem-e-quem`. It is in the annotation because this register's 404 body is 26 bytes and its 302 body is 52, and neither may be mistaken for an answer."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "2,035",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the RESULTS page",
+   "provenance": "A CHARACTER COUNT OF SOMEBODY ELSE'S EXTRACTED TEXT, this desk's own measurement of the results page's region: the shortest of the seven pages read for this piece, which is the bounded form of a superlative cell 6 repaired from an unbounded one."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "2,974",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the METHOD page",
+   "provenance": "A CHARACTER COUNT OF SOMEBODY ELSE'S EXTRACTED TEXT, this desk's own measurement of the method page's region."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "10",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the AREA PAGE",
+   "provenance": "A COUNT OF MARKUP ON SOMEBODY ELSE'S PAGE AND NOT A FIGURE ABOUT EDUCATION: the ten anchor elements in the area page's `main id=\"main-content\"` region, of which seven point at `gov.br/inep` and six are distinct. The body spells all three counts in words, which is why only this one reaches the annotation as a numeral. Re-derived independently at cell 6 from the `href` attributes and reproduced exactly."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "302",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the LEADERSHIP register",
+   "provenance": "AN HTTP STATUS CODE: the 302 the leadership path returned before the hop that the annotation records as part of the citation, because the document read is the target and not the address asked for."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "03",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the hour-offset `-03:00` of the news item's ISO timestamps, and the month in 'Atualizado em 19/03/2024 17h12' on the leadership register. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "05",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the month in 'Publicado em 05/11/2026 11h40' on the FAQ and in the results and method pages' 'Publicado em 30/05/2023' stamps. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "07",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the month in 'Publicado em 21/07/2020 09h54' on the leadership register and 'Publicado em 21/07/2020 11h46' on the competences page. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "08",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the day in 'Atualizado em 08/04/2026 17h04' on the competences page. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "09",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the minutes in 'Publicado em 21/07/2020 09h54', the month in 'Atualizado em 09/11/2023 12h29' on the method page, and the day of this desk's own reading date 2026-12-09. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "12",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the minutes in 'Atualizado em 09/11/2023 12h29' on the method page and the month of this desk's own reading date 2026-12-09. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "18",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the hour in 'Publicado em 04/12/2023 18h29' on the news item, and the hour of cell 6's own re-measurement at about 18:30 UTC. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "19",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the minutes in 'Atualizado em 31/05/2023 10h19' on the results page, and the day in 'Atualizado em 19/03/2024 17h12' on the leadership register. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "21",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the day in 'Publicado em 21/07/2020' on both the leadership register and the competences page. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "30",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the day in the results and method pages' 'Publicado em 30/05/2023' stamps, and the minutes of cell 6's re-measurement at about 18:30 UTC. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "54",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the minutes in 'Publicado em 21/07/2020 09h54' on the leadership register and in 'Publicado em 30/05/2023 16h54' on the method page. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "00-03",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the pages whose date stamps it quotes",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut out by #114's digit boundary rather than printed as a quantity anywhere: the seconds and the hour-offset of the news item's `datePublished` 2023-12-04T18:29:00-03:00, read by #114's boundary as one range token. It is a fragment of a date this piece reports in prose, never a figure in its own right."
+  },
+  {
+   "slug": "2026-12-09-brazil-alfabetiza-four-dead-links",
+   "token": "167",
+   "lang_seen": [
+    "ar",
+    "en"
+   ],
+   "annotation": "the piece's sources[] entries for the AREA PAGE and the NEWS ITEM",
+   "provenance": "ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, not a figure about the world at all. Ruling #167 is the rule both entries are obeying - do not quote a digest for a page whose bytes move between readings - and the annotation names it so a reader can check the reasoning rather than take the absence of a digest on trust."
   }
  ],
  "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
