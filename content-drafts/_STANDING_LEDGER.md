@@ -646,7 +646,65 @@ against the plan's *by each Thursday* rule — 44 URLs asked across 18 distinct 
 body, every register read direct from this runner with no archive in the loop. **Four of the nine are
 commissionable as they stand, three need one more read, and two are door reports.** The eight cells are
 unchanged. **No piece here may ship before Monday 2026-12-14.** The edition's registry row, its cover and
-its hero-still batch are owed in the lead-in and none of the three exists yet.
+its hero-still batch were owed in the lead-in; the **cover and the registry row were delivered on
+2026-12-09 by the daily run and the registry move was build-tested on three trees** (below), so **one of
+the three remains** — the still batch, of which rows 1, 2 and 3 already have theirs on disk.
+
+**THE COVER IS DRAWN AND THE REGISTRY MOVE IS BUILD-TESTED, 2026-12-09, FIVE DAYS BEFORE THE WINDOW
+OPENS — WHICH IS THE ONE COST EDITION 07 PAID ON THE MORNING IT FELL DUE.** `web/public/covers/edition-08.svg`,
+**4,288 bytes**, with its own `<title>` and `<desc>`: four horizontal rules from one left margin, each
+ending at an open circle, **four uneven endings of which two are equal** (x = 342, 374, 406, 406), and a
+single faint upright at x = 502 that **none of them reaches** — gaps of 160, 128, 96 and 96. That is the
+slate's own thread drawn rather than restated: *a public record that stops years before a present its
+register is still answering in.* **Every claim in the `<desc>` was checked against the file's own
+coordinates by script**, which is the discipline five asset-prose defects in eight days has earned.
+
+**THE REGISTRY ROW, COMPOSED HERE SO THE FLIP COMMIT COMPOSES NOTHING, AND BUILT RATHER THAN REASONED
+ABOUT.** `accent` and `ground` are read off the cover itself — `#7A3B4E` occurs 14 times in it and
+`#F3EEE9` is its ground rect — because **`qa_composition` limb 2 asserts that an inlined cover's kicker
+fill equals its registry accent**, and the 12-06 review guessed one and the gate caught it. `themeEn` is
+the cover's own `<desc>` closing sentence, because an asset's description and the registry are two
+statements of one fact. `motif: 'horizon'` is the registry's own vocabulary for a macron-style rule, which
+is what four stacked rules are. The row carries **no count and no cell**, so nothing the work does between
+now and the flip can move an operand inside it.
+
+```ts
+  {
+    number: 8,
+    periodEn: '14 – 20 December 2026',
+    periodAr: '١٤ – ٢٠ ديسمبر ٢٠٢٦',
+    themeEn: "Latin America's public systems, and the year each register's own record of itself stops.",
+    themeAr: 'أنظمةُ أمريكا اللاتينيّةِ العامّة، والسنةُ التي يتوقّفُ عندها سِجِلُّ كلِّ جهةٍ عن نفسِها.',
+    ground: '#F3EEE9',
+    accent: '#7A3B4E',
+    motif: 'horizon',
+    cover: 'edition-08.svg',
+    status: 'current',
+  },
+```
+
+**THE THREE TREES, CONTROL FIRST, EVERY ONE BUILT:**
+
+| tree | `npm run build` | red gates |
+|---|---|---|
+| **control**, Ed07 `current`, all three Ed08 rows held | **exit 0**, 210 sitemap URLs | none, 40 of 40 |
+| **registry moved**, Ed08 `current` with ZERO approved pieces | **exit 1** | **2 — `qa_selector_coverage` LIMB 1 (43 selectors) and LIMB 2 (5 register entries)** |
+| **registry moved + rows 1 and 2 flipped** | **exit 1** | **1 — `qa_body_links` inbound, four rows, the known un-pre-payable rail bill**; sitemap **216** |
+
+**AND THE SECOND TREE REFINES WHAT THIS SECTION ALREADY SAID RATHER THAN CONFIRMING IT.** The floor of two
+was recorded as *limb 1 reds at exactly ONE approved piece and limb 2 reds at ZERO*. Measured at zero, **BOTH
+limbs red at once**, and the mechanism is visible in the output: with no piece to lead, the home page renders
+its **empty branch**, so the five `CONDITIONAL` register entries — `.edition__empty`, `.placeholder` and its
+three children — **now MATCH** (limb 2), while the forty-three selectors of the populated branch
+(`.lead*`, `.secondary*`, `.also*`, `.piece-list`) **match nothing** (limb 1). *An edition with no pieces does
+not fail one limb of one gate; it swaps which half of a template is alive, and the gate that reads a
+stylesheet as a specification of the markup sees both halves move.*
+
+**THE THIRD TREE IS THE OPENING MORNING AND IT IS CLEAN BUT FOR THE ONE BILL NOBODY CAN PRE-PAY.** With rows
+1 and 2 approved and the registry moved, `qa_selector_coverage` is green on both limbs, `qa_font_payload` is
+green — Edition 07's second cost, closed on 2026-12-07 by the declared subset exclusion in
+`build_font_bundle.py`, **did not return** — and the only red is the four inbound rows the flip commit itself
+pays. *So Edition 08 opens with one known cost instead of two unknown ones, and the difference is five days.*
 
 **THE EDITION'S THREAD IS ALREADY VISIBLE AND IT IS A SHAPE RATHER THAN A THEME.** Four of the nine
 candidates' findings are one fact in four countries: **a public system whose published record of itself
