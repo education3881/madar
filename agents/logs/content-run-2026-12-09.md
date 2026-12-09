@@ -85,3 +85,91 @@ check on **yesterday**, and is worth taking for exactly that.
 `qa_prior_publication.py:206` reads the **workflow** conclusion rather than the jobs', so it recorded a
 non-publication and a strand of ten against a site that was current. Item 187 **WITHDRAWN**; the instrument
 defect raised as **item 188** at OPEN's head, owner [AE].
+
+---
+
+## CLOSE — LATE MORNING CONTENT RUN, 2026-12-09
+
+**WHAT SHIPPED.** Nothing in this stretch, and the floor was already met: Edition 07's third piece,
+`2026-12-05-china-pisa-2025-three-scores-three-systems`, is served in both editions, confirmed above by
+fetching both URLs and reading the origin's sitemap at 210 URLs. **A second ship today was declined
+deliberately.** Re-read from disk at the close, the held board is **five Edition 07 rows at 7 of 8 owing
+nothing but their flags** — Hunan affordable kindergartens, Hunan idle campuses, China preschool records,
+China AI literacy, China rural admissions — against **three ships still owed by 13 December across four
+remaining days.** Spending a sixth row on a day whose floor was met covers no day and empties the board one
+row sooner, which is the 2026-12-03 judgment read forwards instead of backwards.
+
+**WHAT MOVED CELL.** `2026-12-09-brazil-alfabetiza-four-dead-links`, Edition 08 row 3, **from nothing to
+5 of 8 in one run** — cell 1 (brief), cell 2 (EN draft, 1,303 words), cell 3 (Editor's five tests), cell 4
+(AR composition, 1,037 words), cell 5 (Arabic Editor's gate). **Commission to Arabic gate in a single run,
+which matches this edition's observed ceiling for a new row and stops exactly where the rule says: cell 6
+is the Verifier and must be a different run (2026-09-06).** Slate candidate C, ranked third of nine. Five
+commits, each pushed at the close of its cell.
+
+**WHAT IS NEXT.** Cell 6 for this row, by a different run, and it is **the only independent cell this piece
+will get** — cells 1 to 5 were all one desk and the Arabic gate says so in writing. Four specific asks are
+written into that gate's verdict: re-derive the six links from the area page's `href` attributes rather than
+from composed paths, re-take all six region digests, re-count the five stamps against the paragraph that
+introduces them, and check the `«ساعيب»` transliteration that will bind the next piece needing it. Edition
+07's three remaining ships come off a board of five, and **Edition 08's registry floor of two is stocked
+five days early** with rows 1 and 2 both at 7 of 8.
+
+### What this run learned, and it is one lesson twice
+
+**TWO ARTEFACTS OF THIS RUN ASSERTED A FIGURE THEY HAD NOT COUNTED, AND BOTH WERE CAUGHT BY THE SAME
+REPAIR — WRITING OUT THE POPULATION AND COUNTING IT.** The Editor's verdict at cell 3 said **twenty-seven**
+quoted spans had been re-verified; the true figure is **forty-five**, and the twenty-seven came from
+remembering two earlier probe runs, one of which had a key-matching bug that silently skipped two pages'
+claims. The Arabic gate at cell 5 said the Arabic says `«ساعيب»` **eleven times**; the true figure is
+**two**. *Both numbers were produced by a verdict whose job is to catch exactly that, which is ruling #57
+pointed at this operation's own judgments rather than at its prose: a recollection of yesterday's run is
+not a population.*
+
+**AND THE THIRD INSTANCE WAS IN BOTH SERVED BODIES, FOUND AT CELL 5.** Both editions opened the clocks
+section on *four pages, four stamps*, and the paragraph quotes **five** — two of them on one page. **The
+count took its cardinality from the noun beside it.** Four pages, therefore four stamps, and nothing before
+cell 5 checked the second four against the list it introduces. *A count that agrees with the number next to
+it has not been counted* — and the pairing that makes that whole section work, four pages dividing two and
+two, is precisely what makes the stamp count not four.
+
+**ONE INSTRUMENT DEFECT WAS MANUFACTURED AND REFUTED INSIDE TEST 1, AND IT WOULD HAVE BEEN PUBLISHED AS A
+LIMIT ON RULING #27.** The second client's first pass returned `Errno 104 Connection reset by peer` on all
+six cited URLs, and this desk's first reading was that `gov.br` refuses a Python client. Tested instead:
+three user agents on that client plus a `curl` control at the same moment, **all answering 200 with the
+identical 228,410 bytes.** The resets were this desk's own burst against a register that had already served
+forty probes. *A connection reset after a burst is a measurement of the asking rate and not of the register,
+and the difference is one control away.*
+
+**AND THE RUN'S TRANSFERABLE INSTRUMENT IS A DIGEST KEPT BY NARROWING ITS OPERAND.** Row 2 withdrew a digest
+under ruling #167 because its pages' bytes moved between readings. These pages move too — the area page
+measured 249,518 to 250,758 bytes across seven readings — **but every page's `<main id="main-content">`
+region is byte-identical in all of them**, and the cause was located by a line-wise diff rather than
+guessed: a sidebar events list that gains or loses two items, and a `<link rel="search">` href differing by
+one path segment. **The furniture moves and the body does not.** So #167 is satisfied in the direction that
+*keeps* a digest: no digest for the page, a digest for a named region, with the boundary and the number of
+agreeing readings stated beside it. All six regions then reproduced on a second, independently routed
+client, which is ruling #27 satisfied rather than approximated.
+
+**THE CITATION GATE WAS PAID AT CELLS 2 AND 4 INSTEAD OF AT CELL 7.** The English annotation's first version
+handed `qa_citation_identity` **81 tokens of which 35 were not register text at all** — element selectors,
+URL paths, ISO timestamps out of JSON-LD, an HTTP reason phrase, a 404 body, and two sidebar titles that
+rotate between requests. Every one moved into backticks; the remaining 47 tested against the page each entry
+names; the one real absence backticked too. **46 of 46 comparable, zero absent in English; 53 of 53 in
+Arabic with zero tokens containing an Arabic code point**, so ruling #112's headline defect — *128 of 134
+declined tokens in this corpus are Arabic* — is structurally impossible for this piece rather than merely
+avoided. *Row 2 took this gate from eight absences to one at cell 7, where the gate reds; this row paid it
+where nothing was at stake but a rewrite. A counted string and a quotation are different claims, and only
+one of them is about a register.*
+
+**AND ONE RAIL ARITHMETIC FINDING IS HANDED ON RATHER THAN ACTED ON.** Counted from disk at cell 1,
+`2026-06-25-brazil-crianca-alfabetizada` carries **eight** inbound rails against a practice cap of six,
+named by Uruguay/Ceibal, Egypt, Kenya, Morocco, Chile, India, the US and Rwanda — and **no gate enforces the
+cap**: `agents/tools/qa_body_links.py:217` fails a piece whose inbound is **zero** and asserts no ceiling at
+all, so the one instrument in this family sets a floor of one and the ceiling has been exceeded twice with
+nothing able to notice. *A practice with no instrument behind it is a habit, and 2026-09-13 already said
+what a habit is.* The follow-up rail was written anyway, because naming a predecessor is load-bearing while
+the cap is hygiene, and the condition was handed to cell 8 in writing: **do not reciprocate from that
+piece.** Neither held row is stranded by any of this row's three targets, checked before choosing — and the
+two obvious adjacencies, `2026-07-07-chile-simce-return` which **both** held Edition 08 rows name and
+`2026-05-31-uruguay-eduia-lab-ceibal` which is row 1's only one-slot target, **were declined for that reason
+and no other.**
