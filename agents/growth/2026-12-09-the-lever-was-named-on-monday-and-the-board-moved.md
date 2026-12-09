@@ -66,3 +66,48 @@ pulled it.*
 against today's inbound counts, and every flip between now and a row's own cell 8 spends slots. The budget
 above is a **ceiling that only falls** — which is the useful direction, because a row showing 6 tonight
 cannot show 7 on Sunday, and a row showing 2 is the one to watch.
+
+---
+
+## Addendum, same run: the control was run rather than handed forward, and it FALSIFIED the hypothesis
+
+The forward question above (standing-queue item **189**) asked whether an edition-boundary cost is a
+function of the corpus on the day, and prescribed the cheap control: **the same registry move against two
+corpora on one day, varying the corpus while holding the boundary fixed.** This run had the wall clock for
+it, so it ran it rather than writing it down. *A question answered by the run that asked it costs one
+scratch tree; handed forward it costs a run's first hour and a stale brief.*
+
+| tree | corpus | gates red | rows | sitemap |
+|---|---|---|---|---|
+| control | untouched, Edition 07 `current` | **none, exit 0** | — | 210 |
+| **corpus A** | today's, 66 approved + Edition 08 rows 1 and 2 | `qa_body_links` only | **4** | 216 |
+| **corpus B** | the 12-14 corpus: the four scheduled Edition 07 rows served as well, 72 approved | `qa_body_links` only | **12** | 226 |
+
+**The hypothesis is false in the direction tested.** Growing the corpus by four served pieces changed the
+bill's **size** and neither its **gate** nor its **kind**: `qa_selector_coverage` stayed clean on both
+limbs, and `qa_font_payload` — Edition 07's second boundary cost — did not return on either tree. Every
+other gate that could have carried a bill was clean on the larger corpus too, measured rather than assumed:
+`qa_annotation_figures` OK at **6,531** quantities over 72 approved pieces, `qa_claim_registers` CLEAN at
+**466** registers, `qa_citation_identity` CLEAN at **338**, `qa_selector_coverage` CLEAN at 437 of 479
+selectors, `qa_ar_language` and `qa_geo_fields` both OK. *Six pre-paid flip bills stayed paid when the
+corpus they were measured against grew by four pieces, which is the first evidence this operation has that a
+cell-7 payment is durable rather than merely early.*
+
+**So the disagreement with Edition 07's recorded boundary cost is not corpus drift, and naming it that was
+my error.** It has two causes and each is a property of something else:
+
+- the two **`qa_selector_coverage`** limbs are a property of the **floor condition** — one approved piece in
+  the incoming edition against none — and not of the corpus at all;
+- **`qa_font_payload`** is a property of the incoming **cover's own glyphs**, which is an artefact this
+  operation draws.
+
+**Both are knowable before the boundary, and neither needs a week to measure.** *The question was better
+than its hypothesis: there was something to find, and what was found is that the thing varies with operands
+the operation controls rather than with the calendar.*
+
+**One caveat, stated because the number invites a wrong reading.** No reciprocal rails were written on
+either test tree, which is why all six newly approved slugs appear as orphans. The real flip commit writes
+them at cell 8. **The transferable statement is the mechanism and not the count:** `qa_body_links`'s inbound
+limb fires **once per newly approved piece per edition** unless that piece's own cell 8 pays it, so a commit
+that serves N pieces owes N rails and not one. *A test that skips the payment measures the bill, which is
+what it was for — as long as nobody reads the bill as a forecast.*

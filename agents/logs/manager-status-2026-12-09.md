@@ -41,7 +41,7 @@ return**. With two rows flipped the only red is `qa_body_links`, the one bill no
 | 12-11 → 12-13 | hunan-idle, preschool-records, ai-literacy. `rural-admissions` is the spare. |
 | **2026-12-14** | Edition 08 opens. The registry move needs **two** of its three held rows flipped in one commit; tested cost is `qa_body_links` and nothing else. |
 | **owed, not ready** | Edition 08's hero-still batch, and **three more rows** against the floor of six — commissioning work, not a repair. |
-| **next run's forward question** | item 189, and it is a **control** rather than a sweep: run the same registry move against two hypothetical corpora on **one day**, holding the boundary fixed and varying the corpus. |
+| **nothing is handed forward** | item 189 was raised **and answered in this run**: the prescribed control was run on two corpora, 66 approved against 72, and both red one gate — `qa_body_links` — with four rows becoming twelve. **An edition-boundary cost does not vary with the corpus**; it varies with the **floor condition** and the incoming **cover's glyphs**, both of which we set. |
 
 ## The day's own findings, briefly
 
@@ -53,7 +53,10 @@ return**. With two rows flipped the only red is `qa_body_links`, the one bill no
    varies: rows commissioned before that finding point at a capped target in **3 of 12 rails (25%)**, rows
    commissioned after it in **1 of 26 (3.8%)**. Every held row's cell-8 budget is now priced in advance; no
    row has a zero margin and none points at a held slug.
-3. **Item 187 was raised and withdrawn on the same day** — its probes were right, its conclusion was not;
+3. **The day's forward question was answered by the run that asked it, and its hypothesis was false** —
+   see above. **Six pre-paid flip bills stayed paid on a corpus four pieces larger**, which is this
+   operation's first evidence that a cell-7 payment is durable rather than merely early.
+4. **Item 187 was raised and withdrawn on the same day** — its probes were right, its conclusion was not;
    the ship was served and the deploy ran a minute after the probe. Item 188 at OPEN's head, 189 raised
    beside it. **No head taken:** the DEFECT bucket is empty and the directive suspends the head rule for
    OPEN rows.

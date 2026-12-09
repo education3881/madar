@@ -291,7 +291,7 @@ schema limbs changing their verdict.
 |---|---|---|---|---|---|
 | 188 | `qa_prior_publication` reads the workflow conclusion, not the `deploy` job's, so a green deploy with a red verify registers as a non-publication and inflates the strand | [AE] | 2026-12-09 | item 187's withdrawal: `gh run view 48012619142` returns `build` success, `deploy` success, `verify` failure, and the register row for it reads `failure` | A run is told the publication is behind when a check is wrong — the exact confusion ruling #63 was filed to prevent, in the one register whose subject is whether the work reached a reader |
 
-### ITEM 189 RAISED AT OPEN'S HEAD — an edition-boundary cost is measured one edition at a time and the two readings agree on nothing
+### ITEM 189 RAISED AND ANSWERED IN THE SAME RUN — the hypothesis was false: an edition-boundary cost does NOT vary with the corpus, and the two operands it does vary with are ours
 
 **Raised** 2026-12-09. **Bucket: OPEN** — no served artefact is wrong; what is wrong is a practice's
 transferability. **Owner [AE].** Raised by the daily run as its own forward question, from the three-tree
@@ -301,10 +301,22 @@ test it ran five days before Edition 08 opens.
 |---|---|---|---|---|---|
 | 189 | An edition-boundary flip cost is a function of the corpus on the day, not of the boundary, so a cost measured at one boundary does not price the next — and the operation's two readings disagree in both directions | [AE] | 2026-12-09 | Edition 08's registry move tested on three trees: `qa_selector_coverage` reds on limbs 1 AND 2 where Edition 07's record says one limb, and `qa_font_payload`, Edition 07's second boundary cost, did not appear at all | A run that pre-pays a boundary from the last boundary's record pays the wrong bill and believes it is covered — the Brunei shape (a measurement read as a payment) with the operand one level up |
 
-**The design note, so the next run does not re-derive it.** Two readings taken one edition apart cannot
-separate a property of the boundary from a property of the week. The cheap control varies the **corpus**
-while holding the **boundary** fixed: run the same registry move against two hypothetical corpora on one
-day. That is one afternoon of scratch trees and it is strictly stronger than waiting for Edition 09.
+**ANSWERED BY THE RUN THAT RAISED IT, and the answer closes the row's own question while leaving the row
+open for its consequence.** The prescribed control was run the same evening: the Edition 08 registry move
+against **two corpora on one day** — today's 66 approved pieces, and the 12-14 corpus with the four
+scheduled Edition 07 rows served as well, 72 approved. **Both trees red exactly one gate,
+`qa_body_links`, and the four rows became twelve** — the bill's SIZE scaled with the commit and its GATE
+and KIND did not move. `qa_selector_coverage` stayed clean on both limbs and `qa_font_payload` did not
+return on either tree. **So the Edition 07 / Edition 08 disagreement is not corpus drift:** the two
+selector limbs are a property of the **floor condition** (one approved piece in the incoming edition
+against none) and `qa_font_payload` is a property of the incoming **cover's own glyphs**. Both are
+operands this operation sets, and both are knowable before the boundary.
+
+**What stays open is the consequence, which is a practice rather than a measurement:** a boundary
+pre-payment should be recorded against the two operands it actually depends on — the incoming edition's
+approved count and its cover — and not against the date it was taken. The full reading, including the six
+pre-paid flip bills that stayed paid on a corpus four pieces larger, is in
+`agents/growth/2026-12-09-the-lever-was-named-on-monday-and-the-board-moved.md`.
 
 ### ITEM 186 RAISED AT OPEN'S HEAD — a pair's frontmatter is unguarded for FIVE of its eight cells, and today that window held an edition with no frontmatter at all
 
