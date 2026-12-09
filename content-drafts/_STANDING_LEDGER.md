@@ -647,7 +647,7 @@ body, every register read direct from this runner with no archive in the loop. *
 commissionable as they stand, three need one more read, and two are door reports.** The eight cells are
 unchanged. **No piece here may ship before Monday 2026-12-14.** The edition's registry row, its cover and
 its hero-still batch were owed in the lead-in; the **cover and the registry row were delivered on
-2026-12-09 by the daily run and the registry move was build-tested on three trees** (below), so **one of
+2026-12-09 by the daily run and the registry move was build-tested on FOUR trees** (below), so **one of
 the three remains** — the still batch, of which rows 1, 2 and 3 already have theirs on disk.
 
 **THE COVER IS DRAWN AND THE REGISTRY MOVE IS BUILD-TESTED, 2026-12-09, FIVE DAYS BEFORE THE WINDOW
@@ -705,6 +705,25 @@ stylesheet as a specification of the markup sees both halves move.*
 green — Edition 07's second cost, closed on 2026-12-07 by the declared subset exclusion in
 `build_font_bundle.py`, **did not return** — and the only red is the four inbound rows the flip commit itself
 pays. *So Edition 08 opens with one known cost instead of two unknown ones, and the difference is five days.*
+
+**AND A FOURTH TREE WAS BUILT THE SAME EVENING, BECAUSE THE THIRD ONE'S PRICE IS ONLY USEFUL IF IT IS STILL
+THE PRICE ON 12-14.** The daily run's forward question (standing-queue item **189**) asked whether a boundary
+cost varies with the corpus, and the control is one scratch tree: the same registry move against **the 12-14
+corpus** — the four scheduled Edition 07 rows served as well, **72 approved pieces against today's 66** —
+holding the boundary fixed. **One gate red, `qa_body_links`, exactly as on the third tree, with four rows
+becoming twelve; `qa_selector_coverage` green on both limbs and `qa_font_payload` absent again.** Every other
+gate that could carry a bill was clean on the larger corpus and the numbers were read rather than assumed:
+`qa_annotation_figures` OK at **6,531** quantities over 72 approved pieces, `qa_claim_registers` CLEAN at
+**466** registers, `qa_citation_identity` CLEAN at **338**. **So the hypothesis is FALSE in the direction
+tested — four pieces of corpus growth moved the bill's SIZE and moved neither its GATE nor its KIND — and the
+Edition 07 disagreement has two causes that are each a property of an operand this operation sets:** the two
+selector limbs are a property of the **floor condition** (one approved piece against none, measured on the
+second tree above) and `qa_font_payload` is a property of the incoming **cover's own glyphs**. *Six pre-paid
+flip bills stayed paid on a corpus four pieces larger, which is this operation's first evidence that a cell-7
+payment is durable rather than merely early.* **One caveat, because the twelve invites a wrong reading:** no
+reciprocal rails were written on either tree, so all six newly approved slugs appear as orphans — the
+transferable statement is the mechanism, `qa_body_links`'s inbound limb firing **once per newly approved piece
+per edition** unless that piece's own cell 8 pays it, and not the count.
 
 **THE EDITION'S THREAD IS ALREADY VISIBLE AND IT IS A SHAPE RATHER THAN A THEME.** Four of the nine
 candidates' findings are one fact in four countries: **a public system whose published record of itself
