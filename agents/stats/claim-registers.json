@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-08",
+ "observed": "2026-12-09",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -1632,6 +1632,66 @@
    "origin": 403,
    "origin_note": "GET",
    "state": "walled-no-snapshot"
+  },
+  {
+   "url": "https://moey.gov.jm/",
+   "pieces": [
+    "2026-12-09-jamaica-three-names-three-clocks:en",
+    "2026-12-09-jamaica-three-names-three-clocks:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2026-12-08",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://moey.gov.jm/about/",
+   "pieces": [
+    "2026-12-09-jamaica-three-names-three-clocks:en",
+    "2026-12-09-jamaica-three-names-three-clocks:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2026-10-30",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://moey.gov.jm/external-exam-results/",
+   "pieces": [
+    "2026-12-09-jamaica-three-names-three-clocks:en",
+    "2026-12-09-jamaica-three-names-three-clocks:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2026-09-17",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://moey.gov.jm/grade-4-achievement-test/",
+   "pieces": [
+    "2026-12-09-jamaica-three-names-three-clocks:en",
+    "2026-12-09-jamaica-three-names-three-clocks:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2026-08-18",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://moey.gov.jm/minister-condemns-violence-against-children/",
+   "pieces": [
+    "2026-12-09-jamaica-three-names-three-clocks:en",
+    "2026-12-09-jamaica-three-names-three-clocks:ar"
+   ],
+   "observed": "2026-12-09",
+   "archived": true,
+   "snapshot": "2026-05-11",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://mon.gov.ua/news/mon-zatverdylo-osoblyvosti-orhanizatsii-navchannia-u-zzso-na-2025-2026-navchalnyi-rik",

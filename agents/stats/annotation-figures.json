@@ -8263,6 +8263,249 @@
    ],
    "annotation": "the piece's sources[] entry for the ministry's note on the 157th assembly, at https://www.argentina.gob.ar/noticias/nuevo-consejo-federal-de-educacion",
    "provenance": "A FIGURE ABOUT EDUCATION GOVERNANCE, the second and last of the two in these 27: the ordinal number of the Consejo Federal de Educacion assembly this piece is about, `N.° 157`, quoted in the Arabic annotation with the register's own abbreviation. The English body carries the ordinal as the words `157th assembly`, so the digit form appears only in the Arabic annotation."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "202,769",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the register FRONT PAGE, https://moey.gov.jm/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on the CURL route, where it is stable at this length across six readings on 2026-12-09. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "203,136",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the register FRONT PAGE, https://moey.gov.jm/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on the PYTHON URLLIB route on 2026-12-09, stable at this length across four readings. It is the SAME document as the 202,769 beside it; the difference is the beacon, not the page. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "155,000",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for ABOUT THE MINISTRY, https://moey.gov.jm/about/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the first of three readings of this page, which MOVES between requests - which is why no digest is declared for it. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "155,002",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for ABOUT THE MINISTRY, https://moey.gov.jm/about/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the second of three readings of this page, which MOVES between requests - which is why no digest is declared for it. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "155,063",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for ABOUT THE MINISTRY, https://moey.gov.jm/about/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the third of three readings of this page, which MOVES between requests - which is why no digest is declared for it. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "110,114",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for EXTERNAL EXAM RESULTS, https://moey.gov.jm/external-exam-results/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the first of three readings of this page, which MOVES between requests - which is why no digest is declared for it. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "110,130",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for EXTERNAL EXAM RESULTS, https://moey.gov.jm/external-exam-results/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the second of three readings of this page, which MOVES between requests - which is why no digest is declared for it. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "110,146",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for EXTERNAL EXAM RESULTS, https://moey.gov.jm/external-exam-results/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the third of three readings of this page, which MOVES between requests - which is why no digest is declared for it. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "106,633",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for GRADE 4 LITERACY AND NUMERACY TESTS, https://moey.gov.jm/grade-4-achievement-test/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the first of three readings of this page, which MOVES between requests - which is why no digest is declared for it. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "106,964",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for GRADE 4 LITERACY AND NUMERACY TESTS, https://moey.gov.jm/grade-4-achievement-test/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the second of three readings of this page, which MOVES between requests - which is why no digest is declared for it. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "107,018",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for GRADE 4 LITERACY AND NUMERACY TESTS, https://moey.gov.jm/grade-4-achievement-test/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the third of three readings of this page, which MOVES between requests - which is why no digest is declared for it. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "112,309",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the item https://moey.gov.jm/minister/ RESOLVES TO, https://moey.gov.jm/minister-condemns-violence-against-children/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the length of the FIRST reading of this page, taken after the 301 hop. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "112,534",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the item https://moey.gov.jm/minister/ RESOLVES TO, https://moey.gov.jm/minister-condemns-violence-against-children/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the first of three stability readings of this page, which MOVES between requests. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "112,539",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the item https://moey.gov.jm/minister/ RESOLVES TO, https://moey.gov.jm/minister-condemns-violence-against-children/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the second of three stability readings of this page, which MOVES between requests. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "112,655",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the item https://moey.gov.jm/minister/ RESOLVES TO, https://moey.gov.jm/minister-condemns-violence-against-children/",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09, the third of three stability readings of this page, which MOVES between requests. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "5,008",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the body returned by cxc.org, cited in the piece's own prose as the reason an absence claim is NOT available",
+   "provenance": "A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, NOT A FIGURE ABOUT EDUCATION. It is the length of the served response this desk read, recorded so a later reader can tell a moved page from a stable one, and it is in the annotation rather than the body because the piece's subject is the register's account of itself and not its file sizes. Read on 2026-12-09. The Caribbean Examinations Council's register answers this runner 403 and this is the length of the refusal body, recorded because a 403 with five thousand bytes behind it reads like an answer and is not one. **AND FROM 2026-12-09 EVERY BYTE FIGURE ON THIS REGISTER CARRIES ITS CLIENT**, because cell 6 found that the number depends on the HTTP client: the front page serves 202,769 to curl and 203,136 to urllib, and the 367-byte difference is a Cloudflare Insights beacon the content network injects on one route and not the other."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "367",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the register FRONT PAGE, https://moey.gov.jm/",
+   "provenance": "A DIFFERENCE BETWEEN TWO BYTE LENGTHS OF SOMEBODY ELSE'S DOCUMENT, measured at cell 6 on 2026-12-09 and the sharpest number in this annotation. It is the length of the `<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js/...\">` element the content network injects for a Python urllib client and withholds from a curl client, located by diffing the two responses rather than searched for by name. CONFIRMED ON A SECOND DOCUMENT: the same 367 bytes separate this register's 404 body at 100,703 and 101,070, on four independently chosen paths. NOT A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "385",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for GRADE 4 LITERACY AND NUMERACY TESTS, https://moey.gov.jm/grade-4-achievement-test/",
+   "provenance": "A DIFFERENCE BETWEEN TWO BYTE LENGTHS OF SOMEBODY ELSE'S DOCUMENT: 107,018 minus 106,633 across this page's three stability readings on 2026-12-09, which is the widest spread of the five pages behind this piece - against 121 on the /minister/ target, 63 on About the Ministry, 32 on External Exam Results and 0 on the front page, which is why only the front page carries a declared digest. The moving region is the rotating navigation and related-content block, located by diffing two readings against each other rather than probed for by name. NOT A FIGURE ABOUT EDUCATION. *(This row's first writing at cell 7 attributed the 385 to the /minister/ entry and subtracted two numbers that are not on this register - a provenance row composed from a pattern instead of read, which is the defect the register exists to prevent. Caught by recomputing all four spreads from the annotations' own readings in the same minute, and the arithmetic is now the row's own control: 385 is the only one of the four that the phrase widest can attach to.)*"
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "200",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the register FRONT PAGE, https://moey.gov.jm/",
+   "provenance": "AN HTTP STATUS CODE, NOT A QUANTITY AND NOT A FIGURE ABOUT EDUCATION. It is the status this register returned to this desk on 2026-12-09 and it appears in the annotation of every one of this piece's five entries. The piece's own body warns in the opposite direction - that a 200 with a thin body behind it is not an answer - which is why the status and the byte length are always recorded together here."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "301",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the item https://moey.gov.jm/minister/ RESOLVES TO, https://moey.gov.jm/minister-condemns-violence-against-children/",
+   "provenance": "AN HTTP STATUS CODE, NOT A QUANTITY AND NOT A FIGURE ABOUT EDUCATION. It is what https://moey.gov.jm/minister/ returns, and it is load-bearing for this piece: the redirect IS the citation, so the URL recorded for that entry is the hop's target rather than the address asked for. Re-resolved at cell 6 on 2026-12-09 over a fresh connection with a different client string: one redirect, and the effective URL matches the cited target byte for byte."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "08",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the item https://moey.gov.jm/minister/ RESOLVES TO, https://moey.gov.jm/minister-condemns-violence-against-children/",
+   "provenance": "A FRAGMENT OF ONE TIMESTAMP, cut by #114's digit boundary, which does not break on a colon. The annotation quotes this page's structured data in full - 'dateModified' 2022-06-06T13:08:33+00:00 - and the boundary yields `08` out of the middle of the clock time. NOT A FIGURE ABOUT ANYTHING: it is the minutes field of a modification timestamp this piece reports in its body as 6 June 2022."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "33",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the item https://moey.gov.jm/minister/ RESOLVES TO, https://moey.gov.jm/minister-condemns-violence-against-children/",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut by #114's digit boundary. It is the seconds field, appearing in both of this page's quoted timestamps - 'datePublished' 2022-05-29T15:32:33+00:00 and 'dateModified' 2022-06-06T13:08:33+00:00. The dates themselves are in the body; the seconds are not, and could not be."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "38",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for EXTERNAL EXAM RESULTS, https://moey.gov.jm/external-exam-results/",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut by #114's digit boundary: the minutes field of 'datePublished' 2018-04-06T17:38:39+00:00, quoted in full in this entry. NOT A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "39",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for EXTERNAL EXAM RESULTS, https://moey.gov.jm/external-exam-results/",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut by #114's digit boundary: the seconds field of 'datePublished' 2018-04-06T17:38:39+00:00. NOT A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "51",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for EXTERNAL EXAM RESULTS, https://moey.gov.jm/external-exam-results/",
+   "provenance": "A FRAGMENT OF A TIMESTAMP, cut by #114's digit boundary: the seconds field of 'dateModified' 2022-06-15T15:20:51+00:00, the modification date this piece reports in its body as 15 June 2022 and which is one of the page's four clocks. NOT A FIGURE ABOUT EDUCATION."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "32",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the register FRONT PAGE, https://moey.gov.jm/",
+   "provenance": "THIS DESK'S OWN METHOD FIGURE AND NOT A CLAIM ABOUT THE REGISTER: the number of hexadecimal characters of the sha256 digest the annotation quotes, written '(first 32)'. It is in the annotation because the digest is, and the digest is there so a later reader can tell this document from a changed one. The value it labels was WITHDRAWN AND RE-TAKEN at cell 6 on 2026-12-09, with its route named, after the figure first declared here failed to reproduce at a second desk under six constructions over both client routes."
+  },
+  {
+   "slug": "2026-12-09-jamaica-three-names-three-clocks",
+   "token": "167",
+   "lang_seen": [
+    "en"
+   ],
+   "annotation": "the piece's sources[] entry for the register FRONT PAGE, https://moey.gov.jm/",
+   "provenance": "ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, not a figure about the world at all. Ruling #167 is the rule this annotation is obeying - do not quote a digest for a page whose bytes move between readings - and it is named in all five of this piece's entries so a reader can see which rule produced the four withheld digests. The fifth register family this operation has had to trace a ruling number through #114's digit boundary."
   }
  ],
  "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
