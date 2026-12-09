@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Five faint verticals standing for five pages. Above one long horizontal rule, a short orange tick sits over every vertical; below it, ink ticks gather over three of the five and leave two bare. No orange crosses the rule.">
+  <desc>A paper-cream page in ink. Five faint vertical hairlines stand at equal intervals of two hundred and ten pixels, the first at x = 180 and the last at x = 1020, each running from y = 120 down to y = 480. One ink rule crosses them horizontally at y = 200, nine hundred pixels long from x = 150 to x = 1050, so it passes through all five verticals and overhangs the outer two by thirty pixels each. Above that rule, and only above it, are six short warm kiln-orange ticks, all at y = 150 and each twenty-eight pixels tall: two of them side by side over the first vertical at x = 172 and x = 188, and one each over the remaining four verticals. Below the rule, and only below it, are eight short ink ticks of exactly the same twenty-eight-pixel height, in two rows. The upper row at y = 290 holds two ticks, both over the first vertical. The lower row at y = 380 holds six: two over the first vertical, three over the second, and one over the third. The fourth and fifth verticals carry an orange tick each above the rule and nothing whatever below it. Every tick is the same height, so what separates the orange from the ink is colour and side of the rule, never size. The orange is heavier in stroke than the ink ticks, it is the only colour on the page, and not one orange mark appears below the rule. Nothing is labelled and there are no numerals anywhere.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <line x1="180" y1="120" x2="180" y2="480" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="390" y1="120" x2="390" y2="480" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="600" y1="120" x2="600" y2="480" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="810" y1="120" x2="810" y2="480" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="1020" y1="120" x2="1020" y2="480" stroke="#0E1B2C" stroke-opacity="0.13" stroke-width="1"/>
+  <line x1="150" y1="200" x2="1050" y2="200" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="172" y1="136" x2="172" y2="164" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="188" y1="136" x2="188" y2="164" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="390" y1="136" x2="390" y2="164" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="600" y1="136" x2="600" y2="164" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="810" y1="136" x2="810" y2="164" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="1020" y1="136" x2="1020" y2="164" stroke="#D94F2A" stroke-width="3.2"/>
+  <line x1="172" y1="276" x2="172" y2="304" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="188" y1="276" x2="188" y2="304" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="172" y1="366" x2="172" y2="394" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="188" y1="366" x2="188" y2="394" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="374" y1="366" x2="374" y2="394" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="390" y1="366" x2="390" y2="394" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="406" y1="366" x2="406" y2="394" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+  <line x1="600" y1="366" x2="600" y2="394" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2"/>
+</svg>
