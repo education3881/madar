@@ -27,6 +27,8 @@ sources:
     url: "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/alfabetiza-brasil"
   - title: "Inep, Brazil - 'Quem é quem', the leadership register, read in served text at this desk on 2026-12-09. THE REDIRECT IS PART OF THE CITATION: the path this desk asked for, '/inep/pt-br/acesso-a-informacao/institucional/quem-e-quem', answers 302 'Moved Temporarily' with a 52-byte body and a Location header pointing at '/inep/pt-br/composicao/quem-e-quem', which is the URL recorded here because it is the document that was read. http 200. NO BYTE FIGURE IS QUOTED: across seven readings over the two addresses the document measured 552,660 / 552,666 / 553,737 / 554,983 / 554,983 / 554,989 / 554,989 bytes. THE REGION IS STABLE ACROSS THE THREE READINGS OF THE CANONICAL ADDRESS: 'main id=\"main-content\"' is 335,464 bytes with sha256 beginning fc071ad7500a6604. THIS IS THE PAGE THAT MEETS THE EDITOR'S STANDING CONDITION, naming office-holders in the present tense with their posts, each with a telephone, an e-mail and a named substitute, and quoted as the register writes them: 'Manuel Fernando Palacios da Cunha e Melo', 'Presidente do Inep', substitute 'Ricardo Magalhaes Dias Cardozo'; and 'Eduardo Carvalho Sousa', 'Diretor de Avaliação da Educação Básica', substitute 'Waleska Karinne Soares Coutinho Souto' - the directorate whose name contains this piece's subject. THE SUBSTITUTE'S NAME IS QUOTED WITHOUT A CIRCUMFLEX BECAUSE THAT IS HOW THE REGISTER WRITES IT: 'Magalhaes' and not 'Magalhães', on a page that carries 'Patrícia', 'Currículo' and 'Presidência' with their diacritics intact, so the omission is the register's and is preserved rather than corrected. THE CONDITION IS MET ON THE REGISTER AND DATED ON THE PAGE, NOT ON THE NAME: this page's own stamps read 'Publicado em 21/07/2020 09h54' and 'Atualizado em 19/03/2024 17h12', so the names are current-tense on a register last touched 19 March 2024. NO VIEW IS ATTRIBUTED TO EITHER OFFICIAL on any matter and no editorial posture is taken on Brazilian politics or on Inep. SIX LEADERSHIP PATHS WERE WALKED FOR THIS AND THREE ANSWERED, recorded because the register's 404 body is 26 bytes and its 302 body is 52, so neither can be mistaken for an answer: this path 302 then 200, '/acesso-a-informacao/institucional' 200, '/composicao' 200; '/institucional', '/sobre-o-inep' and '/acesso-a-informacao/institucional/presidencia' each 404 with 26 bytes."
     url: "https://www.gov.br/inep/pt-br/composicao/quem-e-quem"
+  - title: "Inep, Brazil - 'Competências' of the Diretoria de Avaliação da Educação Básica (Daeb), read in served text at this desk on 2026-12-09 on a SECOND, INDEPENDENTLY ROUTED CLIENT (Python urllib) and not on the route the rest of this piece's first round used. http 200 at 226,041 bytes, region 'main id=\"main-content\"' 9,263 bytes. ADDED AT CELL 3, because the Editor's second test returned the draft for naming no human and this is the page that makes a name non-decorative. ITS OWN DATES: 'Publicado em 21/07/2020 11h46' and 'Atualizado em 08/04/2026 17h04' - the most recently maintained page behind this piece after the FAQ. CITED FOR THE DIRECTORATE'S WRITTEN REMIT, quoted whole and sourced by the register itself to 'Decreto nº 11.204/2022': 'Produzir e disseminar indicadores e informações relacionados à avaliação da educação básica.' NO CAUSE, FAULT OR INTENTION IS ATTRIBUTED TO THIS OFFICE OR TO ANY OFFICIAL, and the piece says so in the sentence that quotes the remit. AND ONE COUNTED FACT ABOUT THIS PAGE IS DELIBERATELY KEPT OUT OF THE BODY: its remit list carries EIGHT 'li' elements of which SIX are distinct duties, because 'Apoiar os Estados, o Distrito Federal e os Municípios no desenvolvimento de projetos e de sistemas de avaliação da educação básica' is printed twice identically and 'Realizar as avaliações comparadas, em articulação com instituições nacionais e organismos internacionais' is printed twice with two different terminators, once ending in a full stop that would close the list four items early. The duplication is in the REGISTER'S OWN MARKUP and not in this desk's extraction - each string occurs exactly twice in the raw region and twice in the whole document, checked before it was believed - but it is a second finding with its own structure, so it is recorded here and in the cell-3 verdict as a candidate row rather than written into a piece whose title it would widen."
+    url: "https://www.gov.br/inep/pt-br/composicao/diretoria-de-avaliacao-da-educacao-basica/competencias"
 approved: false
 ---
 # EN draft — `2026-12-09-brazil-alfabetiza-four-dead-links`
@@ -71,22 +73,19 @@ exactly, in the same channel, and this row's own brief forbids it in ruling 7. T
 `CLAUDE.md` already names: the commit-message ASCII rule applied where it does not belong. Rewritten with
 every quotation verbatim, and checked by searching the frontmatter for nine stripped forms, all zero.
 
-## Draft body — **1,225 words** by whitespace split over the whole body including its one table
+## Draft body — **1,296 words** by whitespace split over the whole body including its one table
 
 **Brazil has a national standard for what it means to be able to read.** It is a single number — **743
 points on the Saeb proficiency scale**, at the end of the second year of fundamental education — and it
-comes out of a piece of research that the federal education institute, Inep, ran in 2023 and called
-*Alfabetiza Brasil*.
+comes out of research the federal education institute, Inep, ran in 2023 and called *Alfabetiza Brasil*.
 
-The newest page Inep has published on that research went up five weeks ago, on **5 November 2026**. Its
-last question is where to go for the detail, and it answers plainly: *"Onde consultar os resultados e
-publicações? Os documentos estão disponíveis na área de resultados do Alfabetiza Brasil, no portal do
-Inep."* The documents are in the results area of Alfabetiza Brasil, on Inep's portal.
+The newest page Inep has published on that research went up on **5 November 2026**. Its last question is
+where to go for the detail, and it answers plainly: *"Os documentos estão disponíveis na área de resultados
+do Alfabetiza Brasil, no portal do Inep."*
 
-That page writes no link. Counted over its own `<main id="main-content">` region, its only anchor elements
-are three share buttons and its own address.
-
-And the register's own link to the results area returns **404**.
+That page writes no link: counted over its own `<main id="main-content">` region, its only anchor
+elements are three share buttons and its own address. And the register's own link to the results area
+returns **404**.
 
 ## Six links, four dead ends, three reasons
 
@@ -120,10 +119,9 @@ area page and the Saeb area page at the long shape and both answer.
 ## What the two unreachable pages carry
 
 They carry the research. The method page, last modified **9 November 2023**, states the question —
-*"determinar o ponto de corte que indica a alfabetização de uma criança ao final do 2º ano do ensino
-fundamental"* — names the method, *"Método de análises por juízes, denominado Angoff"*, and dates the
-first stage to 15–23 April, with teachers from the five regions of the country representing all twenty-seven
-federal units. It gives the application as *"251 professoras alfabetizadoras. 206 municípios
+*"determinar o ponto de corte que indica a alfabetização de uma criança ao final do 2º ano"* — names the
+method, *"Método de análises por juízes, denominado Angoff"*, and dates the first stage to 15–23 April,
+with teachers from the five regions representing all twenty-seven federal units. It gives the application as *"251 professoras alfabetizadoras. 206 municípios
 representados"*, concentrated in five host capitals, one per region: Belém, Recife, Brasília, São Paulo
 and Porto Alegre. A panel of specialists met in Brasília on 22 and 23 May.
 
@@ -153,6 +151,18 @@ como alfabetizado."* It is also the page that ties the number to the indicator t
 about in June — *"O padrão nacional definido a partir da pesquisa serviu de referência para o Indicador
 Criança Alfabetizada"* — and that connection is the register's, not ours.
 
+## Who the remit belongs to
+
+Inep's own structure page names the directorate that owns this subject: the **Diretoria de Avaliação da
+Educação Básica**, Daeb, headed by **Eduardo Carvalho Sousa**, with the post written beside the name on the
+institute's leadership register. Its competences page, last modified **8 April 2026**, lists the office's
+duties and sources them to **Decreto nº 11.204/2022**. The last duty on the list is *"Produzir e disseminar
+indicadores e informações relacionados à avaliação da educação básica."*
+
+Producing and disseminating. That is the written remit of the office whose own subject page carries the
+four addresses above. Nothing is attributed to anybody here: the remit and the links are both the
+register's own.
+
 ## The clocks
 
 Four pages, four stamps, and they divide the same way the links do.
@@ -171,11 +181,9 @@ stamp is a modification, the prose belongs to 2023, and the register is right ab
 
 ## What this piece does not say
 
-It does not say why any link is dead. Nothing read here says why, and a migration, a rebuild and an
-oversight would all look identical from outside.
-
-It does not say the research was abandoned, paused or superseded. Six links on one region of one page
-bound nothing about a register of this size.
+It does not say why any link is dead: a migration, a rebuild and an oversight all look identical from
+outside. It does not say the research was abandoned, paused or superseded — six links on one region of one
+page bound nothing about a register of this size.
 
 It does not quote the report. Inep offers it as a single PDF from `download.inep.gov.br`; this desk did not
 open it, so no figure or characterisation here comes from it.
@@ -186,12 +194,11 @@ the register does not bridge them. Nor does it explain the gaps in its own sampl
 selected and **251** took part, from **291** municipalities invited of which **206** adhered. Both numbers
 are printed; neither gap is accounted for.
 
-The research counted carefully. It put **64** items to its teachers — **56** multiple-choice and, in the
-register's own spelled-out words rather than numerals, *oito* constructed-response, of which *sete* were
-word-writing and *uma* text production. Fifty-six and eight make sixty-four; seven and one make eight.
-Both close.
+The research itself counted carefully. It put **64** items to its teachers — **56** multiple-choice and,
+in the register's own spelled-out words rather than numerals, *oito* constructed-response, of which *sete*
+were word-writing and *uma* text production. Both sums close.
 
-The arithmetic that does not close is the one in the addresses.
+The addresses are the one part of this record that does not add up.
 
 ---
 
@@ -205,7 +212,7 @@ The arithmetic that does not close is the one in the addresses.
 | `country` / `region` | `Brazil` / `LatAm-Caribbean` | both READ in the same file, lines 48 and 120 |
 | `level` | `K-12` | the research's own scope: the end of the 2nd year of fundamental education |
 | `related` | three rails | arithmetic in the brief; **cell 8 must not reciprocate from the Brazil piece**, which is already at eight inbound against a practice cap of six |
-| `sources` | **six** entries | every one read direct from this runner on 2026-12-09, no archive in the loop |
+| `sources` | **seven** entries | every one read direct from this runner on 2026-12-09, no archive in the loop |
 
 ## For cell 3, stated rather than hidden
 
