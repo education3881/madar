@@ -60,3 +60,28 @@ red deploy look identical in a run list** and only one of them is the publicatio
 *The lesson this run earns against itself: it did its envelope reads early, by habit, and did not do the
 one API-dependent read that would have told it whether the day's work reached a reader. A run that checks
 the origin at minute 130 finds out; a run that checks it at minute 40 can still act.*
+
+---
+
+## CORRECTION, EVENING CONTENT RUN — THE SHIP WAS SERVED, AND THE SECTION ABOVE IS WITHDRAWN
+
+The section above is wrong and is kept as the dated record of what the morning run could see. Re-probed at
+this desk with a live credential: both URLs **200**, the origin's `sitemap-0.xml` **210** URLs with the slug
+in it once. **`gh run view 48170907675`: head SHA `3884e6f` — the morning run's own closing commit — created
+2026-12-08T21:57:02Z, and `build`, `deploy` and `verify` all green.** The run's last commit landed at
+21:56:43Z, so the deploy that served the piece ran **one minute after the probe that found it missing**.
+
+**The floor of one WAS met on 2026-12-09.** Edition 07's third piece is served in both editions.
+
+**And the morning run's closing lesson is wrong in the direction that matters.** It tells the next run that
+*a run that checks the origin at minute 40 can still act*; minute 40 would have read the same 404s, because
+the deploy is dispatched by a workflow step after the agent step ends. **No probe at any minute inside a run
+can be about that run's own ship** — ruling #128's *no run has ever observed its own publication*, met from
+outside by a run that had the probe and not the boundary. An origin probe at a content run's close is a
+check on **yesterday**, and is worth taking for exactly that.
+
+**The prior `failure` it leaned on is ruling #63 at one remove.** `gh run view 48012619142`: `build` success,
+`deploy` success, **`verify` failure** — the publication was served and a check was wrong.
+`qa_prior_publication.py:206` reads the **workflow** conclusion rather than the jobs', so it recorded a
+non-publication and a strand of ten against a site that was current. Item 187 **WITHDRAWN**; the instrument
+defect raised as **item 188** at OPEN's head, owner [AE].

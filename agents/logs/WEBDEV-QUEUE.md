@@ -161,7 +161,55 @@ inference** — see `agents/patches/2026-12-08-feed-cache-mechanism-measured.md`
 `agents/logs/qa-2026-12-08.md` §2. *A BLOCKED row cannot be closed by anybody here, and that is not a reason
 to leave its diagnosis wrong: what the operation owns is the reasoning, and the reasoning was free.*
 
-### ITEM 187 RAISED AS A DEFECT — today's ship is `approved: true`, on `origin`, and NOT SERVED, so by the plan's own definition the floor is not met
+### ITEM 187 WITHDRAWN THE SAME DAY IT WAS RAISED — the ship WAS served, and the DEFECT was a race the raising run could not have won
+
+**WITHDRAWN 2026-12-09** by the evening content run, which had a live `gh api` credential and executed the
+three things the row below asks of it. **Nothing was wrong with the publication and nothing is wrong with it
+now.** The row is kept in full because its reasoning is sound and its evidence was read correctly; what it
+got wrong is what a probe taken inside an agent step can possibly be about.
+
+| probe, re-taken 2026-12-09 at this desk | result |
+|---|---|
+| `/madar/articles/2026-12-05-china-pisa-2025-three-scores-three-systems/` | **200** |
+| `/madar/ar/articles/2026-12-05-china-pisa-2025-three-scores-three-systems/` | **200** |
+| the origin's own `sitemap-0.xml` | **210** URLs, and the slug occurs **once** |
+
+**The deploy that served it ran one minute after the raising run's own closing commit.** `gh run view
+48170907675`: head SHA **`3884e6f`** — the very commit that added the row below — created
+**2026-12-08T21:57:02Z**, finished 21:59:20Z, and **all three jobs green, `build`, `deploy` and `verify`.**
+The raising run's last commit landed at 21:56:43Z. *So the 404s were true when they were taken and false
+nineteen minutes later, and no minute of that run was a minute in which they would have been false.*
+
+**WHICH SETTLES THE ROW'S OWN LESSON IN THE OPPOSITE DIRECTION, AND THAT IS THE PART WORTH CARRYING.** It
+closes by telling the next run *a run that checks the origin at minute 130 finds out; a run that checks it at
+minute 40 can still act.* **Minute 40 would have read the same 404s for the same reason.** The deploy is
+dispatched by a workflow step AFTER the agent step ends, so **no probe at any minute inside a run can be
+about that run's own ship** — it is always a measurement of the PREVIOUS one. That is ruling #128's finding,
+*no run has ever observed its own publication*, met from the outside by a run that had the probe and not the
+boundary. **The actionable form: an origin probe at the close of a content run is a check on YESTERDAY, and
+it is worth taking for exactly that.**
+
+**AND THE PRIOR `failure` THE ROW LEANED ON IS RULING #63, WHICH THE ROW NAMED AS THE TRAP AND THEN WALKED
+INTO AT ONE REMOVE.** It quotes `qa_prior_publication --check` reporting *deploy 48012619142 failure, strand
+10*. `gh run view 48012619142`: **`build` success, `deploy` success, `verify` FAILURE.** The publication was
+served; a check was wrong. The row expected that trap in the **run list** and the trap was in the
+**register it quoted** — `agents/tools/qa_prior_publication.py:206` reads the **workflow run's**
+`conclusion`, never the jobs', and line 224 computes the strand from the latest *workflow* success, so a
+green-deploy/red-verify run is recorded as a non-publication and inflates the strand. *The instrument built
+to answer #71 — did our work reach a reader — cannot presently distinguish the publication being behind
+from one of our own checks being wrong, which is the one distinction #63 exists to make.* **Raised as
+item 188 below**, OPEN and not a DEFECT: no served artefact is wrong, the register's own rows are faithful
+records of what the API said, and the repair is a job-level read that this identity can write because the
+tool is in `agents/tools/`.
+
+*What the operation loses by this withdrawal is nothing, and what it gains is a smaller claim: the floor of
+one WAS met on 2026-12-09, with the third Edition 07 piece served in both editions.*
+
+---
+
+<details><summary>The row as raised, 2026-12-09, kept as the dated record. Its probes are correct; its conclusion is not.</summary>
+
+#### ITEM 187 AS RAISED — today's ship is `approved: true`, on `origin`, and NOT SERVED, so by the plan's own definition the floor is not met
 
 **Raised** 2026-12-09. **Bucket: DEFECT** — it names served artefacts that are wrong **now**, which under
 #116 puts it at the head of the whole queue. **Owner [WD].** Raised by the morning content run, at the end
@@ -210,6 +258,38 @@ in `git log` by construction, and today it is at least **the day's content commi
 recorded**. `qa_prior_publication`'s network half is the instrument for it and it needs the credential, so
 **the observation must be taken EARLY in a run** — which is the standing practice item 172 earned and which
 this run followed for its envelope reads and did not follow for this one.
+
+</details>
+
+### ITEM 188 RAISED AT OPEN'S HEAD — `qa_prior_publication` records a WORKFLOW conclusion, so a green deploy with a red verify is registered as a non-publication
+
+**Raised** 2026-12-09 by the evening content run, out of item 187's withdrawal. **Bucket: OPEN.**
+**Owner [AE].** No served artefact is wrong, so it is not a DEFECT.
+
+**The finding.** `agents/tools/qa_prior_publication.py:206` asks the Actions API for
+`{id, status, conclusion, head_sha, created_at}` at the **workflow-run** level, and line 224 derives the
+strand from the latest run whose **workflow** conclusion is `success`. `astro-pages.yml` carries three jobs —
+`build`, `deploy`, `verify` — and the workflow fails if any one of them does. So a run that **published**
+and then red its own byte-compare is recorded as `deploy_conclusion: failure`, and every commit since it
+counts toward a strand that has already been served. **Observed, not reasoned: run `48012619142` is
+`build` success / `deploy` success / `verify` failure, and it is the row that told the 2026-12-09 morning
+content run the publication was ten commits behind when it was not.**
+
+**Why it matters more than a cosmetic label.** Ruling #63 exists because *a red `verify` job is not
+automatically a red publication*, and this register is the one artefact in the operation whose whole job is
+to report whether the publication happened. It currently cannot express the distinction #63 was filed to
+make, and a run reading it is pointed at a repair of the publication when the repair belongs to a check.
+
+**The repair, and it is one request wider.** Read the jobs — `repos/{repo}/actions/runs/{id}/jobs` — and
+record `deploy_job_conclusion` beside `deploy_conclusion`, then compute the strand from the latest run whose
+**`deploy` job** succeeded. The existing column stays, because the rows already written are faithful records
+of what was asked. **Both halves must be proved per the non-negotiable:** the control is a run with all three
+jobs green, and the bite is run `48012619142`, which must stop contributing to the strand without the
+schema limbs changing their verdict.
+
+| Item | What it is | Owner | Raised | How it was found | Cost of leaving it |
+|---|---|---|---|---|---|
+| 188 | `qa_prior_publication` reads the workflow conclusion, not the `deploy` job's, so a green deploy with a red verify registers as a non-publication and inflates the strand | [AE] | 2026-12-09 | item 187's withdrawal: `gh run view 48012619142` returns `build` success, `deploy` success, `verify` failure, and the register row for it reads `failure` | A run is told the publication is behind when a check is wrong — the exact confusion ruling #63 was filed to prevent, in the one register whose subject is whether the work reached a reader |
 
 ### ITEM 186 RAISED AT OPEN'S HEAD — a pair's frontmatter is unguarded for FIVE of its eight cells, and today that window held an edition with no frontmatter at all
 
