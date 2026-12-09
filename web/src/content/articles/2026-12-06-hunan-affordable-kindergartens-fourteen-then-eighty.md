@@ -29,7 +29,7 @@ hero:
   src: "/stills/2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty.svg"
   alt: "A paper-cream page in ink. Across the top stand fourteen vertical strokes, evenly spaced at a pitch of sixty-nine pixels, and every one exactly the same height, because any one of them refuses accreditation and so none is larger than another. A bracket runs beneath the second to the eighth of them - seven consecutive strokes - which are the seven items that are each a document the kindergarten does not write. Below, the hundred scored points are drawn as one horizontal line nine pixels to the point, divided by four short ticks into the five categories at their true widths: two, fifteen, fifteen, thirty-four and thirty-four. Below that the same hundred-point line is repeated faintly, and over it the twelve items that score zero outright are painted in warm kiln-orange at their own point values and in their own positions in the item order - forty-four of the hundred, nearly half the line, in six scattered blocks rather than one. A faint vertical hairline crosses both scored rows at eighty points, the pass mark, leaving the margin of twenty to its right. All three rows share one left origin and the two scored rows share one scale, so their lengths are comparable; the top row has no length at all, which is the drawing's point - layer one carries no marks. Nothing is labelled, nothing is numbered, and nothing else on the page is orange."
   caption: "سكون · The Still · Hunan"
-approved: false
+approved: true
 ---
 
 Three departments of Hunan province — education, finance, and development and reform — issued a set of

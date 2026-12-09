@@ -14,6 +14,7 @@ related:
   - 2026-06-25-brazil-crianca-alfabetizada
   - 2026-08-28-sierra-leone-sleic-outcomes
   - 2026-09-14-africa-best-system-ruler
+  - 2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty
 contains_composites: false
 arabicVersion: 2026-09-27-rwanda-teacher-certification
 sources:

@@ -11,6 +11,7 @@ type: curated
 related:
   - 2026-06-25-brazil-crianca-alfabetizada
   - 2026-06-18-egypt-npda-arabic-literacy
+  - 2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty
 contains_composites: false
 englishVersion: 2026-07-06-morocco-ecoles-pionnieres
 sources:
