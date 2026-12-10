@@ -431,7 +431,33 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty` on 2026-12-10** — *Fourteen refusals,
+   `2026-12-06-hunan-idle-campuses-eight-afterlives` on 2026-12-11** — *Eight things a closed school can
+   become* / «ثمانيةُ أشياءَ يمكن أن يصيرَ إليها مدرسةٌ أُغلقت» — **EDITION 07's FIFTH, and it was shipped
+   by the 2026-12-10 DAILY run, which crossed Dubai midnight eleven minutes into itself**, so the run is
+   dated 12-10 and the ship is dated 12-11, derived with the prescribed form and its control
+   (`--date=short-local` returns 12-11, the same command without `-local` returns 12-10). **THE SIXTH
+   TWO-CLOCK SHIP AND THE THIRD IN EDITION 07** — and the FIRST one the run chose rather than discovered:
+   2026-12-10's own floor was met by row 4 in the morning, so the gate was written across midnight on
+   purpose and the ship was banked for the next day before that day's content runs opened. **ZERO RED GATES
+   on the first build with the flags already flipped**, against a control build of the same parent that is
+   also exit 0 on all forty, **the EIGHTH CONSECUTIVE FLIP TO COST NOTHING AT THE GATE**. All THREE
+   permissible reciprocal rails were written in both editions in the flip commit — Lebanon crisis 3 to 4,
+   Chad 2 to 3, Bo 3 to 4 — and ONE was declined at the cap of six, `2026-05-28-iraq-mosul-library`;
+   inbound at the slug went 0 to 3. The registry was NOT touched. **AND ITS GATE OVERTURNED THE STANDING
+   CONCLUSION OF THE TWO FLIPS BEFORE IT, WHICH IS THE ONE THING TO CARRY OUT OF IT: A CELL 7 *CAN* PROMISE
+   A URL COUNT, WITH NO BUILD AT ALL.** The 12-07 Palestine flip cost six against four predicted and the
+   12-10 kindergarten flip cost two against four, and both concluded the quantity was a property of the
+   whole corpus and therefore unpromisable. **It is arithmetic, and the arithmetic is written down in
+   `web/src/lib/taxonomy.ts:109-114`**: a `region` page at `n >= 1`, a `topic` page at `n >= 2 && n < total/2`,
+   a `country` page at `n >= 2`. Tallying the three facet families over the approved corpus twice — with and
+   without the piece — **before either sitemap was read**, predicted exactly one new facet, `topic/enrolment`
+   crossing the floor from 1 to 2, hence +2 browse pages on top of the piece's own two article pages; the
+   build then served `browse/topic/enrolment` in both editions and the sitemap moved **212 to 216**. *The
+   ceiling moved in the same flip, 33.5 to 34.0, which is how the 12-10 flip came in two UNDER: crossing the
+   ceiling DELETES a page. A quantity is not unpredictable because two attempts to guess it failed; the bars
+   were in the repository the whole time and nobody had read them before predicting against them.* Gate:
+   `content-drafts/verdicts/2026-12-11-hunan-idle-campuses-eight-afterlives-publish-gate.md`. Before it,
+   `2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty` on 2026-12-10 — *Fourteen refusals,
    then eighty out of a hundred* — **EDITION 07's FOURTH**, shipped by the morning content run with **ZERO
    RED GATES on the first build with the flags already flipped**, sitemap 210 to 212, **the SEVENTH
    CONSECUTIVE FLIP TO COST NOTHING AT THE GATE**. All THREE permissible reciprocal rails were written and
