@@ -17,13 +17,13 @@ related:
 contains_composites: false
 arabicVersion: 2026-12-10-peru-umc-named-and-refused
 sources:
-  - title: "Ministerio de Educación del Perú (Minedu) - the ministry's home on `gob.pe`, the Peruvian state's whole-of-government platform, read in served text 2026-12-10 directly from this runner with no archive in the loop. http 200, 298,853 bytes, extracting to 15,195 characters of served text. The ministry has no apex of its own: this is a tenant page, and its served text is almost entirely navigation and service blurbs, with no dated news register and no publications index. Cited first for the `Enlaces directos` block, which carries a link whose visible text is 'Pisa 2022' and whose href is '/27264' - a bare numeric path and not a slug. The link's text and href were extracted from the markup rather than read off the rendered page. The href occurs three times in this document because the platform prints its menu more than once per page; it is one link, not three. Cited second for the service line 'Obtener primera emisión o duplicado del certificado oficial de estudios desde el año 1986', which is this register's only dated commitment about the period its records cover."
+  - title: "Ministerio de Educación del Perú (Minedu) - the ministry's home on `gob.pe`, the Peruvian state's whole-of-government platform, read in served text 2026-12-10 directly from this runner with no archive in the loop. http 200, 298,853 bytes, extracting to 15,195 characters of served text, AND RE-READ AT CELL 4 SIX HOURS LATER AT 298,871 BYTES EXTRACTING TO 15,147 CHARACTERS - so this page's served text MOVED between two readings on one day, which is the opposite of what the Chile row's register did the same morning, and is why both readings are printed here in their order. The ministry has no apex of its own: this is a tenant page, and its served text is almost entirely navigation and service blurbs, with no dated news register and no publications index. Cited first for the `Enlaces directos` block, which carries a link whose visible text is 'Pisa 2022' and whose href is '/27264' - a bare numeric path and not a slug. The link's text and href were extracted from the markup rather than read off the rendered page. The href occurs three times in this document because the platform prints its menu more than once per page; it is one link, not three. Cited second for the service line 'Obtener primera emisión o duplicado del certificado oficial de estudios desde el año 1986', which is this register's only dated commitment about the period its records cover."
     url: "https://www.gob.pe/minedu"
-  - title: "Ministerio de Educación del Perú (Minedu) - the 'Estudiantes' category page on `gob.pe`, read in served text 2026-12-10 from this runner. http 200, 145,988 bytes, 7,644 characters. Cited to establish that the 'Pisa 2022' link is not an artefact of one page: the same href '/27264' appears here twice, again inside the duplicated `Enlaces directos` block, so the link is carried on both ministry pages this desk read. Nothing else on this page bears on the piece."
+  - title: "Ministerio de Educación del Perú (Minedu) - the 'Estudiantes' category page on `gob.pe`, read in served text 2026-12-10 from this runner. http 200, 145,988 bytes, 7,644 characters, AND RE-READ AT CELL 4 AT 145,468 BYTES AND 7,624 CHARACTERS. This page's served text moved too. Cited to establish that the 'Pisa 2022' link is not an artefact of one page: the same href '/27264' appears here twice, again inside the duplicated `Enlaces directos` block, so the link is carried on both ministry pages this desk read. Nothing else on this page bears on the piece."
     url: "https://www.gob.pe/institucion/minedu/tema/estudiantes"
-  - title: "Plataforma del Estado Peruano - the target of the ministry's own 'Pisa 2022' link, requested 2026-12-10 from this runner. It answers http 404 with 34,833 bytes, extracting to 530 characters of served text, and its '<title>' is the platform's generic 'Plataforma del Estado Peruano' rather than any error wording. The visible served text is the platform's own footer directories. This is a hard 404 in the status line and not a soft 404: the body says nothing about anything being missing, and the status code is the only statement that it is. Cited as the one measurement this piece's first finding rests on."
+  - title: "Plataforma del Estado Peruano - the target of the ministry's own 'Pisa 2022' link, requested 2026-12-10 from this runner. It answers http 404 with 34,833 bytes, extracting to 530 characters of served text, and its '<title>' is the platform's generic 'Plataforma del Estado Peruano' rather than any error wording. The visible served text is the platform's own footer directories. THIS ANNOTATION AND THE BODY BOTH SAID THE BODY SAYS NOTHING ABOUT ANYTHING BEING MISSING AND THAT THE STATUS CODE IS THE ONLY STATEMENT THAT IT IS. BOTH WERE FALSE, AND THEY WERE FALSE ON THE VERY 530 CHARACTERS THEY COUNT. Read in full at cell 4, those 530 characters open 'Plataforma del Estado Peruano Saltar a contenido principal Texto de búsqueda en gob.pe' and then say, in the platform's own Spanish, 'Lo sentimos. La página que buscas no existe. Puede que hayas escrito mal la dirección, que la hayan cambiado o eliminado.' before the four footer directories. So this is a hard 404 in BOTH of the channels the platform has, the status line and the prose, and the correct statement is STRONGER than the one this desk published: the platform says the page is gone, and the ministry prints the link anyway. The byte count, the character count and the generic '<title>' all reproduce EXACTLY at cell 4 - 34,833 bytes, 530 characters, 'Plataforma del Estado Peruano' - so the page did not change and this desk counted its characters without reading them. Cited as the one measurement this piece's first finding rests on, and that measurement holds."
     url: "https://www.gob.pe/27264"
-  - title: "Ministerio de Educación del Perú (Minedu) - the ministry's directory of officials on `gob.pe`, read in served text 2026-12-10 from this runner. http 200, 199,818 bytes, 8,523 characters. Cited for the officials named in this piece with the posts the register itself gives them: 'Andrea Nieto García', 'Jefa de la Oficina de Medición de la Calidad de los Aprendizajes', with telephone extension 21212 and an address at the ministry's own domain; and 'José Antonio Chang Escobedo', 'Ministro de Educación', extension 21001. SEVENTEEN officials on this page carry a post this desk could parse, and the page separately carries TWENTY rows bearing a telephone extension and links to a 'Directorio completo' that this desk did not open - so seventeen is a count of what this page names and parses, and NOT the ministry's complement. No total is claimed anywhere in this piece. Spanish job titles are gendered and this register uses both forms: seven of the seventeen posts are feminine ('Viceministra', 'Secretaria', four instances of 'Jefa') and ten are masculine, which is why this piece's references to Andrea Nieto García follow the register's own 'Jefa' rather than any inference from a name."
+  - title: "Ministerio de Educación del Perú (Minedu) - the ministry's directory of officials on `gob.pe`, read in served text 2026-12-10 from this runner. http 200, 199,818 bytes, 8,523 characters. Cited for the officials named in this piece with the posts the register itself gives them: 'Andrea Nieto García', 'Jefa de la Oficina de Medición de la Calidad de los Aprendizajes', with telephone extension 21212 and an address at the ministry's own domain; and 'José Antonio Chang Escobedo', 'Ministro de Educación', extension 21001. NINETEEN officials on this page carry a post, each post string printed EXACTLY ONCE, read at cell 4 from the markup's own elements rather than from a window of text: one 'Ministro de Educación', one 'Viceministra de Gestión Pedagógica', one 'Viceministro de Gestión Institucional', 'Secretaria General' and 'Secretaria de Planificación Estratégica', one 'Secretario Nacional de la Juventud', SIX beginning 'Jefa' and SEVEN beginning 'Jefe'. THAT IS NINE FEMININE TITLES AND TEN MASCULINE, AND THIS ANNOTATION SAID SEVENTEEN POSTS WITH SEVEN FEMININE UNTIL CELL 4 COUNTED THEM. The two it had lost are BOTH FEMININE - a second 'Secretaria', and two further 'Jefa' against the four it named - WHICH IS THIS ROW'S OWN BRIEF-STAGE DEFECT RECURRING INSIDE ITS OWN REPAIR: the first pass found thirteen and hid four, all of them women, because it matched 'Jefe' and not 'Jefa'; the second pass found seventeen and hid two more, both women. The page separately carries TWENTY 'Anexo' labels, which now reconcile exactly: nineteen officials plus the minister's 21001 printed a second time. It links to a 'Directorio completo' that this desk did not open, so nineteen is a count of what THIS page names and NOT the ministry's complement, and no total is claimed anywhere in this piece. Andrea Nieto García's post and her 21212, and the minister's post and his 21001, were re-read at cell 4 and both pairings sit adjacent in the markup. This piece's references to her follow the register's own 'Jefa' and no inference from a name. ALSO COUNTED AT CELL 4 AND MISSED BY EVERY CELL BEFORE IT: this page carries href='/27264' TWICE, with the visible text 'Pisa 2022', so the link is on all THREE ministry pages read and not on two. This page was opened for its officials and nobody asked it about the link."
     url: "https://www.gob.pe/institucion/minedu/funcionarios"
   - title: "Oficina de Medición de la Calidad de los Aprendizajes (UMC), Peru - the measurement office's own host, requested 2026-12-10 from this runner. It answers http 403 with 19,283 bytes, extracting to 161 characters, and the served text is neither a ministry page nor a generic error: it reads 'Attack blocked by web application protection', then \"Check Point's CloudGuard WAF has detected an attack and blocked it\", then an 'Incident Id'. The https form of the same host returned no response at all at a 30-second timeout, which is a different failure from the 403 and is recorded as its own observation. This desk has therefore seen NOTHING behind this door, and this piece makes no claim about what the office publishes."
     url: "http://umc.minedu.gob.pe/"
@@ -37,46 +37,56 @@ approved: false
 
 Peru's Ministry of Education does not have a website. It has a tenancy.
 
-`https://www.gob.pe/minedu` answers this reader with 298,853 bytes that extract to 15,195 characters of
-served text, and almost all of it is furniture: a menu, a second copy of the menu, and six service blurbs.
+`https://www.gob.pe/minedu` answered this reader with 298,853 bytes extracting to 15,195 characters of
+served text when it was read this morning, and with 298,871 bytes extracting to 15,147 when it was read
+again six hours later. Almost all of it is furniture either way: a menu, a second copy of the menu, and six
+service blurbs.
 There is no dated news register on it and no publications index. The ministry is a tenant of `gob.pe`, the
 Peruvian state's whole-of-government platform, and what the platform gives a ministry is a catalogue of
 things a citizen can do rather than a record of things the ministry has said.
 
-In the catalogue's *Enlaces directos* block — direct links — on each of the two ministry pages read
+In the catalogue's *Enlaces directos* block — direct links — on each of the three ministry pages read
 here, there is exactly one link about an international assessment. Its visible text is **`Pisa 2022`**. Its href is **`/27264`**.
 
 `https://www.gob.pe/27264` answers **404**.
 
 ## One link, one number, and no slug
 
-The 404 is worth stating precisely, because there are two kinds and this is the stricter one. The status
-line says 404. The body does not: it carries 34,833 bytes that extract to 530 characters, its `<title>` is
-the platform's generic *Plataforma del Estado Peruano*, and the only text a reader sees is the platform's
-own footer list of national directories — public officials, social media accounts, health establishments,
-airports. Nothing on the page says anything is missing. The status code is the only statement that it is.
+The 404 is worth stating precisely, and it is stated in both of the channels the platform has. The status
+line says 404. So does the body: inside the 530 characters that its 34,833 bytes extract to, the platform
+writes *Lo sentimos. La página que buscas no existe. Puede que hayas escrito mal la dirección, que la hayan
+cambiado o eliminado* — the page you are looking for does not exist, and the address may have been
+mistyped, changed or deleted. Its `<title>` is the platform's generic *Plataforma del Estado Peruano*, and
+the rest of what a reader sees is the footer list of national directories: public officials, social media
+accounts, health establishments, airports. **So the platform says the page is gone, in the status line and
+in Spanish, and the ministry prints the link anyway.**
 
 The href is a bare number. Not `/minedu/pisa-2022`, not a dated path: `/27264`. A platform that hosts the
 whole of a state addresses its documents by serial, and a ministry's one promoted link about an
 international assessment is a serial that no longer resolves. The link appears three times in the front
-page's markup and twice more on the ministry's *Estudiantes* category page, which answers 200 with 145,988
-bytes. That is one link printed five times by a duplicated menu, not five links, and this publication
-counts it as one. What the five occurrences do establish is that it is carried on both ministry pages read
+page's markup, twice more on the ministry's *Estudiantes* category page — which answered 200 with 145,988
+bytes this morning and 145,468 six hours later — and twice again on the directory of officials below.
+**Seven occurrences on three pages, and it is one link**, printed repeatedly by a duplicated menu; this
+publication counts it as one. What the seven do establish is that it is carried on every ministry page read
 here rather than left on one.
 
 ## The office that answers by name
 
-The same platform hosts the ministry's directory of officials, and that page answers: 200, 199,818 bytes,
-8,523 characters. It names people with their posts, their telephone extensions and, for most of them, an
+The same platform hosts the ministry's directory of officials, and that page answers: 200, **199,818 bytes
+on both readings six hours apart**, extracting to 8,523 characters by one of this publication's readers and
+8,491 by another. It names people with their posts, their telephone extensions and, for most of them, an
 address at the ministry's own domain.
 
 One of them is **Andrea Nieto García**, whom the register calls **`Jefa de la Oficina de Medición de la
 Calidad de los Aprendizajes`** — head of the Office of Measurement of Learning Quality. Extension 21212.
 Above her on the same page, **José Antonio Chang Escobedo**, *Ministro de Educación*, extension 21001.
 
-Seventeen officials on that page carry a post this desk could read. That is not the ministry's complement
-and this piece does not treat it as one: the page carries twenty rows bearing an extension, and it links to
-a *Directorio completo* that was not opened here. Seventeen is a count of what one page names.
+Nineteen officials on that page carry a post, and each post string is printed exactly once: one
+*Ministro*, one *Viceministra*, one *Viceministro*, two *Secretaria*, one *Secretario*, six *Jefa* and
+seven *Jefe* — **nine feminine titles and ten masculine**. That is not the ministry's complement and this
+piece does not treat it as one: the page links to a *Directorio completo* that was not opened here. It
+carries twenty `Anexo` labels for those nineteen people, and the twentieth is the minister's 21001 printed
+a second time.
 
 The office Andrea Nieto García heads is the office that runs Peru's national learning assessment. It has a
 host of its own.
