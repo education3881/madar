@@ -21,6 +21,8 @@ sources:
     url: "https://www.mep.go.cr/acerca-del-mep/analisis-estadistico/estadisticas-educativas"
   - title: "Ministry of Public Education of Costa Rica (Ministerio de Educación Pública) — the ministry's own front page, read in served text 2026-12-10 from this runner. http 200, 151,980 bytes, 4,953 characters, sha256 of the raw response 4404ae1a43021f79, with a title element reading 'Inicio | Ministerio de Educación Pública'. Cited for the ministry's identity and for the walk this desk made for a named official, WHICH FAILED AND IS REPORTED AS A FAILURE. Three further paths on the same host answer 200 — '/acerca-del-mep' at 3,800 characters, '/transparencia-institucional' at 2,999 and '/contacto' at 4,031 — and NOT ONE of the three names a person holding a post, read by searching each for a post word adjacent to a capitalised name. A fourth path, '/directorio', answers 404 at 34,028 bytes. So no human is named anywhere in this piece, and the absence is an absence of a name ON FOUR PAGES READ TODAY and not a claim that the ministry publishes no directory. The slate this row came from recorded a fifth path, '…/indicadores-educativos', answering 404 at 34,080 bytes on 2026-12-08; that reading is the slate's and was not retaken here, and it is the reason this piece reports what one index LISTS rather than what the ministry has published."
     url: "https://www.mep.go.cr/"
+  - title: "Ministry of Public Education of Costa Rica (Ministerio de Educación Pública) — the Departamento de Análisis Estadístico's own departmental page, read in served text 2026-12-10 from this runner. http 200, 46,855 bytes, 4,152 characters, sha256 of the raw response d9e512ba80b85c5f, title element 'Departamento de Análisis Estadístico | Ministerio de Educación Pública'. FOUND BY THE EDITOR'S INDEPENDENT RE-RUN AT CELL 3 AND NOT BY THE DRAFTER, which is why it is cited last and matters most: it is the register that states the department's own obligation, and the draft argued from the index's output without it. CITED FIRST for the ten numbered Funciones del Departamento, of which three carry a word about currency: 'Publicar y divulgar periódicamente la información estadística que se genera en el Sistema Educativo Costarricense', 'Disponer de un sistema estadístico que genere información oportuna para apoyar el proceso de planificación y evaluación del Sistema Educativo Costarricense', and 'Diseñar y mantener actualizado un sistema de estadísticas que sirva de referencia para analizar la evolución y condición del Sistema Educativo Costarricense'. A fourth, 'Incorporar ajustes oportunos en los sistemas estadísticos', uses the same adjective of the systems rather than of the information. THE STANDARD IS THE DEPARTMENT'S OWN AND IS QUOTED RATHER THAN SUPPLIED: this publication sets no expectation about how often a statistics department should publish, and does not say any function is unmet — 'periódicamente' names no interval, so a series stopping in 2020 cannot be measured against it. What the quotation does is establish that currency is a stated concern of the department and not an interest imported by a foreign reader. CITED SECOND for its Misión and Visión, quoted: 'Dotar al Ministerio de Educación Pública de un sistema estadístico de información robusto y articulado' and 'Consolidarse como el referente nacional, ante los actores gubernamentales, de la sociedad civil e internacionales, en la generación de información estadística y geográfica fidedigna'. CITED THIRD, AND THIS IS THE CITATION THAT RESTRICTS THE PIECE RATHER THAN SUPPORTING IT: the page links TWO FURTHER DATA CHANNELS this piece has not read — 'Censo Escolar' under the label 'Ingrese a Censo Escolar 2026', and 'Sistema de Inf. Geográfica' — plus four downloadable 'Archivos Informativos' named 'Compromiso de calidad del DAE', 'Indicadores del Sistema Educativo', 'Metadatos' and 'Cobertura de Censos Escolares'. So the department demonstrably publishes through routes outside the Estadísticas Educativas index, and the label on one of them carries the year 2026. The piece's restriction to what ONE INDEX LISTS is therefore evidenced by the department's own page rather than merely asserted as a caution. CITED FOURTH for the failure of the Editor's standing condition: this page, like the four walked at cell 2, NAMES NO HUMAN. It gives the department a mission, a vision, ten functions and a contact address, and no person. Seven paths on this host have now been read at two cells and not one names an official with a post."
+    url: "https://www.mep.go.cr/acerca-del-mep/analisis-estadistico"
 hero:
   src: "/stills/2026-12-10-costa-rica-twenty-two-series-seven-last-years.svg"
   alt: "PENDING cell 7."
@@ -84,6 +86,31 @@ posted in July 2026, `AdecuacionesCurricularesEducTradicional2015.pdf`, is about
 
 Nearly half of what this department put on its statistics page in 2026 is years already past.
 
+## The department's own three words
+
+The department that maintains this page has a page of its own, and it is the one this piece was nearly
+written without. `…/acerca-del-mep/analisis-estadistico` answers 200 and sets out the
+*Funciones del Departamento* as a numbered list of ten. Three of the ten carry a word about currency.
+
+The department is to *Publicar y divulgar periódicamente la información estadística que se genera en el
+Sistema Educativo Costarricense* — to publish and disseminate the statistics **periodically**. It is to
+*Disponer de un sistema estadístico que genere información oportuna* — a system producing **timely**
+information. And it is to *Diseñar y mantener actualizado un sistema de estadísticas* — to design and keep
+a system of statistics **up to date**. A fourth function asks for *ajustes oportunos*, timely adjustments,
+of the systems themselves.
+
+This publication is not measuring the department against those words, and could not: *periódicamente* names
+no interval, so a column of years ending in 2020 is not in breach of anything stated here. What the page
+establishes is narrower and worth having. **Currency is the department's own declared concern, written into
+its own functions, three times.** It is not a standard a foreign reader brought to the page.
+
+The same page also restricts this piece, and that is why it is quoted rather than summarised. It links two
+data channels the index does not and this piece has not read — a *Censo Escolar*, under a link labelled
+*Ingrese a Censo Escolar 2026*, and a *Sistema de Inf. Geográfica* — and four separate files under
+*Archivos Informativos*, among them *Indicadores del Sistema Educativo* and *Metadatos*. **So the
+department publishes by routes outside the index this piece reads, and one of those routes is labelled with
+this year.**
+
 ## What that does and does not say
 
 Neither of the two easy sentences is true here. The department has not stopped publishing: a quarter of the
@@ -95,9 +122,11 @@ year's activity has been filling in years rather than adding the latest one.
 states both, in two different places, and a reader who looks only at the column of years sees one of them
 while a reader who looks only at the upload months sees the other.
 
-This piece reports one index. A deeper path on the same host, `…/indicadores-educativos`, answered 404 when
-this operation's slate read it two days ago, so series may exist behind addresses this page does not link.
-Nothing here says the ministry has published nothing since 2022, or has stopped measuring, or lacks the
+This piece reports one index, and the restriction is now the department's own rather than this desk's
+caution: its departmental page links a school census labelled 2026 and a geographic information system,
+neither of which has been read here. A deeper path on the same host, `…/indicadores-educativos`, answered
+404 when this operation's slate read it two days ago, so series may also exist behind addresses the index
+does not link. Nothing here says the ministry has published nothing since 2022, or has stopped measuring, or lacks the
 data. It says that on 10 December 2026 this index listed 188 files, that its twenty-two series stopped in
 seven different years, and that twelve of the twenty-five things added this year were about 2023 or before.
 
@@ -116,10 +145,12 @@ two readings is a rule rather than weather. The third reading says otherwise, an
 lesson is narrower than either sentence: a door's state is a measurement with a timestamp on it. Two
 readings cannot tell a cached refusal from a policy, and three cannot promise the fourth.
 
-No official is named in this piece. Four paths on this host were read today looking for one — the front
-page, *Acerca del MEP*, *Transparencia* and *Contacto*, all answering 200 — and none of them names a person
-with a post; a fifth, `/directorio`, answers 404. That is an absence of a name on four pages read on one
-afternoon, which is all it is.
+No official is named in this piece. **Seven paths on this host were read looking for one**, across two
+editorial cells — the front page, *Acerca del MEP*, *Transparencia*, *Contacto*, *Noticias*, the
+*Dirección de Infraestructura Educativa* and the statistics department's own page, all answering 200 — and
+**not one names a person holding a post.** The departmental page gives its department a mission, a vision,
+ten functions and a contact address, and no person. An eighth path, `/directorio`, answers 404. That is an
+absence of a name on seven pages read on one afternoon, which is all it is.
 
 ---
 
