@@ -1,6 +1,6 @@
 ---
 title: "A name, an extension, and a host that calls a reader an attack"
-dek: "Peru's education ministry promotes one link about an international assessment. It reads Pisa 2022 and answers 404. The office that would publish a 2025 reading refuses this reader as an attack."
+dek: "Peru's education ministry promotes one link about an international assessment. It reads Pisa 2022 and answers 404. The host of the office that would publish a 2025 reading calls a reader an attack."
 date: 2026-12-10
 country: Peru
 region: LatAm-Caribbean
@@ -43,8 +43,8 @@ There is no dated news register on it and no publications index. The ministry is
 Peruvian state's whole-of-government platform, and what the platform gives a ministry is a catalogue of
 things a citizen can do rather than a record of things the ministry has said.
 
-In the catalogue's *Enlaces directos* block — direct links — there is exactly one link about an
-international assessment. Its visible text is **`Pisa 2022`**. Its href is **`/27264`**.
+In the catalogue's *Enlaces directos* block — direct links — on each of the two ministry pages read
+here, there is exactly one link about an international assessment. Its visible text is **`Pisa 2022`**. Its href is **`/27264`**.
 
 `https://www.gob.pe/27264` answers **404**.
 
@@ -126,13 +126,14 @@ of finding that is hard to read about from the country it is about — not becau
 down, which this desk cannot know, but because the one link the ministry promotes is a serial that expired
 and the one host that would hold it treats a reader as an intrusion.
 
-This is the first piece this publication has written about Peru. It is not the first time the corpus has
-mentioned it: a June piece on teacher matching in Sierra Leone names *Ecuador, Peru, Chile and Brazil* in passing.
+This is the first piece this publication has written about Peru — derived, not judged: a search of both
+editions for Peru as a subject country returns nothing. It is not the first time the corpus has mentioned
+it, though: a June piece on teacher matching in Sierra Leone names *Ecuador, Peru, Chile and Brazil* in passing.
 Between that mention and this one, the gap was never editorial. It was a door.
 
 ## HAND-OFF TO THE EDITOR
 
-- `words: 1,071` · `dek: 193/200 · title: 62/100` — *all three measured after the final edit and not
+- `words: 1,099` · `dek: 197/200 · title: 62/100` — *all three measured after the final edit and not
   before it: the first draft of this line read 1,043 and 190, which were the figures of a body that had
   already changed under it. The Chile row made the same error this morning in the same field.*
 - `figures in the body, each read from a named register: 18` · `figures composed or averaged: 0`
