@@ -11,6 +11,7 @@ type: curated
 related:
   - 2026-07-07-sudan-exam-continuity
   - 2026-05-25-bo-teacher-chalk
+  - 2026-12-06-hunan-idle-campuses-eight-afterlives
 contains_composites: false
 arabicVersion: 2026-07-07-chad-sudanese-refugee-schooling
 sources:

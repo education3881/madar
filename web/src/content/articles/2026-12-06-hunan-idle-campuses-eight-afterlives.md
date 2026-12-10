@@ -24,7 +24,7 @@ hero:
   src: "/stills/2026-12-06-hunan-idle-campuses-eight-afterlives.svg"
   alt: "A paper-cream page in ink. Eight horizontal rules are stacked top to bottom at a pitch of forty-eight pixels, all drawn from one left origin at x = 150, in the order the register ranks them. Every length is a register figure: each rule is as long as the number of characters the notice spends on its own clause, at exactly three pixels to the character - 148, 294, 252, 178, 201, 109, 253 and 139 in rank order, ending at x = 594, 1032, 906, 684, 753, 477, 909 and 567. The top rule, in warm kiln-orange, is the clause ranked first, priority use for education; it is 444 pixels long and the third shortest of the eight, while the longest rule is the second from the top at 882 pixels and the shortest is the sixth at 327. The third and seventh rules are within three pixels of each other, 756 against 759, and the drawing does not pretend that gap is visible. The eight span 336 pixels and are centred on the page at y = 300. The lengths measure text and nothing else, because this notice states no sum of money, no count of schools and no proportion anywhere. Nothing is labelled, nothing is numbered, and nothing else on the page is orange."
   caption: "سكون · The Still · Hunan"
-approved: false
+approved: true
 ---
 
 A school closes. The children have gone to town, or there were never enough of them, or the county

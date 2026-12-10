@@ -12,6 +12,7 @@ related:
   - 2026-06-08-sierra-leone-tsc-teacher-matching
   - 2026-07-07-chad-sudanese-refugee-schooling
   - 2026-06-16-vietnam-tuition-free-public-school
+  - 2026-12-06-hunan-idle-campuses-eight-afterlives
 contains_composites: true
 arabicVersion: 2026-05-25-bo-teacher-chalk
 sources:
