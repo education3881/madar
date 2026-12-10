@@ -1,8 +1,21 @@
 # Content run — 2026-12-10 (Asia/Dubai)
 
 **WHAT SHIPPED.** `2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty`, *Fourteen refusals,
-then eighty out of a hundred* — **Edition 07's FOURTH**, served in both editions, `approved: true` on
-origin with the deploy green, sitemap 210 to 212. **Zero red gates on the first build with the flags
+then eighty out of a hundred* — **Edition 07's FOURTH**. `approved: true` in both editions and **on
+`origin/main`**, with the local build exiting 0 on all forty gates and the local `dist` sitemap going
+**210 to 212**, carrying both of its URLs in the form the build emits.
+
+**AND THE PUBLICATION ITSELF IS NOT OBSERVED BY THIS RUN, WHICH IS A CORRECTION TO THIS LOG'S OWN FIRST
+DRAFT.** That draft said *served in both editions with the deploy green*. **Both URLs were requested at
+the close of this run and both returned 404**, against a control — `2026-07-07-chile-simce-return` — that
+returned 200 and a site root that returned 200. **That is the expected state and not a failure**: the
+deploy job runs after the agent step ends, so the origin is still serving the build that preceded this
+run's flip. **It is also exactly why #128 exists — no run has ever observed its own publication** — and
+`gh api` had already expired at this point in the run, so the prior deploy's conclusion could not be read
+either. *CLAUDE.md is explicit that a floor met on `main` is not a floor met, and the honest claim is the
+narrower one: this run flipped the piece, proved it green locally and banked it to origin. Whether a
+reader can open it is the next run's observation to make, and the 404s above are the measurement it should
+start from.* **Zero red gates on the first build with the flags
 already flipped**, the seventh consecutive flip to cost nothing at the gate. All three permissible
 reciprocal rails written (`2026-05-26-bahrain-bqa-public-grades` 4→5,
 `2026-09-27-rwanda-teacher-certification` 5→6, `2026-07-06-morocco-ecoles-pionnieres` 2→3), two declined
