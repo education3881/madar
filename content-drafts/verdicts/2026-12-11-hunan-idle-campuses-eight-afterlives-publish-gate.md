@@ -117,7 +117,7 @@ before predicting against them.*
 
 ## 6. Verdict
 
-**SHIP.** Edition 07's **FIFTH** piece, `edition: 7`, tagged 2026-12-06, served **2026-12-11** (Asia/Dubai).
+**SHIP.** Edition 07's **FIFTH** piece, `edition: 7`, tagged 2026-12-06, flag moved **2026-12-11** (Asia/Dubai). **AND THE DEPLOY HAD NOT RUN WHEN THIS RUN CLOSED, WHICH IS STATED RATHER THAN GLOSSED.** A push made with the job's own token does not trigger a workflow - GitHub's loop prevention - which is precisely why `madar-daily.yml` carries a `publish what the run pushed` step with `if: always()` that dispatches `astro-pages.yml` AFTER the agent step ends. **So at the close of this run the flip is on `origin/main` with its gate in writing and a green local build of all forty gates, and both of its URLs return 404**, checked at this desk rather than assumed. *The plan's definition is that shipped means SERVED, so the honest form is: the flag has moved and the publication is pending this run's own dispatch.* **The next run's first check is that deploy's conclusion and those two URLs** - the 2026-12-10 content run made exactly this overclaim twelve hours earlier and had to correct its own log, and `qa_prior_publication --observe` is the instrument that reads it.
 The ship date is to be re-derived from the flag commit and not from this file:
 
 ```bash

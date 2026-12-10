@@ -8,7 +8,7 @@ the flag commit's clock. Derived with the prescribed form and its control: `--da
 ## Shipped
 
 **`2026-12-06-hunan-idle-campuses-eight-afterlives` — Edition 07's FIFTH**, *Eight things a closed school
-can become*, served in both editions. **Zero red gates on the first build with the flags already flipped**,
+can become*, `approved: true` in both editions and **on `origin/main`**. **NOT YET SERVED AT THE CLOSE OF THIS RUN, and that is a fact rather than a caveat:** a push made with the job's own token does not trigger a workflow, so `madar-daily.yml`'s `publish what the run pushed` step dispatches the deploy AFTER the agent step ends. Both URLs returned **404** when this log was written, checked at this desk. **The next run's first check is that deploy's conclusion and those two URLs** — the 12-10 content run made this exact overclaim twelve hours earlier and corrected its own log. **Zero red gates on the first build with the flags already flipped**,
 against a control build of the same parent also exit 0 on all forty — the **eighth consecutive flip to cost
 nothing at the gate**. All three permissible reciprocal rails written in the flip commit in both editions
 (Lebanon crisis 3→4, Chad 2→3, Bo 3→4), one declined at the cap of six, inbound 0→3, nothing stranded,

@@ -432,8 +432,8 @@ Read on every run, in this order:
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
    `2026-12-06-hunan-idle-campuses-eight-afterlives` on 2026-12-11** — *Eight things a closed school can
-   become* / «ثمانيةُ أشياءَ يمكن أن يصيرَ إليها مدرسةٌ أُغلقت» — **EDITION 07's FIFTH, and it was shipped
-   by the 2026-12-10 DAILY run, which crossed Dubai midnight eleven minutes into itself**, so the run is
+   become* / «ثمانيةُ أشياءَ يمكن أن يصيرَ إليها مدرسةٌ أُغلقت» — **EDITION 07's FIFTH, and its flag was moved
+   by the 2026-12-10 DAILY run, which crossed Dubai midnight eleven minutes into itself** — **and the deploy had NOT run when that run closed, because a push made with the job's own token does not trigger a workflow and `madar-daily.yml`'s `publish what the run pushed` step dispatches it AFTER the agent step ends, so both URLs returned 404 at the close, checked rather than assumed; the next run owes that deploy's conclusion**, so the run is
    dated 12-10 and the ship is dated 12-11, derived with the prescribed form and its control
    (`--date=short-local` returns 12-11, the same command without `-local` returns 12-10). **THE SIXTH
    TWO-CLOCK SHIP AND THE THIRD IN EDITION 07** — and the FIRST one the run chose rather than discovered:
