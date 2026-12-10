@@ -431,7 +431,30 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-05-china-pisa-2025-three-scores-three-systems` on 2026-12-09** — *Three scores, three systems,
+   `2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty` on 2026-12-10** — *Fourteen refusals,
+   then eighty out of a hundred* — **EDITION 07's FOURTH**, shipped by the morning content run with **ZERO
+   RED GATES on the first build with the flags already flipped**, sitemap 210 to 212, **the SEVENTH
+   CONSECUTIVE FLIP TO COST NOTHING AT THE GATE**. All THREE permissible reciprocal rails were written and
+   two declined at the cap, nothing stranded, and **the registry was NOT touched** because an `edition: 7`
+   piece shipping inside Edition 07's own week moves no row. **THE TWO CLOCKS DISAGREE ON THIS SHIP TOO,
+   WHICH MAKES IT THE FIFTH AND THE SECOND IN EDITION 07:** flag commit `413a64a` reads **2026-12-10** in
+   Dubai and **2026-12-09** in UTC, derived with the prescribed form and its control — `--date=short-local`
+   returns 12-10 and the same command without `-local` returns 12-09 — and the published date is the Dubai
+   one. **ITS CELL 8 FOUND TWO DEFECTS IN ITS OWN STILL'S SERVED PROSE, THE SIXTH ASSET-PROSE DEFECT IN NINE
+   DAYS:** five categories called *unequal* when the five measure **three** distinct widths, and *scattered
+   blocks* carrying no count where the drawing has six. Repaired in prose with **the drawing untouched**.
+   **AND ONE PREDICTED DELTA FAILED TO REPRODUCE AND WAS RUN DOWN RATHER THAN NOTED:** the cell-7 bill
+   predicted sitemap **+4** and the flip delivered **+2**, which traces to the facet bars in
+   `web/src/lib/taxonomy.ts` — a `topic` facet is emitted only for `n >= 2 && n < total/2`, so a theme
+   crossing either bound moves the page count independently of the pieces added. **The 2026-12-07 Palestine
+   gate had already recorded that class in the OPPOSITE direction**, so the verdict credits that precedent
+   instead of claiming a finding. *A flip cost is a delta; a page count is a property of the whole corpus
+   and of every other run's work in it.* Gate:
+   `content-drafts/verdicts/2026-12-10-hunan-affordable-kindergartens-fourteen-then-eighty-cell7-bill.md`.
+   **A SEPARATE SERVED DEFECT WAS REPAIRED IN ITS OWN COMMIT THE SAME DAY:** the Thailand still called nine
+   uprights *of unequal height* and two of the nine measure the same at 84 — **and the Arabic alt of the
+   same drawing was already right**, which is the first time this class has been found with one edition
+   correct. Before it, `2026-12-05-china-pisa-2025-three-scores-three-systems` on 2026-12-09 — *Three scores, three systems,
    respectively* / «ثلاثُ درجاتٍ وثلاثةُ أنظمة، على التوالي» — **EDITION 07's THIRD**, shipped by the
    morning content run with **ZERO RED GATES on the first build with the flags already flipped**, sitemap
    206 to 210. **BOTH its permissible reciprocal rails were spent, GCC to the cap and Georgia to five, and
