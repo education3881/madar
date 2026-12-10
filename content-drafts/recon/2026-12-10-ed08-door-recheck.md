@@ -37,3 +37,50 @@ was taken and not a property of the edition it was written for.* The slate's rea
 a standing fact about the edition's nine candidates, and two days of weather took a third of it. The cheap
 repair is a date in the sentence, which that file already has; the expensive mistake would be a
 commissioning run that treated the sweep as current and wrote a brief against a register it never opened.
+
+---
+
+## AMENDED THE SAME DAY BY THE RUN THAT WAS BOUND BY IT, AND THE AMENDMENT REVERSES ITS CLOSING JUDGMENT
+
+**The three doors were asked again at 00:38 UTC on 2026-12-10, roughly six hours after the readings above,
+with the same user agent.** The instruction this file wrote — *the next Edition 08 commissioning run asks
+all three again before it reaches for candidate H or I* — was executed, and this is what it returned:
+
+| candidate | URL | earlier today | six hours later | reading |
+|---|---|---|---|---|
+| D Costa Rica | `www.mep.go.cr/` | 403, 5,655 B | **403, 5,655 B** | byte-identical |
+| D Costa Rica | `…/estadisticas-educativas` | 403, 5,655 B | **403, 5,655 B** | byte-identical |
+| G Dominican Republic | `…gob.do/` | 500, 12,114 B | **500, 12,114 B** | byte-identical |
+| G Dominican Republic | `…/consulta-resultados…` | 500, 12,182 B | **500, 12,155 B** | 27 bytes apart |
+| F Colombia | `www.icfes.gov.co/` | 403, 118 B | **403, 118 B** | byte-identical, 27 characters |
+
+**This file called all three transient shapes and said a timeout is a reason to re-ask rather than a wall.
+Four of the five readings are BYTE-IDENTICAL six hours later, and the fifth differs by 27 bytes in a 500.**
+
+**A 403 that is byte-identical across two readings is a rule and not a cloud.** The shape argument was
+sound and the inference from it was not: *transient* and *stable* are claims about variance over time, and
+this file asserted the first from a single reading each. **One observation cannot distinguish weather from
+climate, and the cheap control — ask again later the same day — was available to the run that wrote the
+sentence.**
+
+**They are still not dropped**, because stability over six hours is not permanence either, and that is the
+same discipline pointed the other way. **But the next slate must not inherit the word *transient*.** The
+honest line for candidates D, G and F is: *refused this runner twice on 2026-12-10, byte-identically, with
+two user agents tried on Costa Rica.*
+
+**Candidate I was walked rather than ranked around**, this file's own closing argument being that both
+halves of it deserve a commissioning run's first twenty minutes on paths rather than apexes:
+
+| URL | result | reading |
+|---|---|---|
+| `pcentrales.anep.edu.uy/` | 200, 42,325 B | 2,327 characters — thin but real |
+| `www.dgeip.edu.uy/` | **200, 293 B** | **FIVE characters** — the `abegs.org` shape at a third address |
+| `www.anep.edu.uy/` | 200, 162,442 B | 4,349 characters, against the slate's 4,344 |
+| `www.gob.mx/sep/prensa` | 404, 8,847 B | unchanged |
+| `www.mejoredu.gob.mx/` | 404, 186,977 B | unchanged |
+
+**So candidate H was commissioned**, as Edition 08 row 5:
+`content-drafts/briefs/2026-12-10-peru-umc-named-and-refused-brief.md`. Its own door walk is in that brief
+and it found a finding rather than a wall — **a ministry with no register of its own, a promoted `Pisa 2022`
+link that is a hard 404, a measurement office whose host calls this reader an attack, and that office's head
+named with her extension on a page that answers 200.**
