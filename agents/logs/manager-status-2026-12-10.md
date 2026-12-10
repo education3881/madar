@@ -36,7 +36,7 @@ runs open. Edition 07 stands at **5 of 6 served** with three rows at 7 of 8 and 
 
 ## Advanced
 
-**`2026-12-10-costa-rica-twenty-two-series-seven-last-years` → 6 of 8.** The Verifier cell, which had to be
+**`2026-12-10-costa-rica-twenty-two-series-seven-last-years` → 7 of 8** (6 of 8 by the Verifier, then 7 of 8 by cell 7 after the Dubai midnight: still and card from one geometry, 29 predicates tested against the finished file, 22 provenance rows paid and proved, two annotation defects and one YAML defect repaired, four instrument findings raised as queue rows 192-195). It now owes nothing but its flag, and it may not ship before 2026-12-14.** The Verifier cell, which had to be
 a different run: five of its five closed cells were one desk's yesterday. **A third route re-derived every
 central figure and all of them held**; six corrections applied in both editions, three to served prose and
 three precisions into the annotation. Verdict:
