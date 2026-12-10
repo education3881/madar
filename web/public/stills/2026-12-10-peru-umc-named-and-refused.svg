@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink. Nineteen short rules of identical length stack down the left of the page at one even spacing. Eighteen are ink and one, the twelfth from the top, is warm kiln-orange, and from its right end a single orange rule continues to the right and stops in open page. Nothing is drawn at the end of it.">
+  <desc>A paper-cream page in ink. Nineteen horizontal rules of identical length, 420 pixels each, run from x = 190 to x = 610, stacked at an even 24 pixels from y = 96 to y = 528, so the vertical position of any rule returns its number: (y minus 96) divided by 24, plus one. Eighteen of the nineteen are ink at a weight of 2. The TWELFTH from the top, at y = 360, is drawn instead in warm kiln-orange at a weight of 3.2, and from its right end a single orange rule of the same weight continues 300 pixels to the right, from x = 610 to x = 910, where it stops. Nothing is drawn at x = 910 and nothing stands to the right of it: 290 pixels of the page's width remain clear to the right margin, and the orange rule ends in that clear space rather than at a mark, a tick, a disc or an edge. There are nineteen rules because the ministry's directory of officials prints nineteen posts, each exactly once, and the twelfth of them is the one this piece follows. The rule that leaves it is orange for the same reason the twelfth rule is: it is the one route this register offers onward. It ends in open page because the host at the end of that route refused this reader, and a refusal gives a reader nothing to draw. Nothing is labelled, nothing is numbered, no rule runs along any edge, and nothing else on the page is orange.</desc>
+  <rect width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#0E1B2C" stroke-width="2" stroke-linecap="butt">
+    <line x1="190" y1="96" x2="610" y2="96"/>
+    <line x1="190" y1="120" x2="610" y2="120"/>
+    <line x1="190" y1="144" x2="610" y2="144"/>
+    <line x1="190" y1="168" x2="610" y2="168"/>
+    <line x1="190" y1="192" x2="610" y2="192"/>
+    <line x1="190" y1="216" x2="610" y2="216"/>
+    <line x1="190" y1="240" x2="610" y2="240"/>
+    <line x1="190" y1="264" x2="610" y2="264"/>
+    <line x1="190" y1="288" x2="610" y2="288"/>
+    <line x1="190" y1="312" x2="610" y2="312"/>
+    <line x1="190" y1="336" x2="610" y2="336"/>
+    <line x1="190" y1="384" x2="610" y2="384"/>
+    <line x1="190" y1="408" x2="610" y2="408"/>
+    <line x1="190" y1="432" x2="610" y2="432"/>
+    <line x1="190" y1="456" x2="610" y2="456"/>
+    <line x1="190" y1="480" x2="610" y2="480"/>
+    <line x1="190" y1="504" x2="610" y2="504"/>
+    <line x1="190" y1="528" x2="610" y2="528"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="3.2" stroke-linecap="butt">
+    <line x1="190" y1="360" x2="610" y2="360"/>
+    <line x1="610" y1="360" x2="910" y2="360"/>
+  </g>
+</svg>

@@ -9279,6 +9279,78 @@
       ],
       "annotation": "the piece's sources[] entries for BOTH agenciaeducacion.cl pages",
       "provenance": "AN HTTP STATUS CODE, carried by both source entries. Not a quantity about anything; it is the evidence that each page answered this runner directly with no archive in the loop."
+    },
+    {
+      "slug": "2026-12-10-peru-umc-named-and-refused",
+      "token": "7,644",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the ministry's Estudiantes category page",
+      "provenance": "A COUNT OF CHARACTERS OF EXTRACTED SERVED TEXT, not a figure about education. The first reading's extraction of the Estudiantes page. RE-MEASURED AT CELL 7 FROM THE CELL-4 CAPTURE AT THIS DESK AND NOT REPRODUCED: 145,468 bytes extract to 7,621 characters by this reader, against the 7,624 the annotation records for the same bytes, and 7,644 belongs to the EARLIER reading at 145,988 bytes which this desk does not hold. An extraction is a property of the reader AND the bytes - the piece's own cell-6 correction says so of the front page, attributing 15,195 and 15,147 to one reader with a second returning 15,139, and the same spread of a few characters appears here. The figure is the drafting reader's and is cited as read."
+    },
+    {
+      "slug": "2026-12-10-peru-umc-named-and-refused",
+      "token": "7,624",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the ministry's Estudiantes category page",
+      "provenance": "A COUNT OF CHARACTERS OF EXTRACTED SERVED TEXT, not a figure about education. The cell-4 re-reading of the Estudiantes page at 145,468 bytes. THIS DESK'S READER RETURNS 7,621 ON THOSE SAME BYTES, a difference of three characters, which is the reader-dependence the piece discloses for the front page at cell 6. Cited as read by the reader that read it."
+    },
+    {
+      "slug": "2026-12-10-peru-umc-named-and-refused",
+      "token": "279,017",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the PISA 2025 Results (Volume I) Chapter 2 archived capture",
+      "provenance": "A COUNT OF BYTES, not a figure about education. The first request for the archived chapter returned 279,017 bytes, which is the raw gzip and not the document. RE-MEASURED AT CELL 7: the capture this desk holds at /tmp/v4data/chapter.bin is EXACTLY 279,017 bytes, so the annotation's figure is reproduced to the byte."
+    },
+    {
+      "slug": "2026-12-10-peru-umc-named-and-refused",
+      "token": "2,426,000",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the PISA 2025 Results (Volume I) Chapter 2 archived capture",
+      "provenance": "A COUNT OF BYTES, not a figure about education. The decompressed snapshot measured as the cited object. RE-MEASURED AT CELL 7: /tmp/v4data/chapter.html is EXACTLY 2,426,000 bytes, reproduced to the byte, and it is the file every chapter claim in this piece was verified against at cell 6 - 3,772 table cells, 22 naming Peru, 92 table rows and 91 data rows."
+    },
+    {
+      "slug": "2026-12-10-peru-umc-named-and-refused",
+      "token": "20261104162528",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the PISA 2025 Results (Volume I) Chapter 2 archived capture",
+      "provenance": "A FOURTEEN-DIGIT ARCHIVE TIMESTAMP READ AS A DECIMAL QUANTITY, and not a quantity at all. It is the Wayback Machine's snapshot identifier, cited in place of the date requested because the archive serves the snapshot it has and not the one asked for. #114's digit boundary is exact and this token is the clearest case in the piece of the boundary admitting something that is an ADDRESS rather than a count."
+    },
+    {
+      "slug": "2026-12-10-peru-umc-named-and-refused",
+      "token": "4 - 34,833",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the gob.pe /27264 page",
+      "provenance": "A FRAGMENT CUT BY THE DIGIT BOUNDARY AND NOT A FIGURE OF ANY KIND. The annotation reads 'reproduce EXACTLY at cell 4 - 34,833 bytes', and the extractor joined the cell number to the byte count across the hyphen. The two real quantities inside it are the cell ordinal 4 and the page's 34,833 bytes, the latter RE-MEASURED AT CELL 7 at EXACTLY 34,833 bytes with 530 characters of extracted text, reproduced to the byte. Recorded as the fragment it is rather than silently split, because a register that launders its own instrument's artefacts stops being a record of what the instrument saw."
+    },
+    {
+      "slug": "2026-12-10-peru-umc-named-and-refused",
+      "token": "8,523",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the Arabic sources[] entry for the ministry's directory of officials on gob.pe",
+      "provenance": "A COUNT OF CHARACTERS OF EXTRACTED SERVED TEXT, not a figure about education, and it owes provenance ONLY IN THE ARABIC. The English body prints both figures in a sentence that discloses their reader-dependence - 8,523 characters by one of this publication's readers and 8,491 by another - while the Arabic composition gives the directory page's 199,818 bytes and omits the character counts, which is composition rather than translation and is not a defect. RE-MEASURED AT CELL 7 FROM THE CAPTURE: this desk's reader returns EXACTLY 8,491 on those 199,818 bytes, reproducing one of the two figures to the character and confirming the other as the second reader's. THE BILL THAT MISSED THIS MEASURED 'in either edition' WHERE THE GATE IS SCOPED PER EDITION, so a figure printed in one body and absent from the other reads as paid and is not."
+    },
+    {
+      "slug": "2026-12-10-peru-umc-named-and-refused",
+      "token": "8,491",
+      "lang_seen": [
+        "ar"
+      ],
+      "annotation": "the Arabic sources[] entry for the ministry's directory of officials on gob.pe",
+      "provenance": "A COUNT OF CHARACTERS OF EXTRACTED SERVED TEXT, not a figure about education, and it owes provenance ONLY IN THE ARABIC. The English body prints both figures in a sentence that discloses their reader-dependence - 8,523 characters by one of this publication's readers and 8,491 by another - while the Arabic composition gives the directory page's 199,818 bytes and omits the character counts, which is composition rather than translation and is not a defect. RE-MEASURED AT CELL 7 FROM THE CAPTURE: this desk's reader returns EXACTLY 8,491 on those 199,818 bytes, reproducing one of the two figures to the character and confirming the other as the second reader's. THE BILL THAT MISSED THIS MEASURED 'in either edition' WHERE THE GATE IS SCOPED PER EDITION, so a figure printed in one body and absent from the other reads as paid and is not."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

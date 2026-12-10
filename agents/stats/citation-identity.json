@@ -459,6 +459,75 @@
    "state": "partial"
   },
   {
+   "url": "http://umc.minedu.gob.pe/",
+   "pieces": [
+    "2026-12-10-peru-umc-named-and-refused:en",
+    "2026-12-10-peru-umc-named-and-refused:ar"
+   ],
+   "observed": "2026-12-10",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
+  },
+  {
+   "url": "http://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
+   "pieces": [
+    "2026-12-10-peru-umc-named-and-refused:en",
+    "2026-12-10-peru-umc-named-and-refused:ar"
+   ],
+   "observed": "2026-12-10",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html;charset=utf-8",
+   "written_in": "latin:228182",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "PISA 2025 Results (Volume I)",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Student performance in PISA 2025",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "Colombia, Cyprus, Azerbaijan, Brazil, Jordan",
+     "verdict": "absent"
+    },
+    {
+     "token": "widened significantly in 24 countries and economies; narrowed significantly in one (Peru); and did not change significan",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202512/t20251226_1424649.html",
    "pieces": [
     "2026-12-07-china-preschool-records-thirteen-grounds:en",
@@ -9827,6 +9896,197 @@
    "note": "HTTPError",
    "ctype": "",
    "state": "walled"
+  },
+  {
+   "url": "https://www.gob.pe/27264",
+   "pieces": [
+    "2026-12-10-peru-umc-named-and-refused:en",
+    "2026-12-10-peru-umc-named-and-refused:ar"
+   ],
+   "observed": "2026-12-10",
+   "status": 404,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "dead"
+  },
+  {
+   "url": "https://www.gob.pe/institucion/minedu/funcionarios",
+   "pieces": [
+    "2026-12-10-peru-umc-named-and-refused:en",
+    "2026-12-10-peru-umc-named-and-refused:ar"
+   ],
+   "observed": "2026-12-10",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:6953",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Andrea Nieto García",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Jefa de la Oficina de Medición de la Calidad de los Aprendizajes",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "José Antonio Chang Escobedo",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Ministro de Educación",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Viceministra de Gestión Pedagógica",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Viceministro de Gestión Institucional",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Secretaria General",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Secretaria de Planificación Estratégica",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Secretario Nacional de la Juventud",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Directorio completo",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.gob.pe/institucion/minedu/tema/estudiantes",
+   "pieces": [
+    "2026-12-10-peru-umc-named-and-refused:en",
+    "2026-12-10-peru-umc-named-and-refused:ar"
+   ],
+   "observed": "2026-12-10",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:6357",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "link is not an artefact of one page: the same href",
+     "verdict": "absent"
+    },
+    {
+     "token": "ليس أثرًا لصفحةٍ واحدة: العنوانُ نفسُه",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "Enlaces directos",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.gob.pe/minedu",
+   "pieces": [
+    "2026-12-10-peru-umc-named-and-refused:en",
+    "2026-12-10-peru-umc-named-and-refused:ar"
+   ],
+   "observed": "2026-12-10",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:12152",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "and whose href is",
+     "verdict": "absent"
+    },
+    {
+     "token": "Obtener primera emisión o duplicado del certificado oficial de estudios desde el año 1986",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Enlaces directos",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://www.gov.br/inep/pt-br/acesso-a-informacao/perguntas-frequentes/alfabetiza-brasil",
