@@ -124,12 +124,23 @@ years ago, but one whose announcement is a day ahead of its own publication.
 
 ## Four rulings this brief sets before any drafting, because three of them would otherwise be discovered at cell 6
 
-1. **THE CHRONOLOGY TABLE MAY NOT BE CITED FROM A FLATTENED READING.** The page carries an *Etapas y
-   fechas* table whose date column and row content interleave when the tags are stripped — this desk's own
-   extraction produced `Por confirmar`, `Mayo–Nov. 2026`, `Pendiente`, `Diciembre 2026`, `Por definir` and
-   `1° sem. 2027` in an order it cannot vouch for. **No date from that table reaches either body until the
-   table is read from its own markup, cell by cell.** *A string search cannot read a table (#163), and the
-   instrument here is this desk's own tag-stripper.*
+1. **AMENDED AT CELL 2, BEFORE ANY SENTENCE WAS WRITTEN, AND THE AMENDMENT IS STRONGER THAN THE RULING:
+   THE CHRONOLOGY IS NOT SERVED AT ALL AND MAY NOT BE CITED IN ANY FORM.** This ruling was written as *the
+   *Etapas y fechas* table may not be cited from a flattened reading*, because this desk's own extraction
+   had produced `Por confirmar`, `Mayo–Nov. 2026`, `Pendiente`, `Diciembre 2026`, `Por definir` and
+   `1° sem. 2027` in an order it could not vouch for, and the prescribed repair was to read the table from
+   its own markup. **Read from its own markup, the block contains ZERO `<table>`, `<tr>`, `<td>` and `<li>`
+   elements and sits entirely inside an HTML comment** — `<!-- … == FIN CRONOGRAMA == -->`. **4,628 of the
+   page's 189,320 bytes are inside comments and the whole chronology is among them**, so not one of those
+   six dates is served to a reader. *The ruling diagnosed the right operand and the wrong defect: the
+   problem was never that a table is hard to flatten, it is that a tag-stripping reader which does not also
+   strip comments reports commented-out markup AS served text.* **The instrument was this desk's own**, and
+   the class is one the Edition 08 slate already caught once, two days earlier, on the Dominican Republic's
+   `Lorem ipsum` inside a `display: none` div — hidden markup that would have been a finding. **Every figure
+   the piece does use was re-checked by string against a comment-stripped extraction of both pages**: all of
+   them are served, and the chronology's six dates are the only things that moved from present to absent.
+   *#163 is usually read as "an instrument's silence is not evidence of absence"; this is its mirror — an
+   instrument's noise is not evidence of presence.*
 2. **NO ABSENCE MAY BE CLAIMED ABOUT THE AGENCY, ONLY ABOUT THE TWO PAGES READ.** The body may say that
    neither of these two documents prints a total of categorised establishments. It may **not** say the
    agency has not published one: the page's own *Buscador de Establecimientos* is a client-rendered widget
