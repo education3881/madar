@@ -162,3 +162,49 @@ recorded the same warning this morning and the margin has not widened since.
    defects of one class this afternoon that its cell 4 had twice declared repaired.
 5. The terminal-punctuation rule, stated here because it has now cost two cells in one day: **a full stop
    that this publication writes goes OUTSIDE the quotation.** The register continues; our sentence ends.
+
+---
+
+## RULING 3 DISCHARGED AT CELL 1, AND IT CHANGES THE PIECE
+
+**The chapter was read rather than remembered, and Peru is in it.** Read from the capture this operation
+already keeps a source index for (`agents/guidebook/2026-11-27-oecd-pisa-2025-volume-i-chapter-2-source-index.md`),
+capture timestamp **`20261104162528`**.
+
+**The capture reproduced to the byte, thirteen days after the index recorded it: 2,426,000 bytes, sha256
+`e5a429b011ff90e5676417dda3cf5358b2f72b940ee068fae3faa96a6f068a71`, matching the index exactly.**
+*And the first attempt did not: `curl` returned **279,017 bytes**, which is the index's own recorded
+`raw gzip` figure — the index warned in writing that the capture has three objects and that a future
+reading must not mistake one for another, and it caught this desk doing exactly that within one minute.
+#161 paying for itself: name the object you measured.*
+
+**Peru is named in 22 of the chapter's 3,772 table cells.** The readings the draft may use, each derived
+here from the table's own rows:
+
+- **Science mean 406.** The mean-score table holds **92 table rows and 91 DATA rows**, in descending order,
+  verified monotonic. **69 systems score above 406, the 406 is unique, so Peru is 70th of 91.**
+  *Counted from data rows and not table rows, because the Iraq piece published 87th for 86th by counting a
+  header as a system.*
+- The chapter's own list of systems **not statistically different** from Peru: *Colombia, Cyprus,
+  Azerbaijan, Brazil, Jordan*.
+- **AND THE SHARPEST FACT IN THE CHAPTER ABOUT PERU IS A SINGLETON THE OECD PRINTS IN WORDS:**
+  *"For example, in science, the inter-decile range widened significantly in 24 countries and economies;
+  narrowed significantly in one (Peru); and did not change significantly in the remaining
+  countries/economies for which comparable data for 2022 and 2025 are available"*. **Twenty-four widened.
+  One narrowed. The OECD names it in parentheses.**
+
+**SO THE CONTRAST RULING 3 WAS WORRIED ABOUT IS NOT ONLY AVAILABLE, IT IS THE PIECE.** The OECD's own
+chapter discusses Peru across twenty-two table cells and singles it out as the single system whose spread
+of attainment narrowed — **and the Peruvian ministry's one promoted link about an international assessment
+reads `Pisa 2022` and is a hard 404, while the office that would publish a 2025 reading refuses this reader
+as an attack.**
+
+**RULING 3 IS REPLACED BY RULING 3a, AND IT IS NARROWER AND STRICTER:**
+
+3a. **Every chapter figure in the body is one of the four derived above, cited to the capture's own
+    fourteen-digit timestamp (#161), with the object named.** The body may **NOT** say the ministry has not
+    published Peru's 2025 result, has not reacted, or is silent — **ruling 2 still binds and the 403 is why**:
+    this desk has seen nothing behind the UMC door and a refusal is a fact about the door. **The permitted
+    sentence is about the two pages read and the one dead link**, beside what the chapter prints. *The
+    tension the piece lives on is between a chapter that says a great deal and two ministry pages that offer
+    a reader one route, which is dead — not between a chapter and a silence nobody here has observed.*
