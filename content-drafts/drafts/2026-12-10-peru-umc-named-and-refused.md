@@ -39,7 +39,8 @@ Peru's Ministry of Education does not have a website. It has a tenancy.
 
 `https://www.gob.pe/minedu` answered this reader with 298,853 bytes extracting to 15,195 characters of
 served text when it was read this morning, and with 298,871 bytes extracting to 15,147 when it was read
-again six hours later. Almost all of it is furniture either way: a menu, a second copy of the menu, and six
+again six hours later — **both character counts from the same one of this publication's readers, a second
+reader of the identical 298,871 bytes returning 15,139.** Almost all of it is furniture either way: a menu, a second copy of the menu, and six
 service blurbs.
 There is no dated news register on it and no publications index. The ministry is a tenant of `gob.pe`, the
 Peruvian state's whole-of-government platform, and what the platform gives a ministry is a catalogue of
@@ -159,11 +160,13 @@ Between that mention and this one, the gap was never editorial. It was a door.
 - `absences claimed: 0 about Peru; 3 about pages read` — no news register on the two ministry pages read,
   no publications index on them, and no text on the 404 page saying anything is missing. **Ruling 2 held:
   the body claims nothing about what the UMC publishes.**
-- **RULING 1 HELD AND IT COST A SENTENCE.** The directory's seventeen is explicitly bounded in the body and
-  in the annotation, and no total is named. The draft's first version said *the ministry names seventeen
-  officials*, which implies a complement; it now says *seventeen officials on that page carry a post this
-  desk could read*.
-- **RULING 4 HELD.** The five occurrences of `Pisa 2022` are stated as one link printed by a duplicated
+- **RULING 1 HELD AND IT COST A SENTENCE.** The directory's **nineteen** is explicitly bounded in the body
+  and in the annotation, and no total is named. The draft's first version said *the ministry names
+  seventeen officials*, which implies a complement AND undercounted by two; it now says *nineteen officials
+  on that page carry a post*, with the `Directorio completo` the body does not open named beside it.
+  *(This bullet carried the pre-correction figure, seventeen, after the body had moved to nineteen —
+  corrected at cell 6.)*
+- **RULING 4 HELD.** The **seven** occurrences of `Pisa 2022` are stated as one link printed by a duplicated
   menu, and the body says so in its own words rather than counting five.
 - **CELL 8's RAIL BILL IS MEASURED NOW, BECAUSE IT IS THE ONE COST A FLIP CANNOT PRE-PAY.** Measured from
   disk today over the whole approved corpus, with `free = (6 − the target's own outbound rails) − the
