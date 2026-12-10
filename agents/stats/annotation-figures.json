@@ -9351,6 +9351,217 @@
       ],
       "annotation": "the Arabic sources[] entry for the ministry's directory of officials on gob.pe",
       "provenance": "A COUNT OF CHARACTERS OF EXTRACTED SERVED TEXT, not a figure about education, and it owes provenance ONLY IN THE ARABIC. The English body prints both figures in a sentence that discloses their reader-dependence - 8,523 characters by one of this publication's readers and 8,491 by another - while the Arabic composition gives the directory page's 199,818 bytes and omits the character counts, which is composition rather than translation and is not a defect. RE-MEASURED AT CELL 7 FROM THE CAPTURE: this desk's reader returns EXACTLY 8,491 on those 199,818 bytes, reproducing one of the two figures to the character and confirming the other as the second reader's. THE BILL THAT MISSED THIS MEASURED 'in either edition' WHERE THE GATE IS SCOPED PER EDITION, so a figure printed in one body and absent from the other reads as paid and is not."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "233,073",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A BYTE OFFSET INSIDE SOMEBODY ELSE'S RESPONSE, not a figure about education. It is where the 22-byte Cloudflare challenge block sat in the two readings taken six seconds apart. RE-READ AT CELL 7 ON 2026-12-11 AND THE OFFSET HAD MOVED: the same fixed-width block sits at 232,917 in a 233,999-byte response, so an offset into this page is a reading of an instant exactly as the digest is (ruling #172). Recorded beside its successor rather than replaced by it, because both readings happened and the annotation now prints both."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "232,917",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A BYTE OFFSET IN THE CELL-7 CAPTURE of the same URL, 156 earlier than the drafting pair's 233,073 because the response is 18 bytes shorter and the bytes that went were ahead of the block. Read by locating the literal $cv$params= in the capture. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "16",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A FIELD WIDTH IN HEXADECIMAL CHARACTERS, not a figure about education: the r field of the Cloudflare challenge block is 16 hex characters wide. CONFIRMED AT CELL 7 on a capture taken 2026-12-11 for the hero still - 16 again - and that fixed width is the whole mechanism of ruling #172, because it is why a response whose digest moves every second keeps its length."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "1796932936",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A UNIX SECOND decoded from the base64 t field of the Cloudflare challenge block in the first drafting capture. It is not a figure about education and not a figure about Costa Rica: it is the instant this publication's own request was served, which is why ruling #172 calls the digest of this response a reading of the request rather than an identity of the document."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "1796932942",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A UNIX SECOND decoded the same way from the second drafting capture, six seconds after the first, which is the measurement the whole stability claim rests on."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "1796935172",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A UNIX SECOND decoded the same way from the CELL-7 capture of 2026-12-11, 2,230 seconds after the second drafting reading. It is the third independent confirmation that this field is a clock, and the first taken far enough away in time to show the length moving as well (#172)."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "233,999",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A BYTE COUNT of the Estadisticas Educativas index as served to this runner at cell 7 on 2026-12-11, EIGHTEEN FEWER than the 234,017 of both drafting readings. Not a figure about education. IT IS THE READING THAT REFUTED THIS ENTRY'S OWN FIRST CLAIM, which said in capitals that the response is byte-length-stable: the length holds across six seconds and not across a day, and the annotation was repaired at cell 7 to say which window it was measured in."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "7,254",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A COUNT OF CHARACTERS OF EXTRACTED SERVED TEXT at the drafter's desk, reader-dependent by construction, which the annotation states. Not a figure about education. NOT REPRODUCED AT EITHER LATER DESK: the Verifier's reader and the cell-7 reader both return 7,252, the second on a capture 18 bytes shorter, so the two characters remain a property of the drafter's reader and are still unexplained."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "7,252",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A COUNT OF CHARACTERS OF EXTRACTED SERVED TEXT at the Verifier's desk under tag-strip, entity-unescape and whitespace-collapse. RE-MEASURED AT CELL 7 on the 233,999-byte capture and returned EXACTLY 7,252 again - the same prose length out of eighteen fewer bytes - which is the evidence for the annotation's repaired clause that the eighteen bytes are markup and not prose."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "190",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A RETRACTED FIGURE, kept in the annotation only as the number being withdrawn, and the reason is a UNIT. It was recorded as the count of hrefs of the form /sites/default/files/YYYY-MM/ in the page's markup, offered expressly so that another instrument returning it would be read correctly, and it stated no unit. At cell 7 the same form counts 195 OCCURRENCES and 191 DISTINCT paths, so 190 matches neither unit on any reading taken since. A number offered so that another instrument's output is read correctly is a claim about that instrument's method, and without the method stated it cannot be read at all."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "195",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A COUNT OF OCCURRENCES of the href form /sites/default/files/YYYY-MM/ in the cell-7 capture, read by regular expression over the raw bytes. Not a figure about education. It exceeds the 191 distinct paths by four because one image path, /sites/default/files/2024-03/microsoftteams-image-11_0.png, appears five times and accounts for the whole of the gap."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "191",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "A COUNT OF DISTINCT PATHS of that form in the same capture: 188 downloads plus three non-downloads, two main-menu PDFs and one image. IT IS RECORDED AS ENGLISH-ONLY BY THE GATE AND IT IS IN BOTH EDITIONS, which is a property of the instrument and not of the piece: the Arabic writes the conjunction joined to the numeral, so licence (b) of ruling #114 - a numeral touching a letter is an identifier - swallows it. Measured over the whole approved corpus at this desk: 629 Arabic annotation quantities are dropped that way against 2,886 counted."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "11",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Estadisticas Educativas index on mep.go.cr",
+      "provenance": "NOT A FIGURE OF ANY KIND BUT A FRAGMENT OF A FILENAME. The image path named at cell 7, /sites/default/files/2024-03/microsoftteams-image-11_0.png, carries the literal 11 between a hyphen and an underscore, and licence (b) drops a numeral only when it touches a LETTER. Recorded as the fragment it is rather than silently split, on the Peru precedent of 2026-12-10: a register that launders its own instrument's artefacts stops being a record of what the instrument saw."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "4,152",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Departamento de Analisis Estadistico's departmental page on mep.go.cr",
+      "provenance": "A COUNT OF CHARACTERS OF EXTRACTED SERVED TEXT of the departmental page, cited twice - in this entry as that page's own figure and in the index entry as the control showing the two-character 7,254 against 7,252 gap was not a property of the reader. RE-MEASURED AT CELL 7 ON 2026-12-11 AND THE PAGE HAS MOVED: the same reader returns 4,150, two fewer, out of a response of exactly 46,855 bytes, the same byte count as before. The control's argument stands because it was made on simultaneous readings; what no longer reproduces is the number, and a reader re-running it today gets 4,150."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "46,855",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the Departamento de Analisis Estadistico's departmental page on mep.go.cr",
+      "provenance": "A BYTE COUNT of the departmental page. RE-MEASURED AT CELL 7 ON 2026-12-11 AND REPRODUCED TO THE BYTE - 46,855 exactly - the ONLY one of this piece's three registers whose length is the same on a later day, and it reproduced while its own character count moved by two. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "151,980",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the ministry's own front page on mep.go.cr",
+      "provenance": "A BYTE COUNT of the ministry's front page at the drafting reading. RE-MEASURED AT CELL 7 ON 2026-12-11: 152,468 bytes, 488 MORE. Not a figure about education, and recorded with its successor because a ministry's front page is a surface that changes without anybody announcing it."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "4,953",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the ministry's own front page on mep.go.cr",
+      "provenance": "A COUNT OF CHARACTERS of extracted text from that front page. RE-MEASURED AT CELL 7: 4,935, EIGHTEEN FEWER, out of 488 MORE bytes - so between the two readings that page gained markup and lost prose. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "3,800",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the ministry's own front page on mep.go.cr",
+      "provenance": "A COUNT OF CHARACTERS of extracted text from /acerca-del-mep, read 2026-12-10 and NOT retaken at cell 7, which retook only the three registers this piece's findings rest on. Not a figure about education: it is one of the three paths walked for a named official, and all three named none."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "2,999",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the ministry's own front page on mep.go.cr",
+      "provenance": "A COUNT OF CHARACTERS of extracted text from /transparencia-institucional, read 2026-12-10 and not retaken at cell 7. One of the three paths walked for a named official, none of which names one. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "4,031",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the ministry's own front page on mep.go.cr",
+      "provenance": "A COUNT OF CHARACTERS of extracted text from /contacto, read 2026-12-10 and not retaken at cell 7. The third of the three paths walked for a named official. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "34,028",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the ministry's own front page on mep.go.cr",
+      "provenance": "A BYTE COUNT OF A 404 BODY: /directorio answers 404 at 34,028 bytes, which is this host's error page and not a document. Given in the annotation so that a reader does not read a large body as a found directory. Not retaken at cell 7. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-10-costa-rica-twenty-two-series-seven-last-years",
+      "token": "34,080",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the ministry's own front page on mep.go.cr",
+      "provenance": "A BYTE COUNT OF A 404 BODY recorded by the Edition 08 slate on 2026-12-08 for the …/indicadores-educativos path, and the annotation says in its own words that the reading is the slate's and was not retaken. It was not retaken at cell 7 either, and it is the reason the piece reports what one index LISTS rather than what the ministry has published. Not a figure about education."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

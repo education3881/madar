@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink. Twenty-two horizontal rules are stacked at one even spacing, all starting at the same left margin, each as long as the last data year of one of the index's twenty-two publication series. They are ordered longest at the top, so the right-hand ends fall away in a staircase of seven steps, one step for each of the seven years the series stop in, and the depth of each step is how many series stop in that year: one, four, seven, two, five, one and two. The top rule is the longest and the only one in warm kiln-orange: it is the single series whose column reaches 2026. The shortest rule is 660 pixels behind it, six years at the same scale. The page is clear to the right of the longest rule, and nothing else on it is orange.">
+  <desc>A paper-cream page in ink. Twenty-two horizontal rules are stacked top to bottom at an even pitch of 24 pixels, from y = 48 to y = 552, all drawn from one left origin at x = 170. Every length is a register figure: each rule is as long as the last data year of one of the index's twenty-two publication series, at exactly 110 pixels to the year above 2019, so the seven distinct last years give seven distinct lengths - 770, 660, 550, 440, 330, 220 and 110 pixels, ending at x = 940, 830, 720, 610, 500, 390 and 280. The rules are ordered by length, longest at the top, so the right-hand ends descend in a staircase of seven treads and the depth of each tread is the number of series that stop in that year: 1, 4, 7, 2, 5, 1 and 2 rules from the top down. The deepest tread is the third, seven rules long. Two treads are a single rule: the first and the sixth. The top rule, the only series whose column reaches 2026, is drawn in warm kiln-orange at a weight of 3.2 and is the longest of the twenty-two; the other twenty-one are ink at a weight of 2. Exactly two of the seven lengths are carried by a single rule each - the orange 770 at the top and the 220 of the sixth tread - and the orange is the longer of the two. The longest rule exceeds the shortest by 660 pixels, which is the six years between them at the same 110 pixels to the year. To the right of x = 940 the page is clear for 260 pixels to the edge. Nothing is labelled, nothing is numbered, no rule runs along any edge, and nothing else on the page is orange.</desc>
+  <rect width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#0E1B2C" stroke-width="2" stroke-linecap="butt">
+    <line x1="170" y1="72" x2="830" y2="72"/>
+    <line x1="170" y1="96" x2="830" y2="96"/>
+    <line x1="170" y1="120" x2="830" y2="120"/>
+    <line x1="170" y1="144" x2="830" y2="144"/>
+    <line x1="170" y1="168" x2="720" y2="168"/>
+    <line x1="170" y1="192" x2="720" y2="192"/>
+    <line x1="170" y1="216" x2="720" y2="216"/>
+    <line x1="170" y1="240" x2="720" y2="240"/>
+    <line x1="170" y1="264" x2="720" y2="264"/>
+    <line x1="170" y1="288" x2="720" y2="288"/>
+    <line x1="170" y1="312" x2="720" y2="312"/>
+    <line x1="170" y1="336" x2="610" y2="336"/>
+    <line x1="170" y1="360" x2="610" y2="360"/>
+    <line x1="170" y1="384" x2="500" y2="384"/>
+    <line x1="170" y1="408" x2="500" y2="408"/>
+    <line x1="170" y1="432" x2="500" y2="432"/>
+    <line x1="170" y1="456" x2="500" y2="456"/>
+    <line x1="170" y1="480" x2="500" y2="480"/>
+    <line x1="170" y1="504" x2="390" y2="504"/>
+    <line x1="170" y1="528" x2="280" y2="528"/>
+    <line x1="170" y1="552" x2="280" y2="552"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="3.2" stroke-linecap="butt">
+    <line x1="170" y1="48" x2="940" y2="48"/>
+  </g>
+</svg>

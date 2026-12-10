@@ -210,7 +210,9 @@
   {
    "url": "http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202605/t20260511_33973514.html",
    "pieces": [
-    "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty:en"
+    "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty:en",
+    "2026-12-06-hunan-idle-campuses-eight-afterlives:en",
+    "2026-12-06-hunan-idle-campuses-eight-afterlives:ar"
    ],
    "observed": "2026-12-10",
    "status": 200,
@@ -274,9 +276,134 @@
      "token": "occurs zero times because the register prints",
      "verdict": "script-mismatch",
      "token_script": "latin"
+    },
+    {
+     "token": "430S00/2026-024545",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "时间：2026-04-30 08:15",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "随着我省新型城镇化加速推进，农村人口不断向城镇流动和聚集",
+     "verdict": "absent"
+    },
+    {
+     "token": "一些农村公办中小学校（含教学点、幼儿园，下同）因生源减少、办学效益降低及布局调整等被撤并，部分校园校舍闲置",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "用于发展乡村学前教育、校外教育、教职员工周转宿舍等",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "保障农村适龄儿童就近入园入学",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "用于乡村养老院、文化场所、农家书屋、卫生室、托育机构、留守儿童关爱中心、农村社区服务设施、流动供销服务点、乡村全民健身中心（站、点）等农村公益事业",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "属于国有部分的资产所得收益作为政府非税收入上缴县级财政，严格按照收支两条线原则，统筹用于教育事业发展",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "建立盘活处置收益用于教育事业的情况与相关教育转移支付资金安排挂钩的奖补机制",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "盘活利用工作将作为省级分配相关教育资金的因素",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "严格学校新建项目的论证审批，从源头上严防新的闲置",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "核销的学校应在全国教育事业机构代码管理系统里撤销学校机构代码",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "物随生流、合理调配、集中使用",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "尊重历史、着眼长远、因地制宜、综合利用",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "本通知自2026年5月6日起施行，有效期5年",
+     "verdict": "absent"
+    },
+    {
+     "token": "审计部门依法对农村中小学校闲置校园校舍盘活利用的合规性、真实性及效益性开展审计监督",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "共青团组织负责协助做好闲置希望小学清查事宜的沟通协调",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     }
    ],
-   "state": "confirmed"
+   "state": "partial"
   },
   {
    "url": "http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
@@ -12142,6 +12269,306 @@
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://www.mep.go.cr/",
+   "pieces": [
+    "2026-12-10-costa-rica-twenty-two-series-seven-last-years:en",
+    "2026-12-10-costa-rica-twenty-two-series-seven-last-years:ar"
+   ],
+   "observed": "2026-12-10",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4032",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Inicio | Ministerio de Educación Pública",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "/acerca-del-mep",
+     "verdict": "absent"
+    },
+    {
+     "token": "/transparencia-institucional",
+     "verdict": "absent"
+    },
+    {
+     "token": "/indicadores-educativos",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.mep.go.cr/acerca-del-mep/analisis-estadistico",
+   "pieces": [
+    "2026-12-10-costa-rica-twenty-two-series-seven-last-years:en",
+    "2026-12-10-costa-rica-twenty-two-series-seven-last-years:ar"
+   ],
+   "observed": "2026-12-10",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3549",
+   "forms_read": [
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Departamento de Análisis Estadístico | Ministerio de Educación Pública",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": false,
+     "standing": "warning-no-h1-served"
+    },
+    {
+     "token": "Publicar y divulgar periódicamente la información estadística que se genera en el Sistema Educativo Costarricense",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Disponer de un sistema estadístico que genere información oportuna para apoyar el proceso de planificación y evaluación ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Diseñar y mantener actualizado un sistema de estadísticas que sirva de referencia para analizar la evolución y condición",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Incorporar ajustes oportunos en los sistemas estadísticos",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "periódicamente",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Dotar al Ministerio de Educación Pública de un sistema estadístico de información robusto y articulado",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Consolidarse como el referente nacional, ante los actores gubernamentales, de la sociedad civil e internacionales, en la",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Ingrese a Censo Escolar 2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Sistema de Inf. Geográfica",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Archivos Informativos",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Compromiso de calidad del DAE",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Indicadores del Sistema Educativo",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Cobertura de Censos Escolares",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Funciones del Departamento",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.mep.go.cr/acerca-del-mep/analisis-estadistico/estadisticas-educativas",
+   "pieces": [
+    "2026-12-10-costa-rica-twenty-two-series-seven-last-years:en",
+    "2026-12-10-costa-rica-twenty-two-series-seven-last-years:ar"
+   ],
+   "observed": "2026-12-10",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:5414",
+   "forms_read": [
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Tableros Interactivos (Dashboards)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Bases de Datos",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "li class=accordion__item",
+     "verdict": "absent"
+    },
+    {
+     "token": "title=Descargar <ext> <label>",
+     "verdict": "absent"
+    },
+    {
+     "token": "href=/sites/default/files/YYYY-MM/",
+     "verdict": "absent"
+    },
+    {
+     "token": "Nómina de Centros Educativos",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "CENomina2026.xlsx",
+     "verdict": "absent"
+    },
+    {
+     "token": "Tasas de Escolaridad",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Graduados como Técnicos Medios",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Datos estructurados por centro educativo, año y nivel educativo",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "/sites/default/files/YYYY-MM/",
+     "verdict": "absent"
+    },
+    {
+     "token": "AprobadosAplazadosReprobados2022.xlsx",
+     "verdict": "absent"
+    },
+    {
+     "token": "InfraestructuraEscuelasColegios2022.xlsx",
+     "verdict": "absent"
+    },
+    {
+     "token": "ProblemasSalud2022.xlsx",
+     "verdict": "absent"
+    },
+    {
+     "token": "AdecuacionesCurricularesEducTradicional2015.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Adecuaciones Curriculares was posted in July 2026 and its newest data is 2022",
+     "verdict": "absent"
+    },
+    {
+     "token": "Adecuaciones Curriculares",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://www.mineduc.cl/resultados-simce-2024-revelan-historico-avance-en-4basico/",
