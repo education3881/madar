@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-09",
+ "observed": "2026-12-10",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -210,10 +210,9 @@
   {
    "url": "http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202605/t20260511_33973514.html",
    "pieces": [
-    "2026-12-06-hunan-idle-campuses-eight-afterlives:en",
-    "2026-12-06-hunan-idle-campuses-eight-afterlives:ar"
+    "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty:en"
    ],
-   "observed": "2026-12-07",
+   "observed": "2026-12-10",
    "status": 200,
    "note": "",
    "ctype": "text/html",
@@ -224,17 +223,12 @@
    ],
    "tokens": [
     {
-     "token": "430S00/2026-024545",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
-    },
-    {
      "token": "HNPR－2026－03006",
      "verdict": "script-mismatch",
      "token_script": "latin"
     },
     {
-     "token": "时间：2026-04-30 08:15",
+     "token": "（含教学点、幼儿园，下同）因生源减少、办学效益降低及布局调整等被撤并，部分校园校舍闲置",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -242,119 +236,47 @@
      "standing": "running-text"
     },
     {
-     "token": "随着我省新型城镇化加速推进，农村人口不断向城镇流动和聚集",
-     "verdict": "absent"
+     "token": "the first being quoted",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
     },
     {
-     "token": "一些农村公办中小学校（含教学点、幼儿园，下同）因生源减少、办学效益降低及布局调整等被撤并，部分校园校舍闲置",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
+     "token": "- priority use for the education cause - inside which the first-named use is quoted",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
     },
     {
-     "token": "用于发展乡村学前教育、校外教育、教职员工周转宿舍等",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
+     "token": "developing rural preschool education, out-of-school education, staff rotation dormitories and suchlike, an OPEN list who",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
     },
     {
-     "token": "保障农村适龄儿童就近入园入学",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
+     "token": "TWO SPANS PREVIOUSLY QUOTED IN THIS ENTRY AND IN THE BODY DO NOT EXIST ON THIS REGISTER AND WERE REPAIRED AT CELL 6 ON 2",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
     },
     {
-     "token": "用于乡村养老院、文化场所、农家书屋、卫生室、托育机构、留守儿童关爱中心、农村社区服务设施、流动供销服务点、乡村全民健身中心（站、点）等农村公益事业",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
+     "token": "occurs ZERO times - the register's heading is",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
     },
     {
-     "token": "属于国有部分的资产所得收益作为政府非税收入上缴县级财政，严格按照收支两条线原则，统筹用于教育事业发展",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
+     "token": "and its preschool wording is",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
     },
     {
-     "token": "建立盘活处置收益用于教育事业的情况与相关教育转移支付资金安排挂钩的奖补机制",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
+     "token": "which also occurs zero times - and",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
     },
     {
-     "token": "盘活利用工作将作为省级分配相关教育资金的因素",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
-    },
-    {
-     "token": "严格学校新建项目的论证审批，从源头上严防新的闲置",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
-    },
-    {
-     "token": "核销的学校应在全国教育事业机构代码管理系统里撤销学校机构代码",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
-    },
-    {
-     "token": "物随生流、合理调配、集中使用",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
-    },
-    {
-     "token": "尊重历史、着眼长远、因地制宜、综合利用",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
-    },
-    {
-     "token": "本通知自2026年5月6日起施行，有效期5年",
-     "verdict": "absent"
-    },
-    {
-     "token": "审计部门依法对农村中小学校闲置校园校舍盘活利用的合规性、真实性及效益性开展审计监督",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
-    },
-    {
-     "token": "共青团组织负责协助做好闲置希望小学清查事宜的沟通协调",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
+     "token": "occurs zero times because the register prints",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
     }
    ],
-   "state": "partial"
+   "state": "confirmed"
   },
   {
    "url": "http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202608/t20260818_34046631.html",
@@ -2553,18 +2475,34 @@
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:ar"
    ],
-   "observed": "2026-11-09",
+   "observed": "2026-12-10",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "arabic:5307",
+   "written_in": "arabic:5824",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
-     "token": "البحرين تُصدِر درجاتِ مدارسِها، بالاسم، في العَلَن",
-     "verdict": "absent"
+     "token": "البحرين تُقَيِّم مدارسها، بالاسم، على الملأ",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     }
    ],
-   "state": "absent"
+   "state": "confirmed"
   },
   {
    "url": "https://education3881.github.io/madar/ar/articles/2026-11-26-jordan-pisa-2025-counts-from-2022/",
@@ -7451,6 +7389,439 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.agenciaeducacion.cl/categoria_desempeno/",
+   "pieces": [
+    "2026-12-10-chile-categoria-desempeno-seven-years-two-counts:en",
+    "2026-12-10-chile-categoria-desempeno-seven-years-two-counts:ar"
+   ],
+   "observed": "2026-12-10",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:18410",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Actualizado 2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Se reactiva en 2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Etapas y fechas",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "== CRONOGRAMA (oculto temporalmente) ==",
+     "verdict": "absent"
+    },
+    {
+     "token": "The question this answers is quoted too, because it carries its own span of years",
+     "verdict": "absent"
+    },
+    {
+     "token": "Para el proceso de cálculo de las Categorías de Desempeño 2026 se consideran las mediciones Simce de 4° básico de los añ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Estas ponderaciones son de 50% para el último año, 33,33% para la medición de dos años atrás, y 16,67% para tres años at",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Estándares de Aprendizaje",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "IDPS y otros indicadores",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Los Indicadores de Desarrollo Personal y Social (IDPS)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Para que se realice la categorización, un establecimiento debe cumplir con requisitos de tamaño y completitud de datos; ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Los establecimientos con menos de 30 estudiantes en el total de mediciones consideradas para el cálculo de la Categoría,",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "La ley exige que la Agencia publique la categoría en su sitio web con disponibilidad completa; lo que se anunciará oport",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Categoría 2026 *próximamente",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Por ejemplo, en el período 2016 – 2019, el 69% de los colegios clasificados como Insuficiente en 2016 logró subir de cat",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Registro de Asistencia Técnico Educativa (RATE)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Registro Público de Entidades Pedagógicas y Técnicas de Apoyo (RATE)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Sistema de Aseguramiento de Calidad",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Sistema de Aseguramiento de la Calidad",
+     "verdict": "absent"
+    },
+    {
+     "token": "Buscador de Establecimientos",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Cargando base de establecimientos",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Informe Técnico",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "categorización",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "والسؤالُ الذي يُجيبه منقولٌ هو أيضًا، لأنّه يحمل مدّتَه بنفسه",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.agenciaeducacion.cl/mineduc-relanza-el-sistema-de-aseguramiento-de-la-calidad-y-presenta-resultados-de-la-categoria-de-desempeno-2026/",
+   "pieces": [
+    "2026-12-10-chile-categoria-desempeno-seven-years-two-counts:en",
+    "2026-12-10-chile-categoria-desempeno-seven-years-two-counts:ar"
+   ],
+   "observed": "2026-12-10",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:7733",
+   "forms_read": [
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Mineduc relanza el Sistema de Aseguramiento de la Calidad y presenta resultados de la Categoría de Desempeño 2026",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": false,
+     "standing": "warning-no-h1-served"
+    },
+    {
+     "token": "este miércoles",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Tras siete años sin una nueva categorización, los resultados muestran una disminución del número de establecimientos en ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Los establecimientos son clasificados en cuatro categorías: Alto, Medio, Medio-Bajo e Insuficiente",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "En educación básica, los establecimientos en esta categoría pasaron de 633 en 2016 a 343 en 2019 y a 218 en 2026, lo que",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "En educación media, en tanto, la cifra pasó de 338 establecimientos en 2017 a 169 en 2019 y a 123 en 2026, registrando u",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "durante el período",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "de los 4.890 establecimientos de educación básica que cuentan con resultados comparables entre 2019 y 2026, un 25,1% mej",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "En educación media, de los 2.750 establecimientos con resultados comparables, un 16% mejoró su categoría, un 64,2% la ma",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "que cuentan con resultados comparables entre 2019 y 2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "la ministra de Educación, María Paz Arzola",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "el subsecretario de Educación, Daniel Rodríguez",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "el secretario ejecutivo de la Agencia de Calidad de la Educación, Gino Cortez",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "el alcalde de Ñuñoa, Sebastián Sichel",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "el subsecretario",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "el secretario ejecutivo",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Queremos un sistema que no solamente identifique las dificultades, sino que acompañe a las comunidades educativas, reduz",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "uno de cada cuatro",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "El renovado enfoque del SAC se enmarca en el plan Chile Aprende y Avanza, presentado por el Ministerio de Educación en j",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "las instituciones que integran el SAC —Ministerio de Educación, Agencia de Calidad de la Educación, Superintendencia de ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "el Sistema de Aseguramiento de la Calidad (SAC)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Plan de Apoyo Diferenciado a Establecimientos (PADE)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Plan de Apoyo Diferenciado a Establecimiento (PADE)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Al 9 de diciembre, tras tres semanas de aplicación, el 98,34% de los establecimientos educacionales programados",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "más de 278.000 estudiantes de 2° básico",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "evaluación individual de fluidez lectora",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.aile.gov.tr/hatay/yoneticilerimiz/valimiz/hatay-valisi-mustafa-masatli",
    "pieces": [
     "2026-07-07-turkiye-earthquake-school-recovery:en",
@@ -8319,7 +8690,7 @@
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:en"
    ],
-   "observed": "2026-11-09",
+   "observed": "2026-12-10",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",
@@ -8331,7 +8702,7 @@
     "2026-10-23-bahrain-bqa-five-cycles:en",
     "2026-10-23-bahrain-bqa-five-cycles:ar"
    ],
-   "observed": "2026-11-09",
+   "observed": "2026-12-10",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",

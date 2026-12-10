@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-09",
+ "observed": "2026-12-10",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -54,8 +54,8 @@
   {
    "url": "http://jyt.hunan.gov.cn/jyt/sjyt/xxgk/zcfg/gfxwj/202605/t20260511_33973514.html",
    "pieces": [
-    "2026-12-06-hunan-idle-campuses-eight-afterlives:en",
-    "2026-12-06-hunan-idle-campuses-eight-afterlives:ar"
+    "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty:en",
+    "2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty:ar"
    ],
    "observed": "2026-12-06",
    "archived": false,
@@ -677,7 +677,7 @@
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:ar"
    ],
-   "observed": "2026-11-09",
+   "observed": "2026-12-10",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -728,11 +728,10 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-09",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
+   "observed": "2026-12-10",
+   "archived": true,
+   "snapshot": "2026-12-04",
+   "archive_note": "200",
    "state": "ours-git-archived"
   },
   {
@@ -2797,6 +2796,32 @@
    "state": "archived"
   },
   {
+   "url": "https://www.agenciaeducacion.cl/categoria_desempeno/",
+   "pieces": [
+    "2026-12-10-chile-categoria-desempeno-seven-years-two-counts:en",
+    "2026-12-10-chile-categoria-desempeno-seven-years-two-counts:ar"
+   ],
+   "observed": "2026-12-10",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.agenciaeducacion.cl/mineduc-relanza-el-sistema-de-aseguramiento-de-la-calidad-y-presenta-resultados-de-la-categoria-de-desempeno-2026/",
+   "pieces": [
+    "2026-12-10-chile-categoria-desempeno-seven-years-two-counts:en",
+    "2026-12-10-chile-categoria-desempeno-seven-years-two-counts:ar"
+   ],
+   "observed": "2026-12-10",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
    "url": "https://www.agenciaeducacion.cl/simce/",
    "pieces": [
     "2026-07-07-chile-simce-return:en",
@@ -3056,7 +3081,7 @@
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:ar"
    ],
-   "observed": "2026-11-09",
+   "observed": "2026-12-10",
    "archived": true,
    "snapshot": "2026-01-10",
    "archive_note": "200",
@@ -3104,7 +3129,7 @@
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:en"
    ],
-   "observed": "2026-11-09",
+   "observed": "2026-12-10",
    "archived": true,
    "snapshot": "2026-01-18",
    "archive_note": "200",
@@ -3140,7 +3165,7 @@
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:ar"
    ],
-   "observed": "2026-11-09",
+   "observed": "2026-12-10",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -3152,7 +3177,7 @@
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:en"
    ],
-   "observed": "2026-11-09",
+   "observed": "2026-12-10",
    "archived": true,
    "snapshot": "2026-07-17",
    "archive_note": "200",
@@ -3164,12 +3189,11 @@
     "2026-10-23-bahrain-bqa-five-cycles:en",
     "2026-10-23-bahrain-bqa-five-cycles:ar"
    ],
-   "observed": "2026-11-09",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "observed": "2026-12-10",
+   "archived": true,
+   "snapshot": "2026-11-11",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.cairo.gov.eg/en/news/2026/august/3/education/",

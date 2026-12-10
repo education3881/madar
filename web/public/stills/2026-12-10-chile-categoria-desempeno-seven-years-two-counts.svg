@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Two ink lines fall from left to right above one baseline. The taller begins a year earlier than the shorter, both end at the same year on the right, and the last stretch of baseline beneath them is marked in orange because it spans seven years. Nothing is drawn above the lines.">
+  <desc>A paper-cream page in ink. One ink baseline runs horizontally at y = 520, nine hundred pixels long from x = 150 to x = 1050, and four short ink ticks hang fourteen pixels below it at x = 150, 240, 420 and 1050. Those four positions are four years at ninety pixels to the year, so the first gap measures ninety pixels, the second a hundred and eighty, and the third six hundred and thirty - seven times the first, and seven tenths of the whole baseline. That third stretch of baseline, from x = 420 to x = 1050, is overdrawn in warm kiln-orange at a heavier weight than the ink beneath it. Above the baseline two ink lines of identical weight fall from left to right on one common scale of six tenths of a pixel to the establishment. The upper line joins three points, at 150,140.2 and 420,314.2 and 1050,389.2, standing 379.8, 205.8 and 130.8 pixels above the baseline. The lower line joins three points, at 240,317.2 and 420,418.6 and 1050,446.2, standing 202.8, 101.4 and 73.8 pixels above it. The lower line begins one tick to the right of the upper one, which is one year later, and the two never cross. Each line loses the same share of its own height that the register reports as its fall: the upper gives up two hundred and forty-nine of its three hundred and seventy-nine point eight pixels, and the lower a hundred and twenty-nine of its two hundred and two point eight. A faint hairline drops from the first point of each line to the baseline, so the two different beginnings are measured against one origin. Six small ink discs mark the six points. There is no rule along the top, and apart from the disc that marks the highest point - whose own five-pixel radius reaches five pixels higher - nothing at all is drawn above that point, because the two documents this is drawn from print no total for either line to be a share of - a height cannot be read as a proportion without a ceiling, and the page supplies none. Nothing is labelled, nothing is numbered, and nothing else on the page is orange.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <g>
+    <line x1="150" y1="520" x2="1050" y2="520" stroke="#0E1B2C" stroke-width="2"/>
+    <line x1="420" y1="520" x2="1050" y2="520" stroke="#D94F2A" stroke-width="3.2"/>
+    <line x1="150" y1="520" x2="150" y2="534" stroke="#0E1B2C" stroke-width="2"/>
+    <line x1="240" y1="520" x2="240" y2="534" stroke="#0E1B2C" stroke-width="2"/>
+    <line x1="420" y1="520" x2="420" y2="534" stroke="#0E1B2C" stroke-width="2"/>
+    <line x1="1050" y1="520" x2="1050" y2="534" stroke="#0E1B2C" stroke-width="2"/>
+    <line x1="150" y1="140.2" x2="150" y2="520" stroke="#0E1B2C" stroke-width="1" opacity="0.32"/>
+    <line x1="240" y1="317.2" x2="240" y2="520" stroke="#0E1B2C" stroke-width="1" opacity="0.32"/>
+    <polyline points="150,140.2 420,314.2 1050,389.2" fill="none" stroke="#0E1B2C" stroke-width="2.4"/>
+    <polyline points="240,317.2 420,418.6 1050,446.2" fill="none" stroke="#0E1B2C" stroke-width="2.4"/>
+    <circle cx="150" cy="140.2" r="5" fill="#0E1B2C"/>
+    <circle cx="420" cy="314.2" r="5" fill="#0E1B2C"/>
+    <circle cx="1050" cy="389.2" r="5" fill="#0E1B2C"/>
+    <circle cx="240" cy="317.2" r="5" fill="#0E1B2C"/>
+    <circle cx="420" cy="418.6" r="5" fill="#0E1B2C"/>
+    <circle cx="1050" cy="446.2" r="5" fill="#0E1B2C"/>
+  </g>
+</svg>
