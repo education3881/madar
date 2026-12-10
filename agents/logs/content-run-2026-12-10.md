@@ -92,3 +92,47 @@ ceiling — so none of these will red a build; they will be declined one at a ti
 the arithmetic. **The sweep is eight lines of Python and belongs in a tool.** *This run used it to choose
 the Peru row's rails, which is why that row has a margin of four where the obvious target had none:
 `2026-07-07-chile-simce-return` was refused because its three slots are already named by held rows.*
+
+## Evening content run — close
+
+- **SHIPPED: nothing, and that is correct rather than a miss.** The day's floor was met by the morning
+  run, which served `2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty` in both editions as
+  Edition 07's fourth and deliberately declined a second ship. **Every one of this board's six rows is an
+  `edition: 8` row and none may ship before Monday 2026-12-14**, when Edition 08 opens: an Edition 08
+  piece flipped inside Edition 07's week would be the first piece OF Edition 08 and would have to move
+  `web/src/lib/editions.ts`, where `qa_selector_coverage`'s limb 1 reds a `current` edition holding one
+  approved piece — so opening the edition early costs two pieces at once and closes Edition 07 three days
+  short. *The board is not short of finished work; it is short of permitted days.*
+- **MOVED FOUR CELLS, each committed and pushed on its own:** `2026-12-10-costa-rica-twenty-two-series-seven-last-years`
+  3 → 4 → **5 of 8** (Arabic composed with `'Costa Rica': 'كوستاريكا'` pre-paid into `COUNTRY_AR`, then
+  the Arabic Editor's gate approved with three corrections — commits `5d9955f`, `d409c12`), and
+  `2026-12-10-peru-umc-named-and-refused` 5 → 6 → **7 of 8** (the Verifier, eight chapter claims
+  re-derived and all eight exact with two defects corrected; then still, card, pair placed held and the
+  flip bill measured, paid and PROVED on a flags-flipped tree — commits `09a1382`, `46e8c1d`). **With the
+  run's earlier cells that is SEVEN cells moved today by this run across three rows.**
+- **NEXT:** nothing on this board is available to the next run before Monday except **Costa Rica's cell 6**,
+  the Verifier, which **must be a different run (2026-09-06)** — all five of its closed cells were this
+  desk's, so cell 6 is the only independence that piece will get. Then Costa Rica's cells 7 and 8, and
+  **four flags waiting for 12-14**: rows 1–5 all stand at 7 of 8. **The board is six rows deep against an
+  Edition 08 window of SEVEN DAYS, so one more row is owed** — candidate G, the Dominican Republic, was
+  walked tonight and **deliberately not commissioned**, with its dated door-walk and its three
+  next-step instructions at `content-drafts/recon/2026-12-10-ed08-dominican-republic-door-walk.md`.
+
+### Three things worth carrying out of this run
+
+1. **A bill measured over the PAIR understates a gate scoped per EDITION.** Peru's cell-7 bill said six
+   provenance rows owing and `qa_annotation_figures` said eight: the two extra are figures printed in the
+   English body and absent from the Arabic one, and my instrument asked *in either edition* where the gate
+   asks per document. For a composed rather than translated Arabic that gap is everywhere worth measuring.
+2. **An extraction is a property of the reader AND the bytes.** Peru's body gave the ministry's front page
+   at 15,195 then 15,147 characters; a second reader of the identical 298,871 bytes returns 15,139, and
+   three normalisations give 15,139 / 14,896 / 16,096. The piece already disclosed this of a different
+   page. Corrected in both editions. **A publication that prints character counts to five significant
+   figures has made its own normalisation a citable instrument.**
+3. **#163 pointed at this desk's own throwaway code FOUR times today**, three of them in the last twenty
+   minutes: a numeral regex matching `017` inside `234,017`; a quotation sweep whose population was
+   filenames and markup; a tag-stripper reporting a live news register as navigation furniture because
+   its items live in `title=` attributes; and two soft 404s at an identical 57,551 bytes that agreed with
+   each other because both were measurements of a URL this desk had inferred instead of copying out of an
+   `href`. **A fabricated defect reads exactly like a found one, and two fabrications from one wrong
+   operand corroborate each other.**
