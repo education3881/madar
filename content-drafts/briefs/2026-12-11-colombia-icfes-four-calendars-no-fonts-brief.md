@@ -103,6 +103,23 @@ reading of a request. Where a length moves, it is reported as a property of the 
 its control: 2,202,500 bytes here today and 2,202,500 on the slate of 2026-12-08** — three days, two
 desks, one length.
 
+**9. THE HEADING THAT LOOKS LIKE `202 7` IS NOT ONE, AND THIS FENCE EXISTS BECAUSE THE DRAFTER WILL RUN
+THE SAME EXTRACTION THIS BRIEF DID.** A whitespace-collapsing read of the announcement renders one section
+heading as *Saber Pro y TyT primer semestre 202 7*. The served markup is
+`<strong><u>Saber Pro y TyT primer semestre 202</u></strong><strong>7</strong>`: **the year is contiguous
+in the served text — `202 7` occurs ZERO times in the bytes — and what actually stops one digit short is
+the underline.** The piece may report the underline as a styling fact in at most one clause, or not at all,
+and **may not report a broken year.**
+
+*This is the THIRD false reading produced in this run by a text extraction crossing an element boundary,
+and the three fail in two opposite directions.* This morning, on a different register, two spans quoted as
+verbatim turned out to exist only in a tag-stripped reading, because collapsing `</p><ul><li>` **deleted**
+a boundary and made one sentence of three. Here collapsing `</u></strong><strong>` **inserted** a space
+where the register has none. **A normalising reader over-reports what markup separates and under-reports
+what markup carries, and both errors look exactly like findings.** Every string this piece quotes is
+therefore tested as a **literal substring of the served bytes** before the Editor sees it — not against a
+normalised reading — and the draft's hand-off says so.
+
 **Standing prohibitions apply unchanged**, and two bite here: no *best* without its ruler, and **no figure
 about any student, school, teacher or sum of money is asserted anywhere in this piece** — none is taken
 from any of these pages.
@@ -110,7 +127,24 @@ from any of these pages.
 ## Envelope
 
 **1,250 body words in English, hard.** The spine is four documents and 36 date claims; it does not need
-1,400. **The Arabic is composed and not translated**, and its order may differ: an Arabic reader meets
+1,400.
+
+**AMENDED AT CELL 2 ON 2026-12-11, IN THE SAME RUN, TO 1,520 — AND THE AMENDMENT IS RECORDED HERE RATHER
+THAN THE OVERRUN LEFT UNSAID.** The draft came in at **1,511**, which is 261 words past this envelope, and
+every one of the four passages that carry the overrun is a CORRECTION the drafting cell made to this
+brief's own figures rather than an elaboration of them: the weekday census had to declare its REGION,
+because the thirty-six claims this brief counted are the whole page's and the prose carries thirty-three;
+the cronograma page's `abril` and `agosto` zeros are true of the served TEXT and false of the FILE, where
+each occurs twice inside a date-picker's month list; the twenty-three no-year claims were classified
+against both years, which yields twenty-one fitting 2027 only and two fitting 2026 only, with none
+ambiguous; and all three HTML registers were found to serve **six digests and two lengths over six
+readings**, from two back ends at different software versions, with the served text identical on both.
+*The Dominican row of 2026-12-11 raised its own envelope by 140 words rather than cut a correction to fit
+it, and the reasoning is the same here at a larger figure: an envelope is a discipline against padding and
+not against provenance.* The Editor may still cut at cell 3; what this cell may not do is leave the
+overrun unexplained.
+
+**The Arabic is composed and not translated**, and its order may differ: an Arabic reader meets
 *Saber 11* for the first time here, so the composition may open on the calendar that cannot be read and
 arrive at the weekday, where the English opens on the publication and arrives at both.
 

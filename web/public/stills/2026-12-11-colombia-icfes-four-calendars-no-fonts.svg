@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink. Four tall empty rectangles stand in a row across the upper half, all the same size and evenly spaced, each drawn in the proportion of an A4 page and each containing nothing at all: they are the four calendar files, which carry no text. Below them, after a wide band of clear page, thirty-six short uprights stand on one level at a single even spacing, one for each claim of the form weekday, day and month that the notice serves. Twenty-six are short: those claims state no year. Ten stand three times as tall: those state one. The ten tall uprights are scattered through the row, three of them side by side, and the last upright in the row is one of them. Exactly one upright is drawn in warm kiln-orange - the middle of the three that stand side by side - and it is the one dated claim whose weekday does not fall on the date it names. Nothing is labelled and nothing is numbered.">
+  <desc>A paper-cream page in ink, 1200 by 600. FOUR RECTANGLES stand in a row in the upper half, each 106 wide and 150 tall, from y = 70 to y = 220, at x = 170, 320, 470 and 620, so the pitch is exactly 150 and the clear gap between neighbours is 44. The 106 by 150 proportion is the proportion of an A4 page to three decimal places, 0.707, which is the page size the four calendar files declare. Every rectangle is stroked in ink at a weight of 2 with no fill, and NOTHING IS DRAWN INSIDE ANY OF THEM - that emptiness is the finding, because all four files declare no font and contain no text. THIRTY-SIX UPRIGHTS stand below them on one common level at y = 520, at x = 170 to x = 1080 at a pitch of exactly 26, one upright for each claim of the form weekday-day-month that the notice serves. TWENTY-SIX ARE 40 TALL, rising to y = 480: those claims state no year. TEN ARE 120 TALL, rising to y = 400, exactly three times the others: those state a year. The ten tall uprights are at ordinals 6, 7, 8, 10, 11, 13, 14, 21, 29 and 36, which is the order the claims fall in on the page, so THREE TALL UPRIGHTS STAND CONSECUTIVELY at 6, 7 and 8, the first three uprights are all short, and THE LAST UPRIGHT IN THE ROW IS TALL. Thirty-five of the thirty-six are ink at a weight of 2. EXACTLY ONE IS WARM KILN-ORANGE at a weight of 3.2, ordinal 7, the MIDDLE of the three consecutive tall ones: it is the single dated claim whose named weekday does not fall on the date it gives. The band between y = 220 and y = 400 is 180 of clear page, nothing is drawn below y = 520 or above y = 70, there is no baseline rule under the uprights, no element of this drawing carries text, nothing is labelled, nothing is numbered, and nothing else on the page is orange.</desc>
+  <rect width="1200" height="600" fill="#FAFAF7"/>
+  <g fill="none" stroke="#0E1B2C" stroke-width="2">
+    <rect x="170" y="70" width="106" height="150"/>
+    <rect x="320" y="70" width="106" height="150"/>
+    <rect x="470" y="70" width="106" height="150"/>
+    <rect x="620" y="70" width="106" height="150"/>
+  </g>
+  <g stroke="#0E1B2C" stroke-width="2" stroke-linecap="butt">
+    <line x1="170" y1="520" x2="170" y2="480"/>
+    <line x1="196" y1="520" x2="196" y2="480"/>
+    <line x1="222" y1="520" x2="222" y2="480"/>
+    <line x1="248" y1="520" x2="248" y2="480"/>
+    <line x1="274" y1="520" x2="274" y2="480"/>
+    <line x1="300" y1="520" x2="300" y2="400"/>
+    <line x1="352" y1="520" x2="352" y2="400"/>
+    <line x1="378" y1="520" x2="378" y2="480"/>
+    <line x1="404" y1="520" x2="404" y2="400"/>
+    <line x1="430" y1="520" x2="430" y2="400"/>
+    <line x1="456" y1="520" x2="456" y2="480"/>
+    <line x1="482" y1="520" x2="482" y2="400"/>
+    <line x1="508" y1="520" x2="508" y2="400"/>
+    <line x1="534" y1="520" x2="534" y2="480"/>
+    <line x1="560" y1="520" x2="560" y2="480"/>
+    <line x1="586" y1="520" x2="586" y2="480"/>
+    <line x1="612" y1="520" x2="612" y2="480"/>
+    <line x1="638" y1="520" x2="638" y2="480"/>
+    <line x1="664" y1="520" x2="664" y2="480"/>
+    <line x1="690" y1="520" x2="690" y2="400"/>
+    <line x1="716" y1="520" x2="716" y2="480"/>
+    <line x1="742" y1="520" x2="742" y2="480"/>
+    <line x1="768" y1="520" x2="768" y2="480"/>
+    <line x1="794" y1="520" x2="794" y2="480"/>
+    <line x1="820" y1="520" x2="820" y2="480"/>
+    <line x1="846" y1="520" x2="846" y2="480"/>
+    <line x1="872" y1="520" x2="872" y2="480"/>
+    <line x1="898" y1="520" x2="898" y2="400"/>
+    <line x1="924" y1="520" x2="924" y2="480"/>
+    <line x1="950" y1="520" x2="950" y2="480"/>
+    <line x1="976" y1="520" x2="976" y2="480"/>
+    <line x1="1002" y1="520" x2="1002" y2="480"/>
+    <line x1="1028" y1="520" x2="1028" y2="480"/>
+    <line x1="1054" y1="520" x2="1054" y2="480"/>
+    <line x1="1080" y1="520" x2="1080" y2="400"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="3.2" stroke-linecap="butt">
+    <line x1="326" y1="520" x2="326" y2="400"/>
+  </g>
+</svg>
