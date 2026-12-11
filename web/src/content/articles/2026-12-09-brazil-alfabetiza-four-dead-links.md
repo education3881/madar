@@ -12,6 +12,8 @@ related:
   - 2026-06-25-brazil-crianca-alfabetizada
   - 2026-11-28-uruguay-pisa-2025-own-account
   - 2026-12-05-hong-kong-enrolment-one-level-crosses
+  - 2026-07-16-australia-naplan-reset
+  - 2026-07-07-netherlands-doorstroomtoets
 contains_composites: false
 arabicVersion: 2026-12-09-brazil-alfabetiza-four-dead-links
 sources:
