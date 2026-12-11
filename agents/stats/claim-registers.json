@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-10",
+ "observed": "2026-12-11",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -465,6 +465,66 @@
    "observed": "2026-11-21",
    "archived": true,
    "snapshot": "2026-05-09",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://certificado.ministeriodeeducacion.gob.do/",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "archived": true,
+   "snapshot": "2026-11-12",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://certificado.ministeriodeeducacion.gob.do/JsonCalls/getConvocatoria",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "archived": true,
+   "snapshot": "2026-08-27",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://certificado.ministeriodeeducacion.gob.do/JsonCalls/getPeriodosEscolares",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "archived": true,
+   "snapshot": "2026-08-27",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://certificado.ministeriodeeducacion.gob.do/Scripts/Inicio/Index.js",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "archived": true,
+   "snapshot": "2026-11-12",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://certificado.ministeriodeeducacion.gob.do/bundles/Utility",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "archived": true,
+   "snapshot": "2022-11-02",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4433,6 +4493,42 @@
    "observed": "2026-11-28",
    "archived": true,
    "snapshot": "2026-10-25",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.ministeriodeeducacion.gob.do/",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "archived": true,
+   "snapshot": "2026-12-05",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.ministeriodeeducacion.gob.do/comunicaciones/noticias/todas",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "archived": true,
+   "snapshot": "2025-10-04",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.ministeriodeeducacion.gob.do/servicios/padres-y-alumnos/consulta-resultados-de-pruebas-nacionales",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "archived": true,
+   "snapshot": "2026-10-14",
    "archive_note": "200",
    "state": "archived"
   },

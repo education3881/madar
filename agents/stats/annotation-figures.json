@@ -9562,6 +9562,235 @@
       ],
       "annotation": "the sources[] entry for the ministry's own front page on mep.go.cr",
       "provenance": "A BYTE COUNT OF A 404 BODY recorded by the Edition 08 slate on 2026-12-08 for the …/indicadores-educativos path, and the annotation says in its own words that the reading is the slate's and was not retaken. It was not retaken at cell 7 either, and it is the reason the piece reports what one index LISTS rather than what the ministry has published. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "82,870",
+      "provenance": "A BYTE COUNT of the service page as fetched by this runner on 2026-12-11 at the cell-2 reading, and again at the cell-3 reading under a different user agent, which returned the same length and a different digest. The annotation states it twice for that reason. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the ministry's service page, Consulta Resultados de Pruebas Nacionales"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "82,503",
+      "provenance": "A BYTE COUNT of an EARLIER reading of the same service page the same morning, 367 bytes shorter, given so a reader can see the page's length moving while its text does not. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the ministry's service page, Consulta Resultados de Pruebas Nacionales"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "40",
+      "provenance": "A CHARACTER COUNT: the Laravel csrf-token meta in this page's head is forty characters long, measured at this desk on 2026-12-11 by diffing two readings one second apart. One of the three per-request elements that make this page's digest a reading of a request. Not a figure about education.",
+      "lang_seen": [
+        "en"
+      ],
+      "annotation": "the sources[] entry for the ministry's service page, Consulta Resultados de Pruebas Nacionales"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "1796954832",
+      "provenance": "A DECODED UNIX TIMESTAMP: the base64 't' field of this page's __CF$cv$params block on the FIRST of two fetches one second apart on 2026-12-11, decoded at this desk to 1796954832, which is 02:07:12Z. The evidence that a digest of this page is a reading of an instant. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the ministry's service page, Consulta Resultados de Pruebas Nacionales"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "1796954834",
+      "provenance": "A DECODED UNIX TIMESTAMP: the same field on the SECOND of the two fetches, decoding to 02:07:14Z, two seconds after the first. The PAIR is the measurement; neither number alone is one. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the ministry's service page, Consulta Resultados de Pruebas Nacionales"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "172",
+      "provenance": "A RULING NUMBER of this publication, #172, filed 2026-12-11 by the research function against a different register, cited here because this page reproduces its finding by a different mechanism. Not a figure about education and not a quantity at all.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the ministry's service page, Consulta Resultados de Pruebas Nacionales"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "101",
+      "provenance": "A RULING NUMBER of this publication, #101, cited for the rule that a rendering this desk makes is declared as this desk's own. Not a figure about education and not a quantity at all.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the ministry's service page, Consulta Resultados de Pruebas Nacionales"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "86",
+      "provenance": "A RULING NUMBER of this publication, #86, cited beside #101 for the same reason. Not a figure about education and not a quantity at all.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the ministry's service page, Consulta Resultados de Pruebas Nacionales"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "301",
+      "provenance": "AN HTTP STATUS: the plain-http address the service page's own button points at answers 301 with a zero-length body, read from this runner on 2026-12-11, which is why the https form is the citable URL. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the ministry's service page, Consulta Resultados de Pruebas Nacionales"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "26,076",
+      "provenance": "A BYTE COUNT of the certificate form, IDENTICAL across three readings on 2026-12-11 - two desks, two user agents, twenty-two minutes apart - which is the control for the piece's statement that the three HTML pages carry per-request elements and this one does not. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the certificate form on certificado.ministeriodeeducacion.gob.do"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "5,945",
+      "provenance": "A BYTE COUNT of /Scripts/Inicio/Index.js as served to this runner on 2026-12-11, identical at the cell-3 reading under a different user agent. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for /Scripts/Inicio/Index.js"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "25",
+      "provenance": "A LINE NUMBER and not a count: the two calls this piece quotes sit on lines 25 and 26 of that script as served. Given so a reader can find them. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for /Scripts/Inicio/Index.js"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "7,198",
+      "provenance": "A BYTE COUNT of /bundles/Utility as served to this runner on 2026-12-11, identical at the cell-3 reading. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for /bundles/Utility"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "1,401",
+      "provenance": "A BYTE COUNT of the JSON body JsonCalls/getPeriodosEscolares returned to a POST from this runner on 2026-12-11, identical at the cell-3 reading under a different user agent. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for JsonCalls/getPeriodosEscolares"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "35",
+      "provenance": "TWO READINGS SHARE ONE TOKEN and both are stated in the annotation: the COUNT of school periods the register returns - thirty-five, 1992 to 2026 - and the BYTE LENGTH of the 2020 and 2021 responses, which is 35 bytes because each carries one object. Both bodies print the count as a word and only this register carries the byte length. Neither is a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for JsonCalls/getConvocatoria"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "128",
+      "provenance": "A BYTE COUNT shared by two DISTINCT response bodies: the six periods listing four sittings with 'Cuarta', and the two listing four that end in 'Quinta'. Same length, different bytes, which is why the annotation gives both digests. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for JsonCalls/getConvocatoria"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "159",
+      "provenance": "A BYTE COUNT of the 1999 response, the only period that lists five sittings and the longest of the five distinct bodies. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for JsonCalls/getConvocatoria"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "94,887",
+      "provenance": "A BYTE COUNT of the ministry's front page at the cell-2 reading on 2026-12-11, and again at the cell-3 reading under a different user agent, which returned the same length and a different digest. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the ministry's front page"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "94,520",
+      "provenance": "A BYTE COUNT of an EARLIER reading of the front page the same morning, 367 bytes shorter. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the ministry's front page"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "94,669",
+      "provenance": "A BYTE COUNT of a THIRD reading of the front page, 218 bytes SHORTER than the second, taken while measuring what varies between requests. It is the reading that shows the length moving in both directions rather than growing. Not a figure about education.",
+      "lang_seen": [
+        "ar",
+        "en"
+      ],
+      "annotation": "the sources[] entry for the ministry's front page"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "79,851",
+      "provenance": "A BYTE COUNT of the full news index at the cell-2 reading on 2026-12-11, and again at the cell-3 reading under a different user agent. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Noticias, todas, the full news index"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "79,484",
+      "provenance": "A BYTE COUNT of an EARLIER reading of the same index the same morning, 367 bytes shorter. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Noticias, todas, the full news index"
+    },
+    {
+      "slug": "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica",
+      "token": "427",
+      "provenance": "A PAGE NUMBER quoted from the index's own pager, which prints '427 428' as its last two numbers. The annotation quotes both and the piece asserts only the 428; the 427 is inside the quoted string. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Noticias, todas, the full news index"
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

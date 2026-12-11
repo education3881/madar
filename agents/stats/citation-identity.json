@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-10",
+ "observed": "2026-12-11",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -1072,7 +1072,7 @@
     "2026-12-08-china-ai-literacy-framework-two-warnings:en",
     "2026-12-08-china-ai-literacy-framework-two-warnings:ar"
    ],
-   "observed": "2026-12-07",
+   "observed": "2026-12-11",
    "status": 200,
    "note": "",
    "ctype": "text/html",
@@ -1145,12 +1145,16 @@
      "standing": "running-text"
     },
     {
+     "token": "以“人机协同中的人类主导”为核心理念",
+     "verdict": "absent"
+    },
+    {
      "token": "عناوينِها الأربعة",
      "verdict": "script-mismatch",
      "token_script": "arabic"
     }
    ],
-   "state": "confirmed"
+   "state": "partial"
   },
   {
    "url": "http://www.moe.gov.cn/srcsite/A02/s5911/moe_621/202309/t20230912_1079788.html",
@@ -2355,6 +2359,121 @@
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://certificado.ministeriodeeducacion.gob.do/",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:897",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "drpPeriodoEscolar",
+     "verdict": "absent"
+    },
+    {
+     "token": "drpConvocatorias",
+     "verdict": "absent"
+    },
+    {
+     "token": "drpTipoEstudios",
+     "verdict": "absent"
+    },
+    {
+     "token": "Conclusión de Estudios Medio",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "drpPeriodoEscolarProvisional",
+     "verdict": "absent"
+    },
+    {
+     "token": "Su certificado no aparece en la base de datos de Pruebas Nacionales",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Pruebas Nacionales",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://certificado.ministeriodeeducacion.gob.do/Scripts/Inicio/Index.js",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "status": 200,
+   "note": "",
+   "ctype": "application/x-javascript",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://certificado.ministeriodeeducacion.gob.do/bundles/Utility",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "status": 200,
+   "note": "",
+   "ctype": "text/javascript; charset=utf-8",
+   "written_in": "latin:5085",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "JsonCalls/getPeriodosEscolares",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "JsonCalls/getConvocatoria",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "periodoEscolar",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "window.location.origin",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://core.unesco.org/en/project/534IRQ1002",
@@ -12799,6 +12918,195 @@
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://www.ministeriodeeducacion.gob.do/",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:5856",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "__CF$cv$params",
+     "verdict": "absent"
+    },
+    {
+     "token": "Pruebas Nacionales",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://www.ministeriodeeducacion.gob.do/comunicaciones/noticias/todas",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:5472",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "__CF$cv$params",
+     "verdict": "absent"
+    },
+    {
+     "token": "Pruebas Nacionales",
+     "verdict": "absent"
+    },
+    {
+     "token": "Ministro de educación",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.ministeriodeeducacion.gob.do/servicios/padres-y-alumnos/consulta-resultados-de-pruebas-nacionales",
+   "pieces": [
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
+    "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
+   ],
+   "observed": "2026-12-11",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:5160",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "__CF$cv$params",
+     "verdict": "absent"
+    },
+    {
+     "token": "Requerimientos del servicio",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Tener a su alcance el código de Estudiante (Número de Registro Estudiante (RNE))",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Conocer: Convocatoria de Pruebas Nacionales. Año Escolar",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "colocar las informaciones correspondientes a: Año Escolar. Convocatoria de Pruebas Nacionales",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Aproximadamente 5 minutos",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "24 horas - 7 días a la semana (365 días al año)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Solicitar servicio en línea (Clic aquí)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Quiero saber el resultado de la tercera convocatoria",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "gracias por los resultados, aunuqe pase por poco la 3ra convocatoria por 1 punto",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Pruebas Nacionales",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "3ra convocatoria",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "tercera convocatoria",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "http://certificado.ministeriodeeducacion.gob.do",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://www.moe.edu.kw/News/AllNews",
