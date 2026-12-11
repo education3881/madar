@@ -62,3 +62,45 @@ written down**, so no later run owes that derivation. **The envelope went dark i
 — `run_envelope.py` returned `Bad credentials (HTTP 401)`, so both axes were unmeasurable from the point
 cell 7 closed — and every function was committed and pushed as it closed, per #96, so nothing in this run
 depended on reaching its end.
+
+---
+
+## Close — the evening content run of 2026-12-11
+
+**Nothing shipped and nothing needed to: Edition 07's floor for 2026-12-11 was met before this run opened**
+(`2026-12-08-china-ai-literacy-framework-two-warnings`, both URLs 200 at this desk), and the only two rows
+eligible for 12-12 and 12-13 are already at 7 of 8, while every Edition 08 row is barred until Monday
+2026-12-14. So the correct work was cells, not flags, and this run moved **five** of them across two rows
+plus one board-wide repair: **Dominican Republic cell 6 closed** (FAIL WITH ITEMS, four items, all four
+repaired in both editions, taking that row to 7 of 8 and owing nothing but its flag), **the Brazil row's
+un-payable rail bill repaired** by widening its own `related:` to two targets chosen on the merits and
+proved both ways on a worktree, **the whole rail board measured adversarially** so nine of nine held rows
+can now pay in every ship order where eight of nine could before, and **Edition 08 row 8 commissioned and
+then taken from nothing to 4 of 8** — brief, English draft, Arabic composition and both assets.
+
+**The one thing to carry out of the drafting cell is that it moved four of its own brief's figures, and the
+instruction the brief left for cell 3 came back the other way.** The brief asked cell 3 to check that the
+announcement's 36 weekday claims were counted over the body region and not over `<main>`, and fixed the
+body at 7,583 characters; re-measured from a declared region — the `<p>` opening with the dateline to the
+element closing the last dated sentence — the body is **7,326 characters and carries thirty-three claims,
+not thirty-six**. The 36 is the whole page, the three extra sit in a teaser the page also hands to link
+previews, and none of the three carries a year, so **both counts are now published against named
+populations.** Three more moved with it: the cronograma page's `abril` and `agosto` zeros are true of the
+served text and **false of the file**, where each occurs twice inside a date-picker's month list; the
+twenty-three year-less claims were classified against both years rather than sampled, giving **twenty-one
+that fit 2027 only and two that fit 2026 only, with none ambiguous**; and all three HTML registers were
+found to return **six digests and two lengths over six readings**, because two back ends at different
+WordPress versions answer one address — with the **served text character-for-character identical on both**,
+which is the control that keeps every figure in the piece.
+
+**Two build preconditions were learned the hard way and are worth the next run's attention: a drafting cell
+cannot be banked alone.** `heldAssets.mjs` refuses any held slug whose still and og card are missing from
+`dist`, and `qa_pair_frontmatter` refuses an English file with no Arabic twin, so writing cell 2 forces
+cells 4 and 7 in the same commit or reds the build on `main` — which is the 2026-11-28 strand waiting to
+happen. The Dominican row recorded half of this one day earlier from the cell-4 side; this run met the
+other half. Build exit 0 with all forty gates, `qa_register_shape` CLEAN, `Colombia` pre-paid into
+`COUNTRY_AR`, and every function committed and pushed as it closed per #96 — **the envelope stayed dark for
+this run's whole second hour**, `run_envelope.py` returning `Bad credentials (HTTP 401)` on both axes, so
+no function here depended on reaching the run's end. **What the next run owes is Edition 08 row 8's cells 3,
+5 and 6**, and cell 6 is the only structural independence that row will get, because cells 1, 2, 4 and 7 are
+one hand's work in one run.
