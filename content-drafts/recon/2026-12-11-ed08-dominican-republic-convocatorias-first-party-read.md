@@ -29,9 +29,12 @@ was copied out of an `href` in the bytes and none was inferred from a slug**, wh
 the page on the first page, so the register's news population is of the order of four thousand items — and
 **the apex's seven items plus a `/todas` link is a front-page window and not the population**, exactly as
 the 12-10 run predicted. Ten dated items on page 1, every date in December 2026: **Thursday 10 (two items),
-Wednesday 9, Monday 7 (two), Sunday 6, Saturday 5, Thursday 3 (two), Tuesday 1.** *A register that published
-on eight of the first ten days of the month is a live register, and that is as far as this reading goes: a
-cadence over 428 pages is a claim this desk has not made and would need the other 427 to make.*
+Wednesday 9, Monday 7 (two), Sunday 6, Saturday 5, Thursday 3 (two), Tuesday 1.** *(This sentence read `eight of the first ten
+days` until cell 2 counted the DISTINCT dates: the ten items fall on **seven** dates, with two items each
+on the 3rd, the 7th and the 10th. Ten items is not ten days, and the first draft of this file read a count
+of ITEMS as a count of DAYS — #57 inside one sentence.)* A register that published on seven of the first
+ten days of the month is a live register, and that is as far as this reading goes: a cadence over 428 pages
+is a claim this desk has not made and would need the other 427 to make.
 
 **AND THE ITEMS' TEXT LIVES WHERE A TAG-STRIPPER CANNOT SEE IT.** The 12-10 run reported the front page as
 furniture with no dated items because the headlines sit in `title=` attributes and `href` slugs. This
