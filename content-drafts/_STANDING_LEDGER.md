@@ -727,8 +727,8 @@ that can see a sibling's floor. The standing doctrine — a rail cap is a proper
 tells a run to re-count and says nothing about what to do when the count comes back with room in a slot
 somebody else needs. It does now.*
 
-**AND THE TWO CONTESTED TARGETS NAMED BELOW HELD: neither `bahrain-bqa-public-grades` nor
-`uruguay-eduia-lab-ceibal` was touched today**, so both contests are exactly as that paragraph left them.
+**AND THE TWO CONTESTED TARGETS NAMED IN THE PARAGRAPH ABOVE HELD: neither `bahrain-bqa-public-grades` nor
+`uruguay-eduia-lab-ceibal` was touched today**, so both contests are exactly as that paragraph left them. *This sentence read `NAMED BELOW` for one commit: the amendment was drafted to sit above the paragraph it refers to and was inserted below it, which is a directional word going wrong at the moment of placement rather than with time — the cheapest member of the asset-prose family and the only one with no coordinate in it.*
 
 *The measurement cost one script and it retires a defensive re-derivation from seven separate runs. It is
 PRINTED AND NOT ASSERTED, per #93: the cap is a practice and no gate asserts a ceiling — `qa_body_links`
