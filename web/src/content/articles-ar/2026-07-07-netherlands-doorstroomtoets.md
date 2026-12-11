@@ -13,6 +13,7 @@ related:
   - 2026-07-07-singapore-psle-sbb
   - 2026-06-20-oman-school-performance-ratings
   - 2026-07-28-england-report-cards-first-term
+  - 2026-12-08-china-ai-literacy-framework-two-warnings
 contains_composites: false
 englishVersion: 2026-07-07-netherlands-doorstroomtoets
 sources:

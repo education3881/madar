@@ -12,6 +12,7 @@ related:
   - 2026-08-25-zambia-free-education-act
   - 2026-11-12-england-ofsted-exempt-cohort
   - 2026-10-23-bahrain-bqa-five-cycles
+  - 2026-12-08-china-ai-literacy-framework-two-warnings
 contains_composites: false
 englishVersion: 2026-12-05-china-seven-penalties-one-clause-later
 sources:

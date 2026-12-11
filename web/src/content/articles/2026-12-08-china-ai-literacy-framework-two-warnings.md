@@ -30,7 +30,7 @@ hero:
   src: "/stills/2026-12-08-china-ai-literacy-framework-two-warnings.svg"
   alt: "A paper-cream page in ink. Four horizontal rules stack one above another at equal intervals, all beginning at one common left margin, and all four run the same length and stop at a single upright that stands at the right end of all four, so it meets each of them where that rule ends rather than part way along it. The upright's head is exactly level with the topmost of the four rules and its foot exactly level with the lowest. Two of the four continue past the upright in warm kiln-orange: the two inner rules, the second and the third from the top, adjacent to each other, so the topmost and the lowest both stop. Each orange continuation is drawn at the same weight as the ink rule it continues, so it reads as one rule changing colour, and each is exactly half the length of that rule's ink part. Both continuations end in open page and neither reaches the right edge. Nothing else on the page is orange. Nothing is labelled and there are no numerals anywhere."
   caption: "سكون · The Still · China"
-approved: false
+approved: true
 ---
 
 On 17 November 2026 the General Office of China's Ministry of Education signed a notice issuing a document

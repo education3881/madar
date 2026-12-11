@@ -14,6 +14,7 @@ related:
   - 2026-06-16-vietnam-tuition-free-public-school
   - 2026-07-07-ukraine-wartime-schooling
   - 2026-09-19-egypt-baccalaureate-published-first
+  - 2026-12-08-china-ai-literacy-framework-two-warnings
 sources:
   - title: "UNESCO — Case Study of the Egyptian Knowledge Bank (EKB), Gateways Initiative (case-study page; full report at unesdoc)"
     url: "https://www.unesco.org/en/learning-platforms-gateway/case-study-egyptian-knowledge-bank-ekb"
