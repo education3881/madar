@@ -121,7 +121,7 @@ other way here: two identical digests on a 97-byte body with no nonce in it are 
 ## 5. The Editor's standing condition, and instruction 3
 
 **NOT MET, and it must not be forced.** `Luis Miguel De Camps` is named with his post — *ministro de
-Educación* — in four of the ten December headlines on `/comunicaciones/noticias/todas`, so the minister is
+Educación* — in THREE of the ten December items *(this read FOUR until cell 3 counted it two ways: `De Camps` occurs three times over the whole served bytes, and the fourth was a `title=` attribute naming the POST, Ministro de educacion, and not the person. A count of a NAME is not a count of a TITLE)* on `/comunicaciones/noticias/todas`, so the minister is
 reachable on the register in the present tense. **But every one of those four is a ceremony**, a Christmas
 lunch, a reforestation day, an editorial council and a human-rights commemoration, which is the decorative
 presence Test 2 excludes. *A piece whose subject is a form's own enumeration does not need a voice and must

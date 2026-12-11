@@ -83,10 +83,15 @@ over the whole served bytes of three pages read on one day. **It may not say the
 from the ministry's register**, which is a claim about a register of 428 pages of news alone and about
 nothing this desk has read.
 
-**Ruling 5 — NO OFFICIAL IS NAMED.** `Luis Miguel De Camps` is named with his post in four of the ten
-December headlines on `/comunicaciones/noticias/todas`, and all four are ceremonies — a Christmas lunch, a
-reforestation day, an editorial council, a human-rights commemoration. **That is the decorative presence
-Test 2 excludes.** The Editor's standing condition is therefore **NOT met on this row and the row is
+**Ruling 5 — NO OFFICIAL IS NAMED.** `Luis Miguel De Camps` is named in **three** of the ten December items
+on `/comunicaciones/noticias/todas`, and all three are occasions — an editorial council, a reforestation day
+and a Christmas lunch. **That is the decorative presence Test 2 excludes.** *(This ruling said FOUR, and
+named the human-rights commemoration as one of them, until cell 3 counted it two ways: `De Camps` occurs
+THREE times over the whole served bytes, and attributing each occurrence to its own dated block gives items
+2, 3 and 7 — the human-rights item among the seven that do NOT name him. The fourth came from a `title=`
+attribute reading *Ministro de educación*, which names the POST and not the person, and `title=` is the
+channel this register hides its headlines in — so the instrument built to SEE the headlines is the one that
+produced the overcount. **A count of a NAME is not a count of a TITLE.**)* The Editor's standing condition is therefore **NOT met on this row and the row is
 commissioned anyway**, with the reason in writing: a piece whose subject is a form's own enumeration does
 not need a voice, and borrowing one from a tree-planting would be worse than having none. *Stated here so no
 later cell reads the absence as an oversight and repairs it.*
