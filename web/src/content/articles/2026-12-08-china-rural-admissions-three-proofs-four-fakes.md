@@ -28,7 +28,7 @@ hero:
   src: "/stills/2026-12-08-china-rural-admissions-three-proofs-four-fakes.svg"
   alt: "A paper-cream page in ink. Three horizontal rules stack one above another at equal intervals, all beginning at one common left margin and all three the same length, and all three stop at a single upright that crosses them at their right ends. The upright's head is exactly level with the topmost of the three and its foot exactly level with the lowest. Below them four short warm kiln-orange marks sit on one line, each exactly the same length as the others and spaced at one unchanging pitch; the first begins at the same left margin as the three rules and the fourth ends directly below the upright. Under the four marks one further ink rule runs from that same margin and continues past the fourth mark by exactly one pitch, the room a fifth mark would occupy, and there is no fifth mark in it. That rule then ends in open page, well short of the right edge. Nothing else on the page is orange. Nothing is labelled and there are no numerals anywhere."
   caption: "سكون · The Still · China"
-approved: false
+approved: true
 ---
 
 On 27 October 2026 three Chinese ministries — Education, Public Security, and Agriculture and Rural

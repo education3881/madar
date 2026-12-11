@@ -12,6 +12,7 @@ related:
   - 2026-05-28-iraq-mosul-library
   - 2026-07-04-kenya-cbe-grade10-pathways
   - 2026-07-07-gaza-education-continuity
+  - 2026-12-08-china-rural-admissions-three-proofs-four-fakes
 contains_composites: false
 englishVersion: 2026-07-07-syria-certificate-recognition
 sources:

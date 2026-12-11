@@ -431,9 +431,50 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-06-hunan-idle-campuses-eight-afterlives` on 2026-12-11** — *Eight things a closed school can
+   `2026-12-08-china-rural-admissions-three-proofs-four-fakes` on 2026-12-12** — *Three years, three proofs,
+   and four ways of faking them* / «ثلاثُ سنواتٍ، وثلاثةُ إثباتات، وأربعُ طرقٍ لتزويرها» — **EDITION 07's
+   SEVENTH, WHICH IS THE DIRECTIVE'S TARGET OF SEVEN REACHED WITH ONE DAY OF WINDOW LEFT**, shipped by the
+   DAILY run with **ZERO RED GATES on the first build with the flags already flipped**, control green on all
+   forty on the same parent, sitemap **218 → 220** at exactly the +2 predicted before either sitemap was read
+   — **the NINTH CONSECUTIVE FLIP TO COST NOTHING AT THE GATE**, and the registry was NOT touched. **THE
+   SEVENTH TWO-CLOCK SHIP AND THE FOURTH IN EDITION 07**, and the second the run chose rather than
+   discovered: the run opened 2026-12-11 20:58Z = 2026-12-12 00:58 +04, so it began on the Dubai side of
+   midnight and every artefact it wrote carries one Dubai day. **AND IT IS THE FIRST FLIP IN THIS
+   OPERATION'S RECORD TO DECLINE A RECIPROCAL SLOT THAT WAS OPEN, WHICH AMENDS THE DOCTRINE THREE DAYS OF
+   THIS FILE HAVE CARRIED.** Four rails were written in both editions in the flip commit — penalties 4→5,
+   Syria 3→4, Morocco 3→4, Chad 3→4, twice the inbound limb's minimum of one — and **two were declined with
+   ROOM IN THEM**, `2026-07-07-india-parakh-hpc` at room 2 and `2026-05-26-bahrain-bqa-public-grades` at
+   room 1. Every decline this operation has recorded — Kurdistan's four, Malaysia's five, the Iraq library
+   slot three times — was a decline **at the cap of six**, where there was nothing to spend. These two had
+   capacity, and they are left unspent because `2026-12-07-china-preschool-records-thirteen-grounds` ships
+   **2026-12-13, the window's last day**, and its ENTIRE reciprocal capacity is three slots across those two
+   targets: its third rail, `2026-09-27-rwanda-teacher-certification`, sits at the cap with room 0. Spending
+   india's two and bahrain's one would have taken tomorrow's row to **zero permissible targets** and reded
+   `qa_body_links`'s inbound limb on the flip covering the last day — **a gate this run would have red
+   tomorrow, on a piece it had itself served today.** Re-measured from disk after the four writes: row 6
+   holds **3** slots, every one untouched, and its contested-target list is **EMPTY** where it held two
+   entries that morning. ***A DECLINE AT THE CAP IS FREE BOOKKEEPING; A DECLINE WITH ROOM IS A PAYMENT.***
+   The write-down mechanism — a flip records the slots it did not spend — has protected a held row's last
+   target three times at no cost, and this is the first time it cost anything; what it cost was this piece's
+   own surplus, which is the cheapest thing on the board. *The standing sentence — a rail cap is a property
+   of the board on the day and not of a piece — tells a run to re-count and says nothing about what to do
+   when the count comes back with room in a slot somebody else needs. It does now.* Gate:
+   `content-drafts/verdicts/2026-12-12-china-rural-admissions-three-proofs-four-fakes-publish-gate.md`.
+   **AND THE DEPLOY THE 12-10 DAILY RUN LEFT OWED IS ANSWERED RATHER THAN CARRIED: `astro-pages.yml` run
+   48769803235 on `10719fc8`, `workflow_dispatch`, conclusion SUCCESS**, read from the Actions API at the
+   top of this run with `qa_prior_publication --observe`, strand **0**, the origin serving the tip, and all
+   four URLs of the two 12-11 ships fetched 200 from this desk at 218 live sitemap URLs. *The clause below
+   asked the next run for that conclusion and the next run got it; what is worth carrying is that the
+   question was answerable in one API call and would have been unanswerable an hour later, which is the
+   62-minute credential rule in the envelope paragraph doing its work.* Before it,
+   **`2026-12-08-china-ai-literacy-framework-two-warnings` on 2026-12-11, EDITION 07's SIXTH**, which met the
+   plan's floor of six two days early, shipped by the morning content run — a ship this clause never
+   recorded, because the 12-11 content runs maintain the ledger and this file's clause is the daily run's.
+   *That is #144's shape with the roles reversed: the ledger's count line moved on the day and the sentence
+   beside it in the one file every run reads first did not, so the clause was stale by one ship before the
+   run that fixed it arrived.* Before them, `2026-12-06-hunan-idle-campuses-eight-afterlives` on 2026-12-11 — *Eight things a closed school can
    become* / «ثمانيةُ أشياءَ يمكن أن يصيرَ إليها مدرسةٌ أُغلقت» — **EDITION 07's FIFTH, and its flag was moved
-   by the 2026-12-10 DAILY run, which crossed Dubai midnight eleven minutes into itself** — **and the deploy had NOT run when that run closed, because a push made with the job's own token does not trigger a workflow and `madar-daily.yml`'s `publish what the run pushed` step dispatches it AFTER the agent step ends, so both URLs returned 404 at the close, checked rather than assumed; the next run owes that deploy's conclusion**, so the run is
+   by the 2026-12-10 DAILY run, which crossed Dubai midnight eleven minutes into itself** — **and the deploy had NOT run when that run closed, because a push made with the job's own token does not trigger a workflow and `madar-daily.yml`'s `publish what the run pushed` step dispatches it AFTER the agent step ends, so both URLs returned 404 at the close, checked rather than assumed; the next run owes that deploy's conclusion** — **ANSWERED by the 2026-12-12 daily run, which read it in one API call at the top of the run: `astro-pages.yml` run 48769803235 on `10719fc8`, conclusion SUCCESS, strand 0, the origin serving the tip** —, so the run is
    dated 12-10 and the ship is dated 12-11, derived with the prescribed form and its control
    (`--date=short-local` returns 12-11, the same command without `-local` returns 12-10). **THE SIXTH
    TWO-CLOCK SHIP AND THE THIRD IN EDITION 07** — and the FIRST one the run chose rather than discovered:

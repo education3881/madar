@@ -12,6 +12,7 @@ related:
   - 2026-07-07-sudan-exam-continuity
   - 2026-05-25-bo-teacher-chalk
   - 2026-12-06-hunan-idle-campuses-eight-afterlives
+  - 2026-12-08-china-rural-admissions-three-proofs-four-fakes
 contains_composites: false
 arabicVersion: 2026-07-07-chad-sudanese-refugee-schooling
 sources:
