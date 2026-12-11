@@ -700,6 +700,36 @@ targets.*
 two claimants**. Whichever row flips first takes the slot; the second must decline it at the cap and write
 that down, and both of those rows have other slots, which is why neither contest threatens a day.
 
+**RE-RUN ON 2026-12-12 BY THE DAILY RUN AFTER ITS FLIP, AND THE BOARD'S WORST-CASE FLOOR WENT UP RATHER THAN
+DOWN — WHICH IS THE FIRST TIME A SHIP HAS MADE THIS BOARD SAFER.** The same adversarial method over the
+**nine** rows still held: **nine of nine are safe in every possible ship order**, and the minimum across all
+nine is now **2**, where the 12-11 reading had **two rows at exactly 1**. The two that stood at 1 now stand
+at **3** (`china-preschool-records-thirteen-grounds`) and **4** (`peru-umc-named-and-refused`).
+
+| worst-case permissible slots | rows |
+|---|---|
+| **12** | `argentina-190-days-three-hour-floors` |
+| **9** | `costa-rica-twenty-two-series-seven-last-years` · `dominican-republic-three-sittings-two-years-no-aplica` |
+| **4** | `peru-umc-named-and-refused` · `colombia-icfes-four-calendars-no-fonts` |
+| **3** | `china-preschool-records-thirteen-grounds` · `chile-categoria-desempeno-seven-years-two-counts` |
+| **2** | `brazil-alfabetiza-four-dead-links` · `jamaica-three-names-three-clocks` |
+
+**THE CAUSE IS A DECISION AND NOT ARITHMETIC, AND IT IS THE ONE THING TO CARRY OUT OF TODAY.** The ninth
+claimant left the board by shipping, and **it declined both of the targets it was contesting** —
+`2026-07-07-india-parakh-hpc` at room 2 and `2026-05-26-bahrain-bqa-public-grades` at room 1, each with room
+in it, which is the first decline on this operation's record that was not a decline **at the cap of six**.
+Those two were `china-preschool-records-thirteen-grounds`'s only two usable targets out of three slots in
+total, its third sitting at the cap with room 0, so spending them would have taken the window's last day to
+**zero** and reded `qa_body_links`'s inbound limb on tomorrow's flip. **Four other rails were written instead
+— twice the limb's minimum — so nothing was short-changed but the shipping piece's own surplus.** *A decline
+at the cap is free bookkeeping; a decline with ROOM is a payment, and it is the only move available to a flip
+that can see a sibling's floor. The standing doctrine — a rail cap is a property of the board on the day —
+tells a run to re-count and says nothing about what to do when the count comes back with room in a slot
+somebody else needs. It does now.*
+
+**AND THE TWO CONTESTED TARGETS NAMED BELOW HELD: neither `bahrain-bqa-public-grades` nor
+`uruguay-eduia-lab-ceibal` was touched today**, so both contests are exactly as that paragraph left them.
+
 *The measurement cost one script and it retires a defensive re-derivation from seven separate runs. It is
 PRINTED AND NOT ASSERTED, per #93: the cap is a practice and no gate asserts a ceiling — `qa_body_links`
 has no cap limb at all — so a floor here would red the build on a convention the build does not hold.*
