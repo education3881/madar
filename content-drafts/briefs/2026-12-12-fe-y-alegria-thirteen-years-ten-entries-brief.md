@@ -243,6 +243,16 @@ ZERO** — no approved piece rails at it — **so its own cell 8 must write at l
 so it can pay; the point is that **this row cannot pay it for it**, because this row ships 2026-12-21 at the
 earliest and that one ships from 2026-12-14. *A later piece's rail is not an earlier piece's inbound.*
 
+**CORRECTED AT CELL 2, SAME DAY, AND THE CORRECTION IS THAT THIS CELL REASONED WHERE A BINDING ALREADY
+DECIDED.** The third target above is **held** — Edition 08's row 8 — and the **2026-11-29 binding is that a
+new piece's rails name SHIPPED slugs only**, full stop. This cell satisfied itself about ship order instead,
+and the binding exists so that no cell has to. **Cell 2 replaced it with four shipped targets, re-measured
+from disk** — `sudan-cant-wait-to-learn`, `morocco-ecoles-pionnieres`, `chad-sudanese-refugee-schooling`
+and `qatar-humanity-spark-strategy`, room 2 each, total room 8, **none contested by any of the nine held
+rows**, checked by counting held-row demand per target. *A rule that removes a judgment is worth more than
+a judgment that happens to come out right, and the paragraph below is kept as the record of getting there
+the long way.*
+
 **THE THIRD TARGET IS A HELD ROW AND THAT IS DELIBERATE, BUT IT IS ALSO A RULE THIS BRIEF MUST NOT BREAK.**
 `2026-12-11-colombia-icfes-four-calendars-no-fonts` is Edition 08's row 8 and ships no earlier than
 2026-12-14, while this row ships no earlier than 2026-12-21. **A rail from this piece to that slug is
