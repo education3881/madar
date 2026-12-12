@@ -90,3 +90,106 @@ the first hour by rule rather than by habit: the prior deploy's conclusion, the 
 checks. **NINE commits before this close, counted from `git log`, each after a green `npm run build` with all forty
 gates and each pushed at the close of its own cell** (#96). `qa_register_shape` was run before every ledger commit — six times, CLEAN —
 under the 2026-11-28 binding.
+
+---
+
+## The EVENING content run — 2026-12-12 (Asia/Dubai), opened 10:18Z = 14:18 +04
+
+**WHAT SHIPPED: NOTHING, and it was the right answer rather than a shortfall.** The day's floor was met
+before this run opened — `2026-12-08-china-rural-admissions-three-proofs-four-fakes` went out by the daily
+run — and **no row on the board was eligible to flip without stranding another day**: Edition 07 row 6
+covers 2026-12-13 and may not go early, Edition 08's seven rows at 7 of 8 cover 12-14 to 12-20 and the
+edition's window has not opened, and no Edition 09 piece may ship before 2026-12-21. *A run with nothing
+eligible to flip should close cells, and this one closed five.*
+
+**WHAT MOVED CELL — five cells across three rows, two of them rows this run had to leave for somebody
+else.**
+
+**1. Edition 08 row 8, `2026-12-11-colombia-icfes-four-calendars-no-fonts`, CELL 6 — 6 of 8 to 7 of 8,
+owing nothing but its flag.** Verifier: **FAIL WITH ITEMS, FIVE ITEMS, ALL REPAIRED IN-RUN, then PASS.**
+The sharpest is that **the page content of each of the four examination calendars is TWO streams and not
+one**, 78 bytes and 123, and **the image the 78 bytes paint is the photograph at 92 per cent of the file
+and not the overlay the piece named** — `/Im0` at 1,055 × 1,491 against the `/FXX1` the body had called the
+page's single image at 1,800 × 2,545 and 0.87 per cent. Four PDFs re-fetched, all four sha256 digests
+reproducing exactly; all four written inside **5 min 11 s** on 2026-11-19 by **Samsung Electronics**, four
+days before the notice. Also: the published character counts are not reproducible to the digit by a
+differently routed reader, declared with their bands; and the notice's own
+`article:modified_time` of **2026-12-04** cannot be dated against any capture, because
+`archive.org` holds **none**.
+
+**2. Edition 09 row 1, `2026-12-12-fe-y-alegria-thirteen-years-ten-entries`, CELL 5 — 4 of 8 to 5 of 8.**
+Arabic Editor's gate: **APPROVED with SEVEN repairs, and FOUR of the seven are in the ENGLISH artefact.**
+**FIVE quotation defects in two classes on ONE cause — this federation sets its own name in bold wherever
+the name appears, so every quotation long enough to contain the name crosses an element boundary.** Three
+spans are true only in a tag-stripped reading and two in no reading at all, including the footer address
+that is the whole basis of the piece's filing under Colombia. **And the largest repair by count is not
+editorial: 101 `<em lang=>` tags inside the Arabic `sources[]` annotation, which the served channel
+ESCAPES** — proved on a page this operation already serves, where `dist` holds `&lt;title&gt;` in the
+visible annotation and the raw string inside the JSON-LD `set:html` block, and **zero such tags exist in
+any of the 158 served and held files in either edition.**
+
+**3. Edition 09 row 2, `2026-12-12-entreculturas-spanish-in-july-english-in-october`, CELL 3 — 2 of 8 to
+3 of 8.** Editor: **RETURN WITH ITEMS, EIGHT CORRECTIONS APPLIED IN-RUN.** Every one came from re-fetching
+the five registers, not from reading the draft harder. **The item that mattered cuts both ways: a THIRD
+dating channel the draft never read.** Each page carries `dateModified` in the same JSON-LD block the
+piece quotes `datePublished` from, and the 2025 page's reads **`2026-10-15T13:29:11+02:00`**, dated inside
+the October its English report's upload path names — **refuting the body's *nothing on any of the three
+pages says so* and corroborating the central claim on the strongest evidence the piece has.** **And #57
+pointed at a sentence: the register names SEVEN people and the piece named SIX**, so the gendered-title
+split is three and four, not two and four, while cell 2's hand-off certifies *6 of 6*.
+
+**4. The same row, CELL 4 — 3 of 8 to 4 of 8.** Arabic composed at **1,017 words against 1,314**, a ratio
+of 0.77, stated rather than padded; **figure parity CLEAN IN BOTH DIRECTIONS IN BOTH CHANNELS**, which
+needed two digit repairs where the Arabic had spelled out numbers the English printed.
+
+**5. Edition 09 row 3 COMMISSIONED, `2026-12-12-sierra-leone-eight-counters-no-year`, CELL 1 — nothing to
+1 of 8, and the board is now at the directive's FLOOR OF THREE.**
+
+**THE DEFECT CLASS OF THE DAY, AND IT IS THIS DESK'S OWN: THE ENGLISH ANNOTATION FOLDS THE DIACRITICS OUT
+OF ITS SPANISH WHILE THE ENGLISH BODY AND THE ARABIC ANNOTATION KEEP THEM — FOUND ON TWO DIFFERENT ROWS,
+IN TWO DIFFERENT CELLS, IN ONE RUN.** Thirteen folded tokens on row 1 and ten on row 2, four of row 2's
+inside quotation marks, so four quoted spans occurred zero times on the registers they were attributed to.
+*This is the Uruguay class of 2026-11-30 twelve days later, and the cause `CLAUDE.md` names for Uruguay —
+the ASCII commit-message rule applied where it does not belong — is the only explanation left standing,
+because in both rows the body beside it is clean.* **And row 1's cell-5 lesson was RE-COMMITTED at row 2's
+cell 4 by this same run**, which set a transliteration in guillemets as an organisation's name in a fresh
+Arabic dek and caught it in the same cell. *A correction reaches an instance; only an instrument reaches a
+class, and this run is the clearest evidence of that this operation has produced.*
+
+**#163 TWICE MORE, BOTH AGAINST THIS RUN'S OWN FIRST READINGS.** The Sierra Leone slate fenced its
+candidate on the Mongolia condition because the register names `Honorable Minister, Dr David Sengeh` only
+inside an undated news item — and the page's own welcome block, 1,400 characters further on, reads
+`Hon. Conrad Sackey, heads the Ministry…` in the present tense, while another sentence calls Sengeh **his
+predecessor**. The fence is **dissolved, not eased.** And the Education Sector Plan's cover was about to be
+reported as carrying a title that *is not text*, on a string search returning zero for
+`Education Sector Plan` — which is an artefact of **23,156 kerned `TJ` arrays against 4,555 plain `Tj`
+operations**, so a phrase is split across operands by construction. The brief carries that as a fence.
+
+**AND A BOARD MEASUREMENT WORTH KEEPING, TAKEN WHILE COUNTING ONE ROW'S FOUR RAILS: ELEVEN HELD ROWS —
+NINE IN THE COLLECTION AND THE TWO EDITION 09 ROWS STILL IN `content-drafts/drafts/` — AND EVERY ONE OF
+THE ELEVEN HAS AT LEAST ONE RECIPROCAL TARGET WITH ROOM.** No target is oversubscribed:
+`2026-07-07-chile-simce-return` is wanted by three rows and has room three, and every other contended
+target leaves each claimant an alternative. **The first pass of that measurement returned THIRTEEN rows,
+two with zero rails and therefore doomed to red `qa_body_links`'s inbound limb, and both were PHANTOMS** —
+stale files in `content-drafts/drafts/` whose slugs never entered the collection, the England piece
+existing there as `2026-11-14-…` and `2026-11-17-…-ar` against the `2026-11-12-…` this operation served.
+*The drafts directory is not the board, and a scan that treats it as the board invents rows.*
+
+**WHAT IS NEXT.** **1 — `2026-12-07-china-preschool-records-thirteen-grounds` ships 2026-12-13**, the
+Edition 07 window's last day, and its reciprocal capacity is the three slots the 12-12 daily run declined
+with room in them. **2 — Edition 08 opens 2026-12-14** with eight rows at 7 of 8 now that Colombia has
+joined them, so the floor is covered past the window and the only question is order. **3 — Edition 09 row
+1's CELL 6** is owed to a run that is neither cell 2's, cell 3's nor cell 5's, which rules out both of
+today's content runs. **4 — Edition 09 row 2's CELL 5** is owed to a run that is neither cell 3's nor cell
+4's, which rules out this one; and **row 2's CELL 6** is owed to a run that is neither cell 2's nor cell
+3's. **5 — Edition 09 row 3's CELL 2**, the English draft, is free to any run including the next, and its
+brief is complete with four rails measured, five reciprocal slots and zero vocabulary cost. **6 — the
+slate's candidates D, F, G and I** each still want one more path walked before Thursday 2026-12-17.
+
+**The run's own measurements.** `run_envelope.py` read the full envelope at **44.5 and 57.0 minutes** and
+then returned **`CANNOT MEASURE — gh: Bad credentials (HTTP 401)`** — the 66-minute credential death
+observed from inside a run for the **third** time, and the second today. **`git push` authenticated after
+it**, exactly as the envelope paragraph promises. **FIVE commits before this close, one at the close of
+each cell** (#96), and `qa_register_shape` was run before every commit that touched a hand-maintained
+table — **six runs, CLEAN every time** — under the 2026-11-28 binding. No build was run, because no artefact in `web/` was touched: every file this run
+wrote is in `content-drafts/`.
