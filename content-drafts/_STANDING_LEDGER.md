@@ -680,6 +680,105 @@ and Edition 07 discovered that on the day it fell due. *An edition cannot be ope
 cannot be opened with none.* The cheapest insurance against discovering it a second time is a board that
 already exists on 14 December, and **this section is the first half of that floor of two.**
 
+---
+
+### THE WHOLE OPENING WAS REHEARSED ON 2026-12-13 BY THE DAILY RUN, ON A REAL GIT WORKTREE, AND IT BUILDS GREEN
+
+**Everything Monday's run has to do was done once already, on a throwaway worktree, and the result is
+`npm run build` EXIT 0 WITH ZERO RED GATES and the sitemap at 222 → 228.** **It was run TWICE, and the
+second run is the one that counts:** the first carried this run's own `themeAr` and the second carried the
+**canonical literal extracted mechanically out of this file** by the assertion described below, so what is
+build-tested is the row Monday will actually paste and not a near-copy of it. Both exited 0 at 228. *A
+rehearsal of a literal that is not the literal is a rehearsal of nothing, and the gap was one Arabic
+sentence — which is exactly the channel no English-reading cell checks.* The 12-08 test of this same
+move red **three** gates across two trees — `qa_selector_coverage` limbs 1 and 2 on a registry moved with
+no approved piece, then `qa_body_links`'s inbound limb on the two rows flipped. **This rehearsal red none,
+because it did the registry move, the two flips AND the four reciprocal rails in one tree**, which is the
+shape the real commit must have. *The 12-08 test proved the floor of two exists; this one proves the
+commit that satisfies it.*
+
+**THE REGISTRY ROW ALREADY EXISTED IN THIS SECTION, AND THIS RUN COMPOSED A SECOND ONE BEFORE FINDING IT —
+WHICH IS THE ONE THING WORTH CARRYING OUT OF THIS REHEARSAL.** The canonical literal is the `ts` block
+further down this section, and **it is the only one; the duplicate this run wrote has been deleted.**
+*(The run composed its own row from the cover, then asserted — before quoting itself — that exactly one
+`ts` block in this file carries `number: 8`. The assertion returned **two**. Had it said "found the
+block" instead of "found exactly one", Monday's run would have extracted "the" Edition 08 row out of a
+file holding two different ones, and the mechanism whose entire purpose is to remove composition risk
+would have become the risk.)*
+
+**THE TWO INDEPENDENT COMPOSITIONS AGREE ON NINE OF TEN FIELDS, EXACTLY, AND THAT AGREEMENT IS EVIDENCE
+RATHER THAN A COINCIDENCE.** `number`, `periodEn`, `periodAr`, `themeEn` (verbatim, down to the choice of
+double quotes), `ground`, `accent`, `motif`, `cover` and `status` were reached twice, by two runs, days
+apart, with no sight of each other. **They agree because nine of the ten are DERIVED** — two read off the
+cover's own bytes, one lifted from its `<desc>`, the rest fixed by the plan's calendar and the registry's
+own conventions. **The tenth, `themeAr`, is composed, and it is the only field the two runs wrote
+differently** — the earlier «أنظمةُ أمريكا اللاتينيّةِ العامّة، والسنةُ التي يتوقّفُ عندها سِجِلُّ كلِّ
+جهةٍ عن نفسِها.» against this run's «أنظمةُ التعليم العامّ في أمريكا اللاتينيّة، والسنةُ التي يتوقّف
+عندها ما يسجّله كلّ سجلٍّ عن نفسِه.» *A field that two independent desks reach identically is derived
+whatever the schema calls it; the one they reach differently is the one that was actually composed. The
+registry's ten fields sort themselves into nine and one the moment you write them twice.* **The earlier
+composition stands**, on the ground that it was composed and signed off in its own run and that a later
+run preferring its own Arabic has no editorial argument, only a later date.
+
+**IT MUST BE TRANSFERRED BY EXTRACTION AND NOT RETYPED.** The 12-08 run retyped Edition 07's row from the
+eye and the two differed by **one tanwin**, in the one channel no English-reading cell checks. Pull the
+block out of this file mechanically and assert it present with an `in` test.
+
+**Note that `themeEn` is double-quoted and every other string in the file is single-quoted.** That is not
+a style slip: the sentence carries two apostrophes (`America's`, `register's`), and a single-quoted TS
+literal would need escapes. *The Ed07 row needed no such decision and a run copying its shape would have
+produced a syntax error on the first apostrophe.*
+
+**Three of the ten fields are NOT editorial choices and two of them are gated.** `accent` and `ground`
+were READ off `edition-08.svg` and not chosen: the cover's own `.kick` rule declares `fill:#7A3B4E` and
+its ground rect declares `fill="#F3EEE9"`, and **`qa_composition` LIMB 2 asserts that an inlined cover's
+kicker fill equals its registry accent**, so a guessed accent reds the build. (`#7A3B4E` also happens to
+be the file's most frequent colour at 14 occurrences, but **frequency is not the ruler — the `.kick` rule
+is**, and reading the one that the gate reads is the difference between agreeing with the gate and
+agreeing with it by luck.) `themeEn` is the cover's own `<desc>` **closing sentence**, verbatim, because
+an asset's description and the registry are two statements of one fact — the rule the Georgia and Lebanon
+cell-8 defects earned.
+
+**`motif: 'horizon'` is the one field that is a judgment, and the vocabulary is closed to three.** The
+interface documents them as `'horizon'` (macron-style rule), `'thread'` (two joined nodes) and
+`'throughline'` (a continuous rule absorbing a shock). This cover is four stacked horizontal rules, each
+ending at an open circle with smaller circles along the way, two endings falling at the same place, and a
+faint upright touched by none of them. **`'throughline'` is excluded by the drawing's own argument** — the
+rules STOP, which is the edition's finding, and a throughline is a rule that does not; `'thread'` is
+reserved for two joined nodes and these carry several per rule. *A motif key is an enumeration, and #57/#70
+binds the ones this operation quotes as hard as the ones it builds.*
+
+**THE PAIR TESTED WAS ROWS 1 AND 2 — `argentina-190-days-three-hour-floors` and
+`jamaica-three-names-three-clocks` — AND THE FOUR RECIPROCAL RAILS WERE CHOSEN TO LEAVE THE THINNEST HELD
+ROWS THEIR OWN SLOTS**, not merely to satisfy the limb:
+
+| flipped row | rails written back | declined, with room, and for whom |
+|---|---|---|
+| argentina | `rohingya-myanmar-curriculum` 2→3 · `ukraine-wartime-schooling` 3→4 | `uruguay-eduia-lab-ceibal` room **1**, which `peru-umc-named-and-refused` needs (it holds only two targets) · `ghana-cbe` room 2 · `sudan-exam-continuity` room 3 |
+| jamaica | `chile-simce-return` 3→4 · `china-seven-penalties-one-clause-later` 5→6 | `georgia-pisa-2025-rank-not-in-the-chapter` room **1**, which `colombia-icfes-four-calendars-no-fonts` also wants |
+
+**Argentina was deliberately kept OFF `chile-simce-return`** even though it is permissible there: that
+target has room 3 and **three** held rows want it (argentina, jamaica, chile-categoria), so spending two of
+its three slots in one commit would leave the third row the last one. Each flipped row got **two** rails,
+twice `qa_body_links`'s minimum of one.
+
+**THE +6 IS PROMISED AND NOT DISCOVERED, AND IT WAS DERIVED TWICE BEFORE THE SITEMAPS WERE DIFFED.**
+Four of the six are the two pieces' own article pages. **The other two are `browse/topic/statistics` in
+both editions**, because `statistics` is carried by exactly one approved piece today and argentina is the
+second — crossing `taxonomy.ts`'s `n >= 2` floor. Jamaica carries no `statistics` theme, so **the facet
+arrives on argentina alone and would NOT arrive if the pair were chosen differently**: a different pair of
+the eight predicts a different number. *A flip cost is a property of the piece; a page count is a property
+of the whole corpus — so the promise is only good for THIS pair.*
+
+**WHAT MONDAY STILL OWES, AND IT IS SHORT:** the publish gate in writing, the raw-bytes and figure checks
+each row's own cell 8 names, a re-count of the rail cap from disk **on the day** (five rows may move
+between now and then), and Edition 07 to `'closed'` — which this rehearsal also did, and which is owed
+rather than conditional at **8** pieces against a floor of six. **Nothing here may be trusted without the
+re-count:** this rehearsal's arithmetic was true at 71 approved pieces, and the only thing that makes a
+rail table stale is a ship.
+
+---
+
 **THE RAIL BOARD WAS MEASURED ADVERSARIALLY ON 2026-12-11 BY THE EVENING CONTENT RUN, AND THE RESULT IS
 THE ONE THING THE SEVEN SHIPPING RUNS NEED AND NONE OF THEM SHOULD HAVE TO RE-DERIVE: AS THE BOARD STANDS,
 EVERY HELD ROW CAN PAY ITS RAIL BILL IN EVERY POSSIBLE SHIP ORDER.** The standing doctrine is that *a rail
