@@ -102,6 +102,22 @@ window, which runs 21 to 27 December. *An edition whose last week is the last we
 plan has a why-now nobody has to manufacture.* The three 2023 documents that postdate it are a census of
 2022, an Act, and two Free Education project papers; **none of them is a plan.**
 
+**AND THE PLAN SAYS ITS OWN PERIOD ON ITS OWN COVER, IN THE LARGEST TYPE IN THE FILE — read at this cell
+rather than inferred from the file name.** The 6,094,884-byte document is `%PDF-1.7` with 171 inflatable
+streams, and **the cover page's content stream is 621 bytes holding exactly TWO show-text operations**:
+`Government of Sierra Leone` at **10 point** and `2022 - 2026` at **74.7043 point**, beside one form
+XObject reference. The string `2022 - 2026` occurs **once in all 10,661,292 inflated bytes**. *So the
+expiring period is not a convenience of the URL: it is the biggest thing printed on the document's front.*
+
+**AND A FENCE EARNED INSIDE THIS CELL, WHICH THE DRAFTER MAY NOT CROSS: THIS DOCUMENT CANNOT BE SEARCHED
+FOR A PHRASE.** `Education Sector Plan` returns **zero** occurrences in those inflated bytes, and that is
+an artefact of the instrument and **not** evidence that the title is absent or an image — the file's text
+lives overwhelmingly in kerned `TJ` arrays, **23,156 of them against 4,555 plain `Tj` operations**, so a
+phrase is split across operands by construction (`[(Educati)-3(on)10( )-387(Se)-4(ctor)…]`). *#163 for the
+seventh time, earned by this cell against its own first reading, which had been about to report that the
+plan's title is not text.* **No claim about the presence or absence of any phrase inside any of the
+fourteen documents may rest on a string search of this kind.**
+
 **And the undated counters are a why-now of the second kind: they are what a reader sees FIRST, today.**
 The eight tiles sit above the fold of the ministry's own front page. Whatever period they describe, a
 reader arriving on 12 December 2026 is given no way to know it, and the plan that would have supplied one
