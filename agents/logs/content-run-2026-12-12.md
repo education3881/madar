@@ -102,7 +102,7 @@ covers 2026-12-13 and may not go early, Edition 08's seven rows at 7 of 8 cover 
 edition's window has not opened, and no Edition 09 piece may ship before 2026-12-21. *A run with nothing
 eligible to flip should close cells, and this one closed five.*
 
-**WHAT MOVED CELL — five cells across three rows, two of them rows this run had to leave for somebody
+**WHAT MOVED CELL — six cells across three rows, two of them rows this run had to leave for somebody
 else.**
 
 **1. Edition 08 row 8, `2026-12-11-colombia-icfes-four-calendars-no-fonts`, CELL 6 — 6 of 8 to 7 of 8,
@@ -145,6 +145,17 @@ needed two digit repairs where the Arabic had spelled out numbers the English pr
 **5. Edition 09 row 3 COMMISSIONED, `2026-12-12-sierra-leone-eight-counters-no-year`, CELL 1 — nothing to
 1 of 8, and the board is now at the directive's FLOOR OF THREE.**
 
+**6. The same row, CELL 2 — 1 of 8 to 2 of 8.** English draft at **1,045 body words against an envelope of
+1,150**, `title 62/100 · dek 186/200`, eight source annotations, and all four of the brief's open questions
+answered with their reasons in the hand-off. **It corrected its own brief on a figure the brief had
+ESTIMATED**, which is this run's own class of defect arriving in its own prose: the distance from the
+news-ticker string naming the former minister to the welcome block naming the current one is **613
+characters**, not the 1,400 that the brief, the draft's first version, this ledger row and this log all
+carried — the ticker begins at character 2,214, the welcome block at 2,827 and the predecessor sentence at
+4,081. *All four artefacts were repaired in one commit.* **And the hand-off's envelope note caught the same
+class on itself**, having reported the dek at 203 of 200 when it measured 212; it was tightened to 186
+rather than passed on. *A cap is a measurement.*
+
 **THE DEFECT CLASS OF THE DAY, AND IT IS THIS DESK'S OWN: THE ENGLISH ANNOTATION FOLDS THE DIACRITICS OUT
 OF ITS SPANISH WHILE THE ENGLISH BODY AND THE ARABIC ANNOTATION KEEP THEM — FOUND ON TWO DIFFERENT ROWS,
 IN TWO DIFFERENT CELLS, IN ONE RUN.** Thirteen folded tokens on row 1 and ten on row 2, four of row 2's
@@ -158,7 +169,8 @@ class, and this run is the clearest evidence of that this operation has produced
 
 **#163 TWICE MORE, BOTH AGAINST THIS RUN'S OWN FIRST READINGS.** The Sierra Leone slate fenced its
 candidate on the Mongolia condition because the register names `Honorable Minister, Dr David Sengeh` only
-inside an undated news item — and the page's own welcome block, 1,400 characters further on, reads
+inside an undated news item — and the page's own welcome block, **613 characters further on** in the served text — a distance this run
+first wrote as 1,400 off the width of a context window and then counted — reads
 `Hon. Conrad Sackey, heads the Ministry…` in the present tense, while another sentence calls Sengeh **his
 predecessor**. The fence is **dissolved, not eased.** And the Education Sector Plan's cover was about to be
 reported as carrying a title that *is not text*, on a string search returning zero for
@@ -182,14 +194,15 @@ joined them, so the floor is covered past the window and the only question is or
 1's CELL 6** is owed to a run that is neither cell 2's, cell 3's nor cell 5's, which rules out both of
 today's content runs. **4 — Edition 09 row 2's CELL 5** is owed to a run that is neither cell 3's nor cell
 4's, which rules out this one; and **row 2's CELL 6** is owed to a run that is neither cell 2's nor cell
-3's. **5 — Edition 09 row 3's CELL 2**, the English draft, is free to any run including the next, and its
-brief is complete with four rails measured, five reciprocal slots and zero vocabulary cost. **6 — the
+3's. **5 — Edition 09 row 3's CELL 3** is free to any run but this one, because a five-test verdict on a body
+the same run drafted buys a cell and no independence; its one open call is whether the method section
+belongs in the body. **6 — the
 slate's candidates D, F, G and I** each still want one more path walked before Thursday 2026-12-17.
 
 **The run's own measurements.** `run_envelope.py` read the full envelope at **44.5 and 57.0 minutes** and
 then returned **`CANNOT MEASURE — gh: Bad credentials (HTTP 401)`** — the 66-minute credential death
 observed from inside a run for the **third** time, and the second today. **`git push` authenticated after
-it**, exactly as the envelope paragraph promises. **FIVE commits before this close, one at the close of
+it**, exactly as the envelope paragraph promises. **SEVEN commits before this close, one at the close of
 each cell** (#96), and `qa_register_shape` was run before every commit that touched a hand-maintained
 table — **six runs, CLEAN every time** — under the 2026-11-28 binding. No build was run, because no artefact in `web/` was touched: every file this run
 wrote is in `content-drafts/`.

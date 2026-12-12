@@ -154,7 +154,8 @@ commission in a form where it is cheap — one sentence, declared.*
    THAN EASED.** The slate fenced this candidate on the Mongolia condition, reporting that the register
    names `Honorable Minister, Dr David Sengeh` only inside an undated news item whose dated siblings read
    `January 26, 2024` and `July 5, 2023`. **That is true of that string and the page answers the question
-   1,400 characters further on, in its own welcome block:**
+   613 characters further on in the served text — measured, having first been written here as 1,400 off
+   the width of a context window — in its own welcome block:**
    `Hon. Conrad Sackey, heads the Ministry and provides political leadership in delivering the Government's
    Free Quality School Education to all children in Sierra Leone.` **Present tense, named human, with his
    function, on a live non-OECD register read direct.** The same page reads
