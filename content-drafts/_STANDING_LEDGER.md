@@ -854,14 +854,43 @@ which is the earliest lead this operation has given an edition — Edition 07 wa
 Edition 08 six. *The lead is not a virtue in itself; what it buys is that the first row's cell 6 can fall to a run
 that is neither its drafter nor its judge without costing a day.*
 
-**THE SLATE IS OWED BY THURSDAY 2026-12-17 and does NOT yet exist** — nine candidates, each with two or more
-primary registers opened and read in served text. **One candidate is read and commissioned (row 1 below) and a
-SECOND is read and not yet commissioned**: Entreculturas, the directive's named highlight, whose door is open at
-268,606 bytes and whose one finding so far is that `/es/publicaciones` reads as a listing path and 301s to a single
-bulletin. **The highlight piece is a row of its own and row 1 may spend no more than a clause on it**, which row 1's
-brief states as a bound. *Seven candidates are owed in five days, and the directive's own note for this edition
-names the ground: foundation- and NGO-funded programmes, faith-network schools, special and inclusive education,
-refugee education, and special events read for what they produced.*
+**THE SLATE IS DELIVERED, NINE CANDIDATES, FIVE DAYS EARLY, AT
+`content-drafts/recon/2026-12-12-ed09-slate.md`** — owed by Thursday 2026-12-17 and written by the 2026-12-12
+morning content run, against the Edition 07 slate which was a day late and said so. **All nine doors were walked
+from this runner today and all nine answer 200; THREE meet the plan's two-register bar in full and SIX hold one
+register, which the slate states rather than smooths.** *A slate that claims nine two-register candidates and holds
+three is the shape the 12-09 Brazil row met at its gate: cell 1 priced the ceiling and the floor was what bound.*
+
+**TWO OF THE NINE FAIL ON THE BODY RATHER THAN ON THE DOOR, AND BOTH ARE THIS OPERATION'S OWN RECORDED CLASS.**
+`jrs.net/en/` answers 200 and serves **1,147 characters** — *a 200 is not an answer, a body is*, which
+`moeys.gov.kh` taught at 266 bytes and `gcc-sg.org` at 589. And `qf.org.qa` serves **629,382 bytes and 14,446
+characters of which not one is about schooling**, its front page being navigation copy that says *I'm interested
+in* seven times. **A page can be whole and still be empty of its subject** — which is `eec.mn` and `moe.gov.cn`
+read from the other side, where the front page was the shell and the article pages were whole.
+
+**RANKED FIRST IS THE DIRECTIVE'S OWN HIGHLIGHT AND IT IS COMMISSIONABLE NOW:** Entreculturas, two registers read,
+and **the Editor's standing condition met SEVEN TIMES WITH A DATE ON THE FIRST NAME** — «Martín Iriberri SJ es,
+desde 2023, el Director General de Entreculturas» plus six colleagues with their posts. **AND IT COLLIDES WITH
+ROW 1 BELOW IN THE ONE WAY THAT MAKES BOTH PIECES BETTER: row 1 reports that the federation's chart prints
+`Directora` ZERO times over twenty-four people, and this page prints `Directora` FOUR times in a single
+sentence** — so the Spanish member genders its titles and the international federation does not. *That turns row
+1's absence from an observation into a measurement, because a sibling register in the same movement does the
+opposite on the same day.* **And one man carries two titles on the two registers** — `Director de Fe y Alegría
+España-Entreculturas` on the chart, the only one of its twenty-four not titled `Director Nacional`, and
+`Director General de Entreculturas` on his own. **The two rows must not report the same count as a finding twice:
+row 1 owns the federation's zero and candidate A owns the member's four.**
+
+**RANKED SECOND IS SIERRA LEONE, THE AFRICAN ANCHOR, AND ITS WHY-NOW IS INSIDE THIS EDITION'S OWN WEEK:**
+`mbsse.gov.sl` links its **Education Sector Plan 2022-2026**, fetched today at 6,094,884 bytes, **whose named
+period expires at the end of this month.** Its front page carries **EIGHT counters and not one of them carries a
+period** — no year, no school year, no since-date, no cumulative-or-annual marker — and **four of the eight are
+exact-looking while four are round**. Its policy library's newest document is **July 2023**. **The fence is the
+Mongolia condition exactly and the slate writes it so no brief rediscovers it:** the register names «Honorable
+Minister, Dr David Sengeh» **inside a news item** whose dated siblings read January 2024 and July 2023, so the
+name is **met on the register and not dated to the present by it**.
+
+*The directive's ground for this edition is unchanged: foundation- and NGO-funded programmes, faith-network
+schools, special and inclusive education, refugee education, and special events read for what they produced.*
 
 **RESPECT FOR RELIGION APPLIES AND THIS EDITION IS WHERE IT BINDS HARDEST.** The directive says so in its own
 words. Row 1's brief carries it as a standing prohibition rather than as advice: `SJ` appears on seventeen of
