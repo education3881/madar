@@ -116,3 +116,45 @@ reconciliation's three-member debt): nothing can tell this check that a ruling *
 family and did not. If #136 joins assertion discipline tomorrow and neither the bullet nor the list moves,
 both will agree at fifty-one and the gate will pass. What is now impossible is the *disagreement* —
 and the disagreement is the form this defect has taken on both of the two occasions it has occurred.
+
+---
+
+## RECURRENCE, 2026-12-13 — found by the run filing #173, and limb 5 was blind to it
+
+This ruling earned **limb 5 of the fifth home**: the two-statement comparison. On 2026-12-13 the daily
+run moved the assertion-discipline ratio's denominator as the unconditional fifth home of a new filing,
+and in looking for *every place the quantity is stated* found the family bullet stating it **twice**:
+
+| statement | phrasing | denominator on 12-13 |
+|---|---|---|
+| head of the bullet | `standing at **SEVENTY-ONE** of one hundred seventy-one today` | **171 — wrong** |
+| foot of the bullet | `**seventy-one of one hundred seventy-two rulings**` | 172 — right |
+
+**`qa_register_shape` printed CLEAN over both.** It reports `1 ratio denominator(s) read`, and the one it
+reads is the foot's, where numerator and denominator sit inside one pair of asterisks. The head bolds only
+the numerator, so its denominator falls outside the capture — **two statements in two SHAPES, and limb 5
+matches one shape.** That is #124 on top of this ruling: a capture ceiling reads as a clean pass, and here
+it reads as a clean pass *on the very limb built to stop it*.
+
+**Three things are worth carrying beyond the repair.**
+
+1. **The limb is not wrong, its capture is** — which is the distinction this ruling was filed to make and
+   the one its own limb then failed to survive. A comparison between two statements cannot run on a
+   population of one, and the population is set by a regex.
+2. **The stale copy passed THROUGH the correct value.** It was written on 2026-12-09 with #171, when the
+   register held 171 rulings, and was **correct that day**. #172's filing on 2026-12-11 moved the
+   gate-read copy and left this one, so it became wrong by one. *Any run that checked it on 12-09 or
+   12-10 would have confirmed it and been right to* — so "somebody checked it recently" is not evidence
+   about a count that moves.
+3. **It was found by a WRITE, not by a read.** Nothing was looking for it. The filing rule — a run that
+   files a ruling moves every count its ruling touches — forced an enumeration of the quantity's homes,
+   and the enumeration is what surfaced the second one. *The 2026-09-20 rule buys a defect sweep nobody
+   schedules, as a side effect of filing.*
+
+**No gate is being built.** The founder directive of 2026-11-26 forbids a new assertion unless a served
+page is wrong, and no served page is: this is the guidebook's own prose. Queued rather than fixed in code.
+
+*A fourth instance was then created and caught inside one minute: the first draft of the INDEX note
+explaining this defect spelled the foot's ratio out as a worked example, and `qa_register_shape` FAILED
+THE BUILD on it, because a phrase in ratio position carrying an unparseable number word is a finding and
+not a skip. A note about a count is a place a count lives.*
