@@ -65,3 +65,17 @@ those two URLs**, read with `qa_prior_publication --observe` while the Actions c
 - Growth is a measured outcome, not a plan: **no approved piece now has a single route in.** Two rails,
   both editions, from sources verified uncontested by any held row; every held row's permissible-target
   count identical before and after.
+
+## Late finding — this run cannot publish its own work, and the workflow file says it can
+
+At the close, with five commits on `origin` and `strand 5`, the run tried to dispatch the deploy:
+**`gh workflow run astro-pages.yml` → 403, resource not accessible by integration.**
+`madar-daily.yml` line 49 grants the job `actions: write` and says so in a comment — *"read the last
+deploy's result, AND dispatch the next one"*. **The job has that capability; the agent step does not.**
+Probed by attempt: workflow-runs 200, repository 200, Actions-permissions 403, `user` 403, dispatch 403.
+
+**Consequence for the operation, not just for the register:** step 9, `publish what the run pushed`, is
+the *only* path from a run's commit to a reader, and its `if: always()` is load-bearing rather than
+defensive. Today's piece is on `origin` and gate-green; it is served when that step dispatches the deploy
+after this step ends. **The next run's first job remains the same and now matters more: read that deploy's
+conclusion and fetch the two URLs.**
