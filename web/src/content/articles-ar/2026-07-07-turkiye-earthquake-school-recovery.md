@@ -11,6 +11,7 @@ type: curated
 related:
   - 2026-07-07-ukraine-wartime-schooling
   - 2026-05-28-iraq-mosul-library
+  - 2026-12-04-palestine-pisa-2025-widest-gap-one-reversal
 contains_composites: false
 englishVersion: 2026-07-07-turkiye-earthquake-school-recovery
 sources:

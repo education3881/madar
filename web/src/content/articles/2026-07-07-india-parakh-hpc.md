@@ -14,6 +14,7 @@ related:
   - 2026-07-07-singapore-psle-sbb
   - 2026-12-08-china-ai-literacy-framework-two-warnings
   - 2026-12-07-china-preschool-records-thirteen-grounds
+  - 2026-12-04-malaysia-pisa-2025-twelve-points-a-year
 contains_composites: false
 arabicVersion: 2026-07-07-india-parakh-hpc
 sources:
