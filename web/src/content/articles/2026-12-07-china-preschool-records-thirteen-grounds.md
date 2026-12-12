@@ -12,6 +12,7 @@ related:
   - 2026-07-07-india-parakh-hpc
   - 2026-05-26-bahrain-bqa-public-grades
   - 2026-09-27-rwanda-teacher-certification
+  - 2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty
 contains_composites: false
 arabicVersion: 2026-12-07-china-preschool-records-thirteen-grounds
 sources:
@@ -25,7 +26,7 @@ hero:
   src: "/stills/2026-12-07-china-preschool-records-thirteen-grounds.svg"
   alt: "A paper-cream page in ink. FOURTEEN horizontal rules, all drawn from ONE left origin at x = 150, at EXACTLY SIXTEEN PIXELS TO THE CHARACTER, and every length is a count taken from the register's own served text rather than an idea of one. THE TOP GROUP IS ARTICLE 23's SIX GROUNDS for a local education department, at a pitch of twenty-eight pixels from y = 70, running 21, 18, 14, 17, 14 and 13 characters so they end at x = 486, 438, 374, 422, 374 and 358. THE BOTTOM GROUP IS ARTICLE 24's SEVEN GROUNDS for a kindergarten, same pitch from y = 362, running 21, 26, 13, 26, 17, 14 and 13 characters so they end at x = 486, 566, 358, 566, 422, 374 and 358. Thirteen grounds, 227 characters in all. THE SINGLE RULE IN THE BAND BETWEEN THE GROUPS, at y = 286, IS THE WHOLE OF WHAT THE INSTRUMENT SAYS IS HELD: Article 3's sentence fixing the record's basic information, 49 characters, ending at x = 934. THE BAND IS SEVENTY-SIX PIXELS CLEAR ON EACH SIDE, against a pitch of twenty-eight inside each group, so the two groups read as two groups and not as one column of fourteen - the gap is 2.71 times the pitch and that ratio is the only thing in the drawing chosen rather than measured. THE THREE ORANGE RULES ARE THE THREE CLAUSES THAT END OPEN - Article 23's sixth ground, Article 24's seventh, and the content sentence itself, which closes on 'and other necessary information'. THE LONGEST RULE ON THE PAGE IS ORANGE AND SO ARE TWO OF THE THREE SHORTEST, and that is the whole of the drawing's argument: the single sentence for what is held, at 784 pixels, is longer than EVERY ONE of the thirteen grounds, the longest of which is 416 - but it is NOT longer than the two longest put together, which reach 832, and the drawing does not pretend otherwise. THREE rules tie at the shortest length of 208 pixels and only TWO of them are orange: Article 24's third ground is thirteen characters long and is not open, so length and openness are different properties and the drawing puts them in different channels. The fourteen rules span 460 pixels and are centred on the page at y = 300, which is a point no rule occupies. Nothing is labelled, nothing is numbered, and nothing else on the page is orange."
   caption: "سكون · The Still · China"
-approved: false
+approved: true
 ---
 
 A child turns three and starts at a kindergarten in China. Within two months, under Measures the Ministry

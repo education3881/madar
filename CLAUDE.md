@@ -431,7 +431,30 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-08-china-rural-admissions-three-proofs-four-fakes` on 2026-12-12** — *Three years, three proofs,
+   `2026-12-07-china-preschool-records-thirteen-grounds` on 2026-12-13** — *Thirteen grounds for breach, and
+   one sentence for what is held* — **EDITION 07's EIGHTH AND LAST, shipped on the final day of the window
+   by the daily run with ZERO RED GATES on the first build with the flags already flipped**, control green
+   on all forty on the same parent, sitemap **220 → 222** at exactly the +2 its facet arithmetic predicted
+   before either sitemap was read, the registry NOT touched, and **no Edition 07 row left on the board** —
+   so every one of the edition's seven days served at least one piece. **THE EIGHTH TWO-CLOCK SHIP, AND THE
+   FIRST WHERE THE TWO CLOCKS NAMED TWO DIFFERENT DAYS OF THE DIRECTIVE RATHER THAN TWO LABELS FOR ONE
+   SHIP.** The run opened **2026-12-12 19:44:59Z = 23:44:59 +04**, fifteen minutes before Dubai midnight, on
+   a day whose floor was already met; flipping inside those fifteen minutes would have served a redundant
+   second piece and left the window's last day uncovered, with no other row able to reach it. The flip was
+   held past 00:00 +04 and cell 8 was executed in the interval. *A run that opens minutes before midnight in
+   the operation's calendar is holding its own deadline in its hand: the same commit is a redundant second
+   ship or the day's only one, and nothing but the clock decides which.* **AND ITS CELL 8 MADE THE SECOND
+   DECLINE-WITH-ROOM IN THIS OPERATION'S RECORD, THIS TIME AGAINST A NAMED ROW'S MEASURED NEED:** two of its
+   four rail targets were written back (india 4→5, bahrain 5→6, inbound 0→2, twice the limb's minimum), one
+   was declined at the cap (rwanda, room 0, free), and **`hunan-affordable-kindergartens` was declined with
+   room 1 in it because `2026-12-10-chile-categoria-desempeno-seven-years-two-counts` — held, at 7 of 8 —
+   wants that exact slot**, which spending would have taken from three permissible targets to two. **AND
+   STANDING-QUEUE ITEM 191's NAMED CASUALTY CLEARED ITSELF WITH NOBODY ACTING:** that row records
+   `brazil-alfabetiza-four-dead-links` as unflippable with all three rails at the cap, and it now holds TWO
+   permissible targets because the board moved under it. *A rail cap read in the direction that pays: the
+   sentence that strands a row on Thursday can free it by Sunday, and the only way to know is to re-count.*
+   Gate: `content-drafts/verdicts/2026-12-13-china-preschool-records-thirteen-grounds-publish-gate.md`.
+   Before it, `2026-12-08-china-rural-admissions-three-proofs-four-fakes` on 2026-12-12 — *Three years, three proofs,
    and four ways of faking them* / «ثلاثُ سنواتٍ، وثلاثةُ إثباتات، وأربعُ طرقٍ لتزويرها» — **EDITION 07's
    SEVENTH, WHICH IS THE DIRECTIVE'S TARGET OF SEVEN REACHED WITH ONE DAY OF WINDOW LEFT**, shipped by the
    DAILY run with **ZERO RED GATES on the first build with the flags already flipped**, control green on all

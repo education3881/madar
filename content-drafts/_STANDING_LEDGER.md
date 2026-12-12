@@ -437,14 +437,28 @@ time. Its cells are unchanged and its record below stands.
 
 ## Edition 07 (China) · 7 to 13 December 2026 · founder directive of 2026-11-26
 
-**Count: Ed07 7 of 6 shipped — THE FLOOR IS EXCEEDED BY ONE AND THE DIRECTIVE'S TARGET OF SEVEN IS
-REACHED, ON 2026-12-12, WITH ONE DAY OF WINDOW LEFT AND THAT DAY COVERED BY THE ONE ROW STILL AT 7 OF 8.**
-The seven went out on **12-08 (two, which the registry row's floor of two demanded rather than the board
+**Count: Ed07 8 of 6 shipped — THE FLOOR EXCEEDED BY TWO, THE DIRECTIVE'S TARGET OF SEVEN PASSED BY ONE,
+AND THE EIGHTH SHIPPED ON 2026-12-13, THE LAST DAY OF THE WINDOW, SO EVERY ONE OF THE EDITION'S SEVEN
+DAYS SERVED AT LEAST ONE PIECE AND THE WINDOW CLOSES WITH NO EDITION 07 ROW LEFT ON THE BOARD.**
+`2026-12-07-china-preschool-records-thirteen-grounds` went out by the daily run with **zero red gates on
+the first build with the flags already flipped**, sitemap 220 → 222 at exactly the +2 its facet arithmetic
+predicted before either sitemap was read, and the registry was NOT touched. **THE EIGHTH TWO-CLOCK SHIP,
+AND THE FIRST IN WHICH THE TWO CLOCKS NAMED TWO DIFFERENT DAYS OF THE DIRECTIVE RATHER THAN TWO LABELS FOR
+ONE SHIP:** the run opened at 2026-12-12 23:44:59 +04, fifteen minutes before Dubai midnight, on a day
+whose floor was already met — so flipping in its first fifteen minutes would have served a redundant
+second piece and left the window's last day uncovered, with no other row able to reach it. The flip was
+held until after 00:00 +04 and the cell-8 work was done in the interval. *A run that opens minutes before
+midnight in the operation's calendar is holding its own deadline in its hand.* Gate:
+`content-drafts/verdicts/2026-12-13-china-preschool-records-thirteen-grounds-publish-gate.md`.
+*(This line read `7 of 6 … THE TARGET OF SEVEN IS REACHED, ON 2026-12-12, WITH ONE DAY OF WINDOW LEFT AND
+THAT DAY COVERED BY THE ONE ROW STILL AT 7 OF 8` until that row shipped. The count line has now moved on
+all seven of the edition's seven days.)*
+The first seven went out on **12-08 (two, which the registry row's floor of two demanded rather than the board
 choosing), 12-09, 12-10, 12-11 (two) and 12-12** — `hong-kong-enrolment-one-level-crosses`,
 `china-seven-penalties-one-clause-later`, `china-pisa-2025-three-scores-three-systems`,
 `hunan-affordable-kindergartens-fourteen-then-eighty`, `hunan-idle-campuses-eight-afterlives`,
 `china-ai-literacy-framework-two-warnings` and `china-rural-admissions-three-proofs-four-fakes`. **Every one
-of the six days this edition has existed served at least one piece, and two of the six served two.** *This
+of the SEVEN days this edition existed served at least one piece, and two of the seven served two.** *This
 line names a count of SHIPPED pieces and not a count of rows in flight, which is the one kind of count in
 this file that cannot go stale between the run that writes it and the next ship: a ship is a fact about the
 past.* *(It read `6 of 6 … THE FLOOR IS MET, ON 2026-12-11, WITH TWO DAYS OF WINDOW LEFT AND TWO ROWS STILL

@@ -13,6 +13,7 @@ related:
   - 2026-06-25-brazil-crianca-alfabetizada
   - 2026-07-07-singapore-psle-sbb
   - 2026-12-08-china-ai-literacy-framework-two-warnings
+  - 2026-12-07-china-preschool-records-thirteen-grounds
 contains_composites: false
 englishVersion: 2026-07-07-india-parakh-hpc
 sources:
