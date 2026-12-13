@@ -24,7 +24,7 @@ sources:
     url: "https://www.entreculturas.org/publicacion/informe-anual-entreculturas-2023/"
   - title: "Entreculturas — 'Transparencia', the page from which the three annual reports are actually reachable. Read in served text 2026-12-12 directly from this runner. http 200, 232,908 bytes, 10,569 characters of served text. IT CARRIES THREE HEADINGS FOR THE THREE REPORTS — 'Informe Anual Entreculturas 2025', 'Informe Anual Entreculturas 2024' and 'Informe Anual Entreculturas 2023' — plus 'Cuentas anuales e informes de auditoría', AND THREE LINKS INTO '/publicacion/', WHOSE SLUGS DO NOT AGREE WITH EACH OTHER: 'informe-anual-entreculturas-2023', 'informe-anual-2024' and 'informe-anual-entreculturas-2025', so the middle year drops the organisation's name from its own address. FOURTEEN FURTHER PDF LINKS were counted on it, among them 'web_plan_estrategico_entreculturas_2020_2025_final_new_logo_ec.pdf', 'POL-004-Politica-de-inversiones.pdf', 'Plan-de-Actuacion-2023.pdf', 'Plan-de-Actuacion-2024.pdf', 'Plan-actuacion-2025.pdf', 'Plan-Actuacion-2026.pdf', 'Presupuesto-2025-para-web-Hoja-1.pdf', 'politica-anticorrupcion-entreculturas.pdf' and 'organigrama-entreculturas.pdf'. THIS PAGE IS CITED FOR REACHABILITY AND FOR THE SLUG DISAGREEMENT AND FOR NOTHING ELSE: no figure, plan, policy or budget line from any of its fourteen documents appears in this piece, because this piece's subject is when and under what name the reports appear and not what they report."
     url: "https://www.entreculturas.org/transparencia/"
-  - title: "Entreculturas — 'Quiénes somos'. Read in served text 2026-12-12 directly from this runner. http 200, 236,255 bytes, 11,274 characters of served text. IT NAMES THE DIRECTOR GENERAL WITH HIS POST AND WITH A DATE, IN THE PRESENT TENSE, ON A LIVE REGISTER READ DIRECT: 'Martín Iriberri SJ es, desde 2023, el Director General de Entreculturas'. ONE SENTENCE BESIDE IT NAMES SIX MORE PEOPLE WITH THEIR POSTS AND GENDERS ALL SIX, AND THIS ENTRY NAMED ONLY FIVE OF THEM UNTIL THE EDITOR'S CELL COUNTED THE SENTENCE: Ramón Almansa as 'Director Ejecutivo' and PABLO FUNES as 'Director de Cooperación Internacional', against FOUR WOMEN WHOSE POSTS THE REGISTER PRINTS WITH THE FEMININE TITLE 'Directora' — Beatriz de Felipe (Financiera), Raquel Martín (de Comunicación y Relaciones Institucionales), Irene Ortega (de Ciudadanía) and Sonia Fernández (de Personas y Desarrollo Territorial). SO THE SPLIT IS THREE MASCULINE TITLES AND FOUR FEMININE, not two and four, and the sentence closes on 'un nutrido grupo de coordinadores y coordinadoras', which genders both. The dropped name was the piece's own enumeration failing against the register's population, which is ruling #57 pointed at a sentence. GENDER IS READ OFF THAT PRINTED TITLE AND OFF NOTHING ELSE, in either direction, which is ruling #86 clause 1 as amended by #134: no determination of this desk's own is made or needed, and none is made from any name. THE REGISTER'S OWN FRAMING OF ITSELF IS QUOTED AND NOT RECOMPUTED: 'Al cierre de 2025 ... 377.080 las personas acompañadas', and '26 sedes'. These are the only two figures this piece takes from this register and they are its own account of its own size, not a figure from inside any report. NOTHING IS TAKEN FROM THIS PAGE ABOUT ANY STUDENT, SCHOOL, TEACHER OR SUM OF MONEY."
+  - title: "Entreculturas — 'Quiénes somos'. Read in served text 2026-12-12 directly from this runner. http 200, 236,255 bytes, 11,274 characters of served text. IT NAMES THE DIRECTOR GENERAL WITH HIS POST AND WITH A DATE, IN THE PRESENT TENSE, ON A LIVE REGISTER READ DIRECT: 'Martín Iriberri SJ es, desde 2023, el Director General de Entreculturas'. ONE SENTENCE BESIDE IT NAMES SIX MORE PEOPLE WITH THEIR POSTS AND GENDERS ALL SIX, AND THIS ENTRY NAMED ONLY FIVE OF THEM UNTIL THE EDITOR'S CELL COUNTED THE SENTENCE: Ramón Almansa as 'Director Ejecutivo' and PABLO FUNES as 'Director de Cooperación Internacional', against FOUR WOMEN WHOSE POSTS THE REGISTER PRINTS WITH THE FEMININE TITLE 'Directora' — Beatriz de Felipe (Financiera), Raquel Martín (de Comunicación y Relaciones Institucionales), Irene Ortega (de Ciudadanía) and Sonia Fernández (de Personas y Desarrollo Territorial). SO THE SPLIT ACROSS THE TWO SENTENCES IS THREE MASCULINE TITLES AND FOUR FEMININE, not two and four, AND WITHIN THE ONE SENTENCE THAT NAMES THE SIX IT IS TWO AND FOUR - the Director General's title is in the sentence before it, and the body said 'in one sentence' of the three-and-four until the Arabic Editor's gate of 2026-12-13 read the two sentences apart. A count is scoped to the population it is taken over, which is #57 applied to this entry's own correction. The six-name sentence closes on 'un nutrido grupo de coordinadores y coordinadoras', which genders both. The dropped name was the piece's own enumeration failing against the register's population, which is ruling #57 pointed at a sentence. GENDER IS READ OFF THAT PRINTED TITLE AND OFF NOTHING ELSE, in either direction, which is ruling #86 clause 1 as amended by #134: no determination of this desk's own is made or needed, and none is made from any name. THE REGISTER'S OWN FRAMING OF ITSELF IS QUOTED AND NOT RECOMPUTED: 'Al cierre de 2025 ... 377.080 las personas acompañadas', and 'Trabajamos en 26 sedes en toda España'. These are the only two figures this piece takes from this register and they are its own account of its own size, not a figure from inside any report. THEY ARE NOT EVEN TWO SENTENCES: the 377.080 closes one of FIVE glossary sentences on that page opening 'Al cierre de 2025' (the other four counting members, donors, volunteers and collaborators, and not taken here), in an entry defining 'Beneficiario/a'; the 26 is an h2 HEADING over a block whose own paragraph says those offices run awareness, citizenship and volunteering programmes in Spain. THE REGISTER PRINTS THEM IN TWO PLACES AND RELATES THEM NOWHERE: this entry quoted the second as '26 sedes', dropping the printed 'en toda España', and the body said the 377.080 was reached 'across 26 sedes' until the Arabic Editor's gate of 2026-12-13 read the two sentences apart - a relation neither sentence states, and one the federation's own transparency page contradicts by putting the same 377.080 'en 46 paises, a traves de 233 proyectos'. A clipped quotation is how a qualifier is lost, and a qualifier is how two counts become one claim. NOTHING IS TAKEN FROM THIS PAGE ABOUT ANY STUDENT, SCHOOL, TEACHER OR SUM OF MONEY."
     url: "https://www.entreculturas.org/quienes-somos/"
   - title: "Entreculturas — the path '/memorias/', which reads as an index of the organisation's annual reports and is not one. Walked 2026-12-12 directly from this runner and CONFIRMED THREE TIMES: http 301, with a Location header pointing at 'https://www.entreculturas.org/wp-content/uploads/2023/09/memorias.svg'. That target answers http 200 with content type 'image/svg+xml' and 1,229 bytes. ITS CONTENTS WERE COUNTED AT THE EDITOR'S CELL AND THIS ENTRY'S FIRST DESCRIPTION OF THEM WAS WRONG: the file holds TWO '<path>' elements and ZERO '<rect>' elements, on a 'viewBox' of '0 0 50 50', the first path a square with one rounded corner filled '#E30600' and the second a single compound path filled 'white' that draws two overlapping document outlines with six bars inside them. Three fills are declared — '#E30600', 'white', 'none'. *A description of a drawing is served prose and nothing in this pipeline tests it against the drawing; this one was tested because the body repeats it.* CITED FOR WHAT IT IS: a path that resolves, with no dead end anywhere in the chain, and whose destination is a decorative icon rather than a listing. NO CLAIM IS MADE HERE ABOUT WHY THE REDIRECT EXISTS, because the register states no reason and this piece reports what it serves."
     url: "https://www.entreculturas.org/memorias/"
@@ -42,8 +42,12 @@ approved: false
 **Entreculturas is the Spanish member of Fe y Alegría, the movement its own register describes as
 <em lang="es">promovido por la Compañía de Jesús</em>.** It keeps a transparency page, publishes an
 annual report every year, and publishes that report in Spanish, in English and — as a short version — in
-Catalan. On the register's own account of itself, <em lang="es">al cierre de 2025</em> it put the number
-of people it worked with at <em lang="es">377.080</em>, across <em lang="es">26 sedes</em>.
+Catalan. On the register's own account of itself, <em lang="es">Al cierre de 2025</em> it put the number
+of people it worked with at <em lang="es">377.080</em> — one of five sentences on that page opening on
+those four words, each closing on a different count. A heading further down reads
+<em lang="es">Trabajamos en 26 sedes en toda España</em>. **The register prints the two in two places and
+joins them nowhere**, and its own transparency page puts the same 377.080
+<em lang="es">en 46 países</em>.
 
 **Three of those reports were read here, for 2023, 2024 and 2025. Each page went up in July of the
 following year, carrying a download in Spanish. In each of the three years the English edition reached
@@ -67,13 +71,12 @@ On each of those pages, the file holding the report in Spanish sits under an upl
 **July of the same year** — `2024/07`, `2025/07`, `2026/07`. **The file holding the report in English
 sits under `2024/10`, `2025/10` and `2026/10`.**
 
-And the October file is not simply the last of a batch. On the 2025 page the eight documents arrive
-across **four different months** — the two project lists in June, the Spanish report and the Spanish
-short version in July, the Catalan and English short versions in September, the English report and the
-subsidies list in October. The 2023 page spreads its seven across June, July, September and October the
-same way, and the 2024 page spreads its seven across June, July and October. **A year's reporting is not
-assembled on one day, and in all three years the English report sits in the last month of the
-assembly.**
+And the October file is not simply the last of a batch. The 2025 page's eight documents arrive across
+**four different months** — the two project lists in June, the Spanish report and short version in July,
+the Catalan and English short versions in September, the English report and the subsidies list in
+October. The 2023 page spreads its seven across the same four months, and the 2024 page across three.
+**A year's reporting is not assembled on one day, and in all three years the English report sits in the
+last month of the assembly.**
 
 Those paths carry a year and a month and nothing finer, so the interval is three months and this piece
 does not state it in days. What the two channels together support is narrower than a publication
@@ -84,9 +87,9 @@ by October it had gained a document that was not there when it went up.**
 page carries a `dateModified` in the same block this piece reads `datePublished` from, and the 2025
 page's reads `2026-10-15T13:29:11+02:00` — two days into the second half of the month its English
 report's upload path names. The other two do not carry the pattern: the 2024 page reads
-`2026-01-12T09:15:43+01:00` and the 2023 page reads `2026-10-13T15:29:22+02:00`, which is more than two
-years after the October its own English report arrived in. **So the field records that a page changed and
-not what changed on it**, and it is reported here as one page's corroboration rather than as three.
+`2026-01-12T09:15:43+01:00` and the 2023 page reads `2026-10-13T15:29:22+02:00`, more than two years
+after its own English report arrived. **So the field records that a page changed and not what changed on
+it**, and it corroborates one page rather than three.
 
 ## Seven slots, three years, no convention
 
@@ -101,16 +104,14 @@ absent, then `_ESP`, then `_CAST`.** The tag for English is `_ing`, a Spanish ab
 `_ENG`, an English one. Hyphens are used throughout in 2023, deleted entirely in 2024, and mixed in
 2025. And in 2024 **the English report is called** `Memoria_Entreculturas_2024_ENG.pdf`.
 
-The labels a reader sees changed too, **once rather than twice**. In 2023 the seven links are labelled
-with bare three-letter codes, `CAST`, `ENG` and `CAT`. In 2024 and in 2025 they are labelled with the
-same Spanish sentences — <em lang="es">Descargar PDF en castellano</em>,
-<em lang="es">Descargar PDF en inglés</em>, <em lang="es">Descargar PDF en catalán</em> — word for word.
-**So the one convention on this page that did hold is the one the reader sees**, and it held for the two
-most recent years only.
+The labels a reader sees changed too, **once rather than twice**. In 2023 the seven links carry bare
+three-letter codes, `CAST`, `ENG` and `CAT`; in 2024 and in 2025 they carry the same Spanish sentences
+word for word — <em lang="es">Descargar PDF en castellano</em>, <em lang="es">Descargar PDF en
+inglés</em>, <em lang="es">Descargar PDF en catalán</em>. **So the one convention that did hold is the
+one the reader sees**, and it held for the two most recent years only.
 
-**So does the address.** The three pages live at `informe-anual-entreculturas-2023`,
-`informe-anual-2024` and `informe-anual-entreculturas-2025` — the middle year dropping the
-organisation's name from its own URL.
+**So does the address**: `informe-anual-entreculturas-2023`, `informe-anual-2024`,
+`informe-anual-entreculturas-2025`, the middle year dropping the organisation's name from its own URL.
 
 ## Three paths that read as indexes
 
@@ -125,22 +126,21 @@ single white path that draws two overlapping document outlines. Three fills are 
 organisation's home page. `/es/publicaciones`, the breadcrumb's own parent, redirects to a single
 bulletin.
 
-Every one of the three resolves. Nothing is broken, and nothing is missing: the reports are on the
+Every one of the three resolves. Nothing is broken and nothing is missing: the reports are on the
 transparency page, under three headings naming all three years, beside fourteen further documents —
 budgets, plans of action for 2023 through 2026, an investment policy, an anti-corruption policy.
-**What the three paths do not give is a route.** A reader who reasons from the category the page
-declares, or from the breadcrumb the page prints, arrives at an icon, a home page and one bulletin.
+**What the three paths do not give is a route.** A reader reasoning from the category the page declares,
+or from the breadcrumb it prints, arrives at an icon, a home page and one bulletin.
 
 ## What this piece got wrong first
 
-The register publishes the short report in three languages and the full report in two, in every one of
+The register publishes the short report in three languages and the full report in two in every one of
 the three years. **The set of languages does not change. Only the timing and the naming do.**
 
-This desk nearly reported otherwise. Reading a truncated list of the 2025 page's links, it did not see
-the English short report, guessed an address for it under the July upload path, and got a 404. The file
-exists; it is linked; it sits under the September path. **A guessed address that fails is a fact about
-the guess**, and the claim it would have supported — that one year's report has no English edition —
-would have been false in the direction that flatters the finding.
+This desk nearly reported otherwise, from a truncated list of links and a guessed address that returned
+404. The file exists, it is linked, and it sits under the September path. **A guessed address that fails
+is a fact about the guess** — and the claim it would have carried, that one year's report has no English
+edition, would have been false in the direction that flatters the finding.
 
 ## The people the register names
 
@@ -151,12 +151,12 @@ people with their posts, and it genders all six.** Ramón Almansa is
 <em lang="es">Director de Cooperación Internacional</em>; Beatriz de Felipe, Raquel Martín, Irene Ortega
 and Sonia Fernández carry the feminine <em lang="es">Directora</em> — of finance, of communications and
 institutional relations, of citizenship, and of people and territorial development. **Three masculine
-titles and four feminine ones, in one sentence, printed by the register.** It closes on
+titles and four feminine ones, printed by the register — two masculine and four feminine in the one
+sentence that names the six, and the Director General's in the sentence before it.** The six-name sentence closes on
 <em lang="es">un nutrido grupo de coordinadores y coordinadoras</em>, which genders both.
 
-That is worth saying plainly, because it is the ordinary case and it is not the usual one in these
-pages. **A register that genders the titles it prints lets a reader count without being told to guess**,
-and this one does.
+That is worth saying plainly, because it is the ordinary case and not the usual one in these pages.
+**A register that genders the titles it prints lets a reader count without being asked to guess.**
 
 ---
 
