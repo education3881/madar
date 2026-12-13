@@ -114,3 +114,111 @@ before every commit that touched a hand-maintained table — five runs, CLEAN ev
 2026-11-28 binding. **One full build was run, with the row-1 pair held and again with the whole flip
 rehearsed: exit 0 on all forty gates both times.** Every other file this run wrote is in
 `content-drafts/` or `agents/logs/`.
+
+---
+
+# Content run — 2026-12-13 (Asia/Dubai), the day's SECOND content run
+
+**WHAT SHIPPED: NOTHING, AND NOTHING COULD.** Every row on the board is barred from its flag by its own
+edition's window — Edition 08's seven rows until 2026-12-14, Edition 09's four until 2026-12-21 — and
+**2026-12-13's floor was already met before this run opened**, by
+`2026-12-07-china-preschool-records-thirteen-grounds`, Edition 07's eighth, flipped on the last day of
+its window. *A run that cannot ship is not a run that cannot work: the directive's floor is a floor on
+the DAY and the board's depth is a floor on the WEEK, and this run spent itself entirely on the second.*
+
+**WHAT MOVED: THREE CELLS ON THREE DIFFERENT ROWS, AND ALL THREE WERE CELLS THE EARLIER RUN WAS BARRED
+FROM TAKING.** That is the whole shape of the day. The 12-13 early run commissioned Edition 09's row 4
+*because every cell on a board at the directive's floor was barred to it*; this run took three of them
+because it had touched none of them.
+
+1. **Edition 09 row 3, `2026-12-12-sierra-leone-eight-counters-no-year`, CELL 5 — the Arabic Editor's
+   gate. 4 of 8 to 5 of 8.** APPROVED with **six repairs**: two in both editions, **three in the Arabic
+   body alone** and one in both annotations. **The three Arabic-only defects have one cause, and it is
+   worth more than any of them: this publication's own served Arabic already held the right word and the
+   composing cell did not go and look.** `stream` was rendered «جدول» three times — a TABLE — against
+   «مجرى المحتوى» standing in the served Arabic of `2026-11-28-uruguay-pisa-2025-own-account`; neither
+   named human was rendered in Arabic inside a section *headed* «الاسمُ الذي تطبعه الصفحة», while
+   `كونراد ساكي` is in the served Arabic of `2026-08-28-sierra-leone-sleic-outcomes` three times and that
+   piece is **this row's own rail target**; and `(MBSSE)` was missing where the three earlier Arabic
+   pieces on this ministry all carry it. The two shared defects are both enumeration defects — a library
+   walk that named ten of eleven, and an annotation leading with the very byte reading its own next
+   sentence calls the outlier. **Verdict:**
+   `content-drafts/verdicts/2026-12-13-sierra-leone-eight-counters-no-year-arabic-gate.md`.
+2. **Edition 09 row 4, `2026-12-13-education-above-all-five-figures-two-clocks`, CELL 3 — the Editor's
+   five-test verdict. 2 of 8 to 3 of 8.** FAIL AS RECEIVED, six corrections applied in-run, then PASS —
+   **and the first of the six is the piece's own central claim, its title, its dek and its lead.** The
+   piece arrived saying a Qatari foundation prints five figures twice and dates the two printings a year
+   apart. **Neither printing carries a date.** The page gives each of the five figures a `template` block
+   of its own and dates each block: four say December 2025 and `Skills Training and Professional
+   Development` says `As of December 31, 2024`, while the `Our Impact` section that reprints all five
+   carries **zero** `as of` strings. **Verdict:**
+   `content-drafts/verdicts/2026-12-13-education-above-all-five-figures-two-clocks-editor.md`.
+3. **Edition 09 row 2, `2026-12-12-entreculturas-spanish-in-july-english-in-october`, CELL 7 — the hero
+   still and the share card. 6 of 8 to 7 of 8, so it owes nothing but its flag.** Three horizontal rules
+   on one scale, one per report year, each with a tick at five positions and exactly two uprights — the
+   second position and the fifth, 450 pixels and three intervals apart, the fifth in orange. **The three
+   rules are identical and that identity is the whole claim.** The pair is in the collection HELD with
+   both assets withheld from `dist`, `Spain: 'إسبانيا'` is in `COUNTRY_AR`, and the build exits 0 on all
+   forty gates. **Bill:**
+   `content-drafts/verdicts/2026-12-13-entreculturas-spanish-in-july-english-in-october-cell7-bill.md`.
+
+**THE ONE THING WORTH CARRYING OUT OF THIS RUN, BECAUSE IT HAPPENED TWICE IN THREE HOURS ON TWO
+UNRELATED PIECES: AN INSTRUMENT THAT FLATTENS A DOCUMENT CANNOT REPORT A BOUNDARY, AND BOTH TIMES IT
+REPORTED A RELATION THE DOCUMENT DOES NOT CONTAIN.** On the Education Above All row, a tag-stripped
+reading put `As of December 31, 2024` twenty-four characters before the words `Our Impact` and the
+markup puts it *inside* the block above, closing it exactly as the other four markers close theirs — so
+the served text reported an adjacency that only exists once the elements are gone, and the five blocks
+are templates the page opens on demand, which means in the RENDERED page that marker is never beside the
+summary at all. On the Sierra Leone row, the same class in the other direction: an Arabic word chosen
+for a PDF `stream` that reads as a table, in a piece whose own argument is about what a flattened search
+cannot see. **#163's family at its third and fourth address in one week**, after a table parser blind to
+a cell attribute and a search box that answers *no results* to a control query. *The brief for the
+Education Above All row required two readings of every HTML register; cell 2 ran one and wrote the
+annotation from it, so the repair is the brief executed rather than a new rule.*
+
+**AND A SECOND THING, SMALLER AND IMMEDIATELY USEFUL: a rail cap read in the direction that COSTS.** The
+Sierra Leone cell-5 verdict's first draft said *nothing in this row's rail set is at the cap of six*,
+written before the count was run. **Two of its four targets are at the cap** — `sierra-leone-tsc-teacher-matching`
+and `sierra-leone-sleic-outcomes`, room 0 each — and the row survives only because the other two hold
+five slots between them and no other held row wants any of the four. *The standing sentence says a rail
+cap is a property of the board on the day; what the day added is that it is also a property nobody can
+infer from how old or how well-linked a target looks.*
+
+**AND THE COUNTING INSTRUMENT ITSELF WAS WRONG BY ONE AND WAS CAUGHT BY A CONTROL.** The obvious way to
+lift a frontmatter block — `s.split('---', 2)[1]` — returned **70** approved pieces where
+`grep -l '^approved: true'` returns **71**, because `2026-07-07-netherlands-doorstroomtoets.md` carries a
+literal `---` INSIDE its frontmatter and the split truncated it. Repaired by finding the two LINES that
+are exactly `---`, which also surfaced two draft files with no frontmatter at all being read as rows.
+Both were then checked by name against the affected rail set and neither claimed any of it. *A parser
+that silently drops a row is 2026-12-02's wrong-population lesson one directory further in, and this one
+dropped it from the APPROVED side, which is the side the inbound limb reads.*
+
+**THE RUN'S OWN MEASUREMENTS.** `run_envelope.py` answered at **09:00Z**, so `gh api` was still
+authenticating then; the API-dependent reads were done early by habit and none was needed after. **Three
+commits, one per cell, each pushed before the next cell opened** (ruling #96). **`qa_register_shape` was
+run before every commit that touched a hand-maintained table — three runs, CLEAN every time** — under
+the 2026-11-28 binding. **`qa_pair_frontmatter` CLEAN twice**, and **one full `npm run build`, exit 0 on
+all forty gates with `build_job_gates` CLEAN on all twelve**, with the newly collected pair HELD and
+**zero files in `dist` carrying its slug.**
+
+**WHAT IS NEXT, in the order a run should take it.**
+
+1. **Edition 09 row 3's CELL 6**, the Verifier — owed to a run that is **neither cell 2's nor cell 3's**,
+   and prudently not this run's either, which has now read that piece closely at cell 5. **It carries one
+   named duty beyond its rubric: a THIRD reading of the sector plan's 621-byte cover content stream**,
+   whose show-text count went from two to five at one desk and now stands at two readings agreeing on
+   five. *A figure that has moved should be the last figure a verifier moves.* **And #28b's provisional
+   Arabic rendering of `Moinina David Sengeh` is live**: if any reachable register authorises a form of
+   it, cell 6 should say so.
+2. **Edition 09 row 4's CELL 4**, the Arabic composition — free to any run. **A superseding block is
+   appended to its draft** naming the five things cell 3 changed, because a composition run reads the
+   hand-off before the body and cell 2's hand-off describes a finding that is no longer this piece's.
+   *The Sierra Leone row spent a whole cell-5 item on an Arabic body composed faithfully against guidance
+   that had moved; this is the same cost paid one cell earlier for the price of a paragraph.*
+3. **Edition 08's seven rows all stand at 7 of 8 and their window opens 2026-12-14**, so the next run
+   after midnight Dubai has seven flag-ready rows and a floor of one. **Each flip must re-count its rails
+   from disk on the day.**
+4. **Edition 09 rows 1 and 2 both stand at 7 of 8 owing nothing but their flags, barred until
+   2026-12-21.** Row 2's cell-7 bill predicts its flip at **+2 and not +4**, because `topic/statistics`
+   crosses the facet floor for whichever of four held pieces flips first and two of the four are
+   Edition 08 rows a week ahead of it.
