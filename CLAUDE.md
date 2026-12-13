@@ -701,12 +701,29 @@ Read on every run, in this order:
    `2026-11-26-uae-pisa-2025-all-three-lists` on 2026-11-28 — **two pieces served that day** — and
    `2026-11-27-thailand-pisa-2025-fourth-list` and `2026-11-26-qatar-pisa-2025-two-of-three` on 2026-11-27
    and `2026-11-26-jordan-pisa-2025-counts-from-2022` and `2026-11-26-pisa-2025-three-lists-of-risers` on
-   2026-11-26 — **so the directive's floor of one a day has been met on all SEVEN days this edition has
-   existed, and exceeded on THREE of them — the last of those three by serving THREE.** Edition 06 stands at
-   **16 of 6 — THE FLOOR EXCEEDED BY TEN, THE
-   DIRECTIVE'S TARGET OF SEVEN PASSED BY NINE, AND THE SIXTEENTH SHIPPED ON 2026-12-06, THE LAST DAY OF THE
-   WINDOW, SO EVERY ONE OF THE EDITION'S ELEVEN DAYS SERVED AT LEAST ONE PIECE AND THE WINDOW CLOSES WITH
-   THE BOARD NOT EMPTY** — *(it read `15 of 6 … THE FIFTEENTH SHIPPED ON 2026-12-05 WITH ONE DAY OF WINDOW
+   2026-11-26. **EDITION 06's AND EDITION 07's COUNTS ARE IN THEIR OWN SECTIONS OF `_STANDING_LEDGER.md`,
+   WHICH IS WHERE THE RUN THAT SHIPS A PIECE MOVES THEM, AND THIS SENTENCE NAMES NEITHER — WHICH IS THE
+   REPAIR THE 2026-12-14 WEEKLY REVIEW MADE AFTER FINDING BOTH OF THIS PARAGRAPH'S COUNTS WRONG AT ONCE AND
+   DISAGREEING WITH EACH OTHER.** *(It read `the floor of one a day has been met on all SEVEN days this
+   edition has existed, and exceeded on THREE of them` and, eleven lines below it, `16 of 6 … THE SIXTEENTH
+   SHIPPED ON 2026-12-06 … EVERY ONE OF THE EDITION'S ELEVEN DAYS`. **Both are wrong and they are wrong
+   about the same quantity in the same paragraph.** Derived at the review with the prescribed form over
+   every `edition: 6` file: **17 pieces on 12 distinct days**, the window being the eleven days 26 November
+   to 6 December, **all eleven served**, the floor **exceeded on FOUR** of them — three days of two and one
+   day of three — and the **seventeenth, `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal`, shipped
+   2026-12-07, a day OUTSIDE the window.** The seven-and-three clause is a fossil of 2026-11-28 and had been
+   false for sixteen days; the sixteen-of-six clause went false on 2026-12-07 and no run moved it in the
+   seven days since, although the ledger's own count line moved to 17 that same morning. **#135's shape with
+   no gate in it: one paragraph held two statements of one quantity, each internally tidy, disagreeing with
+   each other by four days and by one ship, and nothing reads this prose at all.** And the cause is the
+   09-27 amendment's own general form pointed at the maintenance rule three paragraphs below: that rule
+   enumerates THREE things this line owes — the ledger's name, the in-flight row, the last ship — and a
+   count of an edition's shipped pieces is **none of the three**, so it was nobody's. *The seventeenth
+   correction of the in-flight clause stopped it naming an operand the work can move; these two counts sat
+   beside it, naming operands the work moves daily, and the correction did not reach them because the rule
+   did not list them. The repair is not a fourth and fifth member of the list — that is the drift's next
+   home — it is to stop carrying the number here at all.*)* *(The superseded reading follows as history and
+   is correct as the record of what this line said. It read `15 of 6 … THE FIFTEENTH SHIPPED ON 2026-12-05 WITH ONE DAY OF WINDOW
    LEFT AND THAT DAY COVERED BY THE ONE ROW THAT OWES ONLY ITS FLAG` until the 2026-12-06 morning content
    run, and the count line has now moved on ELEVEN of the edition's eleven days; it read `14 of 6 … THE
    FOURTEENTH SHIPPED ON 2026-12-04 WITH TWO DAYS OF WINDOW LEFT AND BOTH OF THEM COVERED BY THE TWO ROWS
@@ -745,11 +762,22 @@ Read on every run, in this order:
    #144**: the standing rule below has its predicate on the ledger's NAME, the named file never stopped
    being live, so the rule stayed green over a sentence whose other three claims had gone wrong. A
    maintenance rule attached to a sentence licenses the whole sentence.)* The
-   registry is **six editions in `web/src/lib/editions.ts`, Edition 06 `current` and `hasOpenEdition` TRUE**
-   since 2026-11-26. *(It read five, all `closed`, `hasOpenEdition` false from 2026-10-13, and that was the
-   whole argument for option B — B was the only option the operation could execute without a word from him,
-   and it was the option its own recommendation ranked third. The founder has now set the frame, so the
-   argument is spent rather than wrong.)* **Issue #13 is answered and closed**, by the plan file and on
+   registry is **`web/src/lib/editions.ts` itself, and this sentence names no count of its rows and no row's
+   status, because both are read in six seconds from the file and are gated — `qa_selector_coverage` limb 1
+   reds when the `current` edition holds exactly one approved piece and limb 2 when it holds none, so a
+   registry that disagrees with the corpus cannot reach a reader.** *(It read **six editions … Edition 06
+   `current` and `hasOpenEdition` TRUE since 2026-11-26** until the 2026-12-14 weekly review, and it was
+   wrong by a whole edition for six days: Edition 07's row went in at `status: 'current'` with Edition 06 to
+   `'closed'` on **2026-12-08**, in the flip commit of that edition's first two pieces, exactly as the plan
+   requires — so the file has held **seven** rows since, and the line in `CLAUDE.md` that describes it did
+   not move. **This is the second count in one paragraph that the review found stale on the same morning,
+   and it has the same cause: the maintenance rule below lists three things and a registry row is not one of
+   them.** The repair is the same one — point at the derivation, carry no number. A registry row's status is
+   the one operand in this paragraph that has a gate on it, and quoting it in prose was buying nothing and
+   owing maintenance.)* *(And before that it read five, all `closed`, `hasOpenEdition` false from 2026-10-13,
+   which was the whole argument for option B — B was the only option the operation could execute without a
+   word from him, and it was the option its own recommendation ranked third. The founder has now set the
+   frame, so the argument is spent rather than wrong.)* **Issue #13 is answered and closed**, by the plan file and on
    2026-11-26; a frame arriving later still supersedes the file for pieces after it (#41). `content-drafts/_EDITION_05_STATUS.md` is now **the closed-edition record** —
    5 KB, read to answer a question about what happened, never to plan a day. Its 194 KB working ledger was archived on 2026-10-16 under standing-queue
    item 9, because this list had spent three days telling every run to read a shipped wave's history
@@ -759,7 +787,21 @@ Read on every run, in this order:
    names anything but the live one it is stale and the run that notices fixes it. **WIDENED FROM ITS NOUN
    TO ITS SENTENCE ON 2026-11-15 UNDER #144:** this line owes three things, not one — the **live ledger's
    name**, its **current in-flight row with its open-cell count**, and the **date and slug of the last
-   piece to ship** — and a run that finds any one of the three wrong fixes all three. The ship date is
+   piece to ship** — and a run that finds any one of the three wrong fixes all three.
+   **NARROWED AGAIN ON 2026-12-14 BY THE WEEKLY REVIEW, AND THE NARROWING IS A CONTRADICTION THIS RULE WAS
+   IN WITH THE CLAUSE IT GOVERNS: the second of the three is STRUCK.** Item 4's clause above was corrected
+   seventeen times for naming a row, a cell and a count, and the seventeenth correction removed all three in
+   so many words — *it names NO COUNT OF ROWS AND NO CELL OF ANY ROW* — while this rule went on demanding
+   *its current in-flight row with its open-cell count* from the same sentence. **For eight days the rule
+   and its subject asked for opposite things, and a run executing the rule literally would have
+   re-introduced exactly what seventeen corrections had removed.** So the line owes **TWO** things: the live
+   ledger's NAME, and the date and slug of the last piece to ship — both facts about the past, neither
+   movable by work in flight. **And the two counts this rule never listed are struck from the clause rather
+   than added to the rule**, for the 09-27 amendment's own stated reason: when a rule fixes a drift by
+   enumerating the places to touch, *the enumeration is the drift's new home*, so a four- and five-member
+   list would simply be a bigger thing to maintain. *A maintenance rule that contradicts the sentence it
+   maintains is worse than one that is merely short: the short rule leaves a claim unchecked, and this one
+   licensed a repair that undoes a repair.* The ship date is
    derivable but **not from frontmatter** — it is the commit that introduced `approved: true`
    (`git log -S'approved: true' --diff-filter=AM -- <file>`), which returns **2026-11-09** for
    `bahrain-bqa-five-cycles`. **AMENDED 2026-12-04, AND THE AMENDMENT IS A TIMEZONE: that command prints the
