@@ -70,6 +70,14 @@ flags** — Edition 07 to `'closed'`, Edition 08 to `'current'`, never one piece
 stand at 7 of 8 with stills and cards on disk; the opening was rehearsed twice on a real worktree and builds
 green at 222 → 228.
 
+**And this review built that commit a third time, as ONE unit, against the tree it had just pushed** — flip,
+registry move and **the four reciprocal rails**, in one throwaway worktree at `77b3571`: `npm run build` exit 0,
+**zero red gates**, sitemap 222 → 228 at exactly the +6 predicted, `qa_body_links` clean at 146 approved pages.
+**The 12-13 rehearsal priced the inbound bill and called it un-pre-payable, which is true — and not one of its
+four trees wrote a single rail**, so the cost was named and never discharged. It is discharged now, and the
+gate is green. *A rehearsal that stops at the gate it predicted is a rehearsal of the prediction.* The
+worktree was removed; the real tree was clean and at `origin/main` either side.
+
 **This review deliberately did not flip them.** Two content runs are scheduled into this Dubai day whose
 only job is content, the opening is a paste, and spending a review's envelope on a content run's job is how
 the 2026-11-08 review lost its bet, its gate ratio, its team decision and its review document.
