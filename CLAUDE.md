@@ -928,7 +928,12 @@ translated. Nothing ships without clearing the Editor's five-test rubric in writ
   consecutive reading — and wall clock now explains 50% of the variance in turns (r = 0.71), up from 41%
   (r = 0.64), because three long high-turn runs landed at one end of the scatter.** The clock has still
   ended NO run: the longest is **84 min** (2026-10-01) against a budget that was 90 then and is 180 now,
-  and **only 2 of 61 runs have ever exceeded 66 minutes.** That last figure is the one item 172 turns on —
+  and **only 2 of 61 runs have ever exceeded 66 minutes** *(re-read 2026-12-14 at the weekly review over 67
+  rows: **3 of 67**, the longest still 84 min, cap deaths still FIVE and all at exactly 181, and the burn
+  rate's 1.82–5.37 span UNMOVED for a third consecutive reading while wall clock now explains **58%** of the
+  variance in turns, r = 0.76, up from 50% and 41%. **Since the 400-turn raise: nine runs, 101 to 237 turns,
+  median 211, and SIX OF THE NINE past the old cap of 181** — the raise is load-bearing and the top of the
+  range is 59% of it, so there is headroom now where there was none at the first reading)*. That last figure is the one item 172 turns on —
   the agent step's API credential dies at 66 minutes, and the 2026-11-29 run's stated cause, *before
   2026-11-26 no run outlived the credential*, is **FALSE**: 2026-10-01 outlived it by eighteen minutes and
   nothing noticed, because that run made no API call in its second hour. **The exposure is 59 days old, not

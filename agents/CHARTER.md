@@ -88,6 +88,30 @@ number this paragraph still owns is the human-readable Dubai clock-time column a
 from the figures in this sentence. *A literal is a measurement that has stopped being taken.*
 
 
+**2026-12-14 (weekly review) — BOTH ENDS OF THE BAND BROKE IN ONE WEEK, AND THE FLOOR IS THE ONE THAT
+MATTERS, BECAUSE IT FALSIFIES A CLAIM THAT HAD HELD FOR NINETY-THREE RUNS.** Re-measured by
+`--observe-turns` from `gh run list`: **101 scheduled runs, 0.91–23.53 h late, median 6.94 h — and ONE
+inside four hours.** The sentence *still ZERO inside four hours*, carried and re-earned at five consecutive
+reviews and true across 93 runs, is **now false by one**, and the ceiling has gone **10 h 55 m → 23 h 33 m**
+in a fortnight, which is not a drift but a doubling. *(These figures are the dated record of this reading.
+The live band is `agents/stats/cron-band.json` and the live clock column is `--cadence`; paste nothing.)*
+**What follows for planning is unchanged in direction and sharper in degree: the cron is not a start time,
+and it is now not even a start DISTRIBUTION a run can plan against.** This review's own run began **14.7 h
+late, at 00:03 Dubai on the Monday**, which put the weekly review on the first day of the next edition's
+window rather than the last day of the one it was reviewing — a difference the schedule decides and the
+review cannot. *A cadence whose lateness spans a full day has stopped being a delay and become a
+reassignment: the run that opens is the run that gets the day, whichever day that turns out to be.*
+
+**AND THE TURN AXIS, READ THE SAME MORNING OVER 67 ROWS, SAYS THE 400-TURN RAISE IS STILL LOAD-BEARING AND
+IS NO LONGER TIGHT.** Since the envelope went `--max-turns 181 → 400` on 2026-11-26: **nine runs, turns 101
+to 237, median 211 — and SIX OF THE NINE are past the old cap of 181**, so two thirds of the operation's
+work in the last fortnight could not have been delivered under the old envelope. The top of the range is
+**237, which is 59% of the new cap** against 55% at the 11-29 reading, so the headroom is real rather than
+nominal. **Cap deaths remain FIVE, all at exactly 181, none since 2026-11-21**; the clock has still ended
+none, the longest run on record is **84 of 180 minutes**, and **three of 67 runs have now outlived the
+66-minute API credential**, up from two of 61 — the exposure item 172 names is widening by about one run a
+fortnight, and this run paid it no attention only because it did every API read in its first twenty minutes.
+
 **2026-11-29 (weekly review) — THE CEILING MOVED FOR THE FIFTH CONSECUTIVE WEEK, AND THIS TIME THE COLUMN
 BESIDE IT WAS DELETED RATHER THAN RECOMPUTED.** Re-measured from `gh run list`: **86 scheduled runs,
 4.23–10.55 h, median 6.54 h, still ZERO inside four hours** *(daily n=75, 4.23–10.55 h, median 6.60;
