@@ -437,6 +437,45 @@ time. Its cells are unchanged and its record below stands.
 
 ## Edition 07 (China) · 7 to 13 December 2026 · founder directive of 2026-11-26
 
+> **CLOSED AT THE 2026-12-14 WEEKLY REVIEW. The window ran its seven days, every one of them served, and
+> the edition finished at EIGHT against a floor of six and a target of seven.** The registry row moves from
+> `'current'` to `'closed'` in the same commit that makes Edition 08 `'current'` — not here, and not alone:
+> `qa_selector_coverage` limb 2 reds on a registry with no `current` edition, so closing this row before
+> Edition 08's first pair is flipped would red the build on the opening day. *The ledger closes an edition
+> with a sentence; the registry closes it with a commit, and the commit has a precondition this sentence
+> does not.* **Nothing of this edition is left on the board** — the review re-derived it from disk rather
+> than reading the count line below: `grep -l '^edition: 7'` over `web/src/content/articles` returns eight
+> files and `approved: true` is in all eight, so there is no held `edition: 7` row anywhere. **The review
+> re-derived the ONE number this edition kept a running total of, over the POPULATION instead of over the
+> last sentence that quoted it, and the total is wrong by three.** Every artefact of the last five days
+> carries an ordinal — *the fourth such ship and the first in Edition 07*, then the fifth and second, the
+> sixth and third, the seventh and fourth, **the eighth** — and each was computed by adding one to the
+> sentence before it. Measured at the review with the prescribed form over all **71** served pieces, both
+> clocks, one file at a time: **ELEVEN are two-clock ships, not eight, and SEVEN of this edition's EIGHT
+> are** — every piece but `2026-12-08-china-ai-literacy-framework-two-warnings`.
+>
+> | the three the running count never held | UTC | Dubai |
+> |---|---|---|
+> | `2026-05-25-bo-teacher-chalk` — **Edition 01, this publication's FIRST piece** | 2026-05-25 | 2026-05-26 |
+> | `2026-12-05-china-seven-penalties-one-clause-later` — **Edition 07's first** | 2026-12-07 | 2026-12-08 |
+> | `2026-12-05-hong-kong-enrolment-one-level-crosses` — **Edition 07's second** | 2026-12-07 | 2026-12-08 |
+>
+> **The cause is a denominator and it is written down in the sentence that started the series:** the
+> 2026-12-04 reading measured *3 of EDITION 06's 14 served pieces*, which is correct and is scoped to an
+> edition; the next ship called itself *the fourth such ship* and silently rescoped the same number to the
+> corpus. **So the opening pair of this very edition was uncounted by the run that shipped it and by the six
+> runs after it, and the publication's own first piece has been uncounted since May.** *#57, earned by this
+> operation on its own bookkeeping for the sixth week running: count against the population, never against
+> yesterday's number — and an ordinal is yesterday's number with one added, which is the most convincing
+> form a wrong count can take, because it is arithmetically perfect at every step.* **Every published date
+> remains the Dubai one and not one of the eleven is wrong on the page** — what was wrong is only the count
+> of them, which is the same split the 2026-12-04 timezone amendment found: the artefacts were right and the
+> instruction for checking them was not. **And the editorial fact underneath it is the sharper one: 7 of 8
+> against Edition 06's 3 of 17.** *That is not drift in a clock, it is the cadence band drifting later —
+> recorded at six consecutive readings in the CHARTER — and the consequence is structural rather than
+> clerical: an edition shipped by runs that open in the Dubai evening has most of its flags land after Dubai
+> midnight, so a run reading its own ship date off `--date=short` will mis-date most of an edition.*
+
 **Count: Ed07 8 of 6 shipped — THE FLOOR EXCEEDED BY TWO, THE DIRECTIVE'S TARGET OF SEVEN PASSED BY ONE,
 AND THE EIGHTH SHIPPED ON 2026-12-13, THE LAST DAY OF THE WINDOW, SO EVERY ONE OF THE EDITION'S SEVEN
 DAYS SERVED AT LEAST ONE PIECE AND THE WINDOW CLOSES WITH NO EDITION 07 ROW LEFT ON THE BOARD.**
@@ -779,6 +818,54 @@ rail table stale is a ship.
 
 ---
 
+### THE RE-COUNT MONDAY WAS TOLD TO TAKE WAS TAKEN — 2026-12-14, 00:2x DUBAI, BY THE WEEKLY REVIEW, THE DAY'S FIRST RUN
+
+**The rehearsal above asked for a re-count of the rail cap from disk ON THE DAY and said nothing here may
+be trusted without it. The day arrived four minutes after this run opened, no ship has happened since the
+rehearsal, and the re-count returns the rehearsal's arithmetic intact — plus one thing the rehearsal did
+not claim and could not: NO SINGLE DECISION ANY RUN CAN MAKE THIS WEEK CAN STRAND ANY HELD ROW.**
+
+**Measured over the `related:` blocks of all 81 English source files, 71 approved and 10 held, room read as
+`6 − the target's own outbound count`:**
+
+| | figure |
+|---|---|
+| held rows | **10** — eight Edition 08, two Edition 09 |
+| rails in the collection | **403** |
+| rails naming a HELD slug | **ZERO** — the gate dependency is empty, so the ten can flip in any order |
+| rails resolving to nothing | **ZERO** |
+| held rows with **no** permissible reciprocal target | **ZERO** — the thinnest hold **two** |
+
+**The thinnest rows are `brazil-alfabetiza-four-dead-links` (australia-naplan room 2, netherlands-doorstroomtoets room 1) and `peru-umc-named-and-refused` (nz-ncea room 4, uruguay-eduia room 1), at two permissible targets each, against `qa_body_links`'s inbound minimum of ONE.** Three targets are
+wanted by more rows than they have room for and **not one of the three can strand anybody**, which is the
+finding and is stronger than the 12-11 adversarial reading:
+
+| contested target | room | wanted by | what happens if it is spent |
+|---|---|---|---|
+| `2026-05-31-uruguay-eduia-lab-ceibal` | **1** | argentina, peru-umc | peru-umc drops 2 → 1 and still pays, on nz-ncea at room 4 |
+| `2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter` | **1** | jamaica, colombia-icfes | both hold 3 and 4 targets; either can pay elsewhere |
+| `2026-09-19-egypt-baccalaureate-published-first` | **2** | costa-rica, colombia-icfes, dominican-republic | three wanters, two slots, and all three hold 5, 4 and 6 targets |
+
+***A rail cap is a property of the board on the day — and on THIS day the board has slack in every
+direction, which is the first time this operation has been able to say so.*** The 12-07 and 12-12 gates
+each had to DECLINE a slot with room in it to protect a named row's last target; this board needs no such
+payment, because eight rows were commissioned with rails pointed at shipped slugs and the 12-13 rehearsal
+chose the opening pair's four reciprocals to leave the thin rows their own. **The standing write-down
+mechanism still applies** — a flip records the slots it did not spend — **but there is nothing to protect:
+no held row on this board holds fewer than two permissible targets, so no run this week can make a decision
+that reds `qa_body_links` for a later one.** *Which is worth stating in the affirmative exactly once,
+because the four artefacts before it all had to state the opposite.*
+
+**What Monday still owes after this re-count is three things, not four:** the publish gate in writing, the
+raw-bytes and figure checks each row's cell 8 names, and the registry move — Edition 07 to `'closed'` and
+Edition 08 to `'current'` **in the same commit as the first pair's flags**, because `qa_selector_coverage`
+limb 2 reds on a registry with no `current` edition and limb 1 reds on a `current` edition holding exactly
+one approved piece. **The review confirms, by looking rather than by quoting:** the Edition 08 cover exists
+at `web/public/covers/edition-08.svg`, the canonical registry literal is the single `ts` block in this
+section, all **eight** Edition 08 rows stand at 7 of 8 with still and og card on disk for every one, and a
+full `npm run build` on this tree exits **0 on all forty gates** at 222 sitemap URLs, matching the live
+origin's 222 exactly.
+
 **THE RAIL BOARD WAS MEASURED ADVERSARIALLY ON 2026-12-11 BY THE EVENING CONTENT RUN, AND THE RESULT IS
 THE ONE THING THE SEVEN SHIPPING RUNS NEED AND NONE OF THEM SHOULD HAVE TO RE-DERIVE: AS THE BOARD STANDS,
 EVERY HELD ROW CAN PAY ITS RAIL BILL IN EVERY POSSIBLE SHIP ORDER.** The standing doctrine is that *a rail
@@ -960,6 +1047,21 @@ publication's subject, and it is the frame to brief against rather than a coinci
 
 
 ## Edition 09 (special and sponsored education programmes; Entreculturas the highlight) · 21 to 27 December 2026 · founder directive of 2026-11-26
+
+> **READ AT THE 2026-12-14 WEEKLY REVIEW, AND WHAT THIS EDITION OWES ITS LEAD-IN WEEK IS ONE ASSET AND ONE
+> SLATE.** The lead-in week is 14 → 20 December, the same seven days Edition 08 is shipping in. **Owed: the
+> Edition 09 cover.** `web/public/covers/` holds `edition-01.svg` through `edition-08.svg` and no ninth — and
+> the cover is not an opening-day asset, it is an opening-COMMIT asset, because `qa_composition` limb 2
+> asserts that the inlined cover's kicker fill equals the registry `accent` and the registry row cannot be
+> composed until the cover's `.kick` rule and ground rect exist to be read off. *The 12-06 review guessed an
+> accent and the gate caught it; the 12-13 rehearsal read one and the gate agreed. The difference is whether
+> the SVG exists first.* **Also owed, by Thursday 2026-12-24 under the plan's recon rule: the Edition 10
+> slate** (UAE, Abu Dhabi focus), nine candidates with two primary registers each — and that edition already
+> holds a row, `2026-11-22-abu-dhabi-irtiqaa-biennial-yield`, parked at 2 of 8 since 2026-11-25 with the
+> Editor's return on file, which the founder directive names as Edition 10's first piece. **Not owed and
+> already held: the slate** (nine candidates, 2026-12-12, five days early) **and four rows**, two of them at
+> 7 of 8 with stills and cards on disk. *An edition whose floor is a third met nine days before it opens is
+> the directive's three-in-flight rule paying for itself rather than being obeyed.*
 
 **Count: Ed09 0 of 6 shipped. The window opens Monday 2026-12-21 and NO PIECE HERE MAY SHIP BEFORE IT.** The
 eight cells are unchanged. **Opened on paper by the 2026-12-12 morning content run, nine days before the window**,
