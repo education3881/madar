@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-11",
+ "observed": "2026-12-13",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -660,11 +660,43 @@
     "2026-12-07-china-preschool-records-thirteen-grounds:en",
     "2026-12-07-china-preschool-records-thirteen-grounds:ar"
    ],
-   "observed": "2026-12-07",
-   "status": null,
-   "note": "TimeoutError",
-   "ctype": "",
-   "state": "unreached"
+   "observed": "2026-12-13",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:666",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "《办法》分为总则、学籍建立、学籍变动、保障措施、附则五章，共27条",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "此外，对2—3岁在园幼儿信息管理，明确“参照本办法管理”",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "为贯彻落实《教育强国建设规划纲要（2024—2035年）》",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "http://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/s5987/202611/t20261109_1457659.html",
@@ -969,11 +1001,69 @@
     "2026-12-07-china-preschool-records-thirteen-grounds:en",
     "2026-12-07-china-preschool-records-thirteen-grounds:ar"
    ],
-   "observed": "2026-12-07",
-   "status": null,
-   "note": "TimeoutError",
-   "ctype": "",
-   "state": "unreached"
+   "observed": "2026-12-13",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "cjk:1792",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "我国学前三年毛入园率已经达到92%，实现了基本普及",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "经过实施四期学前教育行动计划",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "要求提高学前教育信息化管理水平",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "2—3岁幼儿在园信息参照管理，与学前教育法保持一致",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "《办法》坚持问题导向与规范发展，围绕学前儿童学籍管理，主要规定了五个方面内容",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "CITED FOR THE DIFFERENCE THE BODY REPORTS: this page, explaining Article 22, prints the principle as",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "while the Measures print",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "http://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261109_1457665.html",
@@ -2512,6 +2602,30 @@
    "state": "confirmed"
   },
   {
+   "url": "https://d3pugrm67vf9n7.cloudfront.net/wp-content/uploads/2024/12/30100348/memoria-FyA-web-2023-ES.pdf",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://d3pugrm67vf9n7.cloudfront.net/wp-content/uploads/2025/10/15120856/MEMORIA-FEDERATIVA-2024-Digital_SP.pdf",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
    "url": "https://dailynewsegypt.com/2026/08/16/egyptian-education-ministry-secures-ibo-approval-for-new-baccalaureate-curricula-ahead-of-183-day-academic-year/",
    "pieces": [
     "2026-09-19-egypt-baccalaureate-published-first:en",
@@ -3405,6 +3519,18 @@
    "state": "confirmed"
   },
   {
+   "url": "https://feyalegria-static.s3.us-east-1.amazonaws.com/memoria/memoriaFIFYA025-Espanol.pdf",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
    "url": "https://github.com/fergal-turner/2025_SCUK_SLEIC_Results",
    "pieces": [
     "2026-08-28-sierra-leone-sleic-outcomes:en",
@@ -4085,6 +4211,124 @@
    "note": "HTTPError",
    "ctype": "",
    "state": "walled"
+  },
+  {
+   "url": "https://issuu.com/47659/docs/memoriafifya2012",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2507",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "memoriafifya2012",
+     "verdict": "found",
+     "form": "slug",
+     "forms": [
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "COUNTERFEIT"
+    },
+    {
+     "token": "text/html; charset=utf-8",
+     "verdict": "absent"
+    },
+    {
+     "token": "Skip to main content",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Transform any piece of content into a page-turning experience",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Fullscreen Sharing",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Deliver a distraction-free reading experience with a simple link",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "publicationTitle",
+     "verdict": "absent"
+    },
+    {
+     "token": "Memoria FIFyA - 2012",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Published on Jun 10, 2021",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Federación Internacional de Fe y Alegría",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "no word of its report does",
+     "verdict": "absent"
+    },
+    {
+     "token": "Published on Feb 1, 2022",
+     "verdict": "absent"
+    },
+    {
+     "token": "memoriafifya2013-espanol",
+     "verdict": "absent"
+    },
+    {
+     "token": "ولا كلمةَ من تقريره تبلغها",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://jakartaglobe.id/tech/indonesia-introduces-ai-and-coding-to-59000-schools-nationwide",
@@ -10008,6 +10252,401 @@
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://www.feyalegria.org/cifras",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:11589",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Compania de Jesus",
+     "verdict": "absent"
+    },
+    {
+     "token": "Compañía de Jesús",
+     "verdict": "absent"
+    },
+    {
+     "token": "Memorias (2012 - 2024)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "memorias-grid-titulo",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2025/10/15120856/MEMORIA-FEDERATIVA-2024-Digital_SP.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2024/12/30100348/memoria-FyA-web-2023-ES.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Cada año compartimos un avance del camino recorrido",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "con el fin de dar a conocer y difundir la labor que hacemos en 23 países",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "23 national directors",
+     "verdict": "absent"
+    },
+    {
+     "token": "Director de Fe y Alegría España-Entreculturas",
+     "verdict": "absent"
+    },
+    {
+     "token": "actualidad.feyalegria.org/cifras#memoria-federativa",
+     "verdict": "absent"
+    },
+    {
+     "token": "Federación Internacional Fe y Alegría",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "ثلاثةً وعشرين مديرًا وطنيًّا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.feyalegria.org/coordinacion-general",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2659",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Coordinación General",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "A TWO-BYTE MOVE WITH NO CHANGE OF DOCUMENT, so the length is a property of the fetch",
+     "verdict": "absent"
+    },
+    {
+     "token": "Nuestro Coordinador General de la Federación Internacional de Fe y Alegría es el principal animador, representante legal",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Nuestro Coordinador General de la Federación Internacional de",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "es el principal animador, representante legal e institucional del Movimiento a nivel global",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "organismos internacionales, la Compañía de Jesús, otras congregaciones religiosas, la Iglesia y los Estados",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Compañía de Jesús",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "تحرُّكُ بايتَين بلا تغيُّرِ وثيقة، فالطولُ خاصّةٌ من خواصّ الجَلب",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "Junta Directiva",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Consejo de Direcciones Nacionales",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.feyalegria.org/estadisticas",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1260",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Datos y un nuevo plan marcarán el rumbo del Movimiento",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "El 22 de octubre, en el marco del Congreso de Lima, el Consejo de Direcciones Nacionales dedicó una jornada a dos temas",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "INICIO > ACTUALIDAD > ESTADISTICAS",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.feyalegria.org/organigrama",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2592",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Dani Villanueva SJ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Coordinador General",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Fe y Alegría Internacional",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "Director Nacional",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Compañía de Jesús",
+     "verdict": "absent"
+    },
+    {
+     "token": "Martín Iriberri, SJ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Director de Fe y Alegría España-Entreculturas",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Director de <strong>Fe y Alegría</strong> España-Entreculturas",
+     "verdict": "absent"
+    },
+    {
+     "token": "España-Entreculturas",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Calle 35 # 21-19 La Soledad, Bogotá, Colombia",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Calle 35 # 21-19 La Soledad, Bogotá,<br>Colombia. CP: 110311",
+     "verdict": "absent"
+    },
+    {
+     "token": "Calle 35 # 21-19 La Soledad, Bogotá",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Colombia. CP: 110311",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Copyright © 2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Copyright 2026",
+     "verdict": "absent"
+    },
+    {
+     "token": "<p>Copyright &copy; 2026 Federación Internacional <strong>Fe y Alegría</strong></p>",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.feyalegria.org/quienes-somos",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2675",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Promovido por la Compañía de Jesús",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Fe y Alegría es un Movimiento Internacional de Educación Popular y Promoción Social, promovido por la Compañía de Jesús ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "<p><strong>Fe y Alegría</strong> es un Movimiento",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1518728/full",

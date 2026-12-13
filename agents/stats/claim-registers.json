@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-11",
+ "observed": "2026-12-13",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -172,10 +172,11 @@
     "2026-12-07-china-preschool-records-thirteen-grounds:en",
     "2026-12-07-china-preschool-records-thirteen-grounds:ar"
    ],
-   "observed": "2026-12-07",
-   "archived": null,
-   "archive_note": "archive error: timeout",
-   "state": "archive-unknown"
+   "observed": "2026-12-13",
+   "archived": true,
+   "snapshot": "2026-05-17",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "http://www.moe.gov.cn/jyb_xwfb/s271/202611/t20261109_1457665.html",
@@ -539,6 +540,31 @@
    "snapshot": "2026-03-27",
    "archive_note": "200",
    "state": "archived"
+  },
+  {
+   "url": "https://d3pugrm67vf9n7.cloudfront.net/wp-content/uploads/2024/12/30100348/memoria-FyA-web-2023-ES.pdf",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "archived": true,
+   "snapshot": "2025-01-20",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://d3pugrm67vf9n7.cloudfront.net/wp-content/uploads/2025/10/15120856/MEMORIA-FEDERATIVA-2024-Digital_SP.pdf",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
   },
   {
    "url": "https://dailynewsegypt.com/2026/08/16/egyptian-education-ministry-secures-ibo-approval-for-new-baccalaureate-curricula-ahead-of-183-day-academic-year/",
@@ -1045,6 +1071,17 @@
    "state": "archived"
   },
   {
+   "url": "https://feyalegria-static.s3.us-east-1.amazonaws.com/memoria/memoriaFIFYA025-Espanol.pdf",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://files.eric.ed.gov/fulltext/ED673992.pdf",
    "pieces": [
     "2026-07-16-australia-naplan-reset:en",
@@ -1336,6 +1373,18 @@
    "observed": "2026-11-26",
    "archived": true,
    "snapshot": "2024-11-25",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://issuu.com/47659/docs/memoriafifya2012",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "archived": true,
+   "snapshot": "2023-02-23",
    "archive_note": "200",
    "state": "archived"
   },
@@ -3709,6 +3758,71 @@
    "snapshot": "2026-08-07",
    "archive_note": "200",
    "state": "archived"
+  },
+  {
+   "url": "https://www.feyalegria.org/cifras",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.feyalegria.org/coordinacion-general",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.feyalegria.org/estadisticas",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.feyalegria.org/organigrama",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.feyalegria.org/quienes-somos",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-13",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
   },
   {
    "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1518728/full",

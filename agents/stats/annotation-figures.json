@@ -9791,6 +9791,266 @@
         "ar"
       ],
       "annotation": "the sources[] entry for Noticias, todas, the full news index"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "101,215",
+      "provenance": "A BYTE LENGTH of the served /cifras page, read direct from this runner on 2026-12-12 and re-read to the digit at cell 6 on 2026-12-13. A property of the fetch, stated as one. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Cifras, the page that holds the federation's annual reports"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "101,583",
+      "provenance": "A BYTE LENGTH of the same page served by the register's SECOND BACK END, actualidad.feyalegria.org/cifras, read direct on 2026-12-12 and re-read to the digit at cell 6. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Cifras, the page that holds the federation's annual reports"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "368",
+      "provenance": "AN ARITHMETIC DIFFERENCE between the two byte lengths above, computed at this desk and not read anywhere. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Cifras, the page that holds the federation's annual reports"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "15120856",
+      "provenance": "A PATH SEGMENT quoted from the href the /cifras grid gives the 2024 report, /uploads/2025/10/15120856/. A WordPress upload identifier read as a decimal by the digit boundary, not a quantity of anything. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Cifras, the page that holds the federation's annual reports"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "30100348",
+      "provenance": "A PATH SEGMENT quoted from the href the /cifras grid gives the 2023 report, /uploads/2024/12/30100348/. A WordPress upload identifier read as a decimal by the digit boundary, not a quantity of anything. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Cifras, the page that holds the federation's annual reports"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "58,471",
+      "provenance": "A BYTE LENGTH of the served /organigrama page, read direct on 2026-12-12 and re-read to the digit at cell 6 on 2026-12-13. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Organigrama, the federation's organisational chart"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "3,072",
+      "provenance": "A CHARACTER COUNT of /organigrama's served text by this operation's declared method - script, style and noscript removed, tags stripped, whitespace collapsed - reached independently at the drafting cell on 2026-12-12 and at cell 6 on 2026-12-13. A property of the reader as well as of the document, declared as one in the annotation itself. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Organigrama, the federation's organisational chart"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "3,094",
+      "provenance": "THE SAME COUNT BY A THIRD INSTRUMENT, the Arabic gate's of 2026-12-12, on the same bytes. Recorded because the spread between instruments is the annotation's own subject. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Organigrama, the federation's organisational chart"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "58,007",
+      "provenance": "A BYTE LENGTH of /coordinacion-general counted in BYTES, by the Arabic gate on 2026-12-12 and again at cell 6 on 2026-12-13. Cell 6 established that this and the 58,005 below are readings of byte-identical documents. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Coordinacion General, the page named for the post"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "58,005",
+      "provenance": "THE SAME FILE READ IN TEXT MODE with universal-newline translation, which loses one byte per CRLF; this page holds exactly two CRLF and the piece's other four HTML registers hold zero. A property of the READER, established at cell 6 on 2026-12-13 with the four zero-CRLF pages as its control. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Coordinacion General, the page named for the post"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "3,218",
+      "provenance": "A CHARACTER COUNT of /coordinacion-general's served text by the Arabic gate's third instrument of 2026-12-12, against 3,188 at this desk and at cell 6. Recorded as instrument spread. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Coordinacion General, the page named for the post"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "101",
+      "provenance": "A RULING NUMBER of this publication, #101, read as a quantity by the digit boundary (#114 clause 1). Not a figure at all.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Coordinacion General, the page named for the post"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "50,202",
+      "provenance": "A BYTE LENGTH of the served /quienes-somos page, read direct on 2026-12-12 and re-read to the digit at cell 6. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Quienes somos"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "3,217",
+      "provenance": "A CHARACTER COUNT of /quienes-somos's served text by the method named above, reached independently at the drafting cell and at cell 6. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Quienes somos"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "3,238",
+      "provenance": "THE SAME COUNT BY THE THIRD INSTRUMENT, the Arabic gate's of 2026-12-12. Recorded as instrument spread. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Quienes somos"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "1,672",
+      "provenance": "A CHARACTER COUNT of /estadisticas taken at this operation's OWN RESEARCH DESK on 2026-12-11, which the drafting cell could not reproduce and reports rather than smooths; this desk's figure and cell 6's are both 1,512. An observation about two readers of one document. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for Estadisticas"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "130,605",
+      "provenance": "A BYTE LENGTH of the Issuu product page for the 2012 report on a reading of 2026-12-11, against 130,636 on 2026-12-12 and at cell 6 on 2026-12-13. A property of the fetch, stated as one. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the Issuu address memoriafifya2012"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "130,635",
+      "provenance": "A BYTE LENGTH of the Issuu product page for the 2013 report on the reading of 2026-12-12; cell 6 read 130,642 on 2026-12-13, which is the same property of the fetch. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the Issuu address memoriafifya2012"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "134,788",
+      "provenance": "A BYTE LENGTH of the LONGEST of the eight Issuu product pages, the one for the 2020 report, measured at cell 6 on 2026-12-13 when all eight were opened. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the Issuu address memoriafifya2012"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "3,092",
+      "provenance": "A CHARACTER COUNT of that same 2020 page's served text, the largest of the eight, measured at cell 6 on 2026-12-13. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the Issuu address memoriafifya2012"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "163",
+      "provenance": "A RULING NUMBER of this publication, #163, read as a quantity by the digit boundary (#114 clause 1). Not a figure at all.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the Issuu address memoriafifya2012"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "8,388,325",
+      "provenance": "A BYTE LENGTH of the 2024 report PDF as served, read direct on 2026-12-12 and re-read to the digit at cell 6 on 2026-12-13 by a HEAD request. The body prints it rounded to 8.4 megabytes. Not a figure about education; nothing inside this document is cited anywhere in the piece.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for MEMORIA FEDERATIVA 2024"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "289",
+      "provenance": "A COUNT OF /Font OBJECTS in the 2024 report PDF, measured at this operation's research desk on 2026-12-12 to establish that the document is text rather than image. A property of the file's internal structure. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for MEMORIA FEDERATIVA 2024"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "32",
+      "provenance": "A COUNT OF /Type /Page OBJECTS in the same PDF, from the same probe and for the same purpose. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for MEMORIA FEDERATIVA 2024"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "33,806,563",
+      "provenance": "A BYTE LENGTH of the 2025 report PDF as served, read direct on 2026-12-12 and re-read to the digit at cell 6 by a HEAD request. The body prints it rounded to 33.8 megabytes. Not a figure about education; nothing inside this document is cited.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for MEMORIA 2025"
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "4,586,290",
+      "provenance": "A BYTE LENGTH of the 2023 report PDF as served, read at the Editor's cell on 2026-12-12 and re-read to the digit at cell 6. The body prints it rounded to 4.6 megabytes, and the entry exists because the body had carried the 2024 document's size for it. Not a figure about education.",
+      "lang_seen": [
+        "en",
+        "ar"
+      ],
+      "annotation": "the sources[] entry for the document served under the label 2023"
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

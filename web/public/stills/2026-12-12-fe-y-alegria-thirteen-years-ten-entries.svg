@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Thirteen notched positions on a lower rule carrying ten uprights and three bare places, and above them eleven uprights on a rule one interval longer, eight short and three tall, the rightmost tall one in orange and standing past the lower rule's end.">
+  <desc>A paper-cream page in ink. Two horizontal rules run across the page, one above the other, and upright strokes stand on both. Both rules are drawn to one scale, sixty pixels to the interval, from one common origin at the left. The lower rule carries a short notch below it at thirteen evenly spaced positions, and above it ten uprights of equal height stand at ten of those positions while three carry nothing at all - the sixth from the left, and the tenth and eleventh. The upper rule is one interval longer than the lower one at its right end, and carries eleven uprights of two heights: eight short ones, with one empty interval among them, then two empty intervals, then three uprights exactly three times the height of the short ones. The upper row's three empty positions fall at exactly the same places along the scale as the lower row's three bare ones. The rightmost tall upright is the only upright standing beyond the lower rule's right end, and it is the only mark on the page in warm kiln-orange. Everything else is ink. Nothing is labelled and there are no numerals anywhere.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <line x1="180" y1="250" x2="960" y2="250" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="180" y1="250" x2="180" y2="228" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="240" y1="250" x2="240" y2="228" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="300" y1="250" x2="300" y2="228" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="360" y1="250" x2="360" y2="228" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="420" y1="250" x2="420" y2="228" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="540" y1="250" x2="540" y2="228" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="600" y1="250" x2="600" y2="228" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="660" y1="250" x2="660" y2="228" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="840" y1="250" x2="840" y2="184" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="900" y1="250" x2="900" y2="184" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="960" y1="250" x2="960" y2="184" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="180" y1="430" x2="900" y2="430" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="180" y1="430" x2="180" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="240" y1="430" x2="240" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="300" y1="430" x2="300" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="360" y1="430" x2="360" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="420" y1="430" x2="420" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="480" y1="430" x2="480" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="540" y1="430" x2="540" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="600" y1="430" x2="600" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="660" y1="430" x2="660" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="720" y1="430" x2="720" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="780" y1="430" x2="780" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="840" y1="430" x2="840" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="900" y1="430" x2="900" y2="444" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="180" y1="430" x2="180" y2="340" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="240" y1="430" x2="240" y2="340" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="300" y1="430" x2="300" y2="340" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="360" y1="430" x2="360" y2="340" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="420" y1="430" x2="420" y2="340" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="540" y1="430" x2="540" y2="340" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="600" y1="430" x2="600" y2="340" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="660" y1="430" x2="660" y2="340" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="840" y1="430" x2="840" y2="340" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="900" y1="430" x2="900" y2="340" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+</svg>
