@@ -1,6 +1,6 @@
 ---
-title: "Five figures, printed twice, a year apart"
-dek: "A Qatari foundation puts five numbers about its own reach on its front page, then prints the same five again further down. The first printing is dated December 2025 and the second December 2024."
+title: "Five figures, two clocks, and a summary with no date"
+dek: "A Qatari foundation gives each of five numbers about its own reach a dated block. Four say December 2025; the fifth says 31 December 2024. The summary that reprints all five carries no date at all."
 date: 2026-12-13
 country: Qatar
 region: MENA
@@ -16,9 +16,9 @@ related:
 contains_composites: false
 arabicVersion: 2026-12-13-education-above-all-five-figures-two-clocks
 sources:
-  - title: "Education Above All Foundation (EAA), Qatar - the foundation's front page, read in served text 2026-12-13 (Asia/Dubai) directly from this runner with a browser-shaped user agent and no archive in the loop. http 200, 601,020 bytes, 13,825 characters of served text with script, style and noscript elements removed and whitespace collapsed. TWO RULERS DISAGREE AND BOTH ARE DECLARED RATHER THAN RECONCILED: this desk's reading of the same page on 2026-12-12 returned 601,048 bytes and 13,825 characters - a twenty-eight-byte move with the character count unchanged. A byte length is a property of the fetch; no character count is printed in the body of this piece. THE FIVE FIGURES ARE PRINTED TWICE ON THIS ONE PAGE AND THE POSITIONS ARE MEASURED RATHER THAN ASSERTED: the first printing opens at character 6,627 with 'Surpassing 14.8 million+ Out of School Children 11,700 Scholarships Awarded Close 3.6 connected youth to economic opportunities 78 Countries 2.96 Skills Training and Professional Development' - the word 'Close' being a control in that band and not text about anything - and the second opens at character 9,123 with 'Our Impact 14.8 million+ Out of School Children 3.6 million+ Youth Economically Empowered 78 Countries 11,700 Scholarships Awarded 2.96 million Skills Training and Professional Development'. THE BODY STATES THE ORDER OF THE TWO AND NOT THE DISTANCE BETWEEN THEM, because a distance measured in characters of served text is a character count and is a property of the reader as well as of the page. FIVE 'as of' MARKERS LIE BETWEEN AND AROUND THEM, FOUR IN 2025 AND ONE IN 2024, each quoted as served: '* As of Dec 2025' after the out-of-school-children sentence; '(as of Dec 31, 2025)' inside the scholarships sentence; '* as of Dec 2025' after the Silatech projects link; '* as of Dec 2025' after the global-reach sentence; and 'As of December 31, 2024' immediately before the second printing. THE SENTENCES THE FIRST FOUR ATTACH TO ARE QUOTED IN THE BODY: 'Education Above All Foundation, through its Educate A Child (EAC) programme and in collaboration with global partners, has enabled more than 14.8 million out of school children to access quality education'; 'Through its scholarship programme, Al Fakhoora has awarded 11,700 higher education scholarships (as of Dec 31, 2025)'; and 'Education Above All Foundation has worked across 78 countries in MENA, Africa, Asia, and Latin America , supporting out of school children and empowering young people through inclusive, sustainable education solutions and employment opportunities' - the space before that comma being the register's own. THE SKILLS-TRAINING BREAKDOWN NAMES THREE PROGRAMMES, THREE FIGURES AND THREE DIFFERENT POPULATIONS, and this piece does not sum them because the page does not: 'Al Fkahoora : 31,688 community stakeholders and educators were trained. Innovation Development : 12,388 educators, caregivers, and government officials were trained. Educate A Child : 2,650,676 educators, school administrators, and community members were trained.' THE PROGRAMME'S OWN NAME IS MISSPELT IN THAT SENTENCE - 'Al Fkahoora' occurs ONCE on this page and 'Al Fakhoora' FOUR times - and it is reported as housekeeping with nothing claimed to follow from it: no inference is drawn about the foundation, its care or its figures. ZERO '.pdf' hrefs on this page, counted with a wide pattern rather than a host-anchored one, AND THE ZERO IS PROVED BOTH WAYS: the control, any '.pdf' string anywhere in the raw bytes whether inside an href or not, also returns zero. NO FIGURE IN THIS PIECE IS COMPARED TO ANY FIGURE FROM ANY OTHER ORGANISATION, and neither printing is called the correct one."
+  - title: "Education Above All Foundation (EAA), Qatar - the foundation's front page, read in served text 2026-12-13 (Asia/Dubai) directly from this runner with a browser-shaped user agent and no archive in the loop. http 200, 601,020 bytes, 13,825 characters of served text with script, style and noscript elements removed and whitespace collapsed. TWO RULERS DISAGREE AND BOTH ARE DECLARED RATHER THAN RECONCILED: this desk's reading of the same page on 2026-12-12 returned 601,048 bytes and 13,825 characters - a twenty-eight-byte move with the character count unchanged. A byte length is a property of the fetch; no character count is printed in the body of this piece. THE FIVE FIGURES ARE PRINTED TWICE ON THIS ONE PAGE AND THE POSITIONS ARE MEASURED RATHER THAN ASSERTED: the first printing opens at character 6,627 with 'Surpassing 14.8 million+ Out of School Children 11,700 Scholarships Awarded Close 3.6 connected youth to economic opportunities 78 Countries 2.96 Skills Training and Professional Development' - the word 'Close' being a control in that band and not text about anything - and the second opens at character 9,123 with 'Our Impact 14.8 million+ Out of School Children 3.6 million+ Youth Economically Empowered 78 Countries 11,700 Scholarships Awarded 2.96 million Skills Training and Professional Development'. THE BODY STATES THE ORDER OF THE TWO AND NOT THE DISTANCE BETWEEN THEM, because a distance measured in characters of served text is a character count and is a property of the reader as well as of the page. FIVE 'as of' MARKERS LIE BETWEEN THE TWO PRINTINGS, FOUR IN 2025 AND ONE IN 2024, AND EACH ONE BELONGS TO A BLOCK OF ITS OWN - a mapping established in the RAW MARKUP and NOT in the served text, because the served text is wrong about it. The page carries five sibling 'template' elements, one per headline figure, each opening with its own heading and closing with its own date marker: 'Enabling Out of School Children to Access Quality Education' ends '* As of Dec 2025'; 'Scholarships Awarded' carries '(as of Dec 31, 2025)' inside its own sentence; 'Youth Economically Empowered' ends '* as of Dec 2025', written in the raw bytes as an asterisk, a non-breaking space and then the marker; 'A Foundation with a Global Reach' ends '* as of Dec 2025'; and 'Skills Training and Professional Development' ends 'As of December 31, 2024'. THE 'Our Impact' SECTION, WHICH IS THE SECOND PRINTING, CARRIES ZERO 'as of' MARKERS AND IS A SEPARATE ELEMENT OPENING AFTER ALL FIVE TEMPLATES CLOSE. THIS ENTRY AND THE BODY BOTH SAID THE 2024 MARKER DATED THE SECOND PRINTING UNTIL THE EDITOR'S CELL OF 2026-12-13 READ THE MARKUP: with the tags stripped, that marker lands twenty-odd characters before the words 'Our Impact' and reads as a date on the summary, and in the markup it is the last paragraph inside the skills-training block, closing it exactly as the other four markers close theirs. A tag-stripped reading cannot represent an element boundary, so it reports an adjacency the document does not contain - ruling #163's family, and the reason this piece's own brief required two readings of every HTML register. The five blocks are also opened on demand rather than scrolled past, so in the rendered page the 2024 marker is never beside the summary at all. THE SENTENCES THE FIRST FOUR ATTACH TO ARE QUOTED IN THE BODY: 'Education Above All Foundation, through its Educate A Child (EAC) programme and in collaboration with global partners, has enabled more than 14.8 million out of school children to access quality education'; 'Through its scholarship programme, Al Fakhoora has awarded 11,700 higher education scholarships (as of Dec 31, 2025)'; and 'Education Above All Foundation has worked across 78 countries in MENA, Africa, Asia, and Latin America , supporting out of school children and empowering young people through inclusive, sustainable education solutions and employment opportunities' - the space before that comma being the register's own. THE SKILLS-TRAINING BREAKDOWN NAMES THREE PROGRAMMES, THREE FIGURES AND THREE DIFFERENT POPULATIONS, and this piece does not sum them because the page does not: 'Al Fkahoora : 31,688 community stakeholders and educators were trained. Innovation Development : 12,388 educators, caregivers, and government officials were trained. Educate A Child : 2,650,676 educators, school administrators, and community members were trained.' THE PROGRAMME'S OWN NAME IS MISSPELT IN THAT SENTENCE - 'Al Fkahoora' occurs ONCE on this page and 'Al Fakhoora' FOUR times - and it is reported as housekeeping with nothing claimed to follow from it: no inference is drawn about the foundation, its care or its figures. ZERO '.pdf' hrefs on this page, counted with a wide pattern rather than a host-anchored one, AND THE ZERO IS PROVED BOTH WAYS: the control, any '.pdf' string anywhere in the raw bytes whether inside an href or not, also returns zero. NO FIGURE IN THIS PIECE IS COMPARED TO ANY FIGURE FROM ANY OTHER ORGANISATION, no figure is called the correct one, no figure is described as cumulative, annual or current, and no date is supplied for the undated summary from the dated blocks above it."
     url: "https://educationaboveall.org/"
-  - title: "Education Above All Foundation - 'Who We Are', reached from 'https://educationaboveall.org/about-eaa/', which answers 301 with 'location: https://www.educationaboveall.org/about-eaa' and resolves to 'https://www.educationaboveall.org/about-eaa/who-we-are'. Read in served text 2026-12-13 directly from this runner: http 200, 560,218 bytes, 12,563 characters. THIS IS THE ONE REGISTER OF THE THREE WITH PROSE OF ITS OWN, AND THAT IS HOW THE SHARED BLOCK WAS SEPARATED FROM THE PAGE: 'our founder', 'brainchild', 'former First Lady', 'to enrol 10 million OOSC' and 'Ten years on' occur on this page and on NEITHER of the other two, while the two printings of the five figures, the five 'as of' markers, the three training figures and the misspelling occur IDENTICALLY on all three at different offsets. SO AN OCCURRENCE COUNT TAKEN ACROSS PAGES MEASURES THE TEMPLATE AND NOT THE REGISTER, and no count in this piece is taken across pages. IT NAMES ITS FOUNDER WITH A POSITION IN THE PRESENT TENSE, ON A LIVE NON-OECD REGISTER READ DIRECT: 'EAA is the brainchild of our founder Her Highness Sheikha Moza bint Nasser, the former First Lady of the State of Qatar, and a long-time advocate for education'. 'Her Highness', 'Sheikha' and 'former First Lady' are the register's own printed forms and are the only gendered forms used of her anywhere in this piece; no gender is read off any name, in either direction (ruling #86 clause 1 as amended by #134). THE TARGET AND THE DECADE ARE QUOTED FROM ONE SENTENCE ON THIS PAGE: 'Her Highness Sheikha Moza bint Nasser had a simple yet powerful vision, to enrol 10 million OOSC through a strong partnership network. Ten years on, having exceeded this goal, Her Highness's vision has surpassed expectations, the story does not end here' - with the register's own right single quotation mark in 'Her Highness's'. 'OOSC' IS NOT EXPANDED ANYWHERE IN THIS PIECE: this page is the only one of the three that prints the acronym, it prints it unpaired, and the phrase 'Out of School Children' appears in a different block, so nothing on this register pairs the two (#101 / #141). 'Educate A Child (EAC)' and 'Education Above All (EAA)' ARE each paired once, the latter on this page alone, and are expanded on that licence. AND 'Ten years on' CARRIES NO START YEAR FOR THE FOUNDATION, WHICH IS A NARROWER CLAIM THAN THE ONE THIS ENTRY FIRST MADE: 'founded' and 'Founded' return ZERO in the served text of all three registers, and so do '2015' and '2012' - but the three pages DO print three founding years, 1959, 1966 and 2002, and all three belong to partner organisations named in their own paragraphs, the Inter-American Development Bank, the Asian Development Bank and the Qatar Fund for Development. The first version of this entry said no founding year appears at all, which a year sweep disproves; #163's family, where an instrument looking for a year finds years that belong to other institutions. The other four-digit years on these pages are a UN resolution of 1948, a resolution EAA joined in May 2020, two UNESCO figures of 2021 and Sep 2023, a Silatech goal for 2027 and the SDGs of 2030, and none of them is used to date anything here. So the decade is reported as undated and no year is supplied for it from anywhere. Nothing is taken from this page about any sum of money."
+  - title: "Education Above All Foundation - 'Who We Are', reached through TWO consecutive 301s, both read at the Editor's cell rather than collapsed into one: 'https://educationaboveall.org/about-eaa/' answers 301 at 418 bytes with 'location: https://www.educationaboveall.org/about-eaa', and that address answers a SECOND 301 at 330 bytes with 'location: https://www.educationaboveall.org/about-eaa/who-we-are', which answers 200. The first version of this entry named one hop and described the second as a resolution. Read in served text 2026-12-13 directly from this runner: http 200, 560,218 bytes, 12,563 characters. THIS IS THE ONE REGISTER OF THE THREE WITH PROSE OF ITS OWN, AND THAT IS HOW THE SHARED BLOCK WAS SEPARATED FROM THE PAGE: 'our founder', 'brainchild', 'former First Lady', 'to enrol 10 million OOSC' and 'Ten years on' occur on this page and on NEITHER of the other two, while the two printings of the five figures, the five 'as of' markers, the three training figures and the misspelling occur IDENTICALLY on all three at different offsets. SO AN OCCURRENCE COUNT TAKEN ACROSS PAGES MEASURES THE TEMPLATE AND NOT THE REGISTER, and no count in this piece is taken across pages. IT NAMES ITS FOUNDER WITH A POSITION IN THE PRESENT TENSE, ON A LIVE NON-OECD REGISTER READ DIRECT: 'EAA is the brainchild of our founder Her Highness Sheikha Moza bint Nasser, the former First Lady of the State of Qatar, and a long-time advocate for education'. 'Her Highness', 'Sheikha' and 'former First Lady' are the register's own printed forms and are the only gendered forms used of her anywhere in this piece; no gender is read off any name, in either direction (ruling #86 clause 1 as amended by #134). THE TARGET AND THE DECADE ARE QUOTED FROM ONE SENTENCE ON THIS PAGE: 'Her Highness Sheikha Moza bint Nasser had a simple yet powerful vision, to enrol 10 million OOSC through a strong partnership network. Ten years on, having exceeded this goal, Her Highness's vision has surpassed expectations, the story does not end here' - with the register's own right single quotation mark in 'Her Highness's'. 'OOSC' IS NOT EXPANDED ANYWHERE IN THIS PIECE: this page is the only one of the three that prints the acronym, it prints it unpaired, and the phrase 'Out of School Children' appears in a different block, so nothing on this register pairs the two (#101 / #141). 'Educate A Child (EAC)' and 'Education Above All (EAA)' ARE each paired once, the latter on this page alone, and are expanded on that licence. AND 'Ten years on' CARRIES NO START YEAR FOR THE FOUNDATION, WHICH IS A NARROWER CLAIM THAN THE ONE THIS ENTRY FIRST MADE: 'founded' and 'Founded' return ZERO in the served text of all three registers, and so do '2015' and '2012' - but the FRONT page prints three founding years, 1959, 1966 and 2002, TWICE EACH because its partners block repeats, and all three belong to partner organisations named in their own paragraphs, the Inter-American Development Bank, the Asian Development Bank and the Qatar Fund for Development. THIS ENTRY SAID 'the three pages' UNTIL THE EDITOR'S CELL COUNTED THEM PER PAGE: the three years occur six times in total on the front page and ZERO times on this page, which is the page this entry describes. AND THE LEMMA WAS THE WRONG ONE: 'founded' and 'Founded' return zero because the register's own word is 'established', which occurs SIX times on the front page and ONCE on this one - three partners twice over, and the right to education in 1948 - and NEVER of the foundation itself, while a stem search for 'found' returns 45, 42 and 41 on the three pages because 'Foundation' and 'Founder' carry it. So the absence is real, it is now stated on the register's own vocabulary, and the two-case search that first evidenced it could not have found a founding year the register had printed. The first version of this entry said no founding year appears at all, which a year sweep disproves; #163's family, where an instrument looking for a year finds years that belong to other institutions. The other four-digit years on these pages are a UN resolution of 1948, a resolution EAA joined in May 2020, two UNESCO figures of 2021 and Sep 2023, a Silatech goal for 2027 and the SDGs of 2030, and none of them is used to date anything here. So the decade is reported as undated and no year is supplied for it from anywhere. Nothing is taken from this page about any sum of money."
     url: "https://www.educationaboveall.org/about-eaa/who-we-are"
   - title: "Education Above All Foundation - 'Our Programmes', reached from 'https://educationaboveall.org/our-programmes/', which answers 301 to the www host. Read in served text 2026-12-13 directly from this runner: http 200, 554,871 bytes, 9,438 characters. IT IS CITED AS A CONTROL AND NOT AS A SOURCE FOR ANY CLAIM. It carries the two printings of the five figures, all five 'as of' markers, the three training figures and the 'Al Fkahoora' misspelling, each exactly as the front page carries them and at different offsets - which is the evidence that the block is shared chrome. It carries NONE of the five strings that make 'Who We Are' its own page. Three further paths were walked from this register's own vocabulary and all three answer 404 at 721 bytes: '/educate-a-child/', '/reports/' and '/publications/'. ZERO '.pdf' strings on this page, in an href or outside one, proved both ways as on the other two."
     url: "https://educationaboveall.org/our-programmes/"
@@ -27,11 +27,14 @@ sources:
 approved: false
 ---
 
-**Education Above All, a foundation in Doha, puts five numbers about its own reach on its front page.
-Further down the same page, it puts the same five again.** The first printing is dated December 2025.
-**The second is dated December 2024.**
+**Education Above All, a foundation in Doha, puts five numbers about its own reach on its front page,
+gives each of the five a block of its own, and dates each block.** Four of the five blocks say December
+2025. **The fifth says 31 December 2024.** Further down the same page the foundation prints all five
+again, in one summary, **and that summary carries no date at all.**
 
-Both were read in served text on 13 December 2026, directly from this runner.
+The page was read on 13 December 2026, directly from this runner, in two channels: the served text with
+its tags stripped, and the raw markup. The second channel is what settles which figure each date belongs
+to.
 
 ## The same five, twice
 
@@ -41,52 +44,62 @@ The page prints them first in a band near the top:
 > `3.6 connected youth to economic opportunities` · `78 Countries` ·
 > `2.96 Skills Training and Professional Development`
 
-And again, further down, under a heading of its own:
+And again, further down, in a section of its own headed `Our Impact`:
 
-> `Our Impact` · `14.8 million+ Out of School Children` · `3.6 million+ Youth Economically Empowered` ·
+> `14.8 million+ Out of School Children` · `3.6 million+ Youth Economically Empowered` ·
 > `78 Countries` · `11,700 Scholarships Awarded` · `2.96 million Skills Training and Professional
 > Development`
 
-**The figures are the same five and the order is not.** Scholarships come second in one printing and
-fourth in the other; the youth figure comes third in one and second in the other.
+**The figures are the same five and the order is not.** Scholarships come second in the band and fourth
+in the summary; the youth figure comes third in the band and second in the summary.
 
-## Four markers in 2025, one in 2024
+## One block per figure, and one block on a different clock
 
-Between and around the two printings, the page carries five dates, each one a small marker set after the
-thing it dates. **Four of the five are in 2025.**
+Between the band and the summary, the page carries five blocks, one for each of the five figures. Each
+block is headed with its figure's own name, explains that figure in a sentence or two, and ends with a
+small date marker. **Four of the five markers are in December 2025.**
 
-`* As of Dec 2025` follows the sentence that explains the first figure: **`Education Above All
-Foundation, through its Educate A Child (EAC) programme and in collaboration with global partners, has
-enabled more than 14.8 million out of school children to access quality education.`**
-`(as of Dec 31, 2025)` sits inside the sentence that explains the second: **`Through its scholarship
-programme, Al Fakhoora has awarded 11,700 higher education scholarships`**. `* as of Dec 2025` follows a
-projects link, and again follows the sentence that explains the fourth: **`Education Above All Foundation
-has worked across 78 countries in MENA, Africa, Asia, and Latin America`**.
+The block headed `Enabling Out of School Children to Access Quality Education` ends `* As of Dec 2025`,
+after **`Education Above All Foundation, through its Educate A Child (EAC) programme and in collaboration
+with global partners, has enabled more than 14.8 million out of school children to access quality
+education.`** The block headed `Scholarships Awarded` carries its marker inside its own sentence:
+**`Through its scholarship programme, Al Fakhoora has awarded 11,700 higher education scholarships
+(as of Dec 31, 2025)`**. `Youth Economically Empowered` ends `* as of Dec 2025`, and so does `A
+Foundation with a Global Reach`, after **`Education Above All Foundation has worked across 78 countries
+in MENA, Africa, Asia, and Latin America`**.
 
-**The fifth marker reads `As of December 31, 2024`, and it is the one immediately before the second
-printing of all five.**
+**The fifth block is `Skills Training and Professional Development`, and it ends `As of December 31,
+2024`.** It is the one figure of the five that the page dates to a year earlier than the other four.
 
-So the page says `14.8 million+` is the figure as of December 2025 where it explains that figure, and
-says the same figure is the figure as of December 2024 where it summarises it. It says both. It
-reconciles neither, and this piece does not choose between them.
+Then the page reprints all five under `Our Impact`, and **that section carries no date marker at all.**
+
+So the five figures are not on one clock, and the summary does not say which clock any of them is on.
+This piece does not choose for it.
+
+**The two channels disagree about that last marker, and only one of them is right.** With the tags
+stripped, `As of December 31, 2024` lands twenty-odd characters before the words `Our Impact` and reads
+as a date on the summary. In the markup it is the last paragraph **inside** the skills-training block,
+closing it exactly as the other four markers close theirs, and `Our Impact` opens afterwards in a
+separate element. **A tag-stripped reading cannot represent a boundary, so it reports an adjacency the
+document does not contain** — and this desk's first reading made that mistake.
 
 ## Two of the five arrive with no unit
 
-In the first printing, two figures are printed with no scale at all: `3.6 connected youth to economic
-opportunities`, and `2.96 Skills Training and Professional Development`. In the second printing the same
-two read `3.6 million+ Youth Economically Empowered` and `2.96 million Skills Training and Professional
+In the band, two figures are printed with no scale at all: `3.6 connected youth to economic
+opportunities`, and `2.96 Skills Training and Professional Development`. In the summary the same two read
+`3.6 million+ Youth Economically Empowered` and `2.96 million Skills Training and Professional
 Development`.
 
 **A figure that has lost its unit is not a rounded figure. It is a figure with no scale, above the
-fold** — and the printing that supplies the scale is the printing dated a year earlier.
+fold** — and one of the two is the skills-training figure, which is the one the page dates to 2024.
 
 ## What is behind them
 
 Nothing, on this register. **There is no `.pdf` anywhere in the bytes of any of the three pages read
-here** — not linked, and not present as a string at all. The three paths a reader might try from the
-page's own vocabulary, `/educate-a-child/`, `/reports/` and `/publications/`, each answer 404.
+here** — not linked, and not present as a string at all. Three paths from the page's own vocabulary,
+`/educate-a-child/`, `/reports/` and `/publications/`, each answer 404.
 
-The nearest thing to a breakdown is three sentences about training, and they name three different
+The nearest thing to a breakdown is three sentences about training, naming three different
 populations: **`31,688 community stakeholders and educators`**, **`12,388 educators, caregivers, and
 government officials`**, and **`2,650,676 educators, school administrators, and community members`.** The
 page does not add them together, and neither does this piece. The `2.96 million` beside them is a fourth
@@ -104,21 +117,24 @@ OOSC through a strong partnership network. Ten years on, having exceeded this go
 vision has surpassed expectations, the story does not end here.`**
 
 A target of ten million, a claim that it has been exceeded, and the figure offered as evidence is
-`14.8 million+` — the figure printed twice and dated twice.
+`14.8 million+` — printed in the band, dated December 2025 in its own block, and printed again in a
+summary with no date.
 
-**`Ten years on` from when, the register does not say — and the pages do print founding years, three of
-them, every one belonging to somebody else**: the Inter-American Development Bank in 1959, the Asian
-Development Bank in 1966 and the Qatar Fund for Development in 2002, each in a partner's own paragraph.
-For the foundation itself there is no founding year on any of the three pages, and the words `founded`
-and `Founded` occur zero times across all three. The decade is reported here as the register reports it,
-which is without a start.
+**`Ten years on` from when, the register does not say — and the front page does print founding years,
+three of them, every one belonging to somebody else**: the Inter-American Development Bank in 1959, the
+Asian Development Bank in 1966 and the Qatar Fund for Development in 2002, each in a partner's own
+paragraph, and each printed twice because the partners block repeats. The register's own word for a
+founding year is `established`: six times on the front page, once on the second, for those three partners
+and for the right to education itself. **It never uses it of the foundation**, which has no founding year
+on any of the three pages. The decade is reported here as the register reports it, without a start.
 
 The same page names her with her position, in the present tense: **`EAA is the brainchild of our founder
 Her Highness Sheikha Moza bint Nasser, the former First Lady of the State of Qatar, and a long-time
 advocate for education.`** That sentence, and the three above it, are what this piece is built on. None of
 them is in doubt.
 
-**What is in doubt is a date, and the register supplies two.**
+**What is in doubt is a date, and the register supplies two for five figures and none for the page that
+adds them up.**
 
 ---
 
@@ -171,3 +187,30 @@ annotation with their rulers named.
 - **Every quoted span in both channels uses the register's own characters**, including the U+2019 in
   `Her Highness’s` and the register's own space before the comma in `Latin America ,`. Checked by
   substring against the served bytes.
+
+---
+
+## Editor's cell 3, 2026-12-13 (Asia/Dubai), the day's second content run — WHAT IN THE HAND-OFF ABOVE IS SUPERSEDED
+
+**Read this before composing the Arabic. Cell 2's hand-off is kept intact as its own record and three of
+its lines no longer describe this piece.**
+
+1. **The central claim changed.** The hand-off, the brief's own section 1 headings and the first draft all
+   framed the finding as *two printings, two dates* — the band dated December 2025 and the `Our Impact`
+   summary dated December 2024. **Neither printing carries a date.** The page gives each of the five
+   figures a block of its own and dates each block: four say December 2025 and `Skills Training and
+   Professional Development` says `As of December 31, 2024`. The summary carries no marker at all. The
+   Arabic must be composed on the corrected frame, not on the hand-off's.
+2. **`dek: 197/200 · title: 52/100`**, re-measured at this cell after the reframing. The hand-off's
+   `194/200 · 41/100` were correct for the title and dek it was written beside; both strings are new.
+3. **The body is 1,147 served words against the hard 1,150** — it arrived at 898, the repairs took it to
+   1,223, and five trims brought it back. The Arabic has the same hard bar and far more room, because the
+   Arabic of a block heading is shorter than its English.
+4. **Word counts are measured with the TABLE-AWARE convention** written into the Sierra Leone row's cell-5
+   verdict of this morning: frontmatter out, hand-off out, markdown delimiter rows dropped, cell separators
+   replaced by a space, tags stripped. This body carries no table, so the two conventions agree on it — but
+   use the table-aware one, so that every cell of this edition measures the same thing.
+5. **Four claims in the annotation were repaired and each one names its own repair in its own entry**, so
+   the Arabic composes from the corrected annotation and not from this list: the block-to-marker mapping,
+   the two-hop redirect chain to `/about-eaa/who-we-are`, the siting of the three partner founding years on
+   the front page rather than on all three, and the founding-verb lemma.
