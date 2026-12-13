@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Three identical horizontal rules, one above the other, each running from its first tick to its fifth, with an ink upright at the second tick and an orange upright standing on the rule's right-hand end.">
+  <desc>A paper-cream page in ink. Three horizontal rules run across the page, one above the other, 150 pixels apart, and all three are the same length and drawn to one scale from one common origin at the left: 150 pixels to the interval, five intervals' worth of positions across 600 pixels. Below each rule a short tick stands at each of the five positions, and all fifteen ticks are the same length. Above each rule stand exactly two uprights, and they are the same two positions on all three rules: one at the SECOND position from the left, and one at the FIFTH. The first and fifth positions are also the two ends of the rule, so each rule begins at a tick and ends at a tick and no part of it extends past either; the orange upright stands exactly on the right-hand end, and nothing on the page stands to the right of it. The two uprights on a rule are three intervals apart, 450 pixels, and they are the same height as each other and as every other upright on the page. The three uprights at the fifth position are the only marks on the page in warm kiln-orange; the three at the second position, all three rules and all fifteen ticks are ink. The three rules carry no mark that distinguishes one from another. Nothing is labelled and there are no numerals anywhere.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <line x1="300" y1="170" x2="900" y2="170" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="300" y1="170" x2="300" y2="184" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="450" y1="170" x2="450" y2="184" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="600" y1="170" x2="600" y2="184" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="750" y1="170" x2="750" y2="184" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="900" y1="170" x2="900" y2="184" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="450" y1="170" x2="450" y2="104" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="900" y1="170" x2="900" y2="104" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="300" y1="320" x2="900" y2="320" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="300" y1="320" x2="300" y2="334" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="450" y1="320" x2="450" y2="334" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="600" y1="320" x2="600" y2="334" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="750" y1="320" x2="750" y2="334" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="900" y1="320" x2="900" y2="334" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="450" y1="320" x2="450" y2="254" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="900" y1="320" x2="900" y2="254" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="300" y1="470" x2="900" y2="470" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="300" y1="470" x2="300" y2="484" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="450" y1="470" x2="450" y2="484" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="600" y1="470" x2="600" y2="484" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="750" y1="470" x2="750" y2="484" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="900" y1="470" x2="900" y2="484" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="450" y1="470" x2="450" y2="404" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="900" y1="470" x2="900" y2="404" stroke="#D94F2A" stroke-width="2.4"/>
+</svg>
