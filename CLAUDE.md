@@ -711,9 +711,15 @@ Read on every run, in this order:
    every `edition: 6` file: **17 pieces on 12 distinct days**, the window being the eleven days 26 November
    to 6 December, **all eleven served**, the floor **exceeded on FOUR** of them — three days of two and one
    day of three — and the **seventeenth, `2026-12-04-palestine-pisa-2025-widest-gap-one-reversal`, shipped
-   2026-12-07, a day OUTSIDE the window.** The seven-and-three clause is a fossil of 2026-11-28 and had been
-   false for sixteen days; the sixteen-of-six clause went false on 2026-12-07 and no run moved it in the
-   seven days since, although the ledger's own count line moved to 17 that same morning. **#135's shape with
+   2026-12-07, a day OUTSIDE the window.** **The seven-and-three clause was dated by `git log -S` rather
+   than guessed, and the answer is better than the guess: it was written on 2026-12-02 by the Brunei ship,
+   when the edition HAD existed seven days — so its first number was right on the day and its SECOND was
+   wrong from the moment it was written**, because by then the floor had been exceeded on four days
+   (11-26, 11-27 and 11-28 at two each, and 12-02 at three) and the clause said three. *Then the first
+   number went wrong too, by the calendar moving under it, and the paragraph spent twelve days carrying one
+   figure that decayed and one that was never right.* The sixteen-of-six clause went false on 2026-12-07 and
+   no run moved it in the seven days since, although the ledger's own count line moved to 17 that same
+   morning. **#135's shape with
    no gate in it: one paragraph held two statements of one quantity, each internally tidy, disagreeing with
    each other by four days and by one ship, and nothing reads this prose at all.** And the cause is the
    09-27 amendment's own general form pointed at the maintenance rule three paragraphs below: that rule
