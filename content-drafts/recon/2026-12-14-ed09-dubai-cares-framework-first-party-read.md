@@ -84,7 +84,24 @@ The Arabic operands, in the same place, begin:
 > `\002\001\177\f\033\032\005  \201\025\215\f\217\033  \220\023\007\235\005  \240\013\017 …`
 
 — **glyph indices into six embedded CFF subsets, with no `/ToUnicode` CMap and no `/Differences` array
-anywhere in the file.** There is nothing in those 729,158 bytes that says which glyph is which letter.
+anywhere in the file.**
+
+*(**CORRECTED LATER IN THE SAME RUN, BY ATTEMPTING THE DECODE RATHER THAN BY REASONING ABOUT IT.** This
+sentence read *There is nothing in those 729,158 bytes that says which glyph is which letter*, and it is
+wrong in one direction and right in the other. The file DOES say which glyph is which letter: all six
+`/FontFile3` subsets carry a CFF charset, and the two Arabic ones name their glyphs in the Adobe Glyph
+List's **positional** Arabic vocabulary — `XQHASD+GESSUniqueBold-Bold`, 96 glyphs, opening
+`space parenleft parenright colon behmedialarabic nooninitialarabic zahmedialarabic meemarabic
+rehfinalarabic seeninitialarabic`, and `XQHASD+GESSUniqueLight-Light`, 127 glyphs, opening
+`space quotedbl period slash colon seeninitialarabic ainfinalarabic sadarabic beharabic wawarabic`. What
+the file does NOT say is which **code** selects which glyph: both Arabic subsets declare a custom CFF
+Encoding, and both encoding tables are **two bytes long and declare ZERO codes** — `00 00` at offsets
+1,714 and 2,266, after which the bytes are the CharStrings INDEX, whose counts of `0x0060` and `0x007f`
+are exactly the 96 and 127 glyphs the charsets name, which is the control that the two bytes are the whole
+table. The PDF-level `/Encoding` on these fonts is `/WinAnsiEncoding`, a Latin table that cannot be the
+real mapping, because the codes in the content stream include `\002`, `\001` and `\177`. **So the chain
+breaks at the code-to-glyph hop and not at the glyph-to-letter hop.** The practical reading is unchanged
+and the sentence is now accurate.)*
 
 **So the English edition of this framework is machine-readable text and the Arabic edition is not.** A
 reader who searches the Arabic PDF for a word printed on its own page finds nothing; a reader who searches
@@ -102,8 +119,9 @@ two files made by one application half a minute apart.*
 The Sierra Leone row of this same edition established four hours ago that a byte search of a PDF's
 inflated streams measures the instrument rather than the document; here the instrument cannot see the
 Arabic text **at all**, which is the same lesson at its limit. The Arabic's contents are unread by this
-desk and must stay unread in any piece built on this recon, unless a later cell decodes the CFF charsets
-and says so.
+desk and must stay unread in any piece built on this recon. **The decode was ATTEMPTED later in the same
+run and it does not lift this fence** — section 9 below records the attempt, its control and its failure,
+and the Arabic's contents remain unread.
 
 **And the English's readability is not a licence either.** Its 409 text operands are fragments split by
 kerning — `F r ame w ork` — so any phrase claim about the English must join the operands first, exactly as
@@ -186,3 +204,62 @@ getting stronger is not an argument for giving it a spine that is taken.*
 **What this addendum closes:** cell 2's first duty, and the brief's ruling 7, which asked for the Arabic
 register before any Arabic name was written. **What it leaves open, unchanged:** `/our-work/research/` and
 `/programs/` are read but not mined, and the Arabic CFF decode has not been attempted.
+
+---
+
+## 9. The decode, attempted — what the Arabic file says and what it withholds
+
+**Added at the close of the commissioning run, after section 3's own sentence was found wrong by running
+the thing it asserted could not be run.** The attempt is recorded in full because a cell that declines a
+decode and a cell that tries one and fails owe a reader different sentences.
+
+**The instrument.** A CFF parser written for this read: Name / Top DICT / String INDEX, Top DICT keys 15
+(charset) and 16 (Encoding), charset formats 0, 1 and 2, and the Adobe standard-strings table for SIDs
+below 391. It is not a font library; it parses exactly the two structures this question needs.
+
+**What it found — the half that overturns section 3.** All six `/FontFile3` subsets carry a readable
+charset, and the glyph names are the Adobe Glyph List's **positional** Arabic vocabulary:
+
+| CFF subset | glyphs | charset opens |
+|---|---:|---|
+| `XQHASD+GESSUniqueLight-Light` | 127 | `space quotedbl period slash colon seeninitialarabic ainfinalarabic sadarabic beharabic wawarabic` |
+| `XQHASD+GESSUniqueBold-Bold` | 96 | `space parenleft parenright colon behmedialarabic nooninitialarabic zahmedialarabic meemarabic rehfinalarabic seeninitialarabic` |
+| `XQHASD+Nexa` | 46 | `A space ampersand comma hyphen period zero one two three` |
+| `XQHASD+NexaRegular` | 21 | `space plus period slash zero one four five seven nine` |
+| `XQHASD+NexaHeavy` | 6 | `space hyphen one two K` |
+| `XQHASD+AdobeArabic-Regular` | 2 | one non-standard SID only |
+
+So the file states, glyph by glyph, which letter each glyph is **and which of its four positional forms**.
+Section 3's original sentence said otherwise and was wrong.
+
+**What it found — the half that keeps the fence.** The mapping from the codes in the content stream to
+those glyphs is **absent from the file**. Both Arabic subsets declare a custom CFF Encoding, and both
+tables are two bytes long:
+
+```
+GESSUniqueBold-Bold   encOff 1714   bytes: 00 00 | 00 60 02 00 01 ...
+GESSUniqueLight-Light encOff 2266   bytes: 00 00 | 00 7f 02 00 01 ...
+```
+
+`00` is format 0 and the second `00` is `nCodes` — **zero codes declared.** The control that those two
+bytes are the whole table is the bytes after them: `00 60` and `00 7f` are a CharStrings INDEX count of
+**96** and **127**, which is exactly the number of glyphs each charset names. The PDF-level `/Encoding`
+entry on these fonts is `/WinAnsiEncoding`, a Latin table, and it cannot be the real mapping because the
+codes the content stream actually uses include `\002`, `\001` and `\177`.
+
+**The control, and it is the reason this section exists.** A naive decode was run anyway — code read as an
+index into the charset, glyph name stripped of its positional suffix, mapped to a letter — over all **614**
+`Tj` operands. **328 of the 614 return four or more Arabic letters and not one returns a word**, opening
+`يطإ لل`, `عةلطإد`, `زخقخههقىلطحكأختهقىلظصزهقزخ`. *A decode that produces Arabic-shaped nonsense is the
+only kind that can be mistaken for a decode that worked, and 54% of the runs producing letters is exactly
+the yield a wrong map gives on a 127-glyph subset.* The attempt is therefore reported as a **failure with
+its control shown**, per the brief's ruling 1.
+
+**The sentence this leaves true, and it is sharper than the one it replaces.** The Arabic file names its
+glyphs and withholds its codes; the break is at the **code-to-glyph** hop, not the glyph-to-letter hop.
+For a reader nothing changes — a search box, a copy and a screen reader all read `/ToUnicode`, which this
+file does not have — but the reason is now the one the bytes give.
+
+*Ruling #163 in the direction that COSTS a claim and in the direction that pays, in one measurement: the
+first instrument's silence about a glyph map was not evidence there was none, and the second instrument's
+328 Arabic-looking runs were not evidence there was one.*

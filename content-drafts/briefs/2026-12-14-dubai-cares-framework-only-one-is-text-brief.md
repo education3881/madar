@@ -89,6 +89,19 @@ document, and here the instrument sees the Arabic text not at all.* The English 
 409 kerned operands joined first — `F r ame w ork` — so any English phrase claim must state that it joined
 them.
 
+**AMENDED AT THE CLOSE OF THE COMMISSIONING RUN, AND THE AMENDMENT MAKES THE RULING NARROWER AND THE
+PIECE'S OWN SENTENCE MORE EXACT.** Open question 3 below was answered by attempting the decode, and the
+recon's section 9 records it: the Arabic file's six CFF subsets DO carry charsets, and the two Arabic ones
+name every glyph in the Adobe Glyph List's positional vocabulary — `behmedialarabic`, `rehfinalarabic`,
+`seeninitialarabic` — so the file says which glyph is which letter and in which of its four forms. What it
+withholds is the **code-to-glyph** map: both Arabic Encoding tables are two bytes, format 0 with `nCodes`
+of **zero**, and the PDF-level `/WinAnsiEncoding` cannot be the real map because the stream's codes include
+`\002`, `\001` and `\177`. **A naive decode over all 614 `Tj` operands returned 328 runs of four or more
+Arabic letters and not one word** — the control is in the recon. **So the piece may not say the file
+carries no glyph map; it must say the file carries a glyph map and no code map**, and the reader-facing
+consequence is unchanged, because a search box, a copy and a screen reader all read `/ToUnicode`, which
+this file does not have. The prohibition on claiming the Arabic document's CONTENTS stands untouched.
+
 **2. THE PIECE MAY NOT SAY WHY.** No sentence may attribute the Arabic export to haste, to budget, to
 indifference, to a design decision or to anything else. The measurement is the measurement. *The register
 offers no explanation and this desk has none; a piece that supplies a motive supplies the one thing it did
@@ -172,10 +185,13 @@ from the board as it stands on the flip day rather than from this table.
 1. **`/our-work/research/` at 11,122 characters and `/programs/` at 5,852 are read but not mined.** Years
    on the research page run to **2030**; a brief sentence about what the framework is FOR may legitimately
    come from there, cited to that page and not to the PDF.
-2. **The Arabic `/about/` page was not read.** It is the register for every #28b restoration this piece
-   owes and it must be read before any Arabic name is written.
-3. **Whether the CFF charsets in the Arabic file can be decoded at all.** Not attempted. If a later cell
-   decodes them it must say so and show its control; if not, ruling 1 stands and the piece is complete
-   without it.
+2. **The Arabic `/about/` page was not read.** **CLOSED by the addendum to the recon, in the same run** —
+   all three names restored off the register's own letters, `Al Gurg` = `القرق` and never the phonetic
+   `الغرج`, which occurs zero times. Cell 2 writes the names as the addendum has them.
+3. **Whether the CFF charsets in the Arabic file can be decoded at all.** **CLOSED, in the same run, by
+   attempting it — see the amendment to ruling 1 and section 9 of the recon.** The charsets read; the
+   encoding tables declare zero codes; a naive decode produced 328 runs of Arabic-shaped nonsense and is
+   reported as a failure with its control shown. **Cell 2 owes no decode and may not attempt one in prose**:
+   what it owes is the corrected sentence ruling 1 now prescribes.
 
 **Cell 1 CLOSED. 1 of 8.**
