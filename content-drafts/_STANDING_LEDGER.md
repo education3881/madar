@@ -1126,9 +1126,107 @@ never dirtied: `git status` clean and `HEAD == origin/main` either side of the p
 
 ## Edition 09 (special and sponsored education programmes; Entreculturas the highlight) · 21 to 27 December 2026 · founder directive of 2026-11-26
 
+### THE ONE ASSET THIS EDITION OWED ITS LEAD-IN WEEK EXISTS — `edition-09.svg`, DRAWN 2026-12-15 BY THE DAILY RUN, SIX DAYS EARLY
+
+**The 2026-12-14 weekly review named exactly one owed asset and this is it.** `web/public/covers/` held
+`edition-01.svg` through `edition-08.svg` and no ninth, and **the cover is not an opening-DAY asset, it is an
+opening-COMMIT asset**: `qa_composition` limb 2 asserts that an inlined cover's kicker fill equals the
+registry `accent`, so the registry row cannot be composed until the cover's `.kick` rule and its ground rect
+exist to be read off. *The 12-06 review guessed an accent and the gate caught it; the 12-13 rehearsal read
+one and the gate agreed. The difference is whether the SVG exists first.* It exists first.
+
+**THE DRAWING, AND ITS ARGUMENT IS THIS EDITION'S OWN FINDING ALREADY SIX TIMES OVER.** Four pairs of open
+circles, the two circles of every pair the same size and each 90 pixels from the page's centre line; three
+pairs joined by a single rule running the whole 180 pixels between them; **the third pair joined by nothing**
+— two 50-pixel stubs leave its circles and stop, leaving **80 pixels of clear page** between them; and below
+them, standing on the very centre line those four pairs are symmetrical about, **a ninth circle with no
+partner and no rule.** Nine circles in all. **Nothing in the drawing says which circle of any pair is the
+true one**, which is the posture every row of this edition has had to take: the Entreculturas row's two
+language versions published on different dates, the federation's thirteen years against ten entries, Sierra
+Leone's eight counters with no year, Education Above All's five figures on two clocks, Dubai Cares' one
+searchable framework of several, and row 6's `23 países` reached three ways that disagree on the membership.
+*A register that states one figure in two places has told you two things, and this operation's whole method
+is to decline to pick between them.* The ninth circle is row 6's thirtieth country page that no panel links.
+
+**EVERY MEASURABLE CLAIM IN THAT `<desc>` WAS CHECKED AGAINST THE FILE'S OWN COORDINATES BEFORE THE FILE WAS
+COMMITTED, WHICH IS THE SIX-DEFECTS-IN-ELEVEN-DAYS CLASS PAID FOR AT DRAWING TIME RATHER THAN AT CELL 8**:
+pairs at y = 380, 462, 544, 626 at an even 82; circles at x = 250 and 430 against a centre line at 340, so 90
+each; the stubs 250 → 300 and 380 → 430, so the gap is 380 − 300 = **80**; the ninth circle at x = **340**
+exactly; every circle `r="4.4"` at one stroke weight and one opacity. *An asset's description is the only
+served prose in this pipeline that no editorial cell is pointed at — so the cheapest place to make it true
+is the minute the drawing is made.*
+
+**THREE OF THE TEN REGISTRY FIELDS ARE NOW DERIVABLE FROM THIS FILE RATHER THAN CHOOSABLE**, which is the
+whole point of drawing it first: `accent` is the `.kick` rule's own `fill:#5B3A6E` (**gated**), `ground` is
+the ground rect's `fill="#EFEAF0"` (**gated**, through the same limb's companion reading), and `themeEn` is
+the `<desc>`'s closing sentence **verbatim**. The accent and the ground are both **unused by any of the eight
+editions before this one**, checked against the file rather than remembered — the eight accents are
+`#D94F2A`, `#2F6F6A`, `#2E4C63`, `#9C5B3A`, `#2D6A4F`, `#3D4F8F`, `#6B5B3E`, `#7A3B4E`, and aubergine is the
+first entry in the purple family.
+
+**`motif: 'thread'` is the one field that is a judgment, and the vocabulary is closed to three.** The
+interface documents `'horizon'` (macron-style rule), `'thread'` (two joined nodes) and `'throughline'` (a
+continuous rule absorbing a shock). **This drawing IS two joined nodes, four times over**, so `'thread'` is
+not a preference. `'horizon'` is excluded because nothing here is a rule ending at a mark, and
+`'throughline'` because nothing here is continuous — the edition's finding is precisely that one of the
+joins is absent. *A motif key is an enumeration, and #57 / #70 binds the ones this publication quotes as
+hard as the ones it builds.*
+
+**AND NOTE WHAT ED08'S ROW NEEDED AND THIS ONE DOES NOT: `themeEn` CARRIES NO APOSTROPHE**, so it takes the
+file's ordinary single quotes where Edition 08's had to be double-quoted for `America's` and `register's`.
+*A run copying Ed08's shape would have double-quoted a string that does not need it, which is harmless, and
+a run copying Ed07's would have single-quoted one that did, which is a syntax error. The decision is made
+by the sentence, not by the neighbour.*
+
+**THE CANONICAL LITERAL IS THE BLOCK BELOW AND IT IS THE ONLY ONE IN THIS FILE.** Asserted, not assumed:
+exactly **one** `ts` block in `_STANDING_LEDGER.md` carries `number: 9` — the file holds **three** fenced
+`ts` blocks, one each for `number: 8` and `number: 9` — checked by parsing the fenced blocks and not by
+searching the file, **because a bare `grep -c 'number: 9'` over this file returns TWO and the second is this
+very sentence.** *A string search cannot tell a literal from the prose about a literal, which is #163's
+family pointed at the operation's own ledger: the instrument that counts a thing has to know what the thing
+is. Ten of ten fields were then asserted present in the one block, and the three derived ones re-read off the
+cover's bytes at the same moment* — because the 12-13 rehearsal composed a SECOND Edition 08 row before finding the
+first, and had its assertion said *found the block* instead of *found exactly one*, Monday's run would have
+extracted "the" row out of a file holding two different ones. **TRANSFER IT BY EXTRACTION AND NEVER BY EYE**:
+the 12-08 transfer of the Edition 07 row was retyped and differed from its source by one tanwin, in the one
+channel no English-reading cell checks.
+
+```ts
+  // Ed09 (founder directive, 2026-11-26): special and sponsored education
+  // programmes, Entreculturas the highlight. Row composed 2026-12-15 by the
+  // daily run, six days before the window, off a cover drawn in the same run.
+  {
+    number: 9,
+    periodEn: '21 - 27 December 2026',
+    periodAr: '٢١ - ٢٧ ديسمبر ٢٠٢٦',
+    themeEn: 'Programmes funded by foundations, NGOs and donors, and the two places each register counts itself.',
+    themeAr: 'البرامجُ التي تُديرها أو تُموّلها المؤسّساتُ والجمعيّاتُ والمانحون، والموضعانِ اللذانِ يَعُدُّ فيهما كلُّ سِجِلٍّ نفسَه.',
+    ground: '#EFEAF0',
+    accent: '#5B3A6E',
+    motif: 'thread',
+    cover: 'edition-09.svg',
+    status: 'current',
+  },
+```
+
+**THE EN-DASHES IN `periodEn` AND `periodAr` ARE WRITTEN HERE AS HYPHENS AND MUST BE RESTORED TO EN-DASHES
+AT TRANSFER**, because every row already in `editions.ts` uses `–` and a row that disagrees with its eight
+neighbours on a punctuation mark is the Edition 07 tanwin again in the other alphabet. *Read `number: 7`'s
+own `periodEn` and copy its dash; do not type one.*
+
+**WHAT THE OPENING COMMIT STILL OWES, AND IT IS THE SAME THREE EDITION 08 OWED:** two approved pieces in the
+same commit — `qa_selector_coverage` limb 1 reds on a `current` edition holding exactly ONE and limb 2 on a
+registry with no `current` edition at all, **so the registry row has a floor of TWO** — Edition 08 moved to
+`'closed'` when it has six, and at least one reciprocal rail per flipped row written in that same commit.
+**This edition's floor of six rows was met on 2026-12-14, seven days before its window opens**, so the floor
+of two is a scheduling fact rather than a risk.
+
+
 > **READ AT THE 2026-12-14 WEEKLY REVIEW, AND WHAT THIS EDITION OWES ITS LEAD-IN WEEK IS ONE ASSET AND ONE
 > SLATE.** The lead-in week is 14 → 20 December, the same seven days Edition 08 is shipping in. **Owed: the
-> Edition 09 cover.** `web/public/covers/` holds `edition-01.svg` through `edition-08.svg` and no ninth — and
+> Edition 09 cover — DISCHARGED 2026-12-15 by the daily run, six days early; the section immediately above
+> this note carries the drawing's own reading and the canonical registry literal.** `web/public/covers/` held
+> `edition-01.svg` through `edition-08.svg` and no ninth when this note was written — and
 > the cover is not an opening-day asset, it is an opening-COMMIT asset, because `qa_composition` limb 2
 > asserts that the inlined cover's kicker fill equals the registry `accent` and the registry row cannot be
 > composed until the cover's `.kick` rule and ground rect exist to be read off. *The 12-06 review guessed an
