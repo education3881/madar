@@ -145,7 +145,8 @@ PDF حجمُه ٥٧٩٬٣٦٥ بايتًا، وأعادت ثلاثُ عمليّ�
 ## ما يقولُه السجلُّ عن نفسِه بوضوح
 
 صفحةُ `/autoridades/` تجيبُ مباشرة، وتسمّي أربعةَ أشخاصٍ بمناصبِهم بصيغةِ الحاضر. والذي تحتاجُه هذه
-القطعةُ منهم هو **وزيرُ التربية، فينتورا فيغا أوسوريو** (Ventura Vega Osorio)، وقد رُبِطَ المنصبُ
+القطعةُ منهم هو **وزيرُ التربية، فينتورا فيغا أوسوريو** (`Ministro de Educación` · Ventura Vega Osorio)،
+وقد رُبِطَ المنصبُ
 بالاسمِ من بنيةِ البطاقاتِ في الصفحةِ نفسِها لا من ترتيبِ عناوينِها: حاويةٌ واحدةٌ تضمُّ ذلك المنصبَ
 وذلك الاسمَ ولا تضمُّ سواهما. ولا تنسبُ أيُّ صفحةٍ قُرِئت هنا إليه رأيًا، ولا يُنسَبُ إليه هنا رأي. هو
 مذكورٌ لأمرٍ واحد: أنّ هذا السجلَّ يسمّي، علنًا وبصيغةِ الحاضر، مَن يُسأَلُ عنه.
@@ -211,8 +212,8 @@ row, on this desk's Arabic rendering of an English table label. *A rule you can 
 yourself out of in the same file is a rule you have not applied.* The heading is now plain Arabic prose,
 and the register's own sentence is quoted verbatim in Spanish below it with a gloss.
 
-**Body words: 1,063 of prose (1,175 counting the tables' cells), against the English's 1,288 — an AR/EN
-prose ratio of 0.825, inside the band this corpus runs at. MEASURED at this cell.** *The first hand-off
+**Body words: 1,066 of prose after the Arabic gate's first correction (1,178 counting the tables' cells),
+against the English's 1,288 — an AR/EN prose ratio of 0.828, inside the band this corpus runs at. MEASURED at this cell.** *The first hand-off
 claimed `dek: 188/200 · title: 38/100`; measured, the dek was **212** and was cut to 198, and the title is
 34. That is the second hand-off block in one run whose own numbers were estimates wearing a measurement's
 format — the English draft's was wrong on three lines of six and this one on two of two — and the cause is
