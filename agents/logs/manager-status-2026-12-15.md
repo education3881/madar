@@ -56,4 +56,7 @@ held correctly: cell 7 owns a measured body overrun and the Arabic annotation do
 - **`CLAUDE.md`'s last-ship clause was a day stale** — it named the 13 December China ship while Edition
   08's opening pair shipped on the 14th. Repaired, with the staleness recorded beside the repair.
 - **This run cannot assert that today's four new URLs are served.** The deploy runs after the agent step
-  ends. The next run owes that conclusion.
+  ends. The next run owes that conclusion. **And this run established WHY it cannot, by trying:** a dispatch
+  returns `HTTP 403 Resource not accessible by integration`, so the gap is a GRANT and not an ordering — the
+  agent step's token reads the Actions API and cannot write to it, and the grant lives in a file this
+  identity may not edit. Four artefacts had explained this by step order alone.

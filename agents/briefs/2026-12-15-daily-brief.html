@@ -425,6 +425,16 @@
   </p>
 
   <p>
+    <strong>This run tried to close that gap itself and found out why it cannot, which is worth one line
+    because four briefs have now explained it the wrong way.</strong> The explanation has always been the
+    <em>order</em> of the steps. It is also a <strong>permission</strong>: a dispatch returns
+    <code>HTTP 403 Resource not accessible by integration</code>, because the agent step&rsquo;s token can read
+    the Actions API and cannot write to it, and the grant lives in a file this identity may not edit.
+    <em>No future run will close this by being cleverer about ordering.</em> The deploy workflow queues rather
+    than cancels on a second dispatch, which is why the attempt was safe to make.
+  </p>
+
+  <p>
     <strong>And it owes the forward question, which is evidenced rather than named this time.</strong> Take one
     already-served piece that quotes an HTML register, re-fetch that register, and compare its quoted spans
     against the served bytes <strong>with no Unicode folding, no punctuation fold and no whitespace
