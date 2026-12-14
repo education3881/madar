@@ -4505,6 +4505,79 @@
    "state": "archived"
   },
   {
+   "url": "https://www.meduca.gob.pa/",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-11-23",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.meduca.gob.pa/autoridades/",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-08-11",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.meduca.gob.pa/transparencia/",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-05-13",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.meduca.gob.pa/transparencia/estadisticas/",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-11-24",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.meduca.gob.pa/wp-content/uploads/2026/08/02062026_cuadro_1-1_preescolar_2025-.pdf",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.meduca.gob.pa/wp-content/uploads/2026/10/Act-Centros-Educativos-14-10-2026.pdf",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-10-15",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.mehe.gov.lb/ar/about-the-ministry/%D8%A7%D9%84%D9%88%D8%B2%D9%8A%D8%B1%D8%A9",
    "pieces": [
     "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",

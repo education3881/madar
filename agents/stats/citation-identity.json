@@ -13150,6 +13150,308 @@
    "state": "absent"
   },
   {
+   "url": "https://www.meduca.gob.pa/",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:14067",
+   "forms_read": [
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "nocache=<digits>",
+     "verdict": "absent"
+    },
+    {
+     "token": "sha256 245df106",
+     "verdict": "absent"
+    },
+    {
+     "token": "elementor-counter-number",
+     "verdict": "absent"
+    },
+    {
+     "token": "data-from-value=\\\"0\\\"",
+     "verdict": "absent"
+    },
+    {
+     "token": "data-duration=\\\"2000\\\"",
+     "verdict": "absent"
+    },
+    {
+     "token": "data-delimiter=\\\",\\\"",
+     "verdict": "absent"
+    },
+    {
+     "token": "diciembre 13, 2026",
+     "verdict": "absent"
+    },
+    {
+     "token": "diciembre 14, 2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "', 'data-duration=",
+     "verdict": "absent"
+    },
+    {
+     "token": "' and 'data-delimiter=",
+     "verdict": "absent"
+    },
+    {
+     "token": "nocache=<أرقام>",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "' و'data-duration=",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "' و'data-delimiter=",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.meduca.gob.pa/autoridades/",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:11658",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "sha256 4dc58fdc",
+     "verdict": "absent"
+    },
+    {
+     "token": "Ministro de Educacion",
+     "verdict": "absent"
+    },
+    {
+     "token": "Ventura Vega Osorio",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Ministro de Educación",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.meduca.gob.pa/transparencia/",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:12140",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "10.4 Estadisticas",
+     "verdict": "absent"
+    },
+    {
+     "token": "En cumplimiento con lo estipulado en la Ley n",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "10.4 Estadísticas",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "En cumplimiento con lo estipulado en la Ley n° 6 del 22 de enero de 2002 que dicta Normas para la Transparencia en la Ge",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.meduca.gob.pa/transparencia/estadisticas/",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:94079",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "10.4 Estadisticas",
+     "verdict": "absent"
+    },
+    {
+     "token": "sha256 2cdd0698",
+     "verdict": "absent"
+    },
+    {
+     "token": "Oficina de Estadistica",
+     "verdict": "absent"
+    },
+    {
+     "token": "Las publicaciones se realizan en julio de cada ano, y el registro de la data que se utiliza para el boletin es enviado a",
+     "verdict": "absent"
+    },
+    {
+     "token": "DATOS ESTADISTICOS RECIENTES",
+     "verdict": "absent"
+    },
+    {
+     "token": "/wp-content/uploads/2025/04/",
+     "verdict": "absent"
+    },
+    {
+     "token": "BOLETIN: ESTADISTICAS EDUCATIVAS",
+     "verdict": "absent"
+    },
+    {
+     "token": "Ano lectivo 2025",
+     "verdict": "absent"
+    },
+    {
+     "token": "Ano lectivo 2024",
+     "verdict": "absent"
+    },
+    {
+     "token": "10.4 Estadísticas",
+     "verdict": "absent"
+    },
+    {
+     "token": "Oficina de Estadística",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Las publicaciones se realizan en julio de cada año, y el registro de la data que se utiliza para el boletín es enviado a",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "DATOS ESTADÍSTICOS RECIENTES",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "BOLETÍN: ESTADÍSTICAS EDUCATIVAS",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Año lectivo 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Año lectivo 2024",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.meduca.gob.pa/wp-content/uploads/2026/08/02062026_cuadro_1-1_preescolar_2025-.pdf",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://www.meduca.gob.pa/wp-content/uploads/2026/10/Act-Centros-Educativos-14-10-2026.pdf",
+   "pieces": [
+    "2026-12-14-panama-five-numbers-read-as-zero:en",
+    "2026-12-14-panama-five-numbers-read-as-zero:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
    "url": "https://www.mehe.gov.lb/ar/about-the-ministry/%D8%A7%D9%84%D9%88%D8%B2%D9%8A%D8%B1%D8%A9",
    "pieces": [
     "2026-12-03-lebanon-pisa-2025-decade-without-three-years:en",

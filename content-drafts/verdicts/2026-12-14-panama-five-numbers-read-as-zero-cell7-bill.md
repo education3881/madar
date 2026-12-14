@@ -143,8 +143,52 @@ word-boundary at cell 6 and the piece's own scoped block.*
 3. **The flip is predicted at +2 with zero new facets.** If it lands elsewhere, the facet bars are the
    first place to look and the second is whether another piece shipped in between — an absolute is a
    prediction about every other run's work, a delta is this piece's own.
-4. **Nothing in the register is owed at the flip.** The #114 bill is paid and proved; `qa_geo_fields` is
-   paid; `qa_claim_registers` and `qa_citation_identity` are NOT pre-paid here and should be emitted on a
-   scratch tree before the flag moves, as the Iraq and Kurdistan rows did.
+4. **NOTHING IN ANY REGISTER IS OWED AT THE FLIP. All three were paid at this cell, not left for it.**
+   The #114 bill is paid and proved; `qa_geo_fields` is paid; and the two register gates were emitted from
+   the flags-flipped scratch tree and the rows carried back, which is the only way to settle a held
+   piece's bill — both gates' `--emit` halves are blind to a held piece by construction, exactly as their
+   `--check` halves are.
+
+| gate | flipped tree, before | flipped tree, after | real held tree |
+|---|---|---|---|
+| `qa_annotation_figures` | FAIL, 36 rows over 21 tokens | **OK** | OK |
+| `qa_citation_identity --check` | FAIL, 6 registers | **CLEAN at 347** | CLEAN at 341 |
+| `qa_claim_registers --check` | FAIL, 6 registers | **CLEAN at 475** | CLEAN at 469 |
+
+---
+
+## AND THE IDENTITY GATE FOUND A DEFECT IN THIS RUN'S OWN ANNOTATION, WHICH IS THE 2026-11-30 URUGUAY CLASS RECURRING
+
+`qa_citation_identity --emit` compared this run's quoted spans against the registers' own bytes and
+returned `absent` on nine of them. **Every one was the same defect: the ENGLISH ANNOTATION HAD FOLDED THE
+DIACRITICS OUT OF ITS SPANISH QUOTATIONS.**
+
+| the annotation wrote | the register prints |
+|---|---|
+| `Ministro de Educacion` | `Ministro de Educación` |
+| `Oficina de Estadistica` | `Oficina de Estadística` |
+| `DATOS ESTADISTICOS RECIENTES` | `DATOS ESTADÍSTICOS RECIENTES` |
+| `BOLETIN: ESTADISTICAS EDUCATIVAS` | `BOLETÍN: ESTADÍSTICAS EDUCATIVAS` |
+| `Ano lectivo 2025` | `Año lectivo 2025` |
+| `10.4 Estadisticas` | `10.4 Estadísticas` |
+| `...en julio de cada ano ... el boletin ... Estadistica` | `...cada año ... el boletín ... Estadística` |
+| `...la Ley n' 6 ... la Gestion Publica` | `...la Ley n° 6 ... la Gestión Pública` |
+| `MINISTERIO DE EDUCACION ... MATRICULA ... SEGUN ... ANO LECTIVO 2025 ... Articulo 97` | all five accented |
+
+**AND THE CONTROL IS WHAT MAKES IT A CLASS RATHER THAN A SLIP: the BODY of the same file carries every one
+of them correctly, and so does the ARABIC annotation this run composed an hour earlier.** Measured over
+both channels: `Educación` 3 in the body and 0 in the annotation; `Estadística` 5 and 0; `CHIRIQUÍ` 2 and
+0. **One channel out of three, in one run, by habit.**
+
+*This is the Uruguay defect of 2026-11-30 at a second address, and `CLAUDE.md` names its cause in so many
+words — the commit-message ASCII rule applied where it does not belong. The rule governs a commit subject
+line. An annotation is served bytes and quotes somebody else's.* **Nineteen spans repaired, and all 22
+quoted spans then checked directly against the four fetched HTML files: ZERO absent**, with
+`BOLETÍN: ESTADÍSTICAS EDUCATIVAS` returning 11 and `Año lectivo 2025` returning 60, which is the bulletin
+count of this run's own cell-6 item arrived at from a third direction.
+
+*The 11-30 run found this by reading; this one found it because a gate was run on a held piece before its
+flag moved. That is the argument for paying a register bill at cell 7 rather than at cell 8, independent
+of what the payment costs.*
 
 **CELL 7 CLOSED. 7 of 8.**
