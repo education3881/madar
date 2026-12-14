@@ -65,9 +65,19 @@ served text.** Further down `…/transparencia/estadisticas/`, counted at this c
 | | |
 |---|---:|
 | annual bulletins headed `BOLETÍN: ESTADÍSTICAS EDUCATIVAS <year>` | **11**, every year **2015 to 2025** |
-| `Cuadro` table links on the page | **627** |
-| tables labelled `Año lectivo 2025` | **60** |
-| tables labelled `Año lectivo 2024` | **62** |
+| anchors on the page whose own text begins `Cuadro` | **613**, over **605** distinct hrefs |
+| of those, carrying `Año lectivo 2025` in the anchor's own text | **52** |
+| of those, carrying `Año lectivo 2024` | **60** |
+| anchors on the page, all kinds | **845** |
+
+**AND THIS CELL'S OWN TWO INSTRUMENTS DISAGREED, WHICH IS WHY THE OPERAND IS NAMED IN EVERY ROW.** A
+string sweep of the served text returns `Cuadro` **627** times and `Año lectivo 2025` **60** times; an
+anchor walk returns **613** and **52**. The difference is section intros and headings that print the words
+outside any link. **The claim the piece makes is about LINKS to tables, so the anchor walk is the operand
+and the string sweep is not** — and the per-year spread the anchor walk gives (44, 38, 58, 59, 60, 60, 61,
+59, 60, 60, 52 for 2015 to 2025, plus 2 carrying no school year) is a shape a string sweep cannot produce
+at all. *A verdict written to catch a count taken against the wrong population is the last place to take
+one, and the first draft of this table did: it carried 627 and 62 for two minutes.*
 
 One of the 2025 tables was fetched to settle it rather than inferred from a label: **`Cuadro 1-1`,
 `https://www.meduca.gob.pa/wp-content/uploads/2026/08/02062026_cuadro_1-1_preescolar_2025-.pdf`, http 200,
@@ -195,7 +205,7 @@ three desks colliding — is affirmed at this cell and needs no new instrument.*
 | 2 | the same, in the Arabic dek | AR frontmatter + body dek line |
 | 3 | lead paragraph: *lists its most recent data under 2023* → the block's name and its scope, with the bulletin named beside it | EN body |
 | 4 | the Arabic opening section, which **opens on the calendar** and carried the claim first | AR body |
-| 5 | the July section gains the bulletin series, its eleven years, its 627 tables and the dated 2025 `Cuadro 1-1` | EN body and AR body |
+| 5 | the July section gains the bulletin series, its eleven years, its 613 Cuadro anchors and the dated 2025 `Cuadro 1-1` | EN body and AR body |
 | 6 | the refused comparison written in: 85,023 against 80,850, and why the piece does not make it | EN body and AR body |
 | 7 | the accessibility paragraph: the experiment, its result, and the byte-length control | EN body and AR body |
 | 8 | the *what is not claimed* section: the *since 2023* clause struck, since the question is now answered | EN body and AR body |

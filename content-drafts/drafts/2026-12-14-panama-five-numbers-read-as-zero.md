@@ -6,7 +6,7 @@ drafter.** All five registers were re-opened and re-read at this cell; nothing b
 brief.
 
 ```
-dek: 197/200 · title: 30/100
+dek: 196/200 · title: 30/100  (dek RE-MEASURED at cell 6 after repair)
 annotation == sentence: 5 of 5 leaned-on sources
 named humans — gender read from register: 1 of 1
 acronyms expanded in the body: 2, each expanded in sources[]: YES
@@ -17,8 +17,11 @@ editorial futures: 1, each attributed to a dated register: YES
 **Title:** Five numbers that read as zero
 
 **Dek:** Five national counts sit on Panama's ministry front page as an attribute, not as text, and
-none carries a year. Its statistics office publishes each July, it says; the newest data it lists is
-2023.
+none carries a year. The block its statistics page calls recent stops at 2023; the bulletin reaches 2025.
+
+*(Dek repaired at cell 6, 2026-12-14. It read "the newest data it lists is 2023" and the same page, on the
+same reading, carries the ministry's annual statistical bulletin through school year 2025. The Verifier's
+verdict holds the count and the cause.)*
 
 ---
 
@@ -28,9 +31,11 @@ a browser sees them count up. A reader whose instrument reads text sees five zer
 
 The reason to read this register today is on the register: on **14 October 2026** the ministry published a
 list of the education centres it had inspected, dated on every one of its eight pages, and that document
-is the newest thing here with a date on it. Beside it, the statistics office that answers Panama's
-transparency law lists its most recent data under **2023**. The five numbers at the top of the page carry
-no date at all.
+is the newest thing here with a date on it — the ministry's own statistical tables date themselves **2
+June 2026**. Beside it, on the page the transparency index opens, the statistics office keeps a block
+headed *recent statistical data* whose newest entry is labelled **2023**, under a series of annual
+bulletins that runs to **school year 2025**. The five numbers at the top of the front page carry no date
+at all.
 
 They are real and they are in the served bytes. They are not in the served text. Each sits in an
 attribute on the element that displays it:
@@ -107,6 +112,31 @@ block, on statistical good practice, runs from 2017 to 2022 and stops.
 Each of those five documents sits under a server path beginning `/wp-content/uploads/2025/04/`. That is
 when the files were uploaded, not what year the data is.
 
+### And the same page keeps publishing
+
+Further down that page, under its own headings, the office keeps its annual bulletin: **eleven blocks
+headed `BOLETÍN: ESTADÍSTICAS EDUCATIVAS`, one for every year from 2015 to 2025**. Counted by walking the
+page's links rather than by searching its text — because the claim is about links — **613 of its 845
+anchors carry a text beginning `Cuadro`, over 605 distinct addresses**, of which **52 name `Año lectivo
+2025`** and **60 `Año lectivo 2024`**. One of the 2025 tables was opened here rather than taken from its label: `Cuadro 1-1`, 151,447
+bytes, served under a path beginning `/wp-content/uploads/2026/08/`, which prints on its own face
+*Ministerio de Educación*, *Oficina de Estadística*, enrolment in formal and non-formal official
+pre-primary education by stage, sex and education region, *Año lectivo 2025*, a citation of article 97 of
+education law 47, and the date **2 de junio de 2026**.
+
+So the office publishes in the middle of each year, as its own sentence says, and the newest year it has
+published is 2025. **What stops in 2023 is the block the page itself calls recent.** A reader who opens
+the page where the transparency index sends them meets five entries ending at 2023 and a series whose
+newest title ends at 2022; the bulletins are below that, under eleven headings of their own.
+
+That 2025 table gives official pre-primary enrolment as **85,023**. The front page's first counter says
+**80,850**. **This piece does not put those two numbers side by side, and the reason is the piece's own
+subject.** The table says which population it counts — formal and non-formal, official dependency, by
+stage — and the counter's label, `ESTUDIANTES DE INICIAL-PREESCOLAR`, says nothing about dependency at
+all, where the counter directly beneath it on the same page does say `DEPENDENCIA OFICIAL`. Two labels
+that do not state the same population are not two readings of one quantity. A figure published without
+the thing that would make it usable cannot then be used.
+
 ## The one document dated to this year, behind a link with no name
 
 One document on this register is dated to 2026, and it is dated precisely: **LISTADO DE CENTROS
@@ -153,16 +183,25 @@ the present tense, who is answerable for it.
 
 ## What is not claimed
 
-No reason is asserted for the counters carrying no year: no page read here gives one. Nothing is said
-about whether the five figures are accurate — no second register was read against them, and none is
-repeated anywhere on the four pages read — nor about what Panama has or has not published since 2023
-beyond what one page's two blocks list.
+No reason is asserted for the counters carrying no year: no page read here gives one. **Nothing is said
+about whether the five figures are accurate, and the one table that might have been read against them is
+deliberately not** — the reason is three paragraphs above, and it is that the counter's label does not
+state the population the table states. Nothing is said about what the five figures count, because their
+own label does not say. **The question of what Panama has published since 2023 is not left open and is
+not hedged: it is answered above, on the page itself, and the answer is school year 2025.**
 
-One date on these pages was read and deliberately not used. All four HTML pages carry an accessibility
-statement dated *diciembre 13, 2026* — the day before this reading, in the Panamanian clock the day of it
-— and this desk cannot tell a stored date from one the server computed when it answered. A date that
-agrees with itself on every page and on every reading is the one kind of date no comparison of bytes can
-test, which is the reason this publication's own pages are forbidden to read a clock at all.
+One date on these pages was read, tested, and still not used. All four HTML pages carry an accessibility
+statement dated *diciembre 13, 2026* on one reading and *diciembre 14, 2026* on a reading made the next
+Panamanian day, on all four. **The server computes it when it answers; it is not a date the ministry
+stored.** Nothing is built on it here, because a date a server writes about itself says nothing about when
+anything was published.
+
+The test is worth the sentence for what it says about testing. On both readings the four pages were
+**identical in length to the byte** — 377,082, 533,261, 265,197 and 263,198 — because *13* and *14* are
+both two characters. A comparison of file sizes, and a digest taken of the whole file, are not merely bad
+at catching a changed day here; they cannot catch it. That is the reason this publication's own pages are
+forbidden to read a clock at all: a build-clock date agrees with itself across any two builds, and every
+instrument this operation owns puts one byte beside another.
 
 ---
 
@@ -224,6 +263,23 @@ restated as a prediction about July 2027.
 
 **Spanish diacritics** are carried in the body and in every annotation, both channels: `Estadísticos`,
 `Matrícula`, `CHIRIQUÍ`, `COCLÉ`, `PANAMÁ`, `Educación`, `año`, `n°`.
+
+**THE SECOND LEG WAS REPAIRED AT CELL 6 AND THE ANNOTATION DEBT IS NAMED RATHER THAN LEFT.** The
+Verifier found the dek's *the newest data it lists is 2023* false on the same page, on the same reading,
+by the same string sweep this piece uses on the counters: eleven `BOLETÍN: ESTADÍSTICAS EDUCATIVAS`
+blocks from 2015 to 2025, 613 `Cuadro` anchors over 605 distinct addresses, 52 naming `Año lectivo
+2025`, and `Cuadro 1-1` fetched at
+151,447 bytes dating itself *2 de junio de 2026*. **Source 2's annotation, composed at cell 7 with the
+pair, must carry that count and the SCOPE the earlier reading lacked** — the five-entry block is named as
+a block and not as the page — **and must carry the fetched 2025 table as a sixth register with its own
+`Last-Modified` of Tue, 18 Aug 2026.** The refused comparison (85,023 against 80,850) is stated in the body
+and must not be restated as a figure in any annotation. Verdict:
+`content-drafts/verdicts/2026-12-14-panama-five-numbers-read-as-zero-verifier.md`.
+
+**The accessibility date is now a MEASUREMENT and the annotation says so**: it read `diciembre 13, 2026`
+at the drafting cells and `diciembre 14, 2026` at cell 6 the next Panamanian day, on all four pages, at
+identical byte lengths — which is also #167's second justification on these pages, the `nocache` token not
+being the only thing that moves.
 
 **Body words: 1,288 of prose, 1,407 counting the four tables' cells — MEASURED at this cell and not
 asserted, and both figures are given because the brief's 1,000–1,300 band does not say which rule it
