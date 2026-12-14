@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-13",
+ "observed": "2026-12-14",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -848,6 +848,18 @@
    "state": "ours-git-archived"
   },
   {
+   "url": "https://education3881.github.io/madar/articles/2026-08-28-sierra-leone-sleic-outcomes/",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-12-04",
+   "archive_note": "200",
+   "state": "ours-git-archived"
+  },
+  {
    "url": "https://education3881.github.io/madar/articles/2026-09-14-africa-best-system-ruler/",
    "pieces": [
     "2026-11-26-pisa-2025-three-lists-of-risers:en",
@@ -1594,6 +1606,18 @@
    "state": "walled-no-snapshot"
   },
   {
+   "url": "https://mbsse.gov.sl/",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-12-03",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://mbsse.gov.sl/fqse/",
    "pieces": [
     "2026-05-25-bo-teacher-chalk:en",
@@ -1614,6 +1638,78 @@
    "observed": "2026-11-26",
    "archived": true,
    "snapshot": "2026-05-21",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2021/04/Radical-Inclusion-Policy.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-12-07",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2022/08/Sierra-Leane-National-OOSC-Strategy.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-09-26",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2022/09/Sierra-Leone-Education-Sector-Plan-2022-2026_FINAL-v3rev1.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-02-15",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2023/06/Basic-and-Senior-Secondary-Education-Act-2023-.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-05-19",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-09-04",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2023/07/SEP_-SL-Free-Education_AF2_2023.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "archived": true,
+   "snapshot": "2026-01-07",
    "archive_note": "200",
    "state": "archived"
   },

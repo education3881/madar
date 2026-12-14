@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-13",
+ "observed": "2026-12-14",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -3077,6 +3077,34 @@
    "state": "confirmed"
   },
   {
+   "url": "https://education3881.github.io/madar/articles/2026-08-28-sierra-leone-sleic-outcomes/",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "too-short:0",
+   "forms_read": [
+    "slug"
+   ],
+   "tokens": [
+    {
+     "token": "The country that paid what the measurement said",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "البلدُ الذي دفع ما قاله القياس",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
    "url": "https://education3881.github.io/madar/articles/2026-09-14-africa-best-system-ruler/",
    "pieces": [
     "2026-11-26-pisa-2025-three-lists-of-risers:en",
@@ -4696,6 +4724,229 @@
    "note": "HTTPError",
    "ctype": "",
    "state": "walled"
+  },
+  {
+   "url": "https://mbsse.gov.sl/",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:7574",
+   "forms_read": [
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "gallery_slider",
+     "verdict": "absent"
+    },
+    {
+     "token": "divSliderMain_admin_gallery_slider",
+     "verdict": "absent"
+    },
+    {
+     "token": "THE SOLE OUTLIER",
+     "verdict": "absent"
+    },
+    {
+     "token": "(gallery_slider|divSliderMain_admin_gallery_slider|interval_)[0-9a-f]{10,16}",
+     "verdict": "absent"
+    },
+    {
+     "token": "(galleryItems|oldsize_w|oldsize_h|resizegallery|inited|onresize)[0-9]+",
+     "verdict": "absent"
+    },
+    {
+     "token": "eea52f5555b4dbd7c6e8b01e7659c1ae87ad02af9b998a7b0dd376efecbf80ed",
+     "verdict": "absent"
+    },
+    {
+     "token": "Schools Approved",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Schools Approvad",
+     "verdict": "absent"
+    },
+    {
+     "token": "Teaching &amp; Learning Materials Procured",
+     "verdict": "absent"
+    },
+    {
+     "token": "Teaching & Learning Materials Procured",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "DIGITAL_EPG_Sierra-Leone_Systems-Mapping_Exec_Sum.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "MBSSE_Policy-E-book-V.1.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Radical-Inclusion-Policy.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "School-Infrastructure-and-Catchment-Area-Policy_June2021.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Integrated-Early-Childhood-Development-Policy_June_2021.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Sierra-Leane-National-OOSC-Strategy.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "SCHOOL-HEALTH-POLICY-2021.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Sierra-Leone-Education-Sector-Plan-2022-2026_FINAL-v3rev1.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Foundational-Learning-Exchange-FLEx-2023-Ministerial-Communique-1.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "2023_Comprehensive-School-Safety-Policy_vf-1.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Basic-and-Senior-Secondary-Education-Act-2023-.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Annual-School-Census-Report_2022.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "ESCP_-SL-Free-Education_AF2_CLEAN-1.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "SEP_-SL-Free-Education_AF2_2023.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Minister Conrad Sackey vows to consolidate and accelerate gains made by his predecessor, Dr. Moinina David Sengeh",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Honorable Minister, Dr David Sengeh",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "January 26, 2024",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "1,400 characters",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2021/04/Radical-Inclusion-Policy.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2022/08/Sierra-Leane-National-OOSC-Strategy.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2022/09/Sierra-Leone-Education-Sector-Plan-2022-2026_FINAL-v3rev1.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2023/06/Basic-and-Senior-Secondary-Education-Act-2023-.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2023/07/Annual-School-Census-Report_2022.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://mbsse.gov.sl/wp-content/uploads/2023/07/SEP_-SL-Free-Education_AF2_2023.pdf",
+   "pieces": [
+    "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
   },
   {
    "url": "https://medias24.com/2023/11/10/ecoles-pionnieres-un-gain-dune-a-deux-annees-de-scolarite-grace-a-la-methode-tarl/",
