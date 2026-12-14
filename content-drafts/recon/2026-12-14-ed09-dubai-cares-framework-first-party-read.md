@@ -165,7 +165,14 @@ front page names a person in its served text, and `/our-work/research/` was not 
 sub-path under the register's own menu is the place to look, and it is a ten-minute job, not a wall.**
 
 The subject is **GCC**, which the Editor's priority rule favours, and the question is this publication's
-own: *one framework, two languages, and only one of them is text.*
+own: *one framework, two languages, and only one of them is text.* **AMENDED AT CELL 3, 2026-12-14:
+the question survives and its last three words do not.** The Editor's cell decoded the Arabic file
+through the three `/Differences` tables this recon's section 3 reported as absent, and it returns
+Arabic. The question this piece actually asks is *only one of them can be SEARCHED* — the Arabic
+names its glyphs by POSITION and ordinary Arabic spelling does not, so the outcome at the search box
+is the one this recon guessed and the reason is not. *Sections 3 and 9 were repaired in the same
+cell; this sentence was missed because it is phrased as a question rather than as a finding, and a
+question containing a false predicate is still carrying it.*
 
 ---
 

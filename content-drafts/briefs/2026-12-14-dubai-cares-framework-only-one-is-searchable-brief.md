@@ -1,7 +1,16 @@
 # Commission — Edition 09, row 5
 
-## **One framework, two languages, and only one of them is text**
-### slug `2026-12-14-dubai-cares-framework-only-one-is-text`
+## **One framework, two languages, and only one of them can be searched**
+### slug `2026-12-14-dubai-cares-framework-only-one-is-searchable`
+
+> **TITLE AND SLUG CHANGED AT CELL 3, 2026-12-14, and this line is the commission's record of it.** The
+> brief was written as *only one of them is text* and the Editor's cell found that false: the Arabic file
+> carries three `/Differences` encoding tables, two of which are its Arabic faces' complete code-to-name
+> maps, and a decode through them returns Arabic. What survives is the reader's outcome and not the
+> brief's reason — the names mark POSITION and ordinary Arabic spelling does not, so a search box is
+> handed one spelling and the reader types another. *This file is renamed rather than left at the slug the
+> piece no longer carries; the Panama row of 2026-12-14 moved five files for the same reason.*
+> Verdict: `content-drafts/verdicts/2026-12-14-dubai-cares-framework-only-one-is-searchable-editor.md`.
 
 **Commissioned 2026-12-14 (Asia/Dubai) by the content run. Cell 1. Edition 09's FIFTH row, against the
 directive's floor of six, with the edition's window opening 2026-12-21.**
