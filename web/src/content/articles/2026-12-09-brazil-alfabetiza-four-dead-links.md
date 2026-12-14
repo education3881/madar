@@ -35,7 +35,7 @@ hero:
   src: "/stills/2026-12-09-brazil-alfabetiza-four-dead-links.svg"
   alt: "One upright ink rule stands at x = 200, four hundred and thirty-two pixels tall. Six horizontal lines leave it rightward at equal intervals of seventy-two pixels, at y = 120, 192, 264, 336, 408 and 480. The top two run the full eight hundred pixels to x = 1000 and each ends there on a short upright ink tick twenty-eight pixels tall. The lower four run three hundred and sixty pixels and stop at x = 560, leaving four hundred and forty pixels of empty page between each one's end and that far column. In the far column, on the third and fourth rows only, stands a kiln-orange upright tick of exactly the same twenty-eight-pixel height, at x = 1000 - separated from the short line on its own row by the whole four hundred and forty pixels. The fifth and sixth rows carry nothing at all in that column. The orange is heavier in stroke than any ink line, it is the only colour on the page, and no orange mark touches any line. Nothing is labelled and there are no numerals anywhere."
   caption: "سكون · The Still · Brazil"
-approved: false
+approved: true
 ---
 
 **Brazil has a national standard for what it means to be able to read.** It is a single number — **743

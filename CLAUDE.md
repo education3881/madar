@@ -431,7 +431,24 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-07-china-preschool-records-thirteen-grounds` on 2026-12-13** — *Thirteen grounds for breach, and
+   `2026-12-09-brazil-alfabetiza-four-dead-links` on 2026-12-15** — *Four dead links, and one number stated
+   three ways* / «أربعُ وصلاتٍ لا تُجيب، ورقمٌ واحدٌ بثلاثِ صِيَغ» — **EDITION 08's THIRD**, shipped by the
+   daily run with **ZERO RED GATES on the first build with the flags already flipped**, control green on all
+   forty on the same parent, sitemap **228 → 232** at exactly the +4 derived from `taxonomy.ts`'s own facet
+   bars before either sitemap was read, the registry NOT touched. Gate:
+   `content-drafts/verdicts/2026-12-15-brazil-alfabetiza-four-dead-links-publish-gate.md`. **THE NINTH
+   TWO-CLOCK SHIP AND THE FIRST IN EDITION 08**, and the third a run CHOSE rather than discovered: this run
+   opened 01:01 +04, sixty-one minutes into the one Dubai day the 12-14 afternoon content run had named in
+   writing as the earliest this edition may ship. *A hold with a date on it is the cheapest coordination this
+   operation has — the run that wrote it could not know which run would arrive first, and the run that
+   arrived did not have to re-decide anything.* **AND THIS CLAUSE WAS STALE BY THE EDITION 08 OPENING PAIR
+   FOR A DAY**: it named the 12-13 China ship while `2026-12-08-argentina-190-days-three-hour-floors` and
+   `2026-12-09-jamaica-three-names-three-clocks` both shipped on **2026-12-14**, Edition 08's first and
+   second, in the one commit the registry row's floor of two demanded. *The 2026-12-14 weekly review moved
+   two other stale counts in this very paragraph and struck a third from the maintenance rule — and left the
+   one subject the rule still names. The narrowing was right and it was not a sweep: a rule that lists two
+   things is only as good as the run that executes it on the day.* Before it,
+   `2026-12-07-china-preschool-records-thirteen-grounds` on 2026-12-13 — *Thirteen grounds for breach, and
    one sentence for what is held* — **EDITION 07's EIGHTH AND LAST, shipped on the final day of the window
    by the daily run with ZERO RED GATES on the first build with the flags already flipped**, control green
    on all forty on the same parent, sitemap **220 → 222** at exactly the +2 its facet arithmetic predicted

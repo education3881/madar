@@ -13,6 +13,7 @@ related:
   - 2026-07-07-nz-ncea-corequisite
   - 2026-06-20-oman-school-performance-ratings
   - 2026-12-05-hong-kong-enrolment-one-level-crosses
+  - 2026-12-09-brazil-alfabetiza-four-dead-links
 contains_composites: false
 englishVersion: 2026-07-16-australia-naplan-reset
 sources:

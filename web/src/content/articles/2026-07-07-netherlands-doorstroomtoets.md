@@ -14,6 +14,7 @@ related:
   - 2026-06-20-oman-school-performance-ratings
   - 2026-07-28-england-report-cards-first-term
   - 2026-12-08-china-ai-literacy-framework-two-warnings
+  - 2026-12-09-brazil-alfabetiza-four-dead-links
 contains_composites: false
 arabicVersion: 2026-07-07-netherlands-doorstroomtoets
 sources:
