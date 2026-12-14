@@ -270,3 +270,34 @@ inside the plan beyond the four probes above and the two cost tables named in it
 tables are cited in this verdict for their COLUMN HEADINGS and for the plan's own phrase `the five-year
 period`, which is a statement about the period and not a figure from inside the document.** The piece's
 standing fence holds: no figure, no target and no indicator from inside that plan reaches either body.
+
+---
+
+## REPAIRS APPLIED IN-RUN, AND WHERE
+
+| item | EN body | AR body | EN annotation | AR annotation |
+|---|---|---|---|---|
+| 1 — the outlier | — | — | **rewritten** | **rewritten** |
+| 2 — the string count | **two spans** | **two spans** | **rewritten** | **rewritten** |
+| 3 — the day | **heading + two spans** | **heading + two spans** | **appended** | **appended** |
+| 4 — the count of two | **one span** | **one span** | — | **rewritten** |
+| nit — the ruler | one span | one span | one span | one span |
+
+**The strings the repairs removed were asserted gone by count, and the three that remain are correction
+records in annotations rather than live claims:** `ends on 31 December` / «تنتهي في 31 كانون» each occur
+once and each sits inside the sentence that records the repair, `sole outlier` occurs zero times in
+English and «الشاذّة» once in the Arabic's own record of having said it, and `occurs once in the document`,
+`from 1 January`, `the other way`, «مرّةً واحدةً في الوثيقة»، «من أوّل كانون الثاني» and «الوحيدُ من
+الأربعَ عشرةَ» each occur **zero** times anywhere.
+
+**FIGURE PARITY WAS RE-RUN AFTER THE REPAIRS AND IS NOW EXACT: 35 figures shared, ZERO English-only, ZERO
+Arabic-only** — against 33 / 1 / 0 before them, the one English-only figure having been a bare `1`.
+
+**And the parity instrument was corrected for the SECOND time in one run, on a second blindness of the same
+family.** This morning's Panama row found it normalising the Arabic thousands separator `٬` and not the
+Arabic decimal separator `٫`. Here it reported `271,183` as English-only and `183` as Arabic-only — one
+figure, counted as two discrepancies — because a `(?<![\w.])` lookbehind is defeated by an **Arabic letter
+immediately before a Western numeral**, which is what the conjunction `و` is in «و271,183». Narrowing the
+lookbehind to digits and the decimal point closed it. *An instrument corrected for one blindness at
+breakfast had a second one at midnight, and both were found by a residue that would not explain itself —
+which is the only way this class ever surfaces.*
