@@ -10689,6 +10689,89 @@
    "state": "partial"
   },
   {
+   "url": "https://www.feyalegria.org/donde-estamos",
+   "pieces": [
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+   ],
+   "observed": "2026-12-14",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4059",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "https://www.feyalegria.org/donde-estamos",
+     "verdict": "absent"
+    },
+    {
+     "token": "HOY ESTAMOS PRESENTES EN 23 PAÍSES",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Trabajamos en 23 países",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "PAÍSES FEDERADOS",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "PAÍSES EMERGENTES",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "https://www.feyalegria.org/pais/fe-y-alegria-internacional",
+     "verdict": "absent"
+    },
+    {
+     "token": "/pais/burundi-y-ruanda",
+     "verdict": "absent"
+    },
+    {
+     "token": "https://www.feyalegria.org/wp-sitemap.xml",
+     "verdict": "absent"
+    },
+    {
+     "token": "https://www.feyalegria.org/pais/cuba",
+     "verdict": "absent"
+    },
+    {
+     "token": "Cuba | Fe y Alegría Internacional",
+     "verdict": "absent"
+    },
+    {
+     "token": "Federación Internacional Fe y Alegría",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://www.feyalegria.org/estadisticas",
    "pieces": [
     "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
