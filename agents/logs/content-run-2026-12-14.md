@@ -130,6 +130,35 @@ the SAME number of permissible targets after the four writes** — only room shr
 6. **Edition 09 row 4's CELL 4** as above, which leaves that row owing cells 5 to 8 with **cell 5 to a
    fourth desk and cell 6 to a fifth.**
 
+7. **The Edition 09 slate's handed-forward duty discharged: a second path walked for candidates F, G and
+   I.** Three different answers. **G, Dubai Cares, is FORMED and ranked up from seventh** on four registers
+   and two documents read whole. **I, Jesuit Refugee Service, is PARTLY formed** — its interior pages are
+   as thin as its front page, but `/en/annual-report/` links a 5,098,181-byte report whose upload-path
+   month equals its header month. **And F, Alwaleed Philanthropies, is DECLINED on a measurement rather
+   than on a door**: `/en/areas-of-impact` is 888,767 bytes with 26,679 characters and 37 figures, and
+   counted against this publication's own subject it holds `education` nine times and `school`, `student`,
+   `teacher`, `scholarship`, `university` and `literacy` **once in total** — **of the 37 figures exactly
+   ONE stands within sixty characters of any education word, and it is `$4 Million` in a headline about
+   poverty relief.** *A candidate is not formed by a page that answers; it is formed by a page that answers
+   ABOUT the subject, and the instrument that settles it is a join between the figures and the vocabulary
+   rather than a count of either.* **Candidate C, UNRWA, was deliberately NOT walked**, under the
+   2026-12-04 ruling that tone is a commissioning property and that such a candidate is commissioned by a
+   run that has it as its FIRST job rather than at minute ninety of one.
+8. **Edition 09 row 5 COMMISSIONED, `2026-12-14-dubai-cares-framework-only-one-is-text`, 0 to 1 of 8**,
+   taking the edition from four rows to five against a floor of six. **THE FINDING: one framework, two
+   languages, and only the English edition is text.** Two files that are the same document twice — same
+   page size, same page count, same producer, same design application, **created twenty-nine seconds
+   apart** and saved four seconds apart, both stamped `+04'00'` — and the English carries a `/ToUnicode`
+   CMap and decodes to **100% printable ASCII** while the Arabic carries **zero** `/ToUnicode` and **zero**
+   `/Differences` and decodes to **glyph indices**. *So a reader who searches the Arabic PDF for a word
+   printed on its own page finds nothing.* **And the Arabic file cannot be reached from the English page**
+   — different directories, each front page linking only its own, and this desk's own guessed sibling path
+   returned 404. **The brief's sixth ruling fences out a better-looking second finding at cell 1**: the
+   same page's CEO message says *Seventeen years ago* and, sixty words later, *For the past 18 years*,
+   against a stated inception of September 2007 — **and it may not be the spine, because row 4 of this same
+   edition IS a two-clock piece.** *The collision sweep that cost an hour this morning now runs at cell 1,
+   and it returned zero title overlaps over 93 rows before a word was written.*
+
 **WHAT IS NEXT.**
 
 1. **Edition 08 row 9's CELL 6**, the Verifier — **owed to a run that is none of this one**, all five of
@@ -153,5 +182,13 @@ the SAME number of permissible targets after the four writes** — only room shr
    flips sits in between.
 5. **Edition 09 row 4's CELL 5 is owed to a fourth desk and its cell 6 to a fifth**, this run having taken
    only cell 4.
-6. **Edition 09 holds four rows against a floor of six**, so the edition needs two more commissioned
-   before its window opens on 2026-12-21.
+6. **Edition 09 now holds FIVE rows against a floor of six**, so ONE more commission is owed before the
+   window opens on 2026-12-21. **The slate names it: candidate C, UNRWA, already commissionable on two
+   registers — and it must be taken by a run that has it as its FIRST job.**
+7. **Edition 09 row 5's CELL 2 owes three things its brief names**: the Arabic `/about/` page, which is the
+   register for every #28b restoration and was NOT read; `/our-work/research/` and `/programs/`, read but
+   not mined, with years running to 2030; and a decision on whether to attempt a decode of the Arabic CFF
+   charsets — *show the control if you do, and ruling 1 stands if you do not.*
+8. **Candidate I needs one more register that is not its own report**, and **F needs an education sub-path
+   under `/en/projects/` or `/en/news/`**; until one is found, F is declined on the figure-to-vocabulary
+   join rather than on a door.
