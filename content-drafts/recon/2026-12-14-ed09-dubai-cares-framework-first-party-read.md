@@ -148,3 +148,41 @@ sub-path under the register's own menu is the place to look, and it is a ten-min
 
 The subject is **GCC**, which the Editor's priority rule favours, and the question is this publication's
 own: *one framework, two languages, and only one of them is text.*
+
+---
+
+## 8. ADDENDUM, same run — the Arabic `/about/` page, read, and it changes a name
+
+**`https://www.dubaicares.ae/ar/about/` answers 200 at 72,747 bytes, 22,958 characters of served text, a
+31.56% ratio.** The brief written an hour before this addendum recorded that this page had NOT been read
+and named it as cell 2's first duty. It is read now, because **one of the three names it authorises is one
+this desk would have got wrong.**
+
+| English, from `/about/` | Arabic, from `/ar/about/` | post, as the Arabic prints it |
+|---|---|---|
+| `Dr. Tariq Al Gurg` | **`سعادة الدكتور طارق محمد القرق`** | `الرئيس التنفيذي ونائب رئيس مجلس الإدارة` |
+| `H.E. Dr. Abdulla Al Karam` | **`سعادة الدكتور عبد الله محمد الكرم`** | `عضو مجلس الإدارة` |
+| `Mr. Sami Ahmed Dhaen AlQamzi` | **`سعادة سامي أحمد ظاعن القمزي`** | `عضو مجلس الإدارة` |
+
+**`Al Gurg` is `القرق`, and a phonetic route would have produced `الغرج`, which occurs ZERO times on the
+register.** The Arabic form was counted: `القرق` appears beside `طارق` four times and `الغرج` not once.
+*#28b's whole argument in one line — a name in romanisation is restored from the owner's own register and
+never sounded out, and this is the first instance in this edition where the two routes give different
+letters rather than different vowels.* All three are therefore **CONFIRMED and not PROVISIONAL**, and
+`دبي العطاء` is confirmed too, occurring **45** times on the page.
+
+**The Arabic page also dates the CEO identically**: `تم تعيين سعادة الدكتور طارق محمد القرق رئيساً
+تنفيذياً لدبي العطاء في عام 2009، ونائب رئيس مجلس إدارة المؤسسة في يوليو 2021` — the same 2009 and the
+same July 2021 the English prints. **Two editions of one page agreeing about one appointment is a control,
+and it is the only thing on this register this desk has found the two editions agreeing about in full.**
+
+**AND THE SEVENTEEN-AND-EIGHTEEN IS IN THE ARABIC TOO.** `وفي سبتمبر2007` — the register's own typography,
+with no space before the year — then `وقبل سبعة عشر عاماً`, seventeen, and `ثمانية عشر` once more in the
+same message. **So the pair the brief's ruling 6 fenced out of the spine is not an artefact of one
+edition's prose: both editions of the page carry it.** *That makes it a better finding than it looked an
+hour ago, and the fence stands anyway, because Edition 09's row 4 is already a two-clock piece — a finding
+getting stronger is not an argument for giving it a spine that is taken.*
+
+**What this addendum closes:** cell 2's first duty, and the brief's ruling 7, which asked for the Arabic
+register before any Arabic name was written. **What it leaves open, unchanged:** `/our-work/research/` and
+`/programs/` are read but not mined, and the Arabic CFF decode has not been attempted.
