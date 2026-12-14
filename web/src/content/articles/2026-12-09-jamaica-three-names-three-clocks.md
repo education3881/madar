@@ -31,7 +31,7 @@ hero:
   src: "/stills/2026-12-09-jamaica-three-names-three-clocks.svg"
   alt: "Five faint ink hairlines stand upright at equal intervals of two hundred and ten pixels, the first at x = 180 and the last at x = 1020. One ink rule crosses all five horizontally at y = 200, nine hundred pixels long, overhanging the outer two by thirty pixels each. Above that rule, and only above it, six short kiln-orange ticks sit at y = 150: two side by side over the first vertical, at x = 172 and x = 188, and one over each of the other four. Below the rule, and only below it, eight ink ticks of exactly the same twenty-eight-pixel height stand in two rows — two at y = 290, both over the first vertical, and six at y = 380, two over the first, three over the second and one over the third. The fourth and fifth verticals carry an orange tick above the rule and nothing at all below it. Every tick is the same height, so only colour and side of the rule separate them; the orange is heavier in stroke, it is the only colour on the page, and no orange mark appears below the rule. No labels and no numerals."
   caption: "سكون · The Still · Jamaica"
-approved: false
+approved: true
 ---
 
 Jamaica's Ministry of Education keeps a register at `moey.gov.jm`, and it is a live site: all five pages

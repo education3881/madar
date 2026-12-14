@@ -128,6 +128,10 @@ export const editions: Edition[] = [
   // <desc> closing sentence, because an asset's description and the registry are
   // two statements of one fact. Moved to 'current' on 2026-12-08 in the flip
   // commit of this edition's first two pieces.
+  // Moved to 'closed' on 2026-12-14 in the flip commit of Edition 08's first
+  // two pieces, at EIGHT pieces against the plan's floor of six - owed rather
+  // than conditional, and in the same commit by necessity: qa_selector_coverage
+  // limb 2 reds on a registry with no 'current' edition at all.
   {
     number: 7,
     periodEn: '7 – 13 December 2026',
@@ -138,6 +142,34 @@ export const editions: Edition[] = [
     accent: '#6B5B3E',
     motif: 'thread',
     cover: 'edition-07.svg',
+    status: 'closed',
+  },
+  // Ed08 (founder directive, 2026-11-26): Latin America, public education. Row
+  // composed on 2026-12-09 by the daily run, build-tested on four trees that
+  // week and on a full worktree rehearsal on 2026-12-13. `accent` and `ground`
+  // are READ off edition-08.svg rather than chosen - the cover's own .kick rule
+  // declares fill:#7A3B4E and its ground rect fill="#F3EEE9", and
+  // qa_composition limb 2 asserts the accent against the inlined cover's kicker
+  // fill - and `themeEn` is the cover's own <desc> closing sentence, because an
+  // asset's description and the registry are two statements of one fact. The
+  // literal was EXTRACTED mechanically from the single `ts` block in
+  // _STANDING_LEDGER.md's Edition 08 section and never retyped: the 2026-12-08
+  // transfer of the Ed07 row was retyped from the eye and the two differed by
+  // one tanwin. Moved to 'current' on 2026-12-14 in the flip commit of this
+  // edition's first two pieces, which the registry row's floor of two demands
+  // rather than the board choosing - qa_selector_coverage limb 1 reds on a
+  // 'current' edition holding exactly one approved piece and limb 2 on one
+  // holding none.
+  {
+    number: 8,
+    periodEn: '14 – 20 December 2026',
+    periodAr: '١٤ – ٢٠ ديسمبر ٢٠٢٦',
+    themeEn: "Latin America's public systems, and the year each register's own record of itself stops.",
+    themeAr: 'أنظمةُ أمريكا اللاتينيّةِ العامّة، والسنةُ التي يتوقّفُ عندها سِجِلُّ كلِّ جهةٍ عن نفسِها.',
+    ground: '#F3EEE9',
+    accent: '#7A3B4E',
+    motif: 'horizon',
+    cover: 'edition-08.svg',
     status: 'current',
   },
 ];
@@ -145,7 +177,7 @@ export const editions: Edition[] = [
 /**
  * Whether any edition is actually open. TRUE from 2026-11-26, when the founder
  * directive of that date set Editions 06 to 10 and answered issue #13; Edition
- * 07 has carried it since 2026-12-08. Consumers must not print the word
+ * 07 carried it from 2026-12-08 and Edition 08 from 2026-12-14. Consumers must not print the word
  * "current" over the fallback, which is why this is derived and never stated.
  */
 export const hasOpenEdition: boolean = editions.some((e) => e.status === 'current');

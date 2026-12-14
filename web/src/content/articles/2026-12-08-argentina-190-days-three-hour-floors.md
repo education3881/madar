@@ -32,7 +32,7 @@ hero:
   src: "/stills/2026-12-08-argentina-190-days-three-hour-floors.svg"
   alt: "Six faint ink hairlines stand upright at equal intervals of one hundred and ninety pixels, the first at x = 130 and the last at x = 1080. Three horizontal ink rules begin together on the first of them and run rightward at y = 200, y = 300 and y = 400, a hundred pixels apart and getting longer downward. The first is five hundred and seventy pixels long and ends on the fourth vertical; the second is seven hundred and sixty and ends on the fifth; the third is nine hundred and ends at x = 1030, fifty pixels short of the sixth and touching nothing. One kiln-orange rule, heavier than the ink, lies along that fifty-pixel gap and closes it. Fifty against a spacing of one hundred and ninety is a little over a quarter of one interval. The longest rule is the only one that does not end on a vertical, and the orange is the only colour on the page. No labels and no numerals."
   caption: "سكون · The Still · Argentina 2027"
-approved: false
+approved: true
 ---
 
 On 6 November 2026 Argentina's Ministry of Capital Humano published a note on the 157th assembly of the

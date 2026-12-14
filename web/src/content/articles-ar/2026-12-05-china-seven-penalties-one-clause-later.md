@@ -14,6 +14,7 @@ related:
   - 2026-10-23-bahrain-bqa-five-cycles
   - 2026-12-08-china-ai-literacy-framework-two-warnings
   - 2026-12-08-china-rural-admissions-three-proofs-four-fakes
+  - 2026-12-09-jamaica-three-names-three-clocks
 contains_composites: false
 englishVersion: 2026-12-05-china-seven-penalties-one-clause-later
 sources:

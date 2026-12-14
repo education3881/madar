@@ -11,6 +11,7 @@ type: curated
 related:
   - 2026-06-19-philippines-mtb-mle-reversal
   - 2026-05-28-ghana-cbe-curriculum
+  - 2026-12-08-argentina-190-days-three-hour-floors
 contains_composites: false
 arabicVersion: 2026-07-07-rohingya-myanmar-curriculum
 sources:

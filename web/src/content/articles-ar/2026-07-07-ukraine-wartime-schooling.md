@@ -12,6 +12,7 @@ related:
   - 2026-07-07-turkiye-earthquake-school-recovery
   - 2026-05-27-egypt-ekb-decade
   - 2026-07-07-poland-ukrainian-students
+  - 2026-12-08-argentina-190-days-three-hour-floors
 contains_composites: false
 englishVersion: 2026-07-07-ukraine-wartime-schooling
 sources:
