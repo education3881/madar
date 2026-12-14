@@ -10591,6 +10591,153 @@
       ],
       "annotation": "the sources[] entry for the sector plan",
       "provenance": "A COUNT OF INFLATABLE STREAMS inside Sierra-Leone-Education-Sector-Plan-2022-2026_FINAL-v3rev1.pdf, measured at cell 2 and reproduced exactly at cell 6 on 2026-12-14 from a fresh 6,094,884-byte fetch. A property of the file as compressed, not of its text. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "805503",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 (Asia/Dubai) from https://www.meduca.gob.pa/ — the 'data-to-value' attribute of the SECOND 'elementor-counter-number' element on the ministry's front page, counted twice at the drafting cell by regular expression and by an HTML parser and a third time at the Verifier's cell. It is annotation-only because the BODY prints it grouped, as 805,503, which is the form the element's own 'data-delimiter=\",\"' asks for; the annotation quotes the attribute's own ungrouped string. The same applies to the two entries below it.",
+      "lang_seen": "en",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "3112",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 from https://www.meduca.gob.pa/ — the 'data-to-value' of the THIRD front-page counter, labelled CENTROS EDUCATIVOS. Annotation-only for the grouping reason given on 805503: the body prints 3,112.",
+      "lang_seen": "en",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "53639",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 from https://www.meduca.gob.pa/ — the 'data-to-value' of the FOURTH front-page counter, labelled MAESTROS Y PROFESORES. Annotation-only for the grouping reason given on 805503: the body prints 53,639.",
+      "lang_seen": "en",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "376,863",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — MEASURED 2026-12-14 at this desk, not read from any register: the length in bytes of https://www.meduca.gob.pa/ after the WordPress cache-buster 'nocache=<digits>' is replaced by 'nocache=', which is the #167 normalisation recipe this piece declares. The raw length, 377,082, IS printed in the body; this is the normalised one, and it belongs in the annotation because the digest beside it is taken over exactly these bytes.",
+      "lang_seen": "both",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "533,138",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — MEASURED 2026-12-14 at this desk: the normalised length in bytes of https://www.meduca.gob.pa/transparencia/estadisticas/ under the same #167 recipe. The raw length, 533,261, is printed in the body.",
+      "lang_seen": "both",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "263,075",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — MEASURED 2026-12-14 at this desk: the normalised length in bytes of https://www.meduca.gob.pa/autoridades/ under the same #167 recipe. The raw length, 263,198, is printed in the body.",
+      "lang_seen": "both",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "627",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — MEASURED 2026-12-14 at the Verifier's cell over the served text of https://www.meduca.gob.pa/transparencia/estadisticas/ — the number of occurrences of the string 'Cuadro'. IT IS IN THE ANNOTATION PRECISELY BECAUSE THE BODY DOES NOT USE IT: the body's figure is 613, the number of ANCHORS whose own text begins 'Cuadro', and the annotation records the string sweep beside it to say which instrument the published figure came from and which it did not. The difference is section headings that carry the word outside any link.",
+      "lang_seen": "both",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "613",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 at the Verifier's cell by walking the parsed document of https://www.meduca.gob.pa/transparencia/estadisticas/ — anchors whose own text begins 'Cuadro'. It IS printed in the English body; it is annotation-only in the ARABIC edition because the Arabic body prints it in Arabic-Indic digits, ٦١٣, which is this piece's own convention for a figure in this publication's voice.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "605",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 at the Verifier's cell on the same page — distinct 'href' values among those 613 anchors. Annotation-only in Arabic for the digit-convention reason given on 613: the Arabic body prints ٦٠٥.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "60",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 at the Verifier's cell on the same page — anchors whose own text names 'Ano lectivo 2024'. Annotation-only in Arabic for the digit-convention reason given on 613: the Arabic body prints ٦٠.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "159",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 from https://www.meduca.gob.pa/ — anchors on the ministry's front page, counted by walking the parsed document. Annotation-only in Arabic for the digit-convention reason given on 613: the Arabic body prints ١٥٩.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "138",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 from the same page — those of the 159 anchors carrying non-empty text. Annotation-only in Arabic for the digit-convention reason given on 613: the Arabic body prints ١٣٨.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "231",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 out of 'LISTADO DE CENTROS EDUCATIVOS INSPECCIONADOS' by three instruments sharing no rule — rows in the document's table. Annotation-only in Arabic for the digit-convention reason given on 613: the Arabic body prints ٢٣١.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "52",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — TWO DIFFERENT READINGS SHARE THIS TOKEN AND BOTH ARE RECORDED, which is why this row says so rather than naming one. (a) The number of '/ToUnicode' CMap entries parsed out of the inspection PDF, measured 2026-12-14 at the drafting cell and reproduced at the Verifier's cell. (b) The number of anchors on https://www.meduca.gob.pa/transparencia/estadisticas/ whose own text names 'Ano lectivo 2025', read at the Verifier's cell. Annotation-only in Arabic for the digit-convention reason given on 613: the Arabic body prints ٥٢ for (b).",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "19",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — NOT A FIGURE ABOUT EDUCATION AND NOT A MEASUREMENT OF ANYTHING THIS PIECE REPORTS: it is a fragment of two timestamps the registers themselves print — 'Tue, 18 Aug 2026 19:24:19 GMT', the 'Last-Modified' header of the 2025 statistical table, quoted as the server sent it. The digit boundary #114 uses cuts a clock into quantities; the boundary is exact and what it catches here is a clock.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "97",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 off the face of 'Cuadro 1-1' (https://www.meduca.gob.pa/wp-content/uploads/2026/08/02062026_cuadro_1-1_preescolar_2025-.pdf), decoded from its own text operands: the document cites 'Ley 47 de Educacion, Articulo 97' as its legal basis. It is the ARTICLE NUMBER of a Panamanian education law, quoted as the document prints it, and no claim in this piece rests on it.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "47",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 off the face of the same document: the NUMBER of the Panamanian education law the table cites, 'Ley 47 de Educacion'. Quoted as the document prints it; no claim in this piece rests on it.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "10.4",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — READ 2026-12-14 from https://www.meduca.gob.pa/transparencia/ — the ministry's own index item '10.4 Estadisticas', which occurs once on that page and is the route by which a reader reaches the statistics page. It is an INDEX LABEL and not a quantity; the digit boundary catches it because the label is numbered. Annotation-only in Arabic because the Arabic body prints it as ١٠٫٤.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "167",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — THIS PUBLICATION'S OWN RULING NUMBER, not a figure about anything in Panama. #167 governs when a digest may be declared for a register; this piece invokes it three times in each edition — twice to WITHHOLD a raw digest from a page whose measure moves between readings, and once to declare a plain one for the inspection PDF, which is the fixed case the ruling exists for.",
+      "lang_seen": "both",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "101",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — THIS PUBLICATION'S OWN RULING NUMBER. #101 governs acronym expansion; this piece expands 'INEC' and 'SEN' in the body using the register's own sentence, in the register's own words and order, and the annotation says which ruling licenses it.",
+      "lang_seen": "both",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "86",
+      "provenance": "TRACED 2026-12-14 at the cell-7 bill — THIS PUBLICATION'S OWN RULING NUMBER. #86 clause 1 governs how a named human's gender is established; here it is satisfied from the gendered title the register itself prints, 'Ministro de Educacion' over 'Ventura Vega Osorio', beside 'Viceministra' twice and 'Viceministro' once on the same page, and no gender is read off any name.",
+      "lang_seen": "both",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

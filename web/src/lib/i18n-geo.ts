@@ -67,6 +67,7 @@ export const COUNTRY_AR: Record<string, string> = {
   'New Zealand': 'نيوزيلندا',
   Oman: 'عُمان',
   Palestine: 'فلسطين',
+  Panama: 'بنما',
   Peru: 'بيرو',
   Philippines: 'الفلبّين',
   Poland: 'بولندا',
