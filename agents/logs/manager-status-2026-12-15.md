@@ -59,4 +59,7 @@ held correctly: cell 7 owns a measured body overrun and the Arabic annotation do
   ends. The next run owes that conclusion. **And this run established WHY it cannot, by trying:** a dispatch
   returns `HTTP 403 Resource not accessible by integration`, so the gap is a GRANT and not an ordering — the
   agent step's token reads the Actions API and cannot write to it, and the grant lives in a file this
-  identity may not edit. Four artefacts had explained this by step order alone.
+  identity may not edit. Four artefacts had explained this by step order alone. **At the close: `origin/main` at `9f8e8b8`, strand
+  SIX commits, no `astro-pages.yml` run triggered by any of this run's six pushes — which is the
+  job-token-does-not-trigger rule observed rather than quoted.** The workflow's `publish what the run pushed`
+  step carries `if: always()` and dispatches after this step ends.
