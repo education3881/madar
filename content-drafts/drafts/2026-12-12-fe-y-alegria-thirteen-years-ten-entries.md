@@ -143,6 +143,18 @@ page — the <em lang="es">23 países</em> that page claims. They name twenty-th
 territory twice, enumerated in this piece's annotation. Two of the federation's own registers, one
 number.
 
+**And the two twenty-threes are the same number and not the same twenty-three.** The federation's
+<em lang="es">Dónde estamos</em> page, read on 14 December, carries a panel headed
+<em lang="es">PAÍSES FEDERADOS</em> with twenty-three cards in it, each linking under the register's own
+<em lang="es">/pais/</em> path — and the twenty-third is
+<em lang="es">Fe y Alegría Internacional</em> itself, the federation, in the namespace for countries.
+So that panel names **twenty-two** countries where the prose says twenty-three. The chart above names
+twenty-three territories and one of them is <em lang="es">Cuba</em>; the panel names no Cuba at all,
+though the register's own sitemap holds thirty pages of that type and
+`https://www.feyalegria.org/pais/cuba` answers with a whole page nothing on that panel links. *The set
+difference is exactly one member in each direction, and this piece claims the number only.* What the
+federation does or does not do in Cuba is not read here and nothing is inferred about it.
+
 ## One note about method
 
 The three absent years were nearly four, and the fault was this desk's instrument.

@@ -10738,6 +10738,36 @@
       "provenance": "TRACED 2026-12-14 at the cell-7 bill — THIS PUBLICATION'S OWN RULING NUMBER. #86 clause 1 governs how a named human's gender is established; here it is satisfied from the gendered title the register itself prints, 'Ministro de Educacion' over 'Ventura Vega Osorio', beside 'Viceministra' twice and 'Viceministro' once on the same page, and no gender is read off any name.",
       "lang_seen": "both",
       "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "301",
+      "provenance": "TRACED 2026-12-14 at the Edition 09 geography read - AN HTTP STATUS, not a figure about education. 'https://www.feyalegria.org/donde-estamos/', the trailing-slash form, answers 301 to the form without it, and 'https://www.feyalegria.org/cifras/' does the same; both were followed and both resolve 200. Read from the response headers at this desk, 2026-12-14 (Asia/Dubai), with a browser-shaped user agent and no archive in the loop."
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "273,331",
+      "provenance": "TRACED 2026-12-14 at the Edition 09 geography read - A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The body served by 'https://www.feyalegria.org/donde-estamos' measured 273,331 bytes at this desk on 2026-12-14. A byte length is a property of the fetch; the figure is in the annotation and in no body of either edition, deliberately."
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "913",
+      "provenance": "TRACED 2026-12-14 at the Edition 09 geography read - A BYTE LENGTH, not a figure about education. 'https://www.feyalegria.org/wp-sitemap.xml' answered http 200 at 913 bytes and named eight member sitemaps. The register's own sitemap is the instrument that settles the country count, and it is the one instrument on that host no reader consults."
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "29",
+      "provenance": "TRACED 2026-12-14 at the Edition 09 geography read - A COUNT OF CARDS ON A PAGE, and the one quantity of these six that is about the subject at one remove. The two panels of 'Donde estamos' hold 29 cards between them, 23 federated and 6 emergent, counted IN THE MARKUP by pairing each card's own heading with its own 'CONOCE MAS' anchor, because a tag-stripped reading cannot represent a panel boundary. The sitemap's 'pais_fya' type holds 30 URLs, the 29 plus 'cuba'. The 29 is in the annotation because both bodies state the two panel counts and the set difference rather than their sum."
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "55,816",
+      "provenance": "TRACED 2026-12-14 at the Edition 09 geography read - A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. 'https://www.feyalegria.org/pais/cuba' answered http 200 at 55,816 bytes, titled 'Cuba | Fe y Alegria Internacional'. It is in the annotation as the evidence that the page is whole; both bodies say it is a whole page and print no byte length."
+    },
+    {
+      "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+      "token": "19,899",
+      "provenance": "TRACED 2026-12-14 at the Edition 09 geography read - A CHARACTER COUNT OF SERVED TEXT, not a figure about education, and a property of the reader as well as of the document. 'https://www.feyalegria.org/pais/cuba' yielded 19,899 characters after script, style and noscript elements were removed and whitespace collapsed, against 4,871 for 'Donde estamos' by the same extraction. NO CHARACTER COUNT IS PRINTED IN EITHER BODY."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
