@@ -96,6 +96,40 @@ the SAME number of permissible targets after the four writes** — only room shr
    them carries` are synonyms a string overlap cannot see. *A duty handed forward untested is a duty
    handed forward wrong.*
 
+5. **Edition 09 row 3, `2026-12-12-sierra-leone-eight-counters-no-year` — CELL 6 then CELL 7, 5 of 8 to
+   7 of 8.** The Verifier returned **FAIL WITH ITEMS on four, all four repaired in-run**, taken by **the
+   fourth desk on that row and the first that took none of cells 1 to 5**. **THE FIRST ITEM SAYS THE
+   OPPOSITE OF WHAT THREE ARTEFACTS SAY:** the reading those artefacts call *the sole outlier* is not an
+   outlier — **the page serves both lengths**, this cell's FIRST fetch returned 308,758 and four more
+   returned 308,742, and the cause is a per-request identifier whose decimal form is **variable-length**
+   and **occurs exactly sixteen times**, so a five-digit draw makes the document exactly sixteen bytes
+   longer: 308,742 + 16 = 308,758, and the measured difference between the two files is 16. *Four
+   readings of a page whose length is a random variable are four draws, and the minority draw belongs to
+   the register rather than to a desk.* **And the served-text length does not vary at all, 9,389 in all
+   five readings**, because the varying token lives inside a `<script>` the extraction removes. A **#167
+   digest** is now offered with its recipe and its hour, proved both ways: five raw digests and two
+   lengths collapse to one, and one changed letter of the register's prose still changes it. **THE SECOND
+   ITEM IS THE PIECE'S OWN LESSON WITHHELD FROM THE SENTENCE BESIDE IT** — `2022 - 2026` *occurs once in
+   the document* is false; re-extracted **operand-wise** it occurs **eight** times, while
+   `Education Sector Plan` goes from **0 to 5**. *The piece states the zero and explains it correctly as a
+   fact about the search, then states the one as a fact about the document, with the same instrument
+   behind both.* **THE THIRD IS AN UNSOURCED OPERAND** — *that period ends on 31 December 2026*, where
+   `31 December 2026` and `December 2026` each occur **zero** times and the plan's own unit is the YEAR,
+   enumerated as the last of five annual columns in two cost tables and called `the five-year period`.
+   **THE FOURTH IS A COUNT**: two of the fourteen names carry a year earlier than **both** channels, not
+   one, and in the **same** direction. **Both named duties discharged** — the third reading of the cover
+   stream returns **FIVE** and settles a figure that had moved once, and **no reachable register
+   authorises an Arabic form of `Moinina David Sengeh`** (three addresses walked, all 404), so the #28b
+   provisional stands. Then **cell 7**: the still drawn to **26 pixels to the month** with fourteen
+   strokes crossing one rule and eight orange squares floating above it with nothing beneath them; **24
+   predicates of its prose asserted against the finished file's own coordinates and THREE came back
+   false**, all three in the `<desc>` and none in the drawing. **The #114 bill was measured, paid and
+   proved at one cell — 54 of 54 — and NOT ONE of the 54 is a figure about education**, four of them not
+   quantities at all. **Both register gates red on the flags-flipped scratch tree and both were paid**,
+   and the flip is predicted at **+2 with zero new facets**.
+6. **Edition 09 row 4's CELL 4** as above, which leaves that row owing cells 5 to 8 with **cell 5 to a
+   fourth desk and cell 6 to a fifth.**
+
 **WHAT IS NEXT.**
 
 1. **Edition 08 row 9's CELL 6**, the Verifier — **owed to a run that is none of this one**, all five of
@@ -113,5 +147,11 @@ the SAME number of permissible targets after the four writes** — only room shr
    December — zero slack.** Today's floor was met at two, and a redundant third ship onto a day whose
    floor is met strands a later day with no row able to reach it (the 12-13 doctrine). **Each flip must
    re-count its rails from disk on the day**; a rail cap is a property of the board and not of a piece.
-4. **Edition 09 row 3's CELL 6 is available to this run and to any run that is neither cell 2's nor cell
-   3's**, and row 4's **CELL 5 is now owed to a fourth desk** and its cell 6 to a fifth.
+4. **Edition 09 row 3 now owes NOTHING BUT ITS FLAG**, barred until 2026-12-21, with its vocabulary at
+   zero, its #114 bill paid and proved, both register gates emitted and carried back, and **five
+   permissible reciprocal slots across two targets** — re-count on the day, because a week of Edition 08
+   flips sits in between.
+5. **Edition 09 row 4's CELL 5 is owed to a fourth desk and its cell 6 to a fifth**, this run having taken
+   only cell 4.
+6. **Edition 09 holds four rows against a floor of six**, so the edition needs two more commissioned
+   before its window opens on 2026-12-21.
