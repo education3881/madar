@@ -98,3 +98,44 @@ figures are served as text in the element, Panama's are an Elementor counter wid
 attribute. *The shared clause is a shared editorial practice in two ministries, not one technical artefact
 seen twice — which is an argument for two pieces and is offered to cell 6 as evidence rather than as a
 conclusion.*
+
+---
+
+## APPENDIX, ADDED THE SAME RUN: THE DUTY THIS FILE HANDED FORWARD WAS TESTED AND IT IS NOT ENOUGH
+
+The paragraph above hands one line forward — *before a brief is written, grep the whole ledger and not the
+edition's own section.* **That line was built as an instrument and run over the whole board before this
+file was committed, and it does not catch the collision it was written for.**
+
+**First attempt, and its population was wrong in exactly the way that caused the collision.** A sweep over
+every `web/src/content/articles/*.md` frontmatter found **ten** held rows and **zero** title collisions —
+and `2026-12-12-sierra-leone-eight-counters-no-year` **was not in its population at all**, because a row
+at 5 of 8 has no article file yet. *The instrument built to find mid-flight collisions could not see
+mid-flight rows.* **That is the same blind spot one level further in: frontmatter is the population of the
+SERVED corpus, and the rows a commissioning run can collide with are the ones that have not reached it.*
+
+**Second attempt, over the right population: the ledger's own table rows plus the corpus.** 84 rows — **38
+parsed out of `_STANDING_LEDGER.md`'s table cells**, which is where a mid-flight row's title actually
+lives, and 46 corpus-only. At a threshold of two shared content words it reports **two** collisions, both
+between pieces already served and both benign on inspection:
+
+| pair | shared | reading |
+|---|---|---|
+| `qatar-pisa-2025-two-of-three` · `lebanon-pisa-2025-decade-without-three-years` | *decade*, *years* | two different findings about two countries; the shared words are the chapter's own units |
+| `turkiye-earthquake-school-recovery` · `zambia-free-education-act` | *finish*, *line* | **one metaphor used twice**, 49 days apart — worth a house note, not a repair |
+
+**AND THE CONTROL IS THE POINT: the sweep does NOT flag today's pair, and it would not have flagged it
+before the rename either.** *Eight numbers with no year* against *Five figures, and the year none of them
+carries* share **one** content word at this threshold, because the two titles say one clause in two
+vocabularies — `figures` against `numbers`, `no year` against `the year none of them carries`. A string
+overlap cannot see a synonym.
+
+***So the handed-forward duty is corrected before it is handed: a grep over the whole ledger is necessary
+and is not sufficient, because the relation it has to find is a SHARED CLAIM and the instrument can only
+express a SHARED STRING.*** That is #163's family for the second time in this row's file — an instrument's
+silence about a relation it cannot express is not evidence the relation is absent — and the honest
+instruction is the expensive one: **a commissioning run READS the ledger's table of in-flight titles, all
+of them, and asks what each piece claims.** Thirty-eight rows is four screens.
+
+*The sweep is kept anyway and is worth its one minute: it found a metaphor served twice, which nobody was
+looking for.*
