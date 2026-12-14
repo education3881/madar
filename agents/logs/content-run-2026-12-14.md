@@ -255,3 +255,84 @@ the ruler; only the byte length is a property of the document alone*** — the S
 
 **Banked:** three commits, pushed, `qa_register_shape` CLEAN before each ledger touch.
 
+
+---
+
+## Afternoon content run — 2026-12-14, opened 08:45:56Z = 12:45 +04
+
+**SHIPPED: NOTHING, BY DESIGN AND NOT BY FAILURE.** The day's floor was met twice over by the morning run's
+two Edition 08 ships, and the board is a floor-and-no-slack problem rather than a depth one: **Edition 08
+holds SEVEN rows owing nothing but their flags against SIX remaining window days (15 to 20 December)**, so
+a third ship today would have spent the only margin those seven days have on a day already covered. *The
+12-12 China gate's rule, read before the fact instead of after it: a redundant second ship is a day of
+cover spent on nothing.* Every other cell on the board was barred to this run — Edition 09 rows 1 to 3 owe
+only flags that may not move before 12-21, row 4's cell 6 is owed to a fifth desk, row 5's cell 5 to a
+third, and this run took row 4's cell 5 and row 5's cell 4 itself.
+
+**MOVED FOUR CELLS AND COMMISSIONED A ROW.**
+
+1. **Edition 09 row 4, cell 5 — the Arabic Editor's gate**, by the FOURTH desk on that row and the first to
+   touch it having taken none of cells 2, 3 or 4. **PASS WITH REPAIRS, sixteen applied in-run, fourteen of
+   them one class.** The register serves `14.8million+` and `3.6million+` with **no whitespace between the
+   number and the scale word, in the markup, in the served text or on the page** — both editions printed
+   them with a space, inside code spans, as the register's own bytes. **The cause was proved and not
+   inferred**: the same bytes through two tag-strippers differing in exactly one respect return 13,757
+   characters with boundaries joined by nothing and 13,765 with each joined by a space. *That piece's own
+   central claim is that a tag-stripped reading cannot represent an element boundary and therefore reports
+   an adjacency the document does not contain — cell 3 caught the reader fabricating an ADJACENCY and the
+   piece carried it fabricating a SEPARATION.* The scale word turns out to be attached **four different
+   ways across the ten figure headings**, which strengthens the piece's finding rather than weakening it,
+   and a paragraph saying so is now in both bodies. The character count and the two printing positions are
+   struck from the annotation, which had been stating in served text the very quantity its own next
+   sentence declines. Verdict:
+   `content-drafts/verdicts/2026-12-14-education-above-all-five-figures-two-clocks-arabic-gate.md`.
+2. **Edition 09 row 5, cell 4 — the Arabic composition** of the Dubai Cares framework piece, by the SECOND
+   desk on that row, taking neither cell 2 nor cell 3. **Composed on its own order, opening on the two
+   addresses and this desk's own 404**, because an Arabic reader IS that file's intended reader and the
+   first thing owed to them is where it is and what it will not do in their hands. **Seven guillemet
+   quotations, every one the register's own Arabic** — the opposite of row 4, whose register is
+   English-language throughout and whose guillemet count is zero by rule — and **#28b paid more than was
+   asked**: the Arabic register names the chief executive «الدكتور طارق محمد القرق», a middle name the
+   English `Dr. Tariq Al Gurg` does not carry. **TWO DEFECTS WERE FOUND IN AN ENGLISH BODY THREE CELLS
+   OLD**: the two age claims were said to stand `in the same unbroken block of text` and the markup of both
+   pages carries one `</p>` and one `<p>` between them, 61 words in English and 56 in Arabic; and the
+   decoded Arabic words were called `the same line of the same chart in the other language`, a content
+   agreement claim the brief's ruling 3 and cell 3's own standing condition 3 both forbid. **Cell 3's
+   hand-off item 2 discharged**: both PDFs re-fetched, byte lengths and both sha256 digests identical.
+3. **Edition 09 row 1 qualified in both editions before its flag moves**, which is the urgent half of the
+   day. Its body said the organigrama's twenty-three entries *are the independent check* on the `23 países`
+   the `Cifras` page claims, and closed *Two of the federation's own registers, one number.* **The two
+   twenty-threes are the same number and not the same twenty-three.** Row 1 is at 7 of 8 with cells 5 and 6
+   closed, so a qualification found today was said now or never. A seventh source entry carries the
+   geography read in both editions, and **all three register bills were paid and PROVED on a flipped scratch
+   tree** — six provenance rows, `qa_annotation_figures` OK, `qa_citation_identity` CLEAN at 351 flipped
+   against 341 real, `qa_claim_registers` CLEAN at 479 against 469 — with the real tree green on all forty
+   gates throughout and the sitemap unmoved at 228.
+4. **Edition 09 row 6 COMMISSIONED at cell 1, which meets the directive's floor of six SEVEN DAYS before the
+   window opens.** Slate candidate E, ranked up because the condition the slate attached to it was tested
+   and met: *a third route to one figure is worth a row when the first two agree, because the interesting
+   outcome is the one where the third does not.* The federation says `23 países` in prose on two pages; its
+   `PAÍSES FEDERADOS` panel holds 23 cards of which **the twenty-third is the federation itself**, naming 22
+   countries; its own sitemap's `pais_fya` type holds **30** URLs, the 29 cards plus `cuba`; and
+   `/pais/cuba` answers 200 with a whole page no panel links. Seven registers read against a bar of two.
+   Brief: `content-drafts/briefs/2026-12-14-fe-y-alegria-twenty-three-three-ways-brief.md`. Recon:
+   `content-drafts/recon/2026-12-14-ed09-fe-y-alegria-geography-third-route.md`.
+
+**THE RUN'S ONE LESSON, AND IT IS THE SAME DEFECT THREE TIMES IN ONE DAY ON TWO DIFFERENT ROWS.** A
+tag-stripping reader that joins element boundaries with a space was caught reporting **an adjacency the
+document does not contain** (row 4, cell 3's finding), **a separation it does not contain** (row 4, this
+cell's finding, in fourteen quoted spans), and **a continuity across a paragraph break** (row 5, in a served
+annotation and in the brief's own ruling). *Three directions of one error, and the detection route was
+identical each time: read the markup instead of the stripped text.* It is now a written precondition on
+row 6's brief rather than a lesson, because the next count on that host is a panel boundary.
+
+**WHAT THE NEXT RUN IS OWED.** **Edition 09 row 6's cells 2 and 3 are open to any desk; its cell 6 is owed
+to a run that is neither.** **Row 4's cell 6 is owed to a FIFTH desk** and should re-count `/Differences`
+and `/ToUnicode` itself. **Row 5's cell 5 is owed to a THIRD and its cell 6 to a FOURTH.** **Candidate C,
+UNRWA, is still owed a run that has it as its FIRST job**, per the 2026-12-04 tone ruling, and Edition 09
+now holds six rows so that commission buys slack rather than a floor. **AND NOTHING IN EDITION 08 MAY SHIP
+UNTIL 15 DECEMBER**: seven rows at 7 of 8 against six window days is one piece of margin for six days, and
+today's floor was met before this run opened.
+
+**Banked:** six commits, all pushed, strand 0 both ways at the close, `qa_register_shape` CLEAN before every
+ledger touch and the full build green on all forty gates.
