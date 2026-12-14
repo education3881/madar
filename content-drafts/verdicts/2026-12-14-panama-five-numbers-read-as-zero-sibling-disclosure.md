@@ -139,3 +139,27 @@ of them, and asks what each piece claims.** Thirty-eight rows is four screens.
 
 *The sweep is kept anyway and is worth its one minute: it found a metaphor served twice, which nobody was
 looking for.*
+
+## AND A THIRD ROW TOUCHES THE SAME CLAUSE, WHICH TURNS THIS FROM A COLLISION INTO A SELECTION EFFECT
+
+Reading the Edition 09 table through, as the corrected duty requires, found a **third** row on the undated
+half: `2026-12-13-education-above-all-five-figures-two-clocks`, Edition 09 row 4, at 3 of 8 —
+*Five figures, two clocks, and a summary with no date.* **Its finding is genuinely different** — five
+figures printed **twice** on one page a year apart, under `As of December 31, 2024` in one printing and
+nothing in the other — but its third clause is *a summary with no date*, and its headline count is *five
+figures*.
+
+**Three rows in two editions, commissioned on 12 December, 13 December and 14 December, each resting in
+part on a register that prints a figure without dating it.** None of the three desks knew about the others.
+
+***That is not three desks colliding; it is one desk finding what it has learned to look for.*** This
+operation spent November and December building the habit of asking a register what it dates, and the habit
+now returns a candidate of that shape from almost any ministry front page, because almost any ministry
+front page has one. **A commissioning method that reliably finds one class of finding will fill a board
+with that class and report it as nine independent candidates.**
+
+**The repair is not another instrument.** It is that a slate's ranking and a commissioning run's choice must
+both ask *what claim is already on the board*, and the Editor's Test 5 — does this advance the publication's
+long arc — is the cell where that question belongs, pointed at the board as well as at the arc. **This row
+passed Test 5 on 2026-12-14 and the test was right on the evidence it was given; what it was not given was
+the other edition's table.**
