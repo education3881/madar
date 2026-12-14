@@ -263,3 +263,88 @@ file does not have — but the reason is now the one the bytes give.
 *Ruling #163 in the direction that COSTS a claim and in the direction that pays, in one measurement: the
 first instrument's silence about a glyph map was not evidence there was none, and the second instrument's
 328 Arabic-looking runs were not evidence there was one.*
+
+---
+
+## 10. The two pages the brief left unmined, mined — and the sentence cell 2 may take from them
+
+**Added at the close of the commissioning run, discharging the brief's open question 1.** Both pages were
+re-fetched before being read: `/programs/` **200, 43,352 bytes** and `/our-work/research/` **200, 43,176
+bytes**, byte-for-byte the same lengths cell 1 recorded, which is the control that the documents did not
+move between the two readings.
+
+*(And one number DID move, in a way worth a sentence: cell 1 recorded these pages at **5,852** and
+**11,122** served characters and this reading makes them **6,068** and **11,316**. The byte lengths are
+identical, so the documents are identical and the difference is **this desk's two extractors** — the second
+collapses runs of horizontal whitespace but keeps the markup's stray `-->` fragments as separate lines.
+**A served-character count is a property of a document AND of the ruler, and only the byte length is a
+property of the document alone.** Any character count this piece prints must name which of the two rulers
+produced it, exactly as the Sierra Leone row's `365 stored / 621 inflated` had to.)*
+
+### What cell 2 may take: the framework named by a second page of its owner's own register
+
+The research page names the framework once, in running prose, inside the description of a thought
+leadership piece:
+
+> `This work, developed under the Framework for Global Education Transformation and amplified through
+> platforms like the RewirEd Summit and the Transforming Education Summit (TES), positions education as a
+> dynamic, interconnected ecosystem rather than a linear system.`
+
+**That is the one sentence in this register, outside the two PDFs themselves, that says what the framework
+is FOR**, and it is cited to `/our-work/research/` and not to either PDF. `Framework for Global Education
+Transformation` occurs **exactly once** on the page, counted. *A piece whose subject is a document's
+machine-readability needs one sentence establishing that the document matters to its own owner, and this is
+it — taken from a page the piece is not otherwise about.*
+
+### What the two pages are, measured
+
+Each page is a filtered index, and the filters are `<select>` elements whose options this desk counted
+rather than eyeballed (first option of each is the label and is excluded):
+
+| | `/programs/` | `/our-work/research/` |
+|---|---:|---:|
+| thematic options | **13** | **7** |
+| country options | **65** | — |
+| partner options | **82** | **27** |
+| status options | **2** | — |
+| named-item options | — | **26** |
+| pagination reads | `1 2 3 4 5 6 7 ... 53 Next` | `1 2 3 4 5 Next` |
+
+The two partner lists share **four** entries as exact strings — `Aga Khan Foundation`,
+`Children in Crossfire`, `Norwegian Refugee Council`, `United Nation Children's Fund (UNICEF)` — for a
+union of **105**.
+
+### A THIRD finding, measured and FENCED OUT OF THE SPINE
+
+The programs page states its own scale twice in one paragraph, each phrase occurring exactly once:
+
+> `With a global footprint spanning 61 developing countries and a network of 143 partners`
+
+**Its own country filter enumerates 65 options**, one of which is `Global` and one of which is
+`United Arab Emirates`, and **its own partner filter enumerates 82**, with the research page's 27 bringing
+the union to 105. **So the page's stated totals and the page's own enumerations are different numbers, in
+both directions — the countries over-enumerate and the partners under-enumerate.**
+
+**This is NOT a candidate for this piece's spine and must not enter the body**, for the reason the brief's
+ruling 6 gives about the seventeen-and-eighteen: a piece whose finding is that one of two editions of a
+document is machine-readable text cannot also carry a count dispute about a different page, and this row's
+sibling in the same edition is already a two-clock piece. *It is recorded here because a measurement taken
+and not written down is a measurement that has to be taken again* — and because the direction matters to
+anybody who commissions it later: a filter is built from the rows a database holds today and a prose total
+is written once, so the two disagreeing is the ordinary condition of such a page rather than an error, and
+a piece built on it would owe the register a chance to mean something other than what the arithmetic says.
+
+### Two typographic facts about this register, for whichever cell needs them
+
+- **`UNWRA` occurs twice on the programs page and `UNRWA` occurs zero times** — the agency's own acronym
+  with two letters transposed, in the partner filter and in the partner list. **Under #101 this piece may
+  not expand it**, and under #28a it may not silently correct it either: if the acronym is quoted it is
+  quoted as the register prints it, with the register's spelling shown to be the register's.
+- **`Themetic` occurs six times on the research page and `Thematic` once** — the label above every research
+  card, misspelled on all six, correct in the filter.
+- The research page's first sentence ends `involved in education systems in.` — a sentence with its object
+  missing. **Quoted only if quoted whole**, and no claim may rest on guessing what word belongs there.
+
+**What this section closes:** the brief's open question 1. **What remains open for cell 2:** nothing in the
+recon — cell 2 owes a draft.
+

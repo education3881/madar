@@ -182,9 +182,18 @@ from the board as it stands on the flip day rather than from this table.
 
 ## WHAT IS STILL OPEN AND BELONGS TO CELL 2
 
-1. **`/our-work/research/` at 11,122 characters and `/programs/` at 5,852 are read but not mined.** Years
-   on the research page run to **2030**; a brief sentence about what the framework is FOR may legitimately
-   come from there, cited to that page and not to the PDF.
+1. **`/our-work/research/` and `/programs/` are read but not mined.** **CLOSED by section 10 of the recon,
+   in the same run.** The sentence this question was asking for exists and is quoted there: the research
+   page names `the Framework for Global Education Transformation` **once**, in running prose, as the thing a
+   thought leadership piece was *developed under* — so cell 2 has its one sentence about what the framework
+   is FOR, cited to that page and not to either PDF. Both pages were re-fetched at identical byte lengths
+   before being read, which is the control. **Two things came back that cell 2 must obey rather than use:**
+   the page's stated `61 developing countries and 143 partners` against its own filters' **65** and **82**,
+   fenced out of the spine for ruling 6's reason, and the register's own `UNWRA` (twice, against zero
+   `UNRWA`) and `Themetic` (six times), which under #101 and #28a are quoted as printed or not at all.
+   *(This question also recorded the two pages at 11,122 and 5,852 served characters; the same documents
+   measure 11,316 and 6,068 on the second extractor, so a character count in this piece must name its
+   ruler.)*
 2. **The Arabic `/about/` page was not read.** **CLOSED by the addendum to the recon, in the same run** —
    all three names restored off the register's own letters, `Al Gurg` = `القرق` and never the phonetic
    `الغرج`, which occurs zero times. Cell 2 writes the names as the addendum has them.
