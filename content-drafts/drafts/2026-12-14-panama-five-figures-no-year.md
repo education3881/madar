@@ -22,19 +22,28 @@ none carries a year. Its statistics office publishes each July, it says; the new
 
 ---
 
-Panama's Ministerio de Educación puts five numbers at the top of its front page. A reader with a browser
-sees them count up: pre-primary students, students in the official regular subsystem, education centres,
-teachers, education regions. A reader whose instrument reads text sees five zeros.
+Panama's Ministerio de Educación puts five numbers at the top of its front page: pre-primary students,
+students in the official regular subsystem, education centres, teachers, education regions. A reader with
+a browser sees them count up. A reader whose instrument reads text sees five zeros.
 
-The numbers are real and they are in the served bytes. They are not in the served text. Each sits in an
+The reason to read this register today is on the register: on **14 October 2026** the ministry published a
+list of the education centres it had inspected, dated on every one of its eight pages, and that document
+is the newest thing here with a date on it. Beside it, the statistics office that answers Panama's
+transparency law lists its most recent data under **2023**. The five numbers at the top of the page carry
+no date at all.
+
+They are real and they are in the served bytes. They are not in the served text. Each sits in an
 attribute on the element that displays it:
 
 > `<span class="elementor-counter-number" data-duration="2000" data-to-value="80850" data-from-value="0"
 > data-delimiter=",">0</span>`
 
-The figure a reader is shown is `80850`. The character the element actually contains is `0`. Read at this
-desk on 14 December 2026, parsed with an HTML parser rather than searched for as a string, the page carries
-exactly five such elements:
+The figure a reader is shown is `80850`. The character the element actually contains is `0` — and the
+element says so itself: `data-from-value="0"` is where the count starts and `data-duration="2000"` is how
+long it takes. The zero in the text is the first frame of an animation, not a published quantity. Read at
+this desk on 14 December 2026, parsed with an HTML parser rather than searched for as a string, the page
+carries exactly five such elements, every one of them with the same three settings and with
+`data-delimiter=","`, which is why the thousands are grouped with commas below:
 
 | the ministry's own label | what the text says | what the attribute says |
 |---|---|---|
@@ -45,14 +54,13 @@ exactly five such elements:
 | REGIONES EDUCATIVAS | 0 | **16** |
 
 This publication has made the mistake these five numbers invite. On 29 November a verifier found that a
-claim four of our own pieces had published — that a colour is not text, so a significance mark in an OECD
-table could not be tested — was false: the mark was an attribute on every cell, and four of our cells had
-read the chapter through a parser that extracts text and is blind to attributes by construction. The rule
-that came out of it is that an instrument's silence about a property it does not extract is not evidence
-that the property is absent. Here the same silence would make a desk report that a ministry publishes its
-headline figures as zero.
+claim four of our own pieces had published — that an OECD table's significance marks could not be tested
+because a colour is not text — was false: the mark was an attribute on every cell, and a parser that reads
+text is blind to attributes by construction. An instrument's silence about a property it does not extract
+is not evidence that the property is absent. Here the same silence would have us report that a ministry
+publishes its headline figures as zero.
 
-So the finding is not that the figures are missing. It is the channel they are in, and one thing the
+So the finding is not that the figures are missing. It is the channel they are in, and the one thing that
 channel does not carry.
 
 ## The thing none of them carries
@@ -61,11 +69,11 @@ Not one of the five figures has a year on it.
 
 The block was cut out of the page and searched on its own terms: no occurrence of any year, and none of
 *año*, *AÑO*, *lectivo* or *LECTIVO*. There is no school year beside the counters, no note, no link to a
-source, no date of any kind. Eighty thousand eight hundred and fifty children are in pre-primary
-education, and the page does not say when.
+source, no date of any kind.
 
-A reader cannot tell whether these are this year's figures or 2019's. Nothing here says they are wrong.
-What is missing is the one thing that would make them usable.
+The register states that 80,850 children are in pre-primary education. It does not say when they were
+counted, and a reader cannot tell whether that is this year's figure or 2019's. Nothing here says it is
+wrong. What is missing is the one thing that would make it usable.
 
 ## *Las publicaciones se realizan en julio de cada año*
 
@@ -96,24 +104,23 @@ Inside that block, read on 14 December 2026, the strings 2024, 2025 and 2026 occ
 counted. The newest label is 2023, and the series it carries ends in 2022 in its own title. A second
 block, on statistical good practice, runs from 2017 to 2022 and stops.
 
-Each of those five documents sits on the server under a path beginning `/wp-content/uploads/2025/04/`.
-That is when the files were uploaded. It is not what year the data is, and the two are not the same
-statement.
+Each of those five documents sits under a server path beginning `/wp-content/uploads/2025/04/`. That is
+when the files were uploaded, not what year the data is.
 
 ## The one document dated to this year, behind a link with no name
 
 One document on this register is dated to 2026, and it is dated precisely: **LISTADO DE CENTROS
 EDUCATIVOS INSPECCIONADOS**, *14 de octubre de 2026*, printed on each of its eight pages. It is a PDF of
-579,365 bytes, and two separate fetches returned it identical to the byte.
+579,365 bytes, and three separate fetches at this desk returned it identical to the byte.
 
 It is linked from the ministry's front page, and the link has no name. The anchor wraps a single banner
 image whose `alt` attribute is empty, and the anchor's own text is the empty string. The only words
 identifying the document are inside the banner's pixels. This is not how the rest of the page behaves: of
 159 links on it, **138 carry text**.
 
-Inside, the document lists inspected education centres by region. Counted twice at this desk, by two
-instruments built on different rules, with the same result: **231 rows**, naming **229 distinct centres**
-across **eight regions**.
+Inside, it lists inspected education centres by region. Counted twice at this desk by two instruments
+built on different rules, with the same result: **231 rows**, naming **229 distinct centres** across
+**eight regions**.
 
 | the document's own spelling | inspected centres |
 |---|---|
@@ -126,9 +133,9 @@ across **eight regions**.
 | SAN MIGUELITO | 4 |
 | LOS SANTOS | 3 |
 
-The front page's fifth counter says there are sixteen education regions. This document names eight. It is
-a list of inspections, so eight is a count of where inspections are recorded and not a count of anything
-else; the gap between eight and sixteen is stated here and is not explained by either document.
+The front page's fifth counter says sixteen education regions. This document names eight. It is a list of
+inspections, so eight counts where inspections are recorded and nothing else; the gap between eight and
+sixteen is stated here and explained by neither document.
 
 Two smaller things are in the table itself. **PANAMA CENTRO** is written without its accent and **PANAMÁ
 NORTE** with it, in one column of one table. And **ESC. LA ESPERANZA** appears twice under CHIRIQUÍ, which
@@ -138,20 +145,18 @@ falls under two different regions and is two schools rather than one row written
 ## What the register does say about itself, plainly
 
 The ministry's `/autoridades/` page answers directly and names four people with their posts in the present
-tense. The one this piece needs is the **Ministro de Educación, Ventura Vega Osorio**, and the pairing of
-the post to the name was taken from the page's own card structure rather than from the order its headings
-happen to fall in: one container holds that post and that name and nothing else.
-
-Nothing on any page read here attributes any view to him, and none is attributed to him here. He is cited
-for one thing: that this register names, in public and in the present tense, who is answerable for it.
+tense. The one this piece needs is the **Ministro de Educación, Ventura Vega Osorio**, and the post was
+paired to the name from the page's own card structure rather than from the order its headings fall in: one
+container holds that post and that name and nothing else. No page read here attributes any view to him,
+and none is attributed to him here. He is cited for one thing — that this register names, in public and in
+the present tense, who is answerable for it.
 
 ## What is not claimed
 
-No reason is asserted for the counters carrying no year, because no page read here gives one. Nothing is
-said about whether the five figures are accurate: no second register was read against them, and none of
-them is repeated anywhere else on the four pages read. Nothing is said about what Panama has or has not
-published since 2023 beyond what one page's two blocks list. And no count of Panama's schools, teachers
-or students is taken from anywhere but the attribute that states it.
+No reason is asserted for the counters carrying no year: no page read here gives one. Nothing is said
+about whether the five figures are accurate — no second register was read against them, and none is
+repeated anywhere on the four pages read — nor about what Panama has or has not published since 2023
+beyond what one page's two blocks list.
 
 One date on these pages was read and deliberately not used. All four HTML pages carry an accessibility
 statement dated *diciembre 13, 2026* — the day before this reading, in the Panamanian clock the day of it
@@ -220,7 +225,7 @@ restated as a prediction about July 2027.
 **Spanish diacritics** are carried in the body and in every annotation, both channels: `Estadísticos`,
 `Matrícula`, `CHIRIQUÍ`, `COCLÉ`, `PANAMÁ`, `Educación`, `año`, `n°`.
 
-**Body words: 1,223 of prose, 1,342 counting the four tables' cells — MEASURED at this cell and not
+**Body words: 1,288 of prose, 1,407 counting the four tables' cells — MEASURED at this cell and not
 asserted, and both figures are given because the brief's 1,000–1,300 band does not say which rule it
 means. The first draft of this hand-off claimed 1,118 words, a 196-code-point dek and a 44-code-point
 title, and all three were wrong before anybody read them: the dek measured 250 and was cut to 197, the
