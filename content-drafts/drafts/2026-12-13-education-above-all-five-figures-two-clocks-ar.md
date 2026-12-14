@@ -82,8 +82,12 @@ collaboration with global partners, has enabled more than 14.8 million out of sc
 quality education.`** والكتلةُ المعنونةُ `Scholarships Awarded` تحملُ علامتَها داخلَ جملتِها:
 **`Through its scholarship programme, Al Fakhoora has awarded 11,700 higher education scholarships (as of
 Dec 31, 2025)`**. وتنتهي `Youth Economically Empowered` بـ`* as of Dec 2025`، وكذلك `A Foundation with a
-Global Reach`، بعدَ **`Education Above All Foundation has worked across 78 countries in MENA, Africa,
-Asia, and Latin America`**.
+Global Reach`، بعدَ **`Education Above All Foundation has worked across 78 countries in MENA, Africa,
+Asia, and Latin America, supporting out of school children and empowering young people through inclusive,
+sustainable education solutions and employment opportunities.`**. **وهذه الجملةُ تَصِلُ
+`across` بـ`78` بمسافةٍ غيرِ قاطعة، و`employment` بـ`opportunities` بأخرى، و`Latin America` بفاصلتِها بلا
+شيءٍ البتّة** — وهي طريقةٌ خامسةٌ تُلصِقُ بها هذه الصفحةُ حرفًا. *وقد طبعَ هذا المكتبُ مسافاتٍ عاديّةً في
+المواضعِ الثلاثةِ حتّى قُرئتِ البايتاتُ دون طيِّ مسافاتِها.*
 
 **والكتلةُ الخامسةُ هي `Skills Training and Professional Development`، وتنتهي بـ`As of December 31,
 2024`.** وهي الرقمُ الوحيدُ من الخمسةِ الذي تؤرِّخُه الصفحةُ بسنةٍ أسبقَ من الأربعةِ الأخرى.
@@ -145,9 +149,11 @@ Asia, and Latin America`**.
 **`Ten years on`** — عشرُ سنينَ من متى؟ السجلُّ لا يقول. والصفحةُ الأولى تطبعُ سنواتِ تأسيسٍ، ثلاثًا،
 كلُّ واحدةٍ منها تخصُّ سواها: مصرفُ التنميةِ للبلدانِ الأمريكيّة سنةَ ١٩٥٩، وبنكُ التنميةِ الآسيويُّ سنةَ
 ١٩٦٦، وصندوقُ قطر للتنمية سنةَ ٢٠٠٢، كلٌّ في فقرةِ شريكِه، وكلٌّ مطبوعةٌ مرّتين لأنّ كتلةَ الشركاءِ
-تتكرّر. وكلمةُ السجلِّ نفسِه لسنةِ التأسيسِ هي `established`: ستُّ مرّاتٍ على الصفحةِ الأولى ومرّةً على
-الثانية، للشركاءِ الثلاثةِ ولحقِّ التعليمِ نفسِه. **ولا يستعملُها السجلُّ للمؤسّسةِ قطّ**، ولا سنةَ تأسيسٍ
-لها على أيٍّ من الصفحاتِ الثلاث. فالعقدُ مذكورٌ هنا كما يذكرُه السجلُّ، بلا بداية.
+تتكرّر. وكلمةُ السجلِّ نفسِه لسنةِ التأسيسِ هي `established`، بحالتَين: أربعَ مرّاتٍ بحرفٍ
+صغير، لبنكِ التنميةِ الآسيويِّ ولصندوقِ قطر، مرّتَينِ لكلٍّ منهما؛ ومرّتَينِ `Established` تفتتحُ جملةَ
+المصرفِ الأمريكيّ. فستٌّ للجذرِ على الصفحةِ الأولى، وأربعٌ للكلمةِ بالصورةِ المطبوعةِ هنا، وواحدةٌ على
+الثانية. **ولا يستعملُ السجلُّ أيًّا من الحالتَينِ للمؤسّسةِ قطّ**، ولا سنةَ تأسيسٍ
+لها على أيٍّ من الصفحاتِ الثلاث. *وعلى عدِّ كلمةٍ أن يقولَ أيَّ حالةٍ عدَّ.* فالعقدُ مذكورٌ هنا كما يذكرُه السجلُّ، بلا بداية.
 
 والصفحةُ نفسُها تسمّيها بمنصبِها بصيغةِ الحاضر: **`EAA is the brainchild of our founder Her Highness
 Sheikha Moza bint Nasser, the former First Lady of the State of Qatar, and a long-time advocate for
