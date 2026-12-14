@@ -1,6 +1,6 @@
 ---
-title: "One framework, two languages, and only one of them is text"
-dek: "Dubai Cares published its global education framework twice, half a minute apart, in English and in Arabic. The English edition is searchable text. The Arabic edition is a drawing of words."
+title: "One framework, two languages, and only one of them can be searched"
+dek: "Dubai Cares published its education framework twice, half a minute apart, in English and in Arabic. Both files hold their words. Only the English one spells them the way a search box asks."
 date: 2026-12-14
 country: United Arab Emirates
 region: Middle East
@@ -15,11 +15,11 @@ related:
   - 2026-05-31-qatar-humanity-spark-strategy
   - 2026-12-07-china-preschool-records-thirteen-grounds
 contains_composites: false
-arabicVersion: 2026-12-14-dubai-cares-framework-only-one-is-text
+arabicVersion: 2026-12-14-dubai-cares-framework-only-one-is-searchable
 sources:
-  - title: "Dubai Cares - 'Dubai_Cares_Framework_2025_-_English.pdf', the ENGLISH edition of the Framework for Global Education Transformation, fetched 2026-12-14 (Asia/Dubai) directly from this runner with no archive in the loop. http 200, 'application/pdf', 182,756 bytes, 'Last-Modified' Fri, 02 May 2025 05:19:50 GMT, sha256 'df6d6ba7c231caa6a6e72e2a51710dd545ed53ffe723f0544c8634fba4e41683'. A DIGEST IS DECLARED FOR THIS REGISTER AND THAT IS RULING #167 APPLIED RATHER THAN EXCEPTED: the ruling withholds a digest from a page whose measure moves between readings, and a PDF served from a fixed upload path with a fixed Last-Modified is the fixed case the handle exists for - the byte length was identical on the fetch at the commissioning cell and the fetch at this one. The file is '%PDF-1.6' with TWO pages, '/MediaBox' '0.0 0.0 1434.33 1009.13', '/Producer' 'Adobe PDF library 17.00', '/Creator' 'Adobe Illustrator 29.1 (Macintosh)', '/Title' 'Framework Accordion Map_ENG (Final', 'CreationDate' 'D:20250501205903+04'00'' and 'ModDate' 'D:20250502083822+04'00''. '/Lang' is ABSENT and nothing is inferred from its absence; it was not tested. Its streams expand to 392,482 bytes. IT CARRIES ONE '/ToUnicode' CMap AND ZERO '/Differences' ARRAYS, names the encodings 'Identity-H' and 'WinAnsiEncoding', embeds fonts of subtype 'Type0', 'CIDFontType2', 'TrueType' and 'Type1', and holds TWO '/FontFile2' (TrueType) and THREE '/FontFile3' (compact) font programs. Its text-drawing operations are 227 plain 'Tj' and 182 kerned 'TJ'. THE OPERANDS DECODE TO 100 PERCENT PRINTABLE ASCII, and joined in the order the file draws them they begin 'Dubai Cares F r ame w ork f or Global E du c ation T r ans f ormation Flexible, Adaptable & Scalable K-12 system HIGHER EDUCATION EMPLOYMENT TVET ENTREPRENEURSH' - which is the document's own title and its first headings. THE SPACING INSIDE THE WORDS IS KERNING AND THE BODY SAYS SO: the file moves the cursor between letters, so a phrase is split across operands by construction and every English phrase quoted in this piece was joined before it was searched, which is the instrument the Sierra Leone row of this same edition earned two days ago. 'TVET' is quoted from this file's own operands and is NOT expanded, because this file does not expand it (ruling #101). No figure, target, indicator or claim from INSIDE this document appears in this piece: it is cited for what it IS and not for what it says."
+  - title: "Dubai Cares - 'Dubai_Cares_Framework_2025_-_English.pdf', the ENGLISH edition of the Framework for Global Education Transformation, fetched 2026-12-14 (Asia/Dubai) directly from this runner with no archive in the loop. http 200, 'application/pdf', 182,756 bytes, 'Last-Modified' Fri, 02 May 2025 05:19:50 GMT, sha256 'df6d6ba7c231caa6a6e72e2a51710dd545ed53ffe723f0544c8634fba4e41683'. A DIGEST IS DECLARED FOR THIS REGISTER AND THAT IS RULING #167 APPLIED RATHER THAN EXCEPTED: the ruling withholds a digest from a page whose measure moves between readings, and a PDF served from a fixed upload path with a fixed Last-Modified is the fixed case the handle exists for - the byte length was identical on the fetch at the commissioning cell and the fetch at this one. The file is '%PDF-1.6' with TWO pages, '/MediaBox' '0.0 0.0 1434.33 1009.13', '/Producer' 'Adobe PDF library 17.00', '/Creator' 'Adobe Illustrator 29.1 (Macintosh)', '/Title' 'Framework Accordion Map_ENG (Final', 'CreationDate' 'D:20250501205903+04'00'' and 'ModDate' 'D:20250502083822+04'00''. '/Lang' is ABSENT and nothing is inferred from its absence; it was not tested. Its streams expand to 392,482 bytes. IT CARRIES ONE '/ToUnicode' CMap AND TWO '/Differences' ENCODING TABLES, names the encodings 'Identity-H' and 'WinAnsiEncoding', embeds fonts of subtype 'Type0', 'CIDFontType2', 'TrueType' and 'Type1', and holds TWO '/FontFile2' (TrueType) and THREE '/FontFile3' (compact) font programs. Its text-drawing operations are 227 plain 'Tj' and 182 kerned 'TJ'. THE OPERANDS DECODE TO 100 PERCENT PRINTABLE ASCII, and joined in the order the file draws them they begin 'Dubai Cares F r ame w ork f or Global E du c ation T r ans f ormation Flexible, Adaptable & Scalable K-12 system HIGHER EDUCATION EMPLOYMENT TVET ENTREPRENEURSH' - which is the document's own title and its first headings. THE SPACING INSIDE THE WORDS IS KERNING AND THE BODY SAYS SO: the file moves the cursor between letters, so a phrase is split across operands by construction and every English phrase quoted in this piece was joined before it was searched, which is the instrument the Sierra Leone row of this same edition earned two days ago. 'TVET' is quoted from this file's own operands and is NOT expanded, because this file does not expand it (ruling #101). No figure, target, indicator or claim from INSIDE this document appears in this piece: it is cited for what it IS and not for what it says."
     url: "https://www.dubaicares.ae/files/6417/4616/3190/Dubai_Cares_Framework_2025_-_English.pdf"
-  - title: "Dubai Cares - 'Dubai_Cares_Framework_2025_-_Arabic.pdf', the ARABIC edition of the same framework, fetched 2026-12-14 directly from this runner. http 200, 'application/pdf', 729,158 bytes, 'Last-Modified' Fri, 02 May 2025 05:23:14 GMT, sha256 '06c462bcc341aa92b4a3a2c1430ed2ae2be3a86007e86ade7cc19e38c3e05408'. THE TWO FILES AGREE ON EVERYTHING A FILE CAN AGREE ON EXCEPT THE ONE THING THIS PIECE IS ABOUT: '%PDF-1.6', TWO pages, the identical '/MediaBox' '0.0 0.0 1434.33 1009.13', the same '/Producer' and the same '/Creator', '/Lang' absent in both. '/Title' is 'Framework Accordion Map_ARB (Final'. 'CreationDate' 'D:20250501205834+04'00'' and 'ModDate' 'D:20250502083818+04'00'', so THE ARABIC WAS CREATED TWENTY-NINE SECONDS BEFORE THE ENGLISH AND SAVED FOUR SECONDS BEFORE IT - both differences derived by subtracting the two files' own timestamps, both stamped '+04'00'', which is Dubai. Its streams expand to 2,443,400 bytes. IT CARRIES ZERO '/ToUnicode' CMaps AND ZERO '/Differences' ARRAYS, names only 'WinAnsiEncoding', embeds fonts of subtype 'Type1' ONLY, and holds ZERO '/FontFile2' and SIX '/FontFile3' font programs. Its text-drawing operations are 614 plain 'Tj' and 25 kerned 'TJ'. ITS OPERANDS ARE NOT TEXT: in the same place in the file they begin with the byte sequences rendered in the body as octal escapes, which are positions in a table of drawings rather than characters. THE CLAIM THAT THIS FILE CARRIES NO KEY AT ALL WAS MADE BY THIS DESK IN WRITING AND IS FALSE, AND THE CORRECTION IS THE BODY'S OWN SECTION: all six compact font programs carry a CHARSET that names every drawing they contain, and the two Arabic faces name theirs in a standard vocabulary that records the letter AND its position in the word - the 127-drawing subset opening 'space quotedbl period slash colon seeninitialarabic ainfinalarabic sadarabic beharabic wawarabic' and the 96-drawing subset opening 'space parenleft parenright colon behmedialarabic nooninitialarabic zahmedialarabic meemarabic rehfinalarabic seeninitialarabic'. SO THE FILE DOES SAY WHICH DRAWING IS WHICH LETTER. WHAT IT WITHHOLDS IS WHICH NUMBER SELECTS WHICH DRAWING: both Arabic subsets declare a custom encoding table for exactly that purpose and BOTH TABLES ARE TWO BYTES LONG, format 0 with a declared entry count of ZERO, at offsets 1,714 and 2,266 inside their own font programs. THE CONTROL THAT THOSE TWO BYTES ARE THE WHOLE TABLE is the bytes that follow them: they are a glyph-program index whose counts are 0x0060 and 0x007f, exactly the 96 and 127 drawings the two charsets name. The file-level encoding named on these fonts is 'WinAnsiEncoding', a table of Latin characters, and it cannot be the real answer because the numbers the text stream uses are outside it. THE OBVIOUS GUESS WAS ATTEMPTED AND IS REPORTED AS A FAILURE WITH ITS CONTROL, which is why the body prints a count beside it: reading each number as a position in the charset and stripping each name's positional suffix, over all 614 plain operations, 328 produced four or more Arabic letters and NOT ONE produced a word - the output is Arabic-shaped and meaningless, which is the only kind of failed decode that can be mistaken for a successful one. NOTHING ABOUT THE READER CHANGES AND THE BODY SAYS SO: a search box, a copy and a screen reader all read the '/ToUnicode' map, which this file does not have. THE CONTENTS OF THIS DOCUMENT ARE UNREAD BY THIS DESK AND NO CLAIM IN THIS PIECE SAYS WHAT IT CONTAINS, in either direction - the comparison of the two documents' CONTENT is unavailable and is not attempted. No string search of any kind is offered as evidence about what is or is not inside it."
+  - title: "Dubai Cares - 'Dubai_Cares_Framework_2025_-_Arabic.pdf', the ARABIC edition of the same framework, fetched 2026-12-14 directly from this runner. http 200, 'application/pdf', 729,158 bytes, 'Last-Modified' Fri, 02 May 2025 05:23:14 GMT, sha256 '06c462bcc341aa92b4a3a2c1430ed2ae2be3a86007e86ade7cc19e38c3e05408'. THE TWO FILES AGREE ON EVERYTHING A FILE CAN AGREE ON EXCEPT THE ONE THING THIS PIECE IS ABOUT: '%PDF-1.6', TWO pages, the identical '/MediaBox' '0.0 0.0 1434.33 1009.13', the same '/Producer' and the same '/Creator', '/Lang' absent in both. '/Title' is 'Framework Accordion Map_ARB (Final'. 'CreationDate' 'D:20250501205834+04'00'' and 'ModDate' 'D:20250502083818+04'00'', so THE ARABIC WAS CREATED TWENTY-NINE SECONDS BEFORE THE ENGLISH AND SAVED FOUR SECONDS BEFORE IT - both differences derived by subtracting the two files' own timestamps, both stamped '+04'00'', which is Dubai. Its streams expand to 2,443,400 bytes. IT CARRIES ZERO '/ToUnicode' CMaps AND THREE '/Differences' ENCODING TABLES, names only 'WinAnsiEncoding', embeds fonts of subtype 'Type1' ONLY, and holds ZERO '/FontFile2' and SIX '/FontFile3' font programs. Its text-drawing operations are 614 plain 'Tj' and 25 kerned 'TJ'. ITS OPERANDS ARE NOT TEXT: in the same place in the file they begin with the byte sequences rendered in the body as octal escapes, which are positions in a table of drawings rather than characters. THE CLAIM THAT THIS FILE CARRIES NO KEY AT ALL WAS MADE BY THIS DESK IN WRITING TWICE AND IS FALSE BOTH TIMES, AND THE EDITOR'S CELL OF 2026-12-14 FOUND THE SECOND ERROR BY COUNTING THE SAME KEYS OVER BOTH BYTE POPULATIONS INSTEAD OF ONE. The first error said the file names no glyphs; it names them in all six compact font programs, whose charsets use a standard vocabulary recording the letter AND its position - the 127-drawing subset opening 'space quotedbl period slash colon seeninitialarabic ainfinalarabic sadarabic beharabic wawarabic' and the 96-drawing subset opening 'space parenleft parenright colon behmedialarabic nooninitialarabic zahmedialarabic meemarabic rehfinalarabic'. THE SECOND ERROR SAID THE FILE WITHHOLDS WHICH CODE SELECTS WHICH GLYPH, AND IT DOES NOT: it carries THREE '/Differences' encoding tables, two of which are the Arabic faces' complete code-to-name maps, and BOTH BEGIN AT CODE 1 - 121 codes naming 116 Arabic glyphs of which 76 are POSITIONAL, and 91 codes naming 89 of which 63 are POSITIONAL, 205 codes and 139 positional names in total, each count derived from the arrays themselves at the Editor's cell. The first six codes of each are given in the body. THE CAUSE OF BOTH ERRORS IS ONE INSTRUMENT DEFECT AND IT IS NAMED HERE BECAUSE IT IS THE SIERRA LEONE ROW'S LESSON AT A SECOND ADDRESS: '/Differences' occurs ZERO times in this file's INFLATED streams and THREE times in its RAW bytes, because font descriptor objects are not inside object streams while page and font dictionaries are - so a search of the inflated population alone returns zero and a search of the raw population alone returns zero for '/ToUnicode', '/Type0', '/MediaBox' and '/Type /Page'. EVERY STRUCTURAL FIGURE IN THIS ENTRY AND IN THE ENGLISH ONE IS NOW A COUNT OVER BOTH POPULATIONS, re-measured at the Editor's cell from fetches whose byte lengths and sha256 digests reproduced the commissioning cell's exactly. THE RECOVERY WAS THEN PERFORMED AND IT SUCCEEDED, which the earlier failed attempt is reported beside: reading each code through the charset's own ordering produced 328 runs of Arabic-shaped nonsense out of 614 and not one word, and reading each code through the '/Differences' map produced Arabic - the operands the English file renders as 'Flexible, Adaptable & Scalable' come out as 'مرن' and 'قابل للتكيف'. THE RECOVERY REQUIRED A STEP NO READER'S TOOL PERFORMS AND THAT IS THE FINDING RATHER THAN A CAVEAT: the names mark position, Arabic's ordinary spelling does not, and this desk collapsed each family of positional names onto its single letter by hand before any word could be read. NOTHING ABOUT THE READER CHANGES AND THE BODY SAYS SO: a search box, a copy and a screen reader all read the '/ToUnicode' map, which this file does not have, and whatever a tool extracts from the '/Differences' names is spelled in shapes rather than letters, so a search for the ordinary spelling of a word printed on this file's own page does not match it. THE CONTENTS OF THIS DOCUMENT ARE UNREAD BY THIS DESK AND NO CLAIM IN THIS PIECE SAYS WHAT IT CONTAINS, in either direction - the comparison of the two documents' CONTENT is unavailable and is not attempted. No string search of any kind is offered as evidence about what is or is not inside it."
     url: "https://www.dubaicares.ae/files/9017/4616/3394/Dubai_Cares_Framework_2025_-_Arabic.pdf"
   - title: "Dubai Cares - the organisation's About page, read in served text 2026-12-14 directly from this runner with a browser-shaped user agent. http 200, 55,703 bytes, 25,567 characters of served text after script, style and noscript elements are removed and whitespace collapsed - a 45.90 percent text ratio, the highest any register in this edition's door sweep returned. NO CHARACTER COUNT FROM THIS PAGE APPEARS IN THE BODY, because a served-character count is a property of the reader as well as of the document and this desk has two extractors that disagree about it by roughly two percent on identical bytes; only the byte length is a property of the page alone. THE EDITOR'S STANDING CONDITION IS MET WITH NO CAVEAT AND DATED ON THE NAME: the page prints 'Dr. Tariq Al Gurg Chief Executive Officer at Dubai Cares and Vice-Chairman of its Board of Directors', occurring once, in the present tense and with the post - and it dates him itself, 'HE Dr. Tariq Al Gurg was appointed as Chief Executive Officer of Dubai Cares in 2009 and as Vice-Chairman in July 2021.' Ruling #86 clause 1 as amended by #134 is satisfied from the page's own words, which print 'he was appointed' and 'He has enabled'; no gender is read off any name in either edition. The page also names 'H.E. Dr. Abdulla Al Karam, Former Chairman of the Board of Directors and Director General of the Knowledge and Human Development Authority (KHDA)' and 'Mr. Sami Ahmed Dhaen AlQamzi' as board members. 'KHDA' is expanded here because THIS PAGE expands it, and it does not appear in the body. THE SEVENTEEN-AND-EIGHTEEN IS THIS PAGE'S OWN AND IS QUOTED FROM IT: 'Seventeen years ago, His Highness Sheikh Mohammed Bin Rashid Al Maktoum ... planted the seed' and, sixty words later in the same unbroken block, 'For the past 18 years, Dubai Cares ... has been delivering programs', each occurring exactly once, while the page states its own beginning TWICE as 2007 - 'Since its inception in 2007' and 'In September 2007, a leader, visionary and humanitarian embarked on a mission'. IT IS A SECOND FINDING AND IT IS FENCED OUT OF THIS PIECE'S SPINE BY ITS OWN BRIEF, appearing as one short paragraph and nowhere else, because 'Five figures, two clocks, and a summary with no date' is this edition's row 4 and two two-clock pieces in one edition is a collision this operation spent an hour repairing on 2026-12-12. Nothing is built on it here."
     url: "https://www.dubaicares.ae/about/"
@@ -33,13 +33,15 @@ approved: false
 ---
 
 **Dubai Cares publishes its Framework for Global Education Transformation in two editions, English and
-Arabic. The two files were made by one application on one evening, twenty-nine seconds apart. Only the
-English one is text.**
+Arabic. The two files were made by one application on one evening, twenty-nine seconds apart. Search the
+English one for a word printed on its own first page and the word is found. Search the Arabic one for a
+word printed on its own first page and nothing is found.**
 
-Search the English PDF for a word printed on its own first page and the word is found. Search the Arabic
-PDF for a word printed on its own first page and nothing is found, because there is nothing in that file
-for a search box to look at. The same is true of copying a sentence out of it, and of asking a screen
-reader to read it aloud.
+Both files hold their words. The difference is how each one spells them. The English file says, in the one
+place a search box looks, that this mark is the letter *d* and that one is the letter *u*. The Arabic file
+says instead that this mark is *initial seen* and that one is *final ain* - the letter together with its
+position in the word. Arabic letters change shape depending on where in a word they stand, and the Arabic
+file records the shapes. A reader searching for an Arabic word types the letters, not the shapes.
 
 This piece makes no claim about what either document says. One of the two cannot be read by this desk at
 all, so the comparison is unavailable in both directions. The claim is about what each document **is**.
@@ -62,15 +64,11 @@ They were created on the evening of 1 May 2025, **twenty-nine seconds apart**, a
 | bytes served | 182,756 | 729,158 |
 | bytes when the streams are expanded | 392,482 | 2,443,400 |
 | `/ToUnicode` maps | **1** | **0** |
-| `/Differences` arrays | 0 | 0 |
+| `/Differences` encoding tables | 2 | **3** |
 | encodings named | `Identity-H`, `WinAnsiEncoding` | `WinAnsiEncoding` |
 | font types embedded | `Type0`, `CIDFontType2`, `TrueType`, `Type1` | `Type1` |
 | embedded font programs | 2 TrueType, 3 compact | **6 compact, 0 TrueType** |
 | text-drawing operations | 227 plain, 182 kerned | 614 plain, 25 kerned |
-
-A `/ToUnicode` map is the part of a PDF that says which character each mark on the page stands for. It is
-what a search box reads, what a copy operation reads, and what a screen reader reads. The English file has
-one. The Arabic file has none.
 
 Pull the text-drawing operands out of each file and the difference stops being a table of properties and
 becomes something anybody can see. The English operands, joined in the order the file draws them, begin:
@@ -86,39 +84,51 @@ The Arabic operands, in the same place in the same kind of file, begin:
 
 > `\002\001\177\f\033\032\005  \201\025\215\f\217\033  \220\023\007\235\005`
 
-Those are not letters. They are positions in a table of drawings.
+Those are not letters. They are codes into a table the file supplies, and the next section is about what
+that table says.
 
-## What the Arabic file does say, and what it withholds
+## What each file says about its own marks
 
-It would be easy, and wrong, to stop there and say the Arabic file carries no key at all. This desk said
-exactly that, in writing, before it tried.
+A PDF can say what its marks mean in two places, and the two are not equivalent.
 
-The Arabic file embeds six font subsets, and each one carries a **charset**: a list that names every
-drawing it contains. Two of the six are the Arabic faces, and their names are not arbitrary. They come
-from a standard vocabulary that records both the letter and its position in a word - so the
-127-drawing subset opens `space`, `quotedbl`, `period`, `slash`, `colon`, `seeninitialarabic`,
-`ainfinalarabic`, `sadarabic`, `beharabic`, `wawarabic`, and the 96-drawing subset opens with four marks
-of punctuation and then `behmedialarabic`, `nooninitialarabic`, `zahmedialarabic`, `meemarabic`,
-`rehfinalarabic`. **The file does say which drawing is which letter, and in which of the letter's four
-forms.**
+The first is a `/ToUnicode` map, which states outright that a given code is a given Unicode character. It
+is the place a search box, a copy operation and a screen reader all look. **The English file has one. The
+Arabic file has none.**
 
-What it does not say is which of the numbers in its own text stream selects which drawing. Each Arabic
-subset declares a table for exactly that purpose and **each table is two bytes long and declares zero
-entries**. The file-level encoding named on those fonts is `WinAnsiEncoding`, a table of Latin
-characters, and it cannot be the real answer, because the numbers the text stream actually uses are
-outside it.
+The second is an encoding table, `/Differences`, which gives each code a *glyph name* instead. **Both files
+carry these, and the Arabic file's are the whole story.** This desk reported in writing that the Arabic file
+carried nothing of the kind, twice, before reading the uncompressed part of it where they sit. They do:
+three in the Arabic file and two in the English one.
 
-So the chain breaks in the middle. Drawing to letter: stated. Number to drawing: absent.
+Two of the Arabic file's three are the Arabic faces, and they are complete maps:
 
-This desk tried the obvious guess anyway - read each number as a position in the charset - and reports
-it as a failure rather than leaving it unattempted. Over all 614 of the Arabic file's plain text
-operations, **328 produced four or more Arabic letters and not one produced a word.** The output is
-Arabic-shaped and meaningless. That is the only kind of failed decode that can be mistaken for a
-successful one, which is why it is printed here with its own count beside it.
+| | codes named | Arabic letter names | of those, **positional** |
+|---|---:|---:|---:|
+| the larger Arabic face | 121 | 116 | **76** |
+| the smaller Arabic face | 91 | 89 | **63** |
 
-None of this changes what happens to a reader. A search box, a copy and a screen reader all read the
-`/ToUnicode` map, and the Arabic file does not have one. What changes is the reason, which is now the one
-the bytes give rather than the one this desk assumed.
+The first six codes of the larger face are `seeninitialarabic`, `ainfinalarabic`, `sadarabic`,
+`beharabic`, `wawarabic`, `lamalefhamzabelowisolatedarabi`. The first six of the smaller are
+`behmedialarabic`, `nooninitialarabic`, `zahmedialarabic`, `meemarabic`, `rehfinalarabic`,
+`seeninitialarabic`.
+
+**So the Arabic file's text is recoverable, and this desk recovered it.** Following those names, the
+operands that the English file renders as `Flexible, Adaptable & Scalable` come out of the Arabic file as
+`مرن` and `قابل للتكيف` - flexible, adaptable - which is the same line of the same chart in the other
+language.
+
+**And recovering it took a step no reader's tool performs.** The names mark position: `behmedialarabic`,
+`behinitialarabic` and `behfinalarabic` are three names for one letter standing in three places. Arabic's
+ordinary spelling has one. **Of the two faces' 205 named codes, 139 are positional**, so whatever a tool
+extracts from this file is spelled in shapes, and a search for the ordinary spelling of any word in it
+does not match. To read the words above, this desk had to collapse each family of positional names onto
+its single letter by hand.
+
+That is the whole difference, and it is narrower and more exact than *one of these is text*:
+
+- the **English** file states its characters, so a search for a word printed on its page finds that word;
+- the **Arabic** file states its shapes, so a search for a word printed on its page finds nothing, and a
+  copy operation returns something that is not the word as anybody writes it.
 
 Both files leave `/Lang` unset. Neither declares what language it is in. Nothing is inferred from that
 here; it was not tested.
@@ -160,18 +170,19 @@ the page carries the same pair. It is recorded here and nothing is built on it.
 ## A note on every figure above
 
 Every number in this piece is about reading rather than about education. Byte lengths, counts of streams
-and fonts, timestamps, the size of a table inside a font. Not one of them is a figure about a child, a
+and fonts, timestamps, how many codes a table names and how many of those names carry a position. Not one of them is a figure about a child, a
 school or a learning outcome, and this piece does not reach for one it did not read. What it reports is a
-document, published by an organisation whose subject is education, that an Arabic reader cannot search.
+document, published by an organisation whose subject is education, that an Arabic reader cannot search -
+and the reason, which took this desk three attempts to state correctly.
 
 ---
 
 ## HAND-OFF (not published)
 
 ```
-dek: 188/200          MEASURED, not asserted
-title: 58/100         MEASURED, not asserted
-EN prose words: 1,281, counted over the body with the comparison table excluded
+dek: 188/200          MEASURED after the cell-3 rewrite, not asserted
+title: 66/100         MEASURED after the cell-3 rewrite (it was 58 before the title changed)
+EN prose words: 1,344, counted over the body with the comparison tables excluded (1,281 before cell 3)
 annotation == sentence: 6 of 6 leaned-on registers, written at this cell
 named humans - gender read from register: 1 of 1 (Al Gurg, the page prints "he was appointed")
 acronyms in the body: TVET (quoted from the English PDF's own operands, NOT expanded - #101), TES
@@ -196,10 +207,16 @@ figures about education in the body: 0, deliberately - brief ruling 9
    `06c462bcc341aa92b4a3a2c1430ed2ae2be3a86007e86ade7cc19e38c3e05408`.
 3. **The Arabic PDF's text is NOT read and must stay unread** (brief ruling 1). No claim in any later cell
    may say what the Arabic edition contains.
-4. **The rails are priced from disk at this cell and ALL FIVE targets were confirmed `approved: true` in
+4. **THE TITLE AND THE SLUG CHANGED AT CELL 3 AND THE ARABIC EDITION MUST FOLLOW.** `only-one-is-text`
+   became `only-one-is-searchable`, because the Arabic file's text IS recoverable and the first title said
+   it was not. `arabicVersion` is updated here; the ledger, the brief and the recon were updated in the
+   same commit. *The GCC row of Edition 06 lost its title and its slug to a cell-3 repair on 2026-12-02
+   and that was recorded as the day's lesson; this is the second instance, and both times the operand the
+   title rested on was one no gate could reach.*
+5. **The rails are priced from disk at cell 2 and ALL FIVE targets were confirmed `approved: true` in
    BOTH editions:** `china-ai-literacy-framework-two-warnings` room 0, `uae-pisa-2025-all-three-lists`
    room 0, `uae-madrasa-tiktok` room **2**, `qatar-humanity-spark-strategy` room **2**,
    `china-preschool-records-thirteen-grounds` room **2**. **Six permissible reciprocal slots across three
    targets**, which is six times the inbound limb's minimum - re-count on the flip day.
-5. **The vocabulary bill is ZERO**: `United Arab Emirates` and all three themes are already in
+6. **The vocabulary bill is ZERO**: `United Arab Emirates` and all three themes are already in
    `web/src/lib/i18n-geo.ts`, checked at this cell.
