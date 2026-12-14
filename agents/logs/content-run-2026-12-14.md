@@ -185,10 +185,73 @@ the SAME number of permissible targets after the four writes** — only room shr
 6. **Edition 09 now holds FIVE rows against a floor of six**, so ONE more commission is owed before the
    window opens on 2026-12-21. **The slate names it: candidate C, UNRWA, already commissionable on two
    registers — and it must be taken by a run that has it as its FIRST job.**
-7. **Edition 09 row 5's CELL 2 owes three things its brief names**: the Arabic `/about/` page, which is the
-   register for every #28b restoration and was NOT read; `/our-work/research/` and `/programs/`, read but
-   not mined, with years running to 2030; and a decision on whether to attempt a decode of the Arabic CFF
-   charsets — *show the control if you do, and ruling 1 stands if you do not.*
+7. **Edition 09 row 5's CELL 2 OWES A DRAFT AND NOTHING ELSE.** *(This item read `owes three things its
+   brief names: the Arabic /about/ page … /our-work/research/ and /programs/, read but not mined … and a
+   decision on whether to attempt a decode of the Arabic CFF charsets` and the same run closed all three.)*
+   The Arabic register was read at the commissioning; the two pages were mined and re-fetched at
+   byte-identical lengths first; and **the decode was ATTEMPTED, which overturned a sentence this run had
+   already committed.**
 8. **Candidate I needs one more register that is not its own report**, and **F needs an education sub-path
    under `/en/projects/` or `/en/news/`**; until one is found, F is declined on the figure-to-vocabulary
    join rather than on a door.
+
+---
+
+## AMENDMENT FOUR — the decode, the mining, and the sentence this run wrote and then disproved
+
+**Written at the close, after the three turns that ended item 7.** The order matters and is the lesson:
+the recon's section 3 asserted *there is nothing in those 729,158 bytes that says which glyph is which
+letter*, that assertion was committed and pushed, and then the thing it said could not be done was
+attempted.
+
+**The decode.** A CFF parser written for the question — Name / Top DICT / String INDEX, keys 15 and 16,
+charset formats 0, 1 and 2, the Adobe standard-strings table. **All six `/FontFile3` subsets carry a
+readable charset**, and the two Arabic ones name every glyph in the Adobe Glyph List's **positional**
+Arabic vocabulary: `XQHASD+GESSUniqueLight-Light` at 127 glyphs opening
+`space quotedbl period slash colon seeninitialarabic ainfinalarabic sadarabic beharabic wawarabic`, and
+`XQHASD+GESSUniqueBold-Bold` at 96 opening
+`space parenleft parenright colon behmedialarabic nooninitialarabic zahmedialarabic meemarabic`. **So the
+file says which glyph is which letter and in which of its four forms, and the committed sentence was
+wrong.**
+
+**What the file actually withholds.** Both Arabic subsets declare a custom CFF Encoding and **both tables
+are two bytes long** — `00 00` at offsets 1,714 and 2,266, format 0 with `nCodes` of **zero**. The control
+that those two bytes are the whole table is the bytes after them: `00 60` and `00 7f` are a CharStrings
+INDEX count of exactly the **96** and **127** glyphs the charsets name. The PDF-level `/Encoding` on these
+fonts is `/WinAnsiEncoding`, a Latin table that cannot be the real map, because the codes the content
+stream uses include `\002`, `\001` and `\177`. **The chain breaks at the code-to-glyph hop, not the
+glyph-to-letter hop.**
+
+**The control on the attempt itself, and it is why this is reported as a failure rather than skipped.** A
+naive decode was run anyway — code read as an index into the charset, positional suffix stripped, mapped
+to a letter — over all **614** `Tj` operands. **328 of the 614 return four or more Arabic letters and not
+one returns a word**: `يطإ لل`, `عةلطإد`, `زخقخههقىلطحكأختهقىلظصزهقزخ`. *A decode that produces
+Arabic-shaped nonsense is the only kind that can be mistaken for a decode that worked.* Reported as a
+failure with its control shown, which is exactly the form the brief's own open question 3 demanded.
+
+**#163 in both directions inside one measurement**, which is the thing to carry: the first instrument's
+silence about a glyph map was not evidence there was none, and the second instrument's 328 Arabic-looking
+runs were not evidence there was one. *An absence found by a tool that does not look, and a presence found
+by a tool that looks wrongly, are the same error wearing opposite signs.*
+
+**The mining.** `/our-work/research/` and `/programs/` re-fetched at **43,176** and **43,352** bytes,
+identical to cell 1's reading, which is the control that the documents did not move. The research page
+names `the Framework for Global Education Transformation` **once**, in running prose, as what a thought
+leadership piece was *developed under* — the one sentence in this register outside the two PDFs that says
+what the framework is FOR, and the thing the brief's open question 1 was asking for.
+
+**A third finding, measured and FENCED**: the programs page states `61 developing countries and 143
+partners`, each phrase once, while its own `<select>` filters enumerate **65** countries (one of them
+`Global`, one of them `United Arab Emirates`) and **82** partners, with the research page's 27 bringing the
+union to 105. **Fenced out of the spine for ruling 6's reason** — this row's sibling in the same edition is
+already a two-clock piece and a document-readability finding cannot also carry a count dispute about a
+different page.
+
+**And one number moved while the document did not.** Cell 1 recorded the two pages at **11,122** and
+**5,852** served characters; this reading makes them **11,316** and **6,068**, on identical bytes. The
+difference is this desk's two extractors. ***A served-character count is a property of the document AND of
+the ruler; only the byte length is a property of the document alone*** — the Sierra Leone row's
+`365 stored / 621 inflated` nit, four hours later, at a different address.
+
+**Banked:** three commits, pushed, `qa_register_shape` CLEAN before each ledger touch.
+
