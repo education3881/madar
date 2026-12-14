@@ -64,7 +64,7 @@ the thing that said WHICH end to repair.*
 > through a strong partnership network. Ten years on, having exceeded this goal, Her Highness’s vision
 > has surpassed expectations, the story does not end here.`
 
-هدفٌ قدرُه عشرةُ ملايين، ودعوى أنّه قد تُجووِز، والرقمُ المعروضُ دليلًا هو **`14.8 million+`**. وهذا
+هدفٌ قدرُه عشرةُ ملايين، ودعوى أنّه قد تُجووِز، والرقمُ المعروضُ دليلًا هو **`14.8million+`**. وهذا
 الرقمُ مطبوعٌ في شريطِ الصفحةِ الأولى، ومؤرَّخٌ بكانونِ الأوّل ٢٠٢٥ في كتلتِه هو، ومطبوعٌ مرّةً ثانيةً في
 خلاصةٍ لا تحملُ تاريخًا.
 
@@ -94,7 +94,7 @@ Asia, and Latin America`**.
 تختارُ عنها.
 
 **والقناتان تختلفان في تلك العلامةِ الأخيرة، وواحدةٌ منهما فقط مصيبة.** فمع نزعِ الوسومِ تقعُ
-`As of December 31, 2024` قبلَ كلمتَي `Our Impact` بنحوِ عشرينَ محرفًا، فتُقرَأُ تاريخًا على الخلاصة. وفي
+`As of December 31, 2024` قبلَ كلمتَي `Our Impact` بأربعةٍ وعشرينَ محرفًا، فتُقرَأُ تاريخًا على الخلاصة. وفي
 الشيفرةِ هي آخرُ فقرةٍ **داخلَ** كتلةِ التدريبِ المهنيّ، تُغلقُها كما تُغلقُ العلاماتُ الأربعُ الأخرى
 كتلَها، ثمّ يُفتَحُ `Our Impact` بعدَها في عنصرٍ مستقل. **وقراءةٌ منزوعةُ الوسومِ لا تستطيعُ تمثيلَ حدٍّ
 بينَ عنصرين، فتُبلِّغُ عن تجاورٍ لا تحويه الوثيقة** — وهذا المكتبُ وقع في ذلك الخطأِ في قراءتِه الأولى.
@@ -103,13 +103,13 @@ Asia, and Latin America`**.
 
 تطبعُ الصفحةُ الأرقامَ أوّلًا في شريطٍ قربَ أعلاها:
 
-> `Surpassing 14.8 million+ Out of School Children` · `11,700 Scholarships Awarded` ·
+> `Surpassing 14.8million+ Out of School Children` · `11,700 Scholarships Awarded` ·
 > `3.6 connected youth to economic opportunities` · `78 Countries` ·
 > `2.96 Skills Training and Professional Development`
 
 ثمّ ثانيةً، أسفلَ منه، في قسمٍ قائمٍ بذاته عنوانُه `Our Impact`:
 
-> `14.8 million+ Out of School Children` · `3.6 million+ Youth Economically Empowered` ·
+> `14.8million+ Out of School Children` · `3.6million+ Youth Economically Empowered` ·
 > `78 Countries` · `11,700 Scholarships Awarded` · `2.96 million Skills Training and Professional
 > Development`
 
@@ -120,10 +120,25 @@ Asia, and Latin America`**.
 
 في الشريطِ يُطبَعُ رقمان بلا مقياسٍ على الإطلاق: `3.6 connected youth to economic opportunities`،
 و`2.96 Skills Training and Professional Development`. وفي الخلاصةِ يقرأُ الرقمان نفسُهما
-`3.6 million+ Youth Economically Empowered` و`2.96 million Skills Training and Professional Development`.
+`3.6million+ Youth Economically Empowered` و`2.96 million Skills Training and Professional Development`.
 
 **والرقمُ الذي فقدَ مقياسَه ليس رقمًا مدوَّرًا، بل رقمٌ بلا مقياس، في صدرِ الصفحة** — وأحدُ الاثنين هو
 رقمُ التدريبِ المهنيّ، وهو الرقمُ الذي تؤرِّخُه الصفحةُ بسنةِ ٢٠٢٤.
+
+**وتُلصِقُ الصفحةُ كلمةَ المقياسِ بأربعِ صورٍ مختلفةٍ في العناوينِ العشرةِ التي تحملُ هذه الأرقامَ
+الخمسة.** فـ`14.8` و`3.6` يحملُ كلٌّ منهما `million+` في عنصرٍ ابنٍ بلا فراغٍ البتّةَ بينَ الرقمِ
+والكلمة، فتخدمُ الصفحةُ `14.8million+` و`3.6million+`. و`2.96` يحملُ ` million` والفراغُ **داخلَ** ذلك
+العنصرِ الابن، فتخدمُ الصفحةُ `2.96 million`. و`78` في الخلاصةِ يحملُ عنصرًا ابنًا **فارغًا** — موضعًا
+لكلمةِ مقياسٍ لا كلمةَ مقياسٍ فيه. وفي الشريطِ لا يحملُ `3.6` ولا `2.96` عنصرًا ابنًا أصلًا. *وفي النصِّ
+المخدومِ وحدَه تصيرُ الصورُ الأربعُ صورةً واحدة؛ الفرقُ في الشيفرةِ الخام، وهي القناةُ الثانيةُ التي
+بُنِيت عليها هذه القطعة.*
+
+**وقد طبعَ هذا المكتبُ `14.8 million+` و`3.6 million+` بفراغٍ لا تخدمُه الصفحة، إلى أن قرأَت بوّابةُ
+المحرّرِ العربيِّ في الرابعَ عشرَ من كانونَ الأوّل تلكَ العناوينَ مرّةً ثانية** — أربعةَ عشرَ موضعًا
+مقتبسًا في الطبعتين، صُحِّحت قبلَ أن تُخدَمَ القطعة. والأداةُ التي وضعَت ذلك الفراغَ هي نفسُها المذكورةُ
+في قسمٍ سابق: قارئٌ ينزعُ الوسومَ ويصلُ حدودَ العناصرِ بفراغٍ يصنعُ بياضًا لا تحويه الوثيقة، والبياضُ
+المصنوعُ يُقرَأُ كبياضِ السجلِّ نفسِه تمامًا. *فقد ضبطَ هذا المكتبُ تلكَ الأداةَ وهي تصنعُ تجاورًا، ثمّ
+حملَ عنها صنيعَها في الاتّجاهِ الآخر: فصلًا — الخللُ نفسُه في القراءةِ نفسِها، في الجهتين اللتين للحدّ.*
 
 ## عشرٌ من السنين بلا بداية
 
@@ -191,8 +206,8 @@ Arabic**, exactly as in the English: the register prints the acronym unpaired, a
 expansion the owner does not print is an expansion this publication does not print, in either language.*
 
 **Digits.** Arabic-Indic for every figure this publication states in its own prose — ٢٠٢٥، ٢٠٢٤، ١٩٥٩،
-١٩٦٦، ٢٠٠٢، ٢٠ محرفًا، ٤٠٤ — and **Western digits inside every quoted English span**, because those are the
-register's own numerals: `14.8 million+`, `11,700`, `3.6`, `2.96`, `78`, `31,688`, `12,388`, `2,650,676`.
+١٩٦٦، ٢٠٠٢، ٢٤ محرفًا، ٤٠٤ — and **Western digits inside every quoted English span**, because those are the
+register's own numerals: `14.8million+`, `11,700`, `3.6`, `2.96`, `78`, `31,688`, `12,388`, `2,650,676`.
 *The two conventions mark which voice is speaking, as in this edition's Panama row of the same day.*
 
 **ZERO guillemets in the body, counted.** Every quotation here is of English text and is set as a code span
