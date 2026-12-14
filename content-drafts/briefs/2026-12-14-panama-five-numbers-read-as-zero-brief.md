@@ -1,4 +1,4 @@
-# Editor's brief — `2026-12-14-panama-five-figures-no-year`
+# Editor's brief — `2026-12-14-panama-five-numbers-read-as-zero`
 
 **Cell 1. Edition 08 (Latin America, public education), row 9. Written 2026-12-14 (Asia/Dubai) by the
 content run, and its ledger table line is written AT CELL 1, the TWENTIETH consecutive row to do so.**

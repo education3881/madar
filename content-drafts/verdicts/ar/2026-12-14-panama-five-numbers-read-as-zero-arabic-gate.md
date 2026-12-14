@@ -1,8 +1,8 @@
-# Arabic Editor's gate — `2026-12-14-panama-five-figures-no-year`
+# Arabic Editor's gate — `2026-12-14-panama-five-numbers-read-as-zero`
 
 **Cell 5. 2026-12-14 (Asia/Dubai), the content run. APPROVED, with TWO corrections applied in-run and the
 figure-parity limb REBUILT before it was believed.** All five tests cleared. Gate 4 cleared. Draft:
-`content-drafts/drafts/2026-12-14-panama-five-figures-no-year-ar.md`.
+`content-drafts/drafts/2026-12-14-panama-five-numbers-read-as-zero-ar.md`.
 
 ---
 

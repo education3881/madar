@@ -1,4 +1,4 @@
-# AR draft — `2026-12-14-panama-five-figures-no-year`
+# AR draft — `2026-12-14-panama-five-numbers-read-as-zero`
 
 **Cell 4. Edition 08, row 9. Composed 2026-12-14 (Asia/Dubai) by the content run. COMPOSED, NOT
 TRANSLATED, and it carries an Arabic section order of its own:** the English opens on the markup and
@@ -8,7 +8,7 @@ register has dated and what it has not — and reaches the markup second, becaus
 register matters.
 
 ```
-dek: 198/200 · title: 34/100  (tashkeel counted +1 each, MEASURED at this cell)
+dek: 198/200 · title: 28/100  (tashkeel counted +1 each, MEASURED at this cell)
 annotation == sentence: 5 of 5 leaned-on sources
 named humans — gender read from register: 1 of 1
 acronyms expanded in the body: 2, each expanded in sources[]: YES
@@ -16,7 +16,7 @@ cross-language pairs: 0
 editorial futures: 1, attributed to a dated register: YES
 ```
 
-**Title:** خمسةُ أرقامٍ، ولا سنةَ لواحدٍ منها
+**Title:** خمسةُ أرقامٍ تُقرَأُ أصفارًا
 
 **Dek:** تضعُ وزارةُ التربية في بنما خمسةَ أرقامٍ وطنيّةٍ في صدرِ صفحتها خاصيّةً لا نصًّا، ولا يحملُ واحدٌ منها سنة. ومكتبُها الإحصائيُّ يقولُ إنّه ينشرُ في تمّوزَ من كلِّ عام، وأحدثُ ما يسرده موسومٌ بـ٢٠٢٣.
 

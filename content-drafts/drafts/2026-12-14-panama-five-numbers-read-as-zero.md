@@ -1,4 +1,4 @@
-# EN draft — `2026-12-14-panama-five-figures-no-year`
+# EN draft — `2026-12-14-panama-five-numbers-read-as-zero`
 
 **Cell 2. Edition 08, row 9. Written 2026-12-14 (Asia/Dubai) by the content run, the same run that
 briefed it — permitted, because the 2026-09-06 rule binds the VERIFIER to a different run and not the
@@ -6,7 +6,7 @@ drafter.** All five registers were re-opened and re-read at this cell; nothing b
 brief.
 
 ```
-dek: 197/200 · title: 47/100
+dek: 197/200 · title: 30/100
 annotation == sentence: 5 of 5 leaned-on sources
 named humans — gender read from register: 1 of 1
 acronyms expanded in the body: 2, each expanded in sources[]: YES
@@ -14,7 +14,7 @@ cross-language pairs: 0, each printed together by the owner: n/a
 editorial futures: 1, each attributed to a dated register: YES
 ```
 
-**Title:** Five figures, and the year none of them carries
+**Title:** Five numbers that read as zero
 
 **Dek:** Five national counts sit on Panama's ministry front page as an attribute, not as text, and
 none carries a year. Its statistics office publishes each July, it says; the newest data it lists is

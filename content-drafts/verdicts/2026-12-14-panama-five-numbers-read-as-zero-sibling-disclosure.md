@@ -1,0 +1,100 @@
+# Sibling disclosure and slug repair — `2026-12-14-panama-five-numbers-read-as-zero`
+
+**Written 2026-12-14 (Asia/Dubai) by the content run, after cell 5 and before cell 6, by the same desk that
+briefed, drafted, judged, composed and gated this row.** It is filed because the collision it reports was
+found by reading the board rather than by reading the piece, and because the repair costs a slug.
+
+---
+
+## WHAT WAS FOUND
+
+**Edition 09 already holds a row whose finding shares half of this one's, and this desk commissioned this
+row without knowing it.** `2026-12-12-sierra-leone-eight-counters-no-year`, row 3 of Edition 09, at 5 of 8
+since 2026-12-13:
+
+> **Eight numbers with no year, and fourteen documents dated twice**
+
+Against this row's own first title:
+
+> **Five figures, and the year none of them carries**
+
+**Two pieces, two days apart, both titled on a count of undated counters on an education ministry's front
+page.** The second was commissioned, drafted, judged, composed and gated by a desk that had read the
+Edition 08 slate and the Edition 08 ledger section and had not read Edition 09's.
+
+## WHY IT WAS NOT CAUGHT EARLIER, STATED PLAINLY
+
+The recon derived Panama's coverage by grep — `grep -l '^country: Panama'`, zero — which answers *has this
+geography been covered* and says nothing about *has this FINDING been commissioned*. **A geography is
+derivable from frontmatter and a finding is not**, and nothing in this operation's eight-cell gate asks the
+second question. The Editor's Test 5 asks whether a piece advances the publication's long arc; it is
+pointed at the arc and not at the board, and it passed this piece correctly on the evidence it was given.
+
+*The Iraq row's defect was a coverage claim asserted from memory and the repair was a grep. This is the
+same shape one level up: a NOVELTY claim asserted from the edition a desk happens to be working in, and no
+grep exists for it.*
+
+## WHAT THE TWO PIECES ACTUALLY FIND, SIDE BY SIDE
+
+The halves were separated by reading the Sierra Leone brief's own evidence table rather than its title.
+
+| | Sierra Leone, MBSSE | Panama, MEDUCA |
+|---|---|---|
+| counters on the front page | **eight** | **five** |
+| are the figures in the served TEXT? | **YES** — `103000000000` occurs once in the served text, counted | **NO** — the text node is `0`; the figure is in `data-to-value` |
+| does a text reader see the figures? | **yes** | **no** |
+| do they carry a period or a year? | **no**, measured in three channels | **no**, measured over the isolated block |
+| the second half of the finding | **four are exact to the unit and four are rounded to the billion**, presented in one row of identical tiles | **the zero is an animation's first frame by the register's own declaration** — `data-from-value="0"`, `data-duration="2000"` |
+| the third half | fourteen documents carrying two dates each | one 2026 document behind a link with no text and no `alt`, naming eight of sixteen regions |
+
+**They share ONE clause — undated counters — and differ on the mechanism, on the channel, on the second
+finding and on the third.** On that reading they are two pieces. **But the first title made the shared
+clause the headline of both, and a reader meeting them a week apart would meet one claim twice.**
+
+## THE REPAIR, AND IT COSTS A SLUG
+
+**This row's finding is the CHANNEL and its title now says so.** The undated half stays in the body and in
+the dek, where it belongs and where it is one claim among four.
+
+| | was | is |
+|---|---|---|
+| slug | `2026-12-14-panama-five-figures-no-year` | **`2026-12-14-panama-five-numbers-read-as-zero`** |
+| title EN | Five figures, and the year none of them carries | **Five numbers that read as zero** (30/100) |
+| title AR | خمسةُ أرقامٍ، ولا سنةَ لواحدٍ منها | **خمسةُ أرقامٍ تُقرَأُ أصفارًا** (28/100) |
+
+Five files were renamed with `git mv` and **every reference updated and then asserted gone**: a recursive
+grep for the old slug across `content-drafts/` returns zero. The recon file is not renamed — it is named
+for the register it reads, `2026-12-14-ed08-panama-meduca-first-party-read.md`, and carries no slug.
+
+*The GCC row of 2026-12-02 lost its title and its slug at cell 3 because a completeness claim in them was
+sourced to nothing. This one loses its slug at cell 5 because a novelty claim in it was sourced to one
+edition's ledger. Both are the same rule: a title is the most expensive place in the publication to put a
+claim the desk cannot support, and a slug is the second.*
+
+## WHAT CELL 6 IS ASKED TO DECIDE, AND IT IS NOT A FORMALITY
+
+**The Verifier is asked to judge, independently, whether the pair is two pieces or one.** This desk's
+reading is above and this desk wrote both the piece and the reading, which is exactly the independence the
+2026-09-06 rule exists to supply. The decision is the Verifier's and three outcomes are permissible:
+
+1. **Two pieces.** The retitling stands and nothing else moves.
+2. **Two pieces that must cite each other.** Then `2026-12-12-sierra-leone-eight-counters-no-year` belongs
+   in this row's `related:` — **and it is HELD**, so the 2026-11-29 binding forbids it until that row
+   ships, which it cannot before 2026-12-21. A rail from the Sierra Leone row back to this one is the
+   cheaper direction and is available to whichever ships second.
+3. **One piece.** Then this row is parked and the Sierra Leone row absorbs the channel finding, which costs
+   this edition a row of depth it currently does not need: Edition 08 holds six rows at 7 of 8 against six
+   remaining days.
+
+**Whatever it decides, the duty this row has already discharged is the disclosure**, and the duty it hands
+forward is one line in the next commissioning run's method: **before a brief is written, grep the whole
+ledger and not the edition's own section.**
+
+## One further check this desk ran before filing
+
+**Neither piece's register is the other's.** `mbsse.gov.sl` and `meduca.gob.pa` share no host, no platform
+finding and no document. And the two counter implementations are not the same product: Sierra Leone's
+figures are served as text in the element, Panama's are an Elementor counter widget with the value in an
+attribute. *The shared clause is a shared editorial practice in two ministries, not one technical artefact
+seen twice — which is an argument for two pieces and is offered to cell 6 as evidence rather than as a
+conclusion.*

@@ -1,8 +1,8 @@
-# Editor's verdict — `2026-12-14-panama-five-figures-no-year`
+# Editor's verdict — `2026-12-14-panama-five-numbers-read-as-zero`
 
 **Cell 3. 2026-12-14 (Asia/Dubai), the content run. PASS, with FIVE corrections applied in-run and ONE
 question raised rather than settled.** All five tests cleared. Draft:
-`content-drafts/drafts/2026-12-14-panama-five-figures-no-year.md`.
+`content-drafts/drafts/2026-12-14-panama-five-numbers-read-as-zero.md`.
 
 ---
 
