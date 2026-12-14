@@ -765,6 +765,38 @@ moved.
 
 ---
 
+### THE PAGE COST OF ALL SIX REMAINING ROWS, DERIVED ON 2026-12-15 AND ORDER-INDEPENDENT — SO NO SHIPPING RUN THIS WEEK HAS TO RE-DERIVE IT
+
+**Five shipping runs stand between here and 2026-12-20 and every one of them owes a sitemap prediction
+before it builds.** They are all derivable today, from `web/src/lib/taxonomy.ts:109-114` alone — region at
+`n >= 1`, topic at `n >= 2 && n < total/2`, country at `n >= 2` — tallied over the approved corpus twice,
+with and without each row:
+
+| row | new facet | predicted sitemap delta |
+|---|---|---|
+| `chile-categoria-desempeno-seven-years-two-counts` | **`country/chile`**, crossing `n >= 2` | **+4** |
+| `costa-rica-twenty-two-series-seven-last-years` | none | **+2** |
+| `peru-umc-named-and-refused` | none | **+2** |
+| `colombia-icfes-four-calendars-no-fonts` | none | **+2** |
+| `dominican-republic-three-sittings-two-years-no-aplica` | none | **+2** |
+| `panama-five-numbers-read-as-zero` | none | **+2** |
+
+**THE PREDICTIONS ARE ORDER-INDEPENDENT AND THAT IS MEASURED RATHER THAN ASSUMED:** the six run together
+predict **+14** on **one** new facet, and the six run separately sum to **4 + 2 + 2 + 2 + 2 + 2 = 14** on the
+same one. *The parts sum to the whole exactly, so no two of these rows contend for a facet and whichever
+order the week takes, each flip costs what this table says.* **Only Chile crosses**, because
+`2026-07-07-chile-simce-return` has been the corpus's only Chilean piece; Costa Rica, Peru, Colombia, the
+Dominican Republic and Panama each arrive at **one** piece and stay under the `n >= 2` bar, and **no theme
+sits near either topic bound** — nothing was GAINED or LOST in the topic family in any of the seven tallies,
+including the cumulative one where `total / 2` moves from 37.0 to 40.0.
+
+**This is the growth function's reading, and the audience half of it is the number beside the table:** the
+approved corpus measures **56 countries** and only **16** of them have a browse page, so **40 countries are
+dead ends** a reader cannot navigate from. Brazil left that list this morning and Chile is the only one of
+the six remaining rows that will. *The site graph grows by second pieces, not by first ones — which is an
+argument for depth in a geography this publication has already opened, and it is the first time this
+operation has been able to put a number on it.*
+
 ### THE WHOLE OPENING WAS REHEARSED ON 2026-12-13 BY THE DAILY RUN, ON A REAL GIT WORKTREE, AND IT BUILDS GREEN
 
 **Everything Monday's run has to do was done once already, on a throwaway worktree, and the result is
