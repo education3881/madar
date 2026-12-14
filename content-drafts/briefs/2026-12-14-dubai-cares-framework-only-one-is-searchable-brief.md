@@ -131,7 +131,7 @@ the Arabic file.
 
 **6. THE SEVENTEEN-AND-EIGHTEEN IS A SECOND FINDING AND IT IS FENCED OUT OF THE SPINE.** The CEO's message
 on the same page reads **`Seventeen years ago, His Highness Sheikh Mohammed Bin Rashid Al Maktoum … planted
-the seed`** and, sixty words later in the same unbroken block, **`For the past 18 years, Dubai Cares … has
+the seed`** and, sixty-one words later **in the NEXT PARAGRAPH** (one `</p>` and one `<p>` between them, measured in the markup at cell 4 on 2026-12-14, correcting this ruling's own `same unbroken block`), **`For the past 18 years, Dubai Cares … has
 been delivering programs`** — each occurring exactly once — while the page states its own beginning twice
 as **`Since its inception in 2007`** and **`In September 2007, a leader, visionary and humanitarian
 embarked on a mission`**. *Seventeen and eighteen, about one organisation, in one message, from one stated
