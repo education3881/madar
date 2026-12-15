@@ -13,6 +13,7 @@ related:
   - 2026-06-20-oman-school-performance-ratings
   - 2026-12-05-hong-kong-enrolment-one-level-crosses
   - 2026-12-09-jamaica-three-names-three-clocks
+  - 2026-12-10-chile-categoria-desempeno-seven-years-two-counts
 contains_composites: false
 arabicVersion: 2026-07-07-chile-simce-return
 sources:

@@ -10913,6 +10913,21 @@
       "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
       "token": "601,052",
       "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The FIFTH reading of https://educationaboveall.org/, taken at this cell direct from this runner with a browser-shaped user agent and no archive in the loop, http 200, in order to check five quoted spans against the RAW bytes rather than against any desk's note of them. It is the fourth distinct value this one page has given this operation and the largest; its presence in the annotation is what makes the sentence 'the series neither settles nor runs in one direction' a reading rather than a conclusion. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-10-chile-categoria-desempeno-seven-years-two-counts",
+      "token": "190,630",
+      "provenance": "TRACED 2026-12-15 at cell 8 of this row, Asia/Dubai, by the content run - A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The raw http 200 response this desk received from https://www.agenciaeducacion.cl/categoria_desempeno/ on the flip day, taken direct from this runner with no archive in the loop, measured both by curl's own size_download and against the saved response on disk. It is published beside the 189,320 bytes the same page served on 2026-12-10, and it is a statement about one request rather than about the register's contents: the same annotation's earlier clauses establish that this host's raw byte count moves between requests while its served text does not. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-10-chile-categoria-desempeno-seven-years-two-counts",
+      "token": "22,470",
+      "provenance": "TRACED 2026-12-15 at cell 8 of this row, Asia/Dubai, by the content run - A CHARACTER COUNT OF SERVED TEXT, not a figure about education. Characters remaining in that same reading after HTML comments, scripts and styles were removed by this desk's own normaliser, against 21,695 characters on 2026-12-10 by the identical method, with the sha256 of each published in the same clause. The pair is the annotation's evidence that the page changed between the two readings; WHAT changed is measured separately in the same clause and is the only part the body rests on. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-10-chile-categoria-desempeno-seven-years-two-counts",
+      "token": "777",
+      "provenance": "TRACED 2026-12-15 at cell 8 of this row, Asia/Dubai, by the content run - NOT A QUANTITY AT ALL, AND THIS ROW IS WRITTEN TO SAY SO. The characters 777 in this annotation are the hexadecimal grey #777 inside the style the register declares on the span that carried the word proximamente until this week; the style is quoted because the span's survival with nothing in it is the finding. #114's boundary is a digit run and a CSS colour is a digit run, so the gate is right to ask and the answer is that the register declares a colour here and states no count. Fourth instance of licence a3's class in this corpus, after this publication's own ruling numbers #117, #141 and #161 were read as quantities on the Brunei piece. Printed in neither body."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

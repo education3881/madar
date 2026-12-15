@@ -14,6 +14,7 @@ related:
   - 2026-06-20-oman-school-performance-ratings
   - 2026-09-27-rwanda-teacher-certification
   - 2026-07-06-morocco-ecoles-pionnieres
+  - 2026-12-10-chile-categoria-desempeno-seven-years-two-counts
 contains_composites: false
 arabicVersion: 2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty
 sources:
