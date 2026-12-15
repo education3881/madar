@@ -10928,6 +10928,221 @@
       "slug": "2026-12-10-chile-categoria-desempeno-seven-years-two-counts",
       "token": "777",
       "provenance": "TRACED 2026-12-15 at cell 8 of this row, Asia/Dubai, by the content run - NOT A QUANTITY AT ALL, AND THIS ROW IS WRITTEN TO SAY SO. The characters 777 in this annotation are the hexadecimal grey #777 inside the style the register declares on the span that carried the word proximamente until this week; the style is quoted because the span's survival with nothing in it is the finding. #114's boundary is a digit run and a CSS colour is a digit run, so the gate is right to ask and the answer is that the register declares a colour here and states no count. Fourth instance of licence a3's class in this corpus, after this publication's own ruling numbers #117, #141 and #161 were read as quantities on the Brunei piece. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "50",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A FRAGMENT CUT OUT BY THE DIGIT BOUNDARY, not a quantity. The seconds of the English PDF's own Last-Modified header, 'Fri, 02 May 2025 05:19:50 GMT', read in both editions' annotations. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "53",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - TWO SENSES IN ONE TOKEN AND BOTH ARE APPARATUS. It is the About page's word gap WITH the opening comma counted in Arabic, the alternative reading the annotation publishes beside its declared ruler's 52; and it is also a fragment of the English PDF's sha256, which carries the digits 53 inside it. Neither is a figure about education. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "62",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A WORD DISTANCE ON THE UNDECLARED RULER, not a figure about education. The About page's English gap with the opening comma counted, which the annotation publishes beside the declared ruler's 61 so that the ruler is part of the claim. Re-measured at cell 6 on 2026-12-15 at a fourth desk and reproduced. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "52",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A WORD DISTANCE ON THE DECLARED RULER, not a figure about education. Tokens separated by whitespace in the Arabic About page's served text, strictly between the two quoted spans, not counting the comma that opens the gap. The Arabic cell of 2026-12-14 wrote 56 and the Arabic Editor's gate of 2026-12-15 measured 52. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "45",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - THE COUNT OF ONE NAME ON ONE REGISTER, not a figure about education. The string for the organisation's own Arabic name occurs 45 times on its Arabic About page, which is the warrant under which this publication uses that rendering rather than a phonetic one. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "27",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - TWO SENSES IN ONE TOKEN AND NEITHER IS A FIGURE ABOUT EDUCATION. In the English annotation it is the Research page's 27 partner filter options, counted rather than eyeballed and deliberately not used in the body; in the Arabic annotation it is ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, #27, cited as the authority for the second independently-routed channel the cell-6 re-fetch provided. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "86",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - TWO SENSES IN ONE TOKEN. It is ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, #86 clause 1 as amended by #134, cited in both annotations as the authority for reading gender off the register's own words; and it is also a fragment of the Arabic PDF's sha256, which carries the digits 86 inside it. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "134",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, not a quantity. #134, the amendment to #86 clause 1 that the gender reading on this row rests on. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "101",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, not a quantity. #101, cited twice: for TVET, which this publication does NOT expand because the file that prints it does not, and for TES, which it does expand because the Research page's own sentence expands it. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "167",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, not a quantity. #167, cited in both PDF entries as APPLIED rather than excepted: a file served from a fixed upload path with a fixed Last-Modified is the fixed case the digest handle exists for, now held across three fetches on two days. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "121",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A COUNT OF CODE NAMES IN A FONT ENCODING TABLE, not a figure about education. The larger of the Arabic file's two Arabic /Differences tables names 121 codes. Independently re-derived at cell 6 on 2026-12-15 by a freshly written extractor. The Arabic body prints it in Arabic-Indic digits; the ENGLISH body prints it inside a table cell, which is why only the annotation owes it here."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "91",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A COUNT OF CODE NAMES IN A FONT ENCODING TABLE, not a figure about education. The smaller of the Arabic file's two Arabic /Differences tables names 91 codes. Independently re-derived at cell 6. Printed in the comparison table rather than in the English running prose."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "212",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - THE SUM OF THE TWO PRECEDING COUNTS, not a figure about education. 121 plus 91 code entries across the Arabic file's two Arabic faces. Independently re-derived at cell 6. Printed in both bodies' running prose and in the annotation; it appears here because the annotation's own instances sit outside the sentences that carry it."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "204",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - THE CODE ENTRIES THAT KEEP THE FILE'S OWN NAMING CONVENTION, not a figure about education. Written at cell 6 on 2026-12-15, correcting a 206 that counted six distinct NAMES against a denominator of code ENTRIES. Over the 212 entries, 204 conform and eight depart; the eight are six distinct names, two of them named in both maps. Printed in both bodies after the cell-6 repair, and carried here because the annotations state the correction."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "206",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A SUPERSEDED FIGURE, QUOTED AS SUPERSEDED, not a quantity this publication asserts. Both annotations record that the bodies read 'six of the 212 names depart from the convention the other 206 keep' until cell 6 on 2026-12-15 and why that pair was wrong. It is kept so the correction can be checked rather than merely believed. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "116",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A COUNT ON A SUPERSEDED RULER, not a figure about education. The names in the larger Arabic table CONTAINING the string arabic, as against the 121 that name an Arabic letter; the gap is the file's own six misspellings. Re-derived at cell 6. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "89",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A COUNT ON A SUPERSEDED RULER, not a figure about education. The names in the smaller Arabic table containing the string arabic, against the 91 that name an Arabic letter. Re-derived at cell 6. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "205",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - THE SUM OF THE TWO PRECEDING COUNTS, 116 plus 89, on the superseded contains-the-string ruler. Published in the annotation so that the difference from 212 is traceable to the file's own misspellings rather than to a recount. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "76",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A POSITIONAL COUNT ON THE ENDS-IN-ARABIC RULER, not a figure about education. The larger table's 82 positional names less the six that do not end in arabic. Re-derived at cell 6, which also found that ALL SIX of the departing names are positional, so this subtraction is the entry's own proof of it. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "63",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A POSITIONAL COUNT ON THE ENDS-IN-ARABIC RULER, not a figure about education. The smaller table's 65 positional names less the two that do not end in arabic. Re-derived at cell 6. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "139",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - THE SUM OF THE TWO PRECEDING COUNTS, 76 plus 63, on the superseded ruler. Published so that one table read by two rulers can be seen to produce two totals. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "1 - 121",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - NOT A QUANTITY AT ALL, AND THE ROW IS WRITTEN TO SAY SO. It is a fragment the digit boundary cut out of the English annotation's clause 'BOTH BEGIN AT CODE 1 - 121 codes and 91 codes': the 1 is the first code number in each table and the 121 is a count of names, joined into one token by the hyphen between two separate figures. Both halves are provenanced in their own right in this register. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "96",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A GLYPH COUNT IN AN EMBEDDED FONT SUBSET, not a figure about education. One of the Arabic file's CFF subsets draws 96 glyphs, read off its own charset at cell 2 and reported to establish that the subsets carry a positional vocabulary. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "127",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A GLYPH COUNT IN AN EMBEDDED FONT SUBSET, not a figure about education. A second CFF subset of the same file draws 127 glyphs, read the same way and for the same reason. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "328",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A COUNT OF FAILED DECODE RUNS, not a figure about education. Reading each code through its own charset's ordering produced 328 runs of four or more Arabic letters out of 614 operands and not one word. It is the control that makes the piece's claim a claim; it is in both bodies in prose, and it appears here because the annotation states it as well."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "614",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A COUNT OF TEXT-DRAWING OPERATORS, not a figure about education. The Arabic file carries 614 plain Tj operands against 25 kerned TJ. Independently re-derived at cell 6, and split by content stream as 264 plus 6 on the first page and 350 plus 19 on the second. Printed in the comparison table."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "404",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - AN HTTP STATUS CODE, not a quantity. The response this desk's own guessed sibling path returned when it asked for the Arabic file's name under the English directory. Re-requested at cell 6 on 2026-12-15 and it returned 404 again, while the real address returned 200. Printed in both bodies."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "45.90",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A RATIO OF SERVED TEXT TO BYTES, not a figure about education. The English About page's served-text characters as a percentage of its byte length, the highest any register in this edition's door sweep returned. Deliberately NOT in the body, because a served-character count is a property of the reader as well as of the document."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "31.56",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A RATIO OF SERVED TEXT TO BYTES, not a figure about education. The same measurement on the Arabic About page, by the same extraction and declined from the body for the same reason."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "25,567",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A CHARACTER COUNT OF SERVED TEXT, not a figure about education. The English About page after script, style and noscript elements are removed and whitespace collapsed. Deliberately not in the body: this desk holds two extractors that disagree about such counts by roughly two percent on identical bytes."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "22,958",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A CHARACTER COUNT OF SERVED TEXT, not a figure about education. The Arabic About page by the same extraction, declined from the body for the same reason."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "55,703",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The English About page, http 200, read direct from this runner with a browser-shaped user agent on 2026-12-14 and re-fetched at cell 6 on 2026-12-15. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "72,747",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The Arabic About page, http 200, read direct from this runner on 2026-12-14. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "43,176",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The Research page, http 200 - and the identical length returned by a second fetch hours later, which is the control that the document did not move between the two readings. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "45,178",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The English front page, http 200, which links the English PDF and not the Arabic one. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "47,433",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The Arabic front page, http 200, which links the Arabic PDF and not the English one. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "392,482",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The English PDF's FlateDecode streams after inflation, derived at this desk. Independently re-derived at cell 6 by a freshly written extractor and reproduced exactly. Printed in the comparison table."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "2,443,400",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The Arabic PDF's streams after inflation, re-derived at cell 6 and reproduced exactly. Printed in the comparison table."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "20250501205903",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A TIMESTAMP WITH ITS SEPARATORS STRIPPED, not a quantity. The English PDF's own CreationDate, which the file writes as D:20250501205903+04'00'. Re-derived at cell 6. Printed in neither body; the body carries the GAP between the two creations and not either stamp."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "20250501205834",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A TIMESTAMP WITH ITS SEPARATORS STRIPPED, not a quantity. The Arabic PDF's CreationDate, 29 seconds before the English one, which is the direction the body states. Re-derived at cell 6."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "20250502083822",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A TIMESTAMP WITH ITS SEPARATORS STRIPPED, not a quantity. The English PDF's ModDate, the morning after both files were created. Re-derived at cell 6."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "20250502083818",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A TIMESTAMP WITH ITS SEPARATORS STRIPPED, not a quantity. The Arabic PDF's ModDate, 4 seconds before the English one, which is again the direction the body states. Re-derived at cell 6."
+    },
+    {
+      "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
+      "token": "122",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A COUNT OF DISTINCT NAMES ACROSS TWO FONT ENCODING TABLES, not a figure about education. The Arabic file's two Arabic /Differences tables hold 212 code entries between them and 122 distinct names, sharing 90. It is in the English annotation because the cell-6 correction has to state the population the six departing names ARE six of, and that population is not the 212. Measured at cell 6 on 2026-12-15 by the fourth desk. Printed in neither body."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

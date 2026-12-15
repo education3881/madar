@@ -8488,11 +8488,11 @@
     "2026-12-10-chile-categoria-desempeno-seven-years-two-counts:en",
     "2026-12-10-chile-categoria-desempeno-seven-years-two-counts:ar"
    ],
-   "observed": "2026-12-10",
+   "observed": "2026-12-15",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:18410",
+   "written_in": "latin:19052",
    "forms_read": [
     "h1",
     "og:title",
@@ -8598,6 +8598,54 @@
     },
     {
      "token": "Categoría 2026 *próximamente",
+     "verdict": "absent"
+    },
+    {
+     "token": "Categoría 2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Formulario OIRS",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Resultados Simce",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Uso de datos y orientaciones",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Informe Técnico",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "cd-res-title a",
+     "verdict": "absent"
+    },
+    {
+     "token": "Cargando base de establecimientos",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -8649,22 +8697,6 @@
      ],
      "h1_served": true,
      "standing": "evidence"
-    },
-    {
-     "token": "Cargando base de establecimientos",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "Informe Técnico",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
     },
     {
      "token": "categorización",
@@ -10169,6 +10201,326 @@
     }
    ],
    "state": "absent"
+  },
+  {
+   "url": "https://www.dubaicares.ae/",
+   "pieces": [
+    "2026-12-14-dubai-cares-framework-only-one-is-searchable:en"
+   ],
+   "observed": "2026-12-15",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1908",
+   "forms_read": [
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "files/6417/4616/3190/Dubai_Cares_Framework_2025_-_Arabic.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "files/9017/4616/3394/",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://www.dubaicares.ae/about/",
+   "pieces": [
+    "2026-12-14-dubai-cares-framework-only-one-is-searchable:en",
+    "2026-12-14-dubai-cares-framework-only-one-is-searchable:ar"
+   ],
+   "observed": "2026-12-15",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:20943",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Dr. Tariq Al Gurg Chief Executive Officer at Dubai Cares and Vice-Chairman of its Board of Directors",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "HE Dr. Tariq Al Gurg was appointed as Chief Executive Officer of Dubai Cares in 2009 and as Vice-Chairman in July 2021",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "he was appointed",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "He has enabled",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "H.E. Dr. Abdulla Al Karam, Former Chairman of the Board of Directors and Director General of the Knowledge and Human Dev",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Mr. Sami Ahmed Dhaen AlQamzi",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Seventeen years ago, His Highness Sheikh Mohammed Bin Rashid Al Maktoum",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "planted the seed",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "same unbroken block",
+     "verdict": "absent"
+    },
+    {
+     "token": "For the past 18 years, Dubai Cares",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "has been delivering programs",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Since its inception in 2007",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "In September 2007, a leader, visionary and humanitarian embarked on a mission",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Five figures, two clocks, and a summary with no date",
+     "verdict": "absent"
+    },
+    {
+     "token": "الكتلةُ المتّصلةُ نفسُها",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.dubaicares.ae/ar/about/",
+   "pieces": [
+    "2026-12-14-dubai-cares-framework-only-one-is-searchable:en",
+    "2026-12-14-dubai-cares-framework-only-one-is-searchable:ar"
+   ],
+   "observed": "2026-12-15",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:18691",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "سعادة الدكتور طارق محمد القرق",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "الرئيس التنفيذي ونائب رئيس مجلس الإدارة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "سعادة الدكتور عبد الله محمد الكرم",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "عضو مجلس الإدارة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "سعادة سامي أحمد ظاعن القمزي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "ON THE OWNER'S OWN REGISTER, occurring four times beside",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "AND THE PHONETIC ROUTE'S",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "OCCURS ZERO TIMES - which is #28b's whole argument in one line, and the first instance in this edition where the two rou",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "occurs 45 times, so that rendering of the organisation's name is the organisation's own. THIS PAGE DATES THE CHIEF EXECU",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "- the same 2009 and the same July 2021, which is a control and is the only thing this desk has found the two editions of",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "the register's own typography with no space before the year, then",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "تم تعيين سعادة الدكتور طارق محمد القرق رئيساً تنفيذياً لدبي العطاء في عام 2009، ونائب رئيس مجلس إدارة المؤسسة في يوليو 2",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "وفي سبتمبر2007",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "وقبل سبعة عشر عاماً",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.dubaicares.ae/files/6417/4616/3190/Dubai_Cares_Framework_2025_-_English.pdf",
+   "pieces": [
+    "2026-12-14-dubai-cares-framework-only-one-is-searchable:en",
+    "2026-12-14-dubai-cares-framework-only-one-is-searchable:ar"
+   ],
+   "observed": "2026-12-15",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://www.dubaicares.ae/files/9017/4616/3394/Dubai_Cares_Framework_2025_-_Arabic.pdf",
+   "pieces": [
+    "2026-12-14-dubai-cares-framework-only-one-is-searchable:en",
+    "2026-12-14-dubai-cares-framework-only-one-is-searchable:ar"
+   ],
+   "observed": "2026-12-15",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://www.dubaicares.ae/our-work/research/",
+   "pieces": [
+    "2026-12-14-dubai-cares-framework-only-one-is-searchable:en"
+   ],
+   "observed": "2026-12-15",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:9199",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Framework for Global Education Transformation",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.edb.gov.hk/attachment/en/about-edb/publication-stat/figures/enrol-by-level.xlsx",
