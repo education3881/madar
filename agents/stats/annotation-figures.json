@@ -10768,6 +10768,151 @@
       "slug": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
       "token": "19,899",
       "provenance": "TRACED 2026-12-14 at the Edition 09 geography read - A CHARACTER COUNT OF SERVED TEXT, not a figure about education, and a property of the reader as well as of the document. 'https://www.feyalegria.org/pais/cuba' yielded 19,899 characters after script, style and noscript elements were removed and whitespace collapsed, against 4,871 for 'Donde estamos' by the same extraction. NO CHARACTER COUNT IS PRINTED IN EITHER BODY."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "101",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — ONE OF THIS PUBLICATION'S OWN RULING NUMBERS. #101 is cited in the second annotation entry beside #141 as the authority for NOT expanding 'OOSC', which the register prints unpaired. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "12,563",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A CHARACTER COUNT OF SERVED TEXT, not a figure about education. The 'Who We Are' page at the 12-13 cell-2 reading, same extraction. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "13,757",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A CHARACTER COUNT OF SERVED TEXT, not a figure about education. The SAME bytes of the front page read on 2026-12-14 with element boundaries joined by NOTHING. It is in the annotation as one of the three readings that together show a character count of this page is a property of the instrument as well as of the fetch. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "13,765",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A CHARACTER COUNT OF SERVED TEXT, not a figure about education. The same bytes of the front page read on 2026-12-14 with each element boundary joined by a SPACE — the third of the three readings, and the one whose instrument is the tag-stripper this piece is about. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "13,825",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A CHARACTER COUNT OF SERVED TEXT, not a figure about education, and a property of the reader as well as of the document. https://educationaboveall.org/ yielded 13,825 characters after script, style and noscript elements were removed and whitespace collapsed, at the 12-13 cell-2 reading and again at the reading before it. It is in the annotation expressly as the reason NO character count is printed in either body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "134",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — ONE OF THIS PUBLICATION'S OWN RULING NUMBERS. #134 is the amendment to #86 clause 1 — no gender is read off a name in either direction — cited in the second annotation entry. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "141",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — ONE OF THIS PUBLICATION'S OWN RULING NUMBERS. #141 is cited beside #101 in the second annotation entry, for the acronym rule that an expansion the owner does not print is an expansion this publication does not print. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "163",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — ONE OF THIS PUBLICATION'S OWN RULING NUMBERS. #163 — an instrument's silence about a property it does not extract is not evidence that the property is absent — is cited in BOTH annotations as the family the tag-stripped reading's manufactured adjacency belongs to. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "200",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — AN HTTP STATUS, not a figure about education. Returned by all three Education Above All registers read for this piece. It is annotation-only in the ARABIC edition and in-body in the ENGLISH one, and the cause is this piece's own digit convention rather than a difference between the two annotations: the Arabic body writes every figure this desk states in Arabic-Indic numerals, so the gate's substring test against the Arabic body cannot see a Western token."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "26",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A DAY-OF-MONTH FRAGMENT OF A DATE, not a figure about education. It is the 26 of '26 November 2026', the date of this publication's own PISA 2025 piece, named in the fourth annotation entry as the second of the two files that 'grep -l country: Qatar' returns. Annotation-only in the ARABIC edition alone, for the digit-convention reason recorded against token 200; in the English edition the two characters are a substring of the body's own '2026'."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "301",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — AN HTTP STATUS, not a figure about education. Returned TWICE in sequence on the way to 'Who We Are' — https://educationaboveall.org/about-eaa/ to the www host, and that address to /who-we-are — both read at the Editor's cell rather than collapsed into one hop. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "330",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF A REDIRECT RESPONSE, not a figure about education. The second of the two consecutive 301s, 330 bytes, carrying 'location: https://www.educationaboveall.org/about-eaa/who-we-are'. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "404",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — AN HTTP STATUS, not a figure about education. Returned by all three of the paths walked from the registers' own vocabulary, /educate-a-child/, /reports/ and /publications/. Annotation-only in the ARABIC edition for the digit-convention reason recorded against token 200: the Arabic body prints it as the Arabic-Indic form."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "41",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A COUNT OF A STEM IN SOMEBODY ELSE'S PROSE, not a figure about education. The stem 'found' returns 41 on 'Our Programmes', the third of the three readings described against token 45. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "418",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF A REDIRECT RESPONSE, not a figure about education. The first of the two consecutive 301s on the way to 'Who We Are' carried a 418-byte body with 'location: https://www.educationaboveall.org/about-eaa'. It is in the annotation because the first version of that entry named one hop and described the second as a resolution. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "42",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A COUNT OF A STEM IN SOMEBODY ELSE'S PROSE, not a figure about education. The stem 'found' returns 42 on 'Who We Are', the second of the three readings described against token 45. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "45",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A COUNT OF A STEM IN SOMEBODY ELSE'S PROSE, not a figure about education. A search for the stem 'found' returns 45 occurrences on the front page, because 'Foundation' and 'Founder' carry it. The three stem counts are in the annotation to show WHY the two-case search for 'founded' that first evidenced the missing founding year could not have found one: the register's own word is 'established'. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "554,871",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. https://educationaboveall.org/our-programmes/ read in served text at cell 2 on 2026-12-13, http 200, reached after a 301 to the www host. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "554,901",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The same 'Our Programmes' page re-read by the Verifier on 2026-12-15 at thirty bytes MORE, against 'Who We Are' moving twenty-eight FEWER in the same minutes — which is the evidence for the annotation's sentence that the three registers moved in two directions and no direction may be inferred from any of them. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "560,190",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The same 'Who We Are' page re-read by the Verifier on 2026-12-15 at twenty-eight bytes fewer. The pair exists in the annotation to say that this register moves too, which the first version of that entry had not declared. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "560,218",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. https://www.educationaboveall.org/about-eaa/who-we-are read in served text at cell 2 on 2026-12-13, http 200. Printed in neither body; it is in the annotation only as one of the two readings this register has given."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "57",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, not a quantity about anything in the world. #57 is cited in the fourth annotation entry for the rule that a count is only as good as the population named beside it, which is why that entry names the ordinal to its FIELD rather than to the country. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "601,020",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The second of four readings of https://educationaboveall.org/, taken at cell 2 on 2026-12-13 direct from this runner with a browser-shaped user agent and no archive in the loop, http 200. Declared rather than reconciled against the other three. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "601,022",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The THIRD and FOURTH readings of https://educationaboveall.org/ returned the same value — the Arabic Editor's independent reading of 2026-12-14 and the Verifier's of 2026-12-15 — which is why the annotations say the series repeats and nothing monotonic may be read out of it. One token, two observations, both at this register. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "601,048",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The first of four readings of https://educationaboveall.org/ by this operation: 601,048 bytes on 2026-12-12 at the Edition 09 slate read. It is in both annotations as the FIRST of three distinct values the same page has served this desk, which is the evidence for the sentence that a byte length is a property of the fetch. No byte length from this register is printed in either body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "721",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF AN ERROR PAGE, not a figure about education. All three dead paths answer 404 at an identical 721 bytes, which is the evidence that one error document serves all three rather than three different absences. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "86",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — ONE OF THIS PUBLICATION'S OWN RULING NUMBERS. #86 clause 1, as amended by #134, is cited in the second annotation entry as the authority for the gendered forms used of the foundation's founder being only those the register prints. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "9,438",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A CHARACTER COUNT OF SERVED TEXT, not a figure about education. The 'Our Programmes' page at the 12-13 cell-2 reading, same extraction. Printed in neither body."
+    },
+    {
+      "slug": "2026-12-13-education-above-all-five-figures-two-clocks",
+      "token": "601,052",
+      "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the content run — A BYTE LENGTH OF SOMEBODY ELSE'S DOCUMENT, not a figure about education. The FIFTH reading of https://educationaboveall.org/, taken at this cell direct from this runner with a browser-shaped user agent and no archive in the loop, http 200, in order to check five quoted spans against the RAW bytes rather than against any desk's note of them. It is the fourth distinct value this one page has given this operation and the largest; its presence in the annotation is what makes the sentence 'the series neither settles nor runs in one direction' a reading rather than a conclusion. Printed in neither body."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

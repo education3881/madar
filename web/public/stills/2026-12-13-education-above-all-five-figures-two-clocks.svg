@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Five identical squares standing above a short ink rule with two strokes across it twelve months apart, four of the squares above one stroke and one above the other, and two orange rectangles of five strokes each, one above the squares and one below the rule, joined to nothing.">
+  <desc>A paper-cream page in ink with one warm kiln-orange accent, used twice. Across the middle runs one horizontal rule, 576 pixels, drawn to one scale from one origin at its left-hand end: 36 pixels to the month, sixteen months wide, with two months of plain rule left clear at each end. Two short strokes cross that rule, one for each of the two dates the register gives the five figures, and both cross it unbroken, 24 pixels above the rule and 24 below, the same above as below. They stand 432 pixels apart, which on this rule is twelve months. Above the rule stand five identical squares, 48 pixels on a side, one for each of the five figures the page gives a block of its own and dates. Four of them stand above the right-hand stroke, in two rows of two set 20 pixels apart in both directions, the block of four centred exactly on that stroke; one stands alone above the left-hand stroke, centred exactly on it. The five squares are identical because this drawing makes no claim about the figures themselves, only about which date each block carries. The lone square's lower edge and the lower edges of the two squares in the lower row lie on one line, 12 pixels above the tops of the two strokes. Above all of that, and again below all of it, stands an open rectangle outlined in the orange, 376 pixels wide and 56 high, each holding five short strokes of the same orange, 24 pixels tall and 75 apart, at the same five positions in both. Those two rectangles are the two places on the page that print all five figures together, and they are the only colour on the page. Neither touches the rule, neither has a stroke of its own on it, and nothing joins either to anything: the band of empty paper between the upper rectangle and the tops of the squares measures 72 pixels, and the band between the lower ends of the two strokes and the lower rectangle measures 72 pixels also, the same. Nothing is labelled and there are no numerals anywhere.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <rect x="412" y="84" width="376" height="56" fill="none" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="450" y1="100" x2="450" y2="124" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="525" y1="100" x2="525" y2="124" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="600" y1="100" x2="600" y2="124" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="675" y1="100" x2="675" y2="124" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="750" y1="100" x2="750" y2="124" stroke="#D94F2A" stroke-width="2.4"/>
+  <rect x="758" y="212" width="48" height="48" fill="none" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <rect x="826" y="212" width="48" height="48" fill="none" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <rect x="758" y="280" width="48" height="48" fill="none" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <rect x="826" y="280" width="48" height="48" fill="none" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <rect x="360" y="280" width="48" height="48" fill="none" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="312" y1="364" x2="888" y2="364" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="384" y1="340" x2="384" y2="388" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="816" y1="340" x2="816" y2="388" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <rect x="412" y="460" width="376" height="56" fill="none" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="450" y1="476" x2="450" y2="500" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="525" y1="476" x2="525" y2="500" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="600" y1="476" x2="600" y2="500" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="675" y1="476" x2="675" y2="500" stroke="#D94F2A" stroke-width="2.4"/>
+  <line x1="750" y1="476" x2="750" y2="500" stroke="#D94F2A" stroke-width="2.4"/>
+</svg>

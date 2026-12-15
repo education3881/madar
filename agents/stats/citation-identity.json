@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-14",
+ "observed": "2026-12-15",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -3077,6 +3077,53 @@
    "state": "confirmed"
   },
   {
+   "url": "https://education3881.github.io/madar/articles/2026-05-31-qatar-humanity-spark-strategy/",
+   "pieces": [
+    "2026-12-13-education-above-all-five-figures-two-clocks:en",
+    "2026-12-13-education-above-all-five-figures-two-clocks:ar"
+   ],
+   "observed": "2026-12-15",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:9961",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Qatar's humanity spark strategy",
+     "verdict": "absent"
+    },
+    {
+     "token": "grep -l country: Qatar",
+     "verdict": "absent"
+    },
+    {
+     "token": "web/src/lib/taxonomy.ts",
+     "verdict": "absent"
+    },
+    {
+     "token": "2026-11-26-pisa-2025-three-lists-of-risers",
+     "verdict": "absent"
+    },
+    {
+     "token": "browse/country/qatar",
+     "verdict": "absent"
+    },
+    {
+     "token": "استراتيجيّةُ شرارةِ الإنسانيّة في قطر",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "absent"
+  },
+  {
    "url": "https://education3881.github.io/madar/articles/2026-08-28-sierra-leone-sleic-outcomes/",
    "pieces": [
     "2026-12-12-sierra-leone-eight-counters-no-year:en",
@@ -3274,6 +3321,243 @@
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://educationaboveall.org/",
+   "pieces": [
+    "2026-12-13-education-above-all-five-figures-two-clocks:en",
+    "2026-12-13-education-above-all-five-figures-two-clocks:ar"
+   ],
+   "observed": "2026-12-15",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:11057",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Surpassing 14.8million+ Out of School Children 11,700 Scholarships Awarded Close 3.6 connected youth to economic opportu",
+     "verdict": "absent"
+    },
+    {
+     "token": "Our Impact 14.8million+ Out of School Children 3.6million+ Youth Economically Empowered 78 Countries 11,700 Scholarships",
+     "verdict": "absent"
+    },
+    {
+     "token": "in a child element with no whitespace anywhere between them, so the page serves",
+     "verdict": "absent"
+    },
+    {
+     "token": "carries a child element that is EMPTY, a slot for a scale word with no scale word in it; and the band's",
+     "verdict": "absent"
+    },
+    {
+     "token": "carry no child element at all. THIS ENTRY AND BOTH BODIES PRINTED",
+     "verdict": "absent"
+    },
+    {
+     "token": "Enabling Out of School Children to Access Quality Education",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "* As of Dec 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Scholarships Awarded",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "(as of Dec 31, 2025)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Youth Economically Empowered",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "A Foundation with a Global Reach",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Skills Training and Professional Development",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "As of December 31, 2024",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Education Above All Foundation, through its Educate A Child (EAC) programme and in collaboration with global partners, h",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Through its scholarship programme, Al Fakhoora has awarded 11,700 higher education scholarships (as of Dec 31, 2025)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Education Above All Foundation has worked across 78 countries in MENA, Africa, Asia, and Latin America, supporting out o",
+     "verdict": "absent"
+    },
+    {
+     "token": "Latin America</b>, supporting",
+     "verdict": "absent"
+    },
+    {
+     "token": "Al Fkahoora: 31,688 community stakeholders and educators were trained",
+     "verdict": "absent"
+    },
+    {
+     "token": "Innovation Development:  12,388 educators, caregivers, and government officials were trained",
+     "verdict": "absent"
+    },
+    {
+     "token": "Educate A Child: 2,650,676 educators, school administrators, and community members were trained",
+     "verdict": "absent"
+    },
+    {
+     "token": "Al Fkahoora : 31,688",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Innovation Development : 12,388",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Educate A Child : 2,650,676",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Al Fkahoora</a>:&nbsp;</strong>31,688",
+     "verdict": "absent"
+    },
+    {
+     "token": "Innovation Development</a>:</strong>&nbsp;&nbsp;12,388",
+     "verdict": "absent"
+    },
+    {
+     "token": "Educate A Child</a>:&nbsp;</strong>2,650,676",
+     "verdict": "absent"
+    },
+    {
+     "token": "في عنصرٍ ابنٍ بلا فراغٍ بينهما البتّة، فتخدمُ الصفحةُ",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "في الخلاصةِ يحملُ عنصرًا ابنًا فارغًا، مَوضعًا لكلمةِ مقياسٍ لا كلمةَ مقياسٍ فيه؛ و",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "في الشريطِ لا يحملان عنصرًا ابنًا أصلًا. وقد طبعت الحاشيةُ الإنجليزيّةُ والمتنانِ كلاهما",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://educationaboveall.org/our-programmes/",
+   "pieces": [
+    "2026-12-13-education-above-all-five-figures-two-clocks:en",
+    "2026-12-13-education-above-all-five-figures-two-clocks:ar"
+   ],
+   "observed": "2026-12-15",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:7486",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Our Programmes",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "https://educationaboveall.org/our-programmes/",
+     "verdict": "absent"
+    },
+    {
+     "token": "/educate-a-child/",
+     "verdict": "absent"
+    },
+    {
+     "token": "/publications/",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://educationinspection.blog.gov.uk/2026/06/12/what-you-need-to-know-about-the-september-2026-updates-to-education-inspections/",
@@ -10007,6 +10291,99 @@
    "note": "",
    "ctype": "application/pdf",
    "state": "unreadable-format"
+  },
+  {
+   "url": "https://www.educationaboveall.org/about-eaa/who-we-are",
+   "pieces": [
+    "2026-12-13-education-above-all-five-figures-two-clocks:en",
+    "2026-12-13-education-above-all-five-figures-two-clocks:ar"
+   ],
+   "observed": "2026-12-15",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:10000",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "https://educationaboveall.org/about-eaa/",
+     "verdict": "absent"
+    },
+    {
+     "token": "location: https://www.educationaboveall.org/about-eaa",
+     "verdict": "absent"
+    },
+    {
+     "token": "location: https://www.educationaboveall.org/about-eaa/who-we-are",
+     "verdict": "absent"
+    },
+    {
+     "token": "former First Lady",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "to enrol 10 million OOSC",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "EAA is the brainchild of our founder Her Highness Sheikha Moza bint Nasser, the former First Lady of the State of Qatar,",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Her Highness Sheikha Moza bint Nasser had a simple yet powerful vision, to enrol 10 million OOSC through a strong partne",
+     "verdict": "absent"
+    },
+    {
+     "token": "Out of School Children",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Educate A Child (EAC)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Education Above All (EAA)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "the three pages",
+     "verdict": "absent"
+    },
+    {
+     "token": "الصفحاتُ الثلاث",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://www.educationoutcomesfund.org/insight/challenge-accepted",

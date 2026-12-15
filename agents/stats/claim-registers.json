@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-14",
+ "observed": "2026-12-15",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -848,6 +848,18 @@
    "state": "ours-git-archived"
   },
   {
+   "url": "https://education3881.github.io/madar/articles/2026-05-31-qatar-humanity-spark-strategy/",
+   "pieces": [
+    "2026-12-13-education-above-all-five-figures-two-clocks:en",
+    "2026-12-13-education-above-all-five-figures-two-clocks:ar"
+   ],
+   "observed": "2026-12-15",
+   "archived": true,
+   "snapshot": "2026-12-04",
+   "archive_note": "200",
+   "state": "ours-git-archived"
+  },
+  {
    "url": "https://education3881.github.io/madar/articles/2026-08-28-sierra-leone-sleic-outcomes/",
    "pieces": [
     "2026-12-12-sierra-leone-eight-counters-no-year:en",
@@ -923,6 +935,30 @@
    "origin": 200,
    "origin_note": "HEAD",
    "state": "ours-git-archived"
+  },
+  {
+   "url": "https://educationaboveall.org/",
+   "pieces": [
+    "2026-12-13-education-above-all-five-figures-two-clocks:en",
+    "2026-12-13-education-above-all-five-figures-two-clocks:ar"
+   ],
+   "observed": "2026-12-15",
+   "archived": true,
+   "snapshot": "2026-12-07",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://educationaboveall.org/our-programmes/",
+   "pieces": [
+    "2026-12-13-education-above-all-five-figures-two-clocks:en",
+    "2026-12-13-education-above-all-five-figures-two-clocks:ar"
+   ],
+   "observed": "2026-12-15",
+   "archived": true,
+   "snapshot": "2026-07-28",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://educationinspection.blog.gov.uk/2026/06/12/what-you-need-to-know-about-the-september-2026-updates-to-education-inspections/",
@@ -3632,6 +3668,18 @@
    "observed": "2026-11-27",
    "archived": true,
    "snapshot": "2026-07-11",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.educationaboveall.org/about-eaa/who-we-are",
+   "pieces": [
+    "2026-12-13-education-above-all-five-figures-two-clocks:en",
+    "2026-12-13-education-above-all-five-figures-two-clocks:ar"
+   ],
+   "observed": "2026-12-15",
+   "archived": true,
+   "snapshot": "2026-11-15",
    "archive_note": "200",
    "state": "archived"
   },
