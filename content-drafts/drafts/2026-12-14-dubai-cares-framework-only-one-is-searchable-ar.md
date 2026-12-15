@@ -16,7 +16,7 @@ their hands. A section order is an argument about who is being addressed.*
 **AND THE ARABIC CAN QUOTE THIS REGISTER AS ITS OWN, WHICH THE ENGLISH EDITION CANNOT.** Dubai Cares
 publishes in Arabic; its Arabic register was read direct at this cell. So guillemets appear in this body
 where no Arabic edition of a register existed to be quoted in row 4 of this edition — **«دبي العطاء»,
-«الدكتور طارق محمد القرق», «وقبل سبعة عشر عاماً»** are the organisation's own Arabic, read on
+«الدكتور طارق محمد القرق», «وقبل سبعة عشر عاماً»** are the organisation's own Arabic, read on
 `https://www.dubaicares.ae/ar/about/` on 2026-12-14, and they are in guillemets because they ARE
 quotations. *Every Latin code span in this body is an English register's bytes; every guillemet is an
 Arabic register's.*
@@ -36,6 +36,8 @@ AR prose words 1,099 against the EN's 1,373, ratio 0.800 — corpus median 0.794
   pairs, min 0.721, max 0.961, all four read with ONE instrument at this cell
 ASCII digits in this desk's Arabic prose: 0, counted · Arabic-Indic digits inside quoted spans: 0, counted
 ```
+
+**CELL 5, 2026-12-15: the word-count line above is SUPERSEDED and the three count lines below it are CONFIRMED.** Re-derived with one instrument at the gate on the same ruler: AR body prose **1,156** against the EN's **1,427**, ratio **0.810**, inside a band of **74** served pairs (min 0.733, median 0.806, max 0.981). Both absolutes moved because this cell's four repairs added prose to both editions, and the band moved because a pair shipped on 12-14. The title (53), the dek (173), the seven guillemets, the zero ASCII digits and the zero Arabic-Indic digits inside quoted spans all reproduced to the digit. *A later cell must not copy the superseded pair into a served channel.* Gate: `content-drafts/verdicts/ar/2026-12-15-dubai-cares-framework-only-one-is-searchable-arabic-gate.md`.
 
 **Title:** إطارٌ واحدٌ بلغتين، وواحدةٌ منهما فقط يمكن البحث فيها
 
@@ -88,10 +90,18 @@ ASCII digits in this desk's Arabic prose: 0, counted · Arabic-Indic digits insi
 
 واثنان من ثلاثةِ العربيِّ هما الوجهان العربيّان، وهما خريطتان كاملتان:
 
-| | رموزٌ مسمّاة | أسماءُ حروفٍ عربيّة | منها **موضعيّة** |
+| | رموزٌ مسمّاة | منها أسماءُ حروفٍ عربيّة | منها **موضعيّة** |
 |---|---:|---:|---:|
-| الوجهُ العربيُّ الأكبر | ١٢١ | ١١٦ | **٧٦** |
-| الوجهُ العربيُّ الأصغر | ٩١ | ٨٩ | **٦٣** |
+| الوجهُ العربيُّ الأكبر | ١٢١ | **١٢١** | **٨٢** |
+| الوجهُ العربيُّ الأصغر | ٩١ | **٩١** | **٦٥** |
+
+**وكلُّ رمزٍ في الخريطتين يسمّي حرفًا عربيًّا. ليس فيهما شيءٌ سواه.** ويُذكَرُ العمودُ الأوسطُ لأنّ
+العدَّ يلزمُه أن يقولَ ما الذي عدَّه: **ستّةٌ من الأسماءِ المئتَين واثني عشرَ تخرجُ عن العُرفِ الذي
+تلتزمُه المئتان والستّة الباقية**، فالبحثُ عن سلسلةِ `arabic` يخالفُ قراءةَ الأسماء. اثنان لا يحملانِ
+نهايةَ `arabic` أصلًا، `alefwithfathatanfinal` و`alefwithfathatanisolated`. وثلاثةٌ تقفُ عند ثلاثين
+محرفًا بالتمام، `lamalefhamzaaboveisolatedarabi` و`lamalefhamzabelowisolatedarabi` و
+`lamalefmaddaaboveisolatedarabi`. وواحدٌ يحملُ حرفًا كبيرًا زائدًا، `lamalefhamzaabovefinalarabicX`.
+*فالملفُّ الذي لا يستطيعُ قارئٌ أن يبحثَ فيه يخطئُ أيضًا في هجاءِ ستّةٍ من أسماءِ رسومِه هو.*
 
 وأوّلُ ستّةِ رموزٍ في الأكبر: `seeninitialarabic`، `ainfinalarabic`، `sadarabic`، `beharabic`،
 `wawarabic`، `lamalefhamzabelowisolatedarabi`. وأوّلُ ستّةٍ في الأصغر: `behmedialarabic`،
@@ -109,7 +119,7 @@ ASCII digits in this desk's Arabic prose: 0, counted · Arabic-Indic digits insi
 
 **وفكُّ الترميزِ احتاجَ خطوةً لا تؤدّيها أداةُ قارئٍ البتّة.** فالأسماءُ تدلُّ على الموضع:
 `behmedialarabic` و`behinitialarabic` و`behfinalarabic` ثلاثةُ أسماءٍ لحرفٍ واحدٍ في ثلاثةِ مواضع، وهجاءُ
-العربيّةِ المعتادُ له اسمٌ واحد. **ومن رموزِ الوجهين المسمّاةِ البالغةِ ٢٠٥، ١٣٩ موضعيّة**، فأيُّ شيءٍ
+العربيّةِ المعتادُ له اسمٌ واحد. **ومن رموزِ الوجهين المسمّاةِ البالغةِ ٢١٢، ١٤٧ موضعيّة**، فأيُّ شيءٍ
 تستخرجُه أداةٌ من هذا الملفِّ فهو مهجوٌّ بالأشكال، والبحثُ عن الهجاءِ المعتادِ لأيِّ كلمةٍ فيه لا
 يُطابِق. ولقراءةِ الكلمتين أعلاه، كان على هذا المكتبِ أن يَردَّ كلَّ أسرةٍ من الأسماءِ الموضعيّةِ إلى
 حرفِها الواحدِ يدًا.
@@ -182,7 +192,7 @@ the RewirEd Summit and the Transforming Education Summit (TES)`. فالإطار�
 
 رسالةُ الرئيسِ التنفيذيِّ على تلك الصفحةِ تقولُ إنّ المؤسّسةَ بدأَت `Seventeen years ago`، وبعدَ إحدى
 وستّينَ كلمةً، **في الفقرةِ التالية**، تقولُ `For the past 18 years, Dubai Cares ... has been delivering
-programs`. **والطبعةُ العربيّةُ تحملُ الزوجَ نفسَه بكلماتِها هي**: «وقبل سبعة عشر عاماً» ثمّ، بعدَ ستٍّ
+programs`. **والطبعةُ العربيّةُ تحملُ الزوجَ نفسَه بكلماتِها هي**: «وقبل سبعة عشر عاماً» ثمّ، بعدَ اثنتَين
 وخمسينَ كلمةً وفقرةٍ واحدةٍ أيضًا، «على مدى السنوات الثمانية عشرة الماضية». **والصفحةُ الإنجليزيّةُ
 تذكرُ مبتدأَها مرّتين، كلتاهما ٢٠٠٧؛ والعربيّةُ تذكرُه مرّةً واحدة**، «سبتمبر2007» بلا فراغٍ بينَ الشهرِ
 والسنةِ في بايتاتِها هي. يُسجَّلُ هذا ولا يُبنى عليه شيء.
@@ -208,7 +218,7 @@ of row 4 of this edition, where the register was English-language throughout and
 Counted here: «دبي العطاء» (the organisation's own name, on its own Arabic front page **7 times** and its
 Arabic About page **45**, read 2026-12-14, so #28b is CONFIRMED and not provisional), «الدكتور طارق محمد
 القرق», «تم تعيين سعادة الدكتور طارق محمد القرق رئيساً تنفيذياً لدبي العطاء في عام 2009، ونائب رئيس مجلس
-إدارة المؤسسة في يوليو 2021», «وقبل سبعة عشر عاماً», «على مدى السنوات الثمانية عشرة الماضية», «سبتمبر2007».
+إدارة المؤسسة في يوليو 2021», «وقبل سبعة عشر عاماً», «على مدى السنوات الثمانية عشرة الماضية», «سبتمبر2007».
 **Each was located in BOTH channels — the served text and the raw bytes — before being quoted**, which is
 this run's own lesson of four hours earlier: a tag-stripper that joins element boundaries with a space
 manufactures whitespace the document does not contain. `سبتمبر2007` carries no space **in the raw bytes**,
