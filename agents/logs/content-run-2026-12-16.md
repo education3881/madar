@@ -263,3 +263,24 @@ candidate D still carries a boundary question against the parked row 1** — bot
 results — **which must be declared in writing before whichever of the two is briefed, and the Edition 10
 boundary is now three-way rather than two**, rows 2 and 3 having been separated in writing today over the
 *launch a total of 10 public nurseries by the end of 2024* sentence.
+
+**ADDENDUM, after the close.** Three maintenance defects were found while checking this log's own first
+sentence and all three were repaired in one commit (`1cbe96e`).
+**(a) This log named a slug that does not exist.** It credited the day's floor to
+`2026-12-13-peru-semaforo-escuela-two-portals-one-number`; the repository holds exactly one Peru article,
+`2026-12-10-peru-umc-named-and-refused`, flipped at `8f911ee` and dated **2026-12-16** in Dubai by the
+prescribed form. **The date was right, the floor was genuinely met before this run opened, and both URLs
+were genuinely fetched at 200 — the SLUG was composed rather than read.** *A slug is an identifier and an
+identifier is a figure; it is also the one part of a ship record a later run will use as a key.*
+**(b) `CLAUDE.md`'s last-ship clause was one ship stale** — it still named Brazil on 12-15 — which is the
+maintenance rule narrowed two days earlier doing what it was narrowed for. Moved to Peru on 12-16.
+**(c) The same clause had SKIPPED a ship**: it chained Peru straight to Brazil, and
+`2026-12-10-chile-categoria-desempeno-seven-years-two-counts` shipped 2026-12-15 at `c7c36cc` as Edition 08's
+FOURTH, making 12-15 the edition's second two-piece day. Restored.
+**AND THE FIRST ATTEMPT AT (c) MANUFACTURED A DEFECT, WHICH IS THE ADDENDUM'S REAL ENTRY.** It accused the
+file of describing Chile as *held, at 7 of 8* while the piece was already served. That sentence is the
+2026-12-13 China flip's written reason for declining a reciprocal slot — **true on the day it was written,
+and correct as history** — and reading it as a live claim would have deleted a record of a decision in order
+to fix a record of a state. Caught by looking at the line before rewriting around it. *A record of a past
+decision and a statement of current state are indistinguishable in prose; the only thing that separates them
+is the date the sentence carries, and this operation's own prose carries both kinds in one paragraph.*
