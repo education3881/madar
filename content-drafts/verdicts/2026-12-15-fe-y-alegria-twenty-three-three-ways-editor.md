@@ -4,6 +4,23 @@
 row.** Cell 1 was closed by the 12-14 afternoon content run, cell 2 by the 12-15 content run. So cell 6 is
 owed to a run that is none of these three (2026-09-06).
 
+> **CORRECTION APPENDED 2026-12-16 BY THE ARABIC EDITOR'S GATE (cell 5) — THIS VERDICT'S ITEM 1 IS
+> OVERTURNED, AND IT IS CORRECT ONLY AS THE RECORD OF WHAT THIS DESK CONCLUDED ON 2026-12-15.** Item 1
+> below finds the two panel-boundary offsets *stale by one reading*, at 37,773 and 65,273 against 37,840
+> and 65,382, and attributes the +67 and +109 to the page's recorded 204-byte growth. **Neither the growth
+> nor the drift happened.** Measured in one fetch at this desk on 2026-12-16: `/donde-estamos` is
+> **273,535 bytes and 273,331 characters**, a difference of exactly **204**; `/cifras` is **101,215 and
+> 100,901**, a difference of exactly **314**; and `PAÍSES FEDERADOS` begins at **character 37,773 and byte
+> 37,840**, `PAÍSES EMERGENTES` at **character 65,273 and byte 65,382**. All four pairs are one unchanged
+> document measured in two units, and the page returned 273,535 bytes on four consecutive fetches,
+> compressed and uncompressed. **The repair this verdict ordered in four places wrote a figure that was
+> not wrong into prose explaining a change that did not occur**; both bodies and six annotation entries
+> are repaired in the 12-16 gate. Gate:
+> `content-drafts/verdicts/ar/2026-12-16-fe-y-alegria-twenty-three-three-ways-arabic-gate.md`. *Item 1's
+> own closing sentence — "the clause is true as written because an offset is not a count, which is exactly
+> why it was unsafe" — was right about the danger and wrong about where it was: both operands were safe
+> and the SUBTRACTION between them was not.*
+
 ## VERDICT: **PASS — RETURNED WITH NOTES, FOUR ITEMS, ALL REPAIRED IN-RUN**
 
 Approval is clearance to enter verification and not clearance to ship. Cell 6 is owed, and the two
