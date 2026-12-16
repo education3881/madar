@@ -71,6 +71,12 @@ This one does carry measurements:
 
 > To date, 94 percent of participating children have achieved targeted Arabic-language readiness levels. Developmental screenings have also helped identify children requiring additional support, with 76 percent demonstrating measurable progress following intervention.
 
+It carries a price, and it is the most usable figure at either address. Eligible families *will be able to
+enroll their children for a nominal fee of AED800 per month, with exemptions for low-income families
+registered with the Social Support Authority, children requiring additional support, the fifth child in
+families with five or more children, and children of working mothers who do not have domestic help.* The 2023
+announcement names no fee at all.
+
 And a commitment about staffing: *as the network grows, ADEK aims to create more than 1,000 additional opportunities for Emirati women.*
 
 It names nobody, and this was counted in both editions rather than in one. The strings `Musallam` and `Sara` occur zero times in the served text of the English item; `معالي`, `سارة`, `مسلم`, `وزيرة` and `قالت` occur zero times in the Arabic. The 2023 item quotes a minister by name and post in both of its editions; the 2026 item quotes the department in both of its own.
@@ -109,7 +115,15 @@ The Arabic twin of the 2026 item carries both figures, once each, in a single se
 
 The same thing happens to the one percentage in the 2023 item. The English reads *Children who benefit from a quality early education show 70% improvement in their language, math and social skills.* The Arabic reads *يسجّل الطلبة الملتحقون بالتعليم المبكر تحسناً بنسبة تصل إلى 70% في أدائهم في مواد اللغة والرياضيات* — an improvement **of up to** 70 per cent, which is a ceiling where the English states a result.
 
-The three percentages above are every percentage the two articles print in English, enumerated rather than sampled: one in the 2023 item and two in the 2026 one. All three are hedged in the register's Arabic edition and unhedged in its English one, and the hedge runs the same way every time. This publication's rule is that a hedge in a source's citation must appear in the sentence that uses it. The hedges are in this register; they are in one of its two editions; and a reader of the English is not told that the department's own Arabic calls the same 94 per cent preliminary.
+The three percentages above are every percentage the two articles print in English, enumerated rather than sampled: one in the 2023 item and two in the 2026 one. All three are hedged in the register's Arabic edition and unhedged in its English one, and the hedge runs the same way every time.
+
+**The figures themselves agree, and that is the control.** Every quantity the two articles print appears in
+both of their editions with the same value: 10 nurseries, 4,000 seats, a first intake of 2,000, three months
+to four years, 10,000 children over five years and 32,000 over ten in the 2023 pair; 12,000 seats by 2029,
+ages two to four, three phases, 94, 76, the 800-dirham fee and more than 1,000 opportunities in the 2026
+pair. **The register translates its numbers exactly and its hedges not at all.** So the divergence is not a
+translation that drifted; it is a difference in what each edition is willing to claim with the same number in
+its hand. This publication's rule is that a hedge in a source's citation must appear in the sentence that uses it. The hedges are in this register; they are in one of its two editions; and a reader of the English is not told that the department's own Arabic calls the same 94 per cent preliminary.
 
 The minister's name is the fourth place the two editions differ, and the difference is a whole word. The English prints *Sara Musallam*; the Arabic prints `سارة عوض مسلم`, three names where the English gives two. The register authorises its own Arabic rendering, so this publication does not have to choose one.
 
@@ -232,3 +246,34 @@ of 1 or more and **22** with a margin of 1 or more after held-draft demand. Thir
 neither — it is, exactly, the number of **held drafts on disk**, which is a different population wearing the
 same numeral. *No body prints any of these figures; the defect is in a hand-off and is corrected in a
 hand-off.* *Cell 8 re-prices from disk again; several rows ship before this row's window opens.*
+
+---
+
+## Addendum at cell 4, 2026-12-16, the same run as cell 3
+
+**TWO THINGS WENT INTO THIS BODY AT CELL 4 AND BOTH CAME OUT OF COMPOSING THE ARABIC.**
+
+1. **The 2026 item carries a PRICE and this body had skipped it** — `AED800` a month with four named
+   exemption categories, asserted literal against the served text, once. It is the most usable figure at
+   either address and the 2023 announcement names no fee at all. *A section headed `This one does carry
+   measurements` that lists two percentages and omits the one number a parent would act on is a sample
+   presented as an inventory.*
+2. **The figures agree and that is the CONTROL for the hedge finding.** Every quantity the two articles print
+   appears in both of their editions with the same value — enumerated, twenty-one of them, each checked for an
+   Arabic counterpart. **So the register translates its numbers exactly and its hedges not at all**, which
+   makes the divergence a difference in what each edition will claim and not a translation that drifted. The
+   body now says so, and the hedge section is stronger for having a control under it.
+
+**THE ARABIC EDITION'S OWN MEASUREMENTS.** 1,734 prose words against this body's 2,269, **ratio 0.764** —
+and that number was corrected inside the cell. The composition first measured **0.707**, which is **below the
+minimum of the 76 approved pairs on disk** (min 0.726, p10 0.753, median 0.798), so the thinness was a defect
+rather than a style. Two paragraphs of substance were added, not padding: the index's own size, which the
+Arabic argued from without ever introducing, and the one observation only a bilingual publication can make —
+that both of Madār's readers are told the hedge and the register's English reader is not. Tashkeel **40.4 per
+100 words**, below the corpus p75 of 54.3. Guillemets **34/34** balanced in the body, every pair a register
+span. **Sixteen Arabic spans asserted literal in the served text, each exactly once; two of the sixteen are
+literal in the served text and NOT in the raw bytes**, because the register writes their quotation marks as
+`&quot;`, and both are declared in their own annotations — the same class the English annotations already
+declare for `&rsquo;`. **Seven tatweel characters are carried unchanged in the Arabic body**, three of them
+inside the minister's own quotation, which is what the cell-3 verdict demanded of this cell.
+
