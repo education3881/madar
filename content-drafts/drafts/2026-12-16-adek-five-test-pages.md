@@ -58,6 +58,21 @@ sources:
     publisher: "Department of Education and Knowledge (ADEK), Abu Dhabi"
     read: "2026-12-16"
     note: "The address behind the word Nurseries on /en/Sitemap. Fetched direct on 2026-12-16: http 302, 194 bytes transferred, 35 characters of served text, its own <title> Object moved, its body reading 'Object moved to here.' with the link pointing at https://www.adek.gov.ae:443/en/Education-System/NurseriesTest/Nurseries-About — the explicit :443 is the register's own. Followed with one redirect, the chain ends at http 200, 128,192 bytes, 2,318 characters of served text, <title> Nurseries. This address is NOT declared in the sitemap; only its five children are."
+  - title: "The five NurseriesTest addresses in Arabic"
+    url: "https://www.adek.gov.ae/ar-AE/Education-System/NurseriesTest/Nurseries-About"
+    publisher: "Department of Education and Knowledge (ADEK), Abu Dhabi"
+    read: "2026-12-16"
+    note: "All five Arabic twins fetched direct at cell 3 on 2026-12-16, all http 200: Nurseries-About 129,138 bytes and 1,650 served characters, Private-Nurseries 129,228 and 1,671, Public-Nurseries 129,222 and 1,671, Early-Education-Policies 130,588 and 1,946, Open-a-Nursery 130,641 and 2,066. Each carries a DIFFERENT <title>, and each is the page's own name: معلومات عنا, دور الحضانة الخاصة, دور الحضانة العامة, سياسات التعليم المبكر, افتتاح حضانة. The five English twins all carry the <title> Nurseries. Ten probes drawn from the real Arabic nursery page were searched for in each of the five and NONE of the five answers to any of them, while the real page answers to seven; three of the five therefore serve no nursery prose at all. Private-Nurseries and Public-Nurseries differ from one another in exactly three characters, خاص for عام, in the title, the heading and the breadcrumb, and are otherwise identical. The only figure in either of the two that carry a paragraph is 60 % of the UAE's GDP, on Open-a-Nursery, which agrees with its English twin and with the real page."
+  - title: "خريطة الموقع — the Arabic site map, and the address behind دور الحضانة"
+    url: "https://www.adek.gov.ae/ar-AE/Sitemap"
+    publisher: "Department of Education and Knowledge (ADEK), Abu Dhabi"
+    read: "2026-12-16"
+    note: "http 200, 130,914 bytes transferred, 1,972 characters of served text. The string NurseriesTest occurs ZERO times in its served text and ONCE in its raw bytes, as the href behind the visible words دور الحضانة in its Education System section. That address answers http 302 in 197 bytes, moving to https://www.adek.gov.ae:443/ar-AE/Education-System/NurseriesTest/Nurseries-About. Both site maps also carry a SECOND nursery link, in the global footer under Useful Links, pointing at the real /Education-System/Nurseries address in each language; on the English page the two hrefs sit 6,887 bytes apart and the test one comes first."
+  - title: "الحضانات — the real Arabic nursery page"
+    url: "https://www.adek.gov.ae/ar-AE/Education-System/Nurseries"
+    publisher: "Department of Education and Knowledge (ADEK), Abu Dhabi"
+    read: "2026-12-16"
+    note: "http 200, 136,505 bytes transferred, 4,564 characters of served text, its own <title> الحضانات. Fetched at cell 3 as the control for the five Arabic twins: it carries the Arabic prose the test tree does not."
   - title: "Higher Education Authorization"
     url: "https://www.adek.gov.ae/en/Education-System/Higher-Education/Licensing-and-Accreditation-test"
     publisher: "Department of Education and Knowledge (ADEK), Abu Dhabi"
@@ -65,7 +80,7 @@ sources:
     note: "http 200, 130,935 bytes transferred, 4,035 characters of served text. Its path ends in -test and its own <title> is Higher Education Authorization. Indexed at <lastmod> 2022-07-18 in both editions. Fetched because the path looked like scaffolding; it is a working page, and this desk's own count of scaffolding paths was corrected by reading it."
 ---
 
-Abu Dhabi's Department of Education and Knowledge publishes a machine-readable index of its own website. It is one file, `sitemap.xml`, it answers any reader directly, and on 16 December 2026 it declared **347 addresses** — 171 in English, 170 in Arabic, and two for the two front pages. Every entry carries a date. None is missing one.
+Abu Dhabi's Department of Education and Knowledge publishes a machine-readable index of its own website. It is one file, `sitemap.xml`, it answers any reader directly, and on 16 December 2026 it held **347 `<url>` entries** naming **343 distinct addresses** — 171 in English, 170 in Arabic, and two for the two front pages. The four entries that are not a new address are two news items declared twice each, once per edition. Every entry carries a date. None is missing one.
 
 Five of those addresses sit under a folder whose name is `NurseriesTest`.
 
@@ -78,6 +93,41 @@ The first guess about a folder called `NurseriesTest` is that it holds empty she
 `Public-Nurseries` serves the department's account of Al Ghad Nurseries — free childcare for Emirati children aged three months to four years, the list of documents a parent must bring, the four registration criteria, the catchment-area rule and the priority given to working mothers. `Private-Nurseries` serves the sentence *There are more than 200 private nurseries in Abu Dhabi, offering a range of 4+ curricula tailored for kids aged 0 to 4 years.* `Open-a-Nursery` serves an invitation to investors. `Early-Education-Policies` serves a paragraph about inclusive and flexible policy. `Nurseries-About` serves the department's statement of its own role.
 
 The department's real nursery page, at `/en/Education-System/Nurseries`, serves **5,225** characters, and they are the same four sections assembled into one document. The test tree is that page taken apart and given a left-hand navigation: *About, Private Nurseries, Public Nurseries, Early Education Policies, Open a Nursery*. A reader who arrives at any of the five sees the department's own prose, correctly, under the department's own title, at an address whose folder is named for a test.
+
+That was checked rather than eyeballed, in two ways. **Every numeral run on all five test pages also appears on the real page, and none disagrees with it**: the real page carries eighteen figures the test tree does not — the sizes and dates of the policy documents it links — and the test tree carries none the real page lacks. And of the **nineteen sentences** longer than forty characters across the five, **eighteen are verbatim on the real page.**
+
+The nineteenth is the exception, and it is one sentence on `Nurseries-About`:
+
+> ADEK’s main role is to develop the education system in Abu Dhabi, and promote a culture of creativity, sustainability and excellence, with a focus on developing human, social and economic capabilities.
+
+That sentence is not on `/en/Education-System/Nurseries`. Whether it is somewhere else in the register was not measured here. What can be said is that the test tree is not a strict subset of the page it shadows: one statement of what the department is for is served inside it and not on the page a reader reaches by the declared route.
+
+## The same five addresses in Arabic
+
+The index declares an `/ar-AE/` twin for each of the five, at the same date, and this cell fetched all five. **They are not the same pages, and the difference runs against the finding above rather than with it.**
+
+The English five all carry the `<title>` **`Nurseries`**, which is what makes them hard to tell from the page they shadow. The Arabic five carry **five different titles, and each one is the page's own real name**: `معلومات عنا`, `دور الحضانة الخاصة`, `دور الحضانة العامة`, `سياسات التعليم المبكر` and `افتتاح حضانة`. The real Arabic nursery page is `الحضانات`. An Arabic reader is told where they are. An English reader is not.
+
+What the Arabic twins do not carry is the prose.
+
+| Arabic twin | Served characters | Nursery prose |
+|---|---|---|
+| `Nurseries-About` | 1,650 | none |
+| `Private-Nurseries` | 1,671 | none |
+| `Public-Nurseries` | 1,671 | none |
+| `Early-Education-Policies` | 1,946 | one paragraph |
+| `Open-a-Nursery` | 2,066 | one paragraph |
+| `/ar-AE/Education-System/Nurseries` (the real page) | 4,564 | all of it |
+
+Three of the five serve nothing but the department's own furniture — the feedback widget, the menu, the
+breadcrumb, the left-hand navigation, the emergency numbers and the footer. Ten probes taken from the real
+Arabic nursery page were looked for in each of the five; the real page answers to seven of them and **not one
+of the five test twins answers to any.** `Private-Nurseries` and `Public-Nurseries` serve **1,671** characters
+each and differ from one another in **three characters**: `خاص` becomes `عام`, three times, in the title, the heading
+and the breadcrumb. Everything else in the two documents is identical.
+
+The two that do carry a paragraph carry one each, and the only figure between them is **60 %** of the UAE's
+GDP on `Open-a-Nursery`, which agrees with its English twin and with the real page.
 
 ## The sentence both of them carry
 
@@ -105,6 +155,26 @@ That address answers **302**, in a 194-byte document whose title is *Object move
 
 So the department's own site map, the one built for people rather than crawlers, does not merely fail to distinguish the test tree from the real one. **It sends a reader into the test tree in a single redirect**, and the page they arrive at is titled like the page they asked for. The real nursery page, at `/en/Education-System/Nurseries`, is declared in the index and is not what that link reaches.
 
+The real address is on that page, and saying where is the honest version of the sentence above. It is in the
+**global footer**, under *Useful Links → Education*, which every page of the register carries and which is not
+part of the site map's own body. So the page offers two nursery doors, 6,887 bytes apart in its markup, with
+visible text a reader has no way to tell apart — *Nurseries* in the site map's Education System section, which
+goes to the test tree, and *Nurseries* in the footer, which goes to the real page. The one in the body of the
+document is the test one, and it comes first.
+
+**The Arabic site map routes the same way, and the page it lands on is one of the three with no nursery prose
+in it.** `/ar-AE/Sitemap` answers 200 at 130,914 bytes and 1,972 served characters, and its Education System
+section shows `دور الحضانة` behind the same `/Education-System/NurseriesTest` address, which answers **302** in
+**197 bytes** and moves to `/ar-AE/Education-System/NurseriesTest/Nurseries-About`. That is the 1,650-character
+page whose nursery content is nothing. Its footer carries `الحضانات` pointing at the real
+`/ar-AE/Education-System/Nurseries`, exactly as the English does.
+
+**So the two editions fail in opposite directions.** An English reader who follows the site map arrives at the
+department's real prose about who may enrol a child, under the right title, at an address named for a test. An
+Arabic reader who follows the same link arrives at a page with no prose about nurseries at all, correctly
+titled `معلومات عنا`. One reader gets the right answer from the wrong place; the other gets no answer and is told
+plainly where they are.
+
 The hand-made site map carries a date of **23 March 2020** in English and **18 September 2019** in Arabic. The folder it points into is dated **6 August 2026**. Whatever the link meant when it was written, it was written more than six years before the thing it now resolves to.
 
 ## What else the index declares
@@ -127,7 +197,12 @@ Those two dates are `<lastmod>` values, which is a statement about when a file w
 
 The index is accurate about itself. It declares what the server serves, it dates every entry, and it is reachable. Of the 170 paths it lists in both languages, **55** carry a different date in English than in Arabic, which is a separate measurement and a separate question.
 
-What the index does not do is distinguish. A folder named for a test, a page called `Health Check Page`, an error page and the registration requirements for a nursery place all appear in it as one kind of thing. The department's own human-readable site map looks like it draws the distinction — it shows the word `Nurseries` once and no folder name at all — and the address behind that word is the folder. A reader cannot see the difference from the page, and the crawler that can see it is the one being told.
+What the index does not do is distinguish. A folder named for a test, a page called `Health Check Page`, an error page and the registration requirements for a nursery place all appear in it as one kind of thing. The department's own human-readable site map looks like it draws the distinction — in its own body it shows the word `Nurseries` once and no folder name at all — and the address behind that word is the folder. A reader cannot see the difference from the page, and the crawler that can see it is the one being told.
+
+The two editions do not fail together, and that is the last measurement in this piece rather than a reading of
+it. The English test pages are indistinguishable from the real page and serve its prose. The Arabic test pages
+are plainly labelled and serve almost none of it. **Whatever these five addresses were built to test, the test
+was not finished in both languages**, and the index that declares them says the same thing about all ten.
 
 Nothing here says why the five pages are published, or why the site map points at them. The department has not been asked, and neither index explains itself. What can be said is narrower and is enough: the five addresses are declared, they answer, they serve the department's real prose about who may enrol a child in Abu Dhabi, they are titled like the page they duplicate, and **the one index written for a reader is the one that leads there.**
 
@@ -148,9 +223,31 @@ Nothing here says why the five pages are published, or why the site map points a
 **Open question 4 is answered, and the answer INVERTED the piece's closing sentence and its title an hour before this cell closed.** The brief's hypothesis was that the generated XML declares the test paths and the hand-made page does not — *the piece's cleanest possible sentence*. It is half true and the other half is better: the string occurs **zero** times in `/en/Sitemap`'s served text and **once** in its raw bytes, as the `href` of the link whose visible text is `Nurseries`. **That address 302s, in 194 bytes titled `Object moved`, to `/en/Education-System/NurseriesTest/Nurseries-About`, which answers 200 at 128,192 bytes titled `Nurseries`.** So the site map does not omit the test tree; it is the route into it. **The title changed a second time at this cell** — from *a site map that names none of them* to *the site map that sends you there* — and the body's last line went from an absence to a direction.
 *The assertion that found it is the one this run had already paid for once: check a quoted span against the RAW served bytes and not against tag-stripped text. The stripped reading said zero and was correct about the reader's eye; the raw reading said one and was correct about where the link goes. #163 in both directions inside one measurement — an instrument blind to attributes cannot see an href, and the earlier sentence was built on exactly that blindness.*
 
-**Open question 3 is answered from the index as a segment match: all five test paths have an `/ar-AE/` twin, dated identically.** None of the five Arabic twins was fetched. The body says the index declares them and claims nothing about what they serve.
+**Open question 3 was answered at cell 2 from the index as a segment match — all five test paths have an `/ar-AE/` twin, dated identically — and the five were NOT fetched then. They were fetched at cell 3**, and what they serve is in the body and in a source entry of its own. *The cell-2 restraint was correct and it was also the whole exposure: a twin declared at the same date was the strongest thing the index could say, and the index was wrong about everything a reader would care about.*
 
-**Still open for cell 3 or 6.** Whether any of the five test pages differs from its real counterpart in a figure, which needs a span-by-span comparison this cell did not do — `Private-Nurseries` is 1,970 characters against a section of the real page that looks identical, and *looks identical* is not a measurement. And whether the Arabic twins serve the same prose, which is one fetch each.
+**A FOURTH FIGURE WAS CORRECTED AT CELL 3, in the body's own opening sentence.** It read *it declared **347 addresses** — 171 in English, 170 in Arabic, and two for the two front pages*, and those three parts sum to **343**, not 347. The 347 is the count of `<url>` ENTRIES and the breakdown is the count of DISTINCT addresses; the four-entry difference is two news items declared twice each, once per edition, **which this piece's own first source entry had already recorded.** Repaired to name both populations. *#57, inside one sentence: a total from one population and its parts from another, with the reconciling fact sitting in the annotation underneath.*
+
+**BOTH STILL-OPEN ITEMS ARE ANSWERED AT CELL 3, AND THE SECOND ONE CHANGED THE PIECE.** *(This block read
+`Still open for cell 3 or 6 … looks identical is not a measurement` until the 2026-12-16 afternoon content
+run fetched the eleven remaining documents. The superseded wording is kept above because its instinct was
+right: it refused to claim a comparison it had not made, and one of the two answers inverted a sentence the
+body had already published to itself.)*
+
+**STILL-OPEN A — ANSWERED NO ON THE FIGURES AND ALMOST-NO ON THE PROSE.** Every numeral run on all five
+English test pages appears on the real page and none disagrees; the real page carries eighteen the test tree
+does not, being the sizes and dates of the policy documents it links. Of the nineteen sentences longer than
+forty characters across the five, **eighteen are verbatim on the real page** and exactly one is not —
+`Nurseries-About`'s statement of what the department is for. *So `looks identical` has become a measurement in
+both directions: the figures are a strict subset and the prose is not.*
+
+**STILL-OPEN B — ANSWERED, AND IT IS THIS CELL'S FINDING.** The five Arabic twins do **not** serve the same
+prose, and they do not even carry the same titles. **The English five all title themselves `Nurseries`; the
+Arabic five title themselves five different things, each the page's own real name.** Three of the five serve
+**no nursery prose at all** — ten probes from the real Arabic page, zero answered on any of the five, seven
+answered on the real one — and `Private-Nurseries` and `Public-Nurseries` are the **same 1,671-character
+document with `خاص` changed to `عام` three times.** The Arabic site map routes into that tree exactly as the
+English one does, through a 302 of 197 bytes, and lands on one of the three empty pages.
+**So the two editions fail in opposite directions, and the body now ends on that rather than on the redirect.**
 
 **Boundary with this edition's other two rows, declared here because this cell crossed it.** Row 3, `2026-12-16-abu-dhabi-nursery-seats-two-announcements`, owns the two news announcements about nursery seats, the 4,000 and the 12,000, the two `news-date` fields and the 500-day gap. **This row owns the `10 public nurseries by the end of 2024` sentence**, because it is on the nursery pages this row is about and not in either announcement. Row 1, the parked Irtiqaa row, owns every private-school inspection figure. **Row 3's brief forbids row 3 from reporting the test pages, and this body honours the mirror: it names no inspection figure and no announcement.**
 
