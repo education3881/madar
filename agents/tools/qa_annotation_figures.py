@@ -132,6 +132,31 @@ LICENCES = [
 # A quantity: a digit run, optionally with thousands separators, decimals or a range.
 QUANTITY = re.compile(r"\d[\d.,]*(?:\s*[–—-]\s*\d[\d.,]*)?")
 
+# Licence (b)'s boundary, narrowed TWICE on 2026-12-16 under ruling #175 and standing-
+# queue item 199.  The test was `before.isalpha() or after.isalpha()`, and `isalpha()`
+# is a property of the Unicode character, not of the convention the check is reasoning
+# about.  Two whole classes of quantity were dropped in silence:
+#
+#   (i)  ARABIC JOINING PREFIXES.  Arabic writes `و`, `ب`, `ل`, `ك` and `ال` joined to
+#        the following word, so the plain quantity in «و38,084 محرفًا» — *and* 38,084
+#        characters — touches a letter and was read as an identifier.  Arabic has no
+#        convention of appending a bare identifier to a numeral with no separator, so
+#        an Arabic letter on either side is licensed as prose and never as a name.
+#   (ii) LATIN ORDINALS.  `41st`, `87th`, `90th` are ranks and percentiles, and the
+#        suffix is a grammatical ending rather than part of a document's name.
+#
+# Both are the same error: a boundary test inherits its text's alphabet.  The original
+# instance it was written for — `534IRQ1002`, `PP39`, `QH15` — is untouched, because a
+# Latin letter that is not an ordinal suffix still kills the token.
+AR_BLOCKS = ((0x0600, 0x06FF), (0x0750, 0x077F), (0x08A0, 0x08FF),
+             (0xFB50, 0xFDFF), (0xFE70, 0xFEFF))
+ORDINAL_SUFFIX = re.compile(r"(?:st|nd|rd|th)(?![A-Za-z])")
+
+
+def _arabic(ch):
+    o = ord(ch)
+    return any(lo <= o <= hi for lo, hi in AR_BLOCKS)
+
 PLACEHOLDERS = {"", "-", "--", "tbd", "todo", "unknown", "n/a", "na", "?", "xxx"}
 
 
@@ -167,8 +192,11 @@ def quantities(parenthetical):
         tok = m.group(0).strip()
         before = masked[m.start() - 1] if m.start() else " "
         after = masked[m.end()] if m.end() < len(masked) else " "
-        if before.isalpha() or after.isalpha():
+        if before.isalpha() and not _arabic(before):
             continue                       # (b) identifier: a numeral touching a letter
+        if after.isalpha() and not _arabic(after):
+            if not ORDINAL_SUFFIX.match(masked, m.end()):
+                continue                   # (b) identifier, as above
         tok = tok.strip(".,")
         if not tok or not any(c.isdigit() for c in tok):
             continue

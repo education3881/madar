@@ -11143,6 +11143,161 @@
       "slug": "2026-12-14-dubai-cares-framework-only-one-is-searchable",
       "token": "122",
       "provenance": "TRACED 2026-12-15 at cell 7 of this row, Asia/Dubai, by the evening content run - A COUNT OF DISTINCT NAMES ACROSS TWO FONT ENCODING TABLES, not a figure about education. The Arabic file's two Arabic /Differences tables hold 212 code entries between them and 122 distinct names, sharing 90. It is in the English annotation because the cell-6 correction has to state the population the six departing names ARE six of, and that population is not the 212. Measured at cell 6 on 2026-12-15 by the fourth desk. Printed in neither body."
+    },
+    {
+      "slug": "2026-07-07-india-parakh-hpc",
+      "token": "٢٨–٣١",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - THE SAME FIGURE AS THIS REGISTER'S OWN `28-31` ROW FOR THIS SLUG, IN EASTERN ARABIC-INDIC NUMERALS. The Arabic annotation prints the PARAKH national report's floor - 28-31% of class 9 applying ratios and fractions in real life - as «٢٨–٣١٪», and a token is a STRING, so the Latin-digit row written for the English edition does not cover it. Same report, same page, same range: NCERT/PARAKH, 'PARAKH Rashtriya Sarvekshan 2024', national report, read in served text 2026-11-13. Nothing new is asserted here; what is new is that the register is keyed on a numeral's SPELLING and this corpus spells numerals two ways."
+    },
+    {
+      "slug": "2026-08-28-sierra-leone-sleic-outcomes",
+      "token": "0.39",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - THE UPPER BOUND OF A CONFIDENCE INTERVAL THIS REGISTER ALREADY HOLDS AS ONE TOKEN. The English annotation writes the provider's own interval as `0.31-0.39` and the Arabic composes it as «بفاصل ثقةٍ 95% بين 0.31 و0.39», which is two tokens, the second carrying a joined «و». Read from Save the Children UK, 'The results are in!', Fergal Turner, 6 January 2026: a mathematics class effect of .359 SD, 95% CI 0.31 to 0.39. A grammar that splits an interval into two numerals does not split the reading."
+    },
+    {
+      "slug": "2026-09-27-rwanda-teacher-certification",
+      "token": "04",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - NOT A FIGURE - A DATE, AND THE SECOND LIMITATION OF LICENCE (a) STATED IN ITS OWN HEADER REACHED FROM ARABIC. «و04 مايو» is 4 May 2026, the fourth item behind the index's newest, in the re-read of MINEDUC's /updates/news-2 taken in served text on 2026-10-04. Licence (a) licenses `4 May 2026` and `2026-05-04` and cannot see an Arabic month name, so an Arabic date list surfaces as quantities. The English annotation's own list of the same four dates is licensed; this one is not."
+    },
+    {
+      "slug": "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay",
+      "token": "41",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A RANK THE MINISTRY ASSERTS AND THE CHAPTER DOES NOT PRINT. From the Ministry of Education Brunei Darussalam's press release 'BRUNEI DARUSSALAM IN PISA 2025', read in served text 2026-11-29 direct from this runner, 200: the ranks 46th, 42nd, 41st, 32nd and 23rd, attributed to the ministry in both editions because Chapter 2 prints no rank at all. DROPPED BY LICENCE (b) IN BOTH EDITIONS AT ONCE AND FOR TWO DIFFERENT REASONS - the English writes `41st`, a numeral touching an ordinal suffix, and the Arabic writes «و41», a numeral touching a joined conjunction. One figure, two alphabets, the same blind spot."
+    },
+    {
+      "slug": "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay",
+      "token": "32",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A RANK THE MINISTRY ASSERTS AND THE CHAPTER DOES NOT PRINT - the `32nd` of the same five-rank list, from the same press release read in served text 2026-11-29, 200. English `32nd`, Arabic «و32»: dropped by licence (b) in both editions for two different reasons. See this slug's `41` row."
+    },
+    {
+      "slug": "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay",
+      "token": "23",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A RANK THE MINISTRY ASSERTS AND THE CHAPTER DOES NOT PRINT - the `23rd` of the same five-rank list, from the same press release read in served text 2026-11-29, 200. English `23rd`, Arabic «و23». See this slug's `41` row. The other two ranks of the five, 46 and 42, are printed in the piece's own body and so were never owed a row, which is why this defect published three of five and hid them in plain sight."
+    },
+    {
+      "slug": "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter",
+      "token": "24",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A COUNT OF THE REGISTER'S OWN RESULTS, MEASURED TWICE BY THIS DESK WITH TWO DIFFERENT PAGINATIONS. The National Assessment and Examinations Centre's JSON channel, read 2026-11-30 (200, application/json) and re-measured at the verification stage with one request carrying the register's own pageSize=100: 24 results and 24 distinct identifiers, newest 3087 at 2023-12-05 and oldest 1499 at 2016-11-25, nothing from 2024, 2025 or 2026. THE ENGLISH BODY PRINTS IT - '24 posts, spanning 2016 to 2023' - and the Arabic body spells the number in words, «الموادَّ الأربعَ والعشرين», so the figure is in both editions' prose and in neither edition's digits on the Arabic side. #42 on a numeral's SPELLING rather than on its channel."
+    },
+    {
+      "slug": "2026-12-04-malaysia-pisa-2025-twelve-points-a-year",
+      "token": "38,084",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - THIS DESK'S OWN SECOND MEASUREMENT, DECLARED BESIDE ITS FIRST. The Malaysian Ministry of Education's press release index, swept 2026-12-04 direct from this runner and re-measured at cell 6 the same day: 200, and 38,062 characters of extracted text in the first reading against 38,084 in the second. The first figure is registered; the second is the control that makes the absence this piece reports a bounded absence rather than a single reading. The annotation states both and the body states neither."
+    },
+    {
+      "slug": "2026-12-04-malaysia-pisa-2025-twelve-points-a-year",
+      "token": "2,464",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - THIS DESK'S OWN SECOND MEASUREMENT, DECLARED BESIDE ITS FIRST. The ministry page naming the Minister and her deputy, read in served text 2026-12-04 direct from this runner: 200, and 2,442 characters of extracted text in the first reading against 2,464 at cell 6. Same pair as this slug's `38,084` row - a first reading registered and a second reading in the Arabic annotation alone."
+    },
+    {
+      "slug": "2026-12-04-malaysia-pisa-2025-twelve-points-a-year",
+      "token": "16",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - INSIDE A QUOTED OECD SPAN, AND AN AGE RATHER THAN A FIGURE ABOUT THIS PIECE. The chapter's own definition, quoted verbatim in both editions: 'The average yearly learning gain of students around the age of 15 (e.g. between their 15th and their 16th birthday), can be used as a benchmark to assess the magnitude of PISA score changes over time.' The `15` is printed in both bodies and the `16` is not, because the body states the benchmark and not the arithmetic that defines it. Dropped by licence (b) as `16th`; a grammatical ending is not a document's name."
+    },
+    {
+      "slug": "2026-12-04-palestine-pisa-2025-widest-gap-one-reversal",
+      "token": "29",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - NOT A FIGURE - A DATE, THE SAME CLASS AS THIS REGISTER'S RWANDA `04` ROW. «و29 تشرين الثاني/نوفمبر» is 29 November 2026, the fourth of the six dated items on the ministry's own news list, read in served text 4 December 2026 direct from this runner. Licence (a) cannot see an Arabic month name, so an Arabic date list surfaces as quantities; the English annotation's identical list is licensed."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "5,405",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A REFUSAL'S OWN SIZE, RE-TESTED WHEN THE VERDICT WAS WRITTEN. www.oecd.org answers this desk 403; the re-test at verdict time returned 403 with 5,405 bytes and no redirect, which is why this piece cites the chapter from an Internet Archive capture and says so in its body. A figure about this runner's access, not about education - and the body states the refusal in words while the annotation states its length."
+    },
+    {
+      "slug": "2026-12-05-china-pisa-2025-three-scores-three-systems",
+      "token": "134",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - NOT A QUANTITY - ONE OF THIS PUBLICATION'S OWN RULING NUMBERS, licence (a3)'s class reached from Arabic. «الحكمان 86 و134» is rulings #86 and #134, cited where the Arabic register carries a gendered title and the English page carries none. #86 is registered under this slug already; #134 arrives with a joined «و» and so was invisible until licence (b) was narrowed."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "170.6",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is the 2012/13 row of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "172.3",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is the 2014/15 row of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "170.7",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is the 2015/16 row of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "166.7",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is the 2016/17 row of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "163.4",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is the 2017/18 row of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "159.8",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is the 2018/19 row of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "159.5",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is one of the fourteen post-secondary rows of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "154.3",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is one of the fourteen post-secondary rows of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "153.6",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is the 2021/22 row of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "153.2",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is the 2022/23 row of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "157.5",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is the 2023/24 row of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "169.1",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A CELL OF THE EDB'S OWN WORKBOOK, QUOTED AS A CELL, AND PRINTED IN THE ENGLISH BODY. Hong Kong SAR, Education Bureau, 'Student Enrolment(1) by Level of Education and Sex', read in its published text 2026-12-05 direct from this runner with no archive in the path, and read in full with the standard library. This is one of the fourteen post-secondary rows of the post-secondary pair the Arabic annotation quotes cell by cell. THE ENGLISH BODY PRINTS ALL THIRTY-TWO OF THESE FIGURES AND THE ARABIC BODY PRINTS EIGHT, so the Arabic annotation carries twenty-four figures its own body does not - #42 measured rather than asserted, and the reason this one slug owes thirteen of this bill's thirty-one rows."
+    },
+    {
+      "slug": "2026-12-05-hong-kong-enrolment-one-level-crosses",
+      "token": "51",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A COUNT OF SHARED STRINGS IN A SPREADSHEET, not a figure about education. The EDB's shorter workbook, 'Student Enrolment(1) by Level of Education' with no sex breakdown, read in its published text 2026-12-05 direct from this runner: http 200, 13,772 bytes, byte-identical to a reading this desk took on 2026-12-04, twelve compressed members, one worksheet named 'English' and 51 shared text strings, read in full with the standard library. It is in the annotation because the annotation states how the file was opened; the body states what the file says."
+    },
+    {
+      "slug": "2026-12-08-argentina-190-days-three-hour-floors",
+      "token": "108",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A COUNT OF DIFFERING BYTE POSITIONS, AND THE MEASUREMENT BEHIND A DECLARED NON-FINGERPRINT. The Ministry of Human Capital's Educacion page, read in served text 2026-12-08 direct from this runner: http 200 and 52,054 bytes, read twice, identical in length and differing at 108 byte positions - Cloudflare's `data-cfemail` and `/cdn-cgi/l/email-protection#`, whose key is regenerated per request at the same length, so the length cannot move and 108 positions are all that differ. That is why this piece declares no sha256 for this register and says so, with the recipe for reproducing it. A figure about an obfuscation scheme, not about education."
+    },
+    {
+      "slug": "2026-12-08-argentina-190-days-three-hour-floors",
+      "token": "32,327",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A BYTE LENGTH READ BY THE RUN THAT CITED IT. Ministerio de Capital Humano - 'Consejo Federal de Educacion', read in served text 2026-12-08 direct from this runner: http 200, 32,327 bytes, sha256 90cbf68f2f1d22f24bfae604fc4fd04c6cfe497d6807688453663a7e00949fa5, a first reading. The Arabic annotation prints it with a joined «و»; the English annotation's identical figure was already licensed as prose."
+    },
+    {
+      "slug": "2026-12-08-argentina-190-days-three-hour-floors",
+      "token": "37,679",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - A BYTE LENGTH READ BY THE RUN THAT CITED IT. Ministerio de Capital Humano - 'Calendario Escolar 2026', read in served text 2026-12-08 direct from this runner: http 200, 37,679 bytes, sha256 8ebb1a04b2efa35f178b3629ca3f4d4206eff6447f1a8c40c9df57ef0c89dde6, a first reading. Same class as this slug's `32,327` row."
+    },
+    {
+      "slug": "2026-12-08-argentina-190-days-three-hour-floors",
+      "token": "87",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - NOT A FIGURE ABOUT THE WORLD - THIS PUBLICATION'S OWN CORRECTED ERROR, CITED AS A PRECEDENT. The annotation explains why it counts the header row of a 25-row table separately: 'this publication published a rank off a row count that counted one - the Iraq piece's 87th of 91, corrected at its own cell 6 on 2026-12-02.' Dropped by licence (b) as `87th`. An erratum's own number is apparatus, and it is the third time this register has had to say so about a number of ours."
+    },
+    {
+      "slug": "2026-12-03-lebanon-pisa-2025-decade-without-three-years",
+      "token": "87",
+      "provenance": "TRACED 2026-12-16 by the DAILY RUN, Asia/Dubai, paying standing-queue item 199's bill in the same commit as the licence (b) narrowing that raised it (ruling #175) - NOT A FIGURE ABOUT THE WORLD - THIS PUBLICATION'S OWN CORRECTED ERROR, CITED AS A PRECEDENT, the same sentence-shape as this register's Argentina `87` row. The annotation records that the draft said '75 systems' against a table holding seventy-four and one average, and calls it 'the same class as the 87th-that-was-86th corrected on 2026-12-02: a count that does not know what its own population is.' Dropped by licence (b) as `87th`."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
@@ -11150,5 +11305,6 @@
   "licence_a3_added": "2026-10-27 — the first register entries whose disposition is NOT A QUANTITY rather than a provenance. An annotation may cite this operation's own ruling numbers, and `#86` reads as a figure to any instrument that counts digits. Recorded rather than silenced: the alternative was a tool-side exclusion for `#NN`, which would also hide a real figure a drafter happened to prefix with a hash.",
   "licence_a4_added": "2026-10-28 — the first register entries whose provenance is a POSITIVE read rather than a seeded UNTRACED or a NOT A QUANTITY disposition: two figures read out of a served register the same morning, by the run that cited them, and deliberately left out of the body because the body prints the other half of the same pair. #114 clause 2 offers two ways to satisfy the gate and until today only one of them had ever been used on a fresh citation.",
   "licence_a5_added": "2026-11-30 - the first flip whose provenance rows are MAJORITY POSITIVE READS rather than apparatus. Six of this piece's twenty-six rows are figures read out of a served register by the run that cited them (four byte lengths of the four Uruguayan registers, the executive report's page count, and its sha256-bearing length), against sixteen rows of provenance apparatus and four comma-split or identifier fragments. The reason is in the piece: it is the first of Edition 06 whose national register ANSWERS, so its citations describe documents this desk fetched rather than captures it had to settle for. Licence a4's class, at scale.",
-  "licence_a6_added": "2026-12-07 - THE FIRST FLIP WHOSE PROVENANCE ROWS ARE TWELVE OF TWELVE POSITIVE READS AND ZERO OF TWELVE A FIGURE ABOUT EDUCATION. The piece cites three Chinese registers and the instrument they carry states no figure about any child, any kindergarten or any sum of money: every number in it is a clause number, a period or a level count, all of which this gate's licences already strip. So the whole annotation bill is apparatus about the FETCH - one HTTP status, five byte counts and six character counts - and six of the twelve exist only because the piece publishes BOTH desks' readings of the same bytes side by side. #114's yield reaches its limit here rather than its average: the measured rate over the five pieces before this one was roughly one row in nine being a figure about education, and on this piece it is zero in twelve. A register that enumerates everything except quantities produces an annotation made entirely of measurements of itself."
+  "licence_a6_added": "2026-12-07 - THE FIRST FLIP WHOSE PROVENANCE ROWS ARE TWELVE OF TWELVE POSITIVE READS AND ZERO OF TWELVE A FIGURE ABOUT EDUCATION. The piece cites three Chinese registers and the instrument they carry states no figure about any child, any kindergarten or any sum of money: every number in it is a clause number, a period or a level count, all of which this gate's licences already strip. So the whole annotation bill is apparatus about the FETCH - one HTTP status, five byte counts and six character counts - and six of the twelve exist only because the piece publishes BOTH desks' readings of the same bytes side by side. #114's yield reaches its limit here rather than its average: the measured rate over the five pieces before this one was roughly one row in nine being a figure about education, and on this piece it is zero in twelve. A register that enumerates everything except quantities produces an annotation made entirely of measurements of itself.",
+  "licence_b_narrowed": "2026-12-16 - THE FIRST CHANGE TO A LICENCE THAT MADE THE POPULATION BIGGER, and the bill is paid in the same commit because the gate refuses a placeholder. Licence (b) read `before.isalpha() or after.isalpha()`, and `isalpha()` is a property of a Unicode character rather than of the convention the licence reasons about. It dropped two classes in silence: ARABIC JOINING PREFIXES (و، ب، ل، ك، ال are written joined, so «و38,084 محرفًا» touches a letter) and LATIN ORDINALS (`41st`, `87th`, `90th` - a grammatical ending, not a document's name). Measured before and after over the same corpus: 7,114 quantities became 7,902, +788, of which 744 are Arabic and 44 are ordinals; 36 rows over 31 distinct slug+token pairs in 11 pieces then had neither a body nor a provenance, and they are the 31 rows carrying this date. RULING #175 and standing-queue item 199. The item's own measurement said 248 rows were owed; the true bill is 31, because 217 of the 248 were already covered by a row written for the OTHER edition of the same piece - this register is keyed on slug and a slug is shared by both editions. A bill measured without the instrument that collects it overstates itself by eight to one."
 }
