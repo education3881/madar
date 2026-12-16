@@ -210,6 +210,36 @@ at margin 0, where room equals demand, so naming them from a draft would have ta
 UAE cannot rail to this publication's other UAE piece without oversubscribing it.** Four replacements were
 verified from disk inside the cell at margin 1 or better.
 
+**9. EDITION 10 ROW 3 TAKEN TO CELL 2 BY THE SAME RUN THAT COMMISSIONED IT** (`6bc6cd2`) — **the second
+Edition 10 row this run took from nothing to a drafted body.** 1,110 body words, title 70/100, dek 194/200,
+five source entries for five registers, frontmatter parsed as YAML.
+**THIRTEEN QUOTED SPANS WERE ASSERTED AGAINST THE SERVED BYTES AND TWO WERE DEFECTS IN THIS DESK'S OWN
+TYPING, BOTH REPAIRED INSIDE THE CELL.** The 2026 announcement's opening sentence does **not** end at *12,000
+seats by 2029* — it runs on through *and giving thousands more Emirati children access to high-quality,
+subsidized early childhood education* — **and the first draft closed it with a full stop the register does
+not print.** And the Musallam quotation's dash is the register's own hyphen-minus, which the first draft
+replaced with an em dash to fit house punctuation. *An invented terminal stop is the cheapest way to make a
+register say something shorter than it said, and a house convention applied inside quotation marks is the
+same defect as a folded diacritic. That class has now been found THREE TIMES IN ONE RUN — nine folded
+Spanish spans in unit 2, two entity-only spans declared in unit 8, and these two here — and all three were
+found by the same one-line habit: assert the span against the bytes, not against tag-stripped text.*
+**THE DATE ARITHMETIC IS DERIVED WITH BOTH OPERANDS NAMED:** 500 days, 3 days, and the 2023 article's own
+date **79** days before the October intake it announces — *read from the sitemap's `<lastmod>` instead, the
+same sentence would be announcing a registration window that had closed thirteen months earlier, and the
+register contains both readings.*
+**AND THE BRIEF'S HARDEST RULING HELD:** the 70% sits in the 2023 item two sentences from a figure about
+children served, and printing it beside the 2026 item's 94 and 76 percent would have produced a clean, false
+paragraph. The body separates them by section and says in prose what the register's sentence is about.
+
+**10. THE AGENT STEP'S API CREDENTIAL DIED INSIDE THIS RUN AND THE BRACKET IS NARROWER THAN THE RECORDED
+ONE.** `run_envelope.py` returned the full envelope at **59.9 minutes** and
+`CANNOT MEASURE — gh api exit 1: gh: Bad credentials (HTTP 401)` at **63.8 minutes**, so the credential
+expired between **04:46Z and 04:50Z** against a run that started 03:46:12Z. The standing figure is 66
+minutes and the 2026-12-04 observation bracketed it at 58.4 to 64.3; **this one narrows the window to 3.9
+minutes.** **And the split held exactly as recorded: `git fetch` authenticated at 63.8 minutes and every
+push in this run's second hour succeeded.** *A run loses all OBSERVATION and no PRODUCTION — and this run
+did its three API-dependent reads at minutes 4, 6 and 60 by habit, which is why none of them was lost.*
+
 **WHAT WAS DELIBERATELY LEFT, AND WHY IT COST NOTHING:** Edition 09 row 6's **cell 5** (the Arabic Editor's
 gate on Arabic this run composed) and row 7's **cell 3** (the Editor's five tests on a draft this run wrote)
 were both reachable and both left for another desk. **Independence was FREE today and will not be free
@@ -220,10 +250,16 @@ lesson turned on its own count, and the Malaysia cell 6 caught its own central s
 cell is where this edition's sharpest corrections have come from, and a run that takes the next cell because
 it is there spends the only control the piece is going to get.*
 
-**NEXT.** Row 6's cell 5 owes a re-read of the restored final stops in `NECESITAN.` and `hacemos en 23
-países.` and a reading-aloud against the **52.3** tashkeel density. Row 7's cell 3 must **re-derive the six
-figures and the two date pairs from the served markup itself** rather than from this draft's annotation —
-the recon it was commissioned from was wrong on the sitemap channel, so the verdict is the first independent
-read of the spine. Edition 10 needs **one more commission** to clear its registry floor without depending on
-the parked row, and the slate's candidate D carries a boundary question against row 1 that **must be declared
-in writing before whichever of the two is briefed second starts drafting**.
+**NEXT.** Edition 09 row 6's cell 5 owes a re-read of the restored final stops in `NECESITAN.` and
+`hacemos en 23 países.` and a reading-aloud against the **52.3** tashkeel density. Row 7's cell 3 must
+**re-derive the six figures and the two date pairs from the served markup itself** rather than from this
+draft's annotation — the recon it was commissioned from was wrong on the sitemap channel, so the verdict is
+the first independent read of that spine. **Edition 10 now holds three rows and its registry floor of two is
+reachable without the parked row clearing at all** — rows 2 and 3 both stand at 2 of 8, each owing an Editor
+verdict, an Arabic composition and an Arabic gate before a Verifier can be asked, and **neither flag may move
+before 28 December.** **Row 3's cell 3 or 6 must read the two Arabic announcement bodies as prose**, because
+this run's numeral sweep answered a question about its own pattern and not about the page. **And the slate's
+candidate D still carries a boundary question against the parked row 1** — both concern Irtiqa'a inspection
+results — **which must be declared in writing before whichever of the two is briefed, and the Edition 10
+boundary is now three-way rather than two**, rows 2 and 3 having been separated in writing today over the
+*launch a total of 10 public nurseries by the end of 2024* sentence.
