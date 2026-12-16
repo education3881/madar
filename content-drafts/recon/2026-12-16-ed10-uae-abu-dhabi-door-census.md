@@ -34,6 +34,37 @@ WAM for dates. **No internal, unpublished or non-public material of any kind, ev
 edition most needs, and neither completes a connection from this runner.** That is the single most
 important fact in this file and it is the reason it was written eight days before the slate is due.
 
+### 1a. TWO OF THE NINE DOORS THAT ANSWERED CLOSED **DURING THIS RUN**, AND THEY ARE THE TWO THAT SHARE A PLATFORM
+
+**The table above was taken at 00:3x–00:4x +04. It was re-taken at 01:2x, fifty minutes later, and two of
+its rows had changed.**
+
+| door | first reading, 00:4x | re-read, 01:2x (four times) |
+|---|---|---|
+| `bayanat.ae/` | **200, 479,319 bytes, 14,970 characters** | **`TimeoutError`, 0 bytes** — and `curl` exit 124 at 25 s |
+| `u.ae/en/information-and-services/education` | **200, 58,430 bytes, 1,517 characters** | **`TimeoutError`, 0 bytes** |
+| `www.scad.gov.ae/` | 200, 526,063 | **200, 526,071** — +8 bytes, a live document (#167) |
+| `www.adek.gov.ae/` | 200, 146,972 | **200, 146,972** — unchanged |
+| `www.khda.gov.ae/en/` | 200, 254,046 | **200, 258,160** |
+| `wam.ae/en` | 200, 12,910 | **200, 12,910** — unchanged, still twenty characters |
+
+**THE TWO THAT CLOSED ARE THE TWO THAT PRINTED THE SAME BOILERPLATE.** Both `bayanat.ae` and `u.ae` serve
+the identical *UAE mGovernment … Google Translate Disclaimer* banner in their first 230 characters, and
+neither SCAD, ADEK nor KHDA carries it. **So the signature is a shared platform going away together,
+not two independent doors**, and the disposition follows from that rather than from either row: a run that
+retries one of them learns the state of both, and a run that plans on either should plan on neither.
+
+***A DOOR IS A PROPERTY OF THE DAY — AND THIS PAIR MAKES IT A PROPERTY OF THE HOUR.*** The 2026-12-10
+door recheck earned the day-level version of that rule by reading three Latin-American doors six hours
+apart and finding byte-identical refusals, which told it the shuts were structural rather than weather.
+**This is the opposite finding from the same method: the census's own subject moved inside the run that
+took it, in under an hour, in the direction that costs a plan.** *The only reason it is in this file as a
+correction rather than in the next run's as a surprise is that the re-read was taken at all.*
+
+**Corrected in `agents/guidebook/INDEX.md` row 161 in the same commit as this section.** The first
+reading is kept above with its hour on it, because it is true of its hour and deleting it would hide the
+very property this section exists to report.
+
 ### 1b. A FOURTH reachability signature, and it is not any of #54's three
 
 Ruling #54 splits *unreachable* into three signatures — the 404, the wall, the dead certificate — and
@@ -120,6 +151,43 @@ inside that declaration, and it stops there. *Two declared dates for one page ca
 same change, and that is a claim about the declaration, which is the only operand we have.*
 
 ---
+
+## 2b. Candidate B, part-anchored: SCAD's education theme says TEN and serves none of them
+
+`https://www.scad.gov.ae/education?ThemeID=213&tab=KSI` — **200, 448,844 bytes, 7,464 characters of served
+text, a ratio of 1.66%** — and almost every one of those characters is navigation.
+
+| measurement | reading |
+|---|---|
+| the page's own count | **`Showing 10 Indicators`, printed twice** |
+| distinct `IndicatorID` values in the served bytes | **exactly 10** — 2574, 2582, 2671, 2978, 4389, 4391, 4392, 4393, 4394, 9492 |
+| a figure for any of the ten, anywhere in the served text | **none** |
+| distinct `IndicatorID` values on the register's HOME page | **22** |
+| of those 22, how many are among the education page's ten | **ZERO** |
+
+**AND THE HOME PAGE LINKS AN EDUCATION INDICATOR THE EDUCATION PAGE DOES NOT LIST.** Of the home page's
+241 `href`s, exactly **two** match education at all, and both are
+`/education?ThemeID=213&tab=KSI&IndicatorID=2623`. **`2623` is not one of the ten.** Fetched: that URL
+answers 200 at 435,640 bytes, still prints `Showing 10 Indicators`, and still carries **the same ten** —
+its markup holds eleven IDs only because its own URL's `2623` is echoed back 25 times. *An indicator the
+front page files under education is not in education's list of ten, and the page reached by that link
+agrees with the list rather than with the link.*
+
+**The values arrive client-side, and this desk DECLINED to go and get them.** The page's module builds
+`PROXY_BASE = themeDisplay.getPortalURL() + "/o/communication?url="` and calls
+`Statistics/GetClickhouseKeyStatisticsIndicatorsOverview` through it. **That is a generic platform proxy
+taking an arbitrary path in a query parameter, not a documented register channel**, and this publication
+does not probe one. *The 2026-11-30 Georgia row reopened a door on a register's own JSON channel and that
+precedent does not reach here: there the channel was the register's published API for its own content;
+here it is a Liferay relay whose `url=` argument accepts whatever is put in it.* **The disposition is to
+read SCAD's own `Statistical Publications` documents instead** — the register's published artefacts, which
+is what the house standard means by served text.
+
+**So candidate B is part-anchored: one register read whole, with its own count verified against its own
+population, and the figures still owed from a second document.** It is not commissionable until a
+publication with the values in it is read. *What is already publishable about it is the shape — a
+statistics centre's education page that states how many indicators it has and serves none of them — and
+that is a sentence about a register, which is this publication's subject.*
 
 ## 3. A near-miss manufactured and caught inside the hour, with the variable isolated
 

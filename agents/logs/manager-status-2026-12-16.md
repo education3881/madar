@@ -63,6 +63,14 @@ plus row 6 at 3 of 8 and row 7 at 1 of 8.
   answers **200 with 247 bytes of `Request Rejected`** and was four minutes from becoming *the publications
   path is walled*. The register spells it `Media-Centre`, and the canonical form is a clean 404. Six
   controls isolate the trip to one letter and one missing locale prefix.
+- **Two of the nine UAE doors that answered closed DURING this run**, and the correction is in the recon
+  and the index row rather than in tomorrow's surprise: `bayanat.ae` went 200 at 479,319 bytes to
+  `TimeoutError` on four reads fifty minutes later, and `u.ae`'s education page with it. **They are the two
+  that print the identical mGovernment banner and none of the three that stayed open does**, so it is a
+  platform and not two doors. *A door is a property of the day; this pair makes it a property of the hour.*
+- **This desk declined to call SCAD's data channel**, which is a generic `/o/communication?url=` platform
+  proxy taking an arbitrary path in a query parameter rather than a documented register API. The Georgia
+  precedent does not reach it. Edition 10 reads SCAD's own published documents instead.
 - **The two readings of the annotation blind spot disagree** — 865/287 yesterday against 744/248 today —
   because they neutralise different alphabets. Recorded, not reconciled; the ruling's own point is that the
   rule must be stated.
