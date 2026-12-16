@@ -124,6 +124,51 @@ every one is a claimant. The resolution is the calendar and the brief writes it 
 re-derives it: eleven rows ship before 28 December and each becomes a fresh target with room near two and
 demand zero. **Cell 8 must re-price from disk and should expect to replace all four.**
 
+**6. THE RAIL PRICING WRITTEN AT UNIT 5 WAS WRONG AND WAS CORRECTED IN THE SAME RUN, IN BOTH ARTEFACTS THAT
+CARRIED IT** (`de69823`). The cell-1 brief and the ledger row both said **all four provisional targets are
+OVERSUBSCRIBED at margin −1** and that **exactly FIVE pieces in the corpus hold a margin of 1 or more**.
+**The room and demand columns were RIGHT and the margin column subtracted one too many, four times — `2 − 2`
+is 0 — and the corpus figure was wrong by eleven: the true reading is SIXTEEN of 76, and all four targets
+stand at margin EXACTLY ZERO**, which is spoken for and is not oversubscribed.
+**THREE INSTRUMENT DEFECTS WERE FOUND GETTING TO THE TRUE NUMBER, EACH OF WHICH RETURNED A FINISHED-LOOKING
+WRONG ANSWER, AND ALL THREE ARE NOW WRITTEN INTO THE BRIEF AS A TOOL NOTE BECAUSE CELL 8 RE-PRICES BY RULE:**
+`related:` is a YAML **BLOCK** sequence in this corpus, so a sweep assuming an inline flow list returned
+**zero rails for all 76 pieces and printed every one at the maximum margin of six** — *a parser that does not
+know the field's shape answers cleanly and answers nothing*, #163 pointed at a frontmatter key; the
+frontmatter taken as `text.split('---')[1]` misreads the **one approved piece that carries `---` inside its
+own frontmatter**, `2026-07-07-netherlands-doorstroomtoets`, classifying a served piece as HELD and counting
+its five rails as demand against others; and **the claimant population is not the drafts directory** — a raw
+sweep of `content-drafts/drafts/*.md` counts the `-ar` twins and every held row's draft beside its own
+collection file and reports **31 claimants and eight slots** where the true population is **11 claimants and
+sixteen slots**, being the 9 held pairs plus the **2** drafts with no collection file at all.
+*#57 three times inside one measurement: the count was wrong, then the parser was wrong, then the population
+was wrong, and every wrong answer looked finished. The hand-check that broke it open was one piece priced by
+eye — `uae-madrasa-tiktok`, four rails out, one held claimant, margin 1 — against a table that said −1.*
+
+**7. EDITION 10 ROW 3 COMMISSIONED AT CELL 1 — `2026-12-16-abu-dhabi-nursery-seats-two-announcements`, slate
+candidate E** (`8d6ad5f`), brief at
+`content-drafts/briefs/2026-12-16-abu-dhabi-nursery-seats-two-announcements-brief.md`. **THE SECOND ROW THIS
+RUN COMMISSIONED FROM THIS EDITION'S OWN SLATE, AND IT EXISTS FOR THE REGISTRY FLOOR:** row 1 is parked until
+21 December, so a floor of two cannot be met by a parked row plus one commission, and with row 3 the floor is
+reachable **without the parked row clearing at all.** **THE FINDING: Abu Dhabi's education department
+announced a public-nursery build in 2023 and an expansion of a differently-named nursery network in 2026,
+both still served, both in its own sitemap, and NEITHER NAMES THE OTHER** — 10 nurseries at over 4,000 seats
+against 12,000 seats by 2029 in three phases — **with the cross-reference counted at ZERO in both directions
+in served text**: `Al Ghad` 0 and 7, `Public Nurseries Project` 1 and 0, `4,000` 3 and 0, `12,000` 0 and 2.
+**AND THE REGISTER DATES EACH ITEM TWICE:** each article carries its own `news-date field-date` element — 14
+Jul 2023 and 18 Sep 2026 — against sitemap `<lastmod>`s of 2024-11-25 and 2026-09-21, so the two dates sit
+**500 days apart** on one item and **three** on the other, both derived rather than counted by eye. **THE TWO
+LOCALISATIONS AGREE ON THE INSTANT AND THE BODY WILL PRINT THAT AS A CONTROL** — where Edition 09's row 7
+found a register dating one project seventeen days apart in its two editions, this one does not, and a
+comparison made and found null is worth a sentence. **A PATH BUILT FROM THE TITLE RETURNED A CLEAN 404 AT 293
+BYTES**, the real slug carrying a **double hyphen** because the title carries a double space — **which
+settles a boundary row 2 left open: this host DOES return a real 404 for an unknown news path, so `/en/404`
+answering 200 at 124,161 bytes is a property of that one declared address and not of the host.** The brief
+carries nine rulings, the sharpest being that the 2023 item's **70%** is a general claim about quality early
+education and **may not be printed beside the 2026 item's 94 and 76 percent**; and the Editor's standing
+condition is **met on the 2023 item in the register's own words**, naming Sara Musallam with three posts,
+while **the 2026 item names nobody.**
+
 **WHAT WAS DELIBERATELY LEFT, AND WHY IT COST NOTHING:** Edition 09 row 6's **cell 5** (the Arabic Editor's
 gate on Arabic this run composed) and row 7's **cell 3** (the Editor's five tests on a draft this run wrote)
 were both reachable and both left for another desk. **Independence was FREE today and will not be free
