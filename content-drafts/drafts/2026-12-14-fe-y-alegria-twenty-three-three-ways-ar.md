@@ -192,8 +192,8 @@ tokenises an ISO date into three numbers reports a calendar as a figure; the dif
 not in the piece.* Every figure the English states is in the Arabic and every figure the Arabic states is in
 the English.
 
-**A DEFECT IN THE ENGLISH ARTEFACT IS FOUND HERE AND IS OWED TO CELL 5, WITH THE REGISTER'S OWN BYTES
-BEHIND IT: THE ENGLISH ANNOTATIONS HAVE FOLDED THE DIACRITICS OUT OF THEIR SPANISH QUOTATIONS WHILE THE
+**A DEFECT IN THE ENGLISH ARTEFACT WAS FOUND HERE AND REPAIRED IN THIS RUN RATHER THAN BOOKED FOR CELL 5,
+WITH THE REGISTER'S OWN BYTES BEHIND IT: THE ENGLISH ANNOTATIONS HAVE FOLDED THE DIACRITICS OUT OF THEIR SPANISH QUOTATIONS WHILE THE
 ENGLISH BODY CARRIES THEM.** Eight of the English frontmatter's thirty-three quoted spans are affected, and
 the register serves every one of them accented, fetched at this desk today:
 
@@ -219,8 +219,18 @@ members respelled.*
 keeps — met for the third time in this corpus and the second on this federation**, row 1's own Verifier
 having found thirteen folded Spanish spans in its English annotation on 2026-12-13 while its Arabic
 annotation was clean. **The Arabic composed here carries every Spanish span accented from the start**,
-which is the lesson applied at composition rather than caught at a gate; **the English repair is cell 5's,
-in both artefacts, against the bytes in `/tmp` and re-fetched on the day.**
+which is the lesson applied at composition rather than caught at a gate.
+
+**AND THE ENGLISH WAS REPAIRED IN THIS RUN, BECAUSE THE DESK THAT MEASURED IT WAS HOLDING THE BYTES.** All
+nine classes are repaired in `content-drafts/drafts/2026-12-14-fe-y-alegria-twenty-three-three-ways.md` and
+re-counted at **zero** folded tokens, and **each of the eight quoted spans was then asserted LITERAL in the
+served bytes — present in the RAW markup and not merely in a tag-stripped reading**, which is the control
+row 1's Arabic gate asked for after finding three of its spans true only with the tags removed. *This
+operation's own record keeps distinguishing a cost MEASURED from a cost PAID; a defect measured by a desk
+that holds the evidence and booked for the next desk is the same error in the editorial lane.* **What is
+left to cell 5 is the verification and not the work**, and the two quotations whose final stop this desk
+restored — `NECESITAN.` and `hacemos en 23 países.` — are the two worth re-reading first, because a
+sentence boundary added to a quotation is a change to what the register is said to have written.
 
 **WHAT CELL 5 SHOULD TEST FIRST, AND IT IS NOT THE SPANISH:** the tashkeel reading of **52.3 per 100
 words** is the highest this desk has recorded on an Edition 09 row against row 1's 44.4, and a density that
