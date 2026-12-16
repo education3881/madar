@@ -1,0 +1,135 @@
+# Content run — 2026-12-16 (Asia/Dubai)
+
+**Opened 2026-12-16 03:46:12Z = 07:46 +04. NOTHING SHIPPED AND THAT WAS THE DECISION, NOT THE OUTCOME.**
+The day's floor was met and SERVED before this run opened — the daily run flipped
+`2026-12-13-peru-semaforo-escuela-two-portals-one-number` and both URLs fetch **200** from this desk at
+`https://education3881.github.io/madar/`, with the live sitemap at **238** `<loc>`, exactly the 236 → 238 that
+flip predicted. State verified at the top: `qa_prior_publication --observe` returned `astro-pages.yml` run
+**49692773701** on `f6b97e3f26b3`, conclusion **success**, deployed SHA at the tip of `origin/main`,
+**strand 0** — which discharges the duty the 12-15 manager status left owed, and it was asked in the run's
+first ten minutes because the agent step's `gh api` credential dies at 66.
+**AND A SECOND SHIP TODAY WOULD HAVE STRANDED A DAY:** Edition 08 stands at **four rows at 7 of 8 against the
+four remaining window days, 17 to 20 December** — four rows, four days, one each, zero margin — and Edition
+09 holds **five rows at 7 of 8 with their flags fenced to 2026-12-21**, the day its window opens. *There is
+no row on this board whose flip buys a floor, and every row whose flip is possible spends a day somebody
+else is covered by.* **So this run bought DEPTH on four fronts and opened a fifth edition on paper.** Five
+commits, one at the close of each unit of work (#96). `qa_register_shape` CLEAN before every one of the four
+ledger commits.
+
+**WHAT MOVED A CELL, in the order it was done:**
+
+**1. Edition 09 row 6, `2026-12-14-fe-y-alegria-twenty-three-three-ways`, CELL 4 — 3 of 8 → 4 of 8**
+(`d89697a`). The Arabic edition composed, not translated: title 41/100, dek **195/200**, **924 body words**
+against the English's 1,161 for a ratio of **0.796**, tashkeel **483 marks = 52.3 per 100 words**, guillemets
+0, HTML tags in `sources[]` 0, seven source entries. **THE WHOLE SPINE WAS RE-DERIVED FROM FRESH BYTES RATHER
+THAN CARRIED FROM CELL 2, AND THAT IS THE CELL'S CONTROL:** `/donde-estamos` 273,535 · `/cifras` 101,215 ·
+`/pais/cuba` 56,471, the three sitemaps at 913 / 3,412 / 424, the two panel offsets at 37,840 and 65,382 each
+once, 46 anchors over **23 distinct federated paths**, 12 over 6 emergent, `pais_fya` at **30** URLs, the set
+difference exactly `cuba` with **nothing in the other direction**, and federated-minus-federation = 22 — every
+figure byte-identical to the readings the drafting cell took. **FOUR DEFECTS IN THIS DESK'S OWN FRESH ARABIC
+WERE CAUGHT BY SELF-REVIEW BEFORE THE COMMIT**, one of them an `<em lang="es">` tag inside the YAML title,
+where a title carries no markup, and two of them broken Arabic in a table header and a set-difference
+sentence. *A composition cell that reads its own output is the only cell between the drafter and the Arabic
+gate.*
+
+**2. NINE FOLDED SPANISH SPANS REPAIRED IN THE SAME ROW'S ENGLISH ANNOTATIONS** (`17d55ee`), and **this was
+booked for cell 5 and then paid in the same run instead, which is the entry worth keeping.** The English
+draft's BODY carried its Spanish accented and **eight quoted spans in its `sources[]` annotations had the
+diacritics folded out** — `anos`, `matematica`, `paises` — plus a ninth instance corrupting row 1's published
+23-territory comparand. Every one of the eight was fetched and confirmed **served accented**, repaired, and
+then **asserted LITERAL in the RAW served bytes rather than in tag-stripped text**, with the folded-token
+count re-run at **zero**. *This is the Uruguay lesson at its fourth address: a quotation discipline that holds
+in the body and lapses in the annotation is the same rule with one channel exempted by habit. It was found
+because the Arabic composition had to quote the same spans and could not fold them.*
+
+**3. Edition 09 row 7, `2026-12-15-alwaleed-mustaqbal-four-totals`, CELL 2 — 1 of 8 → 2 of 8** (`19a52ad`).
+English draft, **1,600 words**, seven sources, four rails all naming shipped slugs per the 11-29 binding.
+**THE TITLE CHANGED AT THIS CELL, from four totals to *Six numbers for one programme, and no index that names
+its pages*, because the count the row was commissioned on was WRONG BY TWO:** the register prints **six
+distinct size figures in eight places across three pages** — 660 in the title, the og and the URL; 500 as the
+Beneficiaries key *received*; 500 again as the body's *seeks to support*; 303 and 214 as the two phase-two
+tracks; 500 as Phase II graduates on the news page; 575 as the Phase III target; and 3,000 since 2021.
+**AND THE SHARPEST FACT IS A DATE PAIR NEITHER EDITION SHOWS A READER:** the EN project page displays
+`2023-06-16` and the AR `2023-07-03`, **and both documents carry BOTH localisations' pairs in their own
+served markup** (EN 2023-06-16 → 2025-07-24, `2 Years`; AR 2023-07-03 → 2025-07-06, «سنتين»), each displaying
+only its own locale's — spans of **769** and **734** days, 35 apart, both called two years.
+**THREE OF THIS DESK'S OWN INSTRUMENT ERRORS WERE CAUGHT INSIDE THE CELL AND ARE WRITTEN INTO THE DRAFT'S
+RULINGS:** the recon's claim that the news sitemap names `Mustaqbal III … 575` is **FALSE on the bytes** —
+`ustaqbal` occurs **zero** times in all five sitemaps, the strings living in the `/en/projects` data payload,
+the one channel the brief forbids taking figures from, so both news items were fetched at their own addresses
+instead (200 at 35,909 and 39,838 bytes); `575` occurs **8 times** in `projects.html` and **exactly once as
+the figure**, the other seven being SVG path coordinates; and a URL this desk BUILT from the brief's
+abbreviated print answered **200 with 15,735 bytes titled `Alwaleed Philanthropies - 404`**, fixed by lifting
+the href verbatim from the markup, where the real path answers 200 at 89,099 bytes. *A 200 is not an answer, a
+body is — and a figure read off a chart's geometry is not a figure.*
+**AND THE DEK WAS CUT FROM 268 TO 186 INSIDE THE CELL**, against `z.string().max(200)`, rather than booked for
+cell 3: a draft that would fail the build is not a draft awaiting a verdict.
+**TWO 'BANDS' THIS OPERATION'S PROSE QUOTES WERE MEASURED AGAINST THE CORPUS AND BOTH ARE READINGS OF THE
+LAST THREE PIECES.** The AR/EN word-ratio *house band* of 0.80–0.82 is really **0.592 to 0.977, median 0.809,
+with 35 of 85 pairs below 0.80**; and the impression that bodies run 1,050–1,300 words is contradicted by a
+corpus **median of 1,448 and mean of 1,540 over 76 approved bodies, 28 of them longer than this draft**.
+**Neither artefact was padded or cut as a result** — the measurement was taken to stop a band being enforced,
+not to license a length. *#57 pointed at this publication's own habits: a band that agrees with the three
+pieces it was read from can disagree with the corpus for a month.*
+
+**4. EDITION 10's SLATE DELIVERED — nine candidates, A and B carried from the daily run's door census and
+C to I anchored today** (`521877e`), at `content-drafts/recon/2026-12-16-ed10-slate.md`, **owed by Thursday
+2026-12-17 and delivered a day early.** `www.adek.gov.ae` answers 200 (the control); **`www.moe.gov.ae`
+returns curl exit 7 after 10.05 s and `www.ese.gov.ae` exit 28 at 25 s, both reproducing the daily run's
+reading fifty minutes later**, so the federal ministry door is asked and recorded closed for a second time in
+one day. The slate carries a section recording **three of this desk's own instrument errors**: fourteen
+'Arabic' URLs counted on `eca.gov.ae` by matching the substring `/ar` where **the true count is ZERO**, all
+fourteen being `/artists-at-home`, caught by printing them; a sitemap recorded at 480,754 bytes that is
+**488,772**, the first figure being `len(t.encode())` after a lossy decode; and a superlative — *the largest
+served body of any ADEK page read today* — **contradicted by the slate's own table four sections above it**.
+**ECA IS THE SLATE'S STANDING WARNING: 1,056 distinct `<loc>`, 914 of them (86.6%) declaring one day, 2025-12-30,
+`changefreq: daily` on 1,054 — and EVERY path tested, including an invented control, answers 200 with ZERO
+served characters and no `<title>` element** at 39,600 to 91,963 bytes. *A register that declares a thousand
+pages and serves none of them to a reader is not a door; it is a sitemap.*
+
+**5. EDITION 10 OPENED ON PAPER AND ROW 2 COMMISSIONED AT CELL 1 — `2026-12-16-adek-five-test-pages`, slate
+candidate C ranked FIRST of nine** (`d6d04ac`), brief at
+`content-drafts/briefs/2026-12-16-adek-five-test-pages-brief.md`, **twelve days before the edition's window
+opens.** The section exists this early for the reason Edition 08's section records — `qa_selector_coverage`
+limb 1 reds when the `current` edition holds exactly one approved piece and limb 2 when it holds none, **so
+the registry row has a floor of TWO** — **and the arithmetic is sharper here than it was there: this
+edition's row 1 is PARKED at cell 3 by the directive itself and cannot be worked before 21 December, so the
+floor cannot be met by the parked row plus one commission.** It needs the parked row plus **two** more, or
+three new rows if the parked row's repairs do not clear.
+**THE FINDING: ADEK's own sitemap declares 347 URLs about its own register and TEN of the paths it declares
+are scaffolding** — five reading `NurseriesTest`, a sixth `Licensing-and-Accreditation-test`, three error
+pages, and an endpoint whose own title is `Health Check Page` at **209 bytes and 17 served characters** — and
+all ten answer 200. **THE MECHANISM IS IN THE INDEX: the five test pages declare `2026-08-06` in BOTH
+languages, all five, one day** — later than the real `/Education-System/Nurseries` in either edition
+(2026-06-29 EN, 2026-02-24 AR) and **seven years later than the page a parent needs**,
+`Nurseries/Registration-Requirements`, at 2019-07-22 and 2019-07-21 — **and all five carry the same `<title>`
+as the real page they shadow.** Nine rulings, three of them fences this operation earned in the last
+fortnight: **no 200 read as existence on this host**, where a WAF answers 200 with 247 bytes of
+`Request Rejected` and two paths invented from the eye returned clean 404s; **`/en/404` answering 200 at
+124,161 bytes is the register's own error page at its own declared address and may NOT be called a soft
+404** — *a page that IS the error page is not a page that FAILS*; and **every locale read as a SEGMENT, never
+as a substring.** Flip costs priced at cell 1: **vocabulary ZERO**, all three terms checked in
+`i18n-geo.ts`. **RAILS PRICED, AND THE PRICING IS A WARNING THAT EXPIRES:** all four provisional targets sit
+at margin **−1** today and **exactly FIVE pieces in the whole 76-piece approved corpus hold a margin of 1 or
+more, four of them already claimed by Edition 09's rows 6 and 7**, because eleven rows are in flight and
+every one is a claimant. The resolution is the calendar and the brief writes it down so no later cell
+re-derives it: eleven rows ship before 28 December and each becomes a fresh target with room near two and
+demand zero. **Cell 8 must re-price from disk and should expect to replace all four.**
+
+**WHAT WAS DELIBERATELY LEFT, AND WHY IT COST NOTHING:** Edition 09 row 6's **cell 5** (the Arabic Editor's
+gate on Arabic this run composed) and row 7's **cell 3** (the Editor's five tests on a draft this run wrote)
+were both reachable and both left for another desk. **Independence was FREE today and will not be free
+later:** both rows are fenced to 2026-12-21 at the earliest, with roughly ten runs between this close and
+that window, so the 2026-09-06 binding is unspent on both rows and the cheapest independence in the pipeline
+— a different run — costs a day that is not scarce. *The GCC row's Arabic gate caught that piece's own chrome
+lesson turned on its own count, and the Malaysia cell 6 caught its own central superlative; an independent
+cell is where this edition's sharpest corrections have come from, and a run that takes the next cell because
+it is there spends the only control the piece is going to get.*
+
+**NEXT.** Row 6's cell 5 owes a re-read of the restored final stops in `NECESITAN.` and `hacemos en 23
+países.` and a reading-aloud against the **52.3** tashkeel density. Row 7's cell 3 must **re-derive the six
+figures and the two date pairs from the served markup itself** rather than from this draft's annotation —
+the recon it was commissioned from was wrong on the sitemap channel, so the verdict is the first independent
+read of the spine. Edition 10 needs **one more commission** to clear its registry floor without depending on
+the parked row, and the slate's candidate D carries a boundary question against row 1 that **must be declared
+in writing before whichever of the two is briefed second starts drafting**.
