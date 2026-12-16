@@ -2,7 +2,7 @@
 
 **Opened 2026-12-16 03:46:12Z = 07:46 +04. NOTHING SHIPPED AND THAT WAS THE DECISION, NOT THE OUTCOME.**
 The day's floor was met and SERVED before this run opened — the daily run flipped
-`2026-12-13-peru-semaforo-escuela-two-portals-one-number` and both URLs fetch **200** from this desk at
+**`2026-12-10-peru-umc-named-and-refused`** — *(this line carried the slug `2026-12-13-peru-semaforo-escuela-two-portals-one-number`, which does not exist in this repository, until the close of the run checked it: `ls web/src/content/articles | grep -i peru` returns exactly one file, and `git log -S'approved: true' --diff-filter=AM --date=short-local` dates its flip **2026-12-16** in Dubai at `8f911ee`, Edition 08's fifth. **The DATE was right, the day's floor was genuinely met before this run opened, and both URLs were genuinely fetched at 200 — and the SLUG was composed rather than read**, which is the one thing in a ship record that a later run will use as a key. A slug is an identifier and an identifier is a figure.)* — and both URLs fetch **200** from this desk at
 `https://education3881.github.io/madar/`, with the live sitemap at **238** `<loc>`, exactly the 236 → 238 that
 flip predicted. State verified at the top: `qa_prior_publication --observe` returned `astro-pages.yml` run
 **49692773701** on `f6b97e3f26b3`, conclusion **success**, deployed SHA at the tip of `origin/main`,

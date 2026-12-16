@@ -431,7 +431,22 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-09-brazil-alfabetiza-four-dead-links` on 2026-12-15** — *Four dead links, and one number stated
+   `2026-12-10-peru-umc-named-and-refused` on 2026-12-16** — **EDITION 08's FIFTH**, flipped at `8f911ee` by that
+   day's DAILY run before the morning content run opened, derived with the prescribed form
+   (`TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short-local`) and NOT from `date:`, which
+   reads 2026-12-10. *(This clause named `2026-12-09-brazil-alfabetiza-four-dead-links` on 2026-12-15 until the
+   2026-12-16 morning content run, which is the maintenance rule below doing exactly what it was narrowed to do two
+   days earlier: the rule now owes two things, both facts about the past, and the run that found one of them stale
+   fixed it in the same commit as its own close. **The superseded reading follows and is correct as history.**)*
+   Before it, **`2026-12-10-chile-categoria-desempeno-seven-years-two-counts` on 2026-12-15 at `c7c36cc`, EDITION
+   08's FOURTH** — the ship this clause skipped, found by the 2026-12-16 morning content run while repairing the
+   last-ship claim above: the clause chained straight from Peru to Brazil and **Brazil and Chile both shipped on
+   2026-12-15**, which is **Edition 08's SECOND two-piece day** after 12-14's Argentina and Jamaica. **The row this
+   edition's section further down records as *held, at 7 of 8* is Chile, and that record is CORRECT AS HISTORY** —
+   it is the 2026-12-13 China flip's written reason for declining a reciprocal slot, true on the day it was written,
+   and this run's first repair wrongly read it as a live claim. *A record of a past decision and a statement of
+   current state look identical in prose, and the only thing that separates them is the date the sentence carries.*
+   Before them, **`2026-12-09-brazil-alfabetiza-four-dead-links` on 2026-12-15** — *Four dead links, and one number stated
    three ways* / «أربعُ وصلاتٍ لا تُجيب، ورقمٌ واحدٌ بثلاثِ صِيَغ» — **EDITION 08's THIRD**, shipped by the
    daily run with **ZERO RED GATES on the first build with the flags already flipped**, control green on all
    forty on the same parent, sitemap **228 → 232** at exactly the +4 derived from `taxonomy.ts`'s own facet
