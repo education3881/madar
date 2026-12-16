@@ -777,9 +777,11 @@ with and without each row:
 | `chile-categoria-desempeno-seven-years-two-counts` | **`country/chile`**, crossing `n >= 2` | **+4** |
 | `costa-rica-twenty-two-series-seven-last-years` | none | **+2** |
 | `peru-umc-named-and-refused` | none | **+2** |
-| `colombia-icfes-four-calendars-no-fonts` | none | **+2** |
+| `colombia-icfes-four-calendars-no-fonts` | **CONDITIONAL — none if it ships first, `country/Colombia` if it ships second** | **+2 if `2026-12-12-fe-y-alegria-thirteen-years-ten-entries` (Edition 09 row 1) has NOT shipped; +4 if it has** |
 | `dominican-republic-three-sittings-two-years-no-aplica` | none | **+2** |
 | `panama-five-numbers-read-as-zero` | none | **+2** |
+
+**AMENDED 2026-12-16 BY THE DAILY RUN'S GROWTH FUNCTION — THE ORDER-INDEPENDENCE PROOF BELOW IS TRUE OVER THE SIX ROWS IT ENUMERATES AND FALSE OVER A SEVENTH IT COULD NOT SEE.** `2026-12-11-colombia-icfes-four-calendars-no-fonts` (this edition's row 8) and `2026-12-12-fe-y-alegria-thirteen-years-ten-entries` (**Edition 09**'s row 1) are the only two Colombian pieces in the corpus, both held, and **Colombia stands at ZERO approved pieces** — so neither can cross `taxonomy.ts`'s `n >= 2` country bar alone and **the pair crosses it together.** Tallied three ways with no sitemap read: each alone **38 → 38 facets, +2**; both **38 → 39, gaining `country/Colombia`, +6.** *2 + 2 = 4 and the pair costs 6.* **So whichever of the two ships SECOND pays +4, and the table row below carries the condition rather than the number.** *A pairwise contention test run inside one edition cannot see a partner in another, and a country at zero needs TWO pieces where a country at one needs one — which is why the six summed and the seventh does not. #57 pointed at a page count: tally against the population the BAR has, not the population the comparison was built on.* Note: `agents/growth/2026-12-16-the-pair-that-breaks-order-independence.md`.
 
 **THE PREDICTIONS ARE ORDER-INDEPENDENT AND THAT IS MEASURED RATHER THAN ASSUMED:** the six run together
 predict **+14** on **one** new facet, and the six run separately sum to **4 + 2 + 2 + 2 + 2 + 2 = 14** on the
