@@ -122,16 +122,41 @@ live in `content-drafts/drafts/` and are invisible to a sweep of `web/src/conten
 
 | provisional target | room | demand | margin | why it is named |
 |---|---:|---:|---:|---|
-| `2026-05-27-uae-madrasa-tiktok` | 2 | 2 | **−1** | the only approved UAE piece in the corpus |
-| `2026-12-07-china-preschool-records-thirteen-grounds` | 2 | 2 | **−1** | ECE, and a register's own enumerated grounds |
-| `2026-05-25-bo-teacher-chalk` | 2 | 2 | **−1** | `ECE access` |
-| `2026-05-28-kuwait-ccet-arabic-tests` | 3 | 3 | **−1** | a Gulf regulator's own tests |
+| `2026-05-27-uae-madrasa-tiktok` | 2 | 2 | **0** | the only approved UAE piece in the corpus |
+| `2026-12-07-china-preschool-records-thirteen-grounds` | 2 | 2 | **0** | ECE, and a register's own enumerated grounds |
+| `2026-05-25-bo-teacher-chalk` | 2 | 2 | **0** | `ECE access` |
+| `2026-05-28-kuwait-ccet-arabic-tests` | 3 | 3 | **0** | a Gulf regulator's own tests |
 
-**ALL FOUR ARE OVERSUBSCRIBED TODAY AND THAT IS NOT A PROBLEM TO SOLVE AT CELL 1.** Measured across the
-whole approved corpus, **exactly FIVE pieces hold a margin of 1 or more** — `indonesia-permen-13-coding-ai`
-at 2, and `rohingya-myanmar-curriculum`, `poland-ukrainian-students`, `nz-ncea-corequisite` and
-`gaza-education-continuity` at 1 — **and four of those five are already claimed by Edition 09's rows 6 and
-7.** The board is tight because eleven rows are in flight and every one of them is a claimant.
+**ALL FOUR ARE EXACTLY SPOKEN FOR TODAY — ROOM EQUALS DEMAND ON EVERY ONE — AND THAT IS NOT A PROBLEM TO
+SOLVE AT CELL 1.** **CORRECTED IN-RUN, AND THE CORRECTION IS THE ENTRY WORTH KEEPING: this table first
+printed `−1` in all four margin cells and this paragraph first said FOUR ARE OVERSUBSCRIBED and that
+`exactly FIVE pieces hold a margin of 1 or more`. The room and demand columns were RIGHT and the margin
+column subtracted one too many, four times — `2 − 2` is 0 — and the corpus figure was wrong by eleven.**
+Re-derived from disk against a population stated in so many words: **76 approved targets and ELEVEN
+claimants, being the 9 held pairs in `web/src/content/articles/` plus the 2 drafts in
+`content-drafts/drafts/` that have no collection file at all** — Edition 09's rows 6 and 7. On that
+population **SIXTEEN of the 76 hold a margin of 1 or more**: `indonesia-permen-13-coding-ai` at 3;
+`gaza-education-continuity`, `nz-ncea-corequisite`, `poland-ukrainian-students` and
+`rohingya-myanmar-curriculum` at 2; and `egypt-ekb-decade`, `ghana-cbe-curriculum`,
+`morocco-ecoles-pionnieres`, `sudan-exam-continuity`, `turkiye-earthquake-school-recovery`,
+`ukraine-wartime-schooling`, `yemen-teacher-pay-continuity`, `hunan-idle-campuses-eight-afterlives`,
+`brazil-alfabetiza-four-dead-links`, `chile-categoria-desempeno-seven-years-two-counts` and
+`peru-umc-named-and-refused` at 1. **The board is NOT tight; it is balanced**, and eleven rows in flight are
+eleven claimants against sixteen slots.
+**TWO INSTRUMENT DEFECTS WERE FOUND GETTING TO THAT NUMBER AND BOTH BELONG IN A BRIEF, because the next cell
+that re-prices will write the same two.** First: `related:` is a YAML **BLOCK** sequence in this corpus, and
+a first sweep that assumed an inline flow list returned **ZERO rails for all 76 pieces and printed every
+one of them as margin 6** — *a parser that does not know the field's shape answers cleanly and answers
+nothing*, which is #163 pointed at a frontmatter key. Second: the frontmatter was taken as
+`text.split('---')[1]`, and **one approved piece carries `---` inside its own frontmatter**
+(`2026-07-07-netherlands-doorstroomtoets`), so that piece was classified HELD and its five rails were
+counted as demand — *a delimiter that also occurs inside the thing it delimits*. The working form is in the
+tool note below: read from the first `---` line to the next line that is exactly `---`, and count rails from
+`^related:` followed by indented `-` items. **And the claimant population must be stated, never assumed:** a
+sweep over `content-drafts/drafts/*.md` that does not exclude the `-ar` twins and the drafts whose slug
+already has a collection file counts **31 claimants instead of 11** and reports eight slots where there are
+sixteen. *#57 three times in one measurement: the count was wrong, then the parser was wrong, then the
+population was wrong, and each wrong answer looked finished.*
 
 **THE RESOLUTION IS THE CALENDAR AND IT IS WRITTEN HERE SO NO CELL RE-DERIVES IT.** This row flips inside
 Edition 10's window, **28 December to 3 January**, and between today and that window **eleven rows are
@@ -167,3 +192,27 @@ are the right four. **No cell before cell 8 may treat them as settled, and cell 
 
 **THE FLAG MAY NOT MOVE BEFORE 2026-12-28**, the edition's window. **Cell 6 is owed to a run that is
 neither cell 2's nor cell 3's**, per 2026-09-06.
+
+## TOOL NOTE — the rail-pricing form, written down because it was wrong three times before it was right
+
+Rail pricing is re-derived at cell 8 by rule, so the form belongs here rather than in a run log. Three
+properties of this corpus defeat the obvious one-liner, and each of the three returns a clean, finished,
+wrong answer:
+
+1. **`related:` is a YAML BLOCK sequence**, not an inline flow list. Match `^related:` followed by indented
+   `-` items. A flow-list regex matches nothing and reports every piece with **zero** outbound rails and
+   therefore the maximum margin of six.
+2. **`---` occurs inside at least one piece's own frontmatter.** Do not take `text.split('---')[1]`; read
+   from the first `---` line to the next line that is **exactly** `---`. The one offender today is
+   `2026-07-07-netherlands-doorstroomtoets`, whose `approved: true` sits below an embedded delimiter, so the
+   naive split classifies a served piece as HELD and counts its rails as demand against other pieces.
+3. **The claimant population is not `content-drafts/drafts/*.md`.** It is the pieces that will be flipped
+   and are not flipped yet: the **held pairs in `web/src/content/articles/`** plus the drafts that have **no
+   collection file at all**. Counting the directory raw triple-counts — the `-ar` twins, and every held
+   row's draft beside its own collection file.
+
+Room is `6 − the target's own OUTBOUND rail count`. Demand is the number of claimants naming it. Margin is
+`room − demand`, and a margin of **0** means the target is exactly spoken for, which is **not**
+oversubscribed and **not** spendable. Print the population line with every reading — *N approved targets, M
+claimants, being X held pairs and Y unplaced drafts* — because the three defects above all present as a
+plausible total and only the stated population makes them visible.
