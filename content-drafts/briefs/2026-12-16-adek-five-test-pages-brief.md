@@ -1,5 +1,31 @@
 # Editor's brief — `2026-12-16-adek-five-test-pages`
 
+> **SUPERSEDED IN PART BY ITS OWN CELL 2, 2026-12-16.** The draft at
+> `content-drafts/drafts/2026-12-16-adek-five-test-pages.md` corrects four things in this brief, and a cell
+> reading this file must take the draft's hand-off as the state:
+>
+> 1. **The title.** Twice. This brief's title printed a `<lastmod>` as a date; the served title is
+>    **Five pages named Test, and the site map that sends you there**.
+> 2. **The site map does NOT merely omit the test tree — it is the ROUTE INTO IT.** `NurseriesTest` occurs
+>    zero times in `/en/Sitemap`'s served text and **once in its markup**, as the `href` behind the visible
+>    word *Nurseries*. That address answers **302** in 194 bytes titled *Object moved* and resolves to
+>    `/en/Education-System/NurseriesTest/Nurseries-About`, 200 at 128,192 bytes titled *Nurseries*.
+>    **Open question 4 is answered in the opposite direction to the one this brief predicted.**
+> 3. **The scaffolding count is NINE in English, not ten.**
+>    `/en/Education-System/Higher-Education/Licensing-and-Accreditation-test` serves a working page of
+>    **4,035** characters titled *Higher Education Authorization*. A `-test` suffix is not evidence about a
+>    page, which is this brief's own 200-is-not-existence ruling read in the other direction.
+> 4. **`2026-08-06` is declared by SIXTEEN entries, not ten** — the five test pairs plus
+>    `/en/Education-System`, `/en/Education-System/Education-Policies` and three real policy pairs — **so the
+>    date is a release and does not mark the test tree out.** Open question 2 is answered and it cost the
+>    piece an argument.
+>
+> **And every byte figure in this brief is an UNDER-COUNT by that file's CR count.** They were read in
+> Python text mode, which folds CRLF. The transferred figures are 125,266 for `/en/404`, 132,990 for
+> `/Nurseries`, 218 for the health check, and so on — each exactly the figure below plus 1,090 to 1,155
+> carriage returns. *The register served byte-identical documents hours apart; the apparent change was this
+> desk's own newline handling, proved on eleven files at once.*
+
 **Cell 1. Edition 10, row 2. Commissioned 2026-12-16 (Asia/Dubai) by the morning content run**, which had
 already taken cell 4 of Edition 09's row 6 and cell 2 of its row 7 and then delivered this edition's slate
 earlier in the same run. **SECOND ROW OF EDITION 10 — the first being `2026-11-22-abu-dhabi-irtiqaa-biennial-yield`,
