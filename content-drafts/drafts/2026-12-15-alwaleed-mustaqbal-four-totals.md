@@ -49,9 +49,14 @@ not reach the documents that would settle it.
 
 ## The number in the title and the number in the summary
 
-The project page's own `<title>`, its `og:title` and its own URL path all say the same thing: Alwaleed
-Philanthropies *supports Mustaqbal Project to train 660 Yemeni students*. The page's URL carries the 660
-in the path itself.
+The project page's own `<title>`, its `og:title` and its own URL path all say the same thing. The title
+and the share card both read, in full, *Alwaleed Philanthropies “Global” supports Mustaqbal Project
+to train 660 Yemeni students in collaboration with the Saudi Development and Reconstruction Program for
+Yemen and EFE*, and the URL carries the 660 in the path itself. The page's `description` and
+`og:description` say it a fourth and a fifth time, and they say what kind of number it is: *The Mustaqbal
+Project aims to support and empower (660) Yemeni students through the implementation of the basic courses
+of the education program ending with employment (EFE)*. **So the register's own metadata calls the 660 an
+aim**, and it is the register, not this desk, that expands EFE.
 
 Its impact panel, a few hundred pixels below, has a key headed `Beneficiaries`, and that key says **500
 Yemeni youth in Aden received vocational and entrepreneurial training**. That is an achieved count, in the
@@ -61,20 +66,23 @@ Then the body says it a third time, in the present: **The Mustaqbal Project seek
 students.** So the same number is the programme's target in one sentence and its result in another, on one
 page, and a fourth number — the 660 — is in the page's title, its share card and its address.
 
-## The two tracks the page itemises
+## The programmes the page itemises
 
-Under a heading reading `2025 Achievements`, the page says the second phase has been completed, and
-itemises it:
+Under a heading reading `2025 Achievements`, the page says *The second phase has been completed
+successfully:* and itemises it under **three** named programme headings, in six list items. Four of the six
+carry a figure, and the lines below are the page's own, one row per list item:
 
-| the page's own line | the figure |
-|---|---:|
-| Yemeni youth trained, with a 93% graduation rate | **303** |
-| graduates successfully placed in jobs | **202** |
-| Yemeni youth empowered with entrepreneurial skills | **214** |
-| graduates entering the workforce | **186** |
-| graduates who launched their own income-generating activities | **119** |
+| under this heading | the page's own list item |
+|---|---|
+| `Job Training and Placement Program` | *303 Yemeni youth trained, with a 93% graduation rate* |
+| `Job Training and Placement Program` | *202 graduates successfully placed in jobs despite labor market challenges* |
+| `Self-employment and Entrepreneurship programs` | *214 Yemeni youth empowered with entrepreneurial skills, with 186 graduates entering the workforce.* |
+| `Self-employment and Entrepreneurship programs` | *119 graduates launched their own income-generating activities.* |
+| `Employment and Partnerships Outcomes` | three items, none of them a figure |
 
-The same block ends: *Mustaqbal Project has been renewed for Phase Three – 2027.*
+**The 214 and the 186 are one line, not two**, and the two figure-bearing headings divide the phase into a
+jobs track and a self-employment track. The third heading's three items end the block: *Mustaqbal Project
+has been renewed for Phase Three – 2027.*
 
 **This piece prints those lines and does no arithmetic on them.** They are the register's own, each with
 its own subject, and adding any two of them would be this desk deciding what the programme's size is —
@@ -91,8 +99,8 @@ as part of the "Mustaqbal – Phase II" project*, at a ceremony at Qasr Saba Hal
 page the graduation count of the second phase alone** — the same phase the project page itemises as 303
 and 214.
 
-The second dates itself **2025-10-30** and announces a third phase. It says *the third phase targets 575
-youth in Aden and neighboring governorates through three main tracks*, and itemises them as **525** for
+The second dates itself **2025-10-30** and announces a third phase. It says: *The third phase targets 575
+youth in Aden and neighboring governorates through three main tracks:* and itemises them as **525** for
 jobs in promising sectors, **25** in healthcare and **25** in entrepreneurship. It is the only one of the
 three pages that gives a figure for the whole partnership: *a successful partnership that began in 2021,
 which empowered nearly 3,000 young men and women.*
@@ -135,8 +143,7 @@ first and the employment purpose second.
 
 ## The index that reaches none of them
 
-`robots.txt` is 331 bytes and names five sitemaps — on the apex host, not the `www` host the site serves.
-All five answer. They hold **8, 34, 50, 50 and 50** URLs. **Every one has `urlset` as its root element,
+`robots.txt` is 331 bytes and names five sitemaps. All five answer. They hold **8, 34, 50, 50 and 50** URLs. **Every one has `urlset` as its root element,
 none is a `sitemapindex`, and not one names a continuation.**
 
 The campaigns file is the control that makes fifty a cap rather than a coincidence: **it stops at 34**, so
@@ -155,14 +162,17 @@ stated as measured, with the campaigns file cited as its control.
 Exactly one of the 61 English project slugs carries the word `Education`, and it is a different programme:
 Ejada, in Jordan, with Save the Children.
 
-**Its `Beneficiaries` key says 350,000** — *children, teachers, and caregivers*. Its body itemises **3,370**
-teachers and **178** supervisors trained, **84,250** students who *directly benefited*, **170** accredited
-training hours, **17** ministry staff, **10** courses, and then, under a completed implementation phase,
-**1,726** additional teachers, **43,000+** students *in 2024 alone* and *more than* **280,000** individuals
+**Its `Beneficiaries` key says the programme is** *benefiting 350,000 children, teachers, and caregivers*.
+Its body itemises **10** tailored courses, **3,370** ministry teachers and **178** ministry supervisors
+trained, **84,250** students who *directly benefited*, **170** accredited training hours, **17** ministry
+staff, and then, under a later phase, **1,726** additional teachers, an expansion to **206** schools across
+Jordan, **43,000+** students who *directly benefited in 2024 alone* and *more than* **280,000** individuals
 who *benefited indirectly*.
 
-**The string 350,000 occurs once on that page, in the summary key, and no figure in its body is that
-number.** This piece names none of them as the programme's size either. **It is the second instance of one
+**The 350,000 appears once in that page's rendered text, in the summary key, and no figure in its body is
+that number.** In the document it appears twice, as every figure on these pages does: each page carries its
+own data payload beside its rendered markup, so a count taken in the markup returns two of everything and
+the figure's one home is still the key. This piece names none of them as the programme's size either. **It is the second instance of one
 class on one register: the number that summarises a programme sits in a different place from the numbers
 that make it up, and on neither page do the two meet.** That page is in no sitemap either.
 
