@@ -169,6 +169,47 @@ education and **may not be printed beside the 2026 item's 94 and 76 percent**; a
 condition is **met on the 2023 item in the register's own words**, naming Sara Musallam with three posts,
 while **the 2026 item names nobody.**
 
+**8. EDITION 10 ROW 2 TAKEN TO CELL 2 BY THE SAME RUN THAT COMMISSIONED IT** (`b124ca6`), with the brief it
+came from marked superseded in part in its own commit (`6aadb2f`). 1,310 body words, title 60/100, dek
+188/200, nine source entries, zero guillemets, frontmatter parsed as YAML. Cells 3 and 6 are still another
+desk's.
+**THE TITLE CHANGED TWICE INSIDE THE CELL AND THE SECOND CHANGE IS THE FINDING.** The commissioned title,
+*…and a registration page dated 2019*, printed a `<lastmod>` as a date — the worst place in this publication
+to do that — and its replacement, *…and a site map that names none of them*, **was INVERTED an hour later by
+asserting a quoted span against the RAW served bytes instead of tag-stripped text.** `NurseriesTest` occurs
+**ZERO** times in `/en/Sitemap`'s served text and **ONCE** in its markup, as the `href` behind the visible
+word *Nurseries*. **That address answers 302 in 194 bytes titled `Object moved` and resolves, in one
+redirect, to `/en/Education-System/NurseriesTest/Nurseries-About` — 200, 128,192 bytes, titled
+`Nurseries`.** **So the department's own human-readable site map is the ROUTE INTO the test tree, and the
+real `/Education-System/Nurseries` page is not what that link reaches.** *#163 in both directions inside one
+measurement: the stripped reading said zero and was right about the reader's eye, the raw reading said one
+and was right about where the link goes. The sentence that had to be withdrawn was built on an instrument
+that cannot see an attribute — which is the same blindness that put a false colour claim into four served
+bodies three weeks ago.* **The discipline that caught it is the one this run had already paid for once
+today**, in unit 2, on nine Spanish spans.
+**AND THE FIVE TEST PAGES ARE NOT STUBS:** they are the served `/Nurseries` page split four ways plus an
+About page, 1,970 to 3,430 served characters each, all five titled `Nurseries`, and **both the test tree and
+the real page carry *launch a total of 10 public nurseries by the end of 2024* in the PRESENT TENSE** on
+pages the index dates 2026-08-06, 2026-06-29 and 2026-02-24.
+**THREE MORE BRIEF CLAIMS WERE CORRECTED BY READING, AND TWO OF THEM COST THE PIECE AN ARGUMENT:** the
+scaffolding count is **NINE in English and not ten**, because `Licensing-and-Accreditation-test` serves a
+working 4,035-character page titled *Higher Education Authorization* — *a `-test` suffix is no more evidence
+of absence than a 200 is of existence, which is the brief's own ruling read backwards*; and **`2026-08-06`
+is declared by SIXTEEN entries and not ten**, including `/en/Education-System` itself and three real policy
+pairs, **so the date is a RELEASE and does not mark the test tree out at all.** The body now argues from the
+title, the navigation and the redirect.
+**AND EVERY BYTE FIGURE IN THE BRIEF IS AN UNDER-COUNT, WITH THE CAUSE PROVED ON ELEVEN FILES AT ONCE:**
+reading these documents in Python text mode folds CRLF, and on each of the eleven the folded figure is
+exactly the transferred figure minus that file's CR count — 1,090 to 1,155 each, 9 in the health-check
+page. *So the register served byte-identical documents hours apart and the apparent change was this desk's
+own newline handling. The slate recorded one instance of this class at the top of the run; this is the same
+error with a denominator.*
+**RAILS: the brief's four were NOT used, and that is the margin rule working as designed.** All four stood
+at margin 0, where room equals demand, so naming them from a draft would have taken each to −1 —
+**including `2026-05-27-uae-madrasa-tiktok`, the only approved UAE piece in the corpus, so a piece about the
+UAE cannot rail to this publication's other UAE piece without oversubscribing it.** Four replacements were
+verified from disk inside the cell at margin 1 or better.
+
 **WHAT WAS DELIBERATELY LEFT, AND WHY IT COST NOTHING:** Edition 09 row 6's **cell 5** (the Arabic Editor's
 gate on Arabic this run composed) and row 7's **cell 3** (the Editor's five tests on a draft this run wrote)
 were both reachable and both left for another desk. **Independence was FREE today and will not be free
