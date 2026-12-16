@@ -27,7 +27,7 @@ hero:
   src: "/stills/2026-12-10-costa-rica-twenty-two-series-seven-last-years.svg"
   alt: "A paper-cream page in ink. Twenty-two horizontal rules are stacked at one even spacing, all starting at the same left margin, each as long as the last data year of one of the index's twenty-two publication series. They are ordered longest at the top, so the right-hand ends fall away in a staircase of seven steps, one step for each of the seven years the series stop in, and the depth of each step is how many series stop in that year: one, four, seven, two, five, one and two. The top rule is the longest and the only one in warm kiln-orange: it is the single series whose column reaches 2026. The shortest rule is 660 pixels behind it, six years at the same scale. The page is clear to the right of the longest rule, and nothing else on it is orange."
   caption: "سكون · The Still · Costa Rica"
-approved: false
+approved: true
 ---
 
 Costa Rica's Ministry of Public Education keeps its education statistics on one page. The
