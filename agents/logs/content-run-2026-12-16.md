@@ -74,7 +74,15 @@ pieces it was read from can disagree with the corpus for a month.*
 
 **4. EDITION 10's SLATE DELIVERED — nine candidates, A and B carried from the daily run's door census and
 C to I anchored today** (`521877e`), at `content-drafts/recon/2026-12-16-ed10-slate.md`, **owed by Thursday
-2026-12-17 and delivered a day early.** `www.adek.gov.ae` answers 200 (the control); **`www.moe.gov.ae`
+**2026-12-24** and delivered EIGHT DAYS EARLY — and this clause first read *owed by Thursday 2026-12-17 and
+delivered a day early*, which is the Edition 07 slate's own deadline error INVERTED.** The plan's rule is
+*by each Thursday, the NEXT edition has a slate*; on Thursday 17 December the current edition is 08 and the
+next is 09, whose slate shipped on 12-08, so Edition 10's falls due on **Thursday 24 December**. Both dates
+ARE Thursdays, which is why the wrong one read as checked. *The 12-04 run got the date right and the weekday
+wrong; this one got the weekday right and the WEEK wrong, and in both cases the half that was correct is what
+stopped the check. A deadline derived from a rule with two operands is not checked by verifying one of
+them.* The slate file itself carries the correct date in its own first paragraph, so the error was in the log
+and never in the artefact. `www.adek.gov.ae` answers 200 (the control); **`www.moe.gov.ae`
 returns curl exit 7 after 10.05 s and `www.ese.gov.ae` exit 28 at 25 s, both reproducing the daily run's
 reading fifty minutes later**, so the federal ministry door is asked and recorded closed for a second time in
 one day. The slate carries a section recording **three of this desk's own instrument errors**: fourteen
