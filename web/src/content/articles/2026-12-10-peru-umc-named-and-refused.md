@@ -32,7 +32,7 @@ sources:
 hero:
   src: "/stills/2026-12-10-peru-umc-named-and-refused.svg"
   alt: "A paper-cream page in ink. Nineteen horizontal rules of identical length, 420 pixels each, run from x = 190 to x = 610, stacked at an even 24 pixels from y = 96 to y = 528, so the vertical position of any rule returns its number: (y minus 96) divided by 24, plus one. Eighteen of the nineteen are ink at a weight of 2. The TWELFTH from the top, at y = 360, is drawn instead in warm kiln-orange at a weight of 3.2, and from its right end a single orange rule of the same weight continues 300 pixels to the right, from x = 610 to x = 910, where it stops. Nothing is drawn at x = 910 and nothing stands to the right of it: 290 pixels of the page's width remain clear to the right margin, and the orange rule ends in that clear space rather than at a mark, a tick, a disc or an edge. There are nineteen rules because the ministry's directory of officials prints nineteen posts, each exactly once, and the twelfth of them is the one this piece follows. The rule that leaves it is orange for the same reason the twelfth rule is: it is the one route this register offers onward. It ends in open page because the host at the end of that route refused this reader, and a refusal gives a reader nothing to draw. Nothing is labelled, nothing is numbered, no rule runs along any edge, and nothing else on the page is orange."
-approved: false
+approved: true
 ---
 
 Peru's Ministry of Education does not have a website. It has a tenancy.

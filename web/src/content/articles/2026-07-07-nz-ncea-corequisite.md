@@ -11,6 +11,7 @@ type: curated
 related:
   - 2026-07-16-australia-naplan-reset
   - 2026-06-17-korea-aidt-reversal
+  - 2026-12-10-peru-umc-named-and-refused
 contains_composites: false
 arabicVersion: 2026-07-07-nz-ncea-corequisite
 sources:
