@@ -1,5 +1,5 @@
 ---
-title: "Four thousand seats, then twelve thousand, and no sentence naming both"
+title: "Four thousand seats, then twelve thousand, and no announcement naming both"
 dek: "Abu Dhabi's education department announced a nursery build in 2023 and a nursery expansion in 2026. Both are still served, both are in its own index, and neither announcement mentions the other."
 date: 2026-12-16
 country: United Arab Emirates
@@ -22,22 +22,22 @@ sources:
     url: "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate"
     publisher: "Department of Education and Knowledge (ADEK), Abu Dhabi"
     read: "2026-12-16"
-    note: "Fetched direct from this desk on 2026-12-16: http 200, 128,649 bytes transferred, 4,427 characters of served text. Its own date element, class 'news-date field-date', reads '14 Jul 2023, 01:02 PM'. The XML sitemap gives this address a <lastmod> of 2024-11-25 in both editions. The path carries a DOUBLE hyphen, over-2-Years--across, which is the title's double space; the single-hyphen form answers http 404 at 293 bytes."
+    note: "Fetched direct from this desk on 2026-12-16: http 200, 128,649 bytes transferred, 4,427 characters of served text. Its own date element, class 'news-date field-date', reads '14 Jul 2023, 01:02 PM'. The XML sitemap gives this address a <lastmod> of 2024-11-25 in both editions. The path carries a DOUBLE hyphen, over-2-Years--across, which is the double space in the document's <title> element; its own <h1> carries a single space, so the page disagrees with itself about its title, and the single-hyphen form of the address answers http 404 at 293 bytes. RE-READ AT CELL 3 ON 2026-12-16: all six figures in this note reproduce exactly. Its last breadcrumb item points at this article, carries this article's title as its title attribute, and displays the headline of a different article, Abu Dhabi's Virtual Charter School Students Conquer COVID Challenges to Graduate with Exceptional Grades."
   - title: "ADEK Expands Al Ghad Nurseries Capacity across Emirate"
     url: "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate"
     publisher: "Department of Education and Knowledge (ADEK), Abu Dhabi"
     read: "2026-12-16"
-    note: "http 200, 128,914 bytes transferred, 4,862 characters of served text. Its own 'news-date field-date' element reads '18 Sep 2026, 03:00 PM'. The XML sitemap gives this address a <lastmod> of 2026-09-21 in both editions."
+    note: "http 200, 128,914 bytes transferred, 4,862 characters of served text. Its own 'news-date field-date' element reads '18 Sep 2026, 03:00 PM'. The XML sitemap gives this address a <lastmod> of 2026-09-21 in both editions. RE-READ AT CELL 3 ON 2026-12-16: every figure and every quoted span in this note and in the body reproduces exactly, and the article names no person in either edition, counted on both. Its last breadcrumb item points at this article and displays the headline of a different one, Summer Enrichment Programs Engage 1,300+ Students across Abu Dhabi and Al Ain, so the string 1,300 is in this document's served text and not in its article."
   - title: "دائرة التعليم والمعرفة تفتتح 10 حضانات جديدة في إمارة أبوظبي خلال عامين"
     url: "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate"
     publisher: "Department of Education and Knowledge (ADEK), Abu Dhabi"
     read: "2026-12-16"
-    note: "The Arabic edition of the 2023 announcement, fetched direct on 2026-12-16: http 200, 132,339 bytes transferred, 4,099 characters of served text. Its own date element reads '14/07/2023 01:02:00 م', the same instant as the English original in a different format. Declared in the sitemap with the same <lastmod> as its English twin, 2024-11-25."
+    note: "The Arabic edition of the 2023 announcement, fetched direct on 2026-12-16: http 200, 132,339 bytes transferred, 4,099 characters of served text. Its own date element reads '14/07/2023 01:02:00 م', the same instant as the English original in a different format. Declared in the sitemap with the same <lastmod> as its English twin, 2024-11-25. READ AS PROSE AT CELL 3 ON 2026-12-16, not swept: it carries the 70 per cent as an improvement of up to 70 per cent, بنسبة تصل إلى, where the English states the figure flat; it names the minister as سارة عوض مسلم, three names where the English prints two; and it carries FOUR tatweel characters, U+0640, inside the words مشـروع, يقتصـر, البشـري and عشـر, three of them inside the minister's own quotation. Its last breadcrumb item points at this article and displays the headline of a different one, which is where this document's only other percentage, 90%, comes from."
   - title: "توسيع الطاقة الاستيعابية لحضانات الغد في الإمارة"
     url: "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate"
     publisher: "Department of Education and Knowledge (ADEK), Abu Dhabi"
     read: "2026-12-16"
-    note: "The Arabic edition of the 2026 announcement, fetched direct on 2026-12-16: http 200, 132,331 bytes transferred, 4,132 characters of served text. Its own date element reads '18/09/2026 03:00:00 م', the same instant as the English original. Declared in the sitemap with the same <lastmod> as its English twin, 2026-09-21. An Arabic numeral sweep of this document found '12,000 مقعد' twice and no percentage outside markup, which is a fact about the sweep's pattern and not about the page."
+    note: "The Arabic edition of the 2026 announcement, fetched direct on 2026-12-16: http 200, 132,331 bytes transferred, 4,132 characters of served text. Its own date element reads '18/09/2026 03:00:00 م', the same instant as the English original. Declared in the sitemap with the same <lastmod> as its English twin, 2026-09-21. An Arabic numeral sweep of this document found '12,000 مقعد' twice and no percentage outside markup, which is a fact about the sweep's pattern and not about the page. READ AS PROSE AT CELL 3 ON 2026-12-16, which answered it: the page carries 94% and 76% once each, in one sentence, and the sweep was wrong about the page and right about itself. The Arabic attributes the 94 to the programme's preliminary results, النتائج الأولية للبرنامج, where the English says To date, and writes 76% منهم, naming the denominator the English leaves open. It carries ZERO tatweel characters against its 2023 sibling's four. Its last breadcrumb item points at this article and displays a different article's headline, المعرض الفني الطلابي وطني إبداعي."
   - title: "Department of Education and Knowledge, Abu Dhabi — XML sitemap"
     url: "https://www.adek.gov.ae/sitemap.xml"
     publisher: "Department of Education and Knowledge (ADEK), Abu Dhabi"
@@ -73,13 +73,17 @@ This one does carry measurements:
 
 And a commitment about staffing: *as the network grows, ADEK aims to create more than 1,000 additional opportunities for Emirati women.*
 
-It names nobody. The strings `Musallam` and `Sara` occur zero times in its served text. The 2023 item quotes a minister by name and post; the 2026 item quotes the department.
+It names nobody, and this was counted in both editions rather than in one. The strings `Musallam` and `Sara` occur zero times in the served text of the English item; `معالي`, `سارة`, `مسلم`, `وزيرة` and `قالت` occur zero times in the Arabic. The 2023 item quotes a minister by name and post in both of its editions; the 2026 item quotes the department in both of its own.
 
 ## What is not in either
 
 The two announcements do not refer to one another, and this is counted rather than observed. In the served text of the 2023 item, `Al Ghad` occurs **zero** times; in the 2026 item it occurs **seven**. `Public Nurseries Project` occurs **once** in the 2023 item and **zero** times in the 2026 one. `4,000` occurs three times and then none; `12,000` occurs none and then twice.
 
-So the register holds two named programmes — the Public Nurseries Project and Al Ghad Nurseries — covering the same emirate, the same age range and the same kind of place, and no sentence in either document names both. The 2026 item does say that *Al Ghad Nurseries currently operate across Abu Dhabi and Al Ain*. It does not say how many there are.
+So the register holds two named programmes — the Public Nurseries Project and Al Ghad Nurseries — covering the same emirate, the same age range and the same kind of place, and no sentence in either announcement names both. The 2026 item does say that *Al Ghad Nurseries currently operate across Abu Dhabi and Al Ain*. It does not say how many there are.
+
+The index is asymmetrical about the two names in the same direction. Of the **343** distinct addresses the department declares, the string `Al Ghad` appears in exactly **two**, and the two are the 2026 announcement in its two languages. The network the department says it is expanding to twelve thousand places has no page of its own in the department's own index of itself. `Public-Nurseries` — the older programme's name — is a declared path, in both languages, at `/Education-System/NurseriesTest/Public-Nurseries`, with a `<lastmod>` of **2026-08-06**. What that address is, and what the five addresses beside it are, is the subject of a separate piece and is not read here.
+
+One scoping sentence is owed, because the claim above is about the two announcements and a reader will reasonably take it wider. The department's nursery pages do carry a sentence that names both programmes together. This piece does not print it and does not count its figure; that sentence belongs to the separate piece named above. What is measured here is that **neither announcement refers to the other**, which is a different and narrower thing, and it is the thing a reader arriving at either address is left with.
 
 This piece does not add 4,000 to 12,000, and it does not treat the second figure as the first one grown. The department has not said that they are the same seats, and nothing served at these two addresses says how the earlier count stands today.
 
@@ -93,19 +97,57 @@ A `<lastmod>` says when a file last changed. It is not a publication date, and t
 
 The 2023 announcement's own date is **79 days** before the October intake it announces, which reads exactly as an announcement should. Read from the sitemap's date instead, the same sentence would be announcing a registration window that had closed thirteen months earlier. The register contains both readings; only one of them is the article.
 
-## What the two editions agree about
+## What the two editions agree about, and what they do not
 
-The department publishes both announcements in Arabic as well, at the matching `/ar-AE/` addresses, and this desk fetched all four.
+The department publishes both announcements in Arabic as well, at the matching `/ar-AE/` addresses, and this desk fetched all four and read the two Arabic bodies as prose rather than sweeping them for a pattern.
 
-The Arabic editions carry the same instants: `14/07/2023 01:02:00 م` and `18/09/2026 03:00:00 م`. The sitemap gives each pair one `<lastmod>`, identical across the two languages.
+About the dates they agree. The Arabic editions carry the same instants: `14/07/2023 01:02:00 م` and `18/09/2026 03:00:00 م`. The sitemap gives each pair one `<lastmod>`, identical across the two languages. That is a null result and it is reported because the comparison was made. A register that dates one thing differently in its two editions is a finding this publication has had to make elsewhere this month. Here the two editions agree, and a reader of either gets the same date.
 
-That is a null result and it is reported because the comparison was made. A register that dates one thing differently in its two editions is a finding this publication has had to make elsewhere this month. Here the two editions agree, and a reader of either gets the same date.
+About the percentages they do not, and the difference is a hedge each time.
+
+The Arabic twin of the 2026 item carries both figures, once each, in a single sentence: *وأظهرت النتائج الأولية للبرنامج أن 94% من الأطفال حققوا أهداف الجاهزية للغة العربية، وأسهم الفحص النمائي المبكر في تحديد الأطفال الذين يحتاجون إلى دعم إضافي، حيث حقق 76% منهم تقدماً ملحوظاً بعد توفير الدعم.* The English says *To date*. The Arabic says the programme's **preliminary results** showed it. And where the English writes *with 76 percent demonstrating measurable progress*, leaving open what the 76 per cent is 76 per cent of, the Arabic writes `76% منهم` — 76 per cent **of them**, the children the screening identified.
+
+The same thing happens to the one percentage in the 2023 item. The English reads *Children who benefit from a quality early education show 70% improvement in their language, math and social skills.* The Arabic reads *يسجّل الطلبة الملتحقون بالتعليم المبكر تحسناً بنسبة تصل إلى 70% في أدائهم في مواد اللغة والرياضيات* — an improvement **of up to** 70 per cent, which is a ceiling where the English states a result.
+
+The three percentages above are every percentage the two articles print in English, enumerated rather than sampled: one in the 2023 item and two in the 2026 one. All three are hedged in the register's Arabic edition and unhedged in its English one, and the hedge runs the same way every time. This publication's rule is that a hedge in a source's citation must appear in the sentence that uses it. The hedges are in this register; they are in one of its two editions; and a reader of the English is not told that the department's own Arabic calls the same 94 per cent preliminary.
+
+The minister's name is the fourth place the two editions differ, and the difference is a whole word. The English prints *Sara Musallam*; the Arabic prints `سارة عوض مسلم`, three names where the English gives two. The register authorises its own Arabic rendering, so this publication does not have to choose one.
+
+## The breadcrumb says you are somewhere else
+
+There is a fourth percentage in this register and it is not in either article. The Arabic edition of the 2023
+announcement serves the string `90%`, and it arrives in the navigation.
+
+Each of these four documents ends its breadcrumb trail with a link whose address and whose `title` attribute
+are the article you are already reading, and whose **visible text is a different article's headline**. The
+four documents carry four different wrong headlines:
+
+| Document | Where the last breadcrumb points | What it says |
+|---|---|---|
+| 2023, English | this article | *Abu Dhabi's Virtual Charter School Students Conquer COVID Challenges to Graduate with Exceptional Grades* |
+| 2026, English | this article | *Summer Enrichment Programs Engage 1,300+ Students across Abu Dhabi and Al Ain* |
+| 2023, Arabic | this article | `أكثر من نصف خريجي الدفعة الأولى لمدرسة الشراكات التعليمية الافتراضية يتفوقون في نتائج امتحانات الثانوية العامة على صعيد الدولة مع تحقيقهم معدلات متميزة تجاوزت 90%` |
+| 2026, Arabic | this article | `المعرض الفني الطلابي "وطني إبداعي"` |
+
+None of the four headlines is about nurseries. So the `90%` and the `1,300+` are in the served text of pages
+whose articles do not contain them, and a figure swept out of these documents without separating the article
+from the chrome is a figure about a different programme. *A frequency claim needs its population separated
+from its furniture before it is a claim at all* — which is why the enumeration above counts the percentages
+the articles print and says so.
+
+The defect is in the link text and not in the link. Every one of the four addresses is correct, and every one
+of the four `title` attributes is the article's own title, so a reader who hovers is told the truth and a
+reader who reads is not.
 
 ## The address itself
 
 One more thing about these two documents can only be seen in the index.
 
-The 2023 announcement's title contains a double space — *over 2 Years  across* — and its address contains a double hyphen to match: `over-2-Years--across`. Built from the title by eye, with one hyphen, the address answers **http 404** in **293 bytes**. The department's server does return a real 404 for a news path it does not have.
+The 2023 announcement's `<title>` element contains a double space — *over 2 Years  across* — and its address
+contains a double hyphen to match: `over-2-Years--across`. The same document's `<h1>` carries **one** space, so
+the page disagrees with itself about its own title, and the address was built from the element with the extra
+space in it. Built from the `<h1>` by eye, with one hyphen, the address answers **http 404** in **293 bytes**.
+The department's server does return a real 404 for a news path it does not have.
 
 That is worth stating plainly, because this register also declares an address called `/en/404` which answers **200**. The two facts are not in tension: one is a page that does not exist, and the other is the page that says so, sitting at its own declared address. A reader checking whether a link is alive needs both, and a status code alone will mislead on one of them.
 
@@ -140,17 +182,39 @@ make a register say something shorter than it said.*
 76 would have produced a clean, false paragraph. The body separates them by section and says in prose what
 the register's sentence is about.
 
-**ANSWERED, FROM MATERIAL ALREADY ON DISK:** the brief's open question 1 — whether the Arabic twins carry the
-94 and the 76 — is **NOT** answered. An Arabic numeral sweep found `12,000 مقعد` twice and no percentage
-outside markup, which is evidence about the sweep's pattern and not about the page. *An instrument's silence
-is not evidence.* **Cell 3 or cell 6 should read the two Arabic bodies as prose.** The brief's open question
-4 **is** answered: the sitemap gives both announcements the same `<lastmod>` in both editions, read from the
-file, and the body says so.
+**ANSWERED AT CELL 3, ALL THREE, BY FETCHING.** *(This block read `the brief's open question 1 … is **NOT**
+answered` and named two more as still open until the 2026-12-16 afternoon content run closed all three. The
+superseded reading is preserved below as history, because its cause is the lesson: an Arabic numeral sweep
+found `12,000 مقعد` twice and no percentage outside markup, and that is evidence about the sweep's pattern
+and not about the page. The cell read the two Arabic bodies as prose and **both percentages were there all
+along.** An instrument's silence is not evidence, for the second time on this one register.)*
 
-**STILL OPEN AND NAMED:** whether `Al Ghad Nurseries` has a page of its own among the 347 declared addresses
-rather than only news items; and whether the 2023 item's *over 4,000* reappears anywhere later in the
-register, which would say whether the ten nurseries opened. Both are answerable from the sitemap already on
-disk plus one or two fetches.
+**OPEN QUESTION 1 — ANSWERED YES, AND IT MOVED THE PIECE.** The Arabic twin of the 2026 item carries `94%`
+and `76%`, once each, in one sentence, asserted literal against both the served text and the raw bytes. It
+also **hedges both**, and so does the 2023 Arabic twin's 70 per cent, and the minister's Arabic name carries a
+third word the English drops. The body now has a section for it.
+
+**STILL-OPEN A — ANSWERED NO, AND IT STRENGTHENED THE THESIS.** `Al Ghad` occurs in exactly **2** of the
+**343** distinct declared addresses, and both are the 2026 announcement in its two languages. The network has
+no page of its own. `Public-Nurseries` **is** a declared path in both languages, `<lastmod>` 2026-08-06.
+
+**STILL-OPEN B — ANSWERED NO ON THE FIGURE AND YES ON THE CONNECTION, AND THE SECOND HALF CUT THE THESIS
+BACK.** Neither `/Education-System/Nurseries` nor the declared `Public-Nurseries` path prints `4,000`,
+`2,000`, `10,000` or `32,000`; the numeral runs on both pages hold no seat count at all, so the 2023 counts
+never reappear. **But both pages do carry a sentence that names both programmes together**, which is row 2's
+declared property. The body now says so in one scoping sentence, printing neither that sentence nor its
+figure, because *no sentence in either announcement names both* and *the register never connects them* are
+different claims and only the first is this piece's.
+
+**OPEN QUESTION 4** was answered at cell 2 and is unchanged: the sitemap gives both announcements the same
+`<lastmod>` in both editions, read from the file.
+
+**FOR CELL 4, AND IT IS A CHARACTER RATHER THAN A WORD: the Arabic 2023 announcement carries FOUR TATWEEL
+characters (U+0640) in its served text and the Arabic 2026 announcement carries ZERO.** All four sit inside
+words — `مشـروع`, `يقتصـر`, `البشـري`, `عشـر` — and **three of the four are inside the minister's own
+quotation.** A composition that quotes her must carry them unchanged; folding a tatweel out of a quotation is
+the Uruguay folded-diacritic defect wearing a different codepoint. *This body quotes none of the four and
+carries zero U+0640, checked by count.*
 
 **BOUNDARY, as row 2's cell 2 declared it.** This row owns the two announcements, the 4,000 and the 12,000,
 the two `news-date` elements and the 500-day gap. **Row 2 owns the sentence *launch a total of 10 public
@@ -158,9 +222,13 @@ nurseries by the end of 2024*, which is served on the department's nursery pages
 announcement** — so this body does not print it, although it is the closest thing in the register to an
 answer about the 2023 count. Row 1, parked, owns every private-school inspection figure.
 
-**Rails: the brief's own four, re-verified from disk at this cell and all four at margin 1** —
-`chile-categoria-desempeno-seven-years-two-counts` room 1 demand 0, `hunan-idle-campuses-eight-afterlives`
-room 2 demand 1, `peru-umc-named-and-refused` room 1 demand 0, `egypt-ekb-decade` room 1 demand 0. Spending
-each takes it to 0 and none below. **Thirteen of the 76 approved pieces hold a margin of 1 or more as this
-cell closes**, against sixteen when the run opened, the difference being this row's and row 2's own drafts
-becoming claimants. *Cell 8 re-prices from disk; eleven rows ship before this row's window opens.*
+**Rails: the brief's own four, re-priced from disk a second time at cell 3, and all four reproduce** —
+`chile-categoria-desempeno-seven-years-two-counts` room **1**, `hunan-idle-campuses-eight-afterlives` room
+**2**, `peru-umc-named-and-refused` room **1**, `egypt-ekb-decade` room **1**, and **none of the four has a
+competing held claimant**, so the margins are 1, 2, 1 and 1 and spending each takes it to 0 and none below.
+**The board figure in this block did NOT reproduce and is corrected:** it read *thirteen of the 76 approved
+pieces hold a margin of 1 or more*, and the measurement at this cell returns **33** approved pieces with room
+of 1 or more and **22** with a margin of 1 or more after held-draft demand. Thirteen is reproducible as
+neither — it is, exactly, the number of **held drafts on disk**, which is a different population wearing the
+same numeral. *No body prints any of these figures; the defect is in a hand-off and is corrected in a
+hand-off.* *Cell 8 re-prices from disk again; several rows ship before this row's window opens.*
