@@ -125,11 +125,24 @@ table for this row, `+2`, reproduced on the day without re-deriving it.
 | `qa_citation_identity --check` | CLEAN at 350 | **CLEAN at 356** |
 | `qa_geo_fields` | CLEAN | **CLEAN — `Peru: 'بيرو'` pre-paid at cell 4** |
 
-**ZERO RED GATES ON THE FIRST BUILD WITH THE FLAGS ALREADY FLIPPED — the TWELFTH CONSECUTIVE FLIP TO
-COST NOTHING AT THE GATE**, and the second of the twelve whose cell 7 proved the whole bill on a
-flags-flipped scratch tree before the flag could fall due. *The one flip in that run that cost anything,
-Chile's on 2026-12-15, cost it at an annotation its own cell 8 had edited — and this cell edited no
-annotation.*
+**ZERO RED GATES ON THE FIRST BUILD WITH THE FLAGS ALREADY FLIPPED — THE FIRST FLIP TO COST NOTHING AT
+THE GATE SINCE THE TWELVE-FLIP STREAK ENDED YESTERDAY.**
+
+*(This paragraph said **the TWELFTH CONSECUTIVE FLIP** when it was written, and the same run caught it an
+hour later while drafting the brief. The streak reached twelve with
+`2026-12-09-brazil-alfabetiza-four-dead-links` on 2026-12-15 — which brief 158 recorded correctly — and
+**ENDED THE SAME DAY**, when `2026-12-10-chile-categoria-desempeno-seven-years-two-counts` red
+`qa_annotation_figures` with five rows on its FIRST build and reached zero only on its second. **A streak
+is a property of the SEQUENCE, and this sequence had a break in it twelve hours old**; the number was
+copied forward from the last artefact that was true before the break, which is the only way a count like
+this ever goes wrong. The corrected reading is the one that matters anyway: this is the thirteenth flip of
+the run and the first clean one since the break.)*
+
+**And the mechanism of the break is the reason this flip was clean, which makes the two readings one
+lesson:** Chile's cost came from its own cell 8 editing a served annotation after cell 7 had paid the
+#114 bill against the annotation as it then stood. **This cell edited no annotation at all** — it wrote
+two reciprocal rails and two flags and nothing else — so the bill measured at cell 7 was still the bill
+due. That is now a RUNBOOK rule, codified today.
 
 Both served assets are in `dist`: `stills/2026-12-10-peru-umc-named-and-refused.svg` (2,892 B) and
 `og/2026-12-10-peru-umc-named-and-refused.png` (1200 × 600, 600 B, 4-bit colormap — pure line art, the
