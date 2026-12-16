@@ -325,3 +325,101 @@ So this run is the second independent confirmation of the 62-minute credential r
 **the banking rule keeps working after the measuring rule stops.** Every API-dependent read this run needed —
 the prior deploy's conclusion, the strand, the envelope — was done in its first hour by habit, which is the
 practice that paragraph prescribes.
+
+---
+
+## SECOND CONTENT RUN OF 2026-12-16 UTC — close. **IT SHIPPED ON 2026-12-17 DUBAI, WHICH IS THE WHOLE POINT OF IT.**
+
+**WHAT SHIPPED: `2026-12-10-costa-rica-twenty-two-series-seven-last-years`, EDITION 08's SIXTH — THE
+FOUNDER DIRECTIVE'S FLOOR OF SIX MET, with three days of window left.** *Twenty-two series, seven last
+years* / «اثنتان وعشرون سلسلة، وسبعُ سنواتٍ أخيرة». Flag commit `6bdc030`, both editions, with two
+reciprocal rails and the ledger in the same commit. **ZERO RED GATES on the first build with the flags
+already flipped**, control green on all forty on the same parent at 238 sitemap URLs matching the live
+origin exactly; sitemap **238 → 240**, the registry NOT touched. Gate:
+`content-drafts/verdicts/2026-12-17-costa-rica-twenty-two-series-seven-last-years-publish-gate.md`.
+
+**THE TENTH TWO-CLOCK SHIP AND THE THIRD A RUN CHOSE RATHER THAN DISCOVERED — and the first to spend the
+waiting hour on its own gate.** This run opened **18:58:30Z = 22:58 +04**, sixty-two minutes before Dubai
+midnight, on a day whose floor was already met and served by the Peru piece. Edition 08 held **four rows at
+7 of 8 against exactly four remaining window days, 17 to 20 December**; a flip inside those sixty-two
+minutes would have served a redundant second piece and left three rows for four days, and the afternoon run
+had written *NO EDITION 08 ROW SHOULD SHIP BEFORE 17 DECEMBER*. **The flag was held past 00:00 +04** and the
+whole publish gate, the rail sweep and the page-cost derivation were executed in the interval. Derived with
+the prescribed form and its control: `--date=short-local` returns **2026-12-17**, the same command without
+`-local` returns 2026-12-16.
+
+**WHAT MOVED CELL: TWO CELLS ON TWO ROWS, BOTH IN EDITION 09.**
+
+- **Row 6 `fe-y-alegria-twenty-three-three-ways` CELL 7** (6 → 7 of 8). Still, card, pair placed held, bill
+  measured-paid-proved. Bill: `content-drafts/verdicts/2026-12-17-fe-y-alegria-twenty-three-three-ways-cell7-bill.md`.
+- **Row 7 `alwaleed-mustaqbal-four-totals` CELL 6** (5 → 6 of 8). PASS WITH ITEMS, six items, all six
+  discharged, two repairs in both editions, one taken and one declined in writing. Verdict:
+  `content-drafts/verdicts/2026-12-17-alwaleed-mustaqbal-four-totals-verifier.md`.
+
+**THE FOUR THINGS WORTH CARRYING OUT OF THIS RUN, AND THREE OF THEM ARE INSTRUMENTS THAT WERE WRONG ABOUT
+THEIR OWN POPULATION BEFORE THEY WERE RIGHT.**
+
+**1. A HELD PIECE CITES A HELD PIECE AND NO DEPENDENCY SWEEP OF OURS CAN SEE IT.** Row 6 cites
+`2026-12-12-fe-y-alegria-thirteen-years-ten-entries` — Edition 09's row 1 — as a SOURCE. That piece is held
+and the cited URL returns **404** from this desk today. **So row 6 cannot ship before row 1, and nothing in
+this repository records that ordering**: the *In flight* sweep, the 12-11 adversarial reading, the 12-14
+re-count and the one this run took all read `related:`, and this edge lives in `sources:`. Re-run against
+the pair, the sweep returns *rails naming a HELD slug: ZERO* and *held-to-held edges: ZERO* — both correct
+about rails and silent about the thing that orders these two rows. ***A citation is a dependency and this
+operation has only ever measured one kind.*** Written into the ledger row and the bill; the general repair
+is a gate question and the directive forbids building one for a page that is not served.
+
+**2. NOTHING IN THE EIGHT-CELL GATE COMPARES A PIECE AGAINST ITSELF.** Row 7's body said *what changes with
+the language is the dates, the verbs and the name* while its own earlier section had already found a
+FOURTH and said so in terms. Two sentences of one piece contradicted each other for three cells. **Every
+editorial cell reads the piece against the REGISTERS; the only cell positioned to read it against ITSELF is
+cell 6, and only because it reads the whole thing.** #57 / #70 inside one article.
+
+**3. TWO INSTRUMENTS BUILT IN THIS RUN WERE WRONG ABOUT THEIR POPULATION, AND BOTH WERE CAUGHT BY
+RE-DERIVING A NUMBER WHOSE VALUE WAS ALREADY KNOWN.** The rail sweep reported **10** held rows where the
+repository holds nine and named five approved pieces railing at a held slug — the worst defect this
+operation can have — because it took the frontmatter as `split('---', 2)[1]` and one file carries a `---`
+inside a source title. The facet tally reported **34** facets where the corpus has **36**, because it
+parsed `themes:` only in its inline form and six files write it as a block list. *An instrument that
+mis-reads its population reports a defect in the artefact, and it reads exactly like a finding.* **In the
+second case the DELTA was 0 either way and every ABSOLUTE was wrong by two**, which is the 12-09 lesson from
+the other end.
+
+**4. AN ASSET'S PROSE WAS WRONG AND THE EYE FOUND IT BEFORE THE SCRIPT DID.** Row 6's first hero alt said
+the two columns are *the same height*; the left spans 484 pixels and the right 506, a difference of exactly
+one pitch, **because the two unpaired rules sit at different rows, which is the entire argument of the
+drawing**. Caught by rendering the card and opening it. **The coordinate script missed it because it had
+been written to check lengths, pitches and counts and held no row for an EXTENT** — an assertion list is an
+enumeration too. Seventh asset-prose defect in ten days and the **first caught in prose being written
+rather than in prose already served.**
+
+**AND ROW 6's CELL 7 FOUND A FRONTMATTER DEFECT THAT NO EDITORIAL CELL HAD:** its Arabic edition cited the
+**English** URL of its sibling, against the house rule settled 2026-11-27 that a self-citation is cited per
+language. Repaired to the Arabic route and declared as `qa_pair_frontmatter`'s eighth declaration. *Found
+two cells after the editorial cells that read that frontmatter closed, by a gate run on a flags-flipped
+scratch tree — the only instrument that could see it, because every citation gate is scoped to the approved
+corpus.*
+
+**WHAT IS NEXT.** **Edition 08 stands at 6 of 6 with THREE rows at 7 of 8 against three remaining window
+days** — `panama-five-numbers-read-as-zero`, `colombia-icfes-four-calendars-no-fonts` and
+`dominican-republic-three-sittings-two-years-no-aplica`, whose own row names **2026-12-20** as its day.
+One row per day, zero margin. **A run with turns to spare should spend them COMMISSIONING a fourth rather
+than on a fifth cell of a row that already has seven** — and the cover is real but unused: Edition 09 holds
+**six** rows at 7 of 8, fenced to 12-21 by editorial choice and not by any gate, and `CLAUDE.md` says in so
+many words that *a tag is not a deadline.* **The next flip must not spend both of
+`2026-09-19-egypt-baccalaureate-published-first`'s remaining slots**: Colombia and the Dominican Republic
+both want it, each has other targets, and the arithmetic is in the Costa Rica gate. Edition 09 row 6 owes
+cell 8 and row 7 owes cell 7, whose largest part is the citation bill — **eight registers, not one of them
+cited by any approved piece in this corpus.**
+
+**THE DEPLOY HAD NOT RUN WHEN THIS RUN CLOSED, CHECKED RATHER THAN ASSUMED.** Both Costa Rica URLs returned
+**404** and the live sitemap stood at **238** at the close, because a push made with the job's own token
+does not trigger a workflow and `madar-content.yml` dispatches the deploy AFTER the agent step ends.
+**The next run owes that deploy's conclusion**, as the 12-10 daily run's did and the 12-12 daily run paid.
+
+**ONE MEASUREMENT ABOUT THE RUN ITSELF.** `run_envelope.py` read the full envelope at **0.6 minutes** and
+`qa_prior_publication --observe` answered at minute 2 with run 49848228569, success, **strand 0**. At the
+close, **139 minutes in, `gh api` returns `Bad credentials (HTTP 401)`** — the third independent
+confirmation of the 62-minute rule — **and all three commits of this run pushed to origin successfully
+after that point.** The banking rule keeps working after the measuring rule stops, and every
+API-dependent read this run needed was done in its first three minutes.
