@@ -289,6 +289,25 @@ DECLARED = {
         "and so raises no asymmetry at all. Both pass this gate; only one can be "
         "the house rule",
     ),
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways": (
+        {"https://education3881.github.io/madar/articles/2026-12-12-fe-y-alegria-thirteen-years-ten-entries/"},
+        {"https://education3881.github.io/madar/ar/articles/2026-12-12-fe-y-alegria-thirteen-years-ten-entries/"},
+        "one self-citation, each edition pointing at the other edition of the SAME "
+        "piece in the reader's own language - the settled house rule of 2026-11-27, "
+        "and the first instance of it in Edition 09. IT WAS NOT WHAT THE PAIR "
+        "CARRIED: the Arabic edition cited the ENGLISH URL from cell 4 until cell 7 "
+        "on 2026-12-17, where it was found by running the two citation gates against "
+        "a flags-flipped scratch tree - a reading no gate takes while the pair is "
+        "held, because every citation instrument is scoped to the approved corpus. "
+        "The defect is the Jordan shape, which the Qatar declaration above left "
+        "standing as shipped because a convention settled on a day does not "
+        "reconcile backward; this pair is not shipped, so the convention binds it "
+        "and the repair is forward-looking rather than a rewrite. AND THE CITED "
+        "REGISTER IS THIS PUBLICATION'S OWN HELD PIECE, which returns 404 today: "
+        "this row cannot ship before Edition 09 row 1, and that ordering lives in "
+        "sources[] where no dependency sweep of ours reads - every one of them "
+        "reads related[]",
+    ),
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree": (
         {"https://education3881.github.io/madar/articles/2026-11-26-qatar-pisa-2025-two-of-three/"},
         {"https://education3881.github.io/madar/ar/articles/2026-11-26-qatar-pisa-2025-two-of-three/"},

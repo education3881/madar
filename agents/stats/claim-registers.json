@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-15",
+ "observed": "2026-12-16",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -835,6 +835,18 @@
    "state": "ours-git-archived"
   },
   {
+   "url": "https://education3881.github.io/madar/ar/articles/2026-12-12-fe-y-alegria-thirteen-years-ten-entries/",
+   "pieces": [
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+   ],
+   "observed": "2026-12-16",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 404,
+   "origin_note": "GET",
+   "state": "ours-git-archived"
+  },
+  {
    "url": "https://education3881.github.io/madar/articles/2026-05-26-bahrain-bqa-public-grades/",
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:en",
@@ -934,6 +946,18 @@
    "archive_note": "no snapshot",
    "origin": 200,
    "origin_note": "HEAD",
+   "state": "ours-git-archived"
+  },
+  {
+   "url": "https://education3881.github.io/madar/articles/2026-12-12-fe-y-alegria-thirteen-years-ten-entries/",
+   "pieces": [
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en"
+   ],
+   "observed": "2026-12-16",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 404,
+   "origin_note": "GET",
    "state": "ours-git-archived"
   },
   {
@@ -3981,8 +4005,8 @@
   {
    "url": "https://www.feyalegria.org/cifras",
    "pieces": [
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
    ],
    "observed": "2026-12-13",
    "archived": false,
@@ -4007,8 +4031,8 @@
   {
    "url": "https://www.feyalegria.org/donde-estamos",
    "pieces": [
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
    ],
    "observed": "2026-12-14",
    "archived": true,
@@ -4043,12 +4067,64 @@
    "state": "live-only"
   },
   {
+   "url": "https://www.feyalegria.org/pais/cuba",
+   "pieces": [
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+   ],
+   "observed": "2026-12-16",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
    "url": "https://www.feyalegria.org/quienes-somos",
    "pieces": [
     "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
     "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
    ],
    "observed": "2026-12-13",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.feyalegria.org/wp-sitemap-posts-pais_federado-1.xml",
+   "pieces": [
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+   ],
+   "observed": "2026-12-16",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.feyalegria.org/wp-sitemap-posts-pais_fya-1.xml",
+   "pieces": [
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+   ],
+   "observed": "2026-12-16",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.feyalegria.org/wp-sitemap.xml",
+   "pieces": [
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+   ],
+   "observed": "2026-12-16",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,

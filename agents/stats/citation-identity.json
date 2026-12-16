@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-15",
+ "observed": "2026-12-16",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -176,7 +176,7 @@
     "2026-12-06-hunan-idle-campuses-eight-afterlives:en",
     "2026-12-06-hunan-idle-campuses-eight-afterlives:ar"
    ],
-   "observed": "2026-12-07",
+   "observed": "2026-12-16",
    "status": 200,
    "note": "",
    "ctype": "text/html",
@@ -202,6 +202,10 @@
     },
     {
      "token": "决定废止/宣布失效的规范性文件目录（4件）",
+     "verdict": "absent"
+    },
+    {
+     "token": "湘教发&lt;/span&gt",
      "verdict": "absent"
     }
    ],
@@ -3037,6 +3041,17 @@
    "state": "confirmed"
   },
   {
+   "url": "https://education3881.github.io/madar/ar/articles/2026-12-12-fe-y-alegria-thirteen-years-ten-entries/",
+   "pieces": [
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+   ],
+   "observed": "2026-12-16",
+   "status": 404,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "dead"
+  },
+  {
    "url": "https://education3881.github.io/madar/articles/2026-05-26-bahrain-bqa-public-grades/",
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:en",
@@ -3321,6 +3336,17 @@
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://education3881.github.io/madar/articles/2026-12-12-fe-y-alegria-thirteen-years-ten-entries/",
+   "pieces": [
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en"
+   ],
+   "observed": "2026-12-16",
+   "status": 404,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "dead"
   },
   {
    "url": "https://educationaboveall.org/",
@@ -11236,10 +11262,10 @@
   {
    "url": "https://www.feyalegria.org/cifras",
    "pieces": [
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
    ],
-   "observed": "2026-12-13",
+   "observed": "2026-12-16",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -11250,15 +11276,7 @@
    ],
    "tokens": [
     {
-     "token": "Compania de Jesus",
-     "verdict": "absent"
-    },
-    {
-     "token": "Compañía de Jesús",
-     "verdict": "absent"
-    },
-    {
-     "token": "Memorias (2012 - 2024)",
+     "token": "una comunidad global de más de 800.000 personas en 23 países",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -11266,19 +11284,7 @@
      "standing": "running-text"
     },
     {
-     "token": "memorias-grid-titulo",
-     "verdict": "absent"
-    },
-    {
-     "token": "/uploads/2025/10/15120856/MEMORIA-FEDERATIVA-2024-Digital_SP.pdf",
-     "verdict": "absent"
-    },
-    {
-     "token": "/uploads/2024/12/30100348/memoria-FyA-web-2023-ES.pdf",
-     "verdict": "absent"
-    },
-    {
-     "token": "Cada año compartimos un avance del camino recorrido",
+     "token": "la labor que hacemos en 23 países",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -11286,37 +11292,8 @@
      "standing": "running-text"
     },
     {
-     "token": "con el fin de dar a conocer y difundir la labor que hacemos en 23 países",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "23 national directors",
+     "token": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
      "verdict": "absent"
-    },
-    {
-     "token": "Director de Fe y Alegría España-Entreculturas",
-     "verdict": "absent"
-    },
-    {
-     "token": "actualidad.feyalegria.org/cifras#memoria-federativa",
-     "verdict": "absent"
-    },
-    {
-     "token": "Federación Internacional Fe y Alegría",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "ثلاثةً وعشرين مديرًا وطنيًّا",
-     "verdict": "script-mismatch",
-     "token_script": "arabic"
     }
    ],
    "state": "partial"
@@ -11420,10 +11397,10 @@
   {
    "url": "https://www.feyalegria.org/donde-estamos",
    "pieces": [
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
    ],
-   "observed": "2026-12-14",
+   "observed": "2026-12-16",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -11434,11 +11411,7 @@
    ],
    "tokens": [
     {
-     "token": "https://www.feyalegria.org/donde-estamos",
-     "verdict": "absent"
-    },
-    {
-     "token": "HOY ESTAMOS PRESENTES EN 23 PAÍSES",
+     "token": "HOY ESTAMOS PRESENTES EN 23 PAÍSES, ACOMPAÑANDO A QUIENES MÁS LO NECESITAN",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -11470,7 +11443,53 @@
      "standing": "running-text"
     },
     {
-     "token": "https://www.feyalegria.org/pais/fe-y-alegria-internacional",
+     "token": "Fe y Alegría Internacional",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "Burundi y Ruanda",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "R.D. del Congo",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Guinea Conacky",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "republica-democratica-del-congo",
+     "verdict": "absent"
+    },
+    {
+     "token": "guinea-conacky",
+     "verdict": "absent"
+    },
+    {
+     "token": "República Democrática del Congo",
+     "verdict": "absent"
+    },
+    {
+     "token": "/pais/fe-y-alegria-internacional",
      "verdict": "absent"
     },
     {
@@ -11478,24 +11497,20 @@
      "verdict": "absent"
     },
     {
-     "token": "https://www.feyalegria.org/wp-sitemap.xml",
-     "verdict": "absent"
-    },
-    {
-     "token": "https://www.feyalegria.org/pais/cuba",
-     "verdict": "absent"
-    },
-    {
-     "token": "Cuba | Fe y Alegría Internacional",
-     "verdict": "absent"
-    },
-    {
-     "token": "Federación Internacional Fe y Alegría",
+     "token": "Calle 35 # 21-19",
      "verdict": "found",
      "form": "body",
      "forms": [],
      "h1_served": true,
      "standing": "running-text"
+    },
+    {
+     "token": "Telefono (+57) 601 771 2362",
+     "verdict": "absent"
+    },
+    {
+     "token": "Copyright (c) 2026",
+     "verdict": "absent"
     }
    ],
    "state": "partial"
@@ -11673,6 +11688,35 @@
    "state": "partial"
   },
   {
+   "url": "https://www.feyalegria.org/pais/cuba",
+   "pieces": [
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+   ],
+   "observed": "2026-12-16",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1566",
+   "forms_read": [
+    "h1",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Cuba | Fe y Alegría Internacional",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.feyalegria.org/quienes-somos",
    "pieces": [
     "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
@@ -11710,6 +11754,74 @@
     }
    ],
    "state": "partial"
+  },
+  {
+   "url": "https://www.feyalegria.org/wp-sitemap-posts-pais_federado-1.xml",
+   "pieces": [
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+   ],
+   "observed": "2026-12-16",
+   "status": 200,
+   "note": "",
+   "ctype": "application/xml; charset=utf-8",
+   "written_in": "latin:267",
+   "forms_read": [
+    "slug"
+   ],
+   "tokens": [
+    {
+     "token": "/pais_federado/argentina",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "/pais_federado/bolivia",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.feyalegria.org/wp-sitemap-posts-pais_fya-1.xml",
+   "pieces": [
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+   ],
+   "observed": "2026-12-16",
+   "status": 200,
+   "note": "",
+   "ctype": "application/xml; charset=utf-8",
+   "written_in": "latin:1958",
+   "forms_read": [
+    "slug"
+   ],
+   "tokens": [
+    {
+     "token": "https://www.feyalegria.org/pais/cuba",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "burundi-y-ruanda",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2025.1518728/full",
