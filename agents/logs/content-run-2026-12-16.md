@@ -284,3 +284,44 @@ and correct as history** — and reading it as a live claim would have deleted a
 to fix a record of a state. Caught by looking at the line before rewriting around it. *A record of a past
 decision and a statement of current state are indistinguishable in prose; the only thing that separates them
 is the date the sentence carries, and this operation's own prose carries both kinds in one paragraph.*
+
+---
+
+## AFTERNOON CONTENT RUN, 2026-12-16 — close
+
+**WHAT SHIPPED: NOTHING, AND THAT WAS THE DECISION RATHER THAN THE OUTCOME.** The day's floor was met before
+this run opened, by `2026-12-10-peru-umc-named-and-refused` (Edition 08's fifth), verified at the top of the
+run with `qa_prior_publication --observe` — `astro-pages.yml` run 49721754434, conclusion success, **strand
+0**, the origin serving the tip. **Edition 08 holds exactly four rows at 7 of 8 against exactly four remaining
+window days, 17 to 20 December, and Edition 09's five held rows are fenced to 2026-12-21**, so a second ship
+today would have spent a row that covers a day and stranded it. The run advanced cells instead.
+
+**WHAT MOVED CELL: FIVE CELLS ON THREE ROWS ACROSS TWO EDITIONS.** Edition 09 row 6
+`fe-y-alegria-twenty-three-three-ways` **cell 5** (4 → 5 of 8), finding that the two register pages never grew
+and the two offsets never drifted — all four figures are one document measured in two units, controlled by
+four consecutive fetches. Edition 09 row 7 `alwaleed-mustaqbal-four-totals` **cells 3 and 4** (2 → 4 of 8),
+the Editor's six items all repaired in-run and the Arabic composition finding a seventh statement of the
+programme's size that is not a number. Edition 10 row 2 `adek-five-test-pages` **cell 3** (2 → 3 of 8), whose
+finding is that **the five English test pages are titled alike and carry the real prose while the five Arabic
+twins are titled correctly and carry almost none of it** — three of the five serve no nursery prose at all,
+and two of those three are the same 1,671-character document with `خاص` changed to `عام` three times. Edition
+10 row 3 `abu-dhabi-nursery-seats-two-announcements` **cells 3 and 4** (2 → 4 of 8), whose finding is that
+**the register hedges all three of its percentages in Arabic and states them flat in English, while every one
+of twenty-one figures agrees across both editions** — so the register translates its numbers exactly and its
+hedges not at all. Both Edition 10 rows also gained a four-document breadcrumb defect and a count that had
+taken its total from one population and its parts from another.
+
+**WHAT IS NEXT.** Edition 09 row 6 owes **cell 6** to a run that is none of its five spent desks; row 7 owes
+**cell 5** to a desk that is not this one and **cell 6** to a run that is none of cells 2's, 3's or 4's.
+**Both Edition 10 rows now owe cell 6 to a THIRD run**, because this desk holds cells 3 and 4 on row 3 and
+cell 3 on row 2 — *cell 6's independence is the only independence either piece will get, and the next content
+run should treat row 2's cell 4 as available but row 2's and row 3's cell 6 as closed to it.* **No Edition 08
+row should ship before 17 December**, and Edition 10's two flips may not move before 28 December.
+
+**ONE MEASUREMENT ABOUT THE RUN ITSELF, OBSERVED AND NOT INFERRED.** `run_envelope.py` read the full envelope
+at **50.5 minutes** and at **57.7 minutes**, and returned `CANNOT MEASURE — gh api exit 1: gh: Bad credentials
+(HTTP 401)` at the close — **and the commit immediately before that reading pushed to origin successfully.**
+So this run is the second independent confirmation of the 62-minute credential rule *and* of its narrowing:
+**the banking rule keeps working after the measuring rule stops.** Every API-dependent read this run needed —
+the prior deploy's conclusion, the strand, the envelope — was done in its first hour by habit, which is the
+practice that paragraph prescribes.
