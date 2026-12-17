@@ -87,8 +87,13 @@ Three of the five serve nothing but the department's own furniture — the feedb
 breadcrumb, the left-hand navigation, the emergency numbers and the footer. Ten probes taken from the real
 Arabic nursery page were looked for in each of the five; the real page answers to seven of them and **not one
 of the five test twins answers to any.** `Private-Nurseries` and `Public-Nurseries` serve **1,671** characters
-each and differ from one another in **three characters**: `خاص` becomes `عام`, three times, in the title, the heading
-and the breadcrumb. Everything else in the two documents is identical.
+each, and in that served text they differ at exactly **three places and six character positions**. The word is
+`الخاصة` on one and `العامة` on the other, which is two letters apart and not three — `خ` against `ع` and `ص`
+against `م`, with the `ا` and the `ة` shared — and it stands in the page's own `h1`, in the last item of its
+breadcrumb, and in the navigation title beside it. The two `<title>` elements differ the same way outside the
+served text. **Everything else in the two documents is identical, including a left-hand navigation that names
+both of them**, which is why each document carries both words and the counts come out five and two the one way
+and two and five the other.
 
 The two that do carry a paragraph carry one each, and the only figure between them is **60 %** of the UAE's
 GDP on `Open-a-Nursery`, which agrees with its English twin and with the real page.
@@ -109,7 +114,7 @@ The string `2026-08-06` occurs **16 times** in the file. Ten are the five test p
 
 ## The site map a reader can open
 
-The same index declares `/en/Sitemap`, a page written for people. It answers 200, serves **2,013** characters, and its Education System section reads, in full: *Nurseries · Education Policies*. The string `NurseriesTest` occurs **zero** times in that served text.
+The same index declares `/en/Sitemap`, a page written for people. It answers 200, serves **2,013** characters, and its `Education System` section carries exactly two items — *Nurseries*, behind `/Education-System/NurseriesTest`, and *Education Policies*, behind `/Education-System/Education-Policies`. The string `NurseriesTest` occurs **zero** times in that served text.
 
 It occurs **once** in the page's markup, as the address behind the word *Nurseries*:
 
@@ -145,7 +150,7 @@ The hand-made site map carries a date of **23 March 2020** in English and **18 S
 
 Four more addresses in the file are plainly machinery, and all four answer 200.
 
-`/en/404` is the department's own error page, serving 1,688 characters that read *Page Not Found. This page you were looking for doesn't exist.* It is reached at its own declared address, so it is not a broken link; it is a page doing its job, listed in the index like any other. `/en/stlvchkr` serves **17 characters** — `Health Check Page` — in a document of 218 bytes, which is about one two-thousandth of what its neighbours weigh. `/en/500` and `/en/502` are declared, and this desk did not fetch them.
+`/en/404` is the department's own error page, serving 1,688 characters in two elements rather than one sentence — *Page Not Found*, then *This page you were looking for doesn't exist.* with a straight apostrophe as the register writes it and no full stop between the two It is reached at its own declared address, so it is not a broken link; it is a page doing its job, listed in the index like any other. `/en/stlvchkr` serves **17 characters** — `Health Check Page` — in a document of 218 bytes, which is about one two-thousandth of what its neighbours weigh. `/en/500` and `/en/502` are declared, and this desk did not fetch them.
 
 A fifth path looked like machinery and is not. `/en/Education-System/Higher-Education/Licensing-and-Accreditation-test` ends in `-test`, and it serves **4,035** characters under the title *Higher Education Authorization*. It is a working page. This desk counted it as scaffolding before reading it, and reading it is what corrected the count.
 
