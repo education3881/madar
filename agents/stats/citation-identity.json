@@ -9388,6 +9388,79 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Education-System/Nurseries",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:3305",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/ar-AE/Education-System/Nurseries",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Education-System/NurseriesTest/Nurseries-About",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:949",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/ar-AE/Education-System/NurseriesTest/",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "دور الحضانة الخاصة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "دور الحضانة العامة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "سياسات التعليم المبكر",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -9497,6 +9570,389 @@
    "state": "partial"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Sitemap",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:1219",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/ar-AE/Sitemap",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/404",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:en",
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1362",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Page Not Found",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Unexpected Error",
+     "verdict": "absent"
+    },
+    {
+     "token": "This page you were looking for doesn't exist",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "An error ocurred and your request couldn't be completed",
+     "verdict": "absent"
+    },
+    {
+     "token": "&lt;h2&gt;404 Page Not Found&lt;/h2&gt",
+     "verdict": "absent"
+    },
+    {
+     "token": "&lt;p&gt;This page you were looking for doesn't exist.&lt;/p&gt",
+     "verdict": "absent"
+    },
+    {
+     "token": "Health Check Page",
+     "verdict": "absent"
+    },
+    {
+     "token": "جُلِبتا من هذا المكتب يوم 2026-12-17 وكلتاهما تُجيب http 200. فـ",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "تنقل 125,268 بايتًا وتخدم 1,701 حرفًا، ومفارقةُ حروفها لنصّ",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "فتنقل 16,043 بايتًا وتخدم صِفرَ حرف: لها",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "ليس فيه إلّا عناصرُ",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "وتعليقٌ واحد، ولا عنصرَ",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Education-System/Higher-Education/Licensing-and-Accreditation-test",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3325",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Higher Education Authorization",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "/en/Education-System/Higher-Education/Licensing-and-Accreditation-test",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Education-System/Nurseries",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:en",
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4190",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "There are more than 200 private nurseries in Abu Dhabi, offering a range of 4+ curricula tailored for kids aged 0 to 4 y",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "/en/Education-System/Nurseries",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Education-System/Nurseries/Registration-Requirements",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:en",
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2995",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "all nurseries operating in Abu Dhabi must abide by the provisions of Cabinet Resolution No. (57) of 2016 on nursery fees",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Registration Requirements",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "/en/Education-System/Nurseries/",
+     "verdict": "absent"
+    },
+    {
+     "token": "Cabinet Resolution No. (57) of 2016 on nursery fees",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "&lt;lastmod&gt",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Education-System/NurseriesTest",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:en",
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1888",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Object moved to here",
+     "verdict": "absent"
+    },
+    {
+     "token": "/en/Education-System/NurseriesTest",
+     "verdict": "absent"
+    },
+    {
+     "token": "/en/Education-System/NurseriesTest/Nurseries-About",
+     "verdict": "absent"
+    },
+    {
+     "token": "/ar-AE/Sitemap",
+     "verdict": "absent"
+    },
+    {
+     "token": "/Education-System/NurseriesTest",
+     "verdict": "absent"
+    },
+    {
+     "token": "/ar-AE/Education-System/NurseriesTest/Nurseries-About",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Education-System/NurseriesTest/Nurseries-About",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1888",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Nurseries - About",
+     "verdict": "absent"
+    },
+    {
+     "token": "/en/Education-System/NurseriesTest/",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Education-System/NurseriesTest/Private-Nurseries",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1592",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/en/Education-System/NurseriesTest/",
+     "verdict": "absent"
+    },
+    {
+     "token": "Private-Nurseries",
+     "verdict": "absent"
+    },
+    {
+     "token": "Public-Nurseries",
+     "verdict": "absent"
+    },
+    {
+     "token": "Early-Education-Policies",
+     "verdict": "absent"
+    },
+    {
+     "token": "Open-a-Nursery",
+     "verdict": "absent"
+    },
+    {
+     "token": "There are more than 200 private nurseries in Abu Dhabi, offering a range of 4+ curricula tailored for kids aged 0 to 4 y",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Education-System/NurseriesTest/Public-Nurseries",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:en",
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2804",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "The expansion is part of ADEK&rsquo;s initiative to launch a total of 10 public nurseries by the end of 2024, aiming to ",
+     "verdict": "absent"
+    },
+    {
+     "token": "Public-Nurseries",
+     "verdict": "absent"
+    },
+    {
+     "token": "/en/Education-System/NurseriesTest/",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -9584,9 +10040,65 @@
    "state": "partial"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Sitemap",
+   "pieces": [
+    "2026-12-16-adek-five-test-pages:en",
+    "2026-12-16-adek-five-test-pages:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1644",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Nurseries Education Policies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "/Education-System/NurseriesTest",
+     "verdict": "absent"
+    },
+    {
+     "token": "Education System",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Education Policies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "/Education-System/Education-Policies",
+     "verdict": "absent"
+    },
+    {
+     "token": "<a title=\\\"Nurseries\\\" href=\\\"/Education-System/NurseriesTest\\\">Nurseries&lt;/a&gt",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
-    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
+    "2026-12-16-adek-five-test-pages:ar"
    ],
    "observed": "2026-12-17",
    "status": 200,
@@ -9596,17 +10108,11 @@
    "forms_read": [],
    "tokens": [
     {
-     "token": "تسمّي 343 عنوانًا متمايزًا، ولا مُدخلَ فيها بلا",
-     "verdict": "script-mismatch",
-     "token_script": "arabic"
+     "token": "&lt;lastmod&gt",
+     "verdict": "absent"
     },
     {
-     "token": "الإعلانان كلاهما وارِدان فيها بنسختيهما، وكلُّ نسختين من إعلانٍ تحملان",
-     "verdict": "script-mismatch",
-     "token_script": "arabic"
-    },
-    {
-     "token": "Public-Nurseries",
+     "token": "/en/Education-System",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -9614,12 +10120,39 @@
      "standing": "running-text"
     },
     {
-     "token": "هو 2026-08-06. والمسالكُ المقتبسةُ في هذه المادّة مأخوذةٌ من هذا الملفّ لا مبنيّةٌ من العناوين. - دائرة التعليم والمعرفة",
-     "verdict": "script-mismatch",
-     "token_script": "arabic"
+     "token": "/en/Education-System/Education-Policies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Early-Education-Policies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Early-Education-Policies-Learning-Program-and-Practice",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "NurseriesTest/Nurseries-About",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     }
    ],
-   "state": "confirmed"
+   "state": "partial"
   },
   {
    "url": "https://www.agenciaeducacion.cl/categoria_desempeno/",

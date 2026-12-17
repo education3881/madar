@@ -27,7 +27,7 @@ sources:
     url: "https://www.adek.gov.ae/en/Education-System/NurseriesTest/Nurseries-About"
   - title: "Nurseries — Private Nurseries, Public Nurseries, Early Education Policies and Open a Nursery, under /Education-System/NurseriesTest/ - Department of Education and Knowledge (ADEK), Abu Dhabi, read in served text at this desk on 2026-12-16. Four pages fetched direct on 2026-12-16, all http 200, each titled Nurseries, each indexed at &lt;lastmod&gt; 2026-08-06 in both editions: Private-Nurseries 127,907 bytes and 1,970 served characters; Public-Nurseries 129,862 bytes and 3,430; Early-Education-Policies 128,655 bytes and 2,073; Open-a-Nursery 128,825 bytes and 2,398. Public-Nurseries carries the same sentence as the served /Nurseries page: 'The expansion is part of ADEK’s initiative to launch a total of 10 public nurseries by the end of 2024, aiming to meet the increasing demand for early education.'"
     url: "https://www.adek.gov.ae/en/Education-System/NurseriesTest/Private-Nurseries"
-  - title: "Site map - Department of Education and Knowledge (ADEK), Abu Dhabi, read in served text at this desk on 2026-12-16. http 200, 128,447 bytes transferred, 2,013 characters of served text, its own &lt;title&gt; Site map, indexed at &lt;lastmod&gt; 2020-03-23 in English and 2019-09-18 in Arabic. Its Education System section reads, in full: 'Nurseries Education Policies'. The string NurseriesTest occurs ZERO times in its served text and ONCE in its raw bytes, as the href of the link whose visible text is Nurseries: <a title=\"Nurseries\" href=\"/Education-System/NurseriesTest\">Nurseries&lt;/a&gt;."
+  - title: "Site map - Department of Education and Knowledge (ADEK), Abu Dhabi, read in served text at this desk on 2026-12-16. http 200, 128,447 bytes transferred, 2,013 characters of served text, its own &lt;title&gt; Site map, indexed at &lt;lastmod&gt; 2020-03-23 in English and 2019-09-18 in Arabic. Its Education System section reads, in full: 'Nurseries Education Policies'. The string NurseriesTest occurs ZERO times in its served text and ONCE in its raw bytes, as the value of the href attribute on the anchor whose visible text is Nurseries and whose title attribute reads Nurseries too. The anchor is DESCRIBED and not reproduced, in this annotation and in the body: a page of this publication that reproduced the tag would carry that address as an attribute of its own, which reds qa_chrome_links as a pointer leaving the base path /madar - measured on a flags-flipped worktree at cell 7, where it red twice, once per edition."
     url: "https://www.adek.gov.ae/en/Sitemap"
   - title: "Registration Requirements - Department of Education and Knowledge (ADEK), Abu Dhabi, read in served text at this desk on 2026-12-16. http 200, 127,155 bytes transferred, 3,681 characters of served text, its own &lt;title&gt; Registration Requirements. Indexed at &lt;lastmod&gt; 2019-07-22 in English and 2019-07-21 in Arabic. Quoted here: 'all nurseries operating in Abu Dhabi must abide by the provisions of Cabinet Resolution No. (57) of 2016 on nursery fees.'"
     url: "https://www.adek.gov.ae/en/Education-System/Nurseries/Registration-Requirements"
@@ -124,9 +124,10 @@ The string `2026-08-06` occurs **16 times** in the file. Ten are the five test p
 
 The same index declares `/en/Sitemap`, a page written for people. It answers 200, serves **2,013** characters, and its `Education System` section carries exactly two items — *Nurseries*, behind `/Education-System/NurseriesTest`, and *Education Policies*, behind `/Education-System/Education-Policies`. The string `NurseriesTest` occurs **zero** times in that served text.
 
-It occurs **once** in the page's markup, as the address behind the word *Nurseries*:
-
-> `<a title="Nurseries" href="/Education-System/NurseriesTest">Nurseries</a>`
+It occurs **once** in the page's markup, as the address behind the word *Nurseries*. That word is an
+anchor; its `title` attribute reads `Nurseries`, which is the word it shows, and its `href` attribute reads
+`/Education-System/NurseriesTest`. *The tag is described here rather than reproduced, because a page of this
+publication that reproduced it would serve that address as an attribute of its own.*
 
 That address answers **302**, in a 194-byte document whose title is *Object moved*, and the place it moves to is `/en/Education-System/NurseriesTest/Nurseries-About` — one of the five. Followed, the chain ends at http 200, 128,192 bytes, under the title *Nurseries*.
 
