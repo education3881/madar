@@ -1,6 +1,6 @@
 ---
-title: "An annual survey, described in full, and the one page that carries its numbers"
-dek: "Abu Dhabi's education department runs an annual survey of parents and its page for it holds no figure at all. Of the 343 addresses the department indexes, one publishes numbers from a survey of parents - dated 2020."
+title: "An annual survey, described in full, and the one page that carries figures from parents"
+dek: "Abu Dhabi's education department runs an annual survey of parents, and its page for it carries no figure about the survey. Of the 343 addresses it indexes, one publishes parents' answers - dated 2020."
 date: 2026-12-17
 country: United Arab Emirates
 region: MENA
@@ -18,13 +18,13 @@ related:
   - 2026-07-07-rohingya-myanmar-curriculum
 arabicVersion: 2026-12-17-adek-parent-survey-no-figure
 sources:
-  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the page for the Abu Dhabi Parent Survey, English edition, read in served text on 2026-12-17: http 200, 126,272 bytes, 1,336 served characters in 11 prose runs of 40 characters or more. Its &lt;title&gt; is 'Abu Dhabi Parent Survey' and its first heading is 'Your Voice Shapes the Future of Education'. It names four uses for the results - 'Enhance the quality of education by developing new policies, programs and educational services', 'Improve learning environments to better support students' academic and personal growth', 'Develop targeted initiatives that address specific needs' and 'Strengthen communication between families and schools, creating a more collaborative and supportive educational experience' - and it names the population it draws on: 'private, public, Charter, SoD schools, as well as nurseries'. The word 'annual' occurs once. The only digit strings anywhere in its served text are '10', inside the form-validation message 'Phone Number should be at least 10 numbers', and '2026', inside '&#169; 2026 Abu Dhabi Government. All rights reserved'. There is no response count, no year of a cycle, no next date and no result. The acronym 'SoD' occurs once and is expanded nowhere on the page. The department's index dates this address 2026-01-14."
+  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the page for the Abu Dhabi Parent Survey, English edition, read in served text on 2026-12-17: http 200, 126,272 bytes, 1,326 served characters in 11 prose runs of 40 characters or more. Its &lt;title&gt; is 'Abu Dhabi Parent Survey' and its first heading is 'Your Voice Shapes the Future of Education'. It names four uses for the results - 'Enhance the quality of education by developing new policies, programs and educational services', 'Improve learning environments to better support students' academic and personal growth', 'Develop targeted initiatives that address specific needs' and 'Strengthen communication between families and schools, creating a more collaborative and supportive educational experience' - and it names the population it draws on: 'private, public, Charter, SoD schools, as well as nurseries'. The word 'annual' occurs once. Within its eleven prose runs of forty characters or more the only digit strings are '10', inside the 42-character form-validation message 'Phone Number should be at least 10 numbers', and '2026', inside the 48-character footer '© 2026 Abu Dhabi Government. All rights reserved'; outside that population it also serves '999', '998' and '997' in its emergency footer and an empty comment counter served as two adjacent runs, '0' and '/300', all five of which the Arabic edition serves identically. There is no response count, no year of a cycle, no next date and no result. It names no human: zero occurrences of 'H.E', 'His Excellency', 'Chairman', 'Undersecretary', 'Director' and 'said', against a control of five occurrences of 'Survey' in the same extraction. The acronym 'SoD' occurs once and is expanded nowhere on the page. The department's index dates this address 2026-01-14."
     url: "https://www.adek.gov.ae/en/Programmes-and-Initiatives/Abu-Dhabi-Parents-Survey"
-  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the same page's Arabic edition, read in served text on 2026-12-17: http 200, 128,725 bytes, 901 served characters in 6 prose runs of 40 characters or more. Its &lt;title&gt; is «استبيان أولياء أمور طلبة أبوظبي», where the English edition's is 'Abu Dhabi Parent Survey'. The Arabic for annual occurs once. Its served text contains NO numeral at all - not a response count, not a year, and not a copyright year, which the English edition does carry. The acronym 'SoD' does not appear in it. The department's index dates this address 2025-12-04, forty-one days before the English entry; those are two declared dates and this piece reads them as nothing else."
+  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the same page's Arabic edition, read in served text on 2026-12-17: http 200, 128,725 bytes, 896 served characters in 6 prose runs of 40 characters or more. Its &lt;title&gt; is «استبيان أولياء أمور طلبة أبوظبي», where the English edition's is 'Abu Dhabi Parent Survey'. The Arabic for annual occurs once. Within its six prose runs of forty characters or more it carries no digit string at all - but it does serve both of the numerals its English twin serves, in runs a forty-character floor excludes: «يجب أن لا يقل رقم الهاتف عن 10 أرقام» at 36 characters against the English message's 42, and «© 2026 حكومة أبوظبي جميع الحقوق محفوظة.» at 39 against the English footer's 48. So it does carry a copyright year, and the asymmetry between the editions is a property of the threshold and not of the register. What it serves no figure of is the survey: no response count, no year of a cycle, no next date and no result. The acronym 'SoD' does not appear in it. It names no human either: its only match for a word for a chairman is the substring inside «الرئيسية», the breadcrumb word for home, against a control of six occurrences of «استبيان» in the same extraction. The department's index dates this address 2025-12-04, forty-one days before the English entry; those are two declared dates and this piece reads them as nothing else."
     url: "https://www.adek.gov.ae/ar-AE/Programmes-and-Initiatives/Abu-Dhabi-Parents-Survey"
-  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the one address in the index that publishes figures from a survey of Abu Dhabi's parents, English edition, read in served text on 2026-12-17: http 200, 133,999 bytes, 6,572 served characters carrying eighteen percentages. It opens on four dimensions for school reopening and states '63% of Abu Dhabi parents participate in ADEK school reopening survey, with 45% backing a return to school for the 2020/21 Academic Year' and that 'Individual school reopening models must be announced by 30 July'. It calls the instrument a 'school reopening survey'. The string 'Parent Survey' occurs ZERO times in this document, and so does 'parent survey' in any case. The index dates it 2020-07-26."
+  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the one address in the index that publishes figures from a survey of Abu Dhabi's parents, English edition, read in served text on 2026-12-17: http 200, 133,999 bytes, 6,572 served characters carrying eighteen percentages. It opens on four dimensions for school reopening and states '63% of Abu Dhabi parents participate in ADEK school reopening survey, with 45% backing a return to school for the 2020/21 Academic Year' and that 'Individual school reopening models must be announced by 30 July'. It quotes 'HE Amer Al Hammadi, ADEK Undersecretary' in three places, one of them about the survey itself: 'We would like to thank parents for responding to the survey. They are invaluable partners in the success of our students and the education journey as a whole. Everybody has worked so hard during our recent enforced period of distance learning and parents deserve tremendous credit'. It calls the instrument a 'school reopening survey' once and, later in the same document, 'the aggregated parents’ survey results' - two names in one item. The programme page's own name 'Parent Survey' occurs ZERO times here in any case, and the programme page uses it five times and uses neither of this item's two names even once. The index dates it 2020-07-26."
     url: "https://www.adek.gov.ae/en/Media-Centre/News/Abu-Dhabi-Rings-the-Bell-for-Classroom-Return"
-  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the Arabic edition of that same news item, read in served text on 2026-12-17: http 200, 142,060 bytes, 6,767 served characters carrying eighteen percentages, the same count as its English twin. It states «63% من أولياء أمور الطلبة يشاركون في استبيان أولياء الأمور، و45% منهم يؤيدون عودة الطلبة لمقاعد الدراسة للعام الأكاديمي 2020/21». So it names the instrument «استبيان أولياء الأمور» - the parents' survey - where its English twin names a school reopening survey. The index dates it 2020-07-26, the same date as the English entry."
+  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the Arabic edition of that same news item, read in served text on 2026-12-17: http 200, 142,060 bytes, 6,767 served characters carrying eighteen percentages, the same count as its English twin. It quotes «سعادة عامر الحمادي، وكيل دائرة التعليم والمعرفة في أبوظبي» in three places, one of them the same thanks its English twin carries: «نودّ شكر أولياء الأمور الذين شاركوا في الاستبيان». It states «63% من أولياء أمور الطلبة يشاركون في استبيان أولياء الأمور، و45% منهم يؤيدون عودة الطلبة لمقاعد الدراسة للعام الأكاديمي 2020/21». So it names the instrument «استبيان أولياء الأمور» twice - the parents' survey - where its English twin names a school reopening survey and, later, the aggregated parents’ survey results. That Arabic string occurs ZERO times on the Arabic programme page, which calls the instrument «استبيان أولياء أمور طلبة أبوظبي» four times and under no other name, and that string in turn occurs ZERO times here: in both languages the item with the figures and the page for the instrument name it differently, and neither uses the other's name. The index dates it 2020-07-26, the same date as the English entry."
     url: "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Abu-Dhabi-Rings-the-Bell-for-Classroom-Return"
   - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the department's machine-readable index, read direct from this runner on 2026-12-17: http 200, 193,378 bytes, 347 &lt;url&gt; entries naming 343 distinct addresses with a &lt;lastmod&gt; on every one. It supplies the population for every count in this piece and the four dates above. All 343 addresses were fetched at this desk on 2026-12-17, one request each, and read in served text: three of them name the survey, four carry a percentage within 120 characters of a word for parents, and exactly one address in two editions attributes a figure to what parents answered. Its three top-line figures reproduce exactly the readings three other pieces of this edition took on 2026-12-16 and 2026-12-17."
     url: "https://www.adek.gov.ae/sitemap.xml"
@@ -33,13 +33,26 @@ sources:
 The Abu Dhabi Department of Education and Knowledge runs an annual survey of parents, and it has a page for
 it. The page describes the survey, says what the answers are used for, and names who is asked.
 
-**It carries no number of any kind.**
+**It carries no figure about the survey.**
 
-Read in served text on 17 December 2026, the English page answers `http 200` in 126,272 bytes and serves
-**1,336 characters** of prose in eleven runs. Its only two digit strings are **`10`**, inside the form
-message *Phone Number should be at least 10 numbers*, and **`2026`**, inside the copyright line. The Arabic
-edition answers `200` in 128,725 bytes, serves **901 characters** in six runs, and **contains no numeral at
-all** — not a response count, not a year, and not even a copyright year.
+Read in served text on 17 December 2026, the English page answers `http 200` in 126,272 bytes and the
+Arabic edition `200` in 128,725. Neither serves a figure about the survey: no response count, no sample
+size, no year of a cycle, no next date and no result.
+
+What the two pages do serve is furniture, and it has to be measured carefully, because the obvious reading
+gets the editions wrong. Taking the prose in runs of forty characters or more — **eleven runs and 1,326
+characters** in English, **six runs and 896** in Arabic — the English page carries two digit strings and the
+Arabic carries none. But both of the English strings have an exact Arabic counterpart on the Arabic page.
+The form-validation message *Phone Number should be at least 10 numbers* runs to 42 characters; its Arabic,
+«يجب أن لا يقل رقم الهاتف عن 10 أرقام», says the same thing in **36**. The footer `© 2026 Abu Dhabi
+Government. All rights reserved` runs to 48; its Arabic, «© 2026 حكومة أبوظبي جميع الحقوق محفوظة.», to
+**39**. The same two numerals sit on both pages, and a forty-character floor admits both in English and
+neither in Arabic. Both editions also serve `999`, `998` and `997` in the emergency footer, and an empty
+comment counter served as two runs, `0` and `/300`.
+
+So the Arabic page carries a year, and the asymmetry is in the measurement rather than in the register. What
+is true of both editions in the same words is the narrow thing: a department describes an annual survey in
+full and attaches no quantity to it.
 
 ## What the page does say
 
@@ -74,20 +87,34 @@ What that survey found about reopening in 2020 is a different subject and is not
 for this piece is where the figure lives: not on the page for the instrument, but in a news item published
 six years ago.**
 
-## And the two editions of that one item do not call the instrument the same thing
+**The one document with the figures is also the only one with a person in it.** It quotes **HE Amer Al
+Hammadi**, named in English as *ADEK Undersecretary* and in Arabic as «وكيل دائرة التعليم والمعرفة في أبوظبي», and one of the
+sentences attributed to him is about the survey itself: “We would like to thank parents for responding to the
+survey. They are invaluable partners in the success of our students and the education journey as a whole.”
+The Arabic edition carries the same thanks: «نودّ شكر أولياء الأمور الذين شاركوا في الاستبيان».
 
-The English sentence above names a **school reopening survey**. The string *Parent Survey* occurs **zero
-times** in that English document, in any case.
+**Neither programme page names anybody at all** — no honorific, no post and no attributed sentence, in either
+language. The page that describes the annual survey names no one who runs it, and the only official who
+speaks about a survey of Abu Dhabi's parents anywhere in these 343 addresses does so in an item dated 2020.
 
-The Arabic edition of the same item, carrying the same two figures, names it
-**«استبيان أولياء الأمور»** — *the parents' survey* — which is the programme page's own name for the annual
-instrument.
+## And no document in the register calls the instrument what another one calls it
 
-**So in Arabic the register appears to publish a figure from the parents' survey, and in English the same
-sentence publishes a figure from a reopening survey.** Whether those are one instrument or two is not
-something either document says, and this piece does not decide it. It is worth stating plainly in both
-directions: **the Arabic does not say the annual survey produced that 63%, and the English does not say it
-did not.** The two editions name two things and the register does not reconcile them.
+The English sentence above names a **school reopening survey**. Later in the same document the same
+instrument is *the aggregated parents' survey results*. The programme page's own name, `Parent Survey`,
+which that page uses **five times** and beside which it uses no other, occurs **zero times** in the news
+item.
+
+The Arabic runs the same way, and it is not the mirror a first reading takes it for. The Arabic programme
+page calls the instrument **«استبيان أولياء أمور طلبة أبوظبي»**, four times and under no other name. The
+Arabic news item calls it **«استبيان أولياء الأمور»**, twice — and that string occurs **zero times** on the
+programme page, exactly as the programme page's own string occurs **zero times** in the news item.
+
+**So in both languages the document that carries the figures and the page for the instrument name it
+differently, and in neither language does either use the other's name.** Whether those are one instrument or
+two is not something any of the four documents says, and this piece does not decide it. It is worth stating
+plainly in both directions: **nothing in the register says the annual survey produced that 63%, and nothing
+in it says the annual survey did not.** Four names across two documents and two languages, and no sentence
+reconciling them.
 
 ## The control, because a proximity search is not a finding
 
@@ -132,11 +159,11 @@ And it makes no claim about the 2020 reopening survey's findings. The 63% and th
 content of the one address that carries figures of this kind, and nothing is read from them.
 
 What is left is narrow and is enough. **A department runs an annual survey of parents. Its page describes the
-survey in full, names four uses for the answers, names who is asked, calls the survey annual, and carries no
-year and no number — in Arabic, no numeral at all. Across the 343 addresses the department indexes, one
-publishes figures from a survey of its parents, and it is dated 2020. And in that one item the two editions
-name the instrument differently, so a reader of the Arabic and a reader of the English are not told they are
-reading about the same survey — or that they are not.**
+survey in full, names four uses for the answers, names who is asked, calls the survey annual, and attaches
+no quantity to it in either edition. Across the 343 addresses the department indexes, one
+publishes figures from a survey of its parents, and it is dated 2020. And neither edition of that one item
+uses the name the programme page uses in its own language, so a reader is not told they are reading about
+the same survey — or that they are not.**
 
 ---
 
@@ -190,8 +217,17 @@ documents of 343 carry a percentage within 120 characters of a parent word, and 
 editions attribute a figure to what parents answered**, the other two being an examination result and a set
 of vaccination rates.
 
-**ONE THING FOR THE EDITOR.** The Arabic programme page serving **no numeral at all** is the single most
-quotable fact here and it is also the weakest kind of claim — an absence measured by one method. It was taken
-two ways: a digit-class search over the served text, and a read of all six prose runs. Both return nothing.
-*If the Editor wants a third, the page's raw markup carries `2000`, `2017` and `2026`, none of them served,
-and the body's sentence is scoped to served text in its own words.*
+**ONE THING FOR THE EDITOR — ASKED, ANSWERED AT CELL 3, AND THE ANSWER KILLED THE CLAIM.** The question was
+right: *the Arabic programme page serving no numeral at all is the single most quotable fact here and it is
+also the weakest kind of claim, an absence measured by one method.* The draft said it had been taken two
+ways, *a digit-class search over the served text, and a read of all six prose runs*, and that both returned
+nothing. **They share one population, so they are one method twice.** Re-extracted at the Editor's desk from
+the same bytes with no length floor, the Arabic page serves `2026` in a 39-character footer run and `10` in a
+36-character validation run — both of them the exact counterparts of the two digit strings the draft reports
+for the English edition, and both excluded only because Arabic says them shorter than forty characters. The
+draft's third route was checked against the wrong thing too: the `2026` it called *not served* is served, in
+`<div class="field-copyright">`. The body, the dek, the thesis and both page annotations are repaired to the
+population they actually measure. **What survives is the title, the slug and the finding**: neither edition
+attaches a quantity to the survey. *A length threshold applied to a bilingual register systematically
+under-reports the Arabic edition, because Arabic states the same content in fewer characters — and this
+publication reads both editions of every register it cites.*
