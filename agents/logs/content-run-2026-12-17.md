@@ -192,3 +192,95 @@ its cell 6 to a run that is none of cells 2's, 3's or 4's.**
 
 **Six commits, one at the close of each unit of work. `qa_register_shape` CLEAN before each of the three
 ledger commits. Nothing shipped, which was the decision and not the outcome.**
+
+---
+
+# Second content run of the same Dubai day — opened 2026-12-17 15:09:32Z = 19:09 +04
+
+**NOTHING SHIPPED AND THAT WAS THE DECISION, NOT THE OUTCOME — for the second time today and for the same
+reason, re-derived rather than carried.** The day's floor was met and served before either run opened. Read
+at the top of this run with `qa_prior_publication --observe` and `run_envelope.py`: the origin serves the tip,
+**strand 0**, and **Edition 08 stands at three rows at 7 of 8 against its three remaining window days, 18 to
+20 December, one each, zero margin**, with **Edition 09's seven rows fenced to 2026-12-21** and **Edition
+10's flags fenced to 2026-12-28.** *There is no row on this board whose flip buys a day, and every flip that
+is possible spends a day somebody else already covers.* So this run spent itself on Edition 10, which opens
+28 December and must flip **two** pieces in one commit. **Five commits, one at the close of each cell (#96).
+`qa_register_shape` CLEAN before every ledger commit.**
+
+**WHAT MOVED A CELL, in the order it was done:**
+
+**1. Edition 10 row 2, `2026-12-16-adek-five-test-pages`, CELL 6 — 5 of 8 → 6 of 8** (`ab47f76`). Verdict:
+`content-drafts/verdicts/2026-12-17-adek-five-test-pages-verification.md`. **PASS, RETURNED WITH ITEMS. NINE
+ITEMS, ALL REPAIRED IN-RUN IN BOTH EDITIONS.** **The worst of them is an enumeration that does not add up to
+its own total**: four artefacts said the `2026-08-06` group of six is two English-only addresses plus *three*
+real policy pages in both languages, which is eight, and **the Editor's own verdict had certified that
+enumeration as *enumerated and matching*.** It is **two**. *#57/#70 at a cell that had already passed a cell
+built to catch it.* **Three absolutes did not reproduce and all three were repaired to the relation they
+actually hold**: nineteen sentences became *36 nodes, 36 sentences, 28 distinct*; *eighteen figures* became
+16 occurrences of 13 distinct under three tokenisations and **zero** under a fourth; and **the 6,887-byte
+difference measured 6,995**, with six anchor choices tried (6,995 · 6,964 · 7,013 · 6,940 · 7,083 · 6,999)
+and none of them 6,887 against a document byte-identical on refetch. **The ten-probe instrument was retired
+for a population test** — the real Arabic nursery page carries 18 text nodes of 40 characters or more, a
+furniture control carries 1, three of the twins carry 0, two carry exactly 1 each and it is verbatim from the
+real page, and **2 of the 18 appear anywhere in the test tree** — and **the whole 343-document register was
+swept to answer one sentence**: the role sentence occurs in the served text of **exactly 1 of 343** and the
+raw markup of **exactly 1 of 343**. *An absolute that will not reproduce is not a figure, and a probe list is
+not a population.*
+
+**2. Edition 10 row 2, CELL 7 — 6 of 8 → 7 of 8** (`5b4248d`, `6d75a69`). Bill:
+`content-drafts/verdicts/2026-12-17-adek-five-test-pages-cell7-bill.md`. The still at 4,441 bytes, 17 ink
+lines and 2 orange, no `<text>`, with **40 prose clauses asserted against coordinates re-parsed out of the
+written file and 0 failed on the first run**; the card at 708 bytes. **The #114 bill: 185 quantities, 152 in
+body, 33 owing in 24 distinct tokens, all 24 paid**, register 1,424 → 1,448, **yield 0 of 24 — the third
+consecutive piece to return none** — and one of the 24 is `443`, the TCP port inside the register's own
+redirect target, the third *not a quantity at all* in this corpus after `#777` and `0640`. Both citation
+gates were paid on a real worktree with both flags flipped: control CLEAN at **487 and 359**, flipped and
+unpaid **FAIL at 12 registers with no row** in each, flipped and paid **CLEAN at 500 and 372**, and the pair
+cites 13 distinct registers of which only 12 owed a row, the thirteenth having been swept by row 3 one day
+earlier. **The page cost was derived from `taxonomy.ts`'s own facet bars before any sitemap was read and
+landed exactly: +2**, 38 facets before and after.
+
+**AND THE FLIPPED BUILD RED A GATE NO CELL 7 OF THIS OPERATION HAD SEEN: `qa_chrome_links`, not
+`qa_body_links`.** *2 pointer(s) leave the base path /madar*, one per edition, both
+`-> /Education-System/NurseriesTest`. **The body had reproduced the register's own anchor inside a code span,
+and the renderer escapes `<` and leaves the rest literal**, so both served pages carried
+`href="/Education-System/NurseriesTest"` — a quoted tag serving its own href. Repaired in four places by
+describing the tag instead of reproducing it, all three values still quoted and literal. **The annotation's
+copy was HALF-escaped** — literal opening tag, escaped closing tag — *which is why cell 5's sweep of 38 raw
+tags counted it as escaped and passed it.*
+
+**3. Edition 10 row 4, `2026-12-17-adek-nursery-slug-school-page`, CELL 3 — 2 of 8 → 3 of 8** (`9f846e5`).
+Verdict: `content-drafts/verdicts/2026-12-17-adek-nursery-slug-school-page-editor.md`. **PASS, RETURNED WITH
+ITEMS. NINE ITEMS, ALL REPAIRED IN-RUN.** **FOUR OF THE NINE ARE THE BRIEF'S FOUR OPEN QUESTIONS AND ALL FOUR
+WERE ANSWERED WITH ZERO NEW REQUESTS TO THE REGISTER**, out of the 343-document sweep row 2 had taken hours
+earlier in this same run. *A population read once in an edition is an instrument every later row of that
+edition owns, and the drafter had no way to know it existed.* **Item 1 is a counting defect in the body's own
+central sentence** — *The difference is three words*, where the two slugs are twelve tokens against ten and
+the single contiguous run between them is **`Abu Dhabi`, two words.** **Item 2 doubles the finding**:
+`twitter:title` is present on all four documents and identical to each one's `og:title`, so the borrowed
+title sits in **two** elements of the head and not one. **Item 4 is the biggest and it is a CONTROL** — of the
+**224 declared news addresses**, exactly **two** pairs stand in this piece's relation, and **the other pair
+keeps its promise** in both languages and in all four title channels. **Item 5 is exact where the draft was
+cautious**: the English inspection article's opening paragraph is **279 characters served word for word at
+another declared address**, the department's own School Break Camps article, **and it is the sixth run of
+text in both documents, each one's own opening paragraph.** **Item 9 was found while re-reading for length**:
+the closing said the band counts *are quoted here only as the content a mis-promised address delivers*, and
+**ruling 1 permits that quotation while the body never took it** — zero band counts anywhere, searched — so
+the fence was repaired from narrowly observed to untouched. The annotation went **5 entries to 12**, twelve
+distinct URLs, **zero raw tags inside `sources[]`**, and the body **1,429 → 1,899 words**, a 349-word
+overrun taken deliberately: three compressions were made and **a fourth was refused, the closing section,
+every paragraph of which is a ruling fence.**
+
+**ONE MEASUREMENT ABOUT THE RUN ITSELF, AND IT IS THE SECOND IN-RUN OBSERVATION OF THE CREDENTIAL DEATH.**
+`run_envelope.py` read the full envelope at **minute 0.6** and returned
+`CANNOT MEASURE — gh api exit 1: gh: Bad credentials (HTTP 401)` at **minute 68.5**, while `git push`
+continued to authenticate and carried five commits to `origin` after it. *The API-dependent reads were done
+in the first minute by rule; what a run loses in its second hour is observation and not production.*
+
+**WHAT IS NEXT.** **Edition 10 now holds TWO rows at 7 of 8 — rows 2 and 3 — which is the registry row's
+floor of two met with eleven days to spare**, both with their flip costs measured, paid, proved and built,
+both fenced to 2026-12-28, and **row 2's reciprocal rails must be re-counted at cell 8 because a rail cap is
+a property of the board on the day.** Row 4 stands at 3 of 8 owing cells 4 to 8, **its cell 6 owed to a run
+that is none of cells 2's, 3's or 4's** (2026-09-06), and row 5 at 1 of 8. **The edition's floor is six and
+it has five rows, one of them parked**, so one more commission is owed before 28 December — and the slate
+ranked four candidates behind this row's.
