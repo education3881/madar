@@ -29,6 +29,8 @@ sources:
     url: "https://www.adek.gov.ae/en/"
   - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the Arabic front page, read in served text on 2026-12-17: http 200, 152,252 bytes. Its &lt;title&gt; is «الرئيسية» - 'Home' - which is a position and not an institution, where the English front page's title is the institution's name. The only four-digit year anywhere in its served prose is 2030, inside the phrase for Abu Dhabi's economic vision, and there is no copyright year in it at all. So neither front page carries a date of itself that a reader can see, and the index dates them eighty days apart. A reading taken earlier the same day recorded 152,250 bytes, two bytes fewer."
     url: "https://www.adek.gov.ae/ar-AE/"
+  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the department's own Our Leadership page, both editions read in served text on 2026-12-18 directly from this runner at the Editor's cell, with a browser-shaped user agent and no archive in the loop. English http 200, 128,054 bytes; Arabic http 200, 129,695 bytes. ADDED AT CELL 3 AND THE REASON IS THE TEST THAT ASKED FOR IT: the draft named no human at all, and the repair was a READING rather than a rewording, because a name carried in from the commissioning cell would have been the decorative use Test 2 forbids. THE EDITOR'S STANDING CONDITION IS MET WITH NO CAVEAT AND IN BOTH LANGUAGES: each edition names two people with their posts in the present tense, counted on each page - 'HE Mohamed Taj Eddine Ahmed Alqadi' with 'Chairman of the Department of Education and Knowledge' and 'HE Mubarak Hamad Al Mheiri' with 'Undersecretary of the Department of Education and Knowledge', one occurrence each in the English; «معالي محمد تاج الدين أحمد القاضي» with «رئيس دائرة التعليم والمعرفة» and «سعادة مبارك حمد المهيري» with «وكيل دائرة التعليم والمعرفة», one occurrence each in the Arabic. THE HONORIFICS ARE THE REGISTER'S OWN AND THEY DIFFER BETWEEN THE TWO MEN IN ARABIC AND NOT IN ENGLISH - «معالي» for the chairman and «سعادة» for the undersecretary, against 'HE' for both - and #86 clause 1 is satisfied from the register's own gendered forms with no gender read off any name. THIS CELL'S OWN FIRST READING OF THE ARABIC PAGE WAS WRONG AND IS RECORDED RATHER THAN SMOOTHED: a line-based extractor keyed on the honorific «سعادة» returned ONE name and this desk's first conclusion was that the Arabic page omits the chairman - a two-editions divergence of the same shape as this piece's own subject, and false. The chairman is on it, under the other honorific, which the extractor was not looking for. Checked by counting the name and the post directly before the absence was believed. IT IS CITED FOR TWO THINGS: that the department names in public and in the present tense who is answerable for this register, and that the index declares this very page at 2026-07-01 in English against 2026-01-26 in Arabic, 156 days apart, which is why the people on it are load-bearing and not ornamental. No view is attributed to either man and neither was asked anything."
+    url: "https://www.adek.gov.ae/en/About/Our-Leadership"
 ---
 
 Abu Dhabi's Department of Education and Knowledge publishes a machine-readable index of its own site, and
@@ -43,15 +45,18 @@ which **170 are declared in both languages.**
 
 **On 55 of those 170, the two editions declare different dates.**
 
-## The one-row difference, and why this piece states its population first
+The reason to read this file today is that it is in use. Its dates run from **2019-04-23** to
+**2026-12-10**, seven days before this reading, and the newest two entries are one news item in each
+language — **which agree exactly.** So the 2019 dates beside Arabic pages are not the residue of an
+abandoned index: they sit in a file that was still adding dated entries a week ago.
 
-This publication's own working note for this piece recorded *56 of 171*. A piece of this edition published
-on 16 December recorded *55 of 170*. Both readings are of one file and neither is a slip.
+## The one-row difference is the front door
 
-The difference is the front door. **Count the two front pages as paths and the answer is 56 of 171, because
-the front pages' own dates disagree too — `/en` at 2026-09-17 and `/ar-AE` at 2026-06-29, eighty days apart.
-Treat a front page as a front page and the answer is 55 of 170.** The second reading is the one used here,
-and it is stated with its population attached because a count of this kind means nothing without one.
+Two of this publication's own readings of this file disagree — a working note for this piece recorded *56 of
+171*, a piece published on 16 December recorded *55 of 170* — and neither is a slip. **Count the two front
+pages as paths and it is 56 of 171, because their dates disagree too: `/en` at 2026-09-17 against `/ar-AE` at
+2026-06-29, eighty days apart. Treat a front page as a front page and it is 55 of 170**, which is the reading
+used here and is stated with its population attached.
 
 ## The 171st English path has no Arabic entry, and it is a section
 
@@ -98,6 +103,15 @@ doors.**
 
 Below them the list continues in the same register — private schools at 1,907 days, the programmes and
 initiatives section at 1,895, public tenders at 1,342.
+
+**One of the 55 is the page that says who is answerable for the register.**
+`/About/Our-Leadership` is declared at **2026-07-01** in English and **2026-01-26** in Arabic, 156 days
+apart. The page names two people with their posts, in the present tense and in both languages: **HE Mohamed
+Taj Eddine Ahmed Alqadi**, *Chairman of the Department of Education and Knowledge*, and **HE Mubarak Hamad
+Al Mheiri**, *Undersecretary* — «معالي محمد تاج الدين أحمد القاضي»، *رئيس دائرة التعليم والمعرفة*،
+و«سعادة مبارك حمد المهيري»، *وكيل دائرة التعليم والمعرفة*. Both editions of that page name both men; it is
+the index's two entries for it that differ. Nothing here is attributed to either, and neither was asked
+anything.
 
 ## And the ten where Arabic is the newer date are almost one thing
 
