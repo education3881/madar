@@ -10,6 +10,7 @@ themes:
   - government-led programs
   - national identity
 edition: 10
+contains_composites: false
 approved: false
 related:
   - 2026-07-07-nz-ncea-corequisite
