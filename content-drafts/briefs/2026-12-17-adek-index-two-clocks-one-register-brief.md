@@ -26,7 +26,12 @@
 >    | `Programmes-and-Initiatives` | 6 | 2 | 33% |
 >    | `Services` | 6 | 2 | 33% |
 >    | `About` | 3 | 2 | 67% |
->    | eight single-page utility paths | 1 each | **1 each** | **100%** |
+>    | eleven single-page segments | 1 each | **8 of the 11** | **73%** |
+>
+>    *(**CORRECTED AT CELL 2 ON 2026-12-17 BY RE-DERIVING IT.** This row read `eight single-page utility
+>    paths | 1 each | 1 each | 100%`. Eleven segments hold exactly one shared path and **eight of the
+>    eleven disagree**; the other three agree. The eight was right and its DENOMINATOR was missing, which
+>    is the difference between a count and a rate — ruling 10 of this brief, turned on the brief.)*
 >
 >    **The disagreement is not concentrated anywhere.** The largest COUNT is Media-Centre at 29 and the
 >    highest RATE among sections with more than three paths is Education-System at 12 of 23; eight utility
@@ -123,13 +128,22 @@ rounding:
 These are sections, not articles. *The deepest disagreements in this file are not about any one story; they
 are about the doors.*
 
-**5. AND THE TEN CASES WHERE ARABIC IS NEWER ARE ALMOST ALL ONE THING.** Eight of the ten are public-holiday
-pages, every one of them English-dated April or May 2019 against Arabic in May 2019 — gaps of 5 to 28 days.
-The two that are not: a 2019 news item on a research authority whose Arabic entry reads 2022-07-18 (**978
-days**), and `/Education-System/Higher-Education/National-Qualification-Framework-in-the-Emirates`, English
-2019-08-08 against Arabic 2020-08-19 (**377 days**). **So *Arabic is newer* is, with two exceptions, a
-three-week artefact of one month in 2019, while *English is newer* reaches seven years on the department's
-own section pages.**
+**5. AND THE TEN CASES WHERE ARABIC IS NEWER ARE ALMOST ALL ONE THING.** **SEVEN** of the ten sit under
+`/Media-Centre/Public-Holidays` — the section page and six holiday pages — every one of them English-dated
+29 or 30 April or 5 May 2019 against Arabic on 5 or 27 May 2019, gaps of 5 to 28 days. **The THREE that are
+not:** a 2019 news item, `/Media-Centre/News/ADEK-36-per-cent-increase-in-student-pa…`, English 2019-05-16
+against Arabic 2019-07-30 (**75 days**); a 2019 item on the establishment of a research authority whose
+Arabic entry reads 2022-07-18 (**978 days**); and
+`/Education-System/Higher-Education/National-Qualification-Framework-in-the-Emirates`, English 2019-08-08
+against Arabic 2020-08-19 (**377 days**). **So *Arabic is newer* is, with three exceptions, a three-week
+artefact of one month in 2019, while *English is newer* reaches seven years on the department's own section
+pages.**
+
+*(**CORRECTED AT CELL 2 ON 2026-12-17 BY RE-DERIVING IT.** This item read *eight of the ten are
+public-holiday pages* and *the two that are not*. The eighth it counted is the 75-day news item above, which
+is not a holiday page and sits outside the 5-to-28-day band it was grouped into. **A gap of 75 days was
+folded into a band whose own stated range is 5 to 28** — the enumeration said its own answer and nobody added
+it up, which is #57 inside a single table row.)*
 
 **6. The file is internally consistent per language: ZERO paths carry more than one distinct date within one
 language.** Four addresses appear twice in the index — two news items declared once per edition each — and
