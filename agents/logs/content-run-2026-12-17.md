@@ -126,3 +126,69 @@ owing cells 7 and 8. **Row 2's cell 5 is owed to a desk that is not this one and
 none of cells 2's, 3's or 4's; row 3's cell 7 must re-measure the #114 bill against the PLACED pair** rather
 than against the drafts, because a draft's hand-off section is not served (the 2026-12-02 Brunei lesson), and
 its still's `desc` must carry no edition ordinal, which is decided at cell 8 by whatever flips in between.
+
+---
+
+## Addendum — the run went on, and Edition 10 row 3 reached 7 of 8
+
+*(The "what is next" paragraph above named row 3's cell 7 as owed. This run then did it, which makes that
+paragraph's last sentence stale by its own hand — the fourth time this operation has recorded a forward
+question and answered it inside the same run, and the cheap repair is this block rather than a rewrite.)*
+
+**5. Edition 10 row 3, `2026-12-16-abu-dhabi-nursery-seats-two-announcements`, CELL 7 — 6 of 8 → 7 of 8**
+(`f14e368`, `e4f1781`). Bill:
+`content-drafts/verdicts/2026-12-17-abu-dhabi-nursery-seats-two-announcements-cell7-bill.md`.
+
+**The still is the piece's finding drawn rather than captioned:** two long rules at one height with **160
+pixels of clear page between them that nothing crosses**, two date uprights under each with the **second of
+each pair orange** — the second and different date the index publishes for each announcement — and below
+each a block at **one rule to the thousand seats, four under the left and twelve under the right.** 4,070
+bytes, 20 ink lines and 2 orange, no `<text>`. **27 prose clauses were asserted against coordinates re-parsed
+out of the written file and the first run failed one:** the `desc` claimed the right block is *exactly three
+times the left block's count and exactly three times its height*, and the count is three times while **the
+height cannot be** — a stack of *n* rules spans *n − 1* gaps, eleven pitches against three. Repaired in the
+prose with the arithmetic stated, **the drawing untouched because the drawing was right**, re-asserted at 27
+and 0 failed. *Seventh asset-prose defect in a fortnight and the FIRST caught by an assertion written before
+the file was read back rather than by a cell looking at a finished asset.*
+
+**The #114 bill re-measured against the PLACED pair, and the draft reading was one row short.** 93
+quantities, 73 in body, **20 owing in 10 distinct tokens**, against 19 owing on the drafts. The difference is
+`0640`, which the English draft carried inside its hand-off section — never served — **the 2026-12-02 Brunei
+lesson reproduced exactly**, and found at a cell with slack because cell 6 had said in writing that this cell
+must re-measure rather than carry the number. Ten rows written, register **1,414 → 1,424**, and **the yield
+is 0 of 10**, the second consecutive piece to return no #114 yield at all.
+
+**Both citation gates were measured on a flags-flipped worktree and paid there** — `qa_claim_registers
+--check` red at **five registers with no row**, every one cited by this pair and by no approved piece —
+with the control on the real tree CLEAN at **487 and 359** and the proof on the flipped tree CLEAN at
+**492 and 364**, so the piece adds exactly five to each.
+
+**The page cost was derived before any sitemap was read and landed exactly: +2.** 38 facets before and 38
+after, nothing crossing a bar in either direction — `country/United Arab Emirates` already exists because
+**the approved corpus holds four UAE pieces**, and the total moving 77 → 78 does not move the topic ceiling
+because `n < total/2` is `n ≤ 38` at both. The flipped tree's sitemap holds **242** against the origin's
+**240**.
+
+**And the whole flip commit was BUILT — the second cell 7 in this operation's record to do it, both of them
+today.** `npm run build` exit 0 with 26 green assertions, `npm run gates` CLEAN on **all twelve** build-job
+gates including `qa_body_links`, with the four reciprocal rails written in both editions. **So the rail
+arithmetic is executed and not predicted:** inbound at the slug is **0**, the four targets stand at room 1,
+2, 1 and 1 with demand from other held rows of 0, 1, 0 and 0, and **the flip may write at most four and must
+write at least one, with Hunan's second slot belonging to the Panama row.** Those rooms are a reading of
+2026-12-17 and **the flag may not move before 2026-12-28**, so cell 8 re-counts.
+
+**One claim in the SIBLING row's hand-off was falsified by that tally and is recorded rather than repaired,
+being unserved prose:** `2026-12-16-adek-five-test-pages`'s cell-3 hand-off calls
+`2026-05-27-uae-madrasa-tiktok` *the only approved UAE piece in the corpus*, and there are **four**. *A
+geography's coverage is derivable in one command and was asserted from memory — the Iraq lesson at a second
+desk, five weeks on.*
+
+**SO THE BOARD CLOSES BETTER THAN THE PARAGRAPH ABOVE LEFT IT.** Edition 10 now holds **one row at 7 of 8
+owing nothing but its flag, with its flip cost measured, paid, proved and built**, and one at 4 of 8 owing
+cells 5 to 8. **The registry row's floor of TWO still binds**: Edition 10 cannot open on 28 December with one
+piece, so **the edition's remaining need is a SECOND row at 7 of 8 by then**, which is row 2's four open
+cells over eleven days and roughly thirty runs. **Row 2's cell 5 is owed to a desk that is not this one and
+its cell 6 to a run that is none of cells 2's, 3's or 4's.**
+
+**Six commits, one at the close of each unit of work. `qa_register_shape` CLEAN before each of the three
+ledger commits. Nothing shipped, which was the decision and not the outcome.**
