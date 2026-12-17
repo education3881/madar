@@ -52,6 +52,17 @@ departs from it says why in its own record.*
   171st English path has no Arabic twin and it is a section, `/en/Services`.** Ten rulings; the first fences
   the field itself. `2026-05-27-uae-madrasa-tiktok` was **declined as a rail at cell 1** rather than named:
   two Edition 09 rows already want its two slots.
+- **And row 5's five open questions were all answered at cell 1, in the same run** — four free from the file
+  already on disk, the fifth two fetches — **changing three things in its own brief.** *A cell that can answer
+  its own open questions and leaves them for the drafting desk is handing over a hypothesis.* **(1) The
+  `/en/Services` finding INVERTED:** it answers **302** to another host, `tamm.abudhabi`, **and the
+  undeclared `/ar-AE/Services` answers the same way** — so the server is symmetric and only the declaration is
+  not, which makes the commissioned title false in its second clause. **(2) The clustering hypothesis the
+  candidate was ranked on is FALSIFIED:** the disagreement concentrates nowhere, and the four extremes being
+  top-level pages is a fact about the extremes. **(3) `2019-09-18` covers nine paths, not many — the largest
+  single date is `2022-07-18` at 55 English and 47 Arabic paths, with only 60 and 56 distinct dates across
+  171 and 170** — so a `<lastmod>` here is substantially a **release marker**, which turns ruling 1 from a
+  fence into the finding.
 - **The slate was corrected in place, with the superseded figure struck through rather than erased**, and the
   lesson written beside it: *a slate is recon and not a measurement, and the first cell that uses a slate
   figure re-reads it.* Row 4's cell 1 corrected the same slate's thirteen-day gap to thirty the same morning.
@@ -77,9 +88,8 @@ departs from it says why in its own record.*
 3. **Edition 10 row 4's cell 3** — the Editor's five-test verdict, owed to a second desk, starting with
    cutting a dek that is 23 code points over the cap, and carrying two of the brief's five open questions
    still unanswered.
-4. **Edition 10 row 5's cell 2** — the English draft. Its first open question is two fetches, `/en/Services`
-   and `/ar-AE/Services`, and **the answer changes a sentence in the piece's own lede**: ruling 8 reports an
-   absence from the *index*, and if the Arabic path answers, the finding narrows to *undeclared*.
+4. **Edition 10 row 5's cell 2** — the English draft **and a new title**, the commissioned one having been
+   falsified by its own cell 1. **Not a sweep:** all five open questions are closed.
 5. **The forward question:** how many published served-character figures reproduce under one instrument, and
    do any two pieces agree about the unit. Byte count first, as the control.
 

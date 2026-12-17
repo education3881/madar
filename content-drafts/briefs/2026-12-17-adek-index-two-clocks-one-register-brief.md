@@ -1,5 +1,60 @@
 # Editor's brief — `2026-12-17-adek-index-two-clocks-one-register`
 
+> **AMENDED BY ITS OWN CELL 1, 2026-12-17, AFTER ALL FIVE OPEN QUESTIONS WERE ANSWERED IN THE SAME RUN.**
+> Four were free — the file was already on disk — and the fifth was two fetches. **A cell that can answer its
+> own open questions and leaves them for the drafting desk is handing over a hypothesis, which is what this
+> brief's ruling 10 was written against.** Three of the five answers CHANGE this brief, and one of them
+> falsifies a claim the candidate was partly ranked on.
+>
+> 1. **QUESTION 1 IS ANSWERED AND IT INVERTS THE WORKING TITLE'S SECOND CLAUSE.** `/en/Services` does **not**
+>    serve a page: it answers **`http 302` in 209 bytes titled `Object moved`** and hands the reader to
+>    **another host entirely** — `https://www.tamm.abudhabi/en/abu-dhabi-government-entities/departmentofeducationandknowledge`,
+>    which answers 200 in 5,531 bytes. **And `/ar-AE/Services`, which the index does NOT declare, answers the
+>    same way** — `302` in 212 bytes, to the same address with `/ar-AE/`. **So the server treats the two
+>    languages identically and only the DECLARATION is asymmetric.** The Arabic does not lack the section; the
+>    Arabic index lacks the entry. *The honest sentence is narrower and better than the one this brief
+>    commissioned: the index declares, among its 171 English paths, an address that serves no page of the
+>    department's at all, and declares it in one language.* **Ruling 8 was written to force exactly this fetch
+>    and it worked.** The working title's *a section the Arabic does not have* is now false and must change.
+> 2. **QUESTION 2's CLUSTERING HYPOTHESIS IS FALSIFIED, AND THE CANDIDATE WAS RANKED THIRD PARTLY ON IT.**
+>    Grouped by first path segment over the 170 shared paths:
+>
+>    | section | shared | disagree | rate |
+>    |---|---:|---:|---:|
+>    | `Media-Centre` | 121 | **29** | 24% |
+>    | `Education-System` | 23 | **12** | **52%** |
+>    | `Programmes-and-Initiatives` | 6 | 2 | 33% |
+>    | `Services` | 6 | 2 | 33% |
+>    | `About` | 3 | 2 | 67% |
+>    | eight single-page utility paths | 1 each | **1 each** | **100%** |
+>
+>    **The disagreement is not concentrated anywhere.** The largest COUNT is Media-Centre at 29 and the
+>    highest RATE among sections with more than three paths is Education-System at 12 of 23; eight utility
+>    paths disagree at 100% on a denominator of one each, which is not a rate. **The four extremes being
+>    top-level pages is a fact about the extremes and not about the distribution**, and the body must say so
+>    in those words. *A hypothesis formed from four rows, measured over 170, and wrong.*
+> 3. **QUESTION 4's ANSWER RESHAPES RULING 1 FROM A FENCE INTO THE FINDING.** `2019-09-18` is **not** a big
+>    Arabic release: it covers **9** Arabic paths. **The largest single date on this register is `2022-07-18`,
+>    carried by 55 English paths and 47 Arabic** — and across 171 English and 170 Arabic paths there are only
+>    **60 and 56 distinct dates**. **So a `<lastmod>` here is substantially a RELEASE MARKER and not a
+>    per-page history at all**, which is the same shape row 2 found for `2026-08-06` and had to amend its own
+>    brief over. *Ruling 1 said the piece may not call an Arabic page seven years old. It is now stronger
+>    than a fence: the register's own dating is mostly batch, so a seven-year gap is a gap between two
+>    RELEASES and the body should say that rather than merely decline the other reading.*
+> 4. **QUESTION 5 IS CONFIRMED AS STATED.** The four twice-declared addresses are **two news items, each
+>    declared twice in each language** — *Khotwa Opens Registration for Second Intake* and *Abu Dhabi Private
+>    Schools Welcome Return of Students*. So 347 − 343 = 4 = two items × two languages, exactly.
+> 5. **QUESTION 3 IS ANSWERED AND IS A SMALL FINDING OF ITS OWN.** The two front pages answer 200 at 146,972
+>    and 152,250 bytes, **and they do not title themselves the same kind of thing**: the English `<title>` is
+>    **`Department of Education and Knowledge`**, the institution's name, and the Arabic is **«الرئيسية»** —
+>    *Home*. Both carry the same first heading, *Early Education and School Policies* /
+>    «سياسات التعليم المبكر والمدارس», which is a content block and not a page name. *The two documents whose
+>    index dates disagree by eighty days also disagree about what a front page is called.*
+>
+> **The working title is now wrong in its second clause.** A replacement the measurement supports:
+> **One index, two clocks, and a date that is mostly a release**. Cell 2 chooses; it may not keep the old one.
+
+
 **Cell 1. Edition 10, row 5. Commissioned 2026-12-17 (Asia/Dubai) by the DAILY run**, which had already
 closed cell 5 of row 2 and taken row 4 from nothing to 2 of 8 in the same run. **FOURTH ROW OF THIS EDITION
 COMMISSIONED FROM ITS OWN SLATE, AND IT EXISTS FOR DEPTH:** rows 1 (parked to 21 December), 2, 3 and 4 are
