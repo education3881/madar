@@ -21,7 +21,7 @@ sources:
     url: "https://www.adek.gov.ae/sitemap.xml"
   - title: "دائرةُ التعليم والمعرفة - أبوظبي، العنوانُ الأطول بنسخته الإنجليزيّة، قُرئ في نصّه المخدوم يوم 2026-12-17: http 200، و129,911 بايتًا. عنوانُه في '&lt;title&gt;' و'&lt;h1&gt;' وفي 'og:title' و'twitter:title' واحدٌ وهو عنوانُه هو، والقناتان الأخيرتان متطابقتان حرفًا بحرف. تاريخُه المنشور '22 Oct 2025, 12:00 PM'. ويخدم روايةَ الدائرة عن برنامجٍ صفّيٍّ للأطفال من سنتين إلى أربع يُدرِّسه معلّمون إماراتيّون، ويذكر أنّ '11 private nurseries have adopted the program so far, with more set to join this initiative later this academic year'. أمّا 'og:url' فيقرأ 'https://www.adek.gov.ae/Media Centre/News/Al Saff Al Emirati A New Provision Across Abu Dhabi Private Nurseries' - كلماتُ عنوانِه هو، بلا مقطعِ لغةٍ وبمسافةٍ مكانَ كلّ شَرطة، وهو عنوانٌ لا يُعلنه الفهرس. و'og:description' و'og:image' و'twitter:description' غائبةٌ فيه، و'twitter:card' يقرأ 'summary_large_image' - بطاقةٌ تطلب صورةً كبيرةً ولا تُعلن صورة؛ والوثائقُ الأربعُ في هذه المادّة تتّفق على هذه الأربع، ولذلك سُجّلت هنا لا في المتن."
     url: "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries"
-  - title: "دائرةُ التعليم والمعرفة - أبوظبي، العنوانُ الأقصر بنسخته الإنجليزيّة، قُرئ في نصّه المخدوم يوم 2026-12-17: http 200، و128,845 بايتًا. عنوانُه في '&lt;title&gt;' و'&lt;h1&gt;' وفي فُتات الطريق يقرأ 'Abu Dhabi Private Schools Demonstrate Steady Improvement, Strengthening Parent Confidence in Quality Education'. أمّا 'og:title' و'twitter:title' فيقرآن معًا 'Al Saff Al Emirati: A New Provision to Enhance National Identity and Arabic Literacy Across Abu Dhabi's Private Nurseries' - عنوانُ المادّة الأخرى كلمةً بكلمة، في عنصرين من الترويسة لا في عنصرٍ واحد. تاريخُه المنشور '01 Oct 2025, 12:00 PM'، وفقرتُه الأولى تبدأ 'With schools closing for the summer holiday, the Abu Dhabi Department of Education and Knowledge (ADEK) has launched the latest edition of its School Break Camps'. ثمّ يَعرِض نتائجَ التفتيش، ويذكر أنّ 'Schools are assessed on a 6-point scale: Outstanding, Very Good, Good, Acceptable, Weak, and Very Weak' وأنّ 'Irtiqa'a inspections are conducted biennially and evaluate schools across six core standards and 17 performance indicators'. و'og:url' فيه يقرأ كلماتِ عنوانِه هو لا عنوانَ المادّة الأخرى، فالاستعارةُ تقف عند قناتَي العنوان."
+  - title: "دائرةُ التعليم والمعرفة - أبوظبي، العنوانُ الأقصر بنسخته الإنجليزيّة، قُرئ في نصّه المخدوم يوم 2026-12-17: http 200، و128,845 بايتًا. عنوانُه في '&lt;title&gt;' و'&lt;h1&gt;' وفي فُتات الطريق يقرأ 'Abu Dhabi Private Schools Demonstrate Steady Improvement, Strengthening Parent Confidence in Quality Education'. أمّا 'og:title' و'twitter:title' فيقرآن معًا 'Al Saff Al Emirati: A New Provision to Enhance National Identity and Arabic Literacy Across Abu Dhabi's Private Nurseries' - عنوانُ المادّة الأخرى كلمةً بكلمة، في عنصرين من الترويسة لا في عنصرٍ واحد. تاريخُه المنشور '01 Oct 2025, 12:00 PM'، وفقرتُه الأولى تبدأ 'With schools closing for the summer holiday, the Abu Dhabi Department of Education and Knowledge (ADEK) has launched the latest edition of its School Break Camps'. ثمّ يَعرِض نتائجَ التفتيش، ويذكر أنّ 'Schools are assessed on a 6-point scale: Outstanding, Very Good, Good, Acceptable, Weak, and Very Weak' وأنّ 'Irtiqa’a inspections are conducted biennially and evaluate schools across six core standards and 17 performance indicators'. و'og:url' فيه يقرأ كلماتِ عنوانِه هو لا عنوانَ المادّة الأخرى، فالاستعارةُ تقف عند قناتَي العنوان."
     url: "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Private-Nurseries"
   - title: "دائرةُ التعليم والمعرفة - أبوظبي، التوأمُ العربيُّ للعنوان الأقصر، قُرئ في نصّه المخدوم يوم 2026-12-17: http 200، و132,543 بايتًا. قنواتُه الأربع - '&lt;title&gt;' و'&lt;h1&gt;' و'og:title' و'twitter:title' - تقول شيئًا واحدًا وهو موضوعُه هو لا موضوعُ المادّة الأخرى. تاريخُه المنشور '01/10/2025 12:30:00 م'، بعد نظيره الإنجليزيّ بثلاثين دقيقة. ولا ترد فيه 'Camps' ولا 'summer' ولا «مخيم» ولا «صيف» ولا «عطلة» ولو مرّةً واحدة. ويقرأ فيه: «ويرتكز تقييم المدارس على ستة معايير رئيسية للأداء هي: متميز، جيد جداً، جيد، مقبول، ضعيف، ضعيف جداً»، ويقرأ في موضعٍ لاحق: «حيث يتم تقييم المدارس الخاصة وفق ستة معايير و17 مؤشراً للأداء. وتشمل هذه المعايير:» يليه تعدادٌ من ستّةِ بنودٍ بالعدّ ترد في النصّ المخدوم بلا فواصل بينها، أوّلُها «إنجازات الطلبة» وآخِرُها «القيادة والإدارة». وكلمةُ «معايير» ترد فيه ستَّ مرّاتٍ بالعدّ، مرّتان منها تُقدِّمان تعدادًا من ستّة، وواحدةٌ منها داخلَ اسمِ الإطار نفسِه: «إطار معايير الرقابة والتقييم المدرسية الموحدة في دولة الإمارات»."
     url: "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Private-Nurseries"
@@ -152,15 +152,24 @@ sources:
 
 ## وأحدُّها كلمةٌ واحدة، والإنجليزيّةُ تُنفق عليها كلمتين
 
-تسمّي مادّةُ التفتيش الإنجليزيّةُ ستّتين مختلفتين وتُبقيهما متمايزتين. في موضع:
+تسمّي مادّةُ التفتيش الإنجليزيّةُ ستّتين مختلفتين وتُبقيهما متمايزتين. وكلامُها منقولٌ هنا بحروفه هي، لأنّ
+الدعوى عن الكلمتين اللتين تستعملهما، فلا تصحُّ على ترجمةٍ لهما. في موضع:
 
-> تُقيَّم المدارسُ على **سُلَّمٍ من ستِّ درجات**: متميّز، جيّد جدًّا، جيّد، مقبول، ضعيف، ضعيف جدًّا.
+> Schools are assessed on a **6-point scale**: Outstanding, Very Good, Good, Acceptable, Weak, and Very
+> Weak.
+
+أي: تُقيَّم المدارسُ على **سُلَّمٍ من ستِّ درجات**: متميّز، جيّد جدًّا، جيّد، مقبول، ضعيف، ضعيف جدًّا.
 
 وفي موضعٍ آخر:
 
-> يجري تفتيشُ *إرتقاء* كلَّ عامين، ويُقيِّم المدارسَ عبر **ستّة معايير أساسيّة و17 مؤشّرَ أداء**.
+> Irtiqa’a inspections are conducted biennially and evaluate schools across **six core standards and 17
+> performance indicators**. These standards are: Students’ achievement …
 
-والسُّلَّمُ ليس مجموعةَ معايير، والإنجليزيّةُ تقول ذلك باستعمالها كلمتين مختلفتين لهما.
+أي: يجري تفتيشُ *إرتقاء* كلَّ عامين، ويُقيِّم المدارسَ عبر **ستّة معايير أساسيّة و17 مؤشّرَ أداء**، ثمّ تُعدِّد
+هذه المعايير.
+
+فالكلمتان اللتان تُقيم الإنجليزيّةُ عليهما التمييزَ هما `scale` و`standards`: والسُّلَّمُ ليس مجموعةَ معايير،
+والإنجليزيّةُ تقول ذلك باستعمالها كلمتين مختلفتين لهما.
 
 أمّا النسخةُ العربيّةُ فتستعمل **كلمةً واحدةً** للاثنين. تقول: «ويرتكز تقييم المدارس على ستة معايير رئيسية
 للأداء هي: متميز، جيد جداً، جيد، مقبول، ضعيف، ضعيف جداً» — وهذه **درجاتُ التقدير** الستّ. وتقول في موضعٍ لاحقٍ
