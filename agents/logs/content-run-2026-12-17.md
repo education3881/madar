@@ -284,3 +284,76 @@ a property of the board on the day.** Row 4 stands at 3 of 8 owing cells 4 to 8,
 that is none of cells 2's, 3's or 4's** (2026-09-06), and row 5 at 1 of 8. **The edition's floor is six and
 it has five rows, one of them parked**, so one more commission is owed before 28 December — and the slate
 ranked four candidates behind this row's.
+
+---
+
+## Addendum — the run went on, and two more cells moved
+
+*(The "what is next" paragraph above named row 4's cells 4 to 8 and row 5 at 1 of 8. This run then closed one
+of each, which makes that paragraph stale by its own hand — and the cheap repair is this block rather than a
+rewrite.)*
+
+**4. Edition 10 row 4, `2026-12-17-adek-nursery-slug-school-page`, CELL 4 — 3 of 8 → 4 of 8** (`7ec7420`,
+`db0d51c`). The Arabic composed, not translated: **1,467 body words against the English's 1,899, because cell
+3 forbade padding to match in writing.** Dek 182/200, title 56/100, twelve source entries, twelve distinct
+URLs, zero raw tags inside `sources[]` in both editions.
+
+**ITS OWN QUOTATION CHECK CAUGHT A SPLICED SPAN IN THIS DESK'S FRESH ARABIC, IN THE PIECE'S SHARPEST FINDING,
+TWICE.** All **21 guillemet spans across frontmatter and body in 12 distinct strings** were checked against
+the bytes, and the register's list of six inspection domains opens «إنجازات الطلبة» where the quotation jumped
+to the second item and **quoted the rest as though contiguous.** Repaired in body and annotation by ending the
+quotation at the register's own colon and naming the first and last items separately, each verbatim, with the
+six stated as counted. *This is the class row 2's Arabic gate met from the other side on 2026-12-17 — a span
+that drops a register's own words to fit a lead-in — and it recurred one row later in the same run, which is
+why the check is a script and not an eye.* **Every one of the 15 spans that claims to quote a register is
+literal; the other six are two occurrences each of «مخيم», «صيف» and «عطلة», which the piece declares occur
+zero times and which must therefore be absent.**
+
+**AND THE COUNT IN THAT LEDGER CELL WAS ITSELF WRONG FOR ONE MINUTE** — written as *18 of 21 are LITERAL*,
+corrected to *21 spans in 12 distinct strings, every one of the 15 that claims to quote a register is
+literal*, because three absent strings appearing in both the annotation and the body are six rows and not
+three. *A count of spans is a count, and the first draft of the sentence announcing the check got it wrong in
+the same breath.*
+
+**One refinement the English edition does not have:** of the six occurrences of «معايير» in that document,
+**one is inside the framework's own name**, «إطار معايير الرقابة والتقييم المدرسية الموحدة في دولة الإمارات»,
+which lets ruling 9's fence be written in the register's own words rather than translated into them. **And
+`contains_composites: false` was added to the English draft at this cell**, where row 2 carried its absence to
+cell 7 and red `qa_pair_frontmatter` on it eight hours earlier — *the same run's own defect, closed one row
+later at the cell that can still reach it cheaply.* The pair agrees before it reaches the gate: date, country,
+region, level, type, edition, themes, rails and `contains_composites` identical, and the **twelve source URLs
+identical as a set and in order**, which is #42 pre-paid two cells early.
+
+**5. Edition 10 row 5, `2026-12-17-adek-index-two-clocks-one-register`, CELL 2 — 1 of 8 → 2 of 8**
+(`f2faebf`). **1,450 body words inside the house range, dek 187/200 and title 58/100 counted at the cell that
+wrote them**, five source entries, zero raw tags in `sources[]`, `contains_composites` present from the first
+writing.
+
+**EVERY FIGURE IN THE BRIEF WAS RE-DERIVED FROM THE FILE RATHER THAN CARRIED, AND TWO OF THEM ARE WRONG.** The
+brief says eight of the ten Arabic-newer cases are public-holiday pages: **seven** are, and the eighth it
+counted is a news item at **75 days**, outside the 5-to-28-day band it was grouped into, so the cases that are
+not holiday pages are **three**. And the brief says eight single-page utility paths disagree at 100% on a
+denominator of one each: **eleven** segments hold exactly one shared path and **eight of the eleven**
+disagree. *The eight was right and its denominator was missing, which is the difference between a count and a
+rate — and it is the brief's own ruling 10 turned on the brief.* **Everything else reproduced to the digit:**
+347, 343, zero undated, 171 / 170 / 170, **55**, gaps 1 / 187 / 2,535, 40, 26, **45 against 10**, the four
+deepest gaps in order, 60 and 56 distinct dates, **2022-07-18 on 55 English paths and 47 Arabic**, and
+**2019-09-18 on 9 Arabic paths and none in English.**
+
+**RULING 8 WAS DISCHARGED BY FETCHING AND NOT BY INFERRING, AND IT NARROWED THE FINDING:** `/en/Services`
+answers **302 in 209 bytes** titled *Object moved* and hands the reader to `tamm.abudhabi`, and
+`/ar-AE/Services`, **which the index does not declare, answers the same way** — 302 in 212 bytes, to the same
+address with the Arabic locale segment, **the three bytes between them being the length of `ar-AE` against
+`en`.** *So the Arabic does not lack the section, the Arabic index lacks the entry, and the English entry it
+does carry points at no page of the department's own.* Rulings 4 and 5 were checked by search and not by
+memory: `Saff` zero, `NurseriesTest` zero, `og:title` zero, and `/500` not printed at all although it sits in
+this row's own gap list at 1,861 days.
+
+**6. The row 5 brief amended where this run falsified it** (`767af3c`), both corrections written beside the
+figures they replace with the superseded readings quoted. *The ledger had recorded "whether the brief needs
+amending" as a question for cell 3; the cell that raised it answered it in two edits instead, because a
+recorded question that costs two edits is a chore handed over rather than a judgment.*
+
+**AND ONE OF THIS RUN'S OWN SENTENCES WAS CAUGHT BEFORE IT WAS SERVED:** the row 5 draft's annotation first
+printed `c 2026` where the front page serves `© 2026 Abu Dhabi Government. All rights reserved` — the week's
+curly/straight class with a different character in it, repaired against the bytes at the cell that wrote it.
