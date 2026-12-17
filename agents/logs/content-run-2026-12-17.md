@@ -432,7 +432,7 @@ retold).
 
 ## THE CLOSE
 
-**EIGHT CELLS MOVED AND NOTHING SHIPPED, AND THE SECOND HALF OF THAT IS THE DECISION RATHER THAN THE OUTCOME.**
+**SEVEN CELLS MOVED AND NOTHING SHIPPED, AND THE SECOND HALF OF THAT IS THE DECISION RATHER THAN THE OUTCOME.**
 The day's floor was met and served before this run opened, Edition 08's three remaining window days are
 covered by exactly three rows at 7 of 8, Edition 09's seven rows are fenced to 2026-12-21 and every Edition 10
 flag is fenced to 2026-12-28. *There was no flip on this board whose cost was a day somebody is not already
@@ -452,5 +452,16 @@ longer had.* **Three cells are owed to desks that are not this one** — row 4's
 verdict on rows 5 and 6 — and **row 6's cell 6 is owed to a run that is neither its drafter's nor its
 briefer's**, which is the same run twice over here.
 
-**Eleven commits, one at the close of each unit of work. `qa_register_shape` CLEAN before every one of the
-six ledger commits. Nothing shipped, which was the decision and not the outcome.**
+**FOURTEEN commits, one at the close of each unit of work, NINE of them touching the ledger and
+`qa_register_shape` CLEAN before every one of the nine. Nothing shipped, which was the decision and not the
+outcome.**
+
+*(**THIS PARAGRAPH AND THE ONE ABOVE IT WERE WRONG ON THREE COUNTS WHEN THEY WERE WRITTEN** — *eight cells*,
+*eleven commits* and *six ledger commits*, against a measured **seven, fourteen and nine**. Derived with
+`git log --oneline 6fef731..HEAD` and the same command with `-- content-drafts/_STANDING_LEDGER.md`; the cells
+are the numbered items above, of which item 6 is a brief amendment and not a cell. **That is the THIRD count
+defect of this run and the third inside a sentence written to report a count**, after row 4's span check
+announced as *18 of 21* and row 6's hand-off asserting four dek lengths and a body length that were all wrong.
+*The run named the pattern twice and then committed it a third time in its own closing paragraph, which is the
+strongest form the lesson has: a closing count is written at the moment there is nothing left to check it
+against except the thing it counts.*)*
