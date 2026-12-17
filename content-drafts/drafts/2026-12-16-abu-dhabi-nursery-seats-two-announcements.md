@@ -10,6 +10,7 @@ themes:
   - ECE access
   - government-led programs
 edition: 10
+contains_composites: false
 approved: false
 related:
   - 2026-12-10-chile-categoria-desempeno-seven-years-two-counts

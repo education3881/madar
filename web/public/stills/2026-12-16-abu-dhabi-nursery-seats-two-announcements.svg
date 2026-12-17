@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink. Two long horizontal rules lie side by side at the same height, one on the left and one on the right, with a wide clear band of page between them that nothing crosses. Two short uprights hang below each rule, four in all, every one the same length - the first of each pair drawn in ink and the second in warm kiln-orange, so the two orange uprights are the second date the register publishes for each of the two announcements. Below each rule a block of short horizontal rules is stacked at one length and one even spacing, one rule to the thousand seats: four rules under the left announcement and twelve under the right. Nothing joins the two halves, nothing is labelled, nothing is numbered, no line touches any edge, and nothing else on the page is orange.">
+  <desc>A paper-cream page in ink. TWO LONG HORIZONTAL RULES lie at the same height, y = 180 - the left one from x = 150 to x = 520 and the right one from x = 680 to x = 1050, so both are 370 pixels long and the clear band between them is 160 pixels of page that no line, mark or tick crosses. FOUR SHORT UPRIGHTS HANG BELOW THEM, two under each rule, every one of the four 60 pixels long and running downward from y = 180 to y = 240: under the left rule at x = 190 and x = 270, and under the right rule at x = 720 and x = 800, so each pair sits at the same two offsets from its own rule's left end, 40 and 120 pixels. TWO OF THE FOUR ARE DRAWN IN WARM KILN-ORANGE at a weight of 3.2 and the other two in ink at a weight of 2 - the SECOND upright of each pair, at x = 270 and x = 800 - so exactly one upright under each rule is orange and the only thing distinguishing it from its neighbour is its colour. BELOW EACH RULE A BLOCK OF SHORT HORIZONTAL RULES IS STACKED, every rule in both blocks 150 pixels long and every gap in both blocks 18 pixels, both blocks beginning at y = 300 and each beginning at its own rule's left end, x = 150 and x = 680. THE LEFT BLOCK HOLDS FOUR RULES, at y = 300, 318, 336 and 354, and THE RIGHT BLOCK HOLDS TWELVE, at y = 300 through y = 498 - one rule to the thousand seats, so the right block's COUNT is exactly three times the left block's. Its SPAN is not: the right block runs 198 pixels from its first rule to its last and the left block runs 54, which is eleven gaps against three and not three times anything, because a stack of n rules spans n - 1 gaps. THE COUNT IS THE ONLY QUANTITY ON THIS PAGE and no height on it encodes one. Nothing joins the left half to the right half at any height. Nothing is labelled, nothing is numbered, no line touches any edge - the margins are 150 pixels left, 150 pixels right, 180 pixels top and 102 pixels bottom - and nothing else on the page is orange.</desc>
+  <rect width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#0E1B2C" stroke-width="2" stroke-linecap="butt">
+    <line x1="150" y1="180" x2="520" y2="180"/>
+    <line x1="680" y1="180" x2="1050" y2="180"/>
+    <line x1="190" y1="180" x2="190" y2="240"/>
+    <line x1="720" y1="180" x2="720" y2="240"/>
+    <line x1="150" y1="300" x2="300" y2="300"/>
+    <line x1="150" y1="318" x2="300" y2="318"/>
+    <line x1="150" y1="336" x2="300" y2="336"/>
+    <line x1="150" y1="354" x2="300" y2="354"/>
+    <line x1="680" y1="300" x2="830" y2="300"/>
+    <line x1="680" y1="318" x2="830" y2="318"/>
+    <line x1="680" y1="336" x2="830" y2="336"/>
+    <line x1="680" y1="354" x2="830" y2="354"/>
+    <line x1="680" y1="372" x2="830" y2="372"/>
+    <line x1="680" y1="390" x2="830" y2="390"/>
+    <line x1="680" y1="408" x2="830" y2="408"/>
+    <line x1="680" y1="426" x2="830" y2="426"/>
+    <line x1="680" y1="444" x2="830" y2="444"/>
+    <line x1="680" y1="462" x2="830" y2="462"/>
+    <line x1="680" y1="480" x2="830" y2="480"/>
+    <line x1="680" y1="498" x2="830" y2="498"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="3.2" stroke-linecap="butt">
+    <line x1="270" y1="180" x2="270" y2="240"/>
+    <line x1="800" y1="180" x2="800" y2="240"/>
+  </g>
+</svg>
