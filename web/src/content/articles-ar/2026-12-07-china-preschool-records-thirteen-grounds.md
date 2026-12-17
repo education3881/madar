@@ -13,6 +13,7 @@ related:
   - 2026-05-26-bahrain-bqa-public-grades
   - 2026-09-27-rwanda-teacher-certification
   - 2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty
+  - 2026-12-14-panama-five-numbers-read-as-zero
 contains_composites: false
 englishVersion: 2026-12-07-china-preschool-records-thirteen-grounds
 sources:

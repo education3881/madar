@@ -14,6 +14,7 @@ related:
   - 2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter
   - 2026-12-05-china-seven-penalties-one-clause-later
   - 2026-07-07-chile-simce-return
+  - 2026-12-14-panama-five-numbers-read-as-zero
 contains_composites: false
 arabicVersion: 2026-12-09-jamaica-three-names-three-clocks
 sources:

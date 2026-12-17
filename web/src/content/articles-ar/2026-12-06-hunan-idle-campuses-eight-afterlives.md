@@ -13,6 +13,7 @@ related:
   - 2026-07-07-lebanon-crisis-schooling
   - 2026-07-07-chad-sudanese-refugee-schooling
   - 2026-05-25-bo-teacher-chalk
+  - 2026-12-14-panama-five-numbers-read-as-zero
 contains_composites: false
 englishVersion: 2026-12-06-hunan-idle-campuses-eight-afterlives
 sources:

@@ -11653,6 +11653,83 @@
       "slug": "2026-12-16-adek-five-test-pages",
       "token": "209",
       "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for the 302 at /en/Services, the only declared address in the index that does not answer 200. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "377,082",
+      "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: the RAW length in bytes of https://www.meduca.gob.pa/ as served, READ 2026-12-14 (Asia/Dubai) five times across two Panamanian days with the byte length identical in every reading. Its normalised sibling 376,863 is registered above; this is the figure before the WordPress cache-buster is replaced. Printed once in the ENGLISH body and nowhere in the Arabic, because the Arabic composition carries the finding and not the fetch apparatus.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "533,261",
+      "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: the length in bytes of https://www.meduca.gob.pa/transparencia/estadisticas/ as served, READ 2026-12-14 and identical in both readings. Its normalised sibling 533,138 is registered above. Printed once in the ENGLISH body.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "265,197",
+      "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: the length in bytes of https://www.meduca.gob.pa/transparencia/ as served, READ 2026-12-14 and identical in both readings. Printed once in the ENGLISH body.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "263,198",
+      "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: the length in bytes of https://www.meduca.gob.pa/autoridades/ as served, READ 2026-12-14 and identical in both readings. Its normalised sibling 263,075 is registered above. Printed once in the ENGLISH body.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "579,365",
+      "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: the length in bytes of the inspected-centres PDF at https://www.meduca.gob.pa/wp-content/uploads/2026/10/Act-Centros-Educativos-14-10-2026.pdf, FETCHED 2026-12-14, four fetches across two days agreeing to the byte under the plain sha256 the annotation declares. Printed once in the ENGLISH body.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "151,447",
+      "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: the length in bytes of 'Cuadro 1-1' at https://www.meduca.gob.pa/wp-content/uploads/2026/08/02062026_cuadro_1-1_preescolar_2025-.pdf, FETCHED 2026-12-14 at the Verifier's cell, which is the cell that added this register. Printed once in the ENGLISH body.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "16",
+      "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: the 'data-to-value' attribute of the FIFTH 'elementor-counter-number' element on the ministry's front page, labelled REGIONES EDUCATIVAS, READ 2026-12-14 and counted three times by instruments sharing no rule. It is the one counter of the five whose figure is under a thousand, so it needs no thousands separator and is therefore the one of the five that the English BODY prints in the attribute's own form; the Arabic body prints no counter figure at all.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "845",
+      "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: the total number of anchor elements on the statistics page, COUNTED 2026-12-14 by walking the parsed document, of which 613 carry a text beginning 'Cuadro'. The denominator of a ratio the body states; printed once in the ENGLISH body.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "229",
+      "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: the number of DISTINCT centre names in the inspected-centres list, COUNTED 2026-12-14 by three instruments sharing no rule, all three returning 231 rows, 8 regions and 229 distinct names. Printed once in the ENGLISH body.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "230",
+      "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: the number of distinct region-and-centre PAIRS in the same list, COUNTED 2026-12-14 by the same three instruments. It sits between 229 and 231 because 'ESC. LA ESPERANZA' is one row written twice and 'ESC. LAS HUACAS' is two schools under two regions. Printed once in the ENGLISH body.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-14-panama-five-numbers-read-as-zero",
+      "token": "2021",
+      "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: NOT A FIGURE THIS PIECE CLAIMS - it is a YEAR LABEL, the oldest of the five the 'DATOS ESTADISTICOS RECIENTES' block prints (2023, 2022, 2022, 2022, 2021), quoted in the block's own order. Licence (a)'s bare-year pattern exists to strip exactly this and did not, because that pattern is anchored '\\b(?:19|20)\\d{2}\\b' and an Arabic joining prefix is a word character, so 'و2021' and 'الـ2021' carry no word boundary where 'in 2021' and 'في 2021' do. Tested four ways at this cell. SO LICENCE (a) CARRIES THE SAME BLINDNESS THE 2026-12-16 NARROWING REMOVED FROM LICENCE (b), AND IT IS UNFIXED; this row is written rather than the licence changed, because a content run does not build gates on a shipping day. Handed to the daily run in this piece's publish-gate verdict and in its ledger row.",
+      "lang_seen": "ar",
+      "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

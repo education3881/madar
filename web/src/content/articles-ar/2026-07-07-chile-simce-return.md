@@ -14,6 +14,7 @@ related:
   - 2026-12-05-hong-kong-enrolment-one-level-crosses
   - 2026-12-09-jamaica-three-names-three-clocks
   - 2026-12-10-chile-categoria-desempeno-seven-years-two-counts
+  - 2026-12-14-panama-five-numbers-read-as-zero
 contains_composites: false
 englishVersion: 2026-07-07-chile-simce-return
 sources:
