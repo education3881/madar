@@ -3174,6 +3174,63 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate",
+   "pieces": [
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
+   ],
+   "observed": "2026-12-17",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
+   "pieces": [
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
+   ],
+   "observed": "2026-12-17",
+   "archived": true,
+   "snapshot": "2026-05-18",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate",
+   "pieces": [
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
+   ],
+   "observed": "2026-12-17",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
+   "pieces": [
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
+   ],
+   "observed": "2026-12-17",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.adek.gov.ae/sitemap.xml",
+   "pieces": [
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
+   ],
+   "observed": "2026-12-17",
+   "archived": true,
+   "snapshot": "2026-10-04",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.agenciaeducacion.cl/agencia-informa-el-calendario-de-evaluaciones-nacionales-2026/",
    "pieces": [
     "2026-07-07-chile-simce-return:en",

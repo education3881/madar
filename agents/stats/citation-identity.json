@@ -9388,6 +9388,240 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate",
+   "pieces": [
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2974",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "18/09/2026 03:00:00 م",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "توسيع الطاقة الاستيعابية لحضانات الغد في الإمارة",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "مرّةً واحدةً كلًّا منهما، في جملةٍ واحدة. وهي تَنسِب الأربعةَ والتسعين إلى",
+     "verdict": "absent"
+    },
+    {
+     "token": "فتسمّي المقامَ الذي تتركه الإنجليزيّةُ مفتوحًا. ولا تسمّي هذه النسخةُ أحدًا أيضًا",
+     "verdict": "absent"
+    },
+    {
+     "token": "تَرِد صفرَ مرّةٍ فيها. ولا تحمل محرفَ تطويلٍ واحدًا في مقابل أربعةٍ في شقيقتها من 2023. وآخِرُ عناصر مسار التنقّل فيها ي",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
+   "pieces": [
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2936",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "14/07/2023 01:02:00 م",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "دائرة التعليم والمعرفة تفتتح 10 حضانات جديدة في إمارة أبوظبي خلال عامين",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "ثلاثةٌ منها داخلَ اقتباس الوزيرة نفسِه، وهذه المادّةُ تنقلها كما كتبها السجلّ. وآخِرُ عناصر مسار التنقّل فيها يشير إلى ه",
+     "verdict": "absent"
+    },
+    {
+     "token": "\\\"الحضانات الحكومية\\\"",
+     "verdict": "absent"
+    },
+    {
+     "token": "الحضانات الحكومية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate",
+   "pieces": [
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3964",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "news-date field-date",
+     "verdict": "absent"
+    },
+    {
+     "token": "18 Sep 2026, 03:00 PM",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Summer Enrichment Programs Engage 1,300+ Students across Abu Dhabi and Al Ain",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
+   "pieces": [
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3575",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "news-date field-date",
+     "verdict": "absent"
+    },
+    {
+     "token": "14 Jul 2023, 01:02 PM",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "over-2-Years--across",
+     "verdict": "absent"
+    },
+    {
+     "token": "من الوثيقة نفسِها، بينما يحمل",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "Abu Dhabi's Virtual Charter School Students Conquer COVID Challenges to Graduate with Exceptional Grades",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/sitemap.xml",
+   "pieces": [
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "application/xml; charset=utf-8",
+   "written_in": "latin:132970",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "تسمّي 343 عنوانًا متمايزًا، ولا مُدخلَ فيها بلا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "الإعلانان كلاهما وارِدان فيها بنسختيهما، وكلُّ نسختين من إعلانٍ تحملان",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "Public-Nurseries",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "هو 2026-08-06. والمسالكُ المقتبسةُ في هذه المادّة مأخوذةٌ من هذا الملفّ لا مبنيّةٌ من العناوين. - دائرة التعليم والمعرفة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.agenciaeducacion.cl/categoria_desempeno/",
    "pieces": [
     "2026-12-10-chile-categoria-desempeno-seven-years-two-counts:en",
