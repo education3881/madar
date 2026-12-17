@@ -431,10 +431,25 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-10-peru-umc-named-and-refused` on 2026-12-16** — **EDITION 08's FIFTH**, flipped at `8f911ee` by that
-   day's DAILY run before the morning content run opened, derived with the prescribed form
+   `2026-12-10-costa-rica-twenty-two-series-seven-last-years` on 2026-12-17** — **EDITION 08's SIXTH, WHICH IS
+   THE FOUNDER DIRECTIVE'S FLOOR OF SIX REACHED WITH THREE DAYS OF WINDOW LEFT** — flipped at `6bdc030` by the
+   second content run of the 2026-12-16 UTC day, derived with the prescribed form
    (`TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short-local`) and NOT from `date:`, which
-   reads 2026-12-10. *(This clause named `2026-12-09-brazil-alfabetiza-four-dead-links` on 2026-12-15 until the
+   reads 2026-12-10. **THE TENTH TWO-CLOCK SHIP, and the fourth a run CHOSE rather than discovered:** the same
+   command without `-local` returns **2026-12-16**, so the flag was held past Dubai midnight on purpose and the
+   flag is doing the work rather than the `TZ`. **AND ITS SERVICE WAS CHECKED RATHER THAN ASSUMED by the
+   2026-12-17 daily run** — both URLs fetch 200 from the runner, the live `sitemap-0.xml` carries 240 URLs
+   byte-identical to the build, and all three held slugs return 404 on the origin, so *shipped means served* is
+   measured in the directive's own sense. **AND THAT RUN THEN SHIPPED NOTHING, ON PURPOSE, WHICH IS THE
+   JUDGMENT WORTH CARRYING MORE THAN THE DATE:** three window days remained (12-18, 12-19, 12-20) against
+   **exactly three rows at 7 of 8**, with every Edition 09 row fenced to 12-21 and every Edition 10 row to
+   12-28 — so a second ship on 12-17 would have left one of those three days coverable only by a row that did
+   not yet exist. **The three days are assigned in the ledger's own Edition 08 section, one row per day, so no
+   run re-decides it.** *A floor already met is not a licence to spend the board; the board is the next three
+   days.* *(This clause named `2026-12-10-peru-umc-named-and-refused` on 2026-12-16, **Edition 08's FIFTH**,
+   flipped at `8f911ee` by that day's DAILY run before the morning content run opened, until the 2026-12-17
+   daily run — which is the maintenance rule below doing exactly what the 2026-12-14 review narrowed it to do.
+   **The superseded reading is correct as history.**)* *(This clause named `2026-12-09-brazil-alfabetiza-four-dead-links` on 2026-12-15 until the
    2026-12-16 morning content run, which is the maintenance rule below doing exactly what it was narrowed to do two
    days earlier: the rule now owes two things, both facts about the past, and the run that found one of them stale
    fixed it in the same commit as its own close. **The superseded reading follows and is correct as history.**)*
