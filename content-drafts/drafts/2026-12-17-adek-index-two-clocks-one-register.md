@@ -1,0 +1,230 @@
+---
+title: "One index, two clocks, and a date that is mostly a release"
+dek: "Abu Dhabi's education department dates every one of the 343 addresses it declares. On 55 of the 170 it declares in both languages, the two editions disagree - by a day, or by seven years."
+date: 2026-12-17
+country: United Arab Emirates
+region: MENA
+level: Both
+type: curated
+themes:
+  - government-led programs
+  - access
+edition: 10
+contains_composites: false
+approved: false
+related:
+  - 2026-07-07-poland-ukrainian-students
+  - 2026-07-07-rohingya-myanmar-curriculum
+  - 2026-07-07-sudan-exam-continuity
+  - 2026-07-07-ukraine-wartime-schooling
+arabicVersion: 2026-12-17-adek-index-two-clocks-one-register
+sources:
+  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the department's machine-readable index, read direct from this runner on 2026-12-17: http 200, 193,378 bytes. EVERY FIGURE IN THIS PIECE COMES OUT OF THIS ONE FILE. It carries 347 &lt;url&gt; entries naming 343 distinct addresses and not one entry lacks a &lt;lastmod&gt;. Of those entries, two are front pages - '/en' dated 2026-09-17 and '/ar-AE' dated 2026-06-29 - and the rest are 171 paths under '/en/' and 170 under '/ar-AE/', with 170 paths declared in both languages and one, '/Services', declared in English only. On 55 of the 170 shared paths the two editions declare different dates. The gaps run from 1 day to 2,535, the median absolute gap is 187 days, 40 of the 55 are 30 days or more and 26 are a year or more, and English is the newer date on 45 of the 55 against Arabic on 10. The four largest are '/Education-System/Higher-Education' at 2,535 days, '/Education-System' at 2,514, '/Get-In-Touch' at 2,500 and '/Media-Centre/News' at 2,079. The file declares 60 distinct dates over its 171 English paths and 56 over its 170 Arabic ones, the commonest being 2022-07-18 on 55 English paths and 47 Arabic, and 2019-09-18 on 9 Arabic paths and no English one. Not one path carries two different dates within one language. The three top-line figures - 347, 343 and zero undated entries - reproduce exactly the readings two other pieces of this edition took on 2026-12-16 and 2026-12-17, which is three independent desks on one file."
+    url: "https://www.adek.gov.ae/sitemap.xml"
+  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the English address the index declares and the Arabic index does not, fetched from this runner on 2026-12-17. It answers http 302 in 209 bytes, titled 'Object moved', and its single link hands the reader to another host: 'https://www.tamm.abudhabi/en/abu-dhabi-government-entities/departmentofeducationandknowledge'. So the index's 171st English path serves no page of the department's own."
+    url: "https://www.adek.gov.ae/en/Services"
+  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the Arabic address the index does NOT declare, fetched from this runner on 2026-12-17 under the ruling that an absence from an index is not an absent page. It answers http 302 in 212 bytes, titled 'Object moved', and hands the reader to the same other host with the Arabic locale segment: 'https://www.tamm.abudhabi/ar-AE/abu-dhabi-government-entities/departmentofeducationandknowledge'. The three bytes between 209 and 212 are the length of 'ar-AE' against 'en'. So the server treats the two languages identically here and only the DECLARATION is asymmetric."
+    url: "https://www.adek.gov.ae/ar-AE/Services"
+  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the English front page, read in served text on 2026-12-17: http 200, 146,971 bytes. Its &lt;title&gt; is 'Department of Education and Knowledge', the institution's own name. The only four-digit year anywhere in its served prose is in a copyright line, '© 2026 Abu Dhabi Government. All rights reserved', with no full stop after 'reserved' in the served text, so the page carries no date of its own that a reader can see. A reading taken earlier the same day recorded 146,972 bytes, one byte more; this piece reports the figure it read and does not explain the difference."
+    url: "https://www.adek.gov.ae/en/"
+  - title: "Department of Education and Knowledge (ADEK), Abu Dhabi - the Arabic front page, read in served text on 2026-12-17: http 200, 152,252 bytes. Its &lt;title&gt; is «الرئيسية» - 'Home' - which is a position and not an institution, where the English front page's title is the institution's name. The only four-digit year anywhere in its served prose is 2030, inside the phrase for Abu Dhabi's economic vision, and there is no copyright year in it at all. So neither front page carries a date of itself that a reader can see, and the index dates them eighty days apart. A reading taken earlier the same day recorded 152,250 bytes, two bytes fewer."
+    url: "https://www.adek.gov.ae/ar-AE/"
+---
+
+Abu Dhabi's Department of Education and Knowledge publishes a machine-readable index of its own site, and
+every entry in it carries a date. Read direct on 17 December 2026, the file answers `http 200` in 193,378
+bytes.
+
+Before any count, the population. The index holds **347 entries** naming **343 distinct addresses**, and
+**not one entry lacks a date**. Four addresses are declared twice — two news items, each declared once in
+each language, which is exactly the 347 against 343. Two of the entries are not paths at all but the two
+front pages, `/en` and `/ar-AE`. The remaining entries are **171 paths in English and 170 in Arabic**, of
+which **170 are declared in both languages.**
+
+**On 55 of those 170, the two editions declare different dates.**
+
+## The one-row difference, and why this piece states its population first
+
+This publication's own working note for this piece recorded *56 of 171*. A piece of this edition published
+on 16 December recorded *55 of 170*. Both readings are of one file and neither is a slip.
+
+The difference is the front door. **Count the two front pages as paths and the answer is 56 of 171, because
+the front pages' own dates disagree too — `/en` at 2026-09-17 and `/ar-AE` at 2026-06-29, eighty days apart.
+Treat a front page as a front page and the answer is 55 of 170.** The second reading is the one used here,
+and it is stated with its population attached because a count of this kind means nothing without one.
+
+## The 171st English path has no Arabic entry, and it is a section
+
+The one path declared in English and not in Arabic is **`/en/Services`** — not a news item, not a policy
+document, but one of the department's own sections.
+
+**An absence from an index is not an absent page, so both addresses were fetched.** `/en/Services` answers
+**`http 302` in 209 bytes**, titled *Object moved*, and its single link sends the reader to **another host
+entirely**: `tamm.abudhabi`, the Abu Dhabi government's services portal. And `/ar-AE/Services`, which the
+index does not declare, **answers the same way** — `302` in 212 bytes, to the same address with the Arabic
+locale segment in it. The three bytes between the two responses are the length of `ar-AE` against `en`.
+
+**So the server treats the two languages identically and only the declaration is asymmetric.** The Arabic
+edition does not lack the section. The Arabic index lacks the entry — and the English entry it does carry
+points at no page of the department's own.
+
+## The shape of the 55
+
+| | days |
+|---|---:|
+| smallest disagreement | 1 |
+| median absolute gap | 187 |
+| largest | 2,535 |
+| 30 days or more | 40 of 55 |
+| a year or more | 26 of 55 |
+
+The median is a median and the maximum is a maximum, and neither is typical of anything: with gaps running
+from one day to seven years, the spread is the finding.
+
+**The direction is lopsided. English carries the newer date on 45 of the 55 and Arabic on 10.**
+
+## The four deepest disagreements are the doors
+
+| path | English | Arabic | gap |
+|---|---|---|---:|
+| `/Education-System/Higher-Education` | 2026-06-29 | 2019-07-21 | 2,535 days |
+| `/Education-System` | 2026-08-06 | 2019-09-18 | 2,514 days |
+| `/Get-In-Touch` | 2026-07-23 | 2019-09-18 | 2,500 days |
+| `/Media-Centre/News` | 2024-12-31 | 2019-04-23 | 2,079 days |
+
+These are sections rather than articles: the education system, higher education, the contact page, and the
+news index itself. **The deepest disagreements in this file are not about any one story. They are about the
+doors.**
+
+Below them the list continues in the same register — private schools at 1,907 days, the programmes and
+initiatives section at 1,895, public tenders at 1,342.
+
+## And the ten where Arabic is the newer date are almost one thing
+
+**Seven of the ten sit under `/Media-Centre/Public-Holidays`** — the section page and six holiday pages,
+every one of them dated 29 or 30 April or 5 May 2019 in English against 5 or 27 May 2019 in Arabic, gaps of
+5 to 28 days.
+
+The other three are a 2019 news item at **75 days**, the national qualification framework page at **377**,
+and a 2019 item on the establishment of a research authority whose Arabic entry reads 2022-07-18, **978
+days**.
+
+So *Arabic is newer* is, outside those three, a three-week artefact of one month in 2019, while *English is
+newer* reaches seven years on the department's own section pages.
+
+## The disagreement does not cluster, and the instrument that said it might had four rows
+
+The four deepest gaps are all top-level pages, which looks like a pattern. Grouped by first path segment
+over all 170 shared paths, it is not one:
+
+| section | shared | disagree | rate |
+|---|---:|---:|---:|
+| `Media-Centre` | 121 | 29 | 24% |
+| `Education-System` | 23 | 12 | 52% |
+| `Programmes-and-Initiatives` | 6 | 2 | 33% |
+| `Services` | 6 | 2 | 33% |
+| `About` | 3 | 2 | 67% |
+
+**The largest count is Media-Centre's 29 and the highest rate on any denominator above three is
+Education-System's 12 of 23.** Eleven further segments hold exactly one shared path each, and **eight of the
+eleven disagree** — which is eight rows, not a rate.
+
+**The four extremes being top-level pages is a fact about the extremes and not about the distribution.** The
+hypothesis was formed from four rows and measured over 170.
+
+## What the date actually is, and it is mostly a release
+
+A reader meeting *2019* beside an Arabic page will read it as that page's history. The file does not support
+that reading, and the reason is in the file.
+
+Across **171 English paths the index declares 60 distinct dates, and across 170 Arabic paths it declares
+56.** One date, **2022-07-18, carries 55 English paths and 47 Arabic** — close to a third of each edition.
+The Arabic `2019-09-18` that appears beside three of the four deepest gaps **covers 9 Arabic paths** and no
+English one.
+
+**So a date in this file is substantially a release marker rather than a per-page history**, and a seven-year
+gap is a gap between two releases. That is a smaller claim than the one the numbers invite and it is the one
+the file will carry.
+
+## Two things that could have made the whole finding an artefact, and did not
+
+**Not one path carries two different dates within one language.** The four addresses declared twice are the
+two news items, one entry per language each, and neither duplicate disagrees with itself. So the 55 are a
+disagreement between editions and never between two entries for one page.
+
+And the two front pages, whose entries differ by eighty days, **carry no date of themselves that a reader can
+see.** The English front page's served prose holds one four-digit year and it is in a copyright line; the
+Arabic front page's holds one and it is `2030`, inside the phrase for the emirate's economic vision, with no
+copyright year anywhere in it. *They do not even title themselves the same kind of thing: the English
+`<title>` is the institution's name and the Arabic is «الرئيسية» — Home.*
+
+## What this is, and what it is not
+
+**A `<lastmod>` is a statement about a file and not about a translation.** This piece does not say that any
+Arabic page is seven years old, that it has not been updated since 2019, or that its content is stale. It
+says the index declares those dates, which is a thing the index does and anyone can check.
+
+It does not say why. Not neglect, not resourcing, not a migration, not a content-management system. The
+register does not explain itself and the department was not asked.
+
+And it makes no claim about any one page's contents. Two other pieces in this edition read individual
+documents on this register; this one reads the field those documents are indexed by, and nothing else.
+
+What is left is narrow and is enough. **One department, one index, every address dated. Of the 170 addresses
+it declares in both languages, 55 carry two different dates, the gap running from a single day to 2,535, with
+English the newer in 45 of them. The deepest four are the section pages rather than the articles. And the
+date itself is mostly a release marker, so the seven years are seven years between two releases — which is
+both less than it looks and exactly what the file says.**
+
+---
+
+## Hand-off for cell 3 (the Editor's five-test verdict)
+
+`dek: 187/200 · title: 58/100 (code points)` — **counted, not shortened by eye**, which is the hand-off
+rule this edition earned yesterday when row 4’s cell 2 wrote a 223 dek and then a 215 replacement, both over
+the cap. **Body 1,450 words**, inside the house’s 1,300 to 1,550. **Five source entries, every one read
+direct from this runner on 2026-12-17** — one `http 200` and two `http 302` and two more `http 200` — and
+**every tag named inside `sources[]` is written `&lt;…&gt;` at the cell that wrote it** (ruling 7), with the
+body’s tag names in code spans. *Row 2 of this edition discovered at cell 7 that a code span reproducing a
+full anchor leaks its `href` into the served bytes and reds `qa_chrome_links`; the tags named in this body
+are `&lt;title&gt;`, `&lt;url&gt;`, `&lt;loc&gt;` and `&lt;lastmod&gt;`, none of which carries an attribute, and
+no anchor is reproduced anywhere.*
+
+**RULINGS 4, 5 AND 8 ARE THE THREE THIS DRAFT TOUCHED, AND IT STAYED INSIDE ALL THREE.**
+
+- **Ruling 4, the boundary with row 4.** This body names neither Al Saff Al Emirati address, no `og:title`,
+  no mis-promised slug, and makes no claim about any news article's contents. The one place the two pieces
+  could have met is the thirty-day gap on the shorter slug, **which row 4 owns and this body does not
+  print.** Checked by searching the body: `Saff` occurs zero times.
+- **Ruling 5, the boundary with row 2.** The three top-line figures are cited as a reproduction and the
+  scaffolding finding is not re-told: `NurseriesTest` occurs zero times in this body. `/500` appears in the
+  measured gap list at 1,861 days and **is not printed in the body at all**, because reporting it would
+  invite the error-page reading that is row 2's subject.
+- **Ruling 8, the two fetches.** Performed at this cell and both reported: `302` and `302`, 209 bytes and
+  212, to another host in both languages. **The finding narrowed exactly as the brief predicted it might** —
+  from *a section the Arabic does not have* to *an entry the Arabic index does not declare* — and the old
+  working title is retired, as the brief required.
+
+**THREE FIGURES IN THE BRIEF WERE CORRECTED BY RE-DERIVING THEM AND ONE WAS CONFIRMED AGAINST A THIRD
+READING.**
+
+1. The brief says **eight** of the ten Arabic-newer cases are public-holiday pages. **Seven are.** The
+   eighth it counted is a news item, `/Media-Centre/News/ADEK-36-per-cent-increase-in-student-pa…`, English
+   2019-05-16 against Arabic 2019-07-30 — **75 days, which is outside the 5-to-28-day holiday band it was
+   grouped into.** So the cases that are not holiday pages are **three**, not two.
+2. The brief says **eight single-page utility paths** disagree at 100% on a denominator of one each.
+   Measured: **eleven** segments hold exactly one shared path and **eight of the eleven disagree** — the
+   other three agree. *The eight is right and its denominator is eleven, which is the difference between a
+   count and a rate.*
+3. Every other figure reproduced to the digit: 347, 343, zero undated, 171, 170, 170, 55, 1 / 187 / 2,535,
+   40, 26, 45 and 10, the four deepest gaps, 60 and 56 distinct dates, 2022-07-18 at 55 and 47, and
+   2019-09-18 at 9 Arabic and 0 English.
+
+**OPEN QUESTION 3's SECOND HALF IS ANSWERED AND IS IN THE BODY:** neither front page carries a date of itself
+that a reader can see, and the two are titled different kinds of thing.
+
+**ONE THING FOR THE EDITOR TO RULE ON.** The two front pages were read at this cell at **146,971** and
+**152,252** bytes, and cell 1 read them at **146,972** and **152,250**. One byte and two bytes, same day,
+same runner. The annotation reports both readings and explains neither. *A document that is not byte-stable
+across two reads in one day is worth a sentence somewhere, and this piece's subject is a different field, so
+it is left as a recorded observation rather than made into a claim.*
