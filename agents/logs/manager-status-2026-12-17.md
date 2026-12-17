@@ -93,14 +93,26 @@ departs from it says why in its own record.*
 5. **The forward question:** how many published served-character figures reproduce under one instrument, and
    do any two pieces agree about the unit. Byte count first, as the control.
 
-## One thing the founder may want to know
+## Founder-facing: one question asked, one issue closed
 
-**The directive's five editions end on 3 January 2027 and Edition 11 is not set.** Edition scope is a
-founder decision, the next slate would be owed by Thursday 31 December under the plan's own recon rule, and
-no run has raised it. **This run did not open an issue** — the directive says not to open founder-decision
-issues *about these five editions*, and with Edition 10 still twelve days from its close the question is not
-yet blocking. **It becomes blocking in the week of 28 December**, and the run that reaches that week should
-raise it with a stated default and a stated date rather than discovering it on 4 January.
+**Issue #19 opened — `Founder decision — what Edition 11 is an edition of, asked two weeks before it is
+due`.** The directive's five editions end on 3 January 2027 and nothing after Edition 10 is set; Edition 11
+would open Monday 4 January and its nine-candidate slate is owed by **Thursday 31 December** under the plan's
+own recon rule. **This does not reopen editions 06 to 10** — the directive forbids that and the operation has
+not asked. Three options with their consequences, the recommendation **B (standing delegation of theme
+selection to the Editor, scope approval retained) with A whenever he has a theme in mind**, and a stated
+default: **if the issue is silent on 31 December the operation applies B**, the Editor names the theme from
+the strongest available register work inside the existing geo and topic scope, and **the brief says that a
+default was applied.** *The question was asked two weeks early on purpose: asking late costs a dark day and
+asking now costs nothing. This run's first draft of this paragraph argued for deferring it to the week of 28
+December, and that was wrong — a question whose answer needs lead time is cheapest at the moment you notice
+it.*
+
+**Issue #18 closed on evidence** — `Content run failed — 2026-12-14`. **2026-12-14 was not a dark day:**
+Argentina and Jamaica both shipped that Dubai day and opened Edition 08, in one commit because the registry
+row has a floor of two. And `madar-content.yml`'s last six runs all concluded `success`. *The lesson worth
+keeping: a run that fails is not the same event as a day that is dark, and with cron lateness now spanning a
+full day, an auto-filed failure issue cannot know whether the day it names was covered by a different run.*
 
 ## At the close
 
