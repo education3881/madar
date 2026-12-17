@@ -11533,6 +11533,126 @@
       "slug": "2026-12-16-abu-dhabi-nursery-seats-two-announcements",
       "token": "0640",
       "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the first content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. NOT A QUANTITY AT ALL: it is the hexadecimal codepoint of the Arabic tatweel, U+0640, and it is billed because the character before it in the annotation is `+` rather than a letter, which puts it inside #114's digit boundary. The same family as the Fe y Alegria `#777`. The tatweel itself is a FINDING of this piece and is in both bodies in words: the Arabic 2023 announcement carries exactly FOUR of them, inside the four words the piece names, three of those inside the minister's own quotation, and the Arabic 2026 announcement carries ZERO. The count four and the count zero are in the bodies; only the codepoint's spelling is here. IT OWES PROVENANCE IN BOTH EDITIONS AND NOT ONE, which the draft reading did not show: the English draft carried `0640` in its hand-off section, a section that is never served, so the figure read as in-body until the pair was placed - the 2026-12-02 Brunei lesson reproduced exactly, at a cell with slack rather than at a gate."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "193,378",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for sitemap.xml, re-fetched at the verification cell on 2026-12-17 and identical to the cell-2 reading. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "80",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. A count of DISTINCT <lastmod> values across the index's 347 entries, re-derived from a fresh fetch at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "132,990",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /en/Education-System/Nurseries, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "2,318",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. Served characters on /en/.../NurseriesTest/Nurseries-About, by the method written out in this piece's last source entry: comments, <script> and <style> removed, every remaining tag stripped across the whole document, whitespace folded, HTML entities decoded and folded again. Reproduced exactly at a second desk. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "2,073",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. Served characters on /en/.../NurseriesTest/Early-Education-Policies, same ruler, reproduced exactly at a second desk. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "2,398",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. Served characters on /en/.../NurseriesTest/Open-a-Nursery, same ruler, reproduced exactly at a second desk. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "3,681",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. Served characters on /en/Education-System/Nurseries/Registration-Requirements, same ruler, reproduced exactly at a second desk. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "127,907",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /en/.../NurseriesTest/Private-Nurseries, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "129,862",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /en/.../NurseriesTest/Public-Nurseries, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "128,655",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /en/.../NurseriesTest/Early-Education-Policies, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "128,825",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /en/.../NurseriesTest/Open-a-Nursery, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "128,447",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /en/Sitemap, re-fetched at the verification cell AND re-fetched a second time in the same run, byte-identical both times - the control under this piece's 6,995-byte measurement of the distance between its two nursery links. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "127,155",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /en/Education-System/Nurseries/Registration-Requirements, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "125,266",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /en/404, re-fetched at the verification cell. Its sibling /en/502 transfers 125,268, two bytes more, and is the same document with four runs of text changed - that comparison is in the body and this figure is the anchor of it. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "443",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. NOT A QUANTITY AT ALL: it is the TCP port in the register's own redirect target, https://www.adek.gov.ae:443/en/..., quoted because the explicit :443 is the register's and not this desk's. It is billed because the character before it is a colon rather than a letter, which puts it inside #114's digit boundary - the same family as the Fe y Alegria #777 and the tatweel codepoint 0640 on this edition's row 3, and the third instance of the class in this corpus."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "129,138",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /ar-AE/.../NurseriesTest/Nurseries-About, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "129,228",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /ar-AE/.../NurseriesTest/Private-Nurseries, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "129,222",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /ar-AE/.../NurseriesTest/Public-Nurseries, re-fetched at the verification cell - six bytes fewer than its Private twin, which is the raw-markup side of the two-letter difference the piece measures in served text. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "130,588",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /ar-AE/.../NurseriesTest/Early-Education-Policies, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "130,641",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /ar-AE/.../NurseriesTest/Open-a-Nursery, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "136,505",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /ar-AE/Education-System/Nurseries, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "130,935",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for /en/Education-System/Higher-Education/Licensing-and-Accreditation-test, re-fetched at the verification cell. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "342",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. A count of how many of the index's 343 distinct addresses answer http 200, measured at the verification cell by fetching every one of them. The remaining one answers 302. Not a figure about education."
+    },
+    {
+      "slug": "2026-12-16-adek-five-test-pages",
+      "token": "209",
+      "provenance": "TRACED 2026-12-17 (Asia/Dubai) at CELL 7 by the SECOND content run of 2026-12-17 UTC, one cell before the bill falls due, the pair being HELD and therefore outside this gate's population until its flag moves. The bytes curl transferred for the 302 at /en/Services, the only declared address in the index that does not answer 200. Not a figure about education."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

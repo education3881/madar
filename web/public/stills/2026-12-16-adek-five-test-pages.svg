@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink. Two groups of five short horizontal rules stand at the same five heights, one group on the left and one on the right, with a wide clear band of page between them that nothing crosses. On the left all five rules are the same length and their right-hand ends fall on one line: the five English test pages, which carry one title between them. On the right the five rules all begin together and each ends somewhere different, and the order of their endings is not the order of the rows: the five Arabic pages, which carry five different titles, and the scatter says only that they differ. Below each rule a shorter mark means the page serves the department's nursery prose. On the left there is a mark under every one of the five. On the right there are two, under the fourth rule and the fifth. Above each group a short upright in warm kiln-orange runs down onto the first rule of that group, the page the department's own site map reaches in one redirect: on the left it lands on a rule with a mark under it, and on the right it lands on a rule with nothing under it at all. Nothing is labelled, nothing is numbered, no line touches any edge, and nothing else on the page is orange.">
+  <desc>A paper-cream page in ink. TWO GROUPS OF FIVE SHORT HORIZONTAL RULES stand at the same five heights, y = 200, 260, 320, 380 and 440, so the five rows are 60 pixels apart in both groups. THE LEFT GROUP'S FIVE ARE EVERY ONE 200 PIXELS LONG, running x = 200 to x = 400, so their right-hand ends all fall on the single vertical x = 400. THE RIGHT GROUP'S FIVE ALL BEGIN AT x = 740 AND EVERY ONE ENDS SOMEWHERE ELSE - at x = 940, 890, 960, 910 and 930 from the first row to the fifth, which are lengths of 200, 150, 220, 170 and 190. THOSE FIVE ENDINGS ARE NOT IN THE ORDER OF THE ROWS and are not in any order: no length on this page encodes a quantity, and the scatter states only that the five differ from one another where the left group's five do not. THE CLEAR BAND BETWEEN THE GROUPS IS 340 PIXELS, from x = 400 to x = 740, and no line, mark or tick crosses it at any height. BELOW A RULE, A SHORTER MARK 90 PIXELS LONG DRAWN 18 PIXELS UNDER IT AND BEGINNING AT ITS OWN GROUP'S LEFT END MEANS THE PAGE SERVES NURSERY PROSE. The left group carries FIVE such marks, one under every rule, at y = 218, 278, 338, 398 and 458 from x = 200 to x = 290. THE RIGHT GROUP CARRIES TWO, at y = 398 and y = 458 from x = 740 to x = 830 - under the FOURTH and FIFTH rules only, so three of its five rules have nothing under them. TWO SHORT UPRIGHTS IN WARM KILN-ORANGE at a weight of 3.2 run downward from y = 140 to y = 200, each 60 pixels long, at x = 300 and x = 840 - the midpoint of the first rule of each group, which is the page the department's own site map reaches in one redirect. UNDER THE LEFT ORANGE UPRIGHT'S RULE THERE IS A MARK AND UNDER THE RIGHT ORANGE UPRIGHT'S RULE THERE IS NOTHING, and that one difference is the whole finding. Every ink line on the page is drawn at a weight of 2 and the two orange ones at 3.2; nothing is labelled, nothing is numbered, no line touches any edge - the margins are 200 pixels left, 240 pixels right, 140 pixels top and 142 pixels bottom - and nothing else on the page is orange.</desc>
+  <rect width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#0E1B2C" stroke-width="2" stroke-linecap="butt">
+    <line x1="200" y1="200" x2="400" y2="200"/>
+    <line x1="200" y1="260" x2="400" y2="260"/>
+    <line x1="200" y1="320" x2="400" y2="320"/>
+    <line x1="200" y1="380" x2="400" y2="380"/>
+    <line x1="200" y1="440" x2="400" y2="440"/>
+    <line x1="740" y1="200" x2="940" y2="200"/>
+    <line x1="740" y1="260" x2="890" y2="260"/>
+    <line x1="740" y1="320" x2="960" y2="320"/>
+    <line x1="740" y1="380" x2="910" y2="380"/>
+    <line x1="740" y1="440" x2="930" y2="440"/>
+    <line x1="200" y1="218" x2="290" y2="218"/>
+    <line x1="200" y1="278" x2="290" y2="278"/>
+    <line x1="200" y1="338" x2="290" y2="338"/>
+    <line x1="200" y1="398" x2="290" y2="398"/>
+    <line x1="200" y1="458" x2="290" y2="458"/>
+    <line x1="740" y1="398" x2="830" y2="398"/>
+    <line x1="740" y1="458" x2="830" y2="458"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="3.2" stroke-linecap="butt">
+    <line x1="300" y1="140" x2="300" y2="200"/>
+    <line x1="840" y1="140" x2="840" y2="200"/>
+  </g>
+</svg>
