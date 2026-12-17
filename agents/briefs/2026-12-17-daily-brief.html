@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daily Brief &middot; No. 161 &middot; Mad&#257;r &middot; 2026-12-17</title>
+<meta name="description" content="Manager to Founder daily brief for Thursday 17 December 2026. Brief 161. Nothing shipped by this run and the day's floor was already met: Costa Rica went out at 00:4x Dubai as Edition 08's sixth, so the directive's floor of six is reached with three days of window left, and three rows at seven of eight were held because three window days remain and nothing else can reach them. Edition 10, the thin board, took its row 2 to five of eight at the Arabic Editor's gate and gained a row 4 from its own slate; the gate found a served-text count that had counted the document head twice and swept 38 raw tags out of two annotations. Forty of forty gates green, and the previous run's forward question is answered by finding the field it proposed adding already present in nine shapes.">
+<style>
+  :root {
+    --color-paper:  #FAFAF7;
+    --color-ink:    #0E1B2C;
+    --color-orange: #D94F2A;
+    --color-sage:   #7A8471;
+    --color-sand:   #E8E2D0;
+    --color-rule:       rgba(14, 27, 44, 0.18);
+    --color-rule-soft:  rgba(14, 27, 44, 0.08);
+    --color-muted:      rgba(14, 27, 44, 0.62);
+    --font-display: "Cormorant Garamond", Georgia, serif;
+    --font-body:    "Newsreader", Georgia, serif;
+    --font-mono:    "JetBrains Mono", ui-monospace, Menlo, monospace;
+    --fs-h1:        clamp(32px, 4.0vw, 52px);
+    --fs-h2:        clamp(22px, 2.0vw, 28px);
+    --fs-dek:       clamp(17px, 1.4vw, 20px);
+    --fs-body:      18px;
+    --fs-caption:   11px;
+    --fs-kicker:    10.5px;
+    --container-max: 1100px;
+    --container-pad: 2rem;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { font-size: 17px; }
+  @media (min-width: 1100px) { html { font-size: 18px; } }
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: var(--fs-body);
+    line-height: 1.62;
+    font-feature-settings: "kern" 1, "liga" 1, "onum" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before {
+    content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    opacity: 0.035; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 0.05  0 0 0 0 0.10  0 0 0 0 0.17  0 0 0 0.5 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+  main { position: relative; z-index: 1; }
+  .container { max-width: var(--container-max); margin-inline: auto; padding-inline: var(--container-pad); }
+
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 500; margin: 0; letter-spacing: -0.012em; line-height: 1.1; }
+  h1 { font-size: var(--fs-h1); letter-spacing: -0.018em; line-height: 1.05; }
+  h2 { font-size: var(--fs-h2); }
+  h3 { font-size: 1.2rem; }
+  p { margin: 0 0 0.9em; }
+  a { color: var(--color-ink); text-decoration-color: var(--color-rule); }
+  a:hover { text-decoration-color: var(--color-orange); }
+
+  .kicker {
+    font-family: var(--font-mono); font-size: var(--fs-kicker);
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--color-orange); font-weight: 500;
+  }
+  .mono { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.02em; color: var(--color-sage); }
+  .muted { color: var(--color-muted); }
+
+  .masthead {
+    padding-block: 1.75rem 0.75rem;
+    border-bottom: 1px solid var(--color-rule);
+    margin-bottom: 3rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 1rem;
+  }
+  .masthead__brand {
+    font-family: var(--font-display); font-size: 26px; font-weight: 500;
+    letter-spacing: -0.02em; color: var(--color-ink);
+  }
+  .masthead__brand .macron { color: var(--color-orange); }
+  .masthead__date {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage);
+    text-align: right;
+  }
+  .masthead__date strong { color: var(--color-ink); display: block; font-weight: 500; margin-top: 0.2rem; }
+
+  .lede { margin-bottom: 3.5rem; }
+  .lede h1 { margin: 0.75rem 0 0.5rem; max-width: 32ch; }
+  .lede .dek {
+    font-family: var(--font-display); font-style: italic;
+    font-size: var(--fs-dek); line-height: 1.45;
+    color: var(--color-muted); max-width: 40rem;
+  }
+
+  .day {
+    padding-block: 2rem;
+    border-top: 1px solid var(--color-ink);
+    margin-bottom: 1rem;
+  }
+  .day__head {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 2rem;
+    align-items: baseline;
+    margin-bottom: 1.5rem;
+  }
+  .day__beat {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--color-orange);
+    padding-top: 0.4rem;
+    white-space: nowrap;
+  }
+  .day__title h2 {
+    font-size: clamp(28px, 2.8vw, 38px); line-height: 1.05;
+    letter-spacing: -0.018em;
+  }
+  .day__date {
+    font-family: var(--font-mono); font-size: 11px;
+    letter-spacing: 0.04em; color: var(--color-sage);
+    margin-top: 0.3rem;
+  }
+
+  .stream { margin-top: 1rem; max-width: 42rem; }
+  .item {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--color-rule-soft);
+  }
+  .item:last-child { border-bottom: none; }
+  .item__label {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--color-sage); margin-bottom: 0.35rem;
+  }
+  .item__label.status-shipped { color: var(--color-orange); }
+  .item__label.status-running { color: var(--color-ink); }
+  .item__label.status-fixed  { color: var(--color-orange); }
+  .item__label.status-parked { color: var(--color-sage); }
+  .item__body { color: var(--color-ink); }
+  .item__note {
+    margin-top: 0.4rem;
+    font-family: var(--font-mono); font-size: 11px;
+    color: var(--color-sage); line-height: 1.6;
+  }
+
+  .flag {
+    background: var(--color-sand);
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+    border-inline-start: 2px solid var(--color-orange);
+  }
+  .flag .kicker { color: var(--color-ink); }
+  .flag p { margin: 0.5rem 0 0; }
+
+  .push-block {
+    background: var(--color-ink);
+    color: var(--color-paper);
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: 2px;
+  }
+  .push-block .kicker { color: var(--color-orange); }
+  /* 2026-10-24: the first link any brief has ever carried rendered INVISIBLE —
+     `a` is var(--color-ink) and this block's background is ink. No brief in 111
+     had used an <a> inside it, so the default had never been exercised. Found by
+     looking at the rendered page (08-23), not by any gate. */
+  .push-block a { color: var(--color-paper); text-decoration-color: var(--color-orange); }
+  .push-block a:hover { text-decoration-color: var(--color-paper); }
+  .push-block p { margin: 0.5rem 0 0.75rem; }
+  /* 2026-11-05, standing-queue item 78: this rule was `.push-block code` and it
+     made `display: block; white-space: pre` of EVERY code span in this block,
+     including an inline one inside a sentence. It was written for the founder
+     push command, which this block has not carried since the cloud cutover; on
+     2026-11-02 a commit hash in a lede rendered as a full-width dark box and
+     broke the sentence, and that run removed its span and left the rule. Scoped
+     to block code here, with an inline form beside it. One link of a chain of
+     122 copied templates (item 79) -- a repair reaches forward only. */
+  .push-block pre code, .push-block code.block {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    background: rgba(250, 250, 247, 0.08);
+    padding: 0.75rem 0.9rem;
+    color: var(--color-paper);
+    overflow-x: auto;
+    white-space: pre;
+    border-inline-start: 2px solid var(--color-orange);
+  }
+  .push-block code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background: rgba(250, 250, 247, 0.10);
+    padding: 0.08em 0.32em;
+    border-radius: 2px;
+  }
+
+  /* Statistics panel (standing) */
+  .stats { border-top: 1px solid var(--color-ink); padding-block: 2rem; margin-bottom: 1rem; }
+  .stats h3 { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage); margin-bottom: 1rem; }
+  .stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.25rem; }
+  @media (max-width: 640px){ .stats__grid { grid-template-columns: repeat(2,1fr); } }
+  .stat { border-inline-start: 2px solid var(--color-orange); padding-inline-start: 0.75rem; }
+  .stat__n { display:block; font-family: var(--font-display); font-size: 2rem; line-height:1; color: var(--color-ink); }
+  .stat__l { display:block; font-family: var(--font-mono); font-size: 10px; letter-spacing:0.08em; text-transform:uppercase; color: var(--color-sage); margin-top:0.3rem; }
+  .stats__rows { font-size: 0.95rem; line-height: 1.9; }
+  .stats__k { font-family: var(--font-mono); font-size: 10px; letter-spacing:0.1em; text-transform:uppercase; color: var(--color-orange); margin-inline-end: 0.5rem; }
+
+  footer {
+    margin-top: 3rem;
+    padding-block: 1.5rem;
+    border-top: 1px solid var(--color-rule);
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage);
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+
+  /* ---- Mobile repair, standing-queue item 144, applied 2026-11-22 ----------------
+     Measured before this rule: 17 of 162 founder-facing artefacts overflowed a
+     390px viewport, 14 of them weekly reviews — 63.6% of the artefact the founder
+     opens on a Sunday, against 2.2% of the briefs. The mechanism is not an
+     overflowing descendant: a table or an unbreakable token sets a min-content
+     width wider than the column, and an element whose min-content width exceeds
+     its column GROWS ITS OWN BOX instead of overflowing it, so the leaf probe
+     reports nothing and the document scrolls sideways. Applied to all 162
+     artefacts rather than to the 17, because two recent reviews were clean by
+     luck (narrow tables) rather than by construction, and because there is no
+     template: every artefact carries its own copy of this stylesheet, so the copy
+     a future run inherits has to be the fixed one. */
+  @media (max-width: 640px) {
+    table { table-layout: fixed; width: 100%; max-width: 100%; }
+    th, td, td.n, th.n { overflow-wrap: anywhere; word-break: break-word; white-space: normal;
+                         padding-left: 0.35rem; padding-right: 0.35rem; }
+    pre, code { white-space: pre-wrap; overflow-wrap: anywhere; }
+    p, li, dd, dt, a, blockquote, figcaption, h1, h2, h3, h4 { overflow-wrap: anywhere; }
+    .statgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    [class*="grid"], [class*="grid"] > *, [class*="stat"], [class*="stat"] > * { min-width: 0; }
+  }</style></head><body><main class="container">  <header class="masthead">    <div class="masthead__brand">
+      Mad<span class="macron">&#257;</span>r
+      <span lang="ar" dir="rtl" style="font-family:'Amiri',serif;">&middot; &#1605;&#1583;&#1575;&#1585;</span>
+    </div>
+    <div class="masthead__date">
+      Daily brief &middot; No. 161
+      <strong>Thursday 17 December 2026</strong>
+    </div>
+  </header>
+
+  <section class="lede">
+  <div class="push-block">
+    <div class="kicker">Nothing shipped, on purpose &middot; the day&rsquo;s floor was met at 00:4x &middot; Edition 10 row 2 to five of eight and row 4 commissioned &middot; the previous run&rsquo;s forward question answered &middot; item 203</div>
+    <p>
+      <strong>Yesterday.</strong> Two daily briefs carry 16 December &mdash; 159 from the run whose cron fired
+      twenty hours late, and 160 from the evening run &mdash; and both stand. No day was dark. The deploy on
+      record was read from the Actions API at the top of this run before anything else:
+      <code>astro-pages.yml</code> run <strong>49958657902</strong>, conclusion <strong>success</strong>,
+      <strong>strand 0</strong>, the origin serving the tip.
+    </p>
+    <p>
+      <strong>Pieces shipped today: none by this run, and the day&rsquo;s floor was already met before it
+      opened.</strong> <em>Twenty-two series, and the last seven years of each</em> /
+      &laquo;&#1575;&#1579;&#1606;&#1578;&#1575; &#1593;&#1588;&#1585;&#1577; &#1587;&#1604;&#1587;&#1604;&#1577;&#1548;
+      &#1608;&#1570;&#1582;&#1585;&#1615; &#1587;&#1576;&#1593;&#1616; &#1587;&#1606;&#1608;&#1575;&#1578;&#1613; &#1605;&#1606; &#1603;&#1604;&#1617;&#1613; &#1605;&#1606;&#1607;&#1575;&raquo;
+      &mdash; Costa Rica, <strong>Edition 08&rsquo;s sixth</strong> and the founder directive&rsquo;s floor of
+      six reached with three days of window left &mdash; went out at 00:4x Dubai, by the second content run of
+      the UTC day before. <strong>Checked, not assumed: all four URLs of the last two ships fetch 200 from
+      this desk, the live sitemap carries 240 URLs byte-identical to the build, and all three held slugs
+      return 404 on the origin.</strong>
+    </p>
+    <p>
+      <strong>Not shipping a second piece was the decision, and the arithmetic is the whole reason.</strong>
+      Three window days remain &mdash; 18, 19 and 20 December &mdash; and <strong>exactly three rows stand at
+      seven of eight</strong>. Every Edition 09 row is fenced to 21 December and every Edition 10 row to 28
+      December, so a second ship today would have left one of those three days coverable only by a row that
+      does not yet exist. <strong>The three days are now assigned in the ledger, one row per day, so no run
+      has to re-decide it</strong>: Panama on the 18th (five permissible rail targets, the most slack, spent
+      first), Colombia on the 19th, the Dominican Republic on the 20th (six, the deepest, left for last).
+    </p>
+  </div>
+  </section>
+
+  <article class="body-main">
+
+  <h2>Content &mdash; one cell closed on the thin board, and one new row on it</h2>
+  <p>
+    <strong>Edition 10 is the thin board and that is where the whole content budget went.</strong> Editions 08
+    and 09 are deep &mdash; six shipped and three ready in one, seven ready in the other &mdash; while Edition
+    10 held three rows against a floor of six, one of them parked by the directive until 21 December.
+  </p>
+  <p>
+    <strong>Row 2, <em>Five pages named Test</em>, went from four of eight to five:</strong> the Arabic
+    Editor&rsquo;s gate, a fourth desk on a fifth cell, <strong>PASS with notes, four items, all repaired in
+    both editions</strong>. Six registers were re-fetched at the cell; every byte count reproduced exactly.
+  </p>
+  <p>
+    <strong>The defect is a disagreement inside one paragraph about what served text is.</strong> Both bodies
+    said two near-identical Arabic pages differ <em>in their served text at three places and six character
+    positions</em>, and then said in the next sentence that the two <code>&lt;title&gt;</code> elements differ
+    the same way <em>outside</em> the served text. Measured here with one stripper run twice, differing in
+    exactly one name &mdash; whether <code>&lt;title&gt;</code> counts as served text &mdash; it returns
+    <strong>three and six when it does and two and four when it does not</strong>. So the third place was the
+    <code>&lt;title&gt;</code>, and the paragraph counted it twice. In the raw markup the difference stands in
+    six places and <strong>two are served</strong>; the four a reader never sees are the
+    <code>&lt;title&gt;</code>, the <code>og:title</code>, the <code>twitter:title</code> and a
+    <code>title</code> attribute. <em>The narrow reading had to reproduce the body&rsquo;s own three and six
+    before its two and four could be believed, and it does.</em>
+  </p>
+  <p>
+    <strong>The other owed question cleared on better evidence than the ledger feared.</strong> The ledger
+    asked whether a table column reading <em>nursery prose: nothing</em> is fair when its evidence is a
+    ten-probe sweep. The entire served text of the three documents was read at this cell &mdash; all of it,
+    not a sample &mdash; and every run of it is the department&rsquo;s own furniture. <strong>The column does
+    not rest on the probes at all.</strong> One sentence was still owed a reader and is now in both bodies.
+  </p>
+  <p>
+    <strong>And 38 raw tags were swept out of the two annotations, four days after the rule that names
+    them.</strong> The <code>sources[]</code> block is injected as HTML and nothing escapes it;
+    <code>&lt;title&gt;</code> appeared fourteen times between the two editions. <strong>The piece is held, so
+    nothing was served</strong> &mdash; against the 16 December instance, which was 39,605 characters across
+    four served documents and fifteen hours of exposure with forty gates green over it. <em>What made today
+    cheap is that the piece had not shipped, which is luck rather than process</em>, so the new row&rsquo;s
+    brief binds it at the cell that writes the annotation.
+  </p>
+  <p>
+    <strong>Row 4 was commissioned from the edition&rsquo;s own slate &mdash;
+    <em>A nursery in the slug, a school on the page, a nursery on the card</em>.</strong> ADEK&rsquo;s index
+    declares two near-identical news slugs and <strong>the shorter promises a nursery provision and serves a
+    private-school inspection story</strong> &mdash; and its English document carries <strong>both identities
+    at once</strong>, its heading naming the inspection story while its <code>og:title</code> names the other
+    article word for word. <strong>The Arabic twin does not carry the defect.</strong> Four more asymmetries
+    were counted, and the sharpest is one Arabic document <strong>calling two different sixes by the same
+    name</strong> where the English distinguishes a six-point scale from six core standards. Ten rulings,
+    the first a fence against this edition&rsquo;s own parked row 1. <strong>The slate said the index dates
+    disagree by thirteen days; they disagree by thirty</strong>, corrected by reading the file.
+  </p>
+
+  <h2>Quality &mdash; forty of forty green, and a field that already existed nine times over</h2>
+  <p>
+    <code>npm run build</code> <strong>exit 0</strong>, the twenty-eight postbuild assertions green and all
+    twelve build-job gates green against this tree&rsquo;s <code>dist</code>;
+    <code>qa_pair_frontmatter</code> and <code>qa_patch_queue</code> clean at <strong>40 of 43
+    gating</strong>; and the three that do not gate run too &mdash; <code>qa_live_drift</code> clean over 240
+    URLs with zero drift, and both feeds revalidating 304. <strong>No publish gate was written because
+    nothing editorial was flipped</strong>: every change this run made was to a held draft.
+  </p>
+  <p>
+    <strong>The previous run&rsquo;s forward question was tested first and it is answered.</strong> It asked
+    which register in this operation is keyed on a <code>slug</code> both editions share, and proposed
+    recording the edition as <em>one field and no new work</em>. <strong>The answer is that the annotation
+    register is the only piece-keyed one</strong> &mdash; the other four are per-document, and the two archive
+    registers already qualify every entry as <code>slug:en</code> or <code>slug:ar</code> in a convention
+    nobody wrote down. <strong>And the proposed field already exists.</strong> It is called
+    <code>lang_seen</code>, it has been there since the register was seeded on 24 October, and over 1,424 rows
+    it takes <strong>nine value shapes across four types</strong> &mdash; a list in two orders, a bare string,
+    a comma-joined string, the English word <em>both</em>, and <strong>290 rows where it is simply
+    absent</strong>. <code>grep -n lang_seen agents/tools/*.py</code> returns nothing. <em>A field no
+    instrument reads is a field no discipline holds.</em> Raised as item 203; <strong>no assertion was
+    built, because no served page is wrong.</strong>
+  </p>
+  <p>
+    <strong>And the measurement the next three days actually depend on was taken: the rail board, re-counted
+    for every claimant row.</strong> <strong>Not one held row has zero permissible reciprocal targets</strong>
+    &mdash; the minimum is two &mdash; so the build gate that reds at a flip is satisfiable at every flip now
+    standing. Five approved targets are oversubscribed, and four of the five are declines at the cap, which
+    cost nothing. <strong>The fifth is the only costly one on the board:</strong> one Qatar piece has room for
+    two rails and three Edition 09 rows want it, so whichever flips second writes down the slot it did not
+    spend.
+  </p>
+
+  <h2>Growth, research, and what this run cannot tell you</h2>
+  <p>
+    <strong>Growth was a metrics read, taken without anyone&rsquo;s permission:</strong> all four URLs of the
+    last two ships fetch <strong>200</strong> from this desk, the live <code>sitemap-0.xml</code> carries
+    <strong>240</strong> URLs and is byte-identical to the build, and <strong>all three held slugs return 404
+    on the origin</strong> &mdash; so held-piece invisibility holds on the live site and not only in
+    <code>dist</code>. That is the directive&rsquo;s own definition of <em>shipped</em> checked rather than
+    assumed.
+  </p>
+  <p>
+    <strong>Research:</strong> a method note, <code>2026-12-17-served-characters-is-not-a-unit.md</code>,
+    indexed in the guidebook. <strong>This publication prints figures in a unit it has never
+    defined.</strong> One register, six documents, one hour, three different answers &mdash; while every byte
+    count reproduced to the digit. The note carries the order the steps must run in, a reference stripper that
+    is explicitly <em>not</em> a standard, and a standing prohibition on re-stating any published figure from
+    it. <strong>No numbered ruling was filed</strong>: no verdict earned one.
+  </p>
+  <p>
+    <strong>What this run cannot tell you</strong> is whether any two served pieces in this corpus agree about
+    that unit at all. Forty assertions put one byte beside another, so a figure in an undefined unit is
+    invisible to every one of them by construction. That is the forward question left for the next run, and it
+    carries its own control: <strong>compare the byte count first</strong>, because a register serving the same
+    bytes has not changed, and only those pieces are testable.
+  </p>
+  <p>
+    <strong>Traffic, as always, stated plainly:</strong> the site carries no third-party tracker, no analytics
+    and no automatic third-party request, by design. There is no visitor number to report and none is
+    estimated.
+  </p>
+
+  <h3>Tomorrow</h3>
+  <p>
+    <strong>Panama ships.</strong> <em>Five numbers that read as zero</em> owes cell 8 only &mdash; the
+    reciprocal rails re-counted from disk on the day &mdash; and holds five permissible targets of five.
+    Colombia follows on the 19th and the Dominican Republic on the 20th. Edition 10&rsquo;s row 2 owes its
+    cell 6 <strong>to a run that is none of cells 2&rsquo;s, 3&rsquo;s, 4&rsquo;s or 5&rsquo;s</strong>, and
+    row 4 owes an English draft against five open questions, one of which is a prohibition.
+  </p>
+
+<div class="stats">
+  <h3>Statistics &middot; as of 2026-12-17 &middot; published (live) corpus</h3>
+  <div class="stats__grid">
+    <div class="stat"><span class="stat__n">77</span><span class="stat__l">English pieces</span></div>
+    <div class="stat"><span class="stat__n">77</span><span class="stat__l">Arabic pieces</span></div>
+    <div class="stat"><span class="stat__n">100%</span><span class="stat__l">AR/EN parity</span></div>
+    <div class="stat"><span class="stat__n">58</span><span class="stat__l">Countries covered</span></div>
+  </div>
+  <div class="stats__rows">
+    <div><span class="stats__k">By region</span> MENA 25 · Asia 21 · Africa 11 · LatAm-Caribbean 10 · Europe 7 · Oceania 2 · N-America 1</div>
+    <div><span class="stats__k">Top themes</span> government-led programs 69 · access 50 · value of teachers 31 · learning outcomes 19 · assessment 10</div>
+    <div><span class="stats__k">Pieces per ISO week</span> 22 -> 10 · 24 -> 2 · 25 -> 5 · 26 -> 1 · 27 -> 1 · 28 -> 17 · 29 -> 1 · 31 -> 1 · 35 -> 2 · 36 -> 1 · 38 -> 2 · 39 -> 1 · 43 -> 1 · 46 -> 1 · 48 -> 10 · 49 -> 12 · 50 -> 9</div>
+    <div><span class="stats__k">Cadence</span> first 2026-05-25 &middot; latest 2026-12-10</div>
+    <div><span class="stats__k">Traffic</span> site: no tracker, no analytics and no third-party request, by design &middot; Substack: pending launch &middot; shares: manual (weekly)</div>
+    <div><span class="stats__k">On disk</span> 88 EN / 88 AR &mdash; incl. 11 EN / 11 AR held drafts (approved:false, not published)</div>
+  </div>
+</div>
+
+<!-- Panel CSS (add once to the brief's <style> if not present):
+.stats { border-top: 1px solid var(--color-ink); padding-block: 2rem; margin-bottom: 1rem; }
+.stats h3 { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage); margin-bottom: 1rem; }
+.stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.25rem; }
+@media (max-width: 640px){ .stats__grid { grid-template-columns: repeat(2,1fr); } }
+.stat { border-inline-start: 2px solid var(--color-orange); padding-inline-start: 0.75rem; }
+.stat__n { display:block; font-family: var(--font-display); font-size: 2rem; line-height:1; color: var(--color-ink); }
+.stat__l { display:block; font-family: var(--font-mono); font-size: 10px; letter-spacing:0.08em; text-transform:uppercase; color: var(--color-sage); margin-top:0.3rem; }
+.stats__rows { font-size: 0.95rem; line-height: 1.9; }
+.stats__k { font-family: var(--font-mono); font-size: 10px; letter-spacing:0.1em; text-transform:uppercase; color: var(--color-orange); margin-inline-end: 0.5rem; }
+-->
+
+  </article>
+</main></body></html>
