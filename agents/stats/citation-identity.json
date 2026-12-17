@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-16",
+ "observed": "2026-12-17",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -2234,6 +2234,885 @@
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://alwaleedphilanthropies.org/ar/news/%D8%A7%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%E2%80%9CIII-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-575-%D8%B4%D8%A7%D8%A8%D9%8B%D8%A7-%D9%88%D8%B4%D8%A7%D8%A8%D8%A9-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%81%D9%8A-%D8%B9%D8%AF%D9%86",
+   "pieces": [
+    "2026-12-15-alwaleed-mustaqbal-four-totals:en",
+    "2026-12-15-alwaleed-mustaqbal-four-totals:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2947",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "translatedSlug",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "صرّحت الأستاذة ريم ملّاوي، المديرة التنفيذية للمبادرات العالمية في مؤسسة الوليد للإنسانية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "و افاد الدكتور عمرو عبد الله، مدير البرامج في منطقة الخلي بمؤسسة التعليم من اجل التوظيف",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Regional Program Director at Education for Employment",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "AND THE SAME SENTENCE NAMES THE PARTNER BODY TWICE AND NOT THE SAME WAY: the attribution says",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "and the quotation inside it says",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "مؤسسة التعليم من أجل التوظيف",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "برنامج التعليم من أجل التوظيف",
+     "verdict": "absent"
+    },
+    {
+     "token": "Regional Program Director",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "مدير البرامج في منطقة الخلي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "بلا همزة. وجملةُ الإسنادِ نفسُها تسمّي الجهةَ الشريكةَ مرّتَين لا بالصيغةِ نفسِها",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://alwaleedphilanthropies.org/ar/projects/%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%85%D8%B9-%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%88%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A5%D8%B9%D9%85%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D8%8C-SDRPY-%D9%88-EFE-%D8%8C-%D8%AA%D9%88%D9%81%D8%B1-%D9%85%D8%A4%D8%B3%D8%B3%D8%A9-%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF-%D9%84%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%81%D9%8A-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-660-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7-%D9%8A%D9%85%D9%86%D9%8A%D9%91%D8%A7",
+   "pieces": [
+    "2026-12-15-alwaleed-mustaqbal-four-totals:en",
+    "2026-12-15-alwaleed-mustaqbal-four-totals:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2838",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "seeks to support 500 students",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "Education for Employment-Mustaqbal Project",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "Enrollment and Impact",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "التسجيل والأثر",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "To date, hundreds of students have been enrolled across all three programs, exceeding initial projections and underscori",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "الأهداف الأولية للمشروع",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "التزام الشركاء الثلاثة بتمكين الشباب اليمني",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "تدعم مؤسسة الوليد للإنسانية العالمية مشروع المستقبل لتدريب 660 طالبًا يمنيًا بالتعاون مع البرنامج السعودي لتنمية وإعمار ",
+     "verdict": "absent"
+    },
+    {
+     "token": "مؤسسة الوليد للإنسانية العالمية",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "Alwaleed Philanthropies “Global”",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "البرنامج السعودي لتنمية وإعمار اليمن",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "مشروع المستقبل: التعليم من أجل التوظيف",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "مؤسسة التعليم من أجل التوظيف",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "برنامج التعليم من أجل التوظيف",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "&quot;EFE&quot",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "exceeding initial projections",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "يهدف مشروع المستقبل إلى دعم وتمكين (660) طالبا يمنيّا من خلال تنفيذ الدورات الأساسية لبرنامج التعليم المنتهي بالتوظيف، و",
+     "verdict": "absent"
+    },
+    {
+     "token": "500 شاب وشابة يمنيون في عدن حصلوا على تدريب مهني وريادي، وتوجيه وإرشاد وظيفي من مشروع المستقبل، لتمكينهم من فرص عمل مستد",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "إنجازات عام 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "اكتملت المرحلة الثانية بنجاح على النحو التالي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "برنامج التدريب المنتهي بالتوظيف",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "برنامج التدريب على العمل الحر و ريادة الأعمال",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "نتائج التوظيف والشراكات",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "تدريب 303 شباب يمني بمعدل تخرج بلغ 93%",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "توظيف 202 خريجًا بنجاح على الرغم من تحديات سوق العمل",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "تدريب 214 شابًا يمنيًا على المهارات الريادية، مع دخول 186 خريجًا سوق العمل",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "إطلاق 119 خريجًا أنشطتهم الخاصة المدرّة للدخل",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "تم تجديد مشروع المستقبل للمرحلة الثالثة حتى عام 2027",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "حتى الآن، تم تسجيل مئات من الطلاب  في البرامج التدريبية الثلاثة، وهو رقم يفوق الأهداف الأولية للمشروع ويعكس التزام الشرك",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://alwaleedphilanthropies.org/en/news/From-Training-to-Entrepreneurship-Mustaqbal-II-Celebrates-Youth-Achievement",
+   "pieces": [
+    "2026-12-15-alwaleed-mustaqbal-four-totals:en",
+    "2026-12-15-alwaleed-mustaqbal-four-totals:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4053",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Mustaqbal II: Empowering Yemeni Youth Through Training & Entrepreneurship",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "In partnership with Alwaleed Philanthropies “Global” and the Yemen Education for Employment organization, Aden celebrate",
+     "verdict": "absent"
+    },
+    {
+     "token": "the Yemen Education for Employment organization",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Education for Employment Yemen",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "the Yemen Training for Employment Foundation",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "The Yemen Training for Employment expressed its deep gratitude",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "dozens of graduates secured jobs",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "providing hundreds of Yemeni young people with the opportunity",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Mustaqbal - Phase II",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "celebrated the graduation of 500 young men and women as part of the \\\"Mustaqbal – Phase II\\\" project",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://alwaleedphilanthropies.org/en/news/Launching-Mustaqbal-III-Project-to-train-575-young-men-and-women-for-the-job-market-in-Aden",
+   "pieces": [
+    "2026-12-15-alwaleed-mustaqbal-four-totals:en",
+    "2026-12-15-alwaleed-mustaqbal-four-totals:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3782",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Launching Mustaqbal III: Job Training for 575 Youth in Aden",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "Launching \\\"Mustaqbal III Project\\\" to train 575 young men and women for the job market in Aden",
+     "verdict": "absent"
+    },
+    {
+     "token": "The third phase targets 575 youth in Aden and neighboring governorates through three main tracks",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Training and preparing 525 young men and women for jobs in promising sectors needed in the job market",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Training 25 young men and women in the healthcare sector",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Empowering 25 young men and women in entrepreneurship",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "a successful partnership that began in 2021, which empowered nearly 3,000 young men and women to enter the job market an",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Reem Mallawi, Executive Manager for Global Initiatives at Alwaleed Philanthropies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Dr. Amr Abdalla, Regional Program Director at Education for Employment",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Mustaqbal III Project",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "a successful partnership that began in 2021, which empowered nearly 3,000 young men and women",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "The two-year project",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://alwaleedphilanthropies.org/en/projects/In-collaboration-with-the-Saudi-Development-and-Reconstruction-Program-for-Yemen-SDRPY-and-EFE-Alwaleed-Philanthropies-supports-Almustaqbal-Project-in-training-660-Yemeni-students",
+   "pieces": [
+    "2026-12-15-alwaleed-mustaqbal-four-totals:en",
+    "2026-12-15-alwaleed-mustaqbal-four-totals:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3740",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "byte-identical",
+     "verdict": "absent"
+    },
+    {
+     "token": "Alwaleed Philanthropies “Global” supports Mustaqbal Project to train 660 Yemeni students in collaboration with the Saudi",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "500 Yemeni youth in Aden received vocational and entrepreneurial training, mentorship, and career guidance through the M",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "2025 Achievements",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "303 Yemeni youth trained, with a 93% graduation rate",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "202 graduates successfully placed in jobs despite labor market challenges",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "214 Yemeni youth empowered with entrepreneurial skills, with 186 graduates entering the workforce",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "119 graduates launched their own income-generating activities",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Mustaqbal Project has been renewed for Phase Three - 2027",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Education for Employment (EFE)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "the Saudi Development and Reconstruction Program for Yemen (SDRPY) partnering in the first phase",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Alwaleed Philanthropies - 404",
+     "verdict": "absent"
+    },
+    {
+     "token": "The Mustaqbal Project seeks to support 500 students",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "إنجازات عام 2025",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "Enrollment and Impact",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "مطابقةٌ بايتًا ببايت",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://alwaleedphilanthropies.org/en/projects/Transforming-Education-and-Shaping-Childrens-Future-The-Ejada-Program",
+   "pieces": [
+    "2026-12-15-alwaleed-mustaqbal-four-totals:en",
+    "2026-12-15-alwaleed-mustaqbal-four-totals:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3199",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "The Ejada Program, a partnership between Alwaleed Philanthropies and Save the Children, enhances education quality in Jo",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "3,370 MoE teachers and 178 MoE supervisors trained",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "84,250 students directly benefited from enhanced classroom experiences",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "MoE accredited 170 training hours",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "17 dedicated MoE staff assigned",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "10 tailored TPD courses",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "1,726 additional teachers participated",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "43,000+ students directly benefited in 2024 alone",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "More than 280,000 individuals-including students, educators, and caregivers-benefited indirectly",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "teacher professional development (TPD)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "the MIT research lab",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "A Randomized Control Trial conducted in collaboration with MIT",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Save the Children",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "benefiting 350,000 children, teachers, and caregivers",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://alwaleedphilanthropies.org/robots.txt",
+   "pieces": [
+    "2026-12-15-alwaleed-mustaqbal-four-totals:en",
+    "2026-12-15-alwaleed-mustaqbal-four-totals:ar"
+   ],
+   "observed": "2026-12-17",
+   "status": 200,
+   "note": "",
+   "ctype": "text/plain; charset=utf-8",
+   "written_in": "latin:275",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "alwaleedphilanthropies.org",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "rather than the www host the site serves",
+     "verdict": "absent"
+    },
+    {
+     "token": "https://www.alwaleedphilanthropies.org/en",
+     "verdict": "absent"
+    },
+    {
+     "token": "https://alwaleedphilanthropies.org/en",
+     "verdict": "absent"
+    },
+    {
+     "token": "/sitemap-campaigns.xml",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "/sitemap-how-we-think.xml",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "/sitemap-projects.xml",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "/sitemap-news.xml",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://ankahaber.net/haber/detay/bakan_tekin_deprem_bolgesinde_derslik_sayisi_137_bin_505e_cikacak_290813",

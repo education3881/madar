@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink. On the right, three long horizontal rules are stacked one above another at one even spacing, and short uprights stand on each of the three: five uprights on the first rule, one on the second and two on the third, eight in all, every one of the eight the same length and none of them taller than another. Three of the eight are drawn in warm kiln-orange and the other five in ink - two of the orange ones on the first rule and the third on the second rule - so the three orange uprights are the three places, on two different pages, where the register states the same one of its numbers. On the left, five short horizontal rules are stacked at one length and one even spacing, and every one of the five stops well short of the three long rules, leaving a clear band of page between the five and the three that nothing crosses. Nothing is labelled, nothing is numbered, no line touches any edge, and nothing else on the page is orange.">
+  <desc>A paper-cream page in ink. On the right, three long horizontal rules are stacked at y = 190, y = 360 and y = 530, each running from x = 560 to x = 1080, so all three are 520 pixels long and sit at an even 170-pixel pitch. Eight short uprights stand on those three rules - five on the rule at y = 190, at x = 610, 700, 790, 880 and 970 on an even 90-pixel pitch; one on the rule at y = 360, at x = 610; and two on the rule at y = 530, at x = 610 and x = 700. EVERY UPRIGHT IS 120 PIXELS LONG and rises from its own rule, so no upright is taller or shorter than any other and no height on this page encodes a quantity. Three of the eight are drawn in warm kiln-orange at a weight of 3.2 and the other five in ink at a weight of 2: the second and third uprights on the first rule, at x = 700 and x = 790, and the single upright on the second rule, at x = 610. The three orange uprights therefore stand on TWO of the three rules, and the only thing distinguishing them from the five in ink is their colour. On the left, five short horizontal rules are stacked at y = 210, 255, 300, 345 and 390, each running from x = 120 to x = 400, so all five are 280 pixels long, at one even pitch of 45 pixels, and the block they make is centred at y = 300, which is also the centre of the right-hand figure, whose own extent runs from y = 70 at the top of the first rule's uprights to y = 530 at the third rule. THE FIVE STOP 160 PIXELS SHORT OF THE THREE: the five end at x = 400, the three begin at x = 560, and no line, mark or tick crosses that band - the five reach none of the three and none of the eight uprights. No y value is shared between the five short rules and the three long ones, so nothing on the left lines up with anything on the right. Nothing is labelled, nothing is numbered, no line touches any edge - the margins are 120 pixels left and right and 70 pixels top and bottom - and nothing else on the page is orange.</desc>
+  <rect width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#0E1B2C" stroke-width="2" stroke-linecap="butt">
+    <line x1="610" y1="70" x2="610" y2="190"/>
+    <line x1="880" y1="70" x2="880" y2="190"/>
+    <line x1="970" y1="70" x2="970" y2="190"/>
+    <line x1="610" y1="410" x2="610" y2="530"/>
+    <line x1="700" y1="410" x2="700" y2="530"/>
+    <line x1="120" y1="210" x2="400" y2="210"/>
+    <line x1="120" y1="255" x2="400" y2="255"/>
+    <line x1="120" y1="300" x2="400" y2="300"/>
+    <line x1="120" y1="345" x2="400" y2="345"/>
+    <line x1="120" y1="390" x2="400" y2="390"/>
+    <line x1="560" y1="190" x2="1080" y2="190"/>
+    <line x1="560" y1="360" x2="1080" y2="360"/>
+    <line x1="560" y1="530" x2="1080" y2="530"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="3.2" stroke-linecap="butt">
+    <line x1="700" y1="70" x2="700" y2="190"/>
+    <line x1="790" y1="70" x2="790" y2="190"/>
+    <line x1="610" y1="240" x2="610" y2="360"/>
+  </g>
+</svg>
