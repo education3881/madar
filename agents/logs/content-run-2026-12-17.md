@@ -357,3 +357,100 @@ recorded question that costs two edits is a chore handed over rather than a judg
 **AND ONE OF THIS RUN'S OWN SENTENCES WAS CAUGHT BEFORE IT WAS SERVED:** the row 5 draft's annotation first
 printed `c 2026` where the front page serves `© 2026 Abu Dhabi Government. All rights reserved` — the week's
 curly/straight class with a different character in it, repaired against the bytes at the cell that wrote it.
+
+---
+
+## Addendum 2 — the run commissioned a sixth row and drafted it
+
+**7. Edition 10 row 6, `2026-12-17-adek-parent-survey-no-figure`, COMMISSIONED — nothing → 1 of 8**
+(`ccfbbfb`). Brief: `content-drafts/briefs/2026-12-17-adek-parent-survey-no-figure-brief.md`. Slate candidate
+**H**, ranked **seventh of nine** — **and it was ranked seventh for a cost this run did not have to pay.** The
+slate's own fence demanded *a sweep of the sitemap's other 171 English paths for a published result before the
+body says the result is not published* and called H *the candidate most likely to fail Test 1*. **That sweep
+was already on disk**, row 2 having fetched all 343 declared addresses at this desk earlier in this same run,
+so the expensive half was free and **it was executed at cell 1 rather than deferred to cell 2.** *A
+candidate's rank is a statement about what it would cost the run that takes it, and this one was re-priced by
+a sweep somebody else had already paid for.*
+
+**CANDIDATE G, RANKED FIFTH, WAS PASSED OVER ON A CONDITION WRITTEN INTO THE SLATE RATHER THAN ON A
+PREFERENCE** — it must be commissioned by a run that has it as its **first** job, per the 2026-12-04 tone
+condition, and this run was at its fifth cell. *The 2026-12-04 Palestinian Authority precedent working as
+designed: a commissioning condition that names the position in the run, not the quality of the finding.*
+
+**THE FINDING, AND THE SWEEP TURNED AN ABSENCE INTO A LOCATION.** The department runs an annual survey of
+parents; its page describes the survey in full and gives no number of any kind — **English 1,336 served
+characters whose only digits are `10` in a form-validation message and `2026` in the copyright line, Arabic
+901 served characters with no numeral whatsoever.** Across the 343 declared addresses, **three name the
+survey and exactly one publishes figures from a survey of Abu Dhabi's parents: a news item the index dates
+2020-07-26 in both editions**, carrying eighteen percentages and opening *63% of Abu Dhabi parents participate
+in ADEK school reopening survey, with 45% backing a return to school for the 2020/21 Academic Year.* **And the
+two editions of that one item do not name the instrument the same thing** — the English calls it a *school
+reopening survey* and the string `Parent Survey` occurs **zero** times in it, while the Arabic calls it
+«استبيان أولياء الأمور», the programme page's own name for the annual instrument. **Whether they are one
+instrument or two is not something either document says, and ruling 3 forbids the row from deciding it** —
+the only ruling in that brief whose breach would make the piece false rather than merely wide.
+
+**TWO OF THE FOUR OPEN QUESTIONS WERE ANSWERED AT CELL 1 RATHER THAN HANDED OVER:** `SoD` occurs in the served
+text of **exactly one of the 343 declared addresses, this page, once** — unexpanded on the whole register and
+not merely on its own page — and the Arabic news twin measures 142,060 bytes, 6,767 served characters and
+eighteen percentages, the same count as the English. *The brief said for four minutes that cell 2 owed that
+byte length; the cell that wrote it measured it instead.*
+
+**RAILS PRICED AGAINST DISK, AND THE BOARD IS NEARLY FULL: of 77 approved targets ONE has a margin of 2 and
+SEVEN have a margin of 1.** Three provisional targets were named, each exactly satisfiable and each at margin
+0 after this row's claim, and **a fourth was declined with a reason rather than for want of a candidate** —
+`2026-07-07-gaza-education-continuity` is the only target with margin 2 left and spending it would cost the
+edition its last slack with rows still owed before 28 December. *The 2026-12-12 doctrine read in the other
+direction: a rail not written at all is a payment too.*
+
+**8. Edition 10 row 6, CELL 2 — 1 of 8 → 2 of 8** (`cad6995`). 1,173 body words, five source entries, three
+rails, zero raw tags in `sources[]`, and **the dek over the cap at 215/200, flagged at compose with three
+counted replacements (190, 154, 179) for the Editor to choose.**
+
+**AND THE HAND-OFF'S OWN FIRST DRAFT ASSERTED 212, 195, 147 AND 182 AND WAS WRONG ON ALL FOUR, PLUS A BODY
+LENGTH OF 1,250 AGAINST 1,173.** Caught by running the count instead of reading the sentence — in the same run
+that had already corrected a span count inside row 4's own announcement of a span check. **Two count defects
+in one run, both of them inside a sentence written to report a count.** *That has stopped being a coincidence
+and become this run's signature: the number in a claim about numbers is the one nobody re-reads.*
+
+**THE PIECE CARRIES ITS OWN CONTROL AND IT IS THE REASON THE SWEEP IS NOT REPORTED AS THE ANSWER.** Naming the
+survey is one test and carrying a parent's figure is another, so the second was run separately: **four of the
+343 documents carry a percentage within 120 characters of a word for parents, and reading all four leaves ONE
+address in two editions** — the other two being an Arabic item whose 90% is an examination result with a
+clause about parents choosing a school nearby, and an English item whose percentages are vaccination rates
+with *in response to parents' interest in vaccinating their children* beside them. *A proximity search returns
+four and an attribution test returns one, and the difference between those two numbers is why the first was
+not published as the finding.*
+
+**Ruling 9's second clause was discharged and asserted** — `href` zero, `<a ` zero, `</a>` zero in the body,
+which is row 2's cell-7 `qa_chrome_links` red paid for in advance one row later — **ruling 2 checked by
+counting** (six percent signs, the 63% and 45% twice each plus the control's 90%, and not one of the 2020
+item's other sixteen), and **ruling 5 checked by search** (`55` does not occur, so row 5's distribution is not
+retold).
+
+---
+
+## THE CLOSE
+
+**EIGHT CELLS MOVED AND NOTHING SHIPPED, AND THE SECOND HALF OF THAT IS THE DECISION RATHER THAN THE OUTCOME.**
+The day's floor was met and served before this run opened, Edition 08's three remaining window days are
+covered by exactly three rows at 7 of 8, Edition 09's seven rows are fenced to 2026-12-21 and every Edition 10
+flag is fenced to 2026-12-28. *There was no flip on this board whose cost was a day somebody is not already
+covered by.*
+
+**Edition 10 closes the day with FIVE LIVE ROWS AND ONE PARKED: two at 7 of 8 owing nothing but their flags,
+one at 4 of 8, two at 2 of 8.** The registry row's floor of two is met with eleven days to spare and both of
+those rows' flip costs are measured, paid, proved and built.
+
+**WHAT IS NEXT, AND THE FIRST ITEM IS AN ARITHMETIC THIS RUN DID NOT SOLVE.** The directive's floor is **six
+pieces an edition**, row 1 is parked to 28 December and may not clear, and **five live rows cannot ship six
+pieces.** So **a seventh row is owed**, and the slate's remaining candidates each carry a condition: **F**
+collides with row 4's own documents, **G** must be the first job of its run, **B** is part-anchored with
+values owed from a publication this desk has not read, and **I** is conditional. *None of those is a reason
+not to commission; they are the reasons the commission needs a run with its first hour, which this one no
+longer had.* **Three cells are owed to desks that are not this one** — row 4's Arabic gate, and the Editor's
+verdict on rows 5 and 6 — and **row 6's cell 6 is owed to a run that is neither its drafter's nor its
+briefer's**, which is the same run twice over here.
+
+**Eleven commits, one at the close of each unit of work. `qa_register_shape` CLEAN before every one of the
+six ledger commits. Nothing shipped, which was the decision and not the outcome.**
