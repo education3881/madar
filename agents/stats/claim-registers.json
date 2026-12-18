@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-17",
+ "observed": "2026-12-18",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -3208,6 +3208,29 @@
    "state": "archive-unknown"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Launches-Frontliners-Tribute-Initiative",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": true,
+   "snapshot": "2026-07-21",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Launches-National-Art-Expressions-Gallery-as-part-of-Frontliners-Tribute-Initiative",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -3220,10 +3243,34 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": true,
+   "snapshot": "2026-10-05",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Private-Nurseries",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": true,
+   "snapshot": "2026-07-21",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Sitemap",
    "pieces": [
-    "2026-12-16-adek-five-test-pages:en",
-    "2026-12-16-adek-five-test-pages:ar"
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,
@@ -3339,6 +3386,29 @@
    "state": "archive-unknown"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Launches-Frontliners-Tribute-Initiative",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": true,
+   "snapshot": "2026-08-15",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Launches-National-Art-Expressions-Gallery-as-part-of-Frontliners-Tribute-Initiative",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -3350,10 +3420,45 @@
    "state": "archive-unknown"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEKs-School-Break-Camps-Return-this-Summer-to-Inspire-Young-Minds",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": true,
+   "snapshot": "2026-06-09",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": true,
+   "snapshot": "2026-01-22",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Private-Nurseries",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Sitemap",
    "pieces": [
-    "2026-12-16-adek-five-test-pages:en",
-    "2026-12-16-adek-five-test-pages:ar"
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,
@@ -3364,8 +3469,8 @@
   {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
-    "2026-12-16-adek-five-test-pages:en",
-    "2026-12-16-adek-five-test-pages:ar"
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,

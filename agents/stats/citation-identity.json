@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-17",
+ "observed": "2026-12-18",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -9513,6 +9513,72 @@
    "state": "partial"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Launches-Frontliners-Tribute-Initiative",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2322",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "تحية لخط الدفاع الأول",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Launches-National-Art-Expressions-Gallery-as-part-of-Frontliners-Tribute-Initiative",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2469",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "إطلاق المعرض الرقمي لبرنامج",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -9570,9 +9636,127 @@
    "state": "partial"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:3565",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "22/10/2025 12:00:00",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "22/10/2025 12:00:00 م",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Private-Nurseries",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2835",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "01/10/2025 12:30:00",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "six main performance standards",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "six standards and 17 performance indicators",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "01/10/2025 12:30:00 م",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "ويرتكز تقييم المدارس على ستة معايير رئيسية للأداء هي: متميز، جيد جداً، جيد، مقبول، ضعيف، ضعيف جداً",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "حيث يتم تقييم المدارس الخاصة وفق ستة معايير و17 مؤشراً للأداء. وتشمل هذه المعايير",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "إنجازات الطلبة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "القيادة والإدارة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "إطار معايير الرقابة والتقييم المدرسية الموحدة في دولة الإمارات",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Sitemap",
    "pieces": [
-    "2026-12-16-adek-five-test-pages:ar"
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
    "observed": "2026-12-17",
    "status": 200,
@@ -9994,6 +10178,82 @@
    "state": "partial"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Launches-Frontliners-Tribute-Initiative",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3104",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ADEK Launches Frontliners Tribute Initiative as part of National Art Expressions Program",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Abu Dhabi Department of Education and Knowledge Launches Frontliners Tribute Initiative as part of National Art Expressi",
+     "verdict": "found",
+     "form": "og:title",
+     "forms": [
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Launches-National-Art-Expressions-Gallery-as-part-of-Frontliners-Tribute-Initiative",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3481",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ADEK Launches National Art Expressions Gallery as Part of Frontliners Tribute Initiative",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -10040,12 +10300,153 @@
    "state": "partial"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEKs-School-Break-Camps-Return-this-Summer-to-Inspire-Young-Minds",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4752",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "60+ camps across Abu Dhabi, Al Ain and Al Dhafra to offer students engaging and enriching experiences during the summer ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4372",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "https://www.adek.gov.ae/Media Centre/News/Al Saff Al Emirati A New Provision Across Abu Dhabi Private Nurseries",
+     "verdict": "absent"
+    },
+    {
+     "token": "summary_large_image",
+     "verdict": "absent"
+    },
+    {
+     "token": "22 Oct 2025, 12:00 PM",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "11 private nurseries have adopted the program so far, with more set to join this initiative later this academic year",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "og:description",
+     "verdict": "absent"
+    },
+    {
+     "token": "twitter:description",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Private-Nurseries",
+   "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3418",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Abu Dhabi Private Schools Demonstrate Steady Improvement, Strengthening Parent Confidence in Quality Education",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "https://www.adek.gov.ae/Media Centre/News/Al Saff Al Emirati A New Provision Across Private Nurseries",
+     "verdict": "absent"
+    },
+    {
+     "token": "01 Oct 2025, 12:00 PM",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "With schools closing for the summer holiday, the Abu Dhabi Department of Education and Knowledge (ADEK) has launched the",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Schools are assessed on a 6-point scale: Outstanding, Very Good, Good, Acceptable, Weak, and Very Weak",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Sitemap",
    "pieces": [
-    "2026-12-16-adek-five-test-pages:en",
-    "2026-12-16-adek-five-test-pages:ar"
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
-   "observed": "2026-12-17",
+   "observed": "2026-12-18",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -10057,50 +10458,18 @@
    ],
    "tokens": [
     {
-     "token": "Nurseries Education Policies",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "/Education-System/NurseriesTest",
-     "verdict": "absent"
-    },
-    {
-     "token": "Education System",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "Education Policies",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "/Education-System/Education-Policies",
-     "verdict": "absent"
-    },
-    {
-     "token": "<a title=\\\"Nurseries\\\" href=\\\"/Education-System/NurseriesTest\\\">Nurseries&lt;/a&gt",
+     "token": "/Media-Centre/Public-Holidays",
      "verdict": "absent"
     }
    ],
-   "state": "partial"
+   "state": "absent"
   },
   {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
-    "2026-12-16-adek-five-test-pages:ar"
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
-   "observed": "2026-12-17",
+   "observed": "2026-12-18",
    "status": 200,
    "note": "",
    "ctype": "application/xml; charset=utf-8",
@@ -10110,49 +10479,9 @@
     {
      "token": "&lt;lastmod&gt",
      "verdict": "absent"
-    },
-    {
-     "token": "/en/Education-System",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
-    },
-    {
-     "token": "/en/Education-System/Education-Policies",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
-    },
-    {
-     "token": "Early-Education-Policies",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
-    },
-    {
-     "token": "Early-Education-Policies-Learning-Program-and-Practice",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
-    },
-    {
-     "token": "NurseriesTest/Nurseries-About",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
     }
    ],
-   "state": "partial"
+   "state": "absent"
   },
   {
    "url": "https://www.agenciaeducacion.cl/categoria_desempeno/",
@@ -15803,7 +16132,7 @@
     "2026-12-14-panama-five-numbers-read-as-zero:en",
     "2026-12-14-panama-five-numbers-read-as-zero:ar"
    ],
-   "observed": "2026-12-14",
+   "observed": "2026-12-18",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -15819,11 +16148,7 @@
      "verdict": "absent"
     },
     {
-     "token": "Ministro de Educacion",
-     "verdict": "absent"
-    },
-    {
-     "token": "Ventura Vega Osorio",
+     "token": "Ministro de Educación",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -15831,7 +16156,7 @@
      "standing": "running-text"
     },
     {
-     "token": "Ministro de Educación",
+     "token": "Ventura Vega Osorio",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -15847,7 +16172,7 @@
     "2026-12-14-panama-five-numbers-read-as-zero:en",
     "2026-12-14-panama-five-numbers-read-as-zero:ar"
    ],
-   "observed": "2026-12-14",
+   "observed": "2026-12-18",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -15858,18 +16183,6 @@
     "title"
    ],
    "tokens": [
-    {
-     "token": "10.4 Estadisticas",
-     "verdict": "absent"
-    },
-    {
-     "token": "En cumplimiento con lo estipulado en la Ley n",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
     {
      "token": "10.4 Estadísticas",
      "verdict": "found",
@@ -15887,7 +16200,7 @@
      "standing": "running-text"
     }
    ],
-   "state": "partial"
+   "state": "confirmed"
   },
   {
    "url": "https://www.meduca.gob.pa/transparencia/estadisticas/",
@@ -15895,7 +16208,7 @@
     "2026-12-14-panama-five-numbers-read-as-zero:en",
     "2026-12-14-panama-five-numbers-read-as-zero:ar"
    ],
-   "observed": "2026-12-14",
+   "observed": "2026-12-18",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -15907,43 +16220,11 @@
    ],
    "tokens": [
     {
-     "token": "10.4 Estadisticas",
+     "token": "10.4 Estadísticas",
      "verdict": "absent"
     },
     {
      "token": "sha256 2cdd0698",
-     "verdict": "absent"
-    },
-    {
-     "token": "Oficina de Estadistica",
-     "verdict": "absent"
-    },
-    {
-     "token": "Las publicaciones se realizan en julio de cada ano, y el registro de la data que se utiliza para el boletin es enviado a",
-     "verdict": "absent"
-    },
-    {
-     "token": "DATOS ESTADISTICOS RECIENTES",
-     "verdict": "absent"
-    },
-    {
-     "token": "/wp-content/uploads/2025/04/",
-     "verdict": "absent"
-    },
-    {
-     "token": "BOLETIN: ESTADISTICAS EDUCATIVAS",
-     "verdict": "absent"
-    },
-    {
-     "token": "Ano lectivo 2025",
-     "verdict": "absent"
-    },
-    {
-     "token": "Ano lectivo 2024",
-     "verdict": "absent"
-    },
-    {
-     "token": "10.4 Estadísticas",
      "verdict": "absent"
     },
     {
@@ -15969,6 +16250,10 @@
      "forms": [],
      "h1_served": true,
      "standing": "running-text"
+    },
+    {
+     "token": "/wp-content/uploads/2025/04/",
+     "verdict": "absent"
     },
     {
      "token": "BOLETÍN: ESTADÍSTICAS EDUCATIVAS",
