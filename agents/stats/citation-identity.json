@@ -9388,6 +9388,34 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/",
+   "pieces": [
+    "2026-12-17-adek-index-two-clocks-one-register:en",
+    "2026-12-17-adek-index-two-clocks-one-register:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2472",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "© 2026 حكومة أبوظبي جميع الحقوق محفوظة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Education-System/Nurseries",
    "pieces": [
     "2026-12-16-adek-five-test-pages:ar"
@@ -9754,6 +9782,32 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Services",
+   "pieces": [
+    "2026-12-17-adek-index-two-clocks-one-register:en",
+    "2026-12-17-adek-index-two-clocks-one-register:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "too-short:0",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "https://www.tamm.abudhabi/ar-AE/abu-dhabi-government-entities/departmentofeducationandknowledge",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "/ar-AE/Services",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Sitemap",
    "pieces": [
     "2026-12-17-adek-nursery-slug-school-page:ar"
@@ -9776,6 +9830,60 @@
     }
    ],
    "state": "script-mismatch"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/",
+   "pieces": [
+    "2026-12-17-adek-index-two-clocks-one-register:en",
+    "2026-12-17-adek-index-two-clocks-one-register:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2959",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Department of Education and Knowledge",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "© 2026 Abu Dhabi Government. All rights reserved",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "no-icon nav-link",
+     "verdict": "absent"
+    },
+    {
+     "token": "nav-item active",
+     "verdict": "absent"
+    },
+    {
+     "token": "© 2026 Abu Dhabi Government",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://www.adek.gov.ae/en/404",
@@ -9857,6 +9965,84 @@
     }
    ],
    "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/About/Our-Leadership",
+   "pieces": [
+    "2026-12-17-adek-index-two-clocks-one-register:en",
+    "2026-12-17-adek-index-two-clocks-one-register:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:1535",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "HE Mohamed Taj Eddine Ahmed Alqadi",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Chairman of the Department of Education and Knowledge",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "HE Mubarak Hamad Al Mheiri",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Undersecretary of the Department of Education and Knowledge",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "معالي محمد تاج الدين أحمد القاضي",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "رئيس دائرة التعليم والمعرفة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "سعادة مبارك حمد المهيري",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "وكيل دائرة التعليم والمعرفة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "ميثاق سعادة المتعاملين",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.adek.gov.ae/en/Education-System/Higher-Education/Licensing-and-Accreditation-test",
@@ -10442,6 +10628,26 @@
    "state": "partial"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Services",
+   "pieces": [
+    "2026-12-17-adek-index-two-clocks-one-register:en"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "too-short:0",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "https://www.tamm.abudhabi/en/abu-dhabi-government-entities/departmentofeducationandknowledge",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Sitemap",
    "pieces": [
     "2026-12-17-adek-nursery-slug-school-page:ar"
@@ -10467,7 +10673,8 @@
   {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
-    "2026-12-17-adek-nursery-slug-school-page:ar"
+    "2026-12-17-adek-index-two-clocks-one-register:en",
+    "2026-12-17-adek-index-two-clocks-one-register:ar"
    ],
    "observed": "2026-12-18",
    "status": 200,
@@ -10477,11 +10684,63 @@
    "forms_read": [],
    "tokens": [
     {
+     "token": "with 170 paths declared in both languages and one",
+     "verdict": "absent"
+    },
+    {
+     "token": "/Education-System/Higher-Education",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "/Education-System",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "/Media-Centre/News",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
      "token": "&lt;lastmod&gt",
      "verdict": "absent"
+    },
+    {
+     "token": "/Media-Centre/Public-Holidays",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Education-System",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Programmes-and-Initiatives",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     }
    ],
-   "state": "absent"
+   "state": "partial"
   },
   {
    "url": "https://www.agenciaeducacion.cl/categoria_desempeno/",
