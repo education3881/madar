@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink. Four horizontal spans lie one above another, every one of them a single path in one department's index and every one measured on the same horizontal scale of time, with the same origin and no axis drawn. A short upright closes each end of a span: the left end is the date the Arabic edition of that path declares and the right end is the date the English edition declares, so the length of a span is the disagreement between two editions of one page. All four spans begin near the left edge and end near the right, and they are nested, each a little shorter than the one above it. Two of the four begin at exactly the same point, because two of these paths carry the very same Arabic date. The lowest span begins at the scale's origin, that path's Arabic date being the oldest the index declares at all. Crossing all four, a single upright in warm kiln-orange stands at one date, the one date that is declared beside a third of the paths in each language: a release marker rather than a page's history, and the only thing on the page that is not ink. Nothing is labelled and nothing is numbered.">
+  <desc>A paper-cream page in ink. FOUR HORIZONTAL SPANS lie one above another at y = 170, 260, 350 and 440, ninety pixels apart, and EVERY ONE IS DRAWN ON ONE COMMON SCALE OF TIME: x = 150 is 2019-04-23, the oldest date the index declares, x = 1050 is 2026-12-10, the newest, and the 900 pixels between them carry 2,788 days at 0.3228 pixels to the day. No axis is drawn. A SHORT UPRIGHT 24 PIXELS LONG, TWELVE EITHER SIDE OF ITS OWN SPAN, CLOSES EACH END. THE LEFT END IS THE DATE THE ARABIC EDITION OF THAT PATH DECLARES AND THE RIGHT END IS THE DATE THE ENGLISH EDITION DECLARES, so A SPAN'S LENGTH IS THE DISAGREEMENT BETWEEN TWO EDITIONS OF ONE PAGE and is the one quantity this drawing encodes. From the top the four run x = 178.73 to 997.06, x = 197.78 to 1009.33, x = 197.78 to 1004.81 and x = 150 to 821.13 - lengths of 818.33, 811.55, 807.03 and 671.13 pixels, which are gaps of 2,535, 2,514, 2,500 and 2,079 days. THE FOUR ARE NESTED, each shorter than the one above it. THE SECOND AND THIRD BEGIN AT EXACTLY THE SAME POINT, x = 197.78, because those two paths carry the very same Arabic date; and THE LOWEST BEGINS AT x = 150, THE SCALE'S OWN ORIGIN, that path's Arabic date being the oldest the index declares at all. CROSSING ALL FOUR SPANS, A SINGLE UPRIGHT IN WARM KILN-ORANGE at a weight of 3.2 runs from y = 130 to y = 470 at x = 531.56 - one date, 2022-07-18, which is declared beside 55 of the 171 English paths and 47 of the 170 Arabic ones, close to a third of each. It is a release marker rather than any page's history, and it is the only mark on the page that is not ink and the only one that is vertical over its whole length. Twelve ink lines are drawn at a weight of 2 and one orange at 3.2, thirteen in all: four spans and eight end uprights. Nothing is labelled, nothing is numbered and no line touches any edge - the margins are 150 pixels left, 190.67 pixels right, 130 pixels top and 130 pixels bottom - and the ink is centred on the page's own middle at y = 300. Nothing else on the page is orange.</desc>
+  <rect width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#0E1B2C" stroke-width="2" stroke-linecap="butt">
+    <line x1="178.73" y1="170" x2="997.06" y2="170"/>
+    <line x1="178.73" y1="158" x2="178.73" y2="182"/>
+    <line x1="997.06" y1="158" x2="997.06" y2="182"/>
+    <line x1="197.78" y1="260" x2="1009.33" y2="260"/>
+    <line x1="197.78" y1="248" x2="197.78" y2="272"/>
+    <line x1="1009.33" y1="248" x2="1009.33" y2="272"/>
+    <line x1="197.78" y1="350" x2="1004.81" y2="350"/>
+    <line x1="197.78" y1="338" x2="197.78" y2="362"/>
+    <line x1="1004.81" y1="338" x2="1004.81" y2="362"/>
+    <line x1="150" y1="440" x2="821.13" y2="440"/>
+    <line x1="150" y1="428" x2="150" y2="452"/>
+    <line x1="821.13" y1="428" x2="821.13" y2="452"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="3.2" stroke-linecap="butt">
+    <line x1="531.56" y1="130" x2="531.56" y2="470"/>
+  </g>
+</svg>
