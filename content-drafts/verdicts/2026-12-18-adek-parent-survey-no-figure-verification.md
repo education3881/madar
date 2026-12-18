@@ -137,10 +137,19 @@ The four Arabic-only tokens — 40, 41, 5, 6 — are each carried by the English
 
 ## What is NOT read, and is handed to a later row
 
-**An `og:title` truncation class, measured over all 343 and deliberately kept out of this body.** Of the 343,
-**75 serve an `og:title` that differs from their `<title>`**, 33 serve none at all, and **20 are truncations**
-in which the `og:title` is a strict prefix of the `<title>`. **Sixteen of the 20 cut at exactly a double
-quotation mark**, with the `og:title` ending in a space — the signature of an unescaped `"` terminating a
-`content="…"` attribute. **Eighteen of the 20 are Arabic.** That is a finding about the register's build
+**An `og:title` truncation class, measured over all 343 and deliberately kept out of this body.** Of the
+343, **314 serve a `<title>` and 33 serve no `og:title` at all. Of those that serve both, 89 disagree**, and
+**20 of the 89 are TRUNCATIONS** in which the `og:title` is a strict prefix of the `<title>`. **Sixteen of
+the 20 cut at exactly a double quotation mark and sixteen end in a space** — the signature of an unescaped
+`"` terminating a `content="…"` attribute. **Eighteen of the 20 are Arabic**, and the longest cut loses 78
+characters. **The four exceptions were read rather than assumed**: one cuts at an apostrophe, in
+`Abu Dhabi's Inclusive Initiative`, which is the same mechanism with the other quoting character, and three
+cut at no delimiter at all. **`twitter:title` equals `og:title` on 310 addresses and differs on NONE**, so
+whatever truncates one truncates both.
+
+*(This paragraph first said 75 disagree and was corrected inside the hour by re-deriving it from the same
+capture. The 75 was written from the shape of an earlier pass and not from the data — which is the fourth
+time in this run that a sentence announcing a count has been the thing miscounted, and the second time in
+this verdict's own subject matter.)* That is a finding about the register's build
 rather than about its parent survey, it needs its own structure, and under the 2026-12-01 rule a finding that
 needs its own structure is a new row and not a longer section.
