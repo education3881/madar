@@ -36,9 +36,9 @@ on all 343:
   whose two channels agree. **Every cut is a per-edition defect in a register that serves both editions of
   every one of these pages.**
 
-**The four exceptions were read rather than assumed:** one cuts at an apostrophe — `Abu Dhabi's Inclusive
-Initiative` — which is the same mechanism with the other quoting character; three cut at no delimiter at all,
-one of them mid-phrase.
+**The four exceptions were read rather than assumed, AND THE READING HAS SINCE BEEN CORRECTED BY A SECOND
+ONE** — see the amendment below, which was written an hour after this brief and which falsifies this
+paragraph's own account of them.
 
 ## Rulings
 
@@ -118,3 +118,48 @@ available. *A rail cap is a property of the board on the day, and so is a rail's
 **Ruling 1.** The sentence a reader will remember is the one about the quotation mark, and it is the sentence
 this brief forbids until the markup is read. Everything else in the piece is a count over a declared
 population and is cheap to re-derive.
+
+
+---
+
+## AMENDMENT, 2026-12-18, by the run that wrote this brief, an hour later
+
+**RULING 1's FETCH WAS RUN AT THIS CELL RATHER THAN DEFERRED, AND IT DID ITS JOB TWICE OVER.** Seven
+addresses, `http 200` on all seven. Recon:
+`content-drafts/recon/2026-12-18-ed10-row7-title-channel-markup-read.md`.
+
+**RULING 1 IS DISCHARGED FOR THE SIXTEEN AND THE MECHANISM IS NOW READ IN BYTES, AND IT IS BETTER THAN THE
+INFERENCE:** the same quotation mark is written `&quot;` inside the `<title>` element and left bare inside
+the `<meta content="…">` of the same document from the same build. **The page knows how to escape it, does
+it in the channel a browser puts in a tab, and does not do it in the channel a share card reads.** So the
+attribute closes at the first inner `"` and **any conforming parser must read the prefix** — this is what the
+bytes say, not one consumer being strict. The piece MAY now assert the mechanism for the quote cases, in
+these terms and with the escaping asymmetry as the point.
+
+**AND THE SAME FETCH FALSIFIED PART OF THE COUNT THIS BRIEF RESTS ON. THE FOUR EXCEPTIONS ARE NOT ONE CLASS,
+AND ONE OF THEM IS A DEFECT IN THIS DESK'S OWN INSTRUMENT.** The apostrophe case
+(`/en/Media-Centre/News/Students-of-Determination-Explore-Career-Pathways`) carries **the full string** in a
+well-formed attribute — an apostrophe inside a double-quoted attribute breaks nothing — so **the truncation
+is in the extractor that built the sweep's `head` dictionary and not in the register.** Two of the other
+three are real and have a **different cause**: a well-formed attribute carrying a genuinely shorter authored
+string, with nothing broken at all.
+
+**SO EVERY COUNT ABOVE IS PROVISIONAL AND RULING 5 IS PROMOTED TO A BLOCKING CONDITION.** The 89, the 20, the
+16, the 18 and the 78 must be re-derived by an extractor that cannot truncate, **over RAW MARKUP rather than
+over the `head` capture**. *The contamination runs in the direction that inflates the finding, and it has the
+same shape as the register's own defect, which is why no comparison of the two could see it.* **Cell 2 does
+not write a sentence carrying any of those five numbers until that pass is run**, and the pass needs the raw
+markup of all 343 addresses.
+
+**A NEW RULING, 11: WHILE CELL 2 HAS THE MARKUP, IT MEASURES `og:url` TOO.** Every one of the seven documents
+read carries an `og:url` that is not the address it was fetched from — **the language prefix absent, the
+hyphens turned into spaces, and a URL with spaces in it is not a URL** — seven of seven, both languages, news
+and About alike. **Seven is not a population and this is NOT yet part of this row.** The markup pass must
+fetch the 343 anyway, so scoping it costs nothing; if it is register-wide it is either this row's second
+finding or an eighth row, and **that is a decision for cell 3 and not for cell 2.**
+
+**A NEW RULING, 12: THE INSTRUMENT GETS A CONTROL THAT HAS TO FAIL.** Per #163 and the 2026-11-01 lesson, the
+replacement extractor is run against a hand-built document whose `og:title` contains an apostrophe, a bare
+`"`, an `&quot;` and a `&#39;` — and it must truncate at exactly one of the four. *An extractor that
+over-truncates reads exactly like a register that truncates, and this brief shipped for an hour asserting the
+second where the first was true.*
