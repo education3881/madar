@@ -163,3 +163,69 @@ replacement extractor is run against a hand-built document whose `og:title` cont
 `"`, an `&quot;` and a `&#39;` — and it must truncate at exactly one of the four. *An extractor that
 over-truncates reads exactly like a register that truncates, and this brief shipped for an hour asserting the
 second where the first was true.*
+
+
+---
+
+## AMENDMENT, 2026-12-19, by the first content run of the Dubai day, at cell 2
+
+**THE BLOCKING CONDITION IS DISCHARGED AND EVERY ONE OF THE FIVE PROVISIONAL FIGURES MOVED.** The third full
+markup sweep was run — 343 distinct addresses off the index, one request each, http 200 on 343 of 343, read
+in raw markup — and then **run a SECOND time the same day as a reproduction control, which reproduced all
+nine counts exactly.** Pass:
+`content-drafts/recon/2026-12-19-ed10-row7-343-raw-markup-pass.md`.
+
+| figure | this brief | re-derived |
+|---|---|---|
+| serve no `og:title` | 33 | **31** |
+| disagree | 89 | **90** |
+| truncations | 20 | **21** |
+| cut at a double quotation mark | 16 of 20 | **18 of 21** |
+| `og:title` ends in a space | 16 of 20 | **16 of 21** |
+| Arabic / English | 18 / 2 | **20 / 1** |
+| longest cut | 78 characters | **103 characters** |
+
+**THE POPULATION ITSELF WAS WRONG IN A WAY THREE ARTEFACTS OF THIS EDITION SHARE: the index declares 347
+`<loc>` entries and names 343 distinct addresses**, the surplus being two news items each declared twice in
+both editions. Every count stands over the 343 distinct, and the body says so.
+
+**THE CONTAMINATION RAN IN BOTH DIRECTIONS AND THE 12-18 RECON PREDICTED ONLY ONE.** It said the bad capture
+*inflates the finding*, and it did — the apostrophe case is correctly gone. **It also HID a real case**: the
+truncations go UP by one and the longest cut up by 25 characters, because the broken extractor shortened the
+`<title>` channel as well as the `og:title` one and so destroyed the prefix relation it existed to detect.
+*An instrument that damages both operands of a comparison does not bias it; it removes it and leaves a
+residue that reads like a measurement.*
+
+**RULING 4's ASSERTABLE SENTENCE SURVIVES AND THIS BRIEF'S STRONGER PROSE DOES NOT.** *Zero of the
+twenty-one have a twin that truncates* is true. *All 18 Arabic truncations have an English twin whose
+`og:title` equals its `<title>` exactly* is **false of six of them**: 15 twins agree exactly, 6 disagree
+without either channel being a prefix of the other. *The brief wrote both forms and made the weaker one the
+ruling; the ruling was right and the prose was wrong.*
+
+**RULING 1's MECHANISM IS NOW READ IN BYTES ON EIGHTEEN OF EIGHTEEN** rather than on four, with the same
+result on every one, and `twitter:title` cut exactly as `og:title` is on all of them.
+
+**AND THE PIECE HAS A FACT THE BRIEF DID NOT KNOW: TWO OF THE TWENTY-ONE DO NOT TRUNCATE, THEY ERASE.** On
+`/ar-AE/Media-Centre/News/Abu-Dhabi-Education-Landscape-Expands` and
+`/ar-AE/Media-Centre/News/Interactive-Experiences-at-the-Abu-Dhabi-International-Book-Fair` the headline
+OPENS with the quotation mark, so the attribute's value is the empty string and a share card is handed no
+headline at all. They are the −103 and the −91, the two largest losses, and **the quoted phrase in both is
+the department's own name.** The title moved to name them.
+
+**RULING 11 IS MEASURED AND LEFT UNDECIDED, EXACTLY AS IT INSTRUCTS.** `og:url` is served on 312 of the 343
+and **equals the address it was fetched from on ZERO of the 312**; all 312 drop the language prefix and 300
+contain a space. Seven of seven has become 312 of 312, so the class is register-wide. **The draft carries no
+sentence about it. Cell 3 decides whether it is this row's second finding or an eighth row.**
+
+**RAILS RE-DERIVED FROM DISK AT CELL 2, AND THE BOARD MOVED IN THIS ROW'S FAVOUR.** This brief named panama,
+yemen and poland, each with one free slot. Re-counted today over 79 approved pieces with every held row's
+claims subtracted, **47 are at the cap** and the aptest target on the board is one that did not exist when
+this brief was written: **`2026-12-11-colombia-icfes-four-calendars-no-fonts`, shipped by THIS RUN hours
+earlier, room 2 and ZERO claimants.** A register's own documents failing the reader they are for, beside a
+register's own metadata doing the same. With `2026-12-14-panama-five-numbers-read-as-zero`, also at zero
+claimants, the draft carries **two** rails against the gate's minimum of one. **Gaza is declined for the
+fourth time with the same stated reason** — it is this edition's last slack — **and indonesia, nz-ncea,
+poland and yemen are declined on APTNESS with room in them**, which is a decline of the costly kind and is
+recorded as one; no held row needs those four slots, so nothing is stranded by it. *The brief's own closing
+note said cell 8 should revisit this because a rail written later can be apt rather than merely available.
+Cell 2 did not have to wait: the run that drafted this row had shipped its aptest target the same morning.*
