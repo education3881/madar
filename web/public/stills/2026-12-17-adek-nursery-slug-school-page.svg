@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink. Four short horizontal rules stand at one common height, in two pairs: two rules close together on the left, a wide clear band of page, then two rules close together on the right. Each rule is one published document, and the two rules of a pair are the two language editions of one address. Hanging down from every rule are short uprights, one for each element of that document's head that names the document's own subject. Three of the four rules carry four uprights each and carry nothing above them at all. The first rule on the left carries only three below it, and above that same rule stand two more uprights in warm kiln-orange, rising where all the others hang: two elements of one document's head that name a different article. The orange pair is the only thing on the page that goes upward and the only thing that is not ink. Nothing is labelled, nothing is numbered, no line touches any edge, no length on the page stands for a quantity, and nothing crosses the band between the pairs.">
+  <desc>A paper-cream page in ink. FOUR SHORT HORIZONTAL RULES, EVERY ONE 160 PIXELS LONG, STAND AT ONE COMMON HEIGHT, y = 300, IN TWO PAIRS: x = 150 to 310 and x = 350 to 510 on the left, then x = 690 to 850 and x = 890 to 1050 on the right. The gap inside each pair is 40 pixels and THE CLEAR BAND BETWEEN THE PAIRS IS 180 PIXELS, from x = 510 to x = 690, and nothing crosses it at any height. Each rule is one published document and the two rules of a pair are the two language editions of one address. HANGING DOWN FROM EVERY RULE, AT A PITCH OF 40 PIXELS AND CENTRED ON THAT RULE'S OWN MIDPOINT, ARE SHORT UPRIGHTS 120 PIXELS LONG RUNNING FROM y = 300 TO y = 420 — one for each element of that document's head that names the document's own subject. THREE OF THE FOUR RULES CARRY FOUR EACH: at x = 370, 410, 450 and 490; at x = 710, 750, 790 and 830; and at x = 910, 950, 990 and 1030. THE FIRST RULE ON THE LEFT CARRIES ONLY THREE, at x = 190, 230 and 270. ABOVE THAT SAME FIRST RULE, AND NOWHERE ELSE ON THE PAGE, STAND TWO UPRIGHTS IN WARM KILN-ORANGE AT A WEIGHT OF 3.2, at x = 210 and x = 250, each 120 PIXELS LONG RUNNING UPWARD FROM y = 300 TO y = 180 — two elements of one document's head that name a different article. THEY ARE THE ONLY MARKS ON THE PAGE THAT GO UPWARD AND THE ONLY MARKS THAT ARE NOT INK, and that single reversal is the whole finding. Twenty-one lines are drawn in all, nineteen of them in ink at a weight of 2 and two in orange at 3.2. FOUR of the twenty-one are the rules and THE OTHER SEVENTEEN ARE THE UPRIGHTS - fifteen in ink hanging down and two in orange rising up. No length on this page stands for a quantity: all four rules are equal at 160 and all seventeen uprights are equal at 120, so the page states only which way a mark points and how many point that way. Nothing is labelled, nothing is numbered and no line touches any edge — the margins are 150 pixels left, 150 pixels right, 180 pixels top and 180 pixels bottom, and the ink is centred on the page's own middle at y = 300. Nothing else on the page is orange.</desc>
+  <rect width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#0E1B2C" stroke-width="2" stroke-linecap="butt">
+    <line x1="150" y1="300" x2="310" y2="300"/>
+    <line x1="190" y1="300" x2="190" y2="420"/>
+    <line x1="230" y1="300" x2="230" y2="420"/>
+    <line x1="270" y1="300" x2="270" y2="420"/>
+    <line x1="350" y1="300" x2="510" y2="300"/>
+    <line x1="370" y1="300" x2="370" y2="420"/>
+    <line x1="410" y1="300" x2="410" y2="420"/>
+    <line x1="450" y1="300" x2="450" y2="420"/>
+    <line x1="490" y1="300" x2="490" y2="420"/>
+    <line x1="690" y1="300" x2="850" y2="300"/>
+    <line x1="710" y1="300" x2="710" y2="420"/>
+    <line x1="750" y1="300" x2="750" y2="420"/>
+    <line x1="790" y1="300" x2="790" y2="420"/>
+    <line x1="830" y1="300" x2="830" y2="420"/>
+    <line x1="890" y1="300" x2="1050" y2="300"/>
+    <line x1="910" y1="300" x2="910" y2="420"/>
+    <line x1="950" y1="300" x2="950" y2="420"/>
+    <line x1="990" y1="300" x2="990" y2="420"/>
+    <line x1="1030" y1="300" x2="1030" y2="420"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="3.2" stroke-linecap="butt">
+    <line x1="210" y1="300" x2="210" y2="180"/>
+    <line x1="250" y1="300" x2="250" y2="180"/>
+  </g>
+</svg>
