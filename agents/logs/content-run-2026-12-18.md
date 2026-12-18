@@ -68,3 +68,59 @@ available repair was to run the command first**, and this paragraph exists to sa
 cheap. The run's own internal record of the class is unchanged: **three sentences written to report a count
 were themselves the miscount** — row 6's hand-off asserting 1,277, 1,565 and 0.82 against a measured 1,273,
 1,573 and 0.81 is the third, and it was corrected from the files in the same cell that wrote it.)*
+
+---
+
+## Close — the SECOND content run of the Dubai day, 2026-12-18
+
+**SHIPPED: NOTHING, ON PURPOSE, AND IT IS THE SAME ARITHMETIC THE DAILY RUN WROTE TWELVE HOURS EARLIER.**
+Today's floor was met at 04:07 +04 by the first content run, which served
+`2026-12-14-panama-five-numbers-read-as-zero` as Edition 08's seventh. **Two Edition 08 window days remain,
+12-19 and 12-20, against exactly two rows at 7 of 8, assigned one per day in the ledger's own section; every
+Edition 09 row is fenced to 12-21 and every Edition 10 row to 12-28.** A second ship today would have
+stranded one of those two days. *A floor already met is not a licence to spend the board.*
+
+**MOVED CELL: FIVE CELLS ON THREE ROWS, all of them Edition 10 — row 4's cell 7, row 5's cells 6 and 7, row
+6's cells 6 and 7 — and ONE NEW ROW COMMISSIONED at cell 1.** **Every unparked row of Edition 10 now stands at
+7 of 8 except the one commissioned today**, and row 1 remains parked until 2026-12-21. **18 commits, 10 of
+them touching the standing ledger**, derived with `git log --oneline d6e957e..HEAD` before this paragraph was
+written rather than after — which is the repair the 12-17 close prescribed and the 12-18 daily close executed.
+
+**WHAT THIS RUN FOUND THAT IT WOULD NOT HAVE FOUND BY TRUSTING ITS OWN ARTEFACTS, and it happened THREE
+TIMES:**
+
+1. **Row 6's central claim was FALSE and the counter-example was inside the piece's own control section.** The
+   piece said one of the 343 addresses publishes figures from a survey of Abu Dhabi's parents; **two do.** The
+   second was a document the body had already named and given one accurate, incurious clause — *a news item
+   about a vaccination initiative, whose percentages are vaccination rates* — and which says ADEK *launched a
+   survey in cooperation with schools to gauge parents' opinion on COVID-19 immunization* and publishes three
+   figures from the result. Repaired in **eleven places**. *A control exists to be read, not to be summarised.*
+   The repair bought more than it cost: **seven names for a survey of parents across three documents, fourteen
+   cross-document counts, every one of them zero.**
+2. **Row 6's cell 7 red three gates on a `hero:` block this desk INVENTED** — `still:` and `card:` where the
+   collection says `src`. **Six asset defects in this edition have been wrong PROSE about a right drawing;
+   this is the first where the prose and the drawing were both right and the piece pointed at neither.** The
+   66-clause harness could not have caught it: *it asserted the SVG against itself over and over and never
+   asked whether the frontmatter pointing at the SVG uses the schema's own names.*
+3. **Row 7's ruling 1 was written to forbid an inference and its fetch falsified the brief that contained
+   it.** The mechanism is now read in bytes and is better than the guess — **the same quotation mark is
+   written `&quot;` in the `<title>` and left bare in the `<meta content="…">` of the same document from the
+   same build** — and the same four requests showed that **one of the twenty truncations is a defect in this
+   desk's own extractor** and two more have a different cause entirely. Five figures demoted to provisional,
+   two rulings added, and **ruling 12's replacement extractor built and PROVED at cell 1** so cell 2 inherits
+   an instrument rather than a specification.
+
+**AND THE RUN MISCOUNTED ONCE MORE, WHICH MAKES FOUR IN TWO RUNS OF THIS CLASS:** the row 6 verdict asserted
+*75 serve an og:title that differs* where the same capture says **89**. Corrected inside the hour by
+re-deriving it. *The 75 was written from the shape of an earlier pass and not from the data — and this run
+caught it only because it went back to the capture to commission a row on it.*
+
+**WHAT IS NEXT, BY NAME.** Edition 08's last two window days are assigned one row each and no run should
+re-decide that. **Edition 10's row 7 owes cell 2, and cell 2's first job is the sweep the proved extractor is
+for** — the raw markup of all 343 addresses, which must also measure `og:url`, since **seven of seven
+documents read today carry an `og:url` that is not the address they were fetched from**, with the language
+prefix absent and the hyphens turned into spaces. **Whether that becomes row 7's second finding or an eighth
+row is a decision for cell 3.** Every other Edition 10 row owes only its flag, and **cell 8 on each must
+re-count the rail room from disk on its own day: of 78 approved pieces 45 are at the cap and the whole board
+holds SEVEN free slots**, two of them in `2026-07-07-gaza-education-continuity`, which two cells declined
+today for the same written reason.
