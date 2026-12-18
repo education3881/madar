@@ -78,3 +78,50 @@ did not retain `og:url`, so the only honest statement today is *seven of seven r
 is not a population. **It is a candidate for an eighth Edition 10 row, or for row 7 to absorb if cell 2's
 markup pass measures it over the 343 at the same time** — which costs nothing extra, since that pass must
 fetch the markup anyway.
+
+---
+
+## Ruling 12 satisfied at this cell: the replacement extractor, built and PROVED
+
+Cell 2 inherits an instrument rather than a specification. It reads raw markup and finds an attribute's own
+closing quote by the rule a conforming parser uses — the first matching quote after the opening one — then
+unescapes entities. **It does NOT strip**, because a trailing space in a truncated value is evidence of where
+the cut fell.
+
+```python
+import re, html
+
+META = re.compile(r'<meta\b([^>]*?)/?>', re.I | re.S)
+ATTR = re.compile(r'([a-zA-Z:_-]+)\s*=\s*(["\'])(.*?)\2', re.S)
+TITLE = re.compile(r'<title[^>]*>(.*?)</title>', re.I | re.S)
+
+
+def channels(markup):
+    out = {}
+    m = TITLE.search(markup)
+    if m:
+        out['title'] = html.unescape(m.group(1))
+    for mm in META.finditer(markup):
+        attrs = {a.group(1).lower(): a.group(3) for a in ATTR.finditer(mm.group(1))}
+        key = attrs.get('property') or attrs.get('name')
+        if key in ('og:title', 'twitter:title') and 'content' in attrs:
+            out.setdefault(key, html.unescape(attrs['content']))
+    return out
+```
+
+**THE CONTROL HAS TO FAIL AND IT DOES, ON EXACTLY ONE OF FOUR QUOTING CASES IN ONE HAND-BUILT DOCUMENT:**
+
+| case | `og:title` read | verdict |
+|---|---|---|
+| plain value, nothing quoted | whole | silent |
+| `Abu Dhabi's Inclusive Initiative` — apostrophe in a double-quoted attribute | **whole** | silent — *and the 12-18 sweep truncated here* |
+| `A &quot;quoted&quot; name` — escaped properly | whole, unescaped to `A "quoted" name` | silent |
+| `A "quoted" name left bare` | **`'A '`** | **BITES** — the register's own defect, trailing space intact |
+
+**One of four truncates and it is the one the bytes require.** *A bite aimed at the real published defect is
+the only one that tells you where the limb's edge actually is.*
+
+**Run against the seven captured documents it reproduces the defect on the four quote cases with the trailing
+space preserved, returns the FULL string for the apostrophe case — confirming the artefact above — and shows
+the two authored-short cases as what they are.** On every one of the seven, `twitter:title` is cut exactly as
+`og:title` is.
