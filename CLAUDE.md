@@ -431,8 +431,27 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-10-costa-rica-twenty-two-series-seven-last-years` on 2026-12-17** — **EDITION 08's SIXTH, WHICH IS
-   THE FOUNDER DIRECTIVE'S FLOOR OF SIX REACHED WITH THREE DAYS OF WINDOW LEFT** — flipped at `6bdc030` by the
+   `2026-12-14-panama-five-numbers-read-as-zero` on 2026-12-18** — **EDITION 08's SEVENTH, WHICH IS THE
+   DIRECTIVE'S TARGET OF SEVEN REACHED ON THE FIRST OF THE THREE DAYS THE 12-17 DAILY RUN ASSIGNED** — flipped
+   at `4c0592f` by the FIRST CONTENT RUN OF THE DUBAI DAY, which closed at 04:07 +04, derived with the
+   prescribed form and its control: `--date=short-local` returns **2026-12-18** and the same command without
+   `-local` returns **2026-12-17**. **THE ELEVENTH TWO-CLOCK SHIP.** *It executed the assignment the 12-17
+   daily run wrote into the ledger rather than re-deciding it — Panama on the 18th, Colombia on the 19th, the
+   Dominican Republic on the 20th — which is the cheapest coordination this operation has, and the second
+   consecutive edition in which a held row's ship date was decided by the run BEFORE the one that shipped it.*
+   **AND THE 2026-12-18 DAILY RUN THEN SHIPPED NOTHING EITHER, ON THE SAME ARITHMETIC ONE DAY ON:** two window
+   days remain, two rows stand at 7 of 8 and hold them, and every Edition 09 row is still fenced to 12-21 and
+   every Edition 10 row to 12-28 — so it spent its content time on Edition 10's DEPTH, closing the three cells
+   the morning content run had handed up by name (row 4's cell 6, row 5's cell 5, row 6's cell 5) and leaving
+   the board exactly as deep as it found it. *(This clause named
+   `2026-12-10-costa-rica-twenty-two-series-seven-last-years` on 2026-12-17, **Edition 08's SIXTH and the
+   directive's floor of six reached with three days of window left**, flipped at `6bdc030` by the second content
+   run of the 2026-12-16 UTC day — **the TENTH two-clock ship and the fourth a run CHOSE rather than
+   discovered** — until the 2026-12-18 daily run, and the superseded reading is correct as history. **It went
+   stale at 03:5x Dubai and was corrected at 16:0x by a different run of the same day**, because the content
+   run that shipped Panama moved the ledger's own rows and not the sentence in the one file every run reads
+   first: #144's shape again, and the maintenance rule below names exactly this half of this sentence.)* The
+   superseded derivation detail follows and is correct as history: Costa Rica was flipped at `6bdc030` by the
    second content run of the 2026-12-16 UTC day, derived with the prescribed form
    (`TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short-local`) and NOT from `date:`, which
    reads 2026-12-10. **THE TENTH TWO-CLOCK SHIP, and the fourth a run CHOSE rather than discovered:** the same
