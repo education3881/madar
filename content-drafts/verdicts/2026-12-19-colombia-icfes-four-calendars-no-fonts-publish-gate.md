@@ -235,3 +235,25 @@ and does not, paid as a register row and handed to the quality function rather t
 *Nine of the last ten cell 8s on this board found something by LOOKING. This one found two, and neither was
 in a body: one was in an annotation audited clean three cells earlier, and one was in the instrument doing
 the auditing.*
+
+---
+
+## 7. The ship date, derived after the fact with its control
+
+**THE TWELFTH TWO-CLOCK SHIP, AND THE SECOND IN TWO DAYS.** The flag commit `79e02a1` landed at
+**2026-12-18 23:22:32 +0000 = 2026-12-19 03:22 +04**, so the two clocks name two different days and the
+published date is the Dubai one:
+
+```
+TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short-local  ->  2026-12-19
+TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short        ->  2026-12-18   (control)
+```
+
+The control is what makes the first line evidence rather than assertion: `--date=short` ignores `TZ` and
+renders the author's stored offset, so the flag is doing the work and not the environment. The `date:`
+field reads 2026-12-11 and is not the ship date, per the rule in `CLAUDE.md`.
+
+**This run opened at 23:05:09Z, five minutes into the Dubai day, so there was no choice to make** — unlike
+the 12-12 China flip, which opened fifteen minutes BEFORE Dubai midnight and held its flag across it on
+purpose. *A run that opens just after midnight in the operation's calendar inherits the day; a run that
+opens just before it has to decide. This one inherited.*
