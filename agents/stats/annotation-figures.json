@@ -11790,6 +11790,61 @@
       "slug": "2026-12-17-adek-nursery-slug-school-page",
       "token": "60",
       "provenance": "TRACED 2026-12-18 at cell 7, and it is the ONE row of this piece's twelve that IS a figure about education provision: it is the register's own count in '60+ camps across Abu Dhabi, Al Ain and Al Dhafra to offer students engaging and enriching experiences during the summer break', quoted verbatim in English inside the ARABIC annotation of the School Break Camps article (https://www.adek.gov.ae/en/Media-Centre/News/ADEKs-School-Break-Camps-Return-this-Summer-to-Inspire-Young-Minds) and read in served text on 2026-12-17. It owes a row in the Arabic edition only: the English body carries the same quoted clause in its own prose, so on the English side the token is in body and nothing is owed. That asymmetry is #42 on a figure - prose in one edition and a citation in the other - and the remedy here is a provenance row rather than a sentence, because the Arabic body does not lean on the count and padding it to carry one would be translating rather than composing."
+    },
+    {
+      "slug": "2026-12-17-adek-index-two-clocks-one-register",
+      "token": "128,054",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education: it is a byte length curl transferred when this desk fetched the English edition of https://www.adek.gov.ae/en/About/Our-Leadership on 2026-12-18, recorded in the annotation beside the document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body."
+    },
+    {
+      "slug": "2026-12-17-adek-index-two-clocks-one-register",
+      "token": "129,695",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education: it is a byte length curl transferred when this desk fetched the Arabic edition of that same leadership page, https://www.adek.gov.ae/ar-AE/About/Our-Leadership, on 2026-12-18, recorded in the annotation beside the document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body."
+    },
+    {
+      "slug": "2026-12-17-adek-index-two-clocks-one-register",
+      "token": "146,969",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education: it is a byte length this desk measured for https://www.adek.gov.ae/en/ - one of THREE values that page served across eighteen readings on 2026-12-17 and 2026-12-18, and the only one of the three not returned at the Verifier's cell, recorded in the annotation beside the document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body."
+    },
+    {
+      "slug": "2026-12-17-adek-index-two-clocks-one-register",
+      "token": "146,971",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education: it is a byte length this desk measured for https://www.adek.gov.ae/en/ at the Editor's cell on 2026-12-17 and again once at the Verifier's cell on 2026-12-18 - one of the three values that page serves, recorded in the annotation beside the document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body."
+    },
+    {
+      "slug": "2026-12-17-adek-index-two-clocks-one-register",
+      "token": "146,972",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education: it is a byte length this desk measured for https://www.adek.gov.ae/en/ on ten of the Verifier's eleven readings on 2026-12-18 - the commonest of the three values that page serves, recorded in the annotation beside the document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body."
+    },
+    {
+      "slug": "2026-12-17-adek-index-two-clocks-one-register",
+      "token": "152,250",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education: it is a byte length this desk measured for https://www.adek.gov.ae/ar-AE/ - the lowest of three values that page served across eighteen readings, two of them two seconds apart, recorded in the annotation beside the document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body."
+    },
+    {
+      "slug": "2026-12-17-adek-index-two-clocks-one-register",
+      "token": "152,252",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education: it is a byte length this desk measured for https://www.adek.gov.ae/ar-AE/ at the Editor's cell on 2026-12-17 - one of the three values that page serves, recorded in the annotation beside the document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body."
+    },
+    {
+      "slug": "2026-12-17-adek-index-two-clocks-one-register",
+      "token": "152,253",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education: it is a byte length this desk measured for https://www.adek.gov.ae/ar-AE/ on most of the Verifier's eleven readings on 2026-12-18 - the highest of the three values that page serves, recorded in the annotation beside the document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body."
+    },
+    {
+      "slug": "2026-12-17-adek-index-two-clocks-one-register",
+      "token": "3,497",
+      "provenance": "TRACED 2026-12-18 at the Verifier's cell. Not a figure about education and not a figure any register prints: it is the number of characters of SERVED TEXT in https://www.adek.gov.ae/ar-AE/ after script, style, comment and tag content were removed by an instrument written at that cell, and it is quoted in the annotation for one reason only - it is IDENTICAL across two fetches taken two seconds apart whose byte lengths differ, which is the whole proof that the byte variation changes nothing a reader reads. Measured by this desk, so it is in no body as a figure of the register's."
+    },
+    {
+      "slug": "2026-12-17-adek-index-two-clocks-one-register",
+      "token": "531",
+      "provenance": "TRACED 2026-12-18 at the Verifier's cell. Not a figure about education: it is the number of `class` attributes in the raw markup of https://www.adek.gov.ae/ar-AE/, counted by this desk as the denominator for the three whose trailing space toggles between requests. It is the population of a measurement this desk made and not a quantity the register states."
+    },
+    {
+      "slug": "2026-12-17-adek-index-two-clocks-one-register",
+      "token": "86",
+      "provenance": "TRACED 2026-12-18 at cell 7, and it is NOT A QUANTITY AT ALL: it is this publication's own ruling number, `#86`, cited in the annotation where the Arabic honorific asymmetry is recorded. It is billed only because the character before the digits is a `#` rather than a letter, which puts it inside #114's digit boundary - licence a3's class, after the Fe y Alegria `#777`, this edition's row 3 tatweel codepoint `0640` and row 2's TCP port `443`. Fourth instance in this corpus and the second that is a ruling number."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
