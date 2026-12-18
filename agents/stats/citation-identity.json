@@ -16360,6 +16360,375 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.icfes.gov.co/",
+   "pieces": [
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:en",
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:10890",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "occurs ELEVEN times and",
+     "verdict": "absent"
+    },
+    {
+     "token": "WordPress 7.1.5",
+     "verdict": "absent"
+    },
+    {
+     "token": "a bare curl/8.5.0 user agent is served 4,940 bytes instead, so the figures above belong to a browser-shaped request",
+     "verdict": "absent"
+    },
+    {
+     "token": "يظهر إحدى عشرةَ مرّةً و",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://www.icfes.gov.co/evaluaciones-icfes/cronograma-de-evaluaciones/",
+   "pieces": [
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:en",
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:6131",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Cronograma de Evaluaciones",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Examen Saber TyT",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Examen Saber Pro",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "elementor-widget-theme-post-content",
+     "verdict": "absent"
+    },
+    {
+     "token": "monthNamesShort",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.icfes.gov.co/evaluaciones-icfes/resultados/",
+   "pieces": [
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:en",
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:7148",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "https://www.icfes.gov.co/resultados/",
+     "verdict": "absent"
+    },
+    {
+     "token": "location: https://www.icfes.gov.co/evaluaciones-icfes/resultados/",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://www.icfes.gov.co/icfes-publica-calendario-de-pruebas-de-estado-para-2027/",
+   "pieces": [
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:en",
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:11171",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Icfes publica calendario de pruebas de Estado para 2027",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "WordPress 7.1.5",
+     "verdict": "absent"
+    },
+    {
+     "token": "Para mayor informacion",
+     "verdict": "absent"
+    },
+    {
+     "token": "the end of the element closing the last dated sentence",
+     "verdict": "absent"
+    },
+    {
+     "token": "article:published_time",
+     "verdict": "absent"
+    },
+    {
+     "token": "article:modified_time",
+     "verdict": "absent"
+    },
+    {
+     "token": "archived_snapshots",
+     "verdict": "absent"
+    },
+    {
+     "token": "los calendarios de las cuatro pruebas de Estado que aplicará la Entidad durante todo 2027",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Bogotá, 23 de noviembre de 2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "domingo 18 de abril",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "martes, 1° de diciembre",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "lunes 7 de diciembre",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "que se realizarán en sitio de aplicación, el domingo 18 de abril de 2026, bajo la modalidad lápiz y papel",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "el domingo 18 de abril de 2027",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "En el Icfes, iniciamos el proceso de transformación de la evaluación, publicando oportunamente los calendarios de las di",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "la Directora General (e) del Icfes, Maribel Castro Flórez",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "viernes 18 de febrero de 2028",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "martes 1° de diciembre",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "ul > li > em > u",
+     "verdict": "absent"
+    },
+    {
+     "token": "domingo 22 de agosto",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "El Instituto Colombiano para la Evaluación de la Educación &#8211; Icfes, publicó en su página web",
+     "verdict": "absent"
+    },
+    {
+     "token": "sostuvo la Directora General (e)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "strong-u-Saber Pro y TyT primer semestre 202-/u-/strong-strong-7-/strong",
+     "verdict": "absent"
+    },
+    {
+     "token": "og:description",
+     "verdict": "absent"
+    },
+    {
+     "token": "meta name=description",
+     "verdict": "absent"
+    },
+    {
+     "token": "نهايةَ العنصر الذي يُغلق آخرَ جملةٍ مؤرَّخة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "مأخوذًا على نطاق المتن",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.icfes.gov.co/wp-content/uploads/2026/11/V1_2027_Calendario11A.pdf",
+   "pieces": [
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:en",
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://www.icfes.gov.co/wp-content/uploads/2026/11/V1_2027_Calendario11B.pdf",
+   "pieces": [
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:en",
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://www.icfes.gov.co/wp-content/uploads/2026/11/V1_2027_CalendarioTyT1erSem.pdf",
+   "pieces": [
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:en",
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://www.icfes.gov.co/wp-content/uploads/2026/11/V1_2027_CalendarioTyT2doSem.pdf",
+   "pieces": [
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:en",
+    "2026-12-11-colombia-icfes-four-calendars-no-fonts:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
    "url": "https://www.iicba.unesco.org/en/zambia",
    "pieces": [
     "2026-08-25-zambia-free-education-act:en",

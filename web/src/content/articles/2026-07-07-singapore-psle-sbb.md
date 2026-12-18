@@ -14,6 +14,7 @@ related:
   - 2026-07-07-india-parakh-hpc
   - 2026-09-19-egypt-baccalaureate-published-first
   - 2026-12-08-china-ai-literacy-framework-two-warnings
+  - 2026-12-11-colombia-icfes-four-calendars-no-fonts
 contains_composites: false
 arabicVersion: 2026-07-07-singapore-psle-sbb
 sources:

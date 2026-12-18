@@ -11910,6 +11910,466 @@
       "slug": "2026-12-17-adek-parent-survey-no-figure",
       "token": "130,334",
       "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of the English edition of /en/Media-Centre/News/ADEK-Introduces-First-ever-National-Identity-Mark-for-Abu-Dhabi-Private-Schools, read at this desk on 2026-12-18 in the sweep of all 343 declared addresses. It is the document the proximity control's fifth answer points at, and the annotation cites it to establish that the string 90 does not occur in it; the body carries the finding and not the byte count."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "200",
+      "provenance": "Not a quantity about the world: it is apparatus. The HTTP status the three Icfes HTML registers answered at this desk, written as 'http 200' in the first, second, third and eighth source entries. A status code, not a count."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "513,908",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of the front page https://www.icfes.gov.co/ on the reading that declares 'WordPress 7.2', one of six readings taken at this desk on 2026-12-11. The body reports that the page cannot be identified by its bytes; it does not print this length."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "513,563",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of the same front page on the reading that declares 'WordPress 7.1.5', five of the six readings of 2026-12-11 and also the length served to a request with no User-Agent header at all on 2026-12-12."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "3.6.0",
+      "provenance": "Not a quantity about the world: it is apparatus. The jquery-migrate version string ver=3.6.0 loaded by the 'WordPress 7.2' reading of the front page, read in that reading's own markup at this desk on 2026-12-11. It is the evidence that two back ends answer one address; it is a software version, not a measurement."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "3.4.1",
+      "provenance": "Not a quantity about the world: it is apparatus. The jquery-migrate version string ver=3.4.1 loaded by the 'WordPress 7.1.5' reading of the same page, read in the same sweep. The pair 3.6.0 / 3.4.1 is what makes the two-back-end mapping exact over all six readings."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "13,740",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The LOWER bound of the front page's served-text character count under the six normalisations declared at the Verifier's cell on 2026-12-12. The body prints the figure this desk's own ruler returns, 13,756, and the band is recorded so that a differently-routed reader can see the figure is inside it."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "13,834",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The UPPER bound of that same band for the front page, from the same six normalisations."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "13,811",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The LOWER bound of the notice's served-text character count under the same six normalisations. The body prints 13,828 for the notice."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "13,918",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The UPPER bound of that band for the notice."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "7,394",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The LOWER bound of the cronograma page's served-text character count under the same six normalisations. The body prints 7,406 for that page."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "7,478",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The UPPER bound of that band for the cronograma page."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "7,290",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The LOWER bound of the notice's BODY REGION character count under the same six normalisations. The body prints 7,326 for the region."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "7,334",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The UPPER bound of that band for the body region."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "16",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. One of the four consistent offsets between this desk's own ruler and the six declared normalisations, written in the first source entry as '+16, +17, +12 and +12'. The +16 is the front page's. It is a property of two rulers, not of Colombia."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "17",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The second of those four offsets, the notice's +17, from the same measurement."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "8.5.0",
+      "provenance": "Not a quantity about the world: it is apparatus. The version in the user-agent string 'curl/8.5.0', named because the entry records which agent each reading was taken under. A client version, not a figure."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "4,940",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. THE WITHDRAWN FIGURE, kept in the annotation because the correction is published rather than silently applied. This entry once read that a bare 'curl/8.5.0' is served 4,940 bytes; seven readings on 2026-12-12 served the whole page under that agent and under none, so the 4,940 is recorded as a transient refusal and not as a property of the request."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "273,511",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of the notice https://www.icfes.gov.co/icfes-publica-calendario-de-pruebas-de-estado-para-2027/ on the 'WordPress 7.2' back end, four of six readings on 2026-12-11, and the length that back end served to a bare 'curl/8.5.0' on 2026-12-12."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "273,134",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of the same notice on the 'WordPress 7.1.5' back end, two of six readings on 2026-12-11, and the first reading of that day."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "25",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The number of 'p' elements in the notice's declared body region, all 25 non-empty, re-measured at the Editor's cell on 2026-12-12 and reproducing. The same token also stands for the 25 '/XObject' entries declared by each of the four calendar PDFs. Neither is a figure about education: one counts paragraphs and the other counts graphics resources."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "7,326",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The characters of served text in the notice's declared body region, measured with the ruler declared in the first source entry and re-measured at the Editor's cell. The body carries the claim counts taken over that region; it does not print the character total."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "6,839",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The characters in the SHORTER region the entry's first draft named but did not measure - 23 'p' elements, two paragraphs less. Recorded because the correction of 2026-12-12 moved the region's NAME and not its figures, and the superseded reading is published rather than deleted."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "09",
+      "provenance": "Not a quantity about the world: it is apparatus. A fragment of the notice's own 'article:published_time', 2026-11-23T07:09:51+00:00: the minutes of that timestamp, read in the page's meta on 2026-12-12 at the Verifier's cell. Licence (a) strips the ISO date and leaves the clock behind it."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "51",
+      "provenance": "Not a quantity about the world: it is apparatus. The seconds of that same published_time timestamp, 2026-11-23T07:09:51+00:00."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "46",
+      "provenance": "Not a quantity about the world: it is apparatus. The seconds of the notice's 'article:modified_time', 2026-12-04T21:13:46+00:00 - the clock that establishes every quoted span is the 4 December state of a 23 November notice."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "8211",
+      "provenance": "Not a quantity about the world: it is apparatus. NOT A QUANTITY. It is the numeric character reference &#8211; for the EN DASH, quoted from the notice's raw bytes 'Educacion &#8211; Icfes' to show that the separator in the agency's own expansion of its acronym is the register's en dash and not this house's em dash."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "494,439",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of https://www.icfes.gov.co/evaluaciones-icfes/cronograma-de-evaluaciones/ on two consecutive readings at this desk on 2026-12-11."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "7,406",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The characters of served text of that cronograma page, measured over the whole page with the ruler declared in the first source entry. The body cites the page for three counts and one absence; this total is the size of the document those counts were taken over."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "494,818",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of the same cronograma page at the Verifier's cell on 2026-12-12 - the second length, which is why the entry says this page cannot be identified by its bytes on a LENGTH as well as on a digest."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "379",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The difference between those two cronograma lengths, 494,818 - 494,439, and the same step this register shows between its two back ends on the notice, 273,511 - 273,134. An arithmetic consequence of two figures in this same entry."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "1,045",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The word count of the cronograma page's served text at this desk on 2026-12-11, declared in the entry as tokenisation-dependent."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "1,033 - 104",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. ONE REGISTER ROW FOR A TOKEN THE GATE READS AS A RANGE AND THE ENTRY WRITES AS TWO FIGURES: '1,033' is the word count a different splitter returned at the Verifier's cell on 2026-12-12, and '104' is how many of those words are absent from the front page's own text. The dash between them is the entry's punctuation, not a range. The Arabic edition writes the 104 out in words, so it tokenises there as 1,033 alone."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "1,033",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The cronograma page's word count as read by a different splitter at the Verifier's cell on 2026-12-12, against this desk's 1,045 on 2026-12-11. The Arabic annotation carries it as a bare token because the hundred-and-four beside it is spelled out in Arabic words."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "869",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The characters those 104 front-page-absent words occupy, measured at this desk on 2026-12-11. It is how the page's own prose was separated from the chrome this register repeats on every page."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "2,234,326",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of V1_2027_Calendario11A.pdf, fetched directly at this desk on 2026-12-11."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "10",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The number of this file's 18 streams that could be decompressed and were searched again for '/Font' - uniform across all four calendars. It is the route that carries the zero-font finding, and the body states the finding rather than this count."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "35",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. THE WITHDRAWN FIGURE, corrected at the Editor's cell on 2026-12-12 and kept in the annotation. It was the count of objects of the form 'N 0 obj' MINUS ONE, carrying the word STREAM; the stream count is 18 and the object count 36."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "36",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The count of objects of the form 'N 0 obj' in each of the four calendar PDFs, counted at the Editor's cell on 2026-12-12 and uniform across all four. Not the weekday census's thirty-six, which both bodies print in words."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "1800",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The width in pixels of the '/FXX1' image each of the four calendars declares - the largest declared image in every file, and NOT the image the 78-byte content stream paints. Read out of the files' own object dictionaries at this desk."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "2545",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The height in pixels of that same '/FXX1' image in all four files."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "78",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of the FIRST of the page's two content streams, inflated at this desk, in each of the four files. It is the stream that paints '/Im0'."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "123",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of the SECOND of the page's two content streams, the one that paints the 1800 by 2545 '/FXX1'. The correction of 2026-12-12 is that the page has two streams and not one."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "201",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The sum of those two content streams, 78 + 123, stated in the entry as '201 IN ALL'."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "595.2756",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. A coordinate quoted VERBATIM out of the 78-byte content stream, 'q 595.2756 0 0 841.8898 0 0 cm': the width in points to which '/Im0' is scaled, which is A4 to four decimal places."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "841.8898",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The height in points in that same quoted cm matrix, A4 to four decimal places."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "595.55127",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. A coordinate quoted VERBATIM out of the 123-byte content stream, 'q 595.55127 0 0 842.78046 0 -.89068604 cm': the width in points to which '/FXX1' is scaled."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "842.78046",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The height in points in that same quoted matrix."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "89068604",
+      "provenance": "Not a quantity about the world: it is apparatus. NOT A QUANTITY IN ITS OWN RIGHT. It is the digits of '-.89068604', the vertical translation in the 123-byte stream's cm matrix, quoted verbatim; the leading '-.' is punctuation the gate's tokeniser drops."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "1055",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The width in pixels of '/Im0', object 11, the DeviceRGB FlateDecode image that is 92 per cent of each file and the one the 78-byte stream actually paints. Read out of the file's own object dictionary."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "1491",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The height in pixels of that same '/Im0' image."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "2,066,858",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of '/Im0's data in V1_2027_Calendario11A.pdf."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "92.50",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. That image's share of 11A's bytes as a percentage, 2,066,858 of 2,234,326, computed at this desk from two figures in this same entry."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "43",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of '/Fm0', object 6, the ADBE_FillSign form the 78-byte stream draws after the image. The same token also stands for the minutes 15:43 in two of the files' '/ModDate' clocks quoted in this entry."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "14,056",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of '/FXX1's data in 11A - under one per cent of the file, which is the measurement that overturned this piece's sentence about which image the 78 bytes paint."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "5,353",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of '/FXX1's DeviceGray soft mask at object 13 in 11A."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "2,032,405",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of '/Im0's data in the second of the four files."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "2,099,310",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of '/Im0's data in the third of the four files."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "2,118,219",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of '/Im0's data in the fourth of the four files."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "92.28",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The second file's '/Im0' share as a percentage, computed at this desk."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "92.49",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The third file's '/Im0' share as a percentage."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "92.62",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The fourth file's '/Im0' share as a percentage."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "14,647",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of '/FXX1's data in the second file."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "14,602",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of '/FXX1's data in the third file."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "14,174",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of '/FXX1's data in the fourth file."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "6,105",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The soft mask's byte length in the second file."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "6,076",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The soft mask's byte length in the third file."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "5,508",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The soft mask's byte length in the fourth file."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "595.27557",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The width in points of the '/Type/Pages' MediaBox '[0 0 595.27557 841.88977]', read out of each file and quoted verbatim. A4."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "841.88977",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The height in points of that same MediaBox."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "1.7",
+      "provenance": "Not a quantity about the world: it is apparatus. The PDF format version in each file's own header, '%PDF-1.7'. A format version, not a measurement."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "44",
+      "provenance": "Not a quantity about the world: it is apparatus. The minutes 15:44 in three of the eight '/ModDate' and LastModified clocks this entry quotes out of the four files. Licence (a) strips the ISO date 2026-11-19 and leaves the clock behind it."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "34",
+      "provenance": "Not a quantity about the world: it is apparatus. The seconds in '15:40:34', the first of the four catalogue LastModified stamps quoted in this entry, which each file's first '/ModDate' equals exactly."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "42",
+      "provenance": "Not a quantity about the world: it is apparatus. The minutes in '15:42:16', the second of those four catalogue stamps."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "53",
+      "provenance": "Not a quantity about the world: it is apparatus. The seconds in '15:43:53', the third of those four catalogue stamps."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "47",
+      "provenance": "Not a quantity about the world: it is apparatus. The seconds in '15:44:47', the fourth of those four catalogue stamps."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "19",
+      "provenance": "Not a quantity about the world: it is apparatus. The day in 'ON 19 NOVEMBER 2026', the date all four calendars were written. It is a publication date and licence (a) would have taken it, except that this annotation writes the month in CAPITALS for emphasis and the licence's month pattern is case-sensitive - so a date the licence exists to excuse arrives here as a quantity. Recorded rather than silenced."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "2,202,500",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of V1_2027_Calendario11B.pdf, fetched at this desk on 2026-12-11, and the one figure in this piece with a three-day two-reading control: this operation's own Edition 08 slate recorded the same length on 2026-12-08."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "08",
+      "provenance": "Not a quantity about the world: it is apparatus. NOT A QUANTITY. It is the ordinal in 'EDITION 08 SLATE', naming this operation's own recon document content-drafts/recon/2026-12-08-ed08-slate.md, which holds the control for the length above."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "31,130",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The first of five character counts a 'BT' begin-text probe returned from 11B at this desk - PIXEL DATA AND NOT TEXT, published because the entry reports an instrument that lied."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "131,684",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The second of those five false text-block lengths from 11B."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "15,859",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The third of those five."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "2,258",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The fourth of those five."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "20,853",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The fifth of those five."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "92",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The rounded '/Im0' share, '92 per cent of the file', as the ARABIC annotation writes it where the English carries the four exact percentages. Computed at this desk from the per-file byte lengths in this same entry."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "2,269,755",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of V1_2027_CalendarioTyT1erSem.pdf on its one reading at this desk on 2026-12-11, reported in the entry as a property of that fetch."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "2,286,949",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of V1_2027_CalendarioTyT2doSem.pdf on its one reading at this desk on 2026-12-11, reported in the entry as a property of that fetch."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "301",
+      "provenance": "Not a quantity about the world: it is apparatus. The status https://www.icfes.gov.co/resultados/ actually answers, on three readings at this desk - the correction of 2026-12-12, which withdrew an 'http 200' recorded against an address that redirects. A status code, not a count."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "504,140",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of the results page at its serving address on one of three readings on 2026-12-12. This page is cited for no claim in the piece; it is recorded as a door that was walked."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "503,765",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of the same page on the other two readings of 2026-12-12, and the figure the drafting cell recorded on 2026-12-11 - which is how the document was established to be the same one."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "8,762",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The characters of served text of the results page on all three readings of 2026-12-12."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "8,869",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The characters of served text the drafting cell measured on the same page on 2026-12-11 by the same method."
+    },
+    {
+      "slug": "2026-12-11-colombia-icfes-four-calendars-no-fonts",
+      "token": "107",
+      "provenance": "Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The difference between those two readings, 8,869 - 8,762, one day apart. The entry records it because an unrecorded 107 would look like a measurement error, and because the piece claims stability across BACK ENDS and not across DAYS."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
@@ -11918,5 +12378,6 @@
   "licence_a4_added": "2026-10-28 — the first register entries whose provenance is a POSITIVE read rather than a seeded UNTRACED or a NOT A QUANTITY disposition: two figures read out of a served register the same morning, by the run that cited them, and deliberately left out of the body because the body prints the other half of the same pair. #114 clause 2 offers two ways to satisfy the gate and until today only one of them had ever been used on a fresh citation.",
   "licence_a5_added": "2026-11-30 - the first flip whose provenance rows are MAJORITY POSITIVE READS rather than apparatus. Six of this piece's twenty-six rows are figures read out of a served register by the run that cited them (four byte lengths of the four Uruguayan registers, the executive report's page count, and its sha256-bearing length), against sixteen rows of provenance apparatus and four comma-split or identifier fragments. The reason is in the piece: it is the first of Edition 06 whose national register ANSWERS, so its citations describe documents this desk fetched rather than captures it had to settle for. Licence a4's class, at scale.",
   "licence_a6_added": "2026-12-07 - THE FIRST FLIP WHOSE PROVENANCE ROWS ARE TWELVE OF TWELVE POSITIVE READS AND ZERO OF TWELVE A FIGURE ABOUT EDUCATION. The piece cites three Chinese registers and the instrument they carry states no figure about any child, any kindergarten or any sum of money: every number in it is a clause number, a period or a level count, all of which this gate's licences already strip. So the whole annotation bill is apparatus about the FETCH - one HTTP status, five byte counts and six character counts - and six of the twelve exist only because the piece publishes BOTH desks' readings of the same bytes side by side. #114's yield reaches its limit here rather than its average: the measured rate over the five pieces before this one was roughly one row in nine being a figure about education, and on this piece it is zero in twelve. A register that enumerates everything except quantities produces an annotation made entirely of measurements of itself.",
-  "licence_b_narrowed": "2026-12-16 - THE FIRST CHANGE TO A LICENCE THAT MADE THE POPULATION BIGGER, and the bill is paid in the same commit because the gate refuses a placeholder. Licence (b) read `before.isalpha() or after.isalpha()`, and `isalpha()` is a property of a Unicode character rather than of the convention the licence reasons about. It dropped two classes in silence: ARABIC JOINING PREFIXES (و، ب، ل، ك، ال are written joined, so «و38,084 محرفًا» touches a letter) and LATIN ORDINALS (`41st`, `87th`, `90th` - a grammatical ending, not a document's name). Measured before and after over the same corpus: 7,114 quantities became 7,902, +788, of which 744 are Arabic and 44 are ordinals; 36 rows over 31 distinct slug+token pairs in 11 pieces then had neither a body nor a provenance, and they are the 31 rows carrying this date. RULING #175 and standing-queue item 199. The item's own measurement said 248 rows were owed; the true bill is 31, because 217 of the 248 were already covered by a row written for the OTHER edition of the same piece - this register is keyed on slug and a slug is shared by both editions. A bill measured without the instrument that collects it overstates itself by eight to one."
+  "licence_b_narrowed": "2026-12-16 - THE FIRST CHANGE TO A LICENCE THAT MADE THE POPULATION BIGGER, and the bill is paid in the same commit because the gate refuses a placeholder. Licence (b) read `before.isalpha() or after.isalpha()`, and `isalpha()` is a property of a Unicode character rather than of the convention the licence reasons about. It dropped two classes in silence: ARABIC JOINING PREFIXES (و، ب، ل، ك، ال are written joined, so «و38,084 محرفًا» touches a letter) and LATIN ORDINALS (`41st`, `87th`, `90th` - a grammatical ending, not a document's name). Measured before and after over the same corpus: 7,114 quantities became 7,902, +788, of which 744 are Arabic and 44 are ordinals; 36 rows over 31 distinct slug+token pairs in 11 pieces then had neither a body nor a provenance, and they are the 31 rows carrying this date. RULING #175 and standing-queue item 199. The item's own measurement said 248 rows were owed; the true bill is 31, because 217 of the 248 were already covered by a row written for the OTHER edition of the same piece - this register is keyed on slug and a slug is shared by both editions. A bill measured without the instrument that collects it overstates itself by eight to one.",
+  "licence_a_is_case_sensitive_and_the_bill_says_so": "2026-12-19 at the Colombia flip - THE FIRST REGISTER ROW WHOSE PROVENANCE IS A PROPERTY OF THIS GATE'S OWN LICENCE RATHER THAN OF THE DOCUMENT CITED. Licence (a)'s month pattern is compiled without re.I, so '19 November 2026' is licensed as a publication date and '19 NOVEMBER 2026' is not. Proved both ways at this cell: the lower-case form returns no quantity and the capitalised form returns '19'. This house writes a clause in capitals for emphasis, so the licence misses dates exactly where an annotation is emphatic. The row is PAID rather than the licence widened - a content run does not touch an assertion - and the observation is handed to the quality function. The 2026-12-16 narrowing of licence (b) made the population bigger on purpose; this is the opposite direction and is somebody else's call to make."
 }

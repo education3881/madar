@@ -16,6 +16,7 @@ related:
   - 2026-11-27-saudi-pisa-2025-two-clocks-disagree
   - 2026-12-04-malaysia-pisa-2025-twelve-points-a-year
   - 2026-12-05-china-pisa-2025-three-scores-three-systems
+  - 2026-12-11-colombia-icfes-four-calendars-no-fonts
 contains_composites: false
 arabicVersion: 2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter
 sources:
