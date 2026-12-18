@@ -100,7 +100,7 @@ speaks about a survey of Abu Dhabi's parents anywhere in these 343 addresses doe
 ## And no document in the register calls the instrument what another one calls it
 
 The English sentence above names a **school reopening survey**. Later in the same document the same
-instrument is *the aggregated parents' survey results*. The programme page's own name, `Parent Survey`,
+instrument is *the aggregated parents’ survey results*. The programme page's own name, `Parent Survey`,
 which that page uses **five times** and beside which it uses no other, occurs **zero times** in the news
 item.
 
@@ -125,7 +125,7 @@ for parents, in either language.
 **Four documents answer, and reading them leaves one.** Two are the two editions of the 2020 item. The third
 is an Arabic news item whose 90% is an examination result, with a clause about parents choosing a school
 nearby. The fourth is an English news item about a vaccination initiative, whose percentages are vaccination
-rates and whose parent clause is *in response to parents' interest in vaccinating their children*.
+rates and whose parent clause is about a response to parents' interest in vaccinating their children.
 
 **So the proximity search returns four and the attribution test returns one address in two editions.** The
 difference between those two numbers is the reason the search was not reported as the answer.
