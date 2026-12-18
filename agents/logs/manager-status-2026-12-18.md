@@ -87,8 +87,16 @@ design. Its own turn count, which is written when the step ends.
 
 ## Commits
 
-Eight, each pushed at the close of its function per #96: three content, one quality, one growth, one
+**This line names no count**, because a run's own commit count is moved by the run writing it — the first
+draft of this sentence said seven, the second said eight, and both were made wrong by the commit that
+carried them. Derive it: `git log --oneline 695a0f0..HEAD`. What belongs here is the SHAPE, and it is #96
+honoured without exception: one push at the close of every function — three for content, one quality, one
+growth, one
 research, one brief and status, and one for the standing queue's head record and its two new rows.
 **No DEFECT row is open and the head was not taken**, which the directive permits and the queue's own rule
 requires a run to say in one line. Items **204** (the 386 byte counts, this run's forward question) and
 **205** (the `og:title` limb, a measured absence rather than a defect) were raised.
+
+## One measurement this run took of itself
+
+**The agent step's `gh api` credential was observed alive at 58.2 minutes and DEAD at 65.6 minutes** — `run_envelope.py` returning `CANNOT MEASURE — gh: Bad credentials (HTTP 401)` — which is the second in-run observation of the 66-minute boundary and is consistent with the first, taken on 2026-12-04 at 58.4 and 64.3 minutes. **`git add`, `git commit` and `git push` all worked after it**, which is the half that matters: the banking rule keeps working after the measuring rule stops. *Every API-dependent read in this run was done early — the prior deploy at minute two — by the rule rather than by habit.*
