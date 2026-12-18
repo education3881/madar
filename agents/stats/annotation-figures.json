@@ -11730,6 +11730,66 @@
       "provenance": "TRACED 2026-12-18 at the cell-8 publish gate, and the reason it is owed at cell 8 rather than cell 7 is recorded in the gate verdict: this piece's cell-7 bill of 2026-12-14 paid 21 rows and PROVED the gate OK on a flags-flipped scratch tree, and the 2026-12-16 narrowing of licence (b) then enlarged the population behind its back. That narrowing's own +788 was paid over the APPROVED corpus, and this piece was HELD, so its share was invisible to the run that paid the rest. All eleven rows are Arabic joining-prefix instances - the figure is written with و or الـ joined to it - which is exactly the class the narrowing added. Proved both ways on one tree at the flip: the pre-narrowing licence returns OK and the narrowed one returns FAIL on these eleven and nothing else. THIS ROW: NOT A FIGURE THIS PIECE CLAIMS - it is a YEAR LABEL, the oldest of the five the 'DATOS ESTADISTICOS RECIENTES' block prints (2023, 2022, 2022, 2022, 2021), quoted in the block's own order. Licence (a)'s bare-year pattern exists to strip exactly this and did not, because that pattern is anchored '\\b(?:19|20)\\d{2}\\b' and an Arabic joining prefix is a word character, so 'و2021' and 'الـ2021' carry no word boundary where 'in 2021' and 'في 2021' do. Tested four ways at this cell. SO LICENCE (a) CARRIES THE SAME BLINDNESS THE 2026-12-16 NARROWING REMOVED FROM LICENCE (b), AND IT IS UNFIXED; this row is written rather than the licence changed, because a content run does not build gates on a shipping day. Handed to the daily run in this piece's publish-gate verdict and in its ledger row.",
       "lang_seen": "ar",
       "annotation": "Panama, MEDUCA. See the piece's sources[]; every entry is dated 2026-12-14 and names its instrument."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "127,860",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure from any register's prose: it is the number of bytes curl transferred when this desk fetched https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Launches-Frontliners-Tribute-Initiative, the first member of the control pair direct on 2026-12-17, recorded in the annotation beside that document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body - a body of this publication prints what a register says, not what a socket counted."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "128,447",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure from any register's prose: it is the number of bytes curl transferred when this desk fetched https://www.adek.gov.ae/en/Sitemap, the English human-readable site map. The annotation also states that this is the same byte length another piece of this edition read on 2026-12-16, which is a comparison between two readings by this desk and not a claim either register makes direct on 2026-12-17, recorded in the annotation beside that document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body - a body of this publication prints what a register says, not what a socket counted."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "128,502",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure from any register's prose: it is the number of bytes curl transferred when this desk fetched https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Launches-National-Art-Expressions-Gallery-as-part-of-Frontliners-Tribute-Initiative, the second member of the control pair direct on 2026-12-17, recorded in the annotation beside that document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body - a body of this publication prints what a register says, not what a socket counted."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "128,845",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure from any register's prose: it is the number of bytes curl transferred when this desk fetched https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Private-Nurseries, the shorter slug's English document - the one this piece is about direct on 2026-12-17, recorded in the annotation beside that document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body - a body of this publication prints what a register says, not what a socket counted."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "129,911",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure from any register's prose: it is the number of bytes curl transferred when this desk fetched https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries, the longer slug's English document direct on 2026-12-17, recorded in the annotation beside that document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body - a body of this publication prints what a register says, not what a socket counted."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "130,768",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure from any register's prose: it is the number of bytes curl transferred when this desk fetched https://www.adek.gov.ae/en/Media-Centre/News/ADEKs-School-Break-Camps-Return-this-Summer-to-Inspire-Young-Minds, the department's own School Break Camps article, whose opening paragraph is the opening paragraph of the shorter slug's English document direct on 2026-12-17, recorded in the annotation beside that document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body - a body of this publication prints what a register says, not what a socket counted."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "130,914",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure from any register's prose: it is the number of bytes curl transferred when this desk fetched https://www.adek.gov.ae/ar-AE/Sitemap, the Arabic human-readable site map direct on 2026-12-17, recorded in the annotation beside that document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body - a body of this publication prints what a register says, not what a socket counted."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "131,102",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure from any register's prose: it is the number of bytes curl transferred when this desk fetched https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Launches-Frontliners-Tribute-Initiative, the Arabic twin of the control pair's first member direct on 2026-12-17, recorded in the annotation beside that document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body - a body of this publication prints what a register says, not what a socket counted."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "131,580",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure from any register's prose: it is the number of bytes curl transferred when this desk fetched https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Launches-National-Art-Expressions-Gallery-as-part-of-Frontliners-Tribute-Initiative, the Arabic twin of the control pair's second member direct on 2026-12-17, recorded in the annotation beside that document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body - a body of this publication prints what a register says, not what a socket counted."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "132,543",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure from any register's prose: it is the number of bytes curl transferred when this desk fetched https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Private-Nurseries, the Arabic twin of the shorter slug direct on 2026-12-17, recorded in the annotation beside that document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body - a body of this publication prints what a register says, not what a socket counted."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "134,210",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure from any register's prose: it is the number of bytes curl transferred when this desk fetched https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries, the Arabic twin of the longer slug direct on 2026-12-17, recorded in the annotation beside that document's http status so a reader can tell a 200 with a body from a 200 without one. Its provenance is this runner's own transfer, which is why it is in no body - a body of this publication prints what a register says, not what a socket counted."
+    },
+    {
+      "slug": "2026-12-17-adek-nursery-slug-school-page",
+      "token": "60",
+      "provenance": "TRACED 2026-12-18 at cell 7, and it is the ONE row of this piece's twelve that IS a figure about education provision: it is the register's own count in '60+ camps across Abu Dhabi, Al Ain and Al Dhafra to offer students engaging and enriching experiences during the summer break', quoted verbatim in English inside the ARABIC annotation of the School Break Camps article (https://www.adek.gov.ae/en/Media-Centre/News/ADEKs-School-Break-Camps-Return-this-Summer-to-Inspire-Young-Minds) and read in served text on 2026-12-17. It owes a row in the Arabic edition only: the English body carries the same quoted clause in its own prose, so on the English side the token is in body and nothing is owed. That asymmetry is #42 on a figure - prose in one edition and a citation in the other - and the remedy here is a provenance row rather than a sentence, because the Arabic body does not lean on the count and padding it to carry one would be translating rather than composing."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
