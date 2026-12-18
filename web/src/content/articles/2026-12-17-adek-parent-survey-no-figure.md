@@ -11,9 +11,9 @@ themes:
   - assessment
 edition: 10
 hero:
-  still: "/stills/2026-12-17-adek-parent-survey-no-figure.svg"
-  card: "/og/2026-12-17-adek-parent-survey-no-figure.png"
+  src: "/stills/2026-12-17-adek-parent-survey-no-figure.svg"
   alt: "A paper-cream page in ink. Seven short horizontal marks stand on a grid of seven rows and three columns, and twenty-one places on that grid hold only seven marks. Each column is one published document and each row is one name that document's register gives to a survey of parents. Every row carries exactly one mark, in the column of the document that uses that name, and the other two places in the row are empty page: the name is not in those documents at all. All seven marks are the same length and stand at the same three horizontal positions, so the page states only which document holds which name and never how many times. Standing between the second column and the third is a single upright rule in warm kiln-orange, the only vertical mark on the page and the only mark that is not ink: on its left are the two documents a search for a name can reach, and on its right is the one that speaks about a survey of parents under a name of its own. Nothing is labelled, nothing is numbered, no line touches any edge, and no length on the page stands for a quantity."
+  caption: "سكون · The Still · Department of Education and Knowledge"
 contains_composites: false
 approved: false
 related:

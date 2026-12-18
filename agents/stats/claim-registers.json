@@ -3209,12 +3209,34 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Celebrates-the-First-Blue-Tier-School-Within-Blue-Schools-Initiative",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar"
    ],
    "observed": "2026-12-17",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Introduces-First-ever-National-Identity-Mark-for-Abu-Dhabi-Private-Schools",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
    "archived": null,
    "archive_note": "archive error: timeout",
    "state": "archive-unknown"
@@ -3255,6 +3277,18 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Abu-Dhabi-Rings-the-Bell-for-Classroom-Return",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": true,
+   "snapshot": "2026-08-15",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
    "pieces": [
     "2026-12-17-adek-nursery-slug-school-page:en",
@@ -3277,6 +3311,17 @@
    "snapshot": "2026-07-21",
    "archive_note": "200",
    "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Programmes-and-Initiatives/Abu-Dhabi-Parents-Survey",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
   },
   {
    "url": "https://www.adek.gov.ae/ar-AE/Services",
@@ -3423,6 +3468,18 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Celebrates-the-First-Blue-Tier-School-Within-Blue-Schools-Initiative",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": true,
+   "snapshot": "2026-08-15",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -3432,6 +3489,18 @@
    "archived": null,
    "archive_note": "archive error: timeout",
    "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Introduces-First-ever-National-Identity-Mark-for-Abu-Dhabi-Private-Schools",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": true,
+   "snapshot": "2026-02-07",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Launches-Frontliners-Tribute-Initiative",
@@ -3480,6 +3549,17 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/Abu-Dhabi-Rings-the-Bell-for-Classroom-Return",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
    "pieces": [
     "2026-12-17-adek-nursery-slug-school-page:en",
@@ -3501,6 +3581,18 @@
    "archived": null,
    "archive_note": "archive error: timeout",
    "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Programmes-and-Initiatives/Abu-Dhabi-Parents-Survey",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "archived": true,
+   "snapshot": "2026-01-18",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.adek.gov.ae/en/Services",
@@ -3530,8 +3622,8 @@
   {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
-    "2026-12-17-adek-index-two-clocks-one-register:en",
-    "2026-12-17-adek-index-two-clocks-one-register:ar"
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,

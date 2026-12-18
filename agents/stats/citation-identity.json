@@ -9489,6 +9489,91 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Celebrates-the-First-Blue-Tier-School-Within-Blue-Schools-Initiative",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:4792",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "أكثر من 52,000",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "نتائج الاستبيان",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "أطلقت استبياناً بالتنسيق مع إدارات المدارس لاستطلاع رغبة أولياء الأمور بتطعيم أبنائهم",
+     "verdict": "absent"
+    },
+    {
+     "token": "استعداد أولياء أمور أكثر من 52,000 طالب وطالبة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "من المتوقع وصول نسبة التطعيم",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "ارتفاع نسبة التطعيم بما يقارب 21%",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "رغبة أولياء أمور 52,000 طالب وطالبة إضافيين",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "سعادة سارة مسلم",
+     "verdict": "absent"
+    },
+    {
+     "token": "استبيان للمدارس الخاصة ومدارس الشراكات التعليمية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -9664,6 +9749,63 @@
    "state": "partial"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Abu-Dhabi-Rings-the-Bell-for-Classroom-Return",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:6479",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "سعادة عامر الحمادي، وكيل دائرة التعليم والمعرفة في أبوظبي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "نودّ شكر أولياء الأمور الذين شاركوا في الاستبيان",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "63% من أولياء أمور الطلبة يشاركون في استبيان أولياء الأمور، و45% منهم يؤيدون عودة الطلبة لمقاعد الدراسة للعام الأكاديمي ",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "استبيان أولياء الأمور",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "استبيان أولياء أمور طلبة أبوظبي",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
    "pieces": [
     "2026-12-17-adek-nursery-slug-school-page:en",
@@ -9772,6 +9914,60 @@
     },
     {
      "token": "إطار معايير الرقابة والتقييم المدرسية الموحدة في دولة الإمارات",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Programmes-and-Initiatives/Abu-Dhabi-Parents-Survey",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:1782",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Abu Dhabi Parent Survey",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "استبيان أولياء أمور طلبة أبوظبي",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "يجب أن لا يقل رقم الهاتف عن 10 أرقام",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "© 2026 حكومة أبوظبي جميع الحقوق محفوظة",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -10323,6 +10519,75 @@
    "state": "absent"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Celebrates-the-First-Blue-Tier-School-Within-Blue-Schools-Initiative",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:5359",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "launched a survey in cooperation with schools to gauge parents",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "The survey results highlight 52,000 parents are interested in vaccinating their children",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "The survey results indicate an expected 21% increase in numbers of vaccinated students, bringing the percentage of vacci",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Parents of 52,000 Additional Students",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "HE Sara Musallam",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "52,000 parents are interested in vaccinating their children",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Expands-Al-Ghad-Nurseries-Capacity-across-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -10362,6 +10627,34 @@
     }
    ],
    "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Introduces-First-ever-National-Identity-Mark-for-Abu-Dhabi-Private-Schools",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4687",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "In-line with its ongoing commitment to boost school transparency and empower parents to select the ideal school environm",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Launches-Frontliners-Tribute-Initiative",
@@ -10515,6 +10808,85 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/Abu-Dhabi-Rings-the-Bell-for-Classroom-Return",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:6595",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "school reopening survey",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Amer Al Hammadi",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "63% of Abu Dhabi parents participate in ADEK school reopening survey, with 45% backing a return to school for the 2020/2",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Individual school reopening models must be announced by 30 July",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "HE Amer Al Hammadi, ADEK Undersecretary",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "استبيان أولياء الأمور",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "استبيان أولياء أمور طلبة أبوظبي",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "We would like to thank parents for responding to the survey. They are invaluable partners in the success of our students",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
    "pieces": [
     "2026-12-17-adek-nursery-slug-school-page:en",
@@ -10623,6 +10995,134 @@
      "forms": [],
      "h1_served": true,
      "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Programmes-and-Initiatives/Abu-Dhabi-Parents-Survey",
+   "pieces": [
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-17-adek-parent-survey-no-figure:ar"
+   ],
+   "observed": "2026-12-18",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2418",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Abu Dhabi Parent Survey",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Your Voice Shapes the Future of Education",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Enhance the quality of education by developing new policies, programs and educational services",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Improve learning environments to better support students",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Develop targeted initiatives that address specific needs",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Strengthen communication between families and schools, creating a more collaborative and supportive educational experien",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "private, public, Charter, SoD schools, as well as nurseries",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Phone Number should be at least 10 numbers",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "inside the 48-character footer",
+     "verdict": "absent"
+    },
+    {
+     "token": "in its emergency footer and an empty comment counter served as two adjacent runs",
+     "verdict": "absent"
+    },
+    {
+     "token": "His Excellency",
+     "verdict": "absent"
+    },
+    {
+     "token": "Undersecretary",
+     "verdict": "absent"
+    },
+    {
+     "token": "Abu Dhabi Parents Survey",
+     "verdict": "found",
+     "form": "og:title",
+     "forms": [
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "A Holistic Approach to Education",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "في تذييل الطوارئ وعدّادَ تعليقاتٍ فارغًا مخدومًا في مقطعين",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
     }
    ],
    "state": "partial"
