@@ -87,5 +87,8 @@ design. Its own turn count, which is written when the step ends.
 
 ## Commits
 
-Seven, each pushed at the close of its function per #96: three content, one quality, one growth, one
-research, one brief and status.
+Eight, each pushed at the close of its function per #96: three content, one quality, one growth, one
+research, one brief and status, and one for the standing queue's head record and its two new rows.
+**No DEFECT row is open and the head was not taken**, which the directive permits and the queue's own rule
+requires a run to say in one line. Items **204** (the 386 byte counts, this run's forward question) and
+**205** (the `og:title` limb, a measured absence rather than a defect) were raised.
