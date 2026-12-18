@@ -11845,6 +11845,71 @@
       "slug": "2026-12-17-adek-index-two-clocks-one-register",
       "token": "86",
       "provenance": "TRACED 2026-12-18 at cell 7, and it is NOT A QUANTITY AT ALL: it is this publication's own ruling number, `#86`, cited in the annotation where the Arabic honorific asymmetry is recorded. It is billed only because the character before the digits is a `#` rather than a letter, which puts it inside #114's digit boundary - licence a3's class, after the Fe y Alegria `#777`, this edition's row 3 tatweel codepoint `0640` and row 2's TCP port `443`. Fourth instance in this corpus and the second that is a ruling number."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "193,378",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of https://www.adek.gov.ae/sitemap.xml as fetched from this runner, a figure identical across five readings over two days and the one byte count in this piece's annotations that does not move. It is the operand of the piece's whole population claim and is quoted in the annotation rather than in the body."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "347",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The count of <url> entries in that same sitemap, which name 343 distinct addresses because four <loc> values occur twice. Both numbers were re-derived independently at cell 6 of this edition's index row from a separate fetch of the same file; the 343 is in the body and this denominator is not."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "133,999",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. One of the TWO byte lengths the English edition of the 2020 news item takes, four readings each over eight. The instability was found at cell 5 and its cause diffed: a three-item related-news rail shifts by one position between requests. Billed because the annotation records the span and the body states only the finding."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "134,253",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The other of those two byte lengths for the same English document, the upper value."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "141,908",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. One of the two byte lengths the Arabic edition of the 2020 news item takes, over twenty readings; the lower value."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "142,060",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The other of those two, the upper value, and the one the cell-4 annotation originally published as though it were a point value. The pairing of the English lower with the Arabic upper is what the cell-5 gate returned."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "6,572",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. A served-character count for the English 2020 item, published at cell 4 and NOT reproducible at this desk - it sits above both of today's measurable values and is carried in the annotation as the reading that was taken, with the span recorded beside it."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "6,767",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The same for the Arabic 2020 item, likewise above both measurable values today."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "6,545",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The lower of the two served-character readings the English 2020 item gives today at the forty-character prose floor, measured over eight readings by an instrument written at cell 5."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "6,546",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The upper of that pair for the same document."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "6,746",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The upper of the two served-character readings for the Arabic 2020 item at the same floor."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "6,745",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The lower of that pair."
+    },
+    {
+      "slug": "2026-12-17-adek-parent-survey-no-figure",
+      "token": "130,334",
+      "provenance": "TRACED 2026-12-18 at cell 7. Not a figure about education and not a figure any register prints: it is a measurement this desk made of somebody else's bytes. The byte length of the English edition of /en/Media-Centre/News/ADEK-Introduces-First-ever-National-Identity-Mark-for-Abu-Dhabi-Private-Schools, read at this desk on 2026-12-18 in the sweep of all 343 declared addresses. It is the document the proximity control's fifth answer points at, and the annotation cites it to establish that the string 90 does not occur in it; the body carries the finding and not the byte count."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
