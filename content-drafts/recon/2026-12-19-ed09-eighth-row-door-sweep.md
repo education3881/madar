@@ -120,3 +120,97 @@ door here whose subject the directive names in writing. It is unwalked beyond it
    page.
 5. **The window needs eight pieces and the edition holds seven rows.** Whichever of these is taken, it is
    taken FIRST in its run and not last.
+
+---
+
+## AND THE SWEEP PRODUCED THE ROW: LUMINOS, WALKED TO ITS OWN DECLARED POPULATION AND COMMISSIONED
+
+The four off-slate doors above were walked in one pass and three of the four were left at their front pages.
+The fourth was not, and this section is the reason. **It is the only part of this sweep that went past a
+front page, and it went past it because the front page's own *Our results* block names what it counts and
+serves no count beside it** — *teachers trained*, *government classrooms using our approach in the 2025-26
+school year*, *parents and guardians engaged*, with nothing where the figure belongs.
+
+**The figure is in the markup. It is in an attribute.** `data-number-value="630439"`, on a
+`<div class="et_pb_number_counter">`, with the thousands separator in a second attribute,
+`data-number-separator=","`, painting into a `<span class="percent-value"></span>` that is **served empty**.
+On the front page the string `630439` occurs **exactly once in 418,958 bytes** and that once is the
+attribute; the separated form `630,439` occurs **zero** times.
+
+*This is ruling #163's family read in the direction that PAYS. A text extractor is blind to an attribute by
+construction, exactly as a table parser is blind to a cell colour — and the first pass of this sweep
+reported the front page as carrying no three-plus-digit figure at all, which was a true statement about the
+instrument and a false one about the document. The second pass read the attributes.*
+
+### The declared population, and the bound
+
+| what | measured 2026-12-19 |
+|---|---|
+| `sitemap_index.xml` | http 200, 1,308 bytes, **eight** children declared |
+| `page-sitemap.xml` | **74** addresses declared, 74 distinct |
+| of the 74 | **65 answer http 200, nine answer 301, none 404** |
+| two of the nine 301s | `/the-numbers/` and `/long-term-impact/`, **both to the same address, `/results/`**, which the same sitemap also declares and which answers |
+| pages carrying a number counter | **14 of the 65** |
+| counter attributes in all | **62**, in **15 distinct values** |
+| the other six sitemap children | post, project, category, tag, team-filter, author — **NOT swept**, and the brief requires the body to say so |
+
+### The arithmetic, which closes on one count and misses on another by five
+
+| page | *students served* | *teachers trained* |
+|---|---|---|
+| `/ethiopia/` | 481,762 | 15,291 |
+| `/ghana/` | 42,931 | 1,010 |
+| `/liberia/` | 89,978 | 2,578 |
+| `/lebanon/` | 11,213 | 565 |
+| `/the-gambia/` | 4,555 | 391 |
+| **sum of the five** | **630,439** | **19,835** |
+| **the global counter** | **630,439** | **19,840** |
+
+**Exact on the children and five short on the teachers.** The global children counter carries **two labels**
+— *children given a second chance education* on the front page, *children reached with joyful foundational
+learning* on `/our-impact/` — and appears a third time on `/who-we-are/`.
+
+### The other host, which is where the labels meet digits in text
+
+Every one of those pages links *2025 Annual Report*, in its own navigation, to
+`https://luminos-2025-annual-report.shorthandstories.com/` — http 200, **1,095,284 bytes, 9,612 characters
+of served text** — and that is the **only place the same labels appear beside digits in served text**:
+**481,149** children reached, **277,904** in government schools, **16,143** teachers trained, **95%**
+transition. **Three of the four disagree with the counters and the fourth agrees.** The report also prints
+its own headline figure two ways in one document, `481,149` in the CEO letter and **`481, 149`** — with a
+space inside the thousands group — in the *Decade in Numbers* display.
+
+### What the register itself dates, and what it does not
+
+Two of the 62 counters have their value printed as prose on the same page, and **the prose dates them**:
+*"Since launching in 2022, the program has reached 4,555 children with joyful, foundational learning through
+2025"* (`/the-gambia/`) and *"Since 2016, Luminos has provided high-quality education to 11,213 vulnerable
+children in Lebanon"* (`/lebanon/`). The four global counters carry **no date at all**, while two of their
+immediate neighbours do and the two disagree — *the 2025-26 school year* on the front page and *(2026-27
+school year)* on `/our-impact/`. And `/ethiopia/` prints the one scope note the register carries:
+**"These numbers include both Luminos direct delivery classrooms and government adoption classrooms."**
+
+### Two things this desk checked before commissioning, because both could have killed the row
+
+1. **Is the register already covered?** `grep -ril luminos web/src/content/` returns
+   `2026-05-28-ghana-cbe-curriculum` in both editions. **It is the second piece to cite this register, 205
+   days after the first** — and the first citation's two figures, 3,844 pages and a projected 13,000 a year,
+   are restated by the 2025 report as *more than 3,800* and *around 13,000*. **The old citation HOLDS**,
+   which makes it the control rather than a collision. *The Iraq lesson executed rather than quoted: a
+   register's coverage is derivable from one grep and was nearly asserted from memory here too.*
+2. **Is the Editor's standing condition met on the apex register and not only on the report host?** It is.
+   `/ethiopia/` quotes **Mesfin Yacob, Sodo Zuria Woreda School Improvement and Supervision Directorate Team
+   Leader**, described on the page as an Ethiopian government district-level official, and names staff with
+   their posts in the present tense.
+
+**COMMISSIONED** as Edition 09 row 8, `2026-12-19-luminos-sixty-two-counters-none-in-the-text`, brief at
+`content-drafts/briefs/2026-12-19-luminos-sixty-two-counters-none-in-the-text-brief.md`, table line written
+at cell 1. **Its first binding ruling forbids the obvious piece:** the spine is the CHANNEL and not the
+disagreement, because rows 3, 4 and 7 of this same edition already carry a register's figures disagreeing
+with themselves, and a fourth resting on that alone would be the edition repeating itself. *What no other
+row of this edition has is a register whose digits are not in its text at all.*
+
+**Candidate H is left where it was** — `qf.org.qa/education`, 200, 656,679 bytes, 16,538 characters, only
+four three-plus-digit figures — and is now the ninth row's first door if a ninth is ever wanted. *It is
+worth recording that H was read with the same blind instrument that misread Luminos, so its figure count is
+a statement about served TEXT and not about its markup.*
