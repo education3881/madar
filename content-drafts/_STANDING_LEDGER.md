@@ -1323,6 +1323,37 @@ from candidate I (`jrs.net`, a 1,147-character shell whose second path has never
 candidate nobody has written yet** — and the run that takes it should know that the slate's own spares are
 down to two unwalked paths and a 403.
 
+**THOSE THREE WERE RE-WALKED AT THIS DESK TODAY, WITH FOUR DOORS OFF THE SLATE BESIDE THEM, AT
+`content-drafts/recon/2026-12-19-ed09-eighth-row-door-sweep.md` — SEVEN ADDRESSES PLUS THE JRS REGISTER'S OWN
+SITEMAP TREE AND ALL 24 OF ITS DECLARED PROGRAMME PAGES, http 200 ON EVERY ONE EXCEPT UNRWA.** The three
+things that change what the next run does:
+
+- **Candidate I is rehabilitated from SHELL to a measured trilingual register, and it is `eec.mn` a third
+  time.** `jrs.net/en/` serves **exactly 1,147 characters** today, the slate's own figure reproduced to the
+  digit a week later — **and the interior pages are whole**, the education programme at 6,124 / 7,123 / 7,417
+  characters in English, Spanish and French. *A front page that is a shell is not a register that is empty,
+  and the slate's ninth-ranked spare was ranked on its front door.* Its declared set is CLEAN — 24 programme
+  addresses, 8 per language, http 200 on 24 of 24, `html lang`, `og:locale` and `rel=canonical` each correct
+  on **24 of 24**, and **ZERO hreflang alternates on any of them.** The one defect is on an **UNDECLARED**
+  path: `/en/`, `/fr/` and `/es/` of `what-we-do/education/` all **301 to the same FRENCH address**, so an
+  English or Spanish reader following a legacy link lands in French. *Reported as what it is — the register
+  no longer claims that address, and a piece resting on it would say so in its own first sentence.*
+- **Candidate H is a candidate now rather than a door**: `qf.org.qa/education` answers 200 at 656,679 bytes
+  with **16,538 characters of served text, the richest of the seven**, against the slate's reading of its
+  apex as whole and empty of its subject — **but only FOUR three-or-more-digit figures in all 16,538**, so it
+  is prose about a subject and not a register of quantities.
+- **The founder directive's own named special event has a reachable register and nobody has read past its
+  front page**: `un.org/en/observances/day-of-persons-with-disabilities`, 200, 82,381 bytes, 6,376 characters
+  — *special events (for example the International Day of Persons with Disabilities on 3 December, read for
+  what it produced)*, in the directive's own words.
+
+**NOTHING WAS COMMISSIONED, AND THAT IS A DECISION RATHER THAN A SHORTFALL.** This run reached the sweep at
+minute seventy, after closing a Verifier cell and paying three gate bills, and **the 2026-12-04 precedent in
+`CLAUDE.md` is that a candidate whose subject must be READ rather than counted is commissioned by a run that
+has it as its FIRST job.** Each of the four live doors above would have been briefed at the end of a run that
+had already spent its reading on somebody else's prose. *The board is kept deep by commissioning — and a
+commission written at minute seventy is how a row arrives owing a repair at cell 3.*
+
 
 ### THE ONE ASSET THIS EDITION OWED ITS LEAD-IN WEEK EXISTS — `edition-09.svg`, DRAWN 2026-12-15 BY THE DAILY RUN, SIX DAYS EARLY
 
