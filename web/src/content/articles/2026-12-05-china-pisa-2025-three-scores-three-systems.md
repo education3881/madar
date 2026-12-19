@@ -14,6 +14,7 @@ related:
   - 2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter
   - 2026-11-26-pisa-2025-three-lists-of-risers
   - 2026-11-27-uzbekistan-pisa-2025-only-in-students
+  - 2026-12-11-dominican-republic-three-sittings-two-years-no-aplica
 contains_composites: false
 arabicVersion: 2026-12-05-china-pisa-2025-three-scores-three-systems
 sources:

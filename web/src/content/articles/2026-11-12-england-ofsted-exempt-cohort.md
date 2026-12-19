@@ -12,6 +12,7 @@ related:
   - 2026-05-26-bahrain-bqa-public-grades
   - 2026-07-28-england-report-cards-first-term
   - 2026-12-05-china-seven-penalties-one-clause-later
+  - 2026-12-11-dominican-republic-three-sittings-two-years-no-aplica
 contains_composites: false
 arabicVersion: 2026-11-12-england-ofsted-exempt-cohort
 sources:

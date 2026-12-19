@@ -38,7 +38,7 @@ hero:
   src: "/stills/2026-12-11-dominican-republic-three-sittings-two-years-no-aplica.svg"
   alt: "A paper-cream page in ink. Thirty-five narrow slots stand side by side in one row across the page, evenly spaced twenty-eight pixels apart, one slot for each school year the register lists. Each slot holds a stack of short horizontal strokes of equal length, one stroke for every option that year offers, resting on one common baseline and rising from it at equal intervals of forty pixels. Most slots hold three strokes. Eight hold four, and in two of those eight the fourth stroke stands two intervals above the third instead of one, leaving a visible hole in the stack where a stroke would otherwise be. One slot, the eighth from the left, holds five strokes and is the only slot that does; its topmost stroke is level with the topmost stroke of those two holed stacks, so three stacks reach the highest row on the page and only one of the three is full. And two adjacent slots, near the right, hold exactly one stroke each, on the baseline, in warm kiln-orange; those two strokes are the only orange marks on the page and nothing stands above either of them. Every other stroke is ink. Nothing is labelled and there are no numerals anywhere."
   caption: "سكون · The Still · Dominican Republic"
-approved: false
+approved: true
 ---
 
 The Dominican Republic's Ministry of Education keeps a page for one task: looking up a result in the

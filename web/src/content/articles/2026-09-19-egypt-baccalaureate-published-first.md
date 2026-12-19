@@ -14,6 +14,7 @@ related:
   - 2026-07-07-singapore-psle-sbb
   - 2026-09-14-africa-best-system-ruler
   - 2026-12-11-colombia-icfes-four-calendars-no-fonts
+  - 2026-12-11-dominican-republic-three-sittings-two-years-no-aplica
 contains_composites: false
 arabicVersion: 2026-09-19-egypt-baccalaureate-published-first
 sources:
