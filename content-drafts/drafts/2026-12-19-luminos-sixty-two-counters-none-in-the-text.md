@@ -112,8 +112,9 @@ attribute.
 thousand eight hundred and forty. Nothing on the register explains the five, and a difference of five in a
 figure of nearly twenty thousand is the kind of thing a sixth programme, a rounding, or a head office would
 account for. The point is not the five. The point is that one of these two sums closes and the other does
-not, and a reader cannot see either, because none of the twelve figures involved is in the text of any of
-the six pages.
+not, and a reader cannot see either, because ten of the twelve figures involved appear nowhere in the text
+of the six pages — and the two that do, Lebanon's 11,213 and the Gambia's 4,555, appear as prose elsewhere
+on their own page rather than beside the label, which is the subject of a later section here.
 
 ## One number, two labels
 
@@ -202,10 +203,12 @@ the page of numbers is where the numbers are least readable.
 
 ## What was counted, and what was not
 
-Every figure in this piece was read at this desk on 19 December 2026, one request per address, directly
-from this runner with no archive in the loop. The counter values were read out of the markup, because that
-is where they are; the Annual Report's figures were read out of served text, because that is where those
-are; and the body says which is which each time.
+Every figure in this piece was read at this desk on 19 and 20 December 2026, one request per address,
+directly from this runner with no archive in the loop. The whole declared population was requested twice,
+a day apart, by two desks with different user agents, and the two sweeps agree: seventy-four addresses,
+sixty-five live, nine redirecting, sixty-two counters on fourteen pages. The counter values were read out
+of the markup, because that is where they are; the Annual Report's figures were read out of served text,
+because that is where those are; and the body says which is which each time.
 
 **Only the page sitemap was swept.** The post, project, category, tag, team-filter and author sitemaps —
 the other six children of the index — were not opened, so the sixty-two counters are a count over the

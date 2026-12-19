@@ -1715,14 +1715,198 @@
    "state": "archived"
   },
   {
+   "url": "https://luminos-2025-annual-report.shorthandstories.com/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://luminosfund.org/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-11-19",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://luminosfund.org/blog/a-curriculum-refresh-strengthening-ghanas-cbe-program/",
    "pieces": [
     "2026-05-28-ghana-cbe-curriculum:en",
-    "2026-05-28-ghana-cbe-curriculum:ar"
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-05-28-ghana-cbe-curriculum:ar",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
    ],
    "observed": "2026-11-26",
    "archived": true,
    "snapshot": "2026-04-20",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/ethiopia/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-09-04",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/ghana/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2024-12-24",
+   "archive_note": "202",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/kristof-holiday-impact-prize/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://luminosfund.org/lebanon/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2024-12-24",
+   "archive_note": "202",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/luminos-method/community-teachers/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2025-02-22",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/luminos-method/identity-self-belief/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2024-12-25",
+   "archive_note": "202",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/luminos-method/phonics-for-first-generation-readers/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-11-24",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/luminos-method/teacher-led-assessment/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-12-02",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/our-impact/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-09-04",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/page-sitemap.xml",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-05-06",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/sitemap_index.xml",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-05-07",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/the-gambia/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2024-06-15",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://luminosfund.org/who-we-are/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2025-12-06",
    "archive_note": "200",
    "state": "archived"
   },

@@ -3339,7 +3339,7 @@
     "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
     "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
    ],
-   "observed": "2026-12-11",
+   "observed": "2026-12-19",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -3382,6 +3382,10 @@
      "standing": "running-text"
     },
     {
+     "token": "window.location.origin",
+     "verdict": "absent"
+    },
+    {
      "token": "Pruebas Nacionales",
      "verdict": "found",
      "form": "body",
@@ -3410,7 +3414,7 @@
     "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
     "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
    ],
-   "observed": "2026-12-11",
+   "observed": "2026-12-19",
    "status": 200,
    "note": "",
    "ctype": "text/javascript; charset=utf-8",
@@ -3440,13 +3444,9 @@
      "forms": [],
      "h1_served": false,
      "standing": "running-text"
-    },
-    {
-     "token": "window.location.origin",
-     "verdict": "absent"
     }
    ],
-   "state": "partial"
+   "state": "confirmed"
   },
   {
    "url": "https://core.unesco.org/en/project/534IRQ1002",
@@ -5846,16 +5846,657 @@
    "state": "absent"
   },
   {
+   "url": "https://luminos-2025-annual-report.shorthandstories.com/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "latin:7847",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Luminos 2025 Annual Report",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "luminos-2025-annual-report.shorthandstories.com",
+     "verdict": "absent"
+    },
+    {
+     "token": "2025 Annual Report",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "Our First Decade in Numbers",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "children reached with joyful, foundational learning",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Including 277,904 children in government schools",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "95% Of students transition into government schools",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "24,415 Pages of Student Books, Teacher's Guides, and reading materials created",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "16,143 Teachers trained",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "9 Languages of classroom materials",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "3 Years of learning delivered in one school year",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "and the display gives it as",
+     "verdict": "absent"
+    },
+    {
+     "token": "with a space inside the thousands group. The report also states",
+     "verdict": "absent"
+    },
+    {
+     "token": "103,523 children",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "233,915 Ethiopian children now have a second chance to learn through government adoption of the Luminos Method",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://luminosfund.org/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3966",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "data-number-value",
+     "verdict": "absent"
+    },
+    {
+     "token": "occurs EXACTLY ONCE in the whole document and that once is inside the attribute; the separated form",
+     "verdict": "absent"
+    },
+    {
+     "token": "occurs ZERO times. The element each counter paints into is served as",
+     "verdict": "absent"
+    },
+    {
+     "token": "data-number-separator=\\\",\\\"",
+     "verdict": "absent"
+    },
+    {
+     "token": "of children in low-income countries cannot read by age 10",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "<span class=\\\"percent-value\\\"></span>",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://luminosfund.org/blog/a-curriculum-refresh-strengthening-ghanas-cbe-program/",
    "pieces": [
     "2026-05-28-ghana-cbe-curriculum:en",
-    "2026-05-28-ghana-cbe-curriculum:ar"
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-05-28-ghana-cbe-curriculum:ar",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
    ],
    "observed": "2026-11-28",
    "status": 202,
    "note": "",
    "ctype": "text/html",
    "state": "dead"
+  },
+  {
+   "url": "https://luminosfund.org/ethiopia/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:26804",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "students served",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "teachers trained",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "total community members engaged",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "The 2026-2027 School Year",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "These numbers include both Luminos direct delivery classrooms and government adoption classrooms",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "data-bar-bg-color=\\\"#F1B434\\\"",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://luminosfund.org/ghana/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:18376",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "students served",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "teachers trained",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://luminosfund.org/kristof-holiday-impact-prize/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3756",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/kristof-holiday-impact-prize/",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://luminosfund.org/lebanon/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:7773",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "students served",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "teachers trained",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Since 2016, Luminos has provided high-quality education to 11,213 vulnerable children in Lebanon",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://luminosfund.org/luminos-method/community-teachers/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:11329",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/luminos-method/community-teachers/",
+     "verdict": "absent"
+    },
+    {
+     "token": "teachers are needed worldwide",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://luminosfund.org/luminos-method/identity-self-belief/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:11330",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/luminos-method/identity-self-belief/",
+     "verdict": "absent"
+    },
+    {
+     "token": "% of school-aged students in Sub-Saharan Africa are unable to read and understand a simple story",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://luminosfund.org/luminos-method/phonics-for-first-generation-readers/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:15277",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/luminos-method/phonics-for-first-generation-readers/",
+     "verdict": "absent"
+    },
+    {
+     "token": "% of our students’ parents in Ghana never attended school themselves",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://luminosfund.org/luminos-method/teacher-led-assessment/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:9195",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/luminos-method/teacher-led-assessment/",
+     "verdict": "absent"
+    },
+    {
+     "token": "children will reach the final grade of primary school without gaining basic reading skills",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://luminosfund.org/our-impact/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:6086",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Luminos students are twice as likely as their peers to complete primary school",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Luminos students read up to nine times faster than their peers",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "redirects to, and",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://luminosfund.org/page-sitemap.xml",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/xml; charset=utf-8",
+   "written_in": "latin:145178",
+   "forms_read": [
+    "slug"
+   ],
+   "tokens": [
+    {
+     "token": "page-sitemap.xml",
+     "verdict": "absent"
+    },
+    {
+     "token": "luminos.donorsupport.co",
+     "verdict": "absent"
+    },
+    {
+     "token": "luminosfund.donorsupport.co",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://luminosfund.org/sitemap_index.xml",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/xml; charset=utf-8",
+   "written_in": "latin:776",
+   "forms_read": [
+    "slug"
+   ],
+   "tokens": [
+    {
+     "token": "sitemap_index.xml",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://luminosfund.org/the-gambia/",
+   "pieces": [
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:7399",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "students served",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "teachers trained",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Since launching in 2022, the program has reached 4,555 children with joyful, foundational learning through 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://manassa.news/en/news/25481",
@@ -18876,11 +19517,11 @@
     "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:en",
     "2026-12-11-dominican-republic-three-sittings-two-years-no-aplica:ar"
    ],
-   "observed": "2026-12-11",
+   "observed": "2026-12-19",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:5160",
+   "written_in": "latin:5020",
    "forms_read": [
     "h1",
     "slug",
@@ -18908,7 +19549,7 @@
      "standing": "running-text"
     },
     {
-     "token": "Conocer: Convocatoria de Pruebas Nacionales. Año Escolar",
+     "token": "Convocatoria de Pruebas Nacionales",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -18916,7 +19557,15 @@
      "standing": "running-text"
     },
     {
-     "token": "colocar las informaciones correspondientes a: Año Escolar. Convocatoria de Pruebas Nacionales",
+     "token": "las informaciones correspondientes a",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Código de Estudiante (Numero de Registro Estudiantel (RNE))",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -18948,7 +19597,7 @@
      "standing": "running-text"
     },
     {
-     "token": "Quiero saber el resultado de la tercera convocatoria",
+     "token": "Conocer: Convocatoria de Pruebas Nacionales. Año Escolar",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -18956,12 +19605,20 @@
      "standing": "running-text"
     },
     {
-     "token": "gracias por los resultados, aunuqe pase por poco la 3ra convocatoria por 1 punto",
+     "token": "colocar las informaciones correspondientes a: Año Escolar. Convocatoria de Pruebas Nacionales",
      "verdict": "found",
      "form": "body",
      "forms": [],
      "h1_served": true,
      "standing": "running-text"
+    },
+    {
+     "token": "Quiero saber el resultado de la tercera convocatoria",
+     "verdict": "absent"
+    },
+    {
+     "token": "gracias por los resultados, aunuqe pase por poco la 3ra convocatoria por 1 punto",
+     "verdict": "absent"
     },
     {
      "token": "Pruebas Nacionales",
@@ -18976,19 +19633,11 @@
     },
     {
      "token": "3ra convocatoria",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
+     "verdict": "absent"
     },
     {
      "token": "tercera convocatoria",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
+     "verdict": "absent"
     },
     {
      "token": "http://certificado.ministeriodeeducacion.gob.do",
