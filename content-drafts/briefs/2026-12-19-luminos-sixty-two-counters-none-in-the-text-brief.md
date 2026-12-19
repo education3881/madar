@@ -130,8 +130,17 @@ of the Luminos Method."* Neither closes the 149,290 difference arithmetically, a
    claim resting on one.
 7. **`2x` and `9x` sit in the same numeric attribute as the counts** (*twice as likely*, *nine times
    faster*). Report it as the fact it is. It is not a defect.
-8. **The two 301s are housekeeping, not a finding.** `/the-numbers/` and `/long-term-impact/` both redirect
-   to `/results/`, which the same sitemap declares and which answers. One sentence at most.
+8. **AMENDED AT CELL 2, AND THE AMENDMENT REVERSES THIS RULING.** It read: *the two 301s are housekeeping,
+   not a finding — `/the-numbers/` and `/long-term-impact/` both redirect to `/results/`, which the same
+   sitemap declares and which answers. One sentence at most.* **`/results/` DOES NOT ANSWER. It is itself one
+   of the nine, and it redirects to `/our-impact/`.** So the register declares a page called *the numbers*,
+   and following it lands on another declared redirect, and following THAT lands on the page whose numbers
+   are not in its text. Three of the nine are declared addresses redirecting to other declared addresses that
+   also redirect — `/the-numbers/`, `/long-term-impact/` and `/why-education/` — and a fourth, `/donate/`,
+   leaves for a fourth host, `luminos.donorsupport.co`. **It gets its own section, and the sentence that
+   called it housekeeping was written before the second hop was read.** *A redirect target was assumed to be
+   a destination because the sitemap declared it; the status code was one request away and the brief guessed
+   instead.*
 9. **Name both hosts, every time, and never write "the register" where two are in play.** The Fund's own
    `luminosfund.org` and the `shorthandstories.com` subdomain its navigation points at are two different
    hosts, and the whole point of the last section is which figures live on which.

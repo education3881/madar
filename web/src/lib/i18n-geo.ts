@@ -99,6 +99,8 @@ export const COUNTRY_AR: Record<string, string> = {
   Rwanda: 'رواندا',
   Nigeria: 'نيجيريا',
   Ethiopia: 'إثيوبيا',
+  Liberia: 'ليبيريا',
+  Gambia: 'غامبيا',
   Tanzania: 'تنزانيا',
   Senegal: 'السنغال',
   Benin: 'بنين',
