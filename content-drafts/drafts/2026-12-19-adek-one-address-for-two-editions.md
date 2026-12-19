@@ -1,6 +1,6 @@
 ---
 title: "One address for two editions, and no canonical at all"
-dek: "Abu Dhabi's education department declares 343 addresses. Three hundred and twelve of them state an address of their own, and not one states its own: the English page and the Arabic page of a path declare the same address, which is neither of them."
+dek: "Abu Dhabi's education department declares 343 addresses. The English page and the Arabic page of a path declare one address between them, and the page served at that address is the English one."
 date: 2026-12-19
 country: United Arab Emirates
 countries: [United Arab Emirates]
@@ -16,32 +16,41 @@ contains_composites: false
 arabicVersion: 2026-12-19-adek-one-address-for-two-editions
 approved: false
 sources:
-  - title: "Abu Dhabi Department of Education and Knowledge (ADEK) — the department's own declared index of itself, read at this desk on 2026-12-19 (Asia/Dubai). It declares 347 location entries naming 343 DISTINCT addresses, the surplus of four being two news items each declared twice in both editions. Every rate in this piece is stated over 343 or over a named subset of it, and the 31 addresses that serve no og:url at all are named as out of the comparison rather than counted as agreeing."
-    url: "https://www.adek.gov.ae/en/Sitemap"
+  - title: "Abu Dhabi Department of Education and Knowledge (ADEK) — the department's own declared index of itself, the XML sitemap at /sitemap.xml, 193,378 bytes, read at this desk on 2026-12-19 (Asia/Dubai) and re-read independently at a second desk the same day. It declares 347 location entries naming 343 DISTINCT addresses, the surplus of four being two news items each declared twice in both editions. Every rate in this piece is stated over 343 or over a named subset of it, and the 31 addresses that serve no og:url at all are named as out of the comparison rather than counted as agreeing."
+    url: "https://www.adek.gov.ae/sitemap.xml"
   - title: "ADEK — all 343 declared addresses, each requested once from this runner on 2026-12-19 and each document's raw markup retained. The og:url, canonical and hreflang measurements in this piece were taken from those 343 saved documents by an attribute scanner written at this desk, which ends a quoted attribute value at the FIRST matching quote as the HTML parsing rules require. Measured: 312 of the 343 serve an og:url meta element and 31 serve none; all 312 values begin https://www.adek.gov.ae/ and ZERO of them carry a language prefix; the value equals the address it was fetched from on ZERO of the 312; the 312 values collapse to exactly 156 distinct addresses; of the 156 twin pairs in which both editions serve an og:url, all 156 serve an IDENTICAL value and none differ."
     url: "https://www.adek.gov.ae/en/About/About-Us"
   - title: "ADEK — the Arabic edition of the same page, read at this desk on 2026-12-19. http 200, 130,585 bytes against the English page's 127,859. Both serve the identical og:url value, 'https://www.adek.gov.ae/About/About-Us', and it is one of the twelve of 312 that keep the path's hyphens rather than rendering them as spaces. The six paths that do so are the two front pages, /404, /502, /About/About-Us, /Get-In-Touch and /Sitemap, each in both editions."
     url: "https://www.adek.gov.ae/ar-AE/About/About-Us"
-  - title: "ADEK — the absence of a canonical link and of an hreflang attribute, measured over all 343 saved documents at this desk on 2026-12-19. The string 'canonical' occurs ZERO times in 343 of 343 documents, case-insensitively and anywhere in the document rather than only in the head; the string 'hreflang' likewise occurs ZERO times in 343 of 343. THE CONTROL IS REPORTED WITH THE ABSENCE AND IT DOES NOT HOLD EVERYWHERE: 340 of the 343 serve at least one link element, the largest serving 137, so on those 340 the instrument is shown to see the element kind it reports absent; on THREE it is not, those three being /en/Services at 206 bytes and /en/stlvchkr and /ar-AE/stlvchkr at 209 bytes each, which serve no head at all. On the og side, 312 documents serve exactly two og properties each and 31 serve none."
+  - title: "ADEK — the absence of a canonical link and of an hreflang attribute, measured over all 343 saved documents at this desk on 2026-12-19. The string 'canonical' occurs ZERO times in 343 of 343 documents, case-insensitively and anywhere in the document rather than only in the head; the string 'hreflang' likewise occurs ZERO times in 343 of 343. THE CONTROL IS REPORTED WITH THE ABSENCE AND IT DOES NOT HOLD EVERYWHERE: 340 of the 343 serve at least one link element, the largest serving 137, so on those 340 the instrument is shown to see the element kind it reports absent; on THREE it is not, those three being /en/Services at 209 bytes and /en/stlvchkr and /ar-AE/stlvchkr at 218 bytes each. All three serve a head; what none of the three serves is a link element of any kind, which is the element the absence is reported about. /en/Services is the one address of the 343 that does not answer 200: it answers 302 to https://www.tamm.abudhabi/en/abu-dhabi-government-entities/departmentofeducationandknowledge with a 209-byte Object moved body, and /ar-AE/Services is not declared in the index at all. On the og side, 312 documents serve exactly two og properties each and 31 serve none."
     url: "https://www.adek.gov.ae/en/Get-In-Touch"
   - title: "ADEK — 'ADEK to Champion Education Sector Innovation and Digital Transformation at GITEX Global 2021', dated on the page as 10/17/2021 1:30:00 PM, read in served text at this desk on 2026-12-19. It is the nearest thing to an account of the department's digital publishing that this desk found anywhere in the 343, and it is four years old: it quotes H.E. Amer Al Hammadi, ADEK Undersecretary, on 'developing and enhancing digital stakeholder service delivery as part of our ongoing digital transformation'. No page in the 343 names a digital or communications office, publishes a web standard, or describes how these pages are built. The department was not asked, and this piece does not characterise what it does not publish."
     url: "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-to-Champion-Education-Sector-Innovation-and-Digital-Transformation-at-GITEX-Global-2021"
+  - title: "ADEK — the address the English and Arabic About pages both declare for themselves, requested at this desk on 2026-12-19 to establish whether anything is served at it. http 200, 127,859 bytes, sha256 47a65199812baf26..., identical in the same minute to the bytes served at /en/About/About-Us, while /ar-AE/About/About-Us is 130,585 bytes and a different digest. The same test was run on three further declared values and held on all three: /Get-In-Touch at 125,594 bytes, /Sitemap at 128,447 and, percent-encoded, '/Education%20System/Private%20Schools' at 134,250, each byte-identical to its English page and none to its Arabic one. The raw form of that last value, with its spaces unencoded as the register writes them, was refused by this desk's client before a request was sent. Two declared values answered 200 with an identical 247-byte body headed 'Request Rejected': the prefix-free /502 and the prefix-free address declared by one news item."
+    url: "https://www.adek.gov.ae/About/About-Us"
   - title: "Madar — 'qa_composition', this publication's own standing assertion number 34, run on every build since 2026-10-20. It asserts that this publication's hreflang alternates are reciprocal and that its canonical and og:url values are shared by no two pages. It is cited here as a statement of this operation's own practice and not as a recommendation to anybody."
     url: "https://madar.press/"
 ---
 
 Abu Dhabi's Department of Education and Knowledge publishes a sitemap of itself. It declares 347 entries
-naming 343 distinct addresses, and every one of those addresses answers this desk. Each page exists in two
-editions, English and Arabic, at two addresses that differ by a prefix: `/en/About/About-Us` and
-`/ar-AE/About/About-Us`.
+naming 343 distinct addresses. Three hundred and forty-two of them answer this desk with http 200 and one
+answers 302, redirecting off the domain. Each page exists in two editions, English and Arabic, at two
+addresses that differ by a prefix: `/en/About/About-Us` and `/ar-AE/About/About-Us`.
 
 **Three hundred and twelve of the 343 pages state an address of their own, in exactly one channel. Not one
 of them states its own.**
 
 The channel is `og:url`, a meta element whose entire purpose is to say which address a document lives at.
 On the English About page it reads `https://www.adek.gov.ae/About/About-Us`. On the Arabic About page it
-reads `https://www.adek.gov.ae/About/About-Us`. The two pages give one answer, the answer has no language
-prefix, and no page is served at it.
+reads `https://www.adek.gov.ae/About/About-Us`. The two pages give one answer, and the answer has no
+language prefix.
+
+**This desk requested that answer. It is served, and what is served at it is the English page.** The
+department answers `https://www.adek.gov.ae/About/About-Us` with http 200 and 127,859 bytes whose sha256
+is identical, in the same minute, to the bytes served at `/en/About/About-Us`; the Arabic page at
+`/ar-AE/About/About-Us` is 130,585 bytes and a different digest. The same holds on each of the four paths
+this desk tested that way. So the one address the pair declares between them is not an address at which
+nothing lives: it is the address of the English edition, and the Arabic page declares it as its own.
 
 ## Three hundred and twelve pages, one hundred and fifty-six addresses
 
@@ -61,13 +70,16 @@ fifty-six addresses between them, each address declared twice, by two pages that
 
 Three hundred of the 312 values contain a space.
 
-The department's paths are hyphenated, in the ordinary way: `/en/Education-in-Abu-Dhabi/Private-Schools`.
+The department's paths are hyphenated, in the ordinary way: `/en/Education-System/Private-Schools`.
 In the `og:url` channel the hyphens come out as spaces. The address the Arabic page for Abu Dhabi's private
 schools declares for itself is, verbatim and including the spaces,
-`https://www.adek.gov.ae/Education in Abu Dhabi/Private Schools`.
+`https://www.adek.gov.ae/Education System/Private Schools`.
 
-A space is not a character a URL may carry unencoded. That is not an opinion about style; it is the one
-thing this channel is for, and the value it holds is not an address.
+This desk requested that value too. Written as the register writes it, with the spaces in it, the request
+is refused by this desk's own client before it is sent. Written with each space percent-encoded, it answers
+http 200 with 134,250 bytes, and those bytes are byte-identical to `/en/Education-System/Private-Schools`.
+The register's own string is therefore not a string a client will send, and the address it would be if it
+were encoded is the English page.
 
 ## The twelve that keep their hyphens
 
@@ -75,12 +87,11 @@ Twelve of the 312 carry no space, and they are six paths in both editions: the t
 `/502`, `/About/About-Us`, `/Get-In-Touch` and `/Sitemap`.
 
 So the substitution is not applied everywhere. `/About/About-Us` keeps both of its hyphens and
-`/Education-in-Abu-Dhabi/Private-Schools` loses all of its. **Ten of the twelve equal their own address
-minus the language prefix, exactly, with nothing substituted** — the closest any page on this register
-comes to declaring where it is.
-
-The other two are the front pages. The English front page at `/en` and the Arabic front page at `/ar-AE`
-both declare `https://www.adek.gov.ae/`.
+`/Education-System/Private-Schools` loses all of its. **All twelve equal their own address with the
+language prefix removed, exactly, with nothing substituted.** That includes the two front pages: `/en` and
+`/ar-AE` both declare `https://www.adek.gov.ae/`, which is each of them minus its prefix. These twelve are
+the closest any page on this register comes to declaring where it is, and four of the six addresses they
+name were fetched at this desk and returned the English page.
 
 ## Nothing called canonical, and nothing called hreflang
 
@@ -101,10 +112,22 @@ cases, and on this register it mostly is. **340 of the 343 documents serve at le
 the largest serving 137**, so on those 340 the scanner that reports no canonical link demonstrably reads
 link elements. On the og side, 312 documents serve exactly two og properties each.
 
-**On three it cannot, and they are named rather than averaged away.** `/en/Services` at 206 bytes and
-`/en/stlvchkr` and `/ar-AE/stlvchkr` at 209 bytes each serve no head and no link element of any kind, so
-the absence reported on those three is an absence of everything and not a finding about canonical links.
-Three of 343 is 0.9% of the population, and the sentence above is true of 340.
+**On three it cannot, and they are named rather than averaged away.** `/en/Services` at 209 bytes and
+`/en/stlvchkr` and `/ar-AE/stlvchkr` at 218 bytes each serve no link element of any kind, so the absence
+reported on those three is an absence of everything and not a finding about canonical links. Each of the
+three does serve a head: two are headed *Health Check Page* and the third is an *Object moved* stub. Three
+of 343 is 0.9% of the population, and the sentence above is true of 340.
+
+`/en/Services` is also the one address in the index with no twin. The 31 that serve no `og:url` are
+fifteen paths present in both editions, which is thirty, plus that one. The index declares 171 English
+addresses and 170 Arabic ones, and the single address that breaks the mirror is the single address that is
+not a document: `/en/Services` answers 302 to the Abu Dhabi government's own services portal at
+`tamm.abudhabi`, and `/ar-AE/Services` is not declared at all. Under it, the index declares six service
+pages in English and the same six in Arabic.
+
+Two of the addresses this desk requested answered http 200 with the same 247-byte body, headed *Request
+Rejected* and offering a support identifier: the prefix-free `/502`, and the prefix-free address one news
+item declares for itself. A 200 with 247 bytes behind it is a filter answering, not a page.
 
 ## Who builds these pages
 
@@ -136,7 +159,9 @@ scanner written at this desk, which ends a quoted attribute value at the first m
 parsing rules require.
 
 The 31 pages that serve no `og:url` are not counted as agreeing with anything. The three pages that serve
-no head are named above. Nothing in this piece was read from an archive, and nothing was carried from a
+no link element are named above. Nine further requests were made at this desk to ask whether the declared
+values are served: the six distinct addresses named by the twelve hyphen-keeping values, one space-carrying
+value in both its raw and its percent-encoded forms, and one news item's prefix-free address. Nothing in this piece was read from an archive, and nothing was carried from a
 search summary.
 
 ---
@@ -232,3 +257,19 @@ the THIRD time in one run that this desk has asserted a count it could have meas
 first was the run's own clock, the second was the Luminos draft's title and dek — and the pattern is now
 plain enough to name: **a number that is cheap to measure is exactly the number a desk will estimate,
 because estimating it feels like reading it.***
+
+---
+
+## CELL 3 RECORD (not published)
+
+**Closed 2026-12-20 (Asia/Dubai) by the first content run of the Dubai day, at a desk that wrote neither
+the brief nor the draft. VERDICT: PASS — FAIL WITH ITEMS, NINE ITEMS, ALL NINE REPAIRED IN-RUN.**
+Verdict: `content-drafts/verdicts/2026-12-20-adek-one-address-for-two-editions-editor.md`.
+
+Nineteen figures re-derived from a fresh sweep of all 343 addresses; nineteen reproduced exactly. The nine
+repairs are listed in the verdict's *What this cell changed*. The body above is the **repaired** text at
+**1,450 words** with a **193-character** dek and **seven** source annotations.
+
+**Cell 4 composes against this text and not against the version cell 2 handed up.** The repairs moved the
+lead claim (a page *is* served at the declared address, and it is the English page), the one verbatim
+quoted `og:url` value, two byte figures and the dek.
