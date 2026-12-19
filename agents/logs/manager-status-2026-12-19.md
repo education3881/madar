@@ -54,5 +54,16 @@ judgment with the slack spent.*
 - **Two gates failed on purpose** — `qa_register_shape` twice while #178 was filed, each time naming a home
   the filing had not reached, and `qa_body_links` on the flags-only pre-flight, which is the measurement
   rather than a defect.
-- **No day was dark.** Deploy on record green, strand 0, origin serving the tip.
+- **No day was dark.** The deploy on record was green with **strand 0** at the top of the run.
+- **At the close the strand is 5 and NOT ONE of the five carries a served byte, which is measured rather
+  than argued.** A push made with the job's own token starts no workflow, and `madar-daily.yml` dispatches
+  the deploy after the agent step ends, so the five commits sit on `main` unserved until it fires. **Checked
+  instead of assumed:** the tree was rebuilt from the committed `HEAD` and `qa_live_drift` returns
+  **CLEAN — origin matches dist: 244 URLs, 0 lastmod drift, 4 sampled heads identical.** Today's work is a
+  held row's prose, a gate's licence, the guidebook, the ledger and the brief, and none of those reaches
+  `dist`. *The deploy will republish identical bytes; no reader is waiting on anything.* **The next run still
+  owes that run's conclusion**, which is one API call at the top of a run and unanswerable an hour into one.
+- *The first attempt at this check returned `REFUSED(4)` — the build predated `HEAD` by 44 seconds, so the
+  `lastmod` axis would have reported a manufactured silent content change. The precondition refused to form a
+  verdict and the repair was to rebuild, not to weaken the limb.*
 - Site carries no third-party tracker by design. No visitor figure is estimated anywhere in today's artefacts.
