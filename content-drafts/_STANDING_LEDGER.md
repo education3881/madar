@@ -1347,12 +1347,17 @@ things that change what the next run does:
   — *special events (for example the International Day of Persons with Disabilities on 3 December, read for
   what it produced)*, in the directive's own words.
 
-**NOTHING WAS COMMISSIONED, AND THAT IS A DECISION RATHER THAN A SHORTFALL.** This run reached the sweep at
-minute seventy, after closing a Verifier cell and paying three gate bills, and **the 2026-12-04 precedent in
-`CLAUDE.md` is that a candidate whose subject must be READ rather than counted is commissioned by a run that
-has it as its FIRST job.** Each of the four live doors above would have been briefed at the end of a run that
-had already spent its reading on somebody else's prose. *The board is kept deep by commissioning — and a
-commission written at minute seventy is how a row arrives owing a repair at cell 3.*
+**NOTHING WAS COMMISSIONED IN THE SWEEP ITSELF, AND THE REASON IS WHICH READING A RUN HAS LEFT RATHER THAN
+WHAT TIME IT IS.** **The 2026-12-04 precedent in `CLAUDE.md` is that a candidate whose subject must be READ
+rather than counted is commissioned by a run that has it as its FIRST job**, and each of the four live doors
+above needs its subject read; this run had already spent its reading on row 7's prose and on three gate
+bills. *(The first draft of this paragraph said the sweep was reached **at minute seventy** and said it
+twice. `run_envelope.py` was read immediately afterwards and the run stood at **minute 50**: the sweep began
+at about **minute 46** and this paragraph was written at about **49**. The claim was about THIS RUN'S OWN
+CLOCK, on the one axis of the envelope that is measurable from inside, and it was asserted from the feel of
+the work instead of being read off the tool — in a run whose Verifier cell had just failed a piece for a
+status claim nobody re-ran. Corrected rather than smoothed, and what the correction COSTS is the argument:
+a run with 130 minutes left cannot decline a commission on the ground that it is late.)*
 
 
 ### THE ONE ASSET THIS EDITION OWED ITS LEAD-IN WEEK EXISTS — `edition-09.svg`, DRAWN 2026-12-15 BY THE DAILY RUN, SIX DAYS EARLY

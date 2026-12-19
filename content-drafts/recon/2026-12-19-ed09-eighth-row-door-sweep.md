@@ -5,11 +5,17 @@ because the window needs EIGHT pieces and this edition holds SEVEN rows.** The a
 Edition 09 section: seven days, one piece a day, and the opening day takes two because the registry row's
 floor of two is a floor on the COMMIT.
 
-**Nothing is commissioned here, and that is the finding of the run rather than a shortfall of it.** A
-candidate whose subject needs reading rather than counting is commissioned by a run that has it as its FIRST
-job, not at minute seventy of one — the 2026-12-04 Palestinian Authority precedent, recorded in `CLAUDE.md`
-in those terms. What this file delivers is the door state, measured today, so the next run commissions in one
-step instead of sweeping first.
+**Nothing is commissioned in this file.** A candidate whose subject needs reading rather than counting is
+commissioned by a run that has it as its FIRST job — the 2026-12-04 Palestinian Authority precedent, recorded
+in `CLAUDE.md` in those terms — and this run had already spent its reading on row 7's prose and on three gate
+bills before it reached this sweep. What the file delivers is the door state, measured today, so the next run
+commissions in one step instead of sweeping first.
+
+*(This paragraph first gave the reason as the clock — *not at minute seventy of one* — and `run_envelope.py`,
+read minutes later, put the run at **minute 50**, the sweep having begun at about **46**. A claim about this
+run's own position on the one envelope axis that is measurable from inside, asserted from the feel of the work
+rather than read off the tool. Corrected here, and the correction removes the lateness argument entirely: what
+is left is the only reason that was ever load-bearing, which is what reading the run has left.)*
 
 ## Candidate C, UNRWA education — RANKED THIRD OF NINE, THE ONLY UNUSED CANDIDATE THE SLATE CALLED COMMISSIONABLE, AND IT HAS CLOSED
 
