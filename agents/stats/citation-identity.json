@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-18",
+ "observed": "2026-12-19",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -13953,6 +13953,709 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.entreculturas.org/category/memorias/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:5218",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/category/memorias/",
+     "verdict": "absent"
+    },
+    {
+     "token": "https://www.entreculturas.org/",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://www.entreculturas.org/es/publicaciones",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4034",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/es/publicaciones",
+     "verdict": "absent"
+    },
+    {
+     "token": "Home > Publicaciones > Informe Anual Entreculturas 2025",
+     "verdict": "absent"
+    },
+    {
+     "token": "https://www.entreculturas.org/publicacion/publicaciones_boletin36/",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://www.entreculturas.org/memorias/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "image/svg+xml",
+   "written_in": "too-short:144",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "https://www.entreculturas.org/wp-content/uploads/2023/09/memorias.svg",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "elements and ZERO",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "the first path a square with one rounded corner filled",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "أوّلُهما مربّعٌ بزاويةٍ واحدةٍ مدوَّرةٍ مملوءٌ بـ",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
+   "url": "https://www.entreculturas.org/publicacion/informe-anual-2024/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4747",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Informe Anual Entreculturas 2024",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "2025-07-11T10:27:08+02:00",
+     "verdict": "absent"
+    },
+    {
+     "token": "2026-01-12T09:15:43+01:00",
+     "verdict": "absent"
+    },
+    {
+     "token": "Memoria2024_ESP.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Memoria_Entreculturas_2024_ENG.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Minimemoria2024_ESP.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Minimemoria2024_CAT.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Minimemoria2024_ENG.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "listado-proyectos-2024.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "List-of-projects_Entreculturas-2024.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2025/06/",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2025/07/",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2025/10/",
+     "verdict": "absent"
+    },
+    {
+     "token": "the same split",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.entreculturas.org/publicacion/informe-anual-entreculturas-2023/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4657",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Informe Anual Entreculturas 2023",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "2024-07-03T11:16:46+02:00",
+     "verdict": "absent"
+    },
+    {
+     "token": "2026-10-13T15:29:22+02:00",
+     "verdict": "absent"
+    },
+    {
+     "token": "Informe-Anual-Entreculturas-2023.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Entreculturas_Annual-Report-2023.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Minimemoria-2023.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Minimemoria-2023-cat.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Minimemoria-2023_ing.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "listado-proyectos-2023.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "List-of-projects_Entreculturas-2023.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2024/06/",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2024/07/",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2024/09/",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2024/10/",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.entreculturas.org/publicacion/informe-anual-entreculturas-2025/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4471",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Informe Anual Entreculturas 2025",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Home > Publicaciones > Informe Anual Entreculturas 2025 — Informe Anual Entreculturas 2025 — 13 julio 2026 — Memorias",
+     "verdict": "absent"
+    },
+    {
+     "token": "2026-07-13T12:35:56+02:00",
+     "verdict": "absent"
+    },
+    {
+     "token": "2026-10-15T13:29:11+02:00",
+     "verdict": "absent"
+    },
+    {
+     "token": "InformeAnualEntreculturas2025_CAST.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Descargar PDF en castellano",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Annual-Report-2025_Entreculturas.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Descargar PDF en inglés",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Minimemoria2025_CAST.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Minimemoria2025_CAT.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Descargar PDF en catalán",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Minimemoria2025_ENG.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "listado-proyectos-2025.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "list-of-projects-2025.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Listado_subvenciones_Publicas_2025-.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Listado de subvenciones recibidas en 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "/uploads/2026/06/",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2026/07/",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2026/09/",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2026/10/",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2026/07/Minimemoria2025_ENG.pdf",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.entreculturas.org/quienes-somos/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:9281",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Martín Iriberri SJ es, desde 2023, el Director General de Entreculturas",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Director Ejecutivo",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Director de Cooperación Internacional",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "in one sentence",
+     "verdict": "absent"
+    },
+    {
+     "token": "un nutrido grupo de coordinadores y coordinadoras",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "the six-name sentence closes on",
+     "verdict": "absent"
+    },
+    {
+     "token": "con quienes, conjuntamente, orientan el día a día de la organización",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Al cierre de 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "377.080 las personas acompañadas",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Trabajamos en 26 sedes en toda España",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Beneficiario/a",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "en toda España",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "across 26 sedes",
+     "verdict": "absent"
+    },
+    {
+     "token": "en 46 países, a través de 233 proyectos",
+     "verdict": "absent"
+    },
+    {
+     "token": "the federation's own transparency page",
+     "verdict": "absent"
+    },
+    {
+     "token": "Somos una ONG de la Compañía de Jesús que defiende el derecho a la educación",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Bajo la denominación",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Fundación Entreculturas – Fe y Alegría",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "sujeta a la legislación española, queda constituida una Fundación privada, independiente, sin ánimo de lucro",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Somos una ONG de la Compañía de Jesús",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Beatriz de Felipe",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Sonia Fernández",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.entreculturas.org/transparencia/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:8577",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Informe Anual Entreculturas 2025",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Informe Anual Entreculturas 2024",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Informe Anual Entreculturas 2023",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Cuentas anuales e informes de auditoría",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "informe-anual-entreculturas-2023",
+     "verdict": "absent"
+    },
+    {
+     "token": "informe-anual-2024",
+     "verdict": "absent"
+    },
+    {
+     "token": "informe-anual-entreculturas-2025",
+     "verdict": "absent"
+    },
+    {
+     "token": "web_plan_estrategico_entreculturas_2020_2025_final_new_logo_ec.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "POL-004-Politica-de-inversiones.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Plan-de-Actuacion-2023.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Plan-de-Actuacion-2024.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Plan-actuacion-2025.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Plan-Actuacion-2026.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Presupuesto-2025-para-web-Hoja-1.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "politica-anticorrupcion-entreculturas.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "organigrama-entreculturas.pdf",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.entreculturas.org/wp-content/uploads/2025/07/Memoria2024_ESP.pdf",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
+   "url": "https://www.entreculturas.org/wp-content/uploads/2026/07/InformeAnualEntreculturas2025_CAST.pdf",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
    "url": "https://www.euronews.com/2026/05/21/gaza-students-sit-exams-in-tents-as-nearly-all-schools-lie-in-ruins",
    "pieces": [
     "2026-07-07-gaza-education-continuity:en",
@@ -13996,10 +14699,10 @@
   {
    "url": "https://www.feyalegria.org/cifras",
    "pieces": [
-    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
-    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
    ],
-   "observed": "2026-12-16",
+   "observed": "2026-12-19",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -14010,24 +14713,73 @@
    ],
    "tokens": [
     {
-     "token": "una comunidad global de más de 800.000 personas en 23 países",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "la labor que hacemos en 23 países",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
+     "token": "Compania de Jesus",
      "verdict": "absent"
+    },
+    {
+     "token": "Compañía de Jesús",
+     "verdict": "absent"
+    },
+    {
+     "token": "Memorias (2012 - 2024)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "memorias-grid-titulo",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2025/10/15120856/MEMORIA-FEDERATIVA-2024-Digital_SP.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "/uploads/2024/12/30100348/memoria-FyA-web-2023-ES.pdf",
+     "verdict": "absent"
+    },
+    {
+     "token": "Cada año compartimos un avance del camino recorrido",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "con el fin de dar a conocer y difundir la labor que hacemos en 23 países",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "23 national directors",
+     "verdict": "absent"
+    },
+    {
+     "token": "Director de Fe y Alegría España-Entreculturas",
+     "verdict": "absent"
+    },
+    {
+     "token": "actualidad.feyalegria.org/cifras#memoria-federativa",
+     "verdict": "absent"
+    },
+    {
+     "token": "Federación Internacional Fe y Alegría",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "ثلاثةً وعشرين مديرًا وطنيًّا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
     }
    ],
    "state": "partial"
@@ -14131,10 +14883,10 @@
   {
    "url": "https://www.feyalegria.org/donde-estamos",
    "pieces": [
-    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
-    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
    ],
-   "observed": "2026-12-16",
+   "observed": "2026-12-19",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -14145,7 +14897,11 @@
    ],
    "tokens": [
     {
-     "token": "HOY ESTAMOS PRESENTES EN 23 PAÍSES, ACOMPAÑANDO A QUIENES MÁS LO NECESITAN",
+     "token": "https://www.feyalegria.org/donde-estamos",
+     "verdict": "absent"
+    },
+    {
+     "token": "HOY ESTAMOS PRESENTES EN 23 PAÍSES",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -14177,53 +14933,7 @@
      "standing": "running-text"
     },
     {
-     "token": "Fe y Alegría Internacional",
-     "verdict": "found",
-     "form": "title",
-     "forms": [
-      "title"
-     ],
-     "h1_served": true,
-     "standing": "warning"
-    },
-    {
-     "token": "Burundi y Ruanda",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "R.D. del Congo",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "Guinea Conacky",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "republica-democratica-del-congo",
-     "verdict": "absent"
-    },
-    {
-     "token": "guinea-conacky",
-     "verdict": "absent"
-    },
-    {
-     "token": "República Democrática del Congo",
-     "verdict": "absent"
-    },
-    {
-     "token": "/pais/fe-y-alegria-internacional",
+     "token": "https://www.feyalegria.org/pais/fe-y-alegria-internacional",
      "verdict": "absent"
     },
     {
@@ -14231,20 +14941,24 @@
      "verdict": "absent"
     },
     {
-     "token": "Calle 35 # 21-19",
+     "token": "https://www.feyalegria.org/wp-sitemap.xml",
+     "verdict": "absent"
+    },
+    {
+     "token": "https://www.feyalegria.org/pais/cuba",
+     "verdict": "absent"
+    },
+    {
+     "token": "Cuba | Fe y Alegría Internacional",
+     "verdict": "absent"
+    },
+    {
+     "token": "Federación Internacional Fe y Alegría",
      "verdict": "found",
      "form": "body",
      "forms": [],
      "h1_served": true,
      "standing": "running-text"
-    },
-    {
-     "token": "Telefono (+57) 601 771 2362",
-     "verdict": "absent"
-    },
-    {
-     "token": "Copyright (c) 2026",
-     "verdict": "absent"
     }
    ],
    "state": "partial"

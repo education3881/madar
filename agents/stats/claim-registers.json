@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-18",
+ "observed": "2026-12-19",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -4545,6 +4545,129 @@
    "state": "live-only"
   },
   {
+   "url": "https://www.entreculturas.org/category/memorias/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2024-06-24",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.entreculturas.org/es/publicaciones",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.entreculturas.org/memorias/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.entreculturas.org/publicacion/informe-anual-2024/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-05-14",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.entreculturas.org/publicacion/informe-anual-entreculturas-2023/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-06-06",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.entreculturas.org/publicacion/informe-anual-entreculturas-2025/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-08-17",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.entreculturas.org/quienes-somos/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-10-17",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.entreculturas.org/transparencia/",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2026-09-05",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.entreculturas.org/wp-content/uploads/2025/07/Memoria2024_ESP.pdf",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": true,
+   "snapshot": "2025-10-27",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.entreculturas.org/wp-content/uploads/2026/07/InformeAnualEntreculturas2025_CAST.pdf",
+   "pieces": [
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:en",
+    "2026-12-12-entreculturas-spanish-in-july-english-in-october:ar"
+   ],
+   "observed": "2026-12-19",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
    "url": "https://www.euronews.com/2026/05/21/gaza-students-sit-exams-in-tents-as-nearly-all-schools-lie-in-ruins",
    "pieces": [
     "2026-07-07-gaza-education-continuity:en",
@@ -4559,8 +4682,8 @@
   {
    "url": "https://www.feyalegria.org/cifras",
    "pieces": [
-    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
-    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
    ],
    "observed": "2026-12-13",
    "archived": false,
@@ -4585,8 +4708,8 @@
   {
    "url": "https://www.feyalegria.org/donde-estamos",
    "pieces": [
-    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
-    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
    ],
    "observed": "2026-12-14",
    "archived": true,
@@ -5090,10 +5213,12 @@
     "2026-12-11-colombia-icfes-four-calendars-no-fonts:en",
     "2026-12-11-colombia-icfes-four-calendars-no-fonts:ar"
    ],
-   "observed": "2026-12-18",
-   "archived": null,
-   "archive_note": "archive error: timeout",
-   "state": "archive-unknown"
+   "observed": "2026-12-19",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
   },
   {
    "url": "https://www.icfes.gov.co/wp-content/uploads/2026/11/V1_2027_Calendario11A.pdf",
@@ -5114,10 +5239,12 @@
     "2026-12-11-colombia-icfes-four-calendars-no-fonts:en",
     "2026-12-11-colombia-icfes-four-calendars-no-fonts:ar"
    ],
-   "observed": "2026-12-18",
-   "archived": null,
-   "archive_note": "archive error: timeout",
-   "state": "archive-unknown"
+   "observed": "2026-12-19",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
   },
   {
    "url": "https://www.icfes.gov.co/wp-content/uploads/2026/11/V1_2027_CalendarioTyT1erSem.pdf",
@@ -5125,10 +5252,12 @@
     "2026-12-11-colombia-icfes-four-calendars-no-fonts:en",
     "2026-12-11-colombia-icfes-four-calendars-no-fonts:ar"
    ],
-   "observed": "2026-12-18",
-   "archived": null,
-   "archive_note": "archive error: timeout",
-   "state": "archive-unknown"
+   "observed": "2026-12-19",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
   },
   {
    "url": "https://www.icfes.gov.co/wp-content/uploads/2026/11/V1_2027_CalendarioTyT2doSem.pdf",

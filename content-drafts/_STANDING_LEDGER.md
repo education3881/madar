@@ -1236,6 +1236,94 @@ never dirtied: `git status` clean and `HEAD == origin/main` either side of the p
 
 ## Edition 09 (special and sponsored education programmes; Entreculturas the highlight) · 21 to 27 December 2026 · founder directive of 2026-11-26
 
+### THE WHOLE OPENING WAS PRE-FLIGHTED ON 2026-12-19 BY THE SECOND CONTENT RUN OF THE DUBAI DAY, ON A REAL GIT WORKTREE, AND AFTER THREE RED GATES IT BUILDS GREEN — THE THREE BILLS ARE PAID ON DISK AND NOT MERELY MEASURED
+
+**2026-12-19's floor was met at 03:2x by the Colombia ship, 2026-12-20 is Edition 08's last window day and
+`2026-12-11-dominican-republic-three-sittings-two-years-no-aplica` is the only row that can cover it, and
+this run opened 18:17 +04 against a job killed at 21:16 +04 — so it could not cross Dubai midnight even had
+the board allowed a ship.** *A run that cannot reach tomorrow and must not spend today's only coverable row
+has one thing to add, and it is depth.* It spent its second half on the opening two days out.
+
+**THE OPENING PAIR TAKEN TO THE GATE WAS ROWS 1 AND 2** — `2026-12-12-fe-y-alegria-thirteen-years-ten-entries`
+and `2026-12-12-entreculturas-spanish-in-july-english-in-october` — **and the pair is forced rather than
+chosen: row 6 CITES row 1 as a source**, so row 1 cannot be later than row 6, and the registry row's floor of
+two needs a second in the same commit.
+
+**THREE GATES RED IN SEQUENCE, EVERY ONE OF THEM THE STRUCTURAL BLINDNESS A FLIP ALWAYS MEETS, AND EVERY ONE
+IS NOW PAID ON DISK RATHER THAN RECORDED AS A NUMBER:**
+
+| build | red | what it was | paid by |
+|---|---|---|---|
+| 1 | `qa_claim_registers --check` | **10 cited registers with no row**, all ten row 2's Entreculturas addresses — a held piece's registers are never asked, because the check half is scoped to the approved corpus | `--emit` run at this desk: 13 asked, 0 throttled, **601 rows now on file**, CLEAN |
+| 2 | `qa_annotation_figures` | **88 annotation quantities** owing provenance in **34 distinct tokens**, every one of them row 2's and **none of them row 1's** | **34 provenance rows hand-written here**, OK |
+| 3 | `qa_body_links` inbound limb | **FOUR rows — `[en]` and `[ar]` for both slugs — `no piece points at it`**; nothing approved rails at either, the only piece naming row 1 being row 6, which is held | **two reciprocal rails**, below |
+
+**AND `qa_citation_identity --emit` WAS RUN IN THE SAME PASS** — CLEAN at **393 quotation-bearing registers**
+— so the pair's third citation gate is settled too. *The Brunei flip of 12-02 red these same gates on an
+ordinary morning; this is an edition's OPENING morning, where a red gate costs the registry row as well as
+the day.*
+
+**#114's YIELD ON THESE 34, AND IT IS THE LOWEST THIS OPERATION HAS MEASURED: EXACTLY ONE is a register's own
+substantive figure** — `233`, inside the span *en 46 países, a través de 233 proyectos* the organisation's own
+transparency page prints beside the same 377.080 — and it is in the annotation precisely to show that the
+register relates its two counts where the body's sentence does not. The other 33 are **this desk's own
+measurements of somebody else's bytes** (nineteen byte counts, served-text character counts and PDF stream
+and /Font tallies), **four user-unit lengths off an icon's own viewBox with the viewBox's own 50 beside them**,
+**two digits inside file names** (`2020` in a strategic-plan filename, `004` in a policy number — licence a3's
+class met in a policy number rather than a colour), **two fields of a quoted timestamp** (`15` and `43` out of
+`09:15:43`, which licence (a) licenses as a DATE and whose Latin word boundaries do not reach the time of day
+inside the same literal — recorded rather than argued), **one HTTP status**, and **three of this publication's
+own ruling numbers** (#57, #86, #134).
+
+**THEN THE WHOLE OPENING WAS BUILT AND IT IS GREEN. The numbers the 2026-12-21 run does not have to
+re-derive:**
+
+| | measured 2026-12-19 on a worktree at `ee01549` |
+|---|---|
+| registry row | **COMPOSED BY EXTRACTION AND NEVER BY EYE** — the ledger's three fenced `ts` blocks parsed, **exactly one** carrying `number: 9` asserted, all ten fields asserted present |
+| the en-dashes | **READ OFF `number: 7`'s OWN `periodEn`**, U+2013, not typed — `21 – 27 December 2026` and `٢١ – ٢٧ ديسمبر ٢٠٢٦` |
+| the three derived fields | agree with `edition-09.svg`'s own bytes: `.kick` **#5B3A6E** = accent, ground rect **#EFEAF0** = ground, `<desc>`'s closing sentence = `themeEn` **verbatim** |
+| Edition 08 | moved to `'closed'` in the same splice, at eight against a floor of six |
+| permissible reciprocal targets | **EIGHT of eight** — all four of row 1's and all four of row 2's have room, none rails back; sudan-cant-wait room 2, morocco-ecoles room 2, chad-sudanese room 2, qatar-humanity room 2, turkiye-earthquake room 3 (three shared between the two rows) |
+| rails actually written in the pre-flight | **TWO, the minimum the inbound limb takes** — morocco → row 1, turkiye → row 2, both editions |
+| can the minimum strand anybody? | **NO. Not one held row's permissible count moves at all**, re-scored over the whole post-opening board; the board minimum stays **2** |
+| can the MAXIMAL eight strand anybody? | **NO** — it costs `2026-12-14-dubai-cares-framework-only-one-is-searchable` one of its three and nothing else, board minimum still 2. *So 12-21 may write between two and eight, and the only cost of generosity is one row's surplus.* |
+| full build: registry + both flags + two rails | **exit 0, ZERO red of forty gates** |
+| sitemap | **244 → 250, which is +6** |
+| and the +6 is DERIVABLE, so predict it before building | 4 article pages, plus **2 browse pages**: `browse/country/colombia` crosses `taxonomy.ts`'s `n >= 2` because **row 1 is `country: Colombia`** and `2026-12-11-colombia-icfes-four-calendars-no-fonts` was the corpus's only Colombian piece. **Row 2 is `country: Spain`, this corpus's FIRST, so it emits NOTHING** — a first piece on a country is below the bar, which is the facet arithmetic read in the direction that adds nothing |
+
+**The worktree was removed and the main tree re-built as the control: exit 0, forty gates, sitemap 244,
+matching the live origin.** *The pre-flight is not a substitute for the opening's own cells — the rail
+choice, the publish gate in writing and a #114 re-check after any annotation edit are still 12-21's — but
+all three bills are now PAID ON DISK in this commit, which is the difference between this pre-flight and the
+12-19 Dominican Republic one.*
+
+### AND THE DAY ARITHMETIC NO ARTEFACT OF THIS EDITION HAD WRITTEN DOWN: SEVEN ROWS AGAINST A WINDOW THAT NEEDS EIGHT PIECES
+
+**The window is seven days, 21 to 27 December, and the directive asks for one piece a day. The opening day
+takes TWO, because the registry row's floor of two is a floor on the COMMIT. So the window needs 2 + 6 =
+EIGHT pieces, and this edition holds SEVEN rows.** Every Edition 10 row is fenced to 2026-12-28 and Edition
+08's last row ships 2026-12-20, so **nothing outside this section can cover a day inside it.**
+
+*This section already said the floor of two is "a scheduling fact rather than a risk" because seven rows
+exist, and that sentence is true of the FLOOR and silent about the CALENDAR: a floor of six rows met by
+seven is a different question from seven days covered by seven rows when one of the days eats two.* **The
+repair is a commission, and the board is kept deep by commissioning and not by finding slack.**
+
+**THE SLATE'S THREE UNUSED CANDIDATES WERE RE-WALKED TODAY AND THE RANKED ONE HAS CLOSED.** Candidate **C,
+UNRWA education, ranked THIRD of nine and the only unused candidate the slate called commissionable, now
+answers http 403 to this runner** — `unrwa.org/what-we-do/education` returns **5,031 bytes carrying 58
+characters of served text**, *Just a moment… Enable JavaScript and cookies to continue*, against the slate's
+reading of 200 at 111,993 bytes and 25,653 characters on 2026-12-12; **the apex answers 403 too, at 4,947
+bytes, so it is the HOST and not the path.** No attempt was made to present this runner as anything other
+than what it is, and none will be. *A door is a property of the day, and the plan's own rule is that a
+register that cannot be reached today is a reason to SWAP and not to wait.* **So the eighth row must come
+from candidate H (`qf.org.qa`, whole and empty of its subject, a sub-path owed before it is a candidate),
+from candidate I (`jrs.net`, a 1,147-character shell whose second path has never been walked), or from a
+candidate nobody has written yet** — and the run that takes it should know that the slate's own spares are
+down to two unwalked paths and a 403.
+
+
 ### THE ONE ASSET THIS EDITION OWED ITS LEAD-IN WEEK EXISTS — `edition-09.svg`, DRAWN 2026-12-15 BY THE DAILY RUN, SIX DAYS EARLY
 
 **The 2026-12-14 weekly review named exactly one owed asset and this is it.** `web/public/covers/` held
