@@ -1,6 +1,6 @@
 ---
 title: "Sixty-two counters, and not one of them in the text"
-dek: "The Luminos Fund declares seventy-four pages about itself. Fourteen carry a number counter, sixty-two in all, and every digit sits in an attribute beside an element that is served empty. Five country pages sum to the global total exactly."
+dek: "The Luminos Fund declares seventy-four pages about itself. Fourteen carry a number counter, sixty-two in all, and every digit sits in an attribute beside an element that is served empty."
 date: 2026-12-19
 country: United States
 countries: [United States, Ethiopia, Ghana, Liberia, Lebanon, Gambia]
@@ -19,13 +19,13 @@ approved: false
 sources:
   - title: "The Luminos Fund — 'sitemap_index.xml', the register's own machine-readable index of itself, read at this desk on 2026-12-19 (Asia/Dubai) directly from this runner with no archive in the loop. http 200, 1,308 bytes, declaring EIGHT children: the post, page, project, category, post_tag, project_category, awsm_team_filters and author sitemaps. Only the page sitemap was swept for this piece, and the body says so."
     url: "https://luminosfund.org/sitemap_index.xml"
-  - title: "The Luminos Fund — 'page-sitemap.xml', read at this desk on 2026-12-19 directly from this runner. http 200, 218,948 bytes, declaring SEVENTY-FOUR addresses, all seventy-four distinct. Every address was requested once from this runner on the same day: SIXTY-FIVE answered http 200 and NINE answered http 301, and none answered 404. The nine, with the targets read from their own Location headers: /the-numbers/ and /long-term-impact/ to /results/; /results/ to /our-impact/; /why-education/ to /what-we-do/; /what-we-do/ to /our-program/; /resources/ to /financials/; /advisory-board/ to /our-boards/; /jessica/ to /donate; /donate/ to https://luminos.donorsupport.co/page/donations, a different host."
+  - title: "The Luminos Fund — 'page-sitemap.xml', read at this desk on 2026-12-19 directly from this runner. http 200, 218,948 bytes, declaring SEVENTY-FOUR addresses, all seventy-four distinct. Every address was requested once from this runner on the same day: SIXTY-FIVE answered http 200 and NINE answered http 301, and none answered 404. The nine, with the targets read from their own Location headers: /the-numbers/ and /long-term-impact/ to /results/; /results/ to /our-impact/; /why-education/ to /what-we-do/; /what-we-do/ to /our-program/; /resources/ to /financials/; /advisory-board/ to /our-boards/; /jessica/ to /donate; /donate/ to https://luminosfund.donorsupport.co/page/donations, a different host. ALL NINE Location headers were re-read at a second desk on 2026-12-20 with a different user agent and all nine reproduce; the donate target was given as 'luminos.donorsupport.co' at cell 2 and the header says 'luminosfund.donorsupport.co', corrected at cell 3."
     url: "https://luminosfund.org/page-sitemap.xml"
-  - title: "The Luminos Fund — the home page, read in served text at this desk on 2026-12-19 directly from this runner. http 200, 418,958 bytes, 5,013 characters of served text by the ruler named in this annotation (script and style elements removed, tags replaced by a single space, HTML entities resolved, runs of whitespace collapsed). It carries SIX number counters as 'data-number-value' attributes: 92, 630439, 95, 19840, 3045 and 414761, with the labels quoted in the body. The string '630439' occurs EXACTLY ONCE in the whole document and that once is inside the attribute; the separated form '630,439' occurs ZERO times. The element each counter paints into is served as '<span class=\"percent-value\"></span>', empty, with the thousands separator supplied by a second attribute, 'data-number-separator=\",\"'."
+  - title: "The Luminos Fund — the home page, read in served text at this desk on 2026-12-19 directly from this runner. http 200, 418,958 bytes, 5,013 characters of served text by the ruler named in this annotation (script and style elements removed, tags replaced by a single space, HTML entities resolved, runs of whitespace collapsed). It carries SIX number counters as 'data-number-value' attributes: 92, 630439, 95, 19840, 3045 and 414761, with the labels quoted in the body. The string '630439' occurs EXACTLY ONCE in the whole document and that once is inside the attribute; the separated form '630,439' occurs ZERO times. The element each counter paints into is served as '<span class=\"percent-value\"></span>', empty, with the thousands separator supplied by a second attribute, 'data-number-separator=\",\"'. THE HEADING 'Our results' OCCURS TWICE IN THIS DOCUMENT, at byte offsets 310,648 and 319,409, and the six counters are split across them by POSITION and not by proximity: the 92 stands at offset 303,372, above both, under its own heading reading 'of children in low-income countries cannot read by age 10'; 630,439 and 95 fall under the first; 19,840, 3,045 and 414,761 under the second. Read at a second desk on 2026-12-20 by locating each counter and each heading in the markup rather than by pairing a counter with its nearest heading. AND THE PAGE IS 418,958 BYTES ON EVERY ONE OF FIVE READINGS AND CARRIES FIVE DISTINCT sha256 DIGESTS, so this annotation states its length and claims no digest identity for it."
     url: "https://luminosfund.org/"
-  - title: "The Luminos Fund — '/our-impact/', read in served text at this desk on 2026-12-19 directly from this runner. http 200, 330,733 bytes, 7,714 characters of served text. TWELVE counter attributes, in eight distinct values: 95, 2x, 9x, 90, 630439, 413973, 19840 and 49, the last four of which appear twice each. Two of the twelve hold values that are not numbers at all — '2x' and '9x', labelled 'Luminos students are twice as likely as their peers to complete primary school' and 'Luminos students read up to nine times faster than their peers'. This is the page that '/results/' redirects to, and '/results/' is what '/the-numbers/' redirects to."
+  - title: "The Luminos Fund — '/our-impact/', read in served text at this desk on 2026-12-19 directly from this runner. http 200, 330,733 bytes, 7,714 characters of served text. TWELVE counter attributes, in eight distinct values: 95, 2x, 9x, 90, 630439, 413973, 19840 and 49, the last four of which appear twice each. Two of the twelve hold values that are not numbers at all — '2x' and '9x', labelled 'Luminos students are twice as likely as their peers to complete primary school' and 'Luminos students read up to nine times faster than their peers'. This is the page that '/results/' redirects to, and '/results/' is what '/the-numbers/' redirects to. ACROSS ALL SIXTY-FIVE LIVE PAGES the sixty-two counters hold FORTY-FOUR distinct values, re-counted at a second desk on 2026-12-20 over a fresh sweep of all seventy-four declared addresses; the figure was given as fifteen at cells 1 and 2, which is exactly the number of distinct values of two digits or fewer together with the two multipliers, so a subset was counted and carried as the whole."
     url: "https://luminosfund.org/our-impact/"
-  - title: "The Luminos Fund — '/ethiopia/', read in served text at this desk on 2026-12-19 directly from this runner. http 200. EIGHT counter attributes in two blocks: a cumulative block giving 481,762 'students served', 15,291 'teachers trained' and 812,673 'total community members engaged', and a second block headed 'The 2026-2027 School Year' giving 2,792 classrooms, 96,422 students, 6 regional states and cities and 11 community partners. It is the ONE page in this sweep that prints a scope note, and the note is quoted in full in the body: 'These numbers include both Luminos direct delivery classrooms and government adoption classrooms.' It also quotes a named government official with his post — Mesfin Yacob, Sodo Zuria Woreda School Improvement and Supervision Directorate Team Leader, described on the page as an Ethiopian government district-level official — and names staff with their posts in the present tense, among them Dr. Alemayehu 'Alex' Hailu Gebre, Senior Director of Programs, Ethiopia."
+  - title: "The Luminos Fund — '/ethiopia/', read in served text at this desk on 2026-12-19 directly from this runner. http 200. EIGHT counter attributes in two blocks: a cumulative block giving 481,762 'students served', 15,291 'teachers trained' and 812,673 'total community members engaged', and a second block headed 'The 2026-2027 School Year' giving 2,792 classrooms, 96,422 students, 6 regional states and cities and 11 community partners. It is the ONE page in this sweep that prints a scope note, and the note is quoted in full in the body: 'These numbers include both Luminos direct delivery classrooms and government adoption classrooms.' The eighth counter on the page is '95', whose own markup carries 'data-bar-bg-color=\"#F1B434\"' and whose served label is the single character '%'. It also quotes a named government official with his post — Mesfin Yacob, Sodo Zuria Woreda School Improvement and Supervision Directorate Team Leader, described on the page as an Ethiopian government district-level official — whose quotation is carried in the body of this piece and was re-read verbatim from the served text at a second desk on 2026-12-20; and it names staff with their posts in the present tense, among them Dr. Alemayehu 'Alex' Hailu Gebre, Senior Director of Programs, Ethiopia."
     url: "https://luminosfund.org/ethiopia/"
   - title: "The Luminos Fund — '/ghana/', '/liberia/', '/lebanon/' and '/the-gambia/', all read in served text at this desk on 2026-12-19 directly from this runner, all four http 200. Their cumulative blocks give 'students served' as 42,931, 89,978, 11,213 and 4,555 and 'teachers trained' as 1,010, 2,578, 565 and 391. On two of the four the cumulative figure is ALSO printed as prose on the same page, and the prose dates it: 'Since launching in 2022, the program has reached 4,555 children with joyful, foundational learning through 2025' on the Gambia page, and 'Since 2016, Luminos has provided high-quality education to 11,213 vulnerable children in Lebanon' on the Lebanon page. Those two sentences are the only dates this publication could find for any cumulative counter on the register."
     url: "https://luminosfund.org/ghana/"
@@ -33,14 +33,19 @@ sources:
     url: "https://luminos-2025-annual-report.shorthandstories.com/"
   - title: "The Luminos Fund — 'A Curriculum Refresh: Strengthening Ghana's Complementary Basic Education Program', by Nunya Apetsi, 10 April 2026. CITED BY THIS PUBLICATION ON 2026-05-28 in '2026-05-28-ghana-cbe-curriculum' for 3,844 pages of new Ghanaian teaching and learning materials and a projected annual reach of 13,000 children. Both figures are restated by the 2025 Annual Report read today as 'more than 3,800 pages' and 'around 13,000 out-of-school children each year', so the seven-month-old citation holds. It is re-read here as the control on a register this publication has quoted before."
     url: "https://luminosfund.org/blog/a-curriculum-refresh-strengthening-ghanas-cbe-program/"
+  - title: "The Luminos Fund — '/luminos-method/teacher-led-assessment/', '/luminos-method/community-teachers/' and '/luminos-method/identity-self-belief/', read in served text at this desk on 2026-12-20 directly from this runner, all three http 200 at 11,289, 13,969 and 14,036 characters of served text. THESE ARE THREE OF THE FOURTEEN COUNTER-CARRYING PAGES AND THEY HOLD THE FOUR COUNTERS ON THIS REGISTER WHOSE SUBJECT IS NOT THE FUND'S OWN WORK, two of them the largest values anywhere in the sweep: 262,000,000 'children will reach the final grade of primary school without gaining basic reading skills', 69,000,000 'teachers are needed worldwide', and 89 '% of school-aged students in Sub-Saharan Africa are unable to read and understand a simple story'. The fourth is the home page's own first counter, 92 '% of children in low-income countries cannot read by age 10'. This piece makes NO claim about where those four figures came from and does not report them as unattributed: the home page's served text names UNESCO twice and the World Bank once, and '/luminos-method/community-teachers/' names UNESCO once, and whether any of those mentions attributes any of these four counters was not established at this desk. The first draft of this annotation asserted that the pages print the figures beside no citation; it was struck at the cell that wrote it, after a keyword read of the same bytes found the three institution names. An instrument's silence is not evidence, and neither is a desk's. A fourth page of the fourteen, '/luminos-method/phonics-for-first-generation-readers/', carries the value 77 twice, labelled '% of our students' parents in Ghana never attended school themselves', which IS a figure about the Fund's own population and is counted as one."
+    url: "https://luminosfund.org/luminos-method/teacher-led-assessment/"
+  - title: "The Luminos Fund — '/kristof-holiday-impact-prize/', read in served text at this desk on 2026-12-20 directly from this runner. http 200, 4,794 characters of served text, the SHORTEST of the fourteen counter-carrying pages. It carries FOUR counters — 95, 2x, 9x and 90 — every one of them a value also carried on '/our-impact/' or '/our-program/', and every one of its paint elements served empty like the other fifty-eight."
+    url: "https://luminosfund.org/kristof-holiday-impact-prize/"
   - title: "The Luminos Fund — '/who-we-are/' and '/our-program/', read in served text at this desk on 2026-12-19 directly from this runner, both http 200. '/who-we-are/' carries ONE counter, 630439, and 4,196 characters of served text; '/our-program/' carries THREE — 95, 9x and 2x — and 13,864 characters. Neither page prints its counter's value anywhere in its own text."
     url: "https://luminosfund.org/who-we-are/"
 ---
 
 The Luminos Fund runs accelerated primary education for children who have never been to school or who left
-it early, in Ethiopia, Ghana, Liberia, Lebanon and The Gambia. On its home page, under a heading that reads
-*Our results*, it lists what it counts: children given a second chance education, teachers trained,
-government classrooms using its approach, parents and guardians engaged.
+it early, in Ethiopia, Ghana, Liberia, Lebanon and The Gambia. On its home page the heading *Our results*
+appears **twice**, and between the two of them the page lists five of the things the Fund counts: children
+given a second chance education, the share of graduates who transition to government school, teachers
+trained, government classrooms using its approach, parents and guardians engaged.
 
 **Beside each label, in the text a reader is served, there is nothing.**
 
@@ -64,13 +69,23 @@ The register declares its own population, which is what makes a count of it poss
 from this desk on 19 December 2026: **sixty-five answered http 200 and nine answered http 301.** None
 answered 404.
 
-Across the sixty-five live pages there are **sixty-two number counters, on fourteen pages, in fifteen
+Across the sixty-five live pages there are **sixty-two number counters, on fourteen pages, in forty-four
 distinct values.** On every one of the sixty-two, the element the counter paints into is served empty.
 
 Two of the sixty-two hold values that are not numbers. On `/our-impact/`, `data-number-value="2x"` is
 labelled *Luminos students are twice as likely as their peers to complete primary school* and
 `data-number-value="9x"` is labelled *Luminos students read up to nine times faster than their peers*. The
 attribute is the same attribute; what it holds is a multiplier.
+
+And four of the sixty-two are not counts of the Fund's own work at all. The two largest values in the whole
+register are among them: `data-number-value="262000000"`, labelled *children will reach the final grade of
+primary school without gaining basic reading skills*, on `/luminos-method/teacher-led-assessment/`, and
+`data-number-value="69000000"`, labelled *teachers are needed worldwide*, on
+`/luminos-method/community-teachers/`. A third, `89`, is *% of school-aged students in Sub-Saharan Africa
+are unable to read and understand a simple story*, and the fourth is the first counter on the home page —
+`92`, *% of children in low-income countries cannot read by age 10*, which sits above both *Our results*
+headings rather than under either. So the same attribute, on the same register, carries the Fund's count of
+its own classrooms and the state of the world, and the element is served empty for both.
 
 ## Five pages that add up, and five teachers missing
 
@@ -141,6 +156,15 @@ adoption classrooms."** The report separately states that *233,915 Ethiopian chi
 chance to learn through government adoption of the Luminos Method*. Those two sentences are an explanation
 available to a reader. Neither closes the 149,290, and this publication has not reconciled them.
 
+The same Ethiopia page carries the one thing none of its counters does: a person saying what he saw. Mesfin
+Yacob, whom the page describes as *Sodo Zuria Woreda School Improvement and Supervision Directorate Team
+Leader* and as an Ethiopian government district-level official, is quoted on it: *"I have been able to see
+closely how the lessons are given and how the teachers are committed. The follow up by teachers is quite
+amazing. They do much better than the regular teachers. Even highly paid teachers do not show this level of
+commitment and output. The classrooms are lively and have a lot of learning resources. I am now a champion
+of the program."* His sentences are in the text of the page. The number of classrooms he is describing —
+`2,792` on the same page — is not.
+
 One more thing about that document: it prints its own headline figure two ways. The letter from the chief
 executive gives *481,149*. The display two screens below gives **481, 149** — with a space inside the
 thousands group.
@@ -169,7 +193,7 @@ redirect.
 `/the-numbers/` sends a reader to `/results/`. `/results/` is itself one of the nine, and it sends them to
 `/our-impact/`. `/long-term-impact/` takes the same two hops. `/why-education/` goes to `/what-we-do/`,
 which goes to `/our-program/`. And `/donate/` leaves the Fund's own host altogether for
-`luminos.donorsupport.co`.
+`luminosfund.donorsupport.co`.
 
 **So the address the register's own index still calls *the numbers* resolves, in two hops, to the page
 whose numbers are not in its text.** Nothing here is broken — a 301 is a register keeping a promise about
@@ -185,9 +209,9 @@ are; and the body says which is which each time.
 
 **Only the page sitemap was swept.** The post, project, category, tag, team-filter and author sitemaps —
 the other six children of the index — were not opened, so the sixty-two counters are a count over the
-seventy-four declared pages and not over the register. Five of the fifteen distinct counter values also
-occur as digits somewhere in the prose of their own page (`92`, `77`, `89`, `90`, `95`), and no claim in
-this piece rests on a two-digit substring match.
+seventy-four declared pages and not over the register. Several of the forty-four distinct counter values
+also occur as digits in the prose of their own page — among them `92`, `77`, `89`, `90` and `95`, and every
+value of one or two digits — and no claim in this piece rests on a substring match.
 
 This is the second piece Madār has published that cites the Luminos Fund. The first, in May 2026, read the
 Fund's own account of Ghana's rebuilt complementary basic education curriculum and quoted it for 3,844
@@ -267,3 +291,36 @@ The Editor should re-read at least the home page and `/our-impact/` by hand agai
 unheaded opening; two tables; nine source annotations; `country`/`countries`/`region`/`themes` checked
 against the values in use in the corpus; all three `related:` slugs checked `approved: true` in both
 editions.
+
+---
+
+## CELL 3 — the Editor's verdict, 2026-12-20
+
+**PASS — FAIL WITH ITEMS, SEVEN ITEMS, ALL SEVEN REPAIRED IN-RUN**, at a second desk and in a different run
+from cells 1 and 2. Verdict:
+`content-drafts/verdicts/2026-12-20-luminos-sixty-two-counters-none-in-the-text-editor.md`.
+
+**The claim this hand-off asked the Editor to break did not break.** The counter element was re-read on all
+sixty-five live pages by a different method — locating the `<span>` the counter paints into and reading that
+element's own content, rather than searching served text for the value — and it is **served empty on 62 of
+62**. A second limb ran this desk's own method more strictly (points, spaces, non-breaking spaces,
+apostrophes, and a tag-stripped join with no space inserted) and surfaced nothing beyond what the body
+already declares.
+
+**The seven items:** (1) **fifteen distinct values is FORTY-FOUR** — the fifteen is exactly the distinct
+values of two digits or fewer plus the two multipliers, a subset carried as the whole; (2) `/donate/` goes
+to **`luminosfund.donorsupport.co`**, not `luminos.donorsupport.co`; (3) *Our results* occurs **twice** on
+the home page and the `92` counter stands **above both**, found by byte offset rather than by proximity, and
+the enumeration omitted `95`; (4) **four of the sixty-two counters are not counts of the Fund's own work**,
+including the register's two largest values, and five of the fourteen counter-carrying pages were unreported
+— two new source entries added; (5) the named-human limb overturned, **Mesfin Yacob's quotation moved into
+the body**; (6) dek cut 238 → **186**, taking this desk's own measured cut; (7) the closing section's
+denominator and its set restated.
+
+**And one defect this desk put in and took out inside the cell:** the new annotation first said the four
+world figures are printed *beside no citation*. UNESCO is named twice and the World Bank once in the home
+page's served text. The claim was struck; what replaced it says the question was not settled. *#163 in a
+verdict written to catch it.*
+
+**Measured after the repairs:** body **1,976 words**, title 51/100, dek **186/200**, **eleven** source
+annotations, 75 addresses re-fetched at this desk. **Cell 4 next.**
