@@ -431,7 +431,30 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-14-panama-five-numbers-read-as-zero` on 2026-12-18** — **EDITION 08's SEVENTH, WHICH IS THE
+   `2026-12-11-colombia-icfes-four-calendars-no-fonts` on 2026-12-19** — **EDITION 08's EIGHTH**, flipped at
+   `79e02a1` by the FIRST CONTENT RUN of that Dubai day, which executed the 12-17 daily run's assignment rather
+   than re-deciding it. Derived with the prescribed form and its control: `--date=short-local` returns
+   **2026-12-19** and the same command without `-local` returns **2026-12-18**, so this is **THE TWELFTH
+   TWO-CLOCK SHIP AND THE SECOND IN TWO DAYS**. Zero red gates on the first flipped build, sitemap 242 to 244
+   at the predicted +2, the registry NOT touched, and both URLs fetched **200** from this desk at the top of
+   the 12-19 DAILY run against a live sitemap of 244. **AND THE 2026-12-19 DAILY RUN SHIPPED NOTHING, ON
+   PURPOSE, FOR THE THIRD CONSECUTIVE DAY AND ON ARITHMETIC THAT HAS NOW NARROWED TO ONE DAY AND ONE ROW:**
+   the floor for 12-19 was met at 03:2x Dubai by the ship named above, **2026-12-20 is the window's last day
+   and `2026-12-11-dominican-republic-three-sittings-two-years-no-aplica` is the ONLY row that can cover it**
+   — every Edition 09 row is fenced to 12-21 and every Edition 10 row to 12-28 — so a second ship today would
+   have stranded tomorrow with nothing able to reach it. *The 12-17 run had three days and three rows; this
+   one has one and one, which is the same judgment with the slack spent.* **What it did instead is the thing
+   worth carrying: it PRE-FLIGHTED tomorrow's flip, and the pre-flight RED.** A flags-flipped scratch build
+   failed `qa_annotation_figures` on five Arabic bare years, which is **ruling #178** — licence (a)'s year
+   patterns are written in Latin `\b` and cannot match «و2005», a blindness that #175's repair of the
+   identifier boundary three days earlier converted from a silent drop into a loud failure. Licence repaired,
+   67 quantities off the population and zero added, proved both ways; then the maximal flip — both flags plus
+   **all six** reciprocal rails — built **exit 0 on all forty gates at sitemap 246**, the predicted +2, and a
+   worst-case re-score showed **all thirteen other held rows hold exactly as many permissible targets after it
+   as before**. *A gate defect surfaces on whatever day the calendar chooses, and the calendar had chosen the
+   flip of the only row covering an edition's last day.* **The superseded reading of this clause follows and is
+   correct as history.** It read: the last piece to ship is
+   `2026-12-14-panama-five-numbers-read-as-zero` on 2026-12-18 — **EDITION 08's SEVENTH, WHICH IS THE
    DIRECTIVE'S TARGET OF SEVEN REACHED ON THE FIRST OF THE THREE DAYS THE 12-17 DAILY RUN ASSIGNED** — flipped
    at `4c0592f` by the FIRST CONTENT RUN OF THE DUBAI DAY, which closed at 04:07 +04, derived with the
    prescribed form and its control: `--date=short-local` returns **2026-12-18** and the same command without
@@ -959,7 +982,7 @@ translated. Nothing ships without clearing the Editor's five-test rubric in writ
   assertions enforce this; do not weaken them.
 - **A figure is cited as read.** Never composed from a pattern, never averaged across
   registers, never carried from a search summary. See the ruling register in
-  `agents/guidebook/INDEX.md` — currently **#1–#177**, and binding. **This range is
+  `agents/guidebook/INDEX.md` — currently **#1–#178**, and binding. **This range is
   ASSERTED, not remembered:** standing assertion 30, `qa_register_shape`, derives it from
   §3's own rows and fails the build when this sentence disagrees with them. Do not hand-edit
   it to match a memory; file the ruling and let the gate tell you the number.

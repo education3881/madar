@@ -56,6 +56,11 @@ statements about the world, and the register would drown in them:
       earned the item.  The licence is still right — a bare year in an annotation is a
       publication date far more often than it is an assertion — and what it costs is
       written here instead of being discovered later.
+      **Limitation (ii), found 2026-12-19 and REPAIRED rather than recorded:** this
+      licence was written with Latin `\b` boundaries and so did not hold in Arabic at
+      all, where a year after a joining prefix («و2005») carries no word boundary.
+      See the note at the pattern itself.  The class measured 66 Arabic and 7 English
+      quantities in the approved corpus on the day it was found.
   (b) IDENTIFIERS — a numeral touching a letter: `534IRQ1002`, `PP39`, `QH15`,
       `217/2025/QH15`.  These name the document; they assert nothing.
   (c) PAGE AND SECTION POINTERS — `p. 12`, `pp. 4-7`, `Article 23`, `Table 3`.  A
@@ -113,8 +118,24 @@ LICENCES = [
     re.compile(r"\b" + MONTH + r"\.?\s+\d{1,2},?\s+\d{4}\b"),          # September 6, 2025
     re.compile(r"\b" + MONTH + r"\.?\s+\d{4}\b"),                      # May 2025
     re.compile(r"\b\d{1,2}\s+" + MONTH + r"\b"),                       # 14 Oct
-    re.compile(r"\b(?:19|20)\d{2}\s*[/–—-]\s*(?:\d{2}|\d{4})\b"),  # 2024/25, 2024-2026
-    re.compile(r"\b(?:19|20)\d{2}\b"),                                 # bare year
+    # Licence (a)'s YEAR boundary, widened 2026-12-19 — the SAME alphabet assumption
+    # ruling #175 found in licence (b)'s boundary test, forty lines below, and the
+    # 12-16 repair of THAT test is what made this one visible.  `\b` is a boundary
+    # between a word character and a non-word character, and an Arabic letter is a
+    # word character, so `\b(?:19|20)\d{2}` cannot match «و2005» — Arabic writing the
+    # conjunction joined to what follows it.  Before #175 those years were dropped
+    # anyway, twice over, by the identifier boundary; after it, this licence is the
+    # only thing standing between a bare year in Arabic prose and a provenance bill,
+    # and it is blind to exactly the half of the corpus that is not in Latin script.
+    # Found 2026-12-19 by a pre-flight of the next day's only shippable row, whose
+    # build red on five years its own ENGLISH annotation states in the same sentence
+    # and has licensed since this gate was written.  The leading and trailing classes
+    # below are Latin-only on purpose: a Latin letter beside a numeral still kills the
+    # token as an identifier (`PP39`, `534IRQ1002`), which is the instance licence (b)
+    # was written for and is untouched here.
+    re.compile(r"(?<![0-9A-Za-z_])(?:19|20)\d{2}\s*[/–—-]\s*(?:\d{2}|\d{4})"
+               r"(?![0-9A-Za-z_])"),                                   # 2024/25, 2024-2026
+    re.compile(r"(?<![0-9A-Za-z_])(?:19|20)\d{2}(?![0-9A-Za-z_])"),    # bare year
     # (a2) the trailing fragments of a date LIST — "read 2026-09-10, 09-16, 09-30".
     # The first date is licensed above and its siblings are written bare. Found
     # 2026-10-24 by running this gate on the Bahrain draft by hand: four of the 251
