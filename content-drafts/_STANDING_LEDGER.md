@@ -1424,7 +1424,7 @@ five facets created and none lost — no theme sits near the `total / 2` ceiling
 
 ### ROW 9 COMMISSIONED 2026-12-21 BY THE FIRST CONTENT RUN, AFTER THE SAME RUN OPENED THE EDITION — AND IT IS THE ROW THAT TWO REFUSALS PAID FOR
 
-**`2026-12-21-education-cannot-wait-two-totals-one-heading`, at 1 of 8.** Brief:
+**`2026-12-21-education-cannot-wait-two-totals-one-heading`, at **2 of 8** — cell 2 was closed by the same run, which is the commission-to-draft reach this edition has had before.** Draft: `content-drafts/drafts/2026-12-21-education-cannot-wait-two-totals-one-heading.md`, **1,149 words of body against the hard envelope of 1,150, COUNTED at every pass**. *The first hand-off line asserted 1,118 and the body was 1,379: the drafting desk estimated its own figure in a piece whose whole subject is a figure read against a register. Counted, then cut by 230 words in five passes, and the three items the hand-off had flagged for cell 3 to press are the three that were removed — so the hand-off now says in writing which cut was an envelope and which would have been a judgment.* Brief:
 `content-drafts/briefs/2026-12-21-education-cannot-wait-two-totals-one-heading-brief.md`, eleven rulings and
 five explicit non-establishments.
 
