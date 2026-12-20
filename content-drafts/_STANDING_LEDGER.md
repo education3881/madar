@@ -1424,8 +1424,11 @@ five facets created and none lost — no theme sits near the `total / 2` ceiling
 
 ### ROW 9 COMMISSIONED 2026-12-21 BY THE FIRST CONTENT RUN, AFTER THE SAME RUN OPENED THE EDITION — AND IT IS THE ROW THAT TWO REFUSALS PAID FOR
 
-**`2026-12-21-education-cannot-wait-two-totals-one-heading`, at **3 of 8** — cells 2 and 3 were closed by the same run, which is one cell PAST the commission-to-Arabic-gate reach this edition's ceiling was set at, measured in
-CELLS of one run rather than in days.** Cell 3 verdict:
+**`2026-12-21-education-cannot-wait-two-totals-one-heading`, at **5 of 8** — cells 1 to 5 were ALL closed by
+the same run, on the same day the same run opened the edition with two ships, which is commission to the
+Arabic gate in one run and is this edition's own reach met rather than exceeded: cell 6 is the Verifier and
+must be a different RUN (2026-09-06), so 5 of 8 is the ceiling a single run can reach on a new row and this
+one reached it.** Cell 3 verdict:
 `content-drafts/verdicts/2026-12-21-education-cannot-wait-two-totals-one-heading-editor.md` — **RETURN WITH
 ITEMS, SIXTEEN CORRECTIONS IN-RUN, RE-VERIFIED PASS. FIFTEEN of the draft's twenty-six single-quoted
 annotation spans were ABSENT from the register each was attributed to**, extracted with
@@ -1439,6 +1442,36 @@ half gates nothing by design and its population is the approved corpus, so a hel
 outside it in both directions, and the drafting desk and the judging desk were one run.* **Test 3 also
 failed as drafted and was repaired in-run**, the landing page carrying the two totals printing **no date in
 its served text at all** — so the piece now gives its age and names the two machine sources it is read
+**CELLS 4 AND 5 WERE CLOSED BY THE SAME RUN, AND THE ARABIC GATE FOUND THE ENGLISH CELL'S OWN GCC CLASS
+TWICE — ONCE AS A DEFECT AND ONCE AS A CITATION, WITH NOTHING BUT A FETCH SEPARATING THEM.** Gate:
+`content-drafts/verdicts/2026-12-21-education-cannot-wait-two-totals-one-heading-arabic-gate.md`, **APPROVED
+WITH TWO REPAIRS**. The span check that failed the English was run on the fresh Arabic and returned **19 of
+20 present, 1 absent**: the director's name in guillemets in the team-page annotation, which that page
+serves in Latin letters only — **this desk's own Arabic rendering asserted as the register's bytes, and the
+annotation's own prose already said in words that it was a rendering**, which is the aggravating fact rather
+than the mitigating one, *a sentence disagreeing with its own punctuation, and the punctuation is the
+stronger signal because it is the half an instrument asserts.* Guillemets dropped, the rendering attributed
+to this desk, and the annotation now states what its surviving marks DO mean; **19 of 19 present, zero
+absent.** **The second instance is in the BODY, where the span check cannot reach at all**, and it is the
+fund's own name in Arabic — the same punctuation around the same kind of object — **and it SURVIVES because
+it was asked rather than argued**: all 62 Arabic pages the register declares in its own `sitemap.xml` were
+enumerated and the first fourteen fetched, and «التعليم لا يمكن أن ينتظر» is served on **THREE of the
+fourteen, at 2, 5 and 6 occurrences**. *A name the register writes in Arabic may be quoted in Arabic; a name
+it writes only in Latin may not be — the question is never whether a rendering is good, both of these are,
+it is whether the marks tell the truth about who wrote it.* **No tenth source entry was added for the three
+Arabic pages**, because the two editions' `sources[]` are compared at the flip and a citation added to one
+edition at cell 5 buys a red gate for a claim the body does not make; the evidence is in the verdict, which
+is the right home for a reason. Cell 4 composed the Arabic against the REPAIRED annotation rather than the
+folded one, restored three load-bearing figures from Arabic words to Latin digits so the axis could be
+counted at all, and paid `Switzerland: 'سويسرا'` into `web/src/lib/i18n-geo.ts` **three cells before it
+becomes visible** (the Iraq precedent of 2026-12-02, where a missing controlled-vocabulary term red
+`qa_ar_language` at the flip). **Figure parity zero in each direction over 35 shared figures**, counted at
+both cells. Arabic body **932 words**, six sections against the English's six — *and the cell-4 hand-off
+said seven and six, having counted the English file's own `## HAND-OFF` as a published section, which is
+this row's fourth miscount of the day and the fourth with one cause: a count taken against the wrong
+population or before the last edit.* Composition:
+`content-drafts/drafts/2026-12-21-education-cannot-wait-two-totals-one-heading-ar.md`.
+
 from. Draft: `content-drafts/drafts/2026-12-21-education-cannot-wait-two-totals-one-heading.md`, **1,149 words of body against the hard envelope of 1,150, COUNTED at every pass**. *The first hand-off line asserted 1,118 and the body was 1,379: the drafting desk estimated its own figure in a piece whose whole subject is a figure read against a register. Counted, then cut by 230 words in five passes, and the three items the hand-off had flagged for cell 3 to press are the three that were removed — so the hand-off now says in writing which cut was an envelope and which would have been a judgment.* Brief:
 `content-drafts/briefs/2026-12-21-education-cannot-wait-two-totals-one-heading-brief.md`, eleven rulings and
 five explicit non-establishments.
