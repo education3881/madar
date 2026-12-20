@@ -1560,6 +1560,53 @@ sponsored by nobody.
 
 **Count: Ed10 0 of 6 shipped.** The window opens 28 December. **THE REGISTRY FLOOR OF TWO IS MET BY THE BOARD AND NOT BY THE CALENDAR, IT IS MET WITHOUT THE PARKED ROW CLEARING AT ALL, AND THIS SENTENCE NAMES NO COUNT OF ROWS** — **which rows stand where is read off the table below, and the floor is satisfied the moment two of them owe nothing but their flags.** *The count of rows and the cell of each row are in the table below; what belongs here is that the floor is a property of the REGISTRY and not of the calendar, so it is met by commissioning and not by waiting.* *(This line read **THREE ROWS ON THE BOARD AS OF THE 2026-12-16 MORNING CONTENT RUN, TWO OF THEM COMMISSIONED IN THAT ONE RUN** until the 2026-12-17 second content run, and it was stale by **two rows** when that run read it: the 12-17 daily run commissioned rows 4 and 5 and this headline was not told. **Its own next clause had already said the count belongs in the table**, which is this file's own *a headline is a sentence too* lesson recurring one section further in — the body of the note stopped naming an operand the work can move and the sentence in front of it kept one. Removed rather than corrected, so there is nothing here for the next commission to make wrong.)* **The edition's slate is DELIVERED — nine candidates, seven of them anchored on 2026-12-16 — at `content-drafts/recon/2026-12-16-ed10-slate.md`.**
 
+### THE DAY ARITHMETIC, WRITTEN DOWN BEFORE THE WINDOW RATHER THAN DISCOVERED INSIDE IT — 2026-12-20 BY THE DAILY RUN
+
+**Edition 09 had to commission a row mid-window because nobody had done this sum for it. This is the sum,
+done eight days early, and it comes out differently: Edition 10's window is COVERED and has ZERO MARGIN.**
+
+**The window is seven days, 28 December to 3 January, the directive asks for one piece a day, and the
+opening day takes TWO** — `qa_selector_coverage` limb 1 reds on a `current` edition holding exactly one
+approved piece and limb 2 on a registry with no `current` edition at all, so the floor of two is a floor on
+the COMMIT. **So the window needs 2 + 6 = EIGHT pieces, and the table below holds EIGHT rows.**
+
+**That is not the comfortable reading it looks like.** Edition 09 held seven rows against eight and the
+repair was a commission; Edition 10 holds eight against eight, which is a window covered **by every row it
+has, with nothing spare for a park, a return or a door.** *A board with zero margin is not the same board as
+a board that is one short — the first fails on its first surprise and the second fails on arrival, and only
+the second kind gets noticed.*
+
+**AND THIS BOARD HAS ALREADY HAD THE SURPRISE.** Two of the eight stand below 7 of 8: **row 1 at 2 of 8**,
+parked, with an Editor's return on file, four repairs owed, six cells open and — as of this run — a figure
+in its own status line placed off limits until the framework document is re-read; and **row 8 at 3 of 8**,
+which owes five cells including both verification cells and whose cell 4 is fenced to a body nine repairs
+replaced. **The other six owe nothing but their flags.** *Six of eight at 7 of 8 is what makes the registry
+floor of two safe on day one; it is also what makes rows 1 and 8 the whole of the edition's risk.*
+
+**THE SPARES EXIST AND ARE NAMED, SO NO RUN HAS TO RE-DERIVE THEM AT THE MOMENT IT NEEDS ONE.** The
+2026-12-16 slate ranked nine candidates and **five became rows** — C to row 2, E to row 3, D to row 4, A to
+row 5, H to row 6 — while **rows 7 and 8 came from off-slate sweeps of row 7's own subject rather than from
+the slate at all.** Checked against this file by search and not by memory: `Showing 10 Indicators`, `Early
+Childhood Authority` and `1,056` occur **zero** times here, and `Saff` occurs only inside other rows'
+boundary declarations, never as a commission. **So FOUR candidates are unused and two are commissionable as
+they stand:**
+
+| spare | subject | slate rank | state |
+|---|---|---|---|
+| **F** | `Al Saff Al Emirati` — eleven private nurseries, and the register says eleven twice | 6 | **ANCHORED, two registers read. Commissionable.** |
+| **G** | the path says *People of Determination* and the page's own title says *Inclusive Education* | 5 | **ANCHORED, three registers read. Commissionable** — and rows 7 and 8 have since swept the title and `og:url` channels across all 343 declared addresses, **so whichever run takes G declares its boundary against both of them in writing before drafting**, exactly as row 1 owes one against candidate D. |
+| B | SCAD's education theme says `Showing 10 Indicators` and serves a figure for none | 8 | **PART-ANCHORED — values owed from a publication.** Not commissionable as it stands; the slate said so when it was written. |
+| I | the Early Childhood Authority — 1,056 URLs indexed, zero characters of text served | 9 | **CONDITIONAL.** It may rest on a sitemap and a `robots.txt` and on nothing else. |
+
+**So the arithmetic closes: eight rows for eight pieces, two commissionable spares behind them, and a door
+census already taken.** What it does **not** buy is slack for the two thin rows — a spare commissioned on 28
+December cannot cover 28 December. **The rule this edition inherits from Edition 09, in its own words: the
+board is kept deep by COMMISSIONING and not by finding slack, and the commission has to happen before the
+day it covers.** *The honest statement of the risk is one sentence: if row 1 does not clear its four
+repairs, the edition is one piece short of its own window, and the only runs that can prevent that are the
+ones in the lead-in week, which begins 2026-12-21.*
+
+
 **TWO OF THIS TABLE'S ROWS ARRIVED AT THE 2026-12-18 DAILY RUN WITH THEIR CELL RECORDS ONE COLUMN TO THE RIGHT, AND THAT IS THE SECOND AND THIRD INSTANCE OF A CLASS THIS EDITION FOUND ON 2026-12-17 AND REPAIRED IN ONE ROW ONLY.** Row 3's cell-5 record stood in the **Verifier** column and was moved on 12-17; this run found **row 4's cell-5 record in the Verifier column** and **row 5's cell-3 and cell-4 records in the AR and AR-gate columns**, with the governing columns reading `—` in all three places. **Both repaired here by splitting the row on unescaped pipes and re-seating the fields, never by retyping a cell**, and `qa_register_shape` is CLEAN either side of the edit — which is the whole point: **the gate asserts that a data row matches the header that governs it by COUNT, and a record in the wrong column keeps the count exactly.** *A misplaced cell reads as a closed cell in one column and an owed cell in another, so the table told a reading run that row 4 owed its Arabic gate and had its Verifier verdict — the precise inverse of the truth, on the one row whose next cell is fenced by 2026-09-06 to a run that is none of the desks before it.* The cause is mechanical and worth naming once: these cells run to five and six thousand characters, so the column a record lands in is decided by counting pipes in a line no editor can see the end of. **The reading instruction that follows is cheap: read a row's own Flag cell FIRST — it names which cells are closed in prose — and treat the column position as the thing to be checked against it, not the other way round.**
 
 | # | Piece | Brief | EN | Editor | AR | AR gate | Verifier | Still + og | Flag |

@@ -30,6 +30,12 @@ left no judgment to make. The run spent its content time on depth.
   editions declined him anyway; one hamzat waṣl. Provenance bill re-priced at **9,060, zero owed**.
 - **Edition 10 row 1's six doors re-walked** a day before its park lifts — **all six answer 200**. One
   figure in its own status line is now off limits until the framework document is re-read.
+- **Edition 10's day arithmetic written into its own ledger section, eight days before the window** —
+  seven days needing eight pieces against eight rows, so **covered with zero margin**, with two rows below
+  7 of 8 and **four unused slate candidates of which two (F, G) are commissionable as they stand**, checked
+  by search rather than by memory. Edition 09 discovered the same sum mid-window and had to commission out
+  of it; this one is written before the window opens, because a spare commissioned on the day cannot cover
+  the day.
 
 ## What was measured
 
@@ -52,10 +58,27 @@ left no judgment to make. The run spent its content time on depth.
    ledger; the row's day is 27 December.
 3. **Edition 10 row 1 off its park**, with its boundary against slate candidate D declared in writing
    before drafting, and the 2,511,203-byte figure not quoted.
-4. **Edition 10's arithmetic**: seven days needing eight pieces, eight rows, and **two** below 7 of 8.
-   Edition 09 had to commission a ninth row mid-window for exactly this; this one can see it coming.
+4. **Edition 10's two thin rows** — row 1's four repairs and row 8's five cells — are now the whole of that
+   edition's risk, and the lead-in week is the only place either can be fixed. The sum and the spares are in
+   the ledger; nothing about them has to be re-derived.
 
 ## Commits
 
-Four, one per function, pushed as each closed (#96) — content, quality, research, and this brief with the
-growth note. No work was held for a final commit.
+Five, one per function plus the Edition 10 arithmetic, pushed as each closed (#96). No work was held for a
+final commit.
+
+## What this run did NOT do, stated plainly
+
+- **It did not ship.** Nothing on the board could legally ship; the fences left no judgment to make.
+- **It did not take Edition 09 row 8's cell 6.** Declined deliberately, with the reason written into the
+  ledger, so a fourth desk gets it.
+- **It did not compose Edition 10 row 8's Arabic.** That cell needs independent register reads across a
+  343-address sweep, which would not have finished inside this envelope at the bar the cell requires.
+- **The deploy had not run when this run closed.** `qa_prior_publication --observe` read the strand at
+  **4** — a push made with the job's own token does not trigger a workflow, and `madar-daily.yml`'s
+  `publish what the run pushed` step dispatches it after the agent step ends. **Verified rather than
+  shrugged at: not one of the four commits carries a served change.** The only files any of them touch
+  under `web/` are the two held editions of one piece, both `approved: false`, and the built sitemap's
+  newest `<lastmod>` is byte-identical to the origin's — `2026-12-19T22:43:31.000Z`, 246 locs on both
+  sides. *That is the 2026-09-06 rule verified on a real commit instead of a scratch one: a commit
+  touching a held file moved no live date.* The next run owes that deploy's conclusion.
