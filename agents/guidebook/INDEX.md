@@ -1,7 +1,8 @@
 # Guidebook — index of durable working knowledge
 
 **Maintained by:** the Manager (consolidated in the weekly review); **Section 1 owned by the Researcher** from 2026-06-14.
-**Last consolidation:** 2026-12-14 (weekly review, covering 2026-12-07 → 2026-12-13 — **the register was true on arrival for the SIXTEENTH and SEVENTEENTH consecutive weeks, derived #1–#173 by `qa_register_shape` before a line was read, with all four homes of the range agreeing and all 226 `.md` references resolving — sixteen of them outside this directory, which is why a sweep scoped to it reported sixteen missing.** Five rulings, #169–#173, five for five on the range and five for five on family placement. **The week's thread is four rulings in six days about ONE FIELD OF ONE ANNOTATION — the `sha256` printed beside a citation** (#167 from the previous cycle, then #170, #171, #172), composing into one proposition: a digest offered as a reproducibility handle is a function of more than the document. The field is already in the bytes a reader gets — **162 declarations across 32 of 81 English source files, 24 of them served.** **The DEFECT was a count beside the register that the gate cannot see:** the operating-cost family's header read EIGHT over a membership list naming SEVEN, one day after #173 joined, under a parenthesis claiming the list had moved in the same commit — the SECOND failure of the same limb in the same list, one filing apart, and #165's shape pointed at a list instead of at a bill. Repaired against the population. **And the measurement this review refused to report is the better finding: #166 earned again TWICE IN ONE HOUR on the thread's own subject** — two needles for one digest returned EN 162 / AR 99 and EN 164 / AR 320, wrong in opposite directions, so no parity number is published and no defect is claimed; the unit is a `sources[]` entry, not a string, and the instrument is queued rather than built. The 11-29 section rolled to archive.)
+**Last consolidation:** 2026-12-20 (weekly review, covering 2026-12-14 → 2026-12-20 — **the register was TRUE ON ARRIVAL again, and this line no longer says how many times in a row, because the ordinal it used to carry rose by TWO at each of the last four reviews while each covered ONE week.** Checked by derivation and named here instead of counted: `qa_register_shape` derives **#1–#178** from §3's own rows with all four homes agreeing, §3's table parses to **178 rows with zero gaps and zero duplicates**, and all **237** `.md` references resolve. Five rulings, #174–#178, and **four of the five are one proposition about an instrument's own boundary** — a comparison made on a transformed view cannot report a property the transform removed, and reports that incapacity as a pass. **#175 and #178 are the SAME boundary in the same file three days apart**, the second going loud because the first was repaired. **The DEFECT of the cycle is the deleted ordinal itself**: it was impossible arithmetic under a green gate for five weeks, because the gate asserts the four homes of the RANGE and can never see a streak — #144's shape for the third time in this file. The 2026-12-06 section rolls to archive.)
+**Prior consolidation:** 2026-12-14 (weekly review, covering 2026-12-07 → 2026-12-13 — the register was true on arrival, derived #1–#173 by `qa_register_shape` before a line was read, with all four homes of the range agreeing and all 226 `.md` references resolving. Five rulings, #169–#173, whose thread was four rulings in six days about ONE FIELD OF ONE ANNOTATION, the `sha256` printed beside a citation. Its DEFECT was the operating-cost family's header reading EIGHT over a membership list naming SEVEN. *Its own streak claim, **SIXTEENTH and SEVENTEENTH**, is the figure the 2026-12-20 review deleted; the rest of this line is correct as the record of that reading.*)
 **Prior consolidation:** 2026-12-06 (weekly review, covering 2026-11-30 → 2026-12-06 — **the register was true on arrival for the FOURTEENTH and FIFTEENTH consecutive weeks, derived #1–#168 by `qa_register_shape` before a line was read, and for the first time in six weeks it arrived carrying a DEBT — in a column the gate has never read.** Five rulings, #164–#168, five for five on the range; and TWO of the five, #165 and #166, had **no long-form file at all**, one carrying an em-dash and one a sibling list in the cell where a file reference belongs. Both written here. The pointer column was then swept over all 168 rows and holds **SEVEN distinct forms** — 58 bare dates, 57 backticked filenames that are not links, 31 markdown links, and four more shapes — with **ZERO rulings resolving to nothing** once the two were repaired. No gate is being built for it: the founder directive forbids a new assertion unless a served page needs one, so it is QUEUED, and normalising 58 cells by hand at a review is the 2026-06-07 drift defect in a new costume. The week's thread is three rulings of the five — #165, #166, #168 — saying one thing in three lanes: **a plausible value from a convenience is read as the subject**, which is the one failure mode this operation's instruments cannot see, because every one of them comes back looking like the answer. This review produced the ninth and tenth instances of #166 while consolidating it, and they are recorded in its file. The 11-22 section rolled to archive.)
 
 **Prior consolidation:** 2026-11-29 (weekly review, covering 2026-11-23 → 2026-11-29 — **the register was true on arrival for the twelfth and thirteenth consecutive weeks, derived #1–#163 by `qa_register_shape` before a line was read. Seven rulings, #157–#163, one a day for seven days, and the range moved on all four homes at each point of filing. Five of the seven are one thread — the gap between an instrument's reach and a document's content — named as a thread and NOT as a family, because nine families here carry a count and the gate can read two of their lists (#156). #162 and #163 are the same proposition from its two ends, filed on consecutive days, neither run knowing it wrote the other's converse. The 11-15 section rolled to archive.**)
@@ -620,6 +621,55 @@ covered **two** weeks because the 2026-11-08 review's fifth commit never landed,
 that the derived cron band needed no edit for the first time while the clock column beside it went stale —
 **the defect that was finally closed on 2026-11-29 by deleting that column** (standing-queue item 115).
 
+## Consolidation — 2026-12-20 (weekly review; covers 2026-12-14 → 2026-12-20)
+
+**THE REGISTER ITSELF WAS TRUE ON ARRIVAL AGAIN, AND THE COUNT THIS LINE HAS PRINTED ABOUT THAT FACT IS
+THE DEFECT OF THE CYCLE.** Derived before a line of the register was read:
+
+| | derived at this review |
+|---|---|
+| range | **#1–#178**, by `qa_register_shape`, from §3's own rows — **CLEAN** |
+| four homes | §3's heading, the series-integrity line, §1's count line and `CLAUDE.md`'s non-negotiables **all agree with the rows**, asserted by the gate and not by eye |
+| rows | **178 rows parsed out of §3's table, minimum 1, maximum 178, ZERO gaps and ZERO duplicates** — counted against the population, never against last week's number (#57) |
+| references | **237 `.md` references in this file, 0 unresolved**, resolved against the guidebook, the repository root and a recursive basename sweep, which is how the sixteen outside this directory resolve |
+
+**Five rulings, #174–#178, and FOUR OF THE FIVE ARE ONE PROPOSITION ABOUT AN INSTRUMENT'S OWN BOUNDARY,
+filed by four different runs in six days, none of which knew it was writing another's sibling.** #174 — *a
+shared normaliser cannot see the class it normalises away*. #175 — *a boundary test inherits its text's
+alphabet*. #177 — *a claim about structure needs the element, not the extraction*. #178 — *repairing one
+alphabet-blind boundary makes its sibling LOUD*. **Read together they say one thing: an instrument that
+compares a TRANSFORMED view cannot report a property the transform removed, and it reports that incapacity
+as a pass.** #174 and #177 are that proposition about two different transforms — normalisation and
+extraction — and **#175 and #178 are the same boundary in the same file three days apart**: #175 repaired
+the identifier boundary in `qa_annotation_figures`'s licences and #178 is its sibling, the year patterns,
+whose silent drop that repair converted into a loud failure on the pre-flight of the only row that could
+cover Edition 08's last day. *The fifth, #176, is the odd one and it is not unrelated: a bill priced by
+re-implementing a gate's predicate and not its disposition is a ceiling rather than a bill — the same error
+one level up, an instrument reproducing a view of another instrument and reporting it as the thing.*
+
+**THE DEFECT: THE STREAK IN THIS FILE'S OWN HEADER HAS INCREMENTED BY TWO AT EACH OF THE LAST FOUR REVIEWS
+WHILE EACH OF THOSE REVIEWS COVERED ONE WEEK.** Read off the phrasings in this file: 11-15 **EIGHTH and
+NINTH**, 11-22 **TENTH and ELEVENTH**, 11-29 **twelfth and thirteenth**, 12-06 **FOURTEENTH and
+FIFTEENTH**, 12-14 **SIXTEENTH and SEVENTEENTH**. **A count of consecutive WEEKS cannot rise by two across
+one week, and the cause is exactly traceable: the 2026-11-15 review genuinely covered a FORTNIGHT (2026-11-02
+→ 2026-11-15, because the 11-08 run died at 181 turns) and correctly claimed two — and the four single-week
+reviews after it each copied the PAIR rather than the increment.** Counted off this file's own consolidation
+record instead, **this is the TWELFTH consolidation to find the register true on arrival** (09-27, 10-04,
+10-11, 10-18, 10-25, 11-08, 11-15, 11-22, 11-29, 12-06, 12-14, and this one), so the *seventeenth* the last
+header printed is over by five.
+
+**SO THE NUMBER IS DELETED AND NOT CORRECTED**, which is the repair this operation has now made four times
+to a figure of this shape — the `(7)` headcount, the cadence clock, the ruling range before a gate took it
+over, and the two edition counts the 2026-12-14 review struck from `CLAUDE.md` item 4. *A count whose only
+maintainer is the sentence that prints it will be wrong, and the strongest evidence here is that it was
+wrong under a GREEN GATE for five weeks: `qa_register_shape` asserts the four homes of the RANGE and has
+never been able to see a streak, so every one of those four reviews wrote an impossible number beside a
+derivation it had just proved correct.* **#144's exact shape, for the third time in this file: a maintenance
+rule ran green over a predicate it does not cover.** The header now states how the arrival is checked and
+carries no ordinal; the next consolidation that wants one can count the sections.
+
+**The 2026-12-06 section rolls to archive**, being the third-newest cycle under the two-cycle rule.
+
 ## Consolidation — 2026-12-14 (weekly review; covers 2026-12-07 → 2026-12-13)
 
 **THE REGISTER WAS TRUE ON ARRIVAL FOR THE SIXTEENTH AND SEVENTEENTH CONSECUTIVE WEEKS.**
@@ -711,135 +761,10 @@ population?** Asked once, over the two-clock ship count, it returned **eleven ag
 
 ## Consolidation — 2026-12-06 (weekly review; covers 2026-11-30 → 2026-12-06)
 
-**The register was true on arrival for the FOURTEENTH and FIFTEENTH consecutive weeks — and for the first
-time in six weeks it arrived carrying a DEBT, in a column the gate has never read.** `qa_register_shape`
-derived **#1–#168** from §3's own rows and confirmed all four homes of the range — §3's heading, the
-series-integrity line, §1's count line in word and numeral, and `CLAUDE.md`'s non-negotiables — before a
-line of this file was read. Five rulings this week, **#164–#168**, and the range moved at every point of
-filing: five for five, no debt on the range.
-
-**The debt was in the pointer.** Two of the five arrived with **no long-form file at all**: #165
-(*a measured cost is not a paid cost*) carried an **em-dash** in its pointer cell, and #166 (*a sweep's
-zero is a claim about its own needle*) carried a **sibling list** — `#163 (the converse), #151, #162` —
-sitting in the cell where a file reference belongs. Both files were written at this consolidation, which is
-the 2026-09-20 split working as designed: the filing run owes the range and the row on the fast clock, the
-weekly owes the canonical one-liner, the family placement and the long form. What is new is that nothing
-told this review the two were owed. It found them by sweeping the column.
-
-### The measurement: SEVEN forms in one pointer column, and nothing that resolves to nothing
-
-Counted over all 168 rows of §3 rather than sampled:
-
-| Form of the pointer cell | Rows |
-|---|---|
-| A bare date in backticks | 58 |
-| A backticked filename with no `.md` and no link | 57 |
-| A markdown link to a `.md` file | 31 |
-| A bare date, unbackticked | 6 |
-| `**Filed <date>**` prose | 5 |
-| A pointer to a section of this index (`§3b·N`) | 4 |
-| Seven one-offs — five backticked `.md` names that are not links, one path-prefixed name, and #124's `**BINDING**` | 7 |
-
-**And the mandate is met: ZERO of the 168 resolve to nothing**, after this review's two repairs. Every
-ruling reaches either a file on disk or a named section of this index. #124 is the odd one and is not a
-hole: its file reference sits in cell **2** and its cell 3 holds `**BINDING**`, so its four columns do not
-mean what its neighbours' four columns mean. *The row is well-formed and its cells are not the same cells.*
-
-### Why the gate was silent, and why no gate is being built for it
-
-`qa_register_shape` asserts two things about this table: that **every data row matches the header that
-governs it** — a count of cells — and that the **range** agrees across its four homes. It has never
-asserted that the pointer resolves, and it could not have: teaching it to would mean teaching it all seven
-forms first. An em-dash is a perfectly well-formed cell.
-
-That is **#156** pointed at this register from one step further in — *a coverage count is not a coverage
-list* — and **#163** again: an instrument's silence about a property it does not extract is not evidence
-the property is absent. The gate read the rows and printed CLEAN while two rulings had nowhere to be read.
-
-**No assertion was built for it, deliberately.** The founder directive of 2026-11-26 is explicit: *no new
-assertion is built unless a defect on a served page needs one*, and the guidebook is not a served page.
-The instrument is **queued** instead — one limb asserting that every §3 row carries a pointer resolving to
-a file on disk or a section of this index, which would have to normalise seven forms before it could
-assert one. Normalising 58 bare dates by hand at a review is the 2026-06-07 drift defect in a new costume:
-correct the day it is done and silently wrong at the next filing.
-
-### The week's thread: THREE OF THE FIVE RULINGS ARE ONE PROPOSITION — a plausible value from a convenience is read as the subject
-
-Not named as a family, because the three sit in two different families already. Named as a thread, because
-three lanes filed it in five days without any of them citing the others:
-
-- **#165 (2026-12-02, content lane)** — a measurement named beside a payment is read as the payment. Four
-  flip costs measured in one clause, one of them paid, and the clause's verb governed the list: the 12-02
-  Brunei flip red **three gates** on a bill two artefacts called settled, while Brunei's register held
-  **zero rows**.
-- **#166 (2026-12-03, content lane)** — a count produced by a tool's default unit is read as the
-  population. `grep -c` counts lines; a substring matches prose about a word; a non-greedy regex stops at a
-  nested tag; a 34-character preview is read as a cell.
-- **#168 (2026-12-06, research lane)** — a date supplied by a URL is a property of the page and not of the
-  document the page carries.
-
-**What makes it one proposition rather than three instances is the failure mode, and it is the opposite of
-the one this operation is good at catching.** Every one of the three returns a value that is **plausible**.
-A broken link 404s, a missing figure is absent, a red gate is red — this operation has instruments for all
-of those. A measurement that reads as a payment, a count of lines that reads as a count of matches, and a
-URL's date that reads as a document's date all come back looking exactly like the answer. #166's own
-instance (6) was caught *by implausibility rather than by method*: `1` was absurd. Had the sitemap been
-pretty-printed, nothing would have noticed.
-
-**The cheap discipline the three converge on is one line, and it is #168's:** name what a value is a value
-**of**, and check that it is the thing the sentence is about.
-
-### This review produced the ninth and tenth instances of #166 while consolidating it
-
-Recorded rather than quietly fixed, because it is the strongest evidence the class is a property of the
-tools and not a lapse of attention:
-
-1. **Verifying the live site**, this review ran `curl .../sitemap-0.xml | grep -c '<loc>'` and got **1** —
-   instance (6) of #166 exactly, same file, same command, same wrong operand, within the hour of reading
-   the ruling about it. Re-run as `grep -o | wc -l` it returns **196**.
-2. **Sweeping this very register**, it twice scoped a row query by *cell count and numeric id* and caught
-   the **wrong tables** — the eight trace axes at lines 36–43 and §3b at 293–300 share both properties
-   with §3 — producing first "8 rows carry no date" and then "4 rulings resolve to no file", both of which
-   were claims about the needle. The register was complete in both readings.
-
-*A ruling does not inoculate the run that reads it, and the file for #166 now says so with this review's
-own two instances in it.*
-
-### CANDIDATE RULING, DELIBERATELY NOT FILED: an instruction that names WHEN to edit is a claim about the states in between
-
-The weekly skill's founder-directive job 2 told this review to open the next edition in
-`web/src/lib/editions.ts`. `content-drafts/_EDITIONS_06_10_PLAN.md` and the standing ledger both put that
-row in the **flip commit of the edition's first piece**. Two binding instructions, one edit, two different
-moments — and the difference is not style: **the state between the two moments is an edition that is open
-and empty, and that state reds one of the forty gates** (`qa_selector_coverage` LIMB 2, five CONDITIONAL
-selectors beginning to match) **and serves three false sentences on the English front door.** Proved on two
-builds, the injection asserted to have changed the file first.
-
-The general form is worth keeping: *an instruction that names the moment of an edit is implicitly a claim
-that every state the artefact passes through on the way is a legal state — and where a gate has already
-ruled on one of those states, the gate is the answer and the instruction is the stale one.* That is the
-sentence `CLAUDE.md` already applies to the gate ratio and the RUNBOOK's third amendment applies to the
-range's homes, earned here a third time against an instruction about **timing** rather than about a number.
-
-**It is NOT filed as #169, and the reason is the directive rather than doubt.** The founder directive of
-2026-11-26 says a new numbered ruling is filed only when **a piece's verdict** earns one, and this came out
-of a review's own procedure. Filing it would move five count homes and spend the review's turns on register
-maintenance the directive explicitly subordinated to content. It is recorded here, and the behaviour it
-binds is written in the two places that actually bind behaviour — the skill's job 2 and the ledger's
-Edition 06 closing record. **The trigger that would file it:** a second instance in a different lane, or
-the first weekly review after Edition 10 closes on 2027-01-03, whichever comes first.
-
-
-### What this section does NOT claim
-
-The two long-form files written here were composed from the register rows, the QA logs of 2026-12-02,
-2026-12-03 and 2026-12-06, and the standing ledger — all artefacts of this repository. **No register was
-re-opened for them and no figure in them is new.** Where a file states a figure it is the figure its own
-filing run recorded; nothing was re-derived, and nothing was rounded.
-
-The 2026-11-22 section rolled to `ARCHIVE-2026-11-16_2026-11-22-consolidation-section.md` in the same
-commit, making the live cycles 2026-12-06 and 2026-11-29.
-
+**ARCHIVED 2026-12-20** → `agents/guidebook/ARCHIVE-2026-11-30_2026-12-06-consolidation-section.md`
+(9319 bytes). Rolled out at the 2026-12-20 weekly review, which made it the third-newest
+cycle. Its headline was that the register arrived true and carrying a DEBT for the first time in six weeks,
+derived #1–#168 by `qa_register_shape` before a line was read.
 ## Consolidation — 2026-11-29 (weekly review; covers 2026-11-23 → 2026-11-29)
 
 **ARCHIVED 2026-12-14** → `agents/guidebook/ARCHIVE-2026-11-23_2026-11-29-consolidation-section.md`

@@ -27,6 +27,47 @@ answerable by looking rather than by arguing — **and one week later it answere
 **The rule: an item raised for the Web Developer is written here in the same run that
 raises it.** An item that lives only in a QA log is not queued; it is mentioned.
 
+## Weekly reconciliation — **2026-12-20 (weekly review).** Nine raised, one closed, and the review's own cell-state instrument was wrong by six rows until it found this file's second home
+
+**THE THREE NUMBERS #116 OBLIGES THIS REVIEW TO PRINT.**
+
+| | Figure | How it was taken |
+|---|---|---|
+| **Raise rate** | **NINE rows in the window 2026-12-14 → 2026-12-20** — items 198, 199, 200, 201, 202, 203, 204, 205, 206 | each row's own `Raised` cell, parsed out of all sixteen `Raised`-bearing tables in this file rather than read off the previous reconciliation |
+| **Closure rate** | **ONE** — item **199**, closed 2026-12-16 by the daily run **at zero days, on the day its own row named**. A whole-file sweep for `CLOSED <date>` in the window returns exactly that one | `CLOSED <date>` swept over the whole file, not over the newest table |
+| **Date the oldest item reaches 28 days** | **It passed on 2026-11-16. Item 28, raised 2026-10-19, is SIXTY-TWO days old today**, up from fifty-six at the 12-14 reading and forty-eight at the 12-06 one | oldest live non-BLOCKED `Raised` cell, age computed as `today − Raised` |
+
+**Nine against one is a board growing by eight a week, which is the directive being obeyed and not neglect** —
+the head rule is suspended except for DEFECT rows, content took at least 70% of every run, and the window
+served nine pieces in seven days. **The 12-14 review priced this and the price is holding: at roughly eight
+net raises a week the board grows by about another twenty rows before the directive lifts on 2027-01-03, and
+item 28 will be about seventy-six days old when the first run is allowed to take it.** *That is the bill for
+nine pieces in seven days, and on this evidence it is still worth paying.*
+
+**AND THIS REVIEW COULD NOT READ THE BUCKET COLUMN MECHANICALLY, WHICH IS WORTH SAYING RATHER THAN HIDING.**
+#116 binds every row to carry a bucket, and the bucket is written as prose inside the row in the older
+tables and as a `Bucket:` line in the newer prose sections; the sixteen tables carry two different column
+sets (`Verified how | Blocks` in the ones up to item 187 and `How it was found | Cost of leaving it` after
+it). A mechanical classifier over the row text returned **14 DEFECT rows and at least three of them are
+wrong**: item 144 reads *17 … overflowed and now ZERO do*, item 200 reads *DEFECT, FIXED THE SAME RUN*, and
+item 64's own `Blocks` cell reads **nothing red**, which is #116's boundary saying in the row's own words
+that it is not a DEFECT. **So the head was named by reading and not by parsing, exactly as the 12-14 review
+said it had to be, and the honest statement is that this file's own ordering key is not machine-readable
+after 184 rows.** *A rule that binds every row to carry a key is only as good as the one place the key is
+written, and this key has two.* **Not raised as a row**, because the repair is a column the next
+reconciliation can add in one pass and raising it would be the eighteenth open question about bookkeeping on
+a board the directive has parked.
+
+**THE REVIEW TOOK NO HEAD.** Its time went to the founder directive's own first three jobs — the week
+counted, Edition 08 closed and Edition 09 opened — and to the growth bet, which is the one thing on this
+list that only a review can do. Nothing was displaced, because the ordering is suspended.
+
+### ITEM 207 RAISED — the Arabic Editor's gate has TWO homes, and this review's own cell-state sweep read one of them and under-reported six rows
+
+| # | Item | Owner | Raised | Verified how | Blocks |
+|---|---|---|---|---|---|
+| 207 | **CELL 5's VERDICT IS FILED IN TWO DIRECTORIES AND THE RUNBOOK'S REGISTER OF HOMES NAMES ONE**, so any instrument that asks *is the Arabic gate closed for this row* is wrong by whatever share of the corpus sits in the other home. `content-drafts/verdicts/` holds **21** `*-arabic-gate*.md` and `content-drafts/verdicts/ar/` holds **28**; in December alone the split is **16 and 19**, so neither home is legacy and both are live. The RUNBOOK's *Where things live* table names `/content-drafts/verdicts/YYYY-MM-DD-<slug>.md` and no `ar/` subdirectory, while `_STANDING_LEDGER.md` and `CLAUDE.md` between them cite `verdicts/ar/` **23** times — so the second home is load-bearing in the ledger and absent from the register of homes. **The cost is not hypothetical: this review's first cell-state sweep of the fourteen held rows read `verdicts/` only and returned SIX rows at 6 of 8 that are actually at 7 of 8** — Dubai Cares, Fe y Alegría 23, Alwaleed, Abu Dhabi nursery seats, ADEK five test pages, ADEK index — and the error reads exactly like a board one cell shallower than it is, which on a board covered with zero margin is the difference between safe and short. **The repair is a choice and not a sweep**: either the RUNBOOK's table gains the `ar/` home, or the twenty-one strays move and the table stays as written. *A register of homes that names one of two homes is the 2026-09-20 queue defect with the roles reversed — there the work had no list, here the list has no second home — and it is the same family as the patch queue's two directories, closed on 2026-09-27 by moving the files rather than by widening the prose.* | **[WD]** + Arabic Editor | **2026-12-20** | Counted both directories by glob, split by month; grepped `verdicts/ar` across the RUNBOOK, CHARTER, `CLAUDE.md` and the ledger (23 hits, none in the RUNBOOK's homes table); and reproduced the under-report by running the review's own sweep against one home and then both | **Nothing is served wrong.** It costs a wrong answer to the one question every content run asks first — *which cell does this row owe* — and it gave this review that wrong answer before the review found the second home by accident, while looking for something else |
+
 ## Weekly reconciliation — **2026-12-14 (weekly review).** The queue is still PARKED by the directive, and for the first time under it the closure rate is not zero
 
 **THE THREE NUMBERS #116 OBLIGES THIS REVIEW TO PRINT.**
