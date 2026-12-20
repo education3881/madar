@@ -1062,7 +1062,21 @@ translated. Nothing ships without clearing the Editor's five-test rubric in writ
   second hour is all OBSERVATION and no PRODUCTION** — the envelope, the prior deploy's conclusion,
   `--observe-turns`, and any register topped up from the Actions API. **So the standing practice this
   earns is one line: do the API-dependent reads EARLY, because they are the only work in a run with a
-  deadline.** The 2026-12-04 content run did them at minutes 41, 54 and 58 by habit rather than by rule; a
+  deadline.** **AND THE 2026-12-20 WEEKLY REVIEW ADDS THE CONTROL THAT SEPARATES THAT
+  DEADLINE FROM A DIFFERENT REFUSAL IT LOOKS NOTHING LIKE AND IS CONSTANTLY CONFUSED WITH.** At minute
+  **45** of that run, `gh workflow run astro-pages.yml --ref main` returned **HTTP 403 Resource not
+  accessible by integration** while `gh api repos/.../actions/runs` returned **200 at the same minute** —
+  so the refusal is a PERMISSION and not an expiry, and a run that meets it at minute 10 meets it
+  identically. **`madar-weekly.yml` declares `actions: write` at the JOB level with the comment
+  `# dispatch the deploy`, and that comment is true of the workflow's own `publish what the review pushed`
+  step and FALSE of the agent step inside the same job**: the agent runs under an App integration token
+  that does not carry the job's declared permissions, which is why the dispatch has to live in a workflow
+  step this identity cannot write. *The 403 itself is old — standing-queue item 77 re-measured it on
+  2026-11-22 and it is BLOCKED on issue #7; what is new is that it has a CONTROL, so nobody has to wonder
+  whether a failed dispatch means the credential has died.* **The practical consequence for every run that
+  pushes: the strand is non-zero at the close by construction, the deploy is dispatched after the agent
+  step ends, and the NEXT run owes that deploy's conclusion** — which `--observe` answers in one API call
+  and only inside the 66 minutes. The 2026-12-04 content run did them at minutes 41, 54 and 58 by habit rather than by rule; a
   run that first needs the envelope at minute 70 is blind on both axes with no way to know it. *An instrument's silence is not evidence (#163) — third register in one week to say so.* **And
   the CHARTER's cadence clock, which this paragraph's sibling carried by hand through four reviews, is now
   derived: `python3 agents/tools/run_envelope.py . --cadence`** (standing-queue item 115, closed

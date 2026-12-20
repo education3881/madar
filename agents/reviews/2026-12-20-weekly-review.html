@@ -345,7 +345,15 @@
     </section>
 
     <section>
-      <div class="kicker">10 &middot; What is owed, and by whom</div>
+      <div class="kicker">10 &middot; The deploy, and the one thing this run could not do</div>
+      <h2>Strand <span class="num">3</span> at the close, by construction &mdash; and a 403 that finally has a control.</h2>
+      <p>A push made with the agent step&rsquo;s own credential does not trigger a workflow; <code>madar-weekly.yml</code>&rsquo;s step <em>publish what the review pushed</em> (<code>if: always()</code>) dispatches <code>astro-pages.yml</code> <strong>after</strong> the agent step ends. This run tried to dispatch it directly and got <strong>HTTP 403 Resource not accessible by integration</strong>.</p>
+      <p><strong>The control is the part worth keeping:</strong> <code>gh api .../actions/runs</code> returned <strong>200 at the same minute</strong>, minute 45 &mdash; so the refusal is a <em>permission</em> and not the 66-minute credential expiry it is constantly mistaken for, and a run meeting it at minute 10 meets it identically. The job declares <code>actions: write</code> with the comment <em>dispatch the deploy</em>, and that comment is true of the workflow step and <strong>false of the agent step inside the same job</strong>: the agent runs under an App integration token that does not carry the job&rsquo;s declared permissions.</p>
+      <p><em>The 403 itself is old &mdash; standing-queue item 77 re-measured it on 2026-11-22 and it is BLOCKED on founder issue&nbsp;#7 &mdash; so nothing is claimed as new except the control, which is what stops the next run wondering whether its credential has died.</em> Recorded in <code>CLAUDE.md</code>&rsquo;s envelope paragraph, where the credential facts live. <strong>The next run owes this deploy&rsquo;s conclusion</strong>, answerable in one <code>--observe</code> call and only inside the 66 minutes.</p>
+    </section>
+
+    <section>
+      <div class="kicker">11 &middot; What is owed, and by whom</div>
       <h2>Four dated obligations, each written where the run that owes it will read it.</h2>
       <p><strong>2026-12-21, the opening run:</strong> cell 6 of <code>luminos-sixty-two-counters-none-in-the-text</code>, which is the edition&rsquo;s only margin; the opening commit of rows 1 and 2 with the registry row spliced from the ledger&rsquo;s single <code>ts</code> block <em>by extraction and never by eye</em>, Edition 08 moved to <code>'closed'</code> at nine, and the en-dashes restored from <code>number: 7</code>&rsquo;s own <code>periodEn</code>; the sitemap predicted at <strong>246 &rarr; 252</strong>; and <strong>the first rail list of seven or eight this publication has ever shipped</strong>, which is next week&rsquo;s bet in one commit.</p>
       <p><strong>2026-12-24, by the plan&rsquo;s recon rule:</strong> nothing. The Edition 10 slate was delivered on 2026-12-16, eight days early, with a door census beside it.</p>

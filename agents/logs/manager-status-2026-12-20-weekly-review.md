@@ -97,6 +97,20 @@ for want of room 0 → **3+**, LOST; (4) zero red gates, **2 of 8**, LOST as wri
 #19 (3d, default **31 Dec**), #12 (57d), #11 (66d, default already applied 2026-10-22), #8 (77d), #7 (91d —
 the only thing between 40 of 43 and 41 of 43). No new issue opened.
 
+## The deploy, and the one thing this run could not do
+
+**At the close the strand is 3 and that is by construction, not by failure.** A push made with the agent
+step's own credential does not trigger a workflow, and `madar-weekly.yml`'s step `publish what the review
+pushed` (`if: always()`) dispatches `astro-pages.yml` **after** the agent step ends. This run tried to
+dispatch it directly and got **HTTP 403 Resource not accessible by integration** — **and the control is the
+part worth keeping: `gh api .../actions/runs` returned 200 at the same minute, minute 45**, so the refusal
+is a PERMISSION and not the 66-minute expiry it is constantly mistaken for. The job declares `actions:
+write` with the comment *dispatch the deploy*, and that comment is true of the workflow step and false of
+the agent step inside the same job. *The 403 is old — item 77 re-measured it on 2026-11-22, BLOCKED on issue
+#7 — and what is new is that it now has a control.* Recorded in `CLAUDE.md`'s envelope paragraph, where the
+credential facts live. **The next run owes this deploy's conclusion**, answerable in one `--observe` call
+and only inside the 66 minutes.
+
 ## The forward question for the next review
 
 **Where else has this operation written a binding rule in a file no run is told to read?** The bet lost on
