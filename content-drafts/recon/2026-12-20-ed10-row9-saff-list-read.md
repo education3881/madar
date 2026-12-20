@@ -212,3 +212,37 @@ its own introducer in both editions and keeps the word that agrees with it in on
 - It did not establish **why now** beyond the edition's own theme and window. The item is dated
   **22 Oct 2025** in both editions and its index entry **2025-12-17**; *a `<lastmod>` is not a publication
   date and the body may not call it one.* **Cell 1's brief owes the why-now and it is written there.**
+
+---
+
+## 7. The instrument, generalised and run over both live editions the same run
+
+The strike above names the one command that would have caught it. **Rather than recommend it, this cell ran
+its general form**: over every `edition: 9` and `edition: 10` piece in the corpus, held and served alike,
+collect each piece's cited `url:` values and report any address cited by more than one piece.
+
+```
+pieces in editions 09 and 10 ................ 14
+distinct cited addresses .................... 114
+addresses cited by MORE THAN ONE piece ......   5
+  6 pieces  https://www.adek.gov.ae/sitemap.xml
+  2 pieces  https://www.adek.gov.ae/en/Sitemap
+  2 pieces  https://www.adek.gov.ae/ar-AE/Sitemap
+  2 pieces  https://www.feyalegria.org/cifras
+  2 pieces  https://www.feyalegria.org/donde-estamos
+```
+
+**All five are shared on purpose and none of them is a document.** Three are indexes — an edition built on one
+register's index is supposed to cite that index from every row, and six of Edition 10's rows do. The two Fe y
+Alegría addresses are the edition's acknowledged pair, two pieces written four days apart on one organisation's
+own figures, each of which says so.
+
+**So no two pieces of either live edition cite one CONTENT address, and row 9 would have been the first.** The
+collision this cell struck was not an instance of a class — it was the class's first member, caught before it
+existed. *That is the most useful thing a measurement can return and the easiest to under-report: the sweep
+cost one command and its finding is zero.*
+
+**What it does not do:** it compares addresses, so it cannot see two pieces that read the same document at two
+different addresses, which is exactly what row 4 and row 9's shorter slug would look like if the register ever
+moved it. And it is scoped to the two live editions; nothing here asks whether a row of this edition cites an
+address a piece of Edition 01 to 08 already published.

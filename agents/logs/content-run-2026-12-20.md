@@ -80,3 +80,32 @@ both editions or a candidate row of its own. **Edition 10 row 9 stands at 1 of 8
 Arabic `<ol>` counted in raw bytes and a flip bill nobody has priced. **Row 1 is unparked tomorrow** with four
 repairs owed, and it is no longer the edition's floor: the arithmetic closes at nine rows for eight pieces
 with one spare row of margin, and candidate G is still commissionable behind it.
+
+**AMENDED AT THE CLOSE, BECAUSE THE RUN DID ONE MORE THING AFTER WRITING THE CLOSE ABOVE AND IT IS THE MOST
+USEFUL THING IT DID.** Row 9's cell 2 began by opening row 4's file to copy the house frontmatter schema and
+**found row 4 holding the entire subject row 9 had just licensed itself a section on** (`a2d6193`). The
+second Al Saff address — the shorter slug, the thirty-day `<lastmod>` disagreement, the document that serves a
+school inspection — is `2026-12-17-adek-nursery-slug-school-page`, held at Edition 10 row 4, which cites all
+four of row 9's addresses and goes further than the struck section did. **Ruling 6 was struck and replaced
+before a word of body was drafted; four artefacts had named that address as row 9's material and ALL FOUR
+were written by this run within the hour, so the error was not inherited and the slate is clean.** The spine
+survives, which is why the row stands: row 4 read both documents and never counted the list — `Redwood`,
+`Blossom`, `Liwa`, `Hallami`, `Khalidiyah` and `21%` are all **zero** in its body, and its only claim about
+the eleven is its annotation's *it names the same 11 nurseries*. **Brief ruling 1 was discharged in the same
+run** — the Arabic `<ol>` counted in raw markup gives eleven `<li>` and seven names, equal to the English in
+both, and adds the finding that «حضانة» appears in the Arabic entries zero times where *Nursery* appears in
+the English entries eight, while the one entry that is a school is named a school in both.
+
+**AND THE INSTRUMENT WAS GENERALISED AND RUN RATHER THAN RECOMMENDED.** Over all fourteen pieces of the two
+live editions, held and served: 114 distinct cited addresses, **five cited by more than one piece, and not one
+of the five is a document** — three indexes and the Fe y Alegría pair, all shared on purpose. **No two pieces
+of either live edition cite one content address, so row 9 would have been the first.** *The collision was not
+an instance of a class; it was the class's first member, caught before it existed, and the sweep that says so
+cost one command and returned zero.*
+
+**NEXT, AMENDED.** Row 9 stands at **1 of 8 and owes drafting and nothing else** — both of cell 2's
+prerequisites were paid by the commissioning run. Its rails will point at shipped slugs only, and room
+measured from disk today gives `2026-05-27-uae-madrasa-tiktok` two and `2026-05-31-qatar-humanity-spark-strategy`
+two, with `2026-06-10-rak-iqra-arabic-diglossia` at the cap of six and free to decline — **four permissible
+reciprocal slots against the inbound limb's minimum of one.** Everything else in the NEXT paragraph above
+stands unchanged.
