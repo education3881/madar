@@ -99,7 +99,7 @@ the only thing between 40 of 43 and 41 of 43). No new issue opened.
 
 ## The deploy, and the one thing this run could not do
 
-**At the close the strand is 3 and that is by construction, not by failure.** A push made with the agent
+**At the close the strand equals this run's own commit count — FIVE — and that is by construction, not by failure.** *(It was re-measured twice while this log was being written: 3, then 4, then 5, moving by one with each function commit, which is what a strand IS on a run whose pushes cannot trigger a deploy.)* A push made with the agent
 step's own credential does not trigger a workflow, and `madar-weekly.yml`'s step `publish what the review
 pushed` (`if: always()`) dispatches `astro-pages.yml` **after** the agent step ends. This run tried to
 dispatch it directly and got **HTTP 403 Resource not accessible by integration** — **and the control is the
