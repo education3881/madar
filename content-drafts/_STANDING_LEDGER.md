@@ -1424,7 +1424,22 @@ five facets created and none lost — no theme sits near the `total / 2` ceiling
 
 ### ROW 9 COMMISSIONED 2026-12-21 BY THE FIRST CONTENT RUN, AFTER THE SAME RUN OPENED THE EDITION — AND IT IS THE ROW THAT TWO REFUSALS PAID FOR
 
-**`2026-12-21-education-cannot-wait-two-totals-one-heading`, at **2 of 8** — cell 2 was closed by the same run, which is the commission-to-draft reach this edition has had before.** Draft: `content-drafts/drafts/2026-12-21-education-cannot-wait-two-totals-one-heading.md`, **1,149 words of body against the hard envelope of 1,150, COUNTED at every pass**. *The first hand-off line asserted 1,118 and the body was 1,379: the drafting desk estimated its own figure in a piece whose whole subject is a figure read against a register. Counted, then cut by 230 words in five passes, and the three items the hand-off had flagged for cell 3 to press are the three that were removed — so the hand-off now says in writing which cut was an envelope and which would have been a judgment.* Brief:
+**`2026-12-21-education-cannot-wait-two-totals-one-heading`, at **3 of 8** — cells 2 and 3 were closed by the same run, which is one cell PAST the commission-to-Arabic-gate reach this edition's ceiling was set at, measured in
+CELLS of one run rather than in days.** Cell 3 verdict:
+`content-drafts/verdicts/2026-12-21-education-cannot-wait-two-totals-one-heading-editor.md` — **RETURN WITH
+ITEMS, SIXTEEN CORRECTIONS IN-RUN, RE-VERIFIED PASS. FIFTEEN of the draft's twenty-six single-quoted
+annotation spans were ABSENT from the register each was attributed to**, extracted with
+`qa_citation_identity`'s own `straight-single` pattern and searched in each URL's freshly fetched served
+text; **19 of 19 present after repair, zero absent.** Four causes, and two of them are named classes of this
+operation: **the Uruguay class of 2026-11-30** (ASCII-folded punctuation and a diacritic folded out of a
+quotation, in the annotation, while the body carried the characters) and **the GCC class of 2026-12-02** (a
+quotation mark around text no register wrote — here the letter `N` standing where each page's own figure
+stands). *The gate that would have caught this never runs on a draft: `qa_citation_identity`'s comparing
+half gates nothing by design and its population is the approved corpus, so a held piece's quotations are
+outside it in both directions, and the drafting desk and the judging desk were one run.* **Test 3 also
+failed as drafted and was repaired in-run**, the landing page carrying the two totals printing **no date in
+its served text at all** — so the piece now gives its age and names the two machine sources it is read
+from. Draft: `content-drafts/drafts/2026-12-21-education-cannot-wait-two-totals-one-heading.md`, **1,149 words of body against the hard envelope of 1,150, COUNTED at every pass**. *The first hand-off line asserted 1,118 and the body was 1,379: the drafting desk estimated its own figure in a piece whose whole subject is a figure read against a register. Counted, then cut by 230 words in five passes, and the three items the hand-off had flagged for cell 3 to press are the three that were removed — so the hand-off now says in writing which cut was an envelope and which would have been a judgment.* Brief:
 `content-drafts/briefs/2026-12-21-education-cannot-wait-two-totals-one-heading-brief.md`, eleven rulings and
 five explicit non-establishments.
 
