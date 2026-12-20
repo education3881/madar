@@ -1793,6 +1793,63 @@ the same lesson the 12-20 review learned at its own cost, the growth bet of 12-1
    `singapore-psle-sbb` (*in 2027 it sits the examination redesigned to receive it*). The Jordan and England
    futures are QUOTED schedules and do not expire (#117).
 
+### THE WHOLE EDITION'S FLIP BILLS WERE MEASURED AND **PAID** ON 2026-12-20 BY THE SECOND CONTENT RUN, EIGHT DAYS BEFORE THE WINDOW — AND FIVE OF THE SIX READY ROWS OWED NOTHING WHILE **ONE OWED BOTH GATES**
+
+**Edition 09's opening red three gates at its pre-flight and every one of them was the structural blindness
+a flip always meets: a gate scoped to the approved corpus cannot ask a held piece anything.** The same two
+gates were measured here over all six of this edition's ready rows, by **running each gate and replacing
+only its population** (#176), and the answer is not uniform:
+
+| row | `qa_annotation_figures`, flipped alone | `qa_claim_registers --check`, registers with no row |
+|---|---|---|
+| `abu-dhabi-nursery-seats-two-announcements` | +93 quantities, **0 owing** | 5 cited, **0** |
+| `adek-five-test-pages` | +185 quantities, **0 owing** | 13 cited, **0** |
+| `adek-index-two-clocks-one-register` | +118 quantities, **0 owing** | 6 cited, **0** |
+| `adek-nursery-slug-school-page` | +103 quantities, **0 owing** | 12 cited, **0** |
+| `adek-parent-survey-no-figure` | +173 quantities, **0 owing** | 9 cited, **0** |
+| **`adek-twenty-headlines-cut-in-one-edition`** | +151 quantities, **38 OWING PROVENANCE** | 9 cited, **8 WITH NO ROW** |
+| **all six together** | **+823**, the sum of the singles exactly | — |
+
+***The six rows this edition's own day arithmetic calls "owing nothing but their flags" are six rows owing
+nothing but their flags AT THE CELLS. One of them owed both gates, and nothing in the eight-cell gate can
+see that.*** It is the Brunei shape caught eight days early instead of on a publication morning: *a flip
+cost discovered at the gate is paid by the day's publication; a flip cost measured eight days out is paid by
+a run with slack.*
+
+**BOTH BILLS ARE NOW PAID AND PROVED, NOT MERELY MEASURED.**
+
+- **The register bill.** `--emit` with the held row read as approved asked the archive about the eight
+  addresses the check half can never reach: **8 asked, 0 throttled, 624 rows now on file**, six returning
+  `archived` and two `live-only`. `qa_claim_registers --check` is **CLEAN** and the row's coverage gap is
+  **0 of 9**. *The plain `--emit` run minutes earlier asked **zero** — the held row's registers are outside
+  its population by construction, which is the whole reason this bill exists.*
+- **The provenance bill.** The 38 unsatisfied rows are **19 distinct tokens across the two editions**, and
+  19 register entries were hand-written. **Every measurable one of the nineteen was RE-DERIVED AT THIS DESK
+  BEFORE ITS PROVENANCE WAS WRITTEN AND EVERY ONE REPRODUCED TO THE DIGIT:** the index at 193,378 bytes with
+  347 declared entries and 343 distinct, its two splits 174/173 declared and 172/171 distinct re-counted from
+  a fresh fetch, `/en/Services` at **302** with its **209**-byte stub and the **4,134**-byte document behind
+  the redirect, all **nine** cited documents' byte counts, and the **111** code points of the Arabic
+  PureHealth `<title>` — which re-measures as **121 as served and 111 with its two `&quot;` entities
+  resolved**, so the figure is the resolved form and the annotation is right. The nineteenth, `39`, is not a
+  figure at all: it is the digits inside `&#39;` in the control document this piece's own instrument was
+  tested against, which is licence a3's class met in an entity reference.
+- **#114's yield on these nineteen is the lowest this operation has recorded and it is lower than Edition
+  09's one-in-thirty-four: ZERO of the nineteen is a figure about education.** Thirteen are byte counts of
+  somebody else's documents, four are counts over the register's own index, one is a status code and one is
+  a digit inside an entity name.
+
+**AND THE SAME PASS REPAIRED A REGISTER ROW OF ANOTHER EDITION'S PIECE.** The provenance for
+`2026-12-19-luminos-sixty-two-counters-none-in-the-text`'s `4,794` called
+`/kristof-holiday-impact-prize/` *the shortest of the fourteen counter-carrying pages*; that run's own cell
+6, hours earlier, ranked all fourteen and found `/who-we-are/` shorter at 4,196. **The false superlative was
+in three places — both served annotations and this register — and the register is the one nobody would have
+looked at.** *A provenance row is served nowhere and is read by a gate that only checks whether the field is
+non-empty, so a wrong sentence in it can outlive every repair made to the prose it supports.*
+
+**What this does NOT settle:** `qa_body_links`'s inbound limb, which the 2026-12-20 daily run solved for the
+whole board as a feasibility problem (14 of 14 payable in any flip order, slack 38), and the page-cost
+arithmetic in the section below. Those are the other two of the three bills, and both are already on file.
+
 ### THE DAY ARITHMETIC, WRITTEN DOWN BEFORE THE WINDOW RATHER THAN DISCOVERED INSIDE IT — 2026-12-20 BY THE DAILY RUN
 
 **Edition 09 had to commission a row mid-window because nobody had done this sum for it. This is the sum,

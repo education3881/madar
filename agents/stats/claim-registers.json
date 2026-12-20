@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-19",
+ "observed": "2026-12-20",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -1743,9 +1743,7 @@
    "url": "https://luminosfund.org/blog/a-curriculum-refresh-strengthening-ghanas-cbe-program/",
    "pieces": [
     "2026-05-28-ghana-cbe-curriculum:en",
-    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
-    "2026-05-28-ghana-cbe-curriculum:ar",
-    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+    "2026-05-28-ghana-cbe-curriculum:ar"
    ],
    "observed": "2026-11-26",
    "archived": true,
@@ -3370,6 +3368,18 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/About/Customer-Happiness-Charter",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-20",
+   "archived": true,
+   "snapshot": "2026-01-18",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Education-System/Nurseries",
    "pieces": [
     "2026-12-16-adek-five-test-pages:en",
@@ -3449,6 +3459,31 @@
    "state": "archive-unknown"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-and-PureHealth-Partner-to-Develop-Emirati-Talent-and-Strengthen-Inclusive-Education",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-20",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-reveals-details-of-the-Education-Partnership-Schools-EPS-programme",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-20",
+   "archived": true,
+   "snapshot": "2026-01-22",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -3457,6 +3492,18 @@
    "observed": "2026-12-17",
    "archived": true,
    "snapshot": "2026-05-18",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Abu-Dhabi-Education-Landscape-Expands",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-20",
+   "archived": true,
+   "snapshot": "2026-07-21",
    "archive_note": "200",
    "state": "archived"
   },
@@ -3493,6 +3540,18 @@
    "observed": "2026-12-18",
    "archived": true,
    "snapshot": "2026-07-21",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Interactive-Experiences-at-the-Abu-Dhabi-International-Book-Fair",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-20",
+   "archived": true,
+   "snapshot": "2026-05-20",
    "archive_note": "200",
    "state": "archived"
   },
@@ -3675,6 +3734,18 @@
    "state": "archive-unknown"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Honors-Educators-and-School-Programs-in-Second-Annual-Awards-Ceremony",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-20",
+   "archived": true,
+   "snapshot": "2025-11-15",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Introduces-First-ever-National-Identity-Mark-for-Abu-Dhabi-Private-Schools",
    "pieces": [
     "2026-12-17-adek-parent-survey-no-figure:en",
@@ -3710,6 +3781,19 @@
    "state": "archive-unknown"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-and-PureHealth-Partner-to-Develop-Emirati-Talent-and-Strengthen-Inclusive-Education",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-20",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -3729,6 +3813,18 @@
    "observed": "2026-12-18",
    "archived": true,
    "snapshot": "2026-06-09",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/Abu-Dhabi-Education-Landscape-Expands",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-20",
+   "archived": true,
+   "snapshot": "2026-08-14",
    "archive_note": "200",
    "state": "archived"
   },
@@ -3806,8 +3902,8 @@
   {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
-    "2026-12-17-adek-parent-survey-no-figure:en",
-    "2026-12-17-adek-parent-survey-no-figure:ar"
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,

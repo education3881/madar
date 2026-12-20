@@ -12624,7 +12624,7 @@
   {
    "slug": "2026-12-19-luminos-sixty-two-counters-none-in-the-text",
    "token": "4,794",
-   "provenance": "Characters of served text on https://luminosfund.org/kristof-holiday-impact-prize/, the shortest of the fourteen counter-carrying pages, measured at a second desk on 2026-12-20 when that page was opened for the first time. Not a figure about education: it is the length of a document."
+   "provenance": "Characters of served text on https://luminosfund.org/kristof-holiday-impact-prize/, the SECOND SHORTEST of the fourteen counter-carrying pages, after /who-we-are/ at 4,196 - given as the shortest until cell 6 on 2026-12-20 ranked all fourteen and found the figure that refutes it printed by the piece's own next source entry, measured at a second desk on 2026-12-20 when that page was opened for the first time. Not a figure about education: it is the length of a document."
   },
   {
    "slug": "2026-12-19-luminos-sixty-two-counters-none-in-the-text",
@@ -12635,6 +12635,101 @@
    "slug": "2026-12-19-luminos-sixty-two-counters-none-in-the-text",
    "token": "13,864",
    "provenance": "Characters of served text on https://luminosfund.org/our-program/, measured at cell 2 on 2026-12-19 and reproduced to the digit at a second desk on 2026-12-20. Not a figure about education: it is the length of a document."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "193,378",
+   "provenance": "Bytes of https://www.adek.gov.ae/sitemap.xml, fetched direct from this runner at cell 2 on 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. The department's own machine-readable index; it supplies the population for every count in this piece. Not a figure about education."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "174",
+   "provenance": "Of the 347 <loc> entries https://www.adek.gov.ae/sitemap.xml DECLARES, the count under /en, counted over the index's own entries at cell 2 on 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT by re-fetching the index and re-counting both splits. Not a figure about education."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "173",
+   "provenance": "The same count under /ar-AE, from the same index and the same sweep, 2026-12-19, and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. Not a figure about education."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "172",
+   "provenance": "Of the 343 DISTINCT addresses that index resolves to, the count under /en - a different number from the declared split above, which is why this piece gives both - counted 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. Not a figure about education."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "171",
+   "provenance": "The same distinct count under /ar-AE, 2026-12-19, and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. Not a figure about education."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "302",
+   "provenance": "The http status https://www.adek.gov.ae/en/Services returns to this runner, read 2026-12-19 on three separate requests at that desk and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT with the redirect NOT followed. A status code, not a figure about education."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "209",
+   "provenance": "Bytes of the stub body that 302 returns, read 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. A byte count of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "4,134",
+   "provenance": "Bytes of the document https://www.tamm.abudhabi/... returns when that redirect IS followed - the reading that made an earlier sweep record http 200 on 343 of 343 - read 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT with curl following the redirect. It serves no title channel, which is why no channel count in this piece is affected by it. Not a figure about education."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "136,646",
+   "provenance": "Bytes of the ARABIC edition of 'ADEK and PureHealth Partner to Develop Emirati Talent and Strengthen Inclusive Education', read in raw markup 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. A byte count of somebody else's document."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "131,312",
+   "provenance": "Bytes of the ENGLISH edition of that same item, read in raw markup 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. A byte count of somebody else's document."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "130,783",
+   "provenance": "Bytes of the ARABIC edition of 'Abu Dhabi's Education Landscape Expands with 7 New Nurseries and 2 Private Schools', read in raw markup 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. A byte count of somebody else's document."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "127,686",
+   "provenance": "Bytes of the ENGLISH edition of that same item, read in raw markup 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. A byte count of somebody else's document."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "132,302",
+   "provenance": "Bytes of the ARABIC edition of the Abu Dhabi International Book Fair item, the second of the two whose og:title is the empty string, read in raw markup 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. A byte count of somebody else's document."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "133,834",
+   "provenance": "Bytes of the ARABIC edition of the customer happiness charter, read in raw markup 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. A byte count of somebody else's document."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "130,328",
+   "provenance": "Bytes of the ENGLISH edition of that charter - the twin whose shorter headline is a SUFFIX of the longer rather than a prefix - read in raw markup 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. A byte count of somebody else's document."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "128,374",
+   "provenance": "Bytes of the ENGLISH item about a second annual awards ceremony, the one English address among the twenty-one, read in raw markup 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. A byte count of somebody else's document."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "134,177",
+   "provenance": "Bytes of the ARABIC item about the Education Partnership Schools programme, the one this piece reports as unexplained, read in raw markup 2026-12-19 and re-derived independently at a FOURTH desk on 2026-12-20, eight days before this edition's window, and reproduced TO THE DIGIT. A byte count of somebody else's document."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "111",
+   "provenance": "Code points of the ARABIC PureHealth item's own <title> element with its two &quot; entities resolved, against which the og:title value a parser receives is 33 - measured at cell 2 on 2026-12-19 and RE-MEASURED at a fourth desk on 2026-12-20 from a fresh fetch: the <title> is 121 code points AS SERVED and 111 with the entities resolved, so the 111 is the resolved form and reproduces exactly. A count of characters in somebody else's headline, not a figure about education."
+  },
+  {
+   "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
+   "token": "39",
+   "provenance": "Not a figure at all: the digits inside the HTML character reference &#39;, one of the four marks in the hand-built control document this piece's own instrument was tested against. Licence a3's class - a digit inside a name - met in an entity reference rather than in a colour. Confirmed by reading the annotation's own sentence at a fourth desk on 2026-12-20."
   }
  ],
  "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
