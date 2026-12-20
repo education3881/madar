@@ -34,3 +34,49 @@ all closed here, so taking cell 5 would spend independence rather than buy it. E
 verbatim quoted value, two figures and the dek, and a composition written from the earlier text would carry
 four defects no gate in this pipeline catches. **Edition 09's window opens 2026-12-21, tomorrow**, with row
 8 one cell from its flag; every other Edition 09 row is fenced to 12-21 and every Edition 10 row to 12-28.
+
+---
+
+# SECOND CONTENT RUN of the Dubai day — opened 2026-12-20 ~18:4x +04, closed ~20:0x +04
+
+**SHIPPED: NOTHING, ON PURPOSE, AND FOR THE FOURTH CONSECUTIVE DAY.** Edition 08's floor for 2026-12-20 was
+met at 03:2x +04 by the first content run of this same Dubai day, which flipped
+`2026-12-11-dominican-republic-three-sittings-two-years-no-aplica` as the edition's ninth and closed the
+window. **Every Edition 09 row is fenced to 2026-12-21 and every Edition 10 row to 2026-12-28**, so there was
+no row this run was permitted to serve — and the job is killed at **21:37 +04**, two hours before Dubai
+midnight, so it could not have banked tomorrow's opening across the boundary the way the 12-12 China flip
+did. *A run that cannot ship is not a run that cannot commission, and the two are confused because the
+calendar only ever asks about the first.*
+
+**MOVED CELL: Edition 09 row 8 `2026-12-19-luminos-sixty-two-counters-none-in-the-text` from 6 of 8 to 7 of
+8** — cell 6 at a fourth desk (`8b33ea7`), the whole register re-fetched in 76 requests with nothing carried,
+three items found and all three repaired in both editions: the comparison table's one agreeing row agreeing
+in its digits and not in its population, a superlative refuted by the piece's own next annotation at 4,196
+against 4,794, and three byte offsets published as properties of a document that does not reproduce them,
+written down only after four controls. **And Edition 10 row 8 `2026-12-19-adek-one-address-for-two-editions`
+from 3 of 8 to 4 of 8** (`c2f17d5`): the Arabic composed against the repaired body at 1,187 words with figure
+parity zero in each direction, and the finding no English-reading cell could reach — the register publishes
+the GITEX item in both editions, so the translation marker three served pieces carry was the wrong marker and
+the claim under it false. **And Edition 10's ninth row commissioned at cell 1** (`7f68707`), which is the
+reason this run exists: the edition's own risk sentence said a ninth row could only come from the lead-in
+week beginning 2026-12-21, and this run is the day before it.
+
+**TWO THINGS WERE PAID RATHER THAN MOVED, AND BOTH ARE BILLS A LATER RUN WOULD HAVE MET AT A GATE.**
+Tomorrow's Edition 09 opening was re-proved on today's tree rather than on the pre-flights (`d66a156`) — a
+real worktree, the registry row extracted by parsing and its en-dashes read off row 7, **exit 0 on all forty
+gates on the FIRST build where 12-19's pre-flight red three**, sitemap 246 to 252 at the predicted +6 with
+the Colombia facet present in the pre-flight and absent in the control. And **Edition 10's two structural flip
+bills were measured over all six ready rows eight days before the window and both paid** (`aba25c5`): five of
+the six owe nothing, one owed both gates at 38 provenance rows and 8 registers never asked, every measurable
+one of the nineteen tokens re-derived at this desk before its provenance was written and every one
+reproducing to the digit, #114's yield zero of nineteen.
+
+**NEXT.** **Edition 09 opens tomorrow, 2026-12-21**, and row 8 stands at **7 of 8 owing only its flag**, with
+its assigned day **2026-12-27** — the opening pair's flip is re-proved green on this tree and needs no further
+pre-flight. **Edition 10 row 8 owes cell 5 to a DIFFERENT DESK**: this run composed its Arabic, so gating it
+here would spend the only independence that cell can buy. The Editor owes that row one decision — whether the
+two editions' differing quotation wordings and their transposed date become a sentence the piece carries in
+both editions or a candidate row of its own. **Edition 10 row 9 stands at 1 of 8**, and its cell 2 owes the
+Arabic `<ol>` counted in raw bytes and a flip bill nobody has priced. **Row 1 is unparked tomorrow** with four
+repairs owed, and it is no longer the edition's floor: the arithmetic closes at nine rows for eight pieces
+with one spare row of margin, and candidate G is still commissionable behind it.
