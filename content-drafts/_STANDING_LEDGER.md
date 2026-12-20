@@ -54,7 +54,9 @@ gate rather than another sweep:
 - **Cell 1 (the Editor's brief) names the pieces this one follows up** — by slug, under *Cross-link* —
   and states that the **forward** edge into each of them is owed.
 - **Cell 8 adds those forward edges to the older pieces' `related:` in the SAME commit as the flip**,
-  both editions, capped at the proven maximum of 6 rails per piece. A flip that adds a backward rail and
+  both editions, **capped at SIX for the piece's own rails and at SEVEN OR EIGHT for a reciprocal written
+  back at a target — SPLIT 2026-12-20, see the amendment below, which supersedes the flat six this line
+  carried from 2026-11-12.** A flip that adds a backward rail and
   no forward one is incomplete in the same way a piece without its hero still is incomplete
   (the 2026-06-14 rule, applied to the graph instead of to the assets).
 
@@ -70,7 +72,8 @@ Edition 06's twelve ordered pairs had no direct rail, and two of the three were 
 
 **Binding: at cell 8 the forward edges are derived from the piece's OWN FINAL `related:`, not from cell 1's
 list.** Every slug the shipping piece points at gets the reciprocal edge in the same commit, both editions,
-cap 6. Cell 1's list stays — it is how the Editor states intent and it is what the drafter writes toward —
+**cap SIX on the shipping piece's own list and SEVEN OR EIGHT on a target receiving a reciprocal (split
+2026-12-20, below).** Cell 1's list stays — it is how the Editor states intent and it is what the drafter writes toward —
 but it is a floor, not the specification. *Item 72's diagnosis was that a rail is curated when a piece is
 written and only the older pieces exist; the fix written on 11-12 moved the curation to cell 8 and kept
 reading the list made at cell 1, so it inherited the same horizon one step further along.* Edition 06 now
@@ -92,6 +95,42 @@ URLs** — and the tree reverted to four `approved: false` with `git status` cle
 from the one the 12-04 daily measured:** that probe railed FORWARD at a held slug and red on the dead end;
 this one flips a piece nothing rails back at and reds on the orphan. *A gate measured in one direction was
 recorded as measured.*
+
+**AND FROM 2026-12-20 THE CAP IS SPLIT, BY THE WEEKLY REVIEW, WRITING HERE THE AMENDMENT THE 2026-12-14
+REVIEW MADE AND PUT IN THE WRONG FILE.** That review set a growth bet whose whole mechanism was one
+sentence — *a piece's own drafter-chosen rails stay at six or fewer, and a reciprocal rail written back at
+cell 8 may take a target to seven or eight* — and wrote it into
+`agents/reviews/2026-12-14-weekly-review.html`. **Cell 8 then ran NINE times in Edition 08 and not one flip
+took a target past six**, because this paragraph said `capped at the proven maximum of 6 rails per piece`
+and `cap 6` and was never amended, and this file is the one every run is told to read. Measured at the
+2026-12-20 review over the 80 served pieces: outbound rail counts are 3:7, 4:9, 5:13, 6:**51**, and
+**ZERO above six.** *The permission existed for six days, was due on the second of them, and reached no
+cell 8, because a rule written where nobody is told to read it is not a rule — `CLAUDE.md`'s own sentence
+about a binding queue nobody is told to read, earned here against an amendment instead of a queue.*
+
+**So, binding, and the two halves are different kinds of limit:**
+
+- **A piece's OWN rails, chosen by its drafter and passed by the Editor, stay at SIX or fewer.** This is a
+  drafting discipline — a bound on how many pieces one desk may assert are related — and it is unchanged.
+- **A reciprocal rail written back at cell 8 MAY take a target to seven or eight.** It is not a fresh
+  editorial claim about relatedness; it is the graph closing a loop the newer piece has already asserted
+  and the Editor has already passed. **A decline at the cap of six is therefore no longer free
+  bookkeeping on a reciprocal** — the slot exists, and declining it is a decision that must be written
+  down with its reason like any other.
+
+**PROVED BOTH WAYS AT THE 2026-12-20 REVIEW, BECAUSE NINE FLIPS HAD DECLINED TO TEST IT.** Control:
+`2026-05-26-bahrain-bqa-public-grades` at its six rails, `npm run build` **exit 0, forty gates, sitemap
+246**. Bite: the same piece at **EIGHT** rails in BOTH editions, `npm run build` **exit 0, forty gates,
+sitemap 246** — and **the injection is asserted to have changed the artefact**, the served EN and AR pages
+each carrying eight related-reading links where they carried six, both injected slugs present in both.
+Then reverted and the control rebuilt. **Nothing mechanical bounds this and all three homes were read
+rather than assumed:** `web/src/content.config.ts:59` declares `related: z.array(z.string()).optional()`
+with no `max`, none of the 43 standing assertions carries an upper bound, and
+`src/components/RelatedReading.astro` has no slice — its only length test is `items.length > 0`.
+*The cap is a house rule obeyed by eighty files and enforced by nothing, which the 2026-12-20 DAILY run
+derived independently the same morning and wrote into this file as a new finding, six days after a review
+had derived it and acted on it. Two runs found one fact twice because the first one's conclusion was
+filed where neither could see it.*
 
 *Why here and not in a template file: there is no commission template any more. Editions closed, the
 eight cells in this file ARE the template, and a step written anywhere else is a step nobody is told to
@@ -711,6 +750,36 @@ draft that explains why a level moved is cut at cell 3.
 
 ## Edition 08 (Latin America, public education) · 14 to 20 December 2026 · founder directive of 2026-11-26
 
+### CLOSED AT THE 2026-12-20 WEEKLY REVIEW — NINE OF SIX, SEVEN DAYS OF SEVEN SERVED, AND NO ROW LEFT ON THE BOARD
+
+**Counted by derivation and not from this file's own prose**, with the prescribed form over every
+`edition: 8` file — `TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short-local` — and
+cross-checked against the live origin at the top of this review:
+
+| | |
+|---|---|
+| pieces shipped | **NINE**, against the directive's floor of six and target of seven |
+| window days served | **SEVEN of seven** — 12-14 Argentina + Jamaica, 12-15 Brazil + Chile, 12-16 Peru, 12-17 Costa Rica, 12-18 Panama, 12-19 Colombia, 12-20 Dominican Republic |
+| two-piece days | **TWO**, both at the front of the window, and the first of them forced rather than chosen: the registry row's floor of two |
+| rows left held | **ZERO.** All nine `edition: 8` files are `approved: true` in both editions; the edition closes empty |
+| EN/AR parity | **80 of 80** approved in both editions, checked in both directions; **zero** rail-list disagreements between the editions over the served corpus |
+| served, not merely built | all nine fetch **200** in both editions from this desk, the live `sitemap-0.xml` carries **246** URLs byte-identical to this tree's `dist`, strand **0** |
+| sitemap over the window | **222 → 246, which is +24** — eighteen article pages plus **six** browse pages, the facet arithmetic of `web/src/lib/taxonomy.ts:109-114` paying out across nine flips |
+| red gates at the flips | **TWO of the eight flip commits red exactly one gate each on their first flipped build, and it was the same gate both times** — `qa_annotation_figures`, Chile on five rows (12-15) and Panama on eleven (12-18). Six red nothing. Every one reached exit 0 on all forty before its flag was pushed |
+
+**The honest reading of the nine is that it was bought in the lead-in week and not in the window.** Eight of
+this edition's nine rows were commissioned between 2026-12-08 and 2026-12-11, six days to three days before
+the window opened, and the ninth — Panama — was built from the 12-08 slate's own closing instruction rather
+than from its ranking. **The window itself commissioned NOTHING**, and on three of its seven days
+(12-17, 12-18, 12-19) the daily run shipped nothing on purpose because the floor was already met and the
+board was the only thing that could cover the days ahead. *An edition that beats its target by two does it
+in the week before it opens; the window only spends what the lead-in commissioned.*
+
+**AND THE ONE THING THIS EDITION DID THAT NO PREVIOUS ONE HAS: it assigned its last three days, by row, two
+days in advance, and every assignment was executed by a different run than the one that wrote it.** The
+table above this section is that assignment. *The cheapest coordination this operation has is a hold with a
+date on it.*
+
 ### THE WINDOW'S LAST THREE DAYS ARE ASSIGNED, 2026-12-17 BY THE DAILY RUN, SO NO RUN HAS TO RE-DECIDE IT
 
 **2026-12-17's floor was MET before this run opened** — `2026-12-10-costa-rica-twenty-two-series-seven-last-years`
@@ -1236,6 +1305,68 @@ never dirtied: `git status` clean and `HEAD == origin/main` either side of the p
 
 ## Edition 09 (special and sponsored education programmes; Entreculturas the highlight) · 21 to 27 December 2026 · founder directive of 2026-11-26
 
+### OPENED AT THE 2026-12-20 WEEKLY REVIEW, THE DAY BEFORE ITS WINDOW, AND EVERY ASSET THE PLAN ASKS FOR IS ON DISK
+
+**The review's second job under the founder directive is to close the week's edition, open the next in THIS
+file, and confirm the slate, the cover and the hero batch. All four are confirmed by looking, not by
+reading the prose that says so:**
+
+| owed by the plan | state at 2026-12-20, verified at this review |
+|---|---|
+| slate, 9+ candidates, 2+ primary registers each | **`content-drafts/recon/2026-12-12-ed09-slate.md`**, delivered 2026-12-12, nine days before the window and **two days before the plan's Thursday** |
+| cover in the house style | **`web/public/covers/edition-09.svg`** on disk since 2026-12-15. Its bytes were re-read at this review: `.kick` fill **#5B3A6E** and the ground rect **#EFEAF0**, which are the registry literal's `accent` and `ground` exactly — `qa_composition` limb 2 asserts that pair, so it is checked rather than chosen |
+| hero stills, one batch | **8 of 8 rows carry a still AND an og card** under `web/public/stills/` and `web/public/og/`, enumerated at this review |
+| registry row, composed and build-tested, NOT written to `editions.ts` | **composed 2026-12-15, extracted and not retyped, and the whole opening built green on a worktree 2026-12-19.** The literal is the single fenced `ts` block in this section. **The 2026-12-06 amendment holds: the row goes into `web/src/lib/editions.ts` in the same commit as the edition's first two pieces and NOT at a review** — an edition that is `current` with zero pieces reds `qa_selector_coverage` limb 2 |
+| rows, against a window needing eight | **EIGHT rows: SEVEN at 7 of 8 owing nothing but their flags, and ONE at 6 of 8** — `2026-12-19-luminos-sixty-two-counters-none-in-the-text`, which owes **cell 6**, and cell 6 must be a different run from its drafter (2026-09-06), so it is tomorrow's to close and nobody else's |
+
+**Count: Ed09 0 of 6 shipped, window opens 2026-12-21.** The day arithmetic is Edition 10's, done here for
+this edition too and for the same reason: seven days, one piece a day, **and the opening day takes TWO**
+because the registry row has a floor of two — so the window needs **2 + 6 = EIGHT** pieces and the board
+holds exactly eight. **Covered with zero margin, and the margin is one row thick:** if luminos does not
+clear cell 6, the edition is one short of its own window and the only run that can prevent it is the one
+that opens tomorrow.
+
+### THE PAGE COST OF ALL EIGHT ROWS, RE-DERIVED AT THIS REVIEW AGAINST A CORPUS ONE PIECE LARGER THAN THE PRE-FLIGHT'S — SO NO SHIPPING RUN THIS WEEK RE-DERIVES IT, AND ONE OF THE EIGHT IS ORDER-DEPENDENT
+
+**The 12-19 pre-flight measured the opening pair at `244 → 250`. The absolute is STALE BY TWO and the delta
+is NOT** — `2026-12-11-dominican-republic-three-sittings-two-years-no-aplica` shipped between the
+pre-flight and this review, taking the sitemap to **246**, and it crossed no facet bar, so it moved the
+absolute and nothing else. *A flip cost is the piece's own property; an absolute is a prediction about
+every other run's work, and this edition's opening had one made for it five days out.*
+
+Derived from `web/src/lib/taxonomy.ts:109-114` alone — region at `n >= 1`, topic at `n >= 2 && n < total/2`,
+country at `n >= 2` — tallied over the approved corpus with and without each row. **The model was validated
+against this tree's own `dist` before being used to predict anything: it returns region 7, topic 14,
+country 17 = 38 facets, and `dist/browse` holds exactly 38 directories in each edition.** And the unit was
+checked, because the first derivation at this review got it wrong: **a facet is TWO sitemap URLs, not one**,
+the browse pages being bilingual — 38 EN + 38 AR + the two `browse/` indices = the 78 browse `<loc>`s the
+sitemap carries. *A derivation is not correct until its units are, and a page is a unit.*
+
+| row | new facet it creates alone | sitemap delta |
+|---|---|---|
+| 1 `fe-y-alegria-thirteen-years-ten-entries` | `country/Colombia` | **+4** |
+| 2 `entreculturas-spanish-in-july-english-in-october` | none — `country: Spain` is this corpus's FIRST and a first piece on a country is below the `n >= 2` bar | **+2** |
+| 3 `sierra-leone-eight-counters-no-year` | none | **+2** |
+| 4 `education-above-all-five-figures-two-clocks` | none | **+2** |
+| 5 `dubai-cares-framework-only-one-is-searchable` | none | **+2** |
+| 6 `fe-y-alegria-twenty-three-three-ways` | `country/Colombia` | **+4 — BUT ONLY IF IT SHIPS FIRST** |
+| 7 `alwaleed-mustaqbal-four-totals` | `country/Saudi Arabia` AND `country/Yemen` | **+6** |
+| 8 `luminos-sixty-two-counters-none-in-the-text` | `country/Ghana` AND `country/United States` | **+6** |
+
+**THE OPENING PAIR IS ROWS 1 AND 2 AND ITS PREDICTION IS `246 → 252`, +6** — four article URLs plus
+`browse/country/colombia` in both editions — **which is the pre-flight's delta reproduced on a corpus one
+piece larger.**
+
+**ROWS 1 AND 6 CONTEST ONE CROSSING AND THE TABLE ABOVE IS NOT ADDITIVE ACROSS THEM.** Both are
+`country: Colombia`, the served corpus holds exactly one Colombian piece, and `country/Colombia` can cross
+`n >= 2` only once: **whichever of the two flips first pays +4 and the second pays +2.** Row 1 is in the
+opening pair, so on the planned order row 1 pays it and **row 6 is +2 and not +4** — a run predicting +4
+for row 6 would be wrong by two and would read its own correct build as a defect. *This is the rail-cap
+contest in the other register: a crossing, like a slot, is a property of the board on the day and not of a
+piece.* **All eight together: 16 article URLs + 10 browse URLs = +26, taking the sitemap 246 → 272**, with
+five facets created and none lost — no theme sits near the `total / 2` ceiling, the largest below it being
+`value of teachers` at 31 against a bar of 40, so no crossing DELETES a page this week.
+
 ### THE WHOLE OPENING WAS PRE-FLIGHTED ON 2026-12-19 BY THE SECOND CONTENT RUN OF THE DUBAI DAY, ON A REAL GIT WORKTREE, AND AFTER THREE RED GATES IT BUILDS GREEN — THE THREE BILLS ARE PAID ON DISK AND NOT MERELY MEASURED
 
 **2026-12-19's floor was met at 03:2x by the Colombia ship, 2026-12-20 is Edition 08's last window day and
@@ -1283,7 +1414,7 @@ re-derive:**
 | registry row | **COMPOSED BY EXTRACTION AND NEVER BY EYE** — the ledger's three fenced `ts` blocks parsed, **exactly one** carrying `number: 9` asserted, all ten fields asserted present |
 | the en-dashes | **READ OFF `number: 7`'s OWN `periodEn`**, U+2013, not typed — `21 – 27 December 2026` and `٢١ – ٢٧ ديسمبر ٢٠٢٦` |
 | the three derived fields | agree with `edition-09.svg`'s own bytes: `.kick` **#5B3A6E** = accent, ground rect **#EFEAF0** = ground, `<desc>`'s closing sentence = `themeEn` **verbatim** |
-| Edition 08 | moved to `'closed'` in the same splice, at eight against a floor of six |
+| Edition 08 | moved to `'closed'` in the same splice, at eight against a floor of six — **and it is NINE as of 2026-12-20, the Dominican Republic row having shipped after this pre-flight was taken; the splice is unaffected, only the sentence beside it** |
 | permissible reciprocal targets | **EIGHT of eight** — all four of row 1's and all four of row 2's have room, none rails back; sudan-cant-wait room 2, morocco-ecoles room 2, chad-sudanese room 2, qatar-humanity room 2, turkiye-earthquake room 3 (three shared between the two rows) |
 | rails actually written in the pre-flight | **TWO, the minimum the inbound limb takes** — morocco → row 1, turkiye → row 2, both editions |
 | can the minimum strand anybody? | **NO. Not one held row's permissible count moves at all**, re-scored over the whole post-opening board; the board minimum stays **2** |

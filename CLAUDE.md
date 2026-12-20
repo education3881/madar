@@ -431,7 +431,24 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-11-colombia-icfes-four-calendars-no-fonts` on 2026-12-19** — **EDITION 08's EIGHTH**, flipped at
+   `2026-12-11-dominican-republic-three-sittings-two-years-no-aplica` on 2026-12-20** — **EDITION 08's NINTH AND
+   LAST, covering the window's final day so that all SEVEN of the edition's days are served** — flipped at
+   `7a8c213` by the FIRST CONTENT RUN of that Dubai day, which executed the 12-17 daily run's assignment rather
+   than re-deciding it. Derived with the prescribed form and its control: `TZ=Asia/Dubai … --date=short-local`
+   returns **2026-12-20** and the same command without `-local` returns **2026-12-19**, so this is **THE
+   THIRTEENTH TWO-CLOCK SHIP AND THE THIRD IN THREE DAYS** — three consecutive ships whose two clocks name two
+   different days, which has stopped being an edge case for this cadence. Build exit 0 with zero red of forty
+   on the first flipped build, sitemap 244 to 246 at the predicted +2, the registry NOT touched, all six
+   permissible reciprocal rails written with nothing declined, inbound 0 to 6, and **both URLs fetched 200 in
+   both editions from this desk at the 2026-12-20 WEEKLY REVIEW against a live sitemap of 246 with strand 0**.
+   **AND EDITION 08 IS CLOSED AT NINE OF SIX BY THAT REVIEW, IN THE LEDGER AND NOT IN THE REGISTRY** — the
+   registry row moves in the opening commit of Edition 09, per the 2026-12-06 amendment.
+   *(This clause named `2026-12-11-colombia-icfes-four-calendars-no-fonts` on 2026-12-19 until the 2026-12-20
+   weekly review, and the superseded reading follows and is correct as history. It went stale at 03:2x Dubai
+   when the content run shipped the ninth and was corrected at 15:4x by the review — the maintenance rule below
+   doing exactly what the 2026-12-14 review narrowed it to do, on the one subject that rule still names.)* It
+   read: the last piece to ship is `2026-12-11-colombia-icfes-four-calendars-no-fonts` on 2026-12-19 —
+   **EDITION 08's EIGHTH**, flipped at
    `79e02a1` by the FIRST CONTENT RUN of that Dubai day, which executed the 12-17 daily run's assignment rather
    than re-deciding it. Derived with the prescribed form and its control: `--date=short-local` returns
    **2026-12-19** and the same command without `-local` returns **2026-12-18**, so this is **THE TWELFTH
