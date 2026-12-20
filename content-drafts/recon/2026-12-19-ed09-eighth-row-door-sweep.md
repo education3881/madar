@@ -68,8 +68,52 @@ Jesuit NGO.*
 checked: **`html lang` matches the path prefix on 24 of 24** (`en-GB`, `es-ES`, `fr-FR`), **`og:locale`
 matches on 24 of 24**, and **`rel=canonical` equals the address it was fetched from on 24 of 24.**
 
-**ZERO of the 24 serve a single `hreflang` alternate**, on a register that publishes the same eight
-programmes in three languages.
+**~~ZERO of the 24 serve a single `hreflang` alternate~~ — STRUCK 2026-12-21. THE CLAIM IS FALSE AND IT WAS
+FALSE WHEN IT WAS WRITTEN. All 24 serve exactly THREE, `en`, `es` and `fr`, pointing at each other; 72
+alternates across the set, re-walked at this desk on 2026-12-21, one request each.** The markup is the most
+ordinary form there is — `<link rel="alternate" href="…" hreflang="en" />` — and **the cause of the zero is
+proved two independent ways rather than guessed:**
+
+1. **Instrument control, on bytes that demonstrably carry three.** Run against today's `/en/programme/education/`:
+   a pattern requiring `rel="alternate"` *immediately followed by* `hreflang` returns **0**; the reverse order
+   adjacent returns **0**; `rel="alternate"[^>]*hreflang` returns **3**; bare `hreflang="` returns **3**. The
+   register writes `href` BETWEEN the two attributes, so an adjacency pattern reports zero on a page carrying
+   three.
+2. **Dated control, predating the sweep by twenty-five days.** The Wayback capture of that page at
+   **2026-11-24 12:00:09** carries the same three `<link rel="alternate" … hreflang>` elements, with Wayback's
+   ordinary URL rewrite applied to the three `href`s and the `hreflang` attributes untouched (75 such rewrites
+   across the capture). **So the alternates were on the page before the sweep ran.**
+
+*This is ruling #163 with the operation on the losing side, and in the most expensive direction: the sweep
+read an absence off an instrument and the absence was the instrument's. The three channels the same sweep
+reported CORRECT on 24 of 24 — `html lang`, `og:locale`, `rel=canonical` — all reproduce exactly today, which
+is what makes a register silently adding hreflang to 24 pages over one weekend the less likely of the two
+explanations before either control was run. An instrument's silence about a property it does not extract is
+not evidence that the property is absent, and here it was published as the candidate's headline.*
+
+**WHAT THIS COSTS IS THE CANDIDATE.** The zero was the whole of candidate I's structural spine — a register
+publishing the same eight programmes in three languages and connecting them in no machine-readable way. **It
+connects them correctly, on 24 of 24, on four channels out of four.** Candidate I is therefore **NOT
+commissionable on that finding**, and the one true defect beside it (the undeclared legacy path, below, which
+reproduces today) is one redirect, not a piece.
+
+**AND THE OBVIOUS REPLACEMENT SPINE WAS TESTED HERE AND REFUSED.** Measured over all eight programmes in all
+three languages, served text in characters: **French is the longest and English the shortest on 8 of 8**, a
+perfectly monotone ordering — education 6,006 / 7,005 / 7,299, reconciliation 6,353 / 7,062 / 7,528,
+livelihoods 5,762 / 6,666 / 6,968, and so on. *It looks exactly like a finding and it is not one.* The fr/en
+ratios run **1.12 to 1.25**, which is the ordinary expansion band for English rendered into a Romance
+language; the ordering is a property of the languages and not of the register, and a piece resting on it
+would have reported translation arithmetic as editorial asymmetry. **Refused before it was written, which is
+the only reason it is cheap.**
+
+*(Three further errors were made at this desk inside the same hour and every one was the same shape — an
+instrument reporting its own limits as the document's. A raw `id_` archive fetch returned gzip this desk did
+not decompress and was read as a capture carrying no alternates; an `<html[^>]*lang=` probe matched the copy
+inside an IE conditional comment and was read as the page serving raw PHP; and a case-sensitive search for
+`headmaster` returned zero against a register that prints **Headmaster** with a capital H. All three were
+caught by looking at the bytes. The lesson is not that the sweep was careless — it is that this class is the
+default outcome of reading a document through a pattern, and the only defence is a control that must
+succeed.)*
 
 ### The one defect found, and it is on an UNDECLARED path — which is why it is reported as what it is
 
@@ -114,7 +158,10 @@ door here whose subject the directive names in writing. It is unwalked beyond it
 
 1. **Candidate C is closed at the host.** Re-ask; do not plan on it.
 2. **Candidate I is rehabilitated from SHELL to a measured trilingual register** with a clean declared set, a
-   real sitemap, no hreflang anywhere, and one legacy path that sends two languages into a third.
+   real sitemap, ~~no hreflang anywhere~~ **THREE hreflang alternates on 24 of 24, struck 2026-12-21 and
+   proved two ways above**, and one legacy path that sends two languages into a third. **NOT COMMISSIONABLE:
+   the hreflang zero was the spine, the register is innocent, and the replacement spine this desk reached for
+   was translation arithmetic and was refused.**
 3. **Candidate H is now a candidate** rather than a door, at 16,538 characters and four figures.
 4. **The directive's own named special event has a reachable register** and nobody has read past its front
    page.
