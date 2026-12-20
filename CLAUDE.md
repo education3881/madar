@@ -430,8 +430,45 @@ Read on every run, in this order:
    rather than easing it. Two candidates anchored, SEVEN still owed, nothing blocked by a door.** The one other row, `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled,
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
-   **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-11-dominican-republic-three-sittings-two-years-no-aplica` on 2026-12-20** — **EDITION 08's NINTH AND
+   **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last pieces to ship are
+   `2026-12-12-fe-y-alegria-thirteen-years-ten-entries` and
+   `2026-12-12-entreculturas-spanish-in-july-english-in-october` on 2026-12-21** — **EDITION 09's FIRST AND
+   SECOND, served in ONE COMMIT with the registry row, which the row's floor of two demands rather than the
+   board choosing** — flipped at `664ae6e` by the FIRST CONTENT RUN of that Dubai day, a run that opened
+   22:50Z = 02:50 +04 and is killed 05:50 +04, so the whole of it sits inside the window's first day.
+   Derived with the prescribed form and its control: `TZ=Asia/Dubai … --date=short-local` returns
+   **2026-12-21** for both files and the same command without `-local` returns **2026-12-20**, so this is
+   **THE FOURTEENTH TWO-CLOCK SHIP** and the first one where the clocks cost nothing to read — a run wholly
+   on one side of Dubai midnight has no choice to make. Control build exit 0 at sitemap 246 matching the
+   live origin at strand 0; **build 1 FAILED on `qa_composition` limb 2 and build 2 was exit 0 with zero red
+   of forty**, sitemap **246 to 252** at exactly the +6 derived from `taxonomy.ts`'s own facet bars before
+   either sitemap was read — one facet gained, `country/Colombia`, and none lost. **NINE reciprocal rails
+   written in both editions against the pre-flights' two, with NOTHING declined**, inbound 0 to 5 at each new
+   slug, and the question asked as the inbound limb actually asks it rather than as a per-row count:
+   **a bipartite feasibility over the thirteen remaining held rows is FEASIBLE 13 of 13 under the cap of six
+   AND under the 12-20 split cap of eight, with the maximal nine written and with the minimal two.**
+   **AND THE ONE RED GATE WAS RED BY THE PAPERWORK TWO PRE-FLIGHTS NEVER WROTE, WHICH IS THE THING TO CARRY:**
+   `qa_composition` limb 2 reads its ruler out of `editions.ts` with two plain patterns
+   (`qa_composition.py:197-198`), and the provenance comment this run wrote above the new row — house
+   convention in that file, every row has one — named two ordinals in the registry's own field syntax, so the
+   parser counted them as rows and REFUSED at eleven numbers against nine accents. *The gate is right and the
+   comment was the defect.* **It is this edition's own four-day-old lesson turned on the operation: a string
+   search cannot tell a literal from the prose about a literal** — earned in the ledger about counting `ts`
+   blocks, where the repair was to parse instead of grepping; here the grep is a published gate a content run
+   may not change, so the PROSE moves, and the comment now names the ordinals in words and carries the warning
+   in its own last line. **Both 12-19 and 12-20 rehearsed this exact splice on a real worktree and both built
+   green, the second on the FIRST attempt**, because a rehearsal splices the literal and an opening commit
+   also writes the provenance. *A pre-flight proves the change it makes; the commit it rehearses is that
+   change plus the paperwork, and the one part of this opening that had never been built is the part that
+   red.* **AND EDITION 08 MOVED TO `'closed'` IN THE SAME SPLICE, AT NINE AGAINST A FLOOR OF SIX, WITH THE
+   NINE COUNTED OFF THE CORPUS AT THAT COMMIT** — which discharges the obligation the superseded reading below
+   left owed in its own last sentence.
+   *(This clause named `2026-12-11-dominican-republic-three-sittings-two-years-no-aplica` on 2026-12-20 until
+   the first content run of 2026-12-21, and the superseded reading follows and is correct as history. It went
+   stale at 03:0x Dubai, when an edition opened under it, and was corrected by the same run in the commit
+   after the flip — the maintenance rule below doing exactly what the 2026-12-14 review narrowed it to do, on
+   the one subject that rule still names.)* It read: the last piece to ship is
+   `2026-12-11-dominican-republic-three-sittings-two-years-no-aplica` on 2026-12-20 — **EDITION 08's NINTH AND
    LAST, covering the window's final day so that all SEVEN of the edition's days are served** — flipped at
    `7a8c213` by the FIRST CONTENT RUN of that Dubai day, which executed the 12-17 daily run's assignment rather
    than re-deciding it. Derived with the prescribed form and its control: `TZ=Asia/Dubai … --date=short-local`
