@@ -27,17 +27,17 @@ answerable by looking rather than by arguing — **and one week later it answere
 **The rule: an item raised for the Web Developer is written here in the same run that
 raises it.** An item that lives only in a QA log is not queued; it is mentioned.
 
-## Weekly reconciliation — **2026-12-20 (weekly review).** Nine raised, one closed, and the review's own cell-state instrument was wrong by six rows until it found this file's second home
+## Weekly reconciliation — **2026-12-20 (weekly review).** Eleven raised, one closed, and the review's own cell-state instrument was wrong by six rows until it found this file's second home
 
 **THE THREE NUMBERS #116 OBLIGES THIS REVIEW TO PRINT.**
 
 | | Figure | How it was taken |
 |---|---|---|
-| **Raise rate** | **NINE rows in the window 2026-12-14 → 2026-12-20** — items 198, 199, 200, 201, 202, 203, 204, 205, 206 | each row's own `Raised` cell, parsed out of all sixteen `Raised`-bearing tables in this file rather than read off the previous reconciliation |
+| **Raise rate** | **ELEVEN rows in the window 2026-12-14 → 2026-12-20** — items 198 to 206 by the daily and content runs, **plus 207 and 208 raised by this review itself**, which are counted here rather than excused: a review's raises are raises | each row's own `Raised` cell, parsed out of all sixteen `Raised`-bearing tables in this file rather than read off the previous reconciliation |
 | **Closure rate** | **ONE** — item **199**, closed 2026-12-16 by the daily run **at zero days, on the day its own row named**. A whole-file sweep for `CLOSED <date>` in the window returns exactly that one | `CLOSED <date>` swept over the whole file, not over the newest table |
 | **Date the oldest item reaches 28 days** | **It passed on 2026-11-16. Item 28, raised 2026-10-19, is SIXTY-TWO days old today**, up from fifty-six at the 12-14 reading and forty-eight at the 12-06 one | oldest live non-BLOCKED `Raised` cell, age computed as `today − Raised` |
 
-**Nine against one is a board growing by eight a week, which is the directive being obeyed and not neglect** —
+**Eleven against one is a board growing by ten a week, which is the directive being obeyed and not neglect** —
 the head rule is suspended except for DEFECT rows, content took at least 70% of every run, and the window
 served nine pieces in seven days. **The 12-14 review priced this and the price is holding: at roughly eight
 net raises a week the board grows by about another twenty rows before the directive lifts on 2027-01-03, and
@@ -61,6 +61,12 @@ a board the directive has parked.
 **THE REVIEW TOOK NO HEAD.** Its time went to the founder directive's own first three jobs — the week
 counted, Edition 08 closed and Edition 09 opened — and to the growth bet, which is the one thing on this
 list that only a review can do. Nothing was displaced, because the ordering is suspended.
+
+### ITEM 208 RAISED — a served editorial future of ours expires on 2026-12-31 and no instrument is pointed at it
+
+| # | Item | Owner | Raised | Verified how | Blocks |
+|---|---|---|---|---|---|
+| 208 | **`2026-05-31-qatar-humanity-spark-strategy` SERVES THIS DESK'S OWN SENTENCE *The four STEM schools have to open by 2026*, AND ON 1 JANUARY 2027 IT IS A REQUIREMENT WHOSE DATE HAS PASSED.** Ruling #117 scopes the weekly re-read to served futures whose date has **arrived**, and the only run that executes it is a weekly review: **the 2026-12-27 review is the last before the date and the 2027-01-03 review is three days after it**, so the one day the claim turns over has no instrument pointed at it. Four more of this publication's own served futures turn over during 2027 and are not this week's — `uruguay-eduia-lab-ceibal` (*will continue, in 2027*), `ghana-cbe-curriculum` (*a child who completes CBE in 2027 will be reading*), `singapore-psle-sbb` (*in 2027 it sits the examination*). The Jordan and England futures are **quoted schedules and do not expire** by #117's own boundary, which was checked rather than assumed. **The row is raised and NOT fixed here, because the repair is editorial**: the sentence either gets an answer from the register or it gets its tense changed, and neither is a Manager's call at a review. *The general form is the reason it is a row at all: a mandate scoped to dates that have ARRIVED can never hand a run a date that is COMING, so the operation's only defence against a served future is a review that happens to fall after it — which is a calendar coincidence and not a control.* | **[WD]** + Editor | **2026-12-20** | Swept all 80 served English bodies for this publication's own future verbs carrying a 2026 or 2027 date, classified by whose verb, and cross-checked the two quoted ones against #117's quotation boundary | **Nothing is served wrong today.** On 1 January 2027 one served page carries, in this publication's voice, a requirement whose deadline has passed and no sentence acknowledging it — and the review that would notice falls on 3 January |
 
 ### ITEM 207 RAISED — the Arabic Editor's gate has TWO homes, and this review's own cell-state sweep read one of them and under-reported six rows
 

@@ -1736,6 +1736,30 @@ sponsored by nobody.
 
 **Count: Ed10 0 of 6 shipped.** The window opens 28 December. **THE REGISTRY FLOOR OF TWO IS MET BY THE BOARD AND NOT BY THE CALENDAR, IT IS MET WITHOUT THE PARKED ROW CLEARING AT ALL, AND THIS SENTENCE NAMES NO COUNT OF ROWS** — **which rows stand where is read off the table below, and the floor is satisfied the moment two of them owe nothing but their flags.** *The count of rows and the cell of each row are in the table below; what belongs here is that the floor is a property of the REGISTRY and not of the calendar, so it is met by commissioning and not by waiting.* *(This line read **THREE ROWS ON THE BOARD AS OF THE 2026-12-16 MORNING CONTENT RUN, TWO OF THEM COMMISSIONED IN THAT ONE RUN** until the 2026-12-17 second content run, and it was stale by **two rows** when that run read it: the 12-17 daily run commissioned rows 4 and 5 and this headline was not told. **Its own next clause had already said the count belongs in the table**, which is this file's own *a headline is a sentence too* lesson recurring one section further in — the body of the note stopped naming an operand the work can move and the sentence in front of it kept one. Removed rather than corrected, so there is nothing here for the next commission to make wrong.)* **The edition's slate is DELIVERED — nine candidates, seven of them anchored on 2026-12-16 — at `content-drafts/recon/2026-12-16-ed10-slate.md`.**
 
+### TWO DATED OBLIGATIONS FALL DUE ON 2026-12-31, INSIDE THIS WINDOW AND ON A DAY NO WEEKLY REVIEW RUNS — WRITTEN HERE BY THE 2026-12-20 REVIEW BECAUSE THIS IS A FILE THAT DAY'S RUN WILL READ
+
+**The 2026-12-27 review is the LAST one before both, and the 2027-01-03 review is three days after both.**
+So neither is a review's to execute, and both are recorded here rather than in a review document — which is
+the same lesson the 12-20 review learned at its own cost, the growth bet of 12-14 having been filed in
+`agents/reviews/` and read by nobody.
+
+1. **GitHub issue #19's stated default comes due.** *What is Edition 11 an edition of, and does the
+   one-edition-a-week cadence continue past 3 January 2027?* — opened 2026-12-17, three options, and **if the
+   issue is silent on Thursday 31 December 2026 the operation applies option B**: the Editor names Edition
+   11's theme from the strongest available register work, inside the existing geo and topic scope, with the
+   choice and its reasoning written into that week's brief. **The slate of nine candidates is delivered on 31
+   December either way** — the plan's recon rule does not wait for a theme. *A default applied in silence is
+   recorded as one, in the brief, in so many words, and the issue is re-opened at the next edition boundary.*
+2. **A SERVED editorial future of this publication's own stops being a future.**
+   `2026-05-31-qatar-humanity-spark-strategy` prints *The four STEM schools have to open by 2026* — this
+   desk's own verb, correctly hedged, in a body a reader can load today. On 1 January it is a requirement
+   whose date has passed, and **nothing in the build will mention it**: ruling #117 scopes the re-read to
+   futures whose date has ARRIVED, and the only instrument pointed at it is a review that will not be there.
+   Four more of ours turn over in 2027 and are NOT this week's — `uruguay-eduia-lab-ceibal` (*will continue,
+   in 2027*), `ghana-cbe-curriculum` (*a child who completes CBE in 2027 will be reading*) and
+   `singapore-psle-sbb` (*in 2027 it sits the examination redesigned to receive it*). The Jordan and England
+   futures are QUOTED schedules and do not expire (#117).
+
 ### THE DAY ARITHMETIC, WRITTEN DOWN BEFORE THE WINDOW RATHER THAN DISCOVERED INSIDE IT — 2026-12-20 BY THE DAILY RUN
 
 **Edition 09 had to commission a row mid-window because nobody had done this sum for it. This is the sum,
