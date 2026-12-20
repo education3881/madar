@@ -1406,6 +1406,7 @@ sitemap carries. *A derivation is not correct until its units are, and a page is
 | 6 `fe-y-alegria-twenty-three-three-ways` | `country/Colombia` | **+4 — BUT ONLY IF IT SHIPS FIRST** |
 | 7 `alwaleed-mustaqbal-four-totals` | `country/Saudi Arabia` AND `country/Yemen` | **+6** |
 | 8 `luminos-sixty-two-counters-none-in-the-text` | `country/Ghana` AND `country/United States` | **+6** |
+| 9 `education-cannot-wait-two-totals-one-heading` | **owed at cell 7, not here** — `country: Switzerland` is this corpus's FIRST and is below the `n >= 2` bar, so the row's own country emits nothing; the rest depends on a `countries:` list ruling 11 of its brief leaves to cell 2 | **+2 at least** |
 
 **THE OPENING PAIR IS ROWS 1 AND 2 AND ITS PREDICTION IS `246 → 252`, +6** — four article URLs plus
 `browse/country/colombia` in both editions — **which is the pre-flight's delta reproduced on a corpus one
@@ -1420,6 +1421,60 @@ contest in the other register: a crossing, like a slot, is a property of the boa
 piece.* **All eight together: 16 article URLs + 10 browse URLs = +26, taking the sitemap 246 → 272**, with
 five facets created and none lost — no theme sits near the `total / 2` ceiling, the largest below it being
 `value of teachers` at 31 against a bar of 40, so no crossing DELETES a page this week.
+
+### ROW 9 COMMISSIONED 2026-12-21 BY THE FIRST CONTENT RUN, AFTER THE SAME RUN OPENED THE EDITION — AND IT IS THE ROW THAT TWO REFUSALS PAID FOR
+
+**`2026-12-21-education-cannot-wait-two-totals-one-heading`, at 1 of 8.** Brief:
+`content-drafts/briefs/2026-12-21-education-cannot-wait-two-totals-one-heading-brief.md`, eleven rulings and
+five explicit non-establishments.
+
+**Why a ninth row at all: the board and the calendar are level.** Two shipped this morning, six rows remain
+at 7 of 8, and six window days remain — **zero margin**. A ninth row buys **slack against a failure and not
+a day of cover**, which is the 2026-12-04 distinction stated honestly rather than dressed up: if any one of
+the six fails at its flip, nothing on this board can reach the day it was holding. *The board is kept deep
+by commissioning and not by finding slack.*
+
+**THE FINDING: Education Cannot Wait prints BOTH of its reach figures under ONE heading,** *Number of
+children reached* — *Over 16 million children and adolescents reached by ECW-supported programmes since
+inception. 10.4 million children and adolescents reached across 33 crisis-affected countries between 2023
+and 2025 — 51% of them girls.* **Its own sitemap declares FORTY-SIX country pages, not thirty-three**, and
+all 46 answer http 200 to this runner. **The 46 is a list with no total; the 33 is a total with no list.**
+
+**The declared set splits three ways and every figure was read at this desk today:** **43 of 46** print
+`Children Reached: N` in served text; **one, Venezuela, prints the field EMPTY** — `Children Reached: —`,
+with the em dash standing inside the prose sentence where the figure belongs; **two, Tanzania and Zambia,
+carry no investments block at all**, with zero occurrences of the word *reached*. **The 43 sum to
+16,066,331 against the register's own *over 16 million*, so the arithmetic CLOSES** — and the control was
+run before the sum was trusted: each figure occurs two or three times per page, in a labelled stat, a
+perfect-tense sentence and (on 35 of the 43) a present-tense one, with **zero internal disagreements across
+all 43 pages.** *One number is printed both as what the fund is reaching and as what it has reached to
+date; Chad is 1,114,587 twice on one page.*
+
+**THE ROW COST TWO REFUSALS AND THAT IS THE RECON.** Candidate I was walked first and **its headline is
+false** — see the amendment to `content-drafts/recon/2026-12-19-ed09-eighth-row-door-sweep.md`, where the
+*zero hreflang* is struck and the cause proved two ways. The replacement spine this desk then reached for,
+French longest on 8 of 8, was **tested here and refused** as the ordinary expansion band of a Romance
+language. *Two spines refused before a word of body was drafted, which is what the reading was for, and the
+second was refused against a measurement this desk had itself just produced.*
+
+**Three things were derived rather than remembered, because each could have killed the row.** Coverage:
+`grep -ril` over `web/src/content/` returns **nothing** for this register, so it is the first piece on it,
+and `grep -l '^country: Switzerland'` returns **nothing**, so it is the first on this country. The Editor's
+standing condition: `about-us/the-ecw-team` names **Maysa Jalbout, Director**, with her post, in the present
+tense, on a live register read direct. And the seat, which fixes `country:`, is the register's own —
+*Rue de Varembé 7, CH-1202 Geneva, Switzerland*, on `contact-us`, which also calls ECW a *UNICEF-hosted
+fund* and is why the brief forbids calling it a donor.
+
+**AND A SECOND FINDING IN THE SAME REGISTER IS FENCED OUT OF THIS PIECE AND LEFT HERE AS A CANDIDATE FOR
+ROW 10.** The fund publishes an Arabic executive summary of its annual results report for **2019, 2020,
+2021, 2022, 2023 and 2024 — six consecutive years — and NONE for 2025**, whose English summary is dated
+**2026-09-21** and is **91 days old today**. The English-to-Arabic intervals across the six run from **minus
+one day** (the 2019 Arabic page predates its own English counterpart) to **244 days** (2020), with three of
+them inside a working day. **All thirteen of those pages serve `lang="en"` and `dir="ltr"`, including the six
+whose titles and headings are Arabic**, and **neither the 2025 summary page nor the 2024 Arabic one prints a
+date in served text at all** — every date above is a JSON-LD field, which is row 8's lesson in the direction
+that pays. *A finding that needs its own structure is a new row and not a longer section, and this one needs
+a whole series.*
 
 ### THE WHOLE OPENING WAS PRE-FLIGHTED ON 2026-12-19 BY THE SECOND CONTENT RUN OF THE DUBAI DAY, ON A REAL GIT WORKTREE, AND AFTER THREE RED GATES IT BUILDS GREEN — THE THREE BILLS ARE PAID ON DISK AND NOT MERELY MEASURED
 
