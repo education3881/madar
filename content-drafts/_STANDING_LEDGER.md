@@ -1298,6 +1298,51 @@ choice, the publish gate in writing and a #114 re-check after any annotation edi
 all three bills are now PAID ON DISK in this commit, which is the difference between this pre-flight and the
 12-19 Dominican Republic one.*
 
+### THE PRE-FLIGHT'S RAIL ARITHMETIC WAS RE-SCORED ON 2026-12-20 AFTER THE DOMINICAN REPUBLIC FLIP SPENT SIX SLOTS, AND IT HOLDS — BUT THE RE-SCORE REPLACED THE INSTRUMENT, BECAUSE THE PER-ROW COUNT THIS OPERATION HAS USED FOR A FORTNIGHT CANNOT SEE CONTENTION AT ALL
+
+**The claim tested:** the table above reads **EIGHT of eight** with the five target rooms named, and it was
+measured on a worktree at `ee01549` — **before** `2026-12-11-dominican-republic-three-sittings-two-years-no-aplica`
+flipped at 03:2x Dubai today and wrote **six** reciprocal rails. The flip's own record asserts *all thirteen
+other held rows re-scored unchanged, board minimum 2* and nothing had checked it.
+
+**Re-measured from disk, both editions, at 2026-12-20 ~15:00 +04:** every figure in that table reproduces
+exactly — sudan-cant-wait **room 2**, morocco-ecoles **room 2**, chad-sudanese **room 2**, qatar-humanity
+**room 2**, turkiye-earthquake **room 3**, identical in EN and AR, **eight of eight still standing**. The
+flip's six rails are **twin in both editions, six distinct targets, and DISJOINT from both opening rows** —
+kuwait-ccet, philippines-mtb-mle, lebanon-crisis, egypt-baccalaureate, england-ofsted, china-pisa-2025. So
+the flip's assertion is true, and it is true **by not touching the opening** rather than by leaving room
+behind it: **three of its six went to the CAP** (philippines 5→6, egypt 5→6, china 5→6, room **0**), and the
+three it exhausted are named by **zero** held rows. *A flip that spends to the cap is safe exactly when
+nobody else wants what it spent, and that is a property of the board and not of the flip.*
+
+**AND THE RE-SCORE IS WORTH MORE THAN THE CONFIRMATION, BECAUSE IT FOUND THE READING THIS OPERATION HAS BEEN
+TAKING IS LOCAL WHERE THE QUESTION IS GLOBAL.** Every rail verdict of Editions 06 to 09 counts *this row's
+permissible targets* — a per-row number — and then reasons about stranding from it. That number is blind to
+**contention**: two held rows can each report a healthy count while naming the same room-1 slot, and the
+first to flip takes it. Counted today over all fourteen held rows: **sixteen permissible targets are claimed
+by more than one held row, and FOUR are oversubscribed** — `qatar-humanity-spark-strategy` room 2 claimed by
+3, `ghana-cbe-curriculum` room 2 claimed by 3, `lebanon-crisis-schooling` room **1** claimed by 2
+(education-above-all and luminos), `brazil-alfabetiza-four-dead-links` room **1** claimed by 2 (adek-five-test-pages
+and luminos). **Not one of those four is visible in any per-row count, including the eight-of-eight above.**
+
+**So the arithmetic was redone as the question the inbound limb actually asks — can EVERY held row pay at
+least one rail back, in any flip order — which is a bipartite feasibility problem and not a count.** Fourteen
+held rows demanding one slot each, against every permissible target's room as its capacity, solved by
+augmenting paths: **FEASIBLE, 14 of 14, with total capacity 52 against demand 14 and slack 38.** A worst-case
+assignment giving each row one distinct slot is derivable and was printed. **So no flip order on this board
+can strand the inbound limb**, which is a guarantee the per-row counts could never state and is the thing
+every one of them was being read as meaning.
+
+*The per-row count is not wrong; it is the wrong aggregate. It answers "is this row stranded TODAY", and
+every verdict that used it was asking "can this board be drained". Those come apart exactly when a slot is
+contested, and sixteen of them are.* **The cap of six is itself a CONVENTION and not a schema bound** —
+`web/src/content.config.ts:59` is `z.array(z.string()).optional()` with no `.max()`, and greps for `max(6)`,
+`RAIL_CAP` and `cap of six` return nothing in `web/` — but it is observed without exception: over the 80
+approved EN pieces the `related:` length distribution is **3:7, 4:9, 5:13, 6:51** and nothing exceeds six.
+*A number enforced by nothing and obeyed by eighty files is a house rule, and this is the first artefact of
+this operation to say which of the two it is.*
+
+
 ### AND THE DAY ARITHMETIC NO ARTEFACT OF THIS EDITION HAD WRITTEN DOWN: SEVEN ROWS AGAINST A WINDOW THAT NEEDS EIGHT PIECES — **ANSWERED THE SAME RUN, AND THE ROW IS ON THE BOARD**
 
 **ANSWERED at the close of the 2026-12-19 first content run: row 8,
