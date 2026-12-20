@@ -13,6 +13,7 @@ related:
   - 2026-07-06-morocco-ecoles-pionnieres
   - 2026-07-07-chad-sudanese-refugee-schooling
   - 2026-05-31-qatar-humanity-spark-strategy
+  - 2026-12-12-entreculturas-spanish-in-july-english-in-october
 contains_composites: false
 arabicVersion: 2026-12-12-fe-y-alegria-thirteen-years-ten-entries
 sources:
@@ -40,7 +41,7 @@ hero:
   src: "/stills/2026-12-12-fe-y-alegria-thirteen-years-ten-entries.svg"
   alt: "A paper-cream page in ink. Two horizontal rules run across the page, one above the other, and upright strokes stand on both. Both rules are drawn to one scale, sixty pixels to the interval, from one common origin at the left. The lower rule carries a short notch below it at thirteen evenly spaced positions, and above it ten uprights of equal height stand at ten of those positions while three carry nothing at all - the sixth from the left, and the tenth and eleventh. The upper rule is one interval longer than the lower one at its right end, and carries eleven uprights of two heights: eight short ones, with one empty interval among them, then two empty intervals, then three uprights exactly three times the height of the short ones. The upper row's three empty positions fall at exactly the same places along the scale as the lower row's three bare ones. The rightmost tall upright is the only upright standing beyond the lower rule's right end, and it is the only mark on the page in warm kiln-orange. Everything else is ink. Nothing is labelled and there are no numerals anywhere."
   caption: "سكون · The Still · Colombia"
-approved: false
+approved: true
 ---
 
 **Fe y Alegría is a movement of schools and social programmes which its own

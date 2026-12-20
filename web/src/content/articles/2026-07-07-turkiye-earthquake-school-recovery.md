@@ -12,6 +12,7 @@ related:
   - 2026-07-07-ukraine-wartime-schooling
   - 2026-05-28-iraq-mosul-library
   - 2026-12-04-palestine-pisa-2025-widest-gap-one-reversal
+  - 2026-12-12-entreculturas-spanish-in-july-english-in-october
 contains_composites: false
 arabicVersion: 2026-07-07-turkiye-earthquake-school-recovery
 sources:

@@ -159,7 +159,10 @@ export const editions: Edition[] = [
   // edition's first two pieces, which the registry row's floor of two demands
   // rather than the board choosing - qa_selector_coverage limb 1 reds on a
   // 'current' edition holding exactly one approved piece and limb 2 on one
-  // holding none.
+  // holding none. Moved to 'closed' on 2026-12-21 in the flip commit of Edition
+  // 09's first two pieces, at NINE pieces against the plan's floor of six - the
+  // count read off the corpus at that commit rather than carried from prose,
+  // and every one of the window's seven days served.
   {
     number: 8,
     periodEn: '14 – 20 December 2026',
@@ -170,6 +173,43 @@ export const editions: Edition[] = [
     accent: '#7A3B4E',
     motif: 'horizon',
     cover: 'edition-08.svg',
+    status: 'closed',
+  },
+  // Ed09 (founder directive, 2026-11-26): special and sponsored education
+  // programmes, Entreculturas the highlight. Row composed 2026-12-15 by the
+  // daily run, six days before the window, off a cover drawn in the same run.
+  // `accent` and `ground` are READ off edition-09.svg rather than chosen - the
+  // cover's own .kick rule declares fill:#5B3A6E and its ground rect
+  // fill="#EFEAF0", and qa_composition limb 2 asserts the accent against the
+  // inlined cover's kicker fill - and `themeEn` is the cover's own <desc>
+  // closing sentence, all three re-read off the SVG's own bytes at this splice.
+  // The literal was EXTRACTED from the one fenced `ts` block in
+  // _STANDING_LEDGER.md that declares this edition's own ordinal, found by
+  // parsing the fenced blocks and never by grepping the file, and it was not
+  // retyped; the en-dashes were READ off the Edition 07 row's own periodEn and
+  // asserted to be U+2013, because the ledger's literal carries a plain hyphen
+  // and a row pasted unaltered would disagree with its eight neighbours in the
+  // one channel no reading cell checks. NOTE, and it cost this flip its first
+  // build: the first draft of this comment wrote those two ordinals out in the
+  // registry's own field syntax, and qa_composition limb 2 parses this file
+  // with a plain `number:` pattern - it read ELEVEN rows against nine accents
+  // and REFUSED, correctly. Prose about a literal, written into the file the
+  // gate string-searches, is indistinguishable from a literal. Do not name a
+  // field and its value in that form anywhere in this file. Moved to 'current' on 2026-12-21 in the
+  // flip commit of this edition's first two pieces, which the registry row's
+  // floor of two demands rather than the board choosing - qa_selector_coverage
+  // limb 1 reds on a 'current' edition holding exactly one approved piece and
+  // limb 2 on one holding none.
+  {
+    number: 9,
+    periodEn: '21 – 27 December 2026',
+    periodAr: '٢١ – ٢٧ ديسمبر ٢٠٢٦',
+    themeEn: 'Programmes funded by foundations, NGOs and donors, and the two places each register counts itself.',
+    themeAr: 'البرامجُ التي تُديرها أو تُموّلها المؤسّساتُ والجمعيّاتُ والمانحون، والموضعانِ اللذانِ يَعُدُّ فيهما كلُّ سِجِلٍّ نفسَه.',
+    ground: '#EFEAF0',
+    accent: '#5B3A6E',
+    motif: 'thread',
+    cover: 'edition-09.svg',
     status: 'current',
   },
 ];
@@ -177,7 +217,8 @@ export const editions: Edition[] = [
 /**
  * Whether any edition is actually open. TRUE from 2026-11-26, when the founder
  * directive of that date set Editions 06 to 10 and answered issue #13; Edition
- * 07 carried it from 2026-12-08 and Edition 08 from 2026-12-14. Consumers must not print the word
+ * 07 carried it from 2026-12-08, Edition 08 from 2026-12-14 and Edition 09
+ * from 2026-12-21. Consumers must not print the word
  * "current" over the fallback, which is why this is derived and never stated.
  */
 export const hasOpenEdition: boolean = editions.some((e) => e.status === 'current');

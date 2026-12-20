@@ -13,6 +13,8 @@ related:
   - 2026-08-25-zambia-free-education-act
   - 2026-08-28-sierra-leone-sleic-outcomes
   - 2026-09-14-africa-best-system-ruler
+  - 2026-12-12-fe-y-alegria-thirteen-years-ten-entries
+  - 2026-12-12-entreculturas-spanish-in-july-english-in-october
 contains_composites: false
 arabicVersion: 2026-09-01-sudan-cant-wait-to-learn
 sources:

@@ -13,6 +13,8 @@ related:
   - 2026-05-25-bo-teacher-chalk
   - 2026-12-06-hunan-idle-campuses-eight-afterlives
   - 2026-12-08-china-rural-admissions-three-proofs-four-fakes
+  - 2026-12-12-fe-y-alegria-thirteen-years-ten-entries
+  - 2026-12-12-entreculturas-spanish-in-july-english-in-october
 contains_composites: false
 arabicVersion: 2026-07-07-chad-sudanese-refugee-schooling
 sources:

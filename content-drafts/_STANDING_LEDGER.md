@@ -1317,9 +1317,9 @@ reading the prose that says so:**
 | cover in the house style | **`web/public/covers/edition-09.svg`** on disk since 2026-12-15. Its bytes were re-read at this review: `.kick` fill **#5B3A6E** and the ground rect **#EFEAF0**, which are the registry literal's `accent` and `ground` exactly — `qa_composition` limb 2 asserts that pair, so it is checked rather than chosen |
 | hero stills, one batch | **8 of 8 rows carry a still AND an og card** under `web/public/stills/` and `web/public/og/`, enumerated at this review |
 | registry row, composed and build-tested, NOT written to `editions.ts` | **composed 2026-12-15, extracted and not retyped, and the whole opening built green on a worktree 2026-12-19.** The literal is the single fenced `ts` block in this section. **The 2026-12-06 amendment holds: the row goes into `web/src/lib/editions.ts` in the same commit as the edition's first two pieces and NOT at a review** — an edition that is `current` with zero pieces reds `qa_selector_coverage` limb 2 |
-| rows, against a window needing eight | **EIGHT rows, and from the SECOND CONTENT RUN of 2026-12-20 ALL EIGHT stand at 7 of 8 owing nothing but their flags.** *(This line read `SEVEN at 7 of 8 … and ONE at 6 of 8 — luminos, which owes cell 6 … so it is tomorrow's to close and nobody else's` when the review wrote it. It was answered the same evening instead: the second content run of the same Dubai day was a FOURTH desk and a FOURTH run on that row, which is all 2026-09-06 asks, so the cell did not have to wait for tomorrow and the margin below was never spent.)* |
+| rows, against a window needing eight | **EIGHT rows. TWO SHIPPED ON 2026-12-21 and the remaining SIX stand at 7 of 8 owing nothing but their flags**, which is six rows against the window's six remaining days — covered, with zero margin, exactly as the arithmetic below says. *(This line read `SEVEN at 7 of 8 … and ONE at 6 of 8 — luminos, which owes cell 6 … so it is tomorrow's to close and nobody else's` when the review wrote it. It was answered the same evening instead: the second content run of the same Dubai day was a FOURTH desk and a FOURTH run on that row, which is all 2026-09-06 asks, so the cell did not have to wait for tomorrow and the margin below was never spent.)* |
 
-**Count: Ed09 0 of 6 shipped, window opens 2026-12-21.** The day arithmetic is Edition 10's, done here for
+**Count: Ed09 2 of 6 shipped — THE OPENING PAIR WENT OUT ON 2026-12-21, `2026-12-12-fe-y-alegria-thirteen-years-ten-entries` AND `2026-12-12-entreculturas-spanish-in-july-english-in-october`, IN ONE COMMIT WITH THE REGISTRY ROW, BY THE FIRST CONTENT RUN OF THE WINDOW'S FIRST DAY** (gate: `content-drafts/verdicts/2026-12-21-edition-09-opening-pair-publish-gate.md`; sitemap 246 to 252 at the +6 predicted from `taxonomy.ts`'s own bars before either sitemap was read, NINE reciprocal rails written against the pre-flight's two with nothing declined and nothing stranded, and **ONE RED GATE ON THE FIRST BUILD WHOSE DEFECT WAS IN A COMMENT THIS RUN HAD JUST WRITTEN** — the provenance comment above the new row named two ordinals in the registry's own field syntax and `qa_composition` limb 2, which greps this file for `number:`, read eleven rows against nine accents and REFUSED. *Neither pre-flight could have caught it: a rehearsal splices the literal and an opening commit also writes the paperwork.*) The day arithmetic is Edition 10's, done here for
 this edition too and for the same reason: seven days, one piece a day, **and the opening day takes TWO**
 because the registry row has a floor of two — so the window needs **2 + 6 = EIGHT** pieces and the board
 holds exactly eight. **Covered with zero margin, and the margin is no longer one row thick: luminos cleared cell 6 on
@@ -1328,6 +1328,57 @@ owing nothing but their flags. *The sentence this replaces said the only run tha
 shortfall was the one that opens tomorrow; the run that prevented it opened the same evening. A cell owed
 to a different RUN is owed to the next RUN and not to the next DAY — the 2026-12-02 reading of 2026-09-06,
 applied for the second time.*
+
+### SHIPPED 2026-12-21 — THE OPENING PAIR, THE REGISTRY ROW AND EDITION 08 CLOSED, IN ONE COMMIT; AND THE ONE GATE THAT RED WAS RED BY THE PAPERWORK THAT NO PRE-FLIGHT WRITES
+
+**`2026-12-12-fe-y-alegria-thirteen-years-ten-entries` — *Thirteen years named, ten listed, and three you
+can read* / «ثلاثةَ عشرَ عامًا في العنوان، وعشرةٌ في القائمة، وثلاثةٌ تُقرأ» — and
+`2026-12-12-entreculturas-spanish-in-july-english-in-october` — *In Spanish in July, in English in October*
+/ «بالإسبانيّة في تمّوز، وبالإنجليزيّة في تشرين الأوّل» — are Edition 09's FIRST and SECOND, served in both
+editions.** Gate: `content-drafts/verdicts/2026-12-21-edition-09-opening-pair-publish-gate.md`.
+
+**The run opened 2026-12-20 22:50Z = 2026-12-21 02:50 +04 and is killed 05:50 +04, so the whole of it sits
+inside the window's first day and no part of it could have reached 12-20.** *The two clocks name two
+different days for the fourteenth time, and for once that is the easy case rather than the sharp one: a run
+wholly on one side of Dubai midnight has no choice to make.*
+
+**The pair is forced twice over** — row 6 cites row 1 as a source, so row 1 cannot be later than row 6; and
+the registry row has a floor of two, `qa_selector_coverage` limb 1 reding on a `current` edition holding
+exactly one approved piece and limb 2 on one holding none.
+
+| | measured at the flip, 2026-12-21 |
+|---|---|
+| registry row | **EXTRACTED, not retyped**, a fourth time: three fenced `ts` blocks parsed, exactly one carrying this edition's ordinal asserted, ten of ten fields present |
+| the en-dashes | **READ off the Edition 07 row's own `periodEn` and asserted U+2013** — the ledger's literal carries a plain hyphen |
+| the three derived fields | **re-read off `edition-09.svg`'s own bytes at the splice**: `.kick` fill #5B3A6E = accent, ground rect #EFEAF0 = ground, `<desc>`'s closing sentence = `themeEn` verbatim |
+| the splice | nine rows, `1` to `9`, **exactly ONE row-level `current`** — counted with the line-25 type union excluded, which is where this desk's FIRST count assertion failed: the union carries the string and is not a row, so an assertion of `== 1` over the whole file is wrong by one and the splice it was testing was right |
+| Edition 08 | moved to **`'closed'`** in the same splice, at **NINE** approved pieces **counted off the corpus at this commit** rather than carried from prose |
+| reciprocal rails | **NINE written, both editions, against the pre-flight's two** — sudan 4→6, chad 4→6, qatar 4→6 (two each, from both rows), morocco 4→5, turkiye 3→4, and row 1 4→5 receiving row 2 |
+| row 2's own fifth rail | **row 1's slug, and it is an instruction discharged rather than a choice**: brief ruling 6 forbade it while row 1 was held and the cell-7 bill named the condition — *the sibling row's slug as a fifth rail if row 1 is `approved: true` at the flip* — and both flip in this commit |
+| declines | **NONE**, so the 2026-12-20 cap split costs this flip no judgment: all nine edges land at or below six and the permission to reach seven or eight is not exercised |
+| can the nine strand anybody? | **NO.** Asked as the inbound limb actually asks it — a bipartite feasibility over thirteen remaining held rows against every permissible target's room — **FEASIBLE 13 of 13 under the cap of six AND under the split cap of eight, with the maximal nine written and with the minimal two.** Board minimum unchanged at 1 under the cap of six either way |
+| inbound at the two new slugs | **0 → 5 each**, five times the limb's minimum, identical in EN and AR |
+| EN/AR twin check over all 94 pairs | **ZERO disagreements** in rails or flags; zero approved pieces with `inbound == 0`; zero pieces above six own rails |
+| page cost, PREDICTED before the build | 38 facets before, 39 after, one gained (`country/Colombia`) and none lost; a facet is TWO sitemap URLs, so **4 article + 2 browse = +6, 246 → 252** |
+| sitemap | **246 → 252.** `browse/country/colombia` present in both editions and absent from the control's |
+| build | **control exit 0 at 246; build 1 FAIL on `qa_composition` limb 2; build 2 exit 0, ZERO FAIL and ZERO REFUSED of forty** |
+
+**THE RED GATE, AND IT IS THIS EDITION'S OWN LESSON TURNED ON THE OPERATION.** `qa_composition` limb 2
+reads its ruler out of `editions.ts` with two plain patterns (`qa_composition.py:197-198`, `number:\s*(\d+)`
+and `accent:\s*'([^']+)'`). The provenance comment written above the new row — house convention in that
+file, every row has one — recorded which ledger block the literal came from and which row the en-dashes
+were read off, **and wrote both ordinals in the registry's own field syntax.** The parser counted them as
+rows: **eleven numbers against nine accents, uneven, REFUSED.** *The gate is right and the comment was the
+defect.* **The sentence that explains it was earned in this very section four days ago — a string search
+cannot tell a literal from the prose about a literal — and there the repair was to parse instead of
+grepping. Here the grep is a published gate a content run may not change, so the prose moves instead**: the
+comment names the ordinals in words and carries the warning in its own last line.
+
+**AND NEITHER PRE-FLIGHT COULD HAVE CAUGHT IT, WHICH IS THE PART TO CARRY.** Both the 12-19 and the 12-20
+rehearsals spliced this exact row on a real worktree and both built green, the second *on the first
+attempt*. A rehearsal splices the **literal**; an opening commit also writes the **provenance**. *A
+pre-flight proves the change it makes, and the commit it rehearses is that change plus the paperwork —
+so the one part of this opening that had never been built is the one part that red.*
 
 ### THE PAGE COST OF ALL EIGHT ROWS, RE-DERIVED AT THIS REVIEW AGAINST A CORPUS ONE PIECE LARGER THAN THE PRE-FLIGHT'S — SO NO SHIPPING RUN THIS WEEK RE-DERIVES IT, AND ONE OF THE EIGHT IS ORDER-DEPENDENT
 

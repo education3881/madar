@@ -13,6 +13,7 @@ related:
   - 2026-05-31-qatar-humanity-spark-strategy
   - 2026-07-07-chad-sudanese-refugee-schooling
   - 2026-07-07-turkiye-earthquake-school-recovery
+  - 2026-12-12-fe-y-alegria-thirteen-years-ten-entries
 contains_composites: false
 arabicVersion: 2026-12-12-entreculturas-spanish-in-july-english-in-october
 sources:
@@ -40,7 +41,7 @@ hero:
   src: "/stills/2026-12-12-entreculturas-spanish-in-july-english-in-october.svg"
   alt: "A paper-cream page in ink. Three horizontal rules run across the page, one above the other, 150 pixels apart, and all three are the same length and drawn to one scale from one common origin at the left: 150 pixels to the interval, five intervals' worth of positions across 600 pixels. Below each rule a short tick stands at each of the five positions, and all fifteen ticks are the same length. Above each rule stand exactly two uprights, and they are the same two positions on all three rules: one at the SECOND position from the left, and one at the FIFTH. The first and fifth positions are also the two ends of the rule, so each rule begins at a tick and ends at a tick and no part of it extends past either; the orange upright stands exactly on the right-hand end, and nothing on the page stands to the right of it. The two uprights on a rule are three intervals apart, 450 pixels, and they are the same height as each other and as every other upright on the page. The three uprights at the fifth position are the only marks on the page in warm kiln-orange; the three at the second position, all three rules and all fifteen ticks are ink. The three rules carry no mark that distinguishes one from another. Nothing is labelled and there are no numerals anywhere."
   caption: "سكون · The Still · Spain"
-approved: false
+approved: true
 ---
 
 **Entreculturas's own register heads a section <em lang="es">Somos una ONG de la Compañía de Jesús
