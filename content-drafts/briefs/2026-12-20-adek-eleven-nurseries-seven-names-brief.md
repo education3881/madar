@@ -63,19 +63,31 @@ English and «العائلات المقيمة», *resident families*, in the Ara
    *This is the Edition 10 row-8 lesson arriving at cell 1 instead of at cell 4.*
 5. **THE ARABIC EDITION MAY NOT ASSERT WHAT THE ENGLISH DOES NOT.** Composed, not translated — and the
    asymmetries this piece is about are asymmetries **of the register**, which both editions report.
-6. **THE SECOND ADDRESS IS A SECTION, NOT THE SPINE, AND ITS BOUNDARY IS DECLARED IN THE RECON.** The body
-   may report that the index declares a second address whose path names this story, that the document it
-   serves in both editions is a different story with no mention of Al Saff Al Emirati in its served text, and
-   that its two editions are declared thirty days apart. It may **not** read the title channel across the
-   register (row 7), the `og:url` channel (row 8), or call the address scaffolding (row 2).
-7. **NO ADDITION OF THE TWO LISTS.** The second address's six inspection standards are a different document's
-   enumeration. Six and eleven are not summed, compared or set in one table.
-8. **THE `<lastmod>` IS NOT A PUBLICATION DATE** and is never called one. Where the body prints 2025-12-17,
+6. **THE SECOND ADDRESS IS FORBIDDEN TO THIS ROW. IT IS EDITION 10 ROW 4's ENTIRE SUBJECT.** *(This ruling
+   read **THE SECOND ADDRESS IS A SECTION, NOT THE SPINE** and licensed a whole section on it. **It was
+   struck at CELL 2, before a word of body was drafted, by the cell that went to read row 4's frontmatter
+   for the house schema and found row 4 reading the same two documents.**)*
+   `2026-12-17-adek-nursery-slug-school-page` — *A nursery in the slug, a school on the page, a nursery on
+   the card*, held at Edition 10 row 4 — **cites all four of this row's addresses, prints both byte counts,
+   prints the thirty-day `<lastmod>` disagreement, and is built on the shorter slug serving a school
+   inspection.** Its own annotation quotes *11 private nurseries have adopted the program so far* and says of
+   the Arabic twin that *it names the same 11 nurseries.* **So this row may print exactly one fact about the
+   shorter slug — that it exists and belongs to another piece — and no figure from it at all.**
+7. **AND THE SPINE SURVIVES THE STRIKE, WHICH IS THE REASON THIS ROW IS STILL COMMISSIONED.** Row 4 read both
+   documents and **never counted the list**: the strings `Redwood`, `Blossom`, `Liwa`, `Hallami`,
+   `Khalidiyah`, `21%` and `seven names` occur **zero** times in its body, and its one claim about the list is
+   that the Arabic twin *names the same 11 nurseries* — which is true and is the only sentence either row
+   writes about the eleven being eleven. **This row's whole subject is the one thing its sibling read past.**
+   *A boundary found at cell 2 costs a ruling; the same boundary found at cell 6 costs a body.*
+8. **NO ADDITION OF THE TWO LISTS, AND NOW NO MENTION OF THE SECOND ONE.** The shorter slug's six inspection
+   standards are row 4's material. Six and eleven are not summed, compared or set in one table, and the six
+   is not printed here at all.
+9. **THE `<lastmod>` IS NOT A PUBLICATION DATE** and is never called one. Where the body prints 2025-12-17,
    2025-12-04 or 2025-11-04 it names them as the index's own declarations.
-9. **THE 247-BYTE REJECTION IS THIS DESK'S OWN WRONG PATH AND IS NOT A FINDING.** `/ar/…` is not the
+10. **THE 247-BYTE REJECTION IS THIS DESK'S OWN WRONG PATH AND IS NOT A FINDING.** `/ar/…` is not the
    register's Arabic prefix; `/ar-AE/…` is, and it answers whole. **The body does not mention it**, and this
    ruling exists so that no later cell reads the recon's §1 note as a defect in ADEK.
-10. **EVERY FIGURE IS RE-DERIVED AT THE CELL THAT PRINTS IT.** Nothing in this brief is carried into a body
+11. **EVERY FIGURE IS RE-DERIVED AT THE CELL THAT PRINTS IT.** Nothing in this brief is carried into a body
     unmeasured — the two byte counts, the three occurrences of `11`, the eleven entries, the seven names, the
     eight names containing *Nursery*, the ten-and-one split of the location field, the two occurrences of
     «إمارة أبوظبي» and the zero occurrences of *emirate*. *Row 7's five headline figures were all provisional
@@ -104,8 +116,8 @@ English and «العائلات المقيمة», *resident families*, in the Ara
 Nine or ten sections. Open on the invitation a parent is reading, not on the count. Then the three prose
 statements of eleven; then the list as a table with its two counts; then the three names that are not
 nurseries; then the `<ol>` observation — the enumeration that carries no words; then the emirate, in one
-edition only, with the Al Ain row beside it; then the 21% and its two populations; then the second address;
-then what is not established. **The comparison table's column heads name the channel each count came from**,
+edition only, with the Al Ain row beside it; then the 21% and its two populations; then what is not
+established. **The comparison table's column heads name the channel each count came from**,
 which is the repair Edition 09's row 8 earned four days ago on a table headed with one host's words while
 holding another's.
 

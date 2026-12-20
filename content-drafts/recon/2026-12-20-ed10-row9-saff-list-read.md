@@ -107,7 +107,7 @@ agrees in its digits and not in its population. Second register, second week, an
 
 ---
 
-## 4. The second address, which is a section and not the spine
+## 4. The second address — STRUCK THE SAME RUN, AND IT IS ANOTHER ROW'S WHOLE SUBJECT
 
 The index declares **two** addresses for this story. The second one's path reads
 `…/Al-Saff-Al-Emirati-A-New-Provision-Across-Private-Nurseries` and the document it serves, **in both
@@ -117,8 +117,38 @@ Parent Confidence in Quality Education` / «المدارس الخاصة في أ�
 Emirati anywhere in its served text**. Its two editions are declared **thirty days apart** — 2025-12-04 and
 2025-11-04 — where the spine's two editions share one date.
 
-**BOUNDARY, DECLARED HERE BEFORE ANY DRAFTING, as the ledger requires of a row entering channels this
-edition has already swept:**
+> **STRUCK LATER THE SAME RUN, BEFORE ANY DRAFTING. Everything above this line is a correct reading of the
+> register and a WRONG reading of this operation's own board.** `2026-12-17-adek-nursery-slug-school-page` —
+> *A nursery in the slug, a school on the page, a nursery on the card*, **held at Edition 10 row 4** — cites
+> all four of these addresses, prints both English byte counts, prints the thirty-day `<lastmod>`
+> disagreement, and is **built on the shorter slug serving a school inspection**. It goes further than this
+> section does: it finds the borrowed title in **two** head channels, reads a third ADEK article whose opening
+> paragraph is the shorter slug's opening paragraph character for character at 279 characters, and runs a
+> control pair of two more addresses. **There is nothing left here to report.**
+>
+> **HOW IT WAS FOUND IS THE PART WORTH CARRYING: by opening row 4's file to copy its FRONTMATTER SCHEMA.**
+> This cell went looking for the house `hero:` and `sources:` shape and read the title at the top of the file
+> on the way past. **Four artefacts named the shorter slug as this row's material — this file's §1 and §4, the
+> brief's ruling 6 and the ledger's row line — and ALL FOUR WERE WRITTEN BY THIS RUN WITHIN THE HOUR, which is
+> the one consoling thing about it: the slate is clean.** Candidate F's dossier at `2026-12-16-ed10-slate.md`
+> §5 names the longer slug and nothing else, and the shorter one appears in that file only as a row of the
+> door census — recorded there precisely because it serves a different story's title. **The error was not
+> inherited. It was made here, in four places, by a desk that had the census row in front of it and read it
+> as an invitation.** *The boundary paragraph
+> below was written with care against three rows of this edition's own table, and the row that actually owned
+> the address was not among them — a boundary declared against an enumeration is only as wide as the
+> enumeration, which is #57 pointed at this operation's own board instead of at a register.* The cheapest
+> instrument would have been one command: `grep -l 'Al-Saff' web/src/content/articles/*.md`.
+>
+> **AND THE SPINE SURVIVES, WHICH IS WHY THIS ROW IS STILL COMMISSIONED.** Row 4 read both documents and
+> **never counted the list**. Measured over its served body: `Redwood` 0, `Blossom` 0, `Liwa` 0, `Hallami` 0,
+> `Khalidiyah` 0, `21%` 0, and its only claim about the eleven is its annotation's *it names the same 11
+> nurseries*. **The one thing this row is about is the one thing its sibling read past** — and the two rows
+> now stand as a pair that read the same two documents four days apart and found nothing in common.
+> *A boundary found at cell 2 costs a ruling; the same boundary found at cell 6 costs a body.*
+
+**The superseded boundary paragraph follows and is correct as history, and as the reason the strike was
+needed — it is careful, it is right about all three rows it names, and all three are the wrong rows:**
 
 - **Row 7** (`2026-12-18-adek-twenty-headlines-cut-in-one-edition`) is **title against title across the two
   editions** — a headline whole in one and cut in the other. This row's second address has **one headline,
@@ -150,11 +180,33 @@ anything the English edition does not.
 
 ---
 
-## 6. What this cell did not do
+## 5b. The Arabic list, counted in raw markup the same run — brief ruling 1 discharged
 
-- It did not read the Arabic edition's **markup** list for the eleven `<li>`; it read the Arabic list from
-  extracted text and counted eleven items. **Cell 2 owes the Arabic `<ol>` counted in raw bytes**, as this
-  cell did for the English.
+This cell's own §6 below records that it read the Arabic list from extracted text only and left the raw-byte
+count owing. **It was paid the same run, by the same instrument that read the English `<ol>`**, and it adds
+one entry to the findings:
+
+```
+AR document ............................ 134,210 bytes, two <ol> elements, 4 <li> and 11 <li>
+AR list entries counted as <li> ........ 11       (equal to the English)
+AR distinct names ...................... 7        (equal to the English: ريدوود x3, ليتل هيلبرز x2, بلوسوم x2, four singles)
+AR entries containing «حضانة» .......... 0        (English: "Nursery" on 8 of 11)
+AR entries containing «مدرسة» .......... 1        (English: "School" on 1 of 11)
+AR location naming «أبوظبي» ............ 9
+AR location naming «العين» ............. 1
+AR location naming NEITHER ............. 1        entry 7, «كيدز فانتسي – الخالدية»
+EN location field, all eleven .......... complete (10 ", Abu Dhabi" and 1 ", Al Ain")
+```
+
+**So the English location field is complete on eleven of eleven and the Arabic's on ten of eleven**, and the
+missing one is the one entry whose district the English pairs with the emirate's name. **And the word that
+names what the list is a list OF appears in the Arabic entries zero times and in the English entries eight —
+while the one entry that is a school is named a school in BOTH.** *The list keeps the word that contradicts
+its own introducer in both editions and keeps the word that agrees with it in one.*
+
+---
+
+## 6. What this cell did not do
 - It did not ask an archive about any of the four addresses. **The flip bill is unpriced for this row**, and
   on this edition's measured record one row in six owed both structural gates.
 - It did not establish **why now** beyond the edition's own theme and window. The item is dated
