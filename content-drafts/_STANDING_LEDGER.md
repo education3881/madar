@@ -1432,6 +1432,36 @@ choice, the publish gate in writing and a #114 re-check after any annotation edi
 all three bills are now PAID ON DISK in this commit, which is the difference between this pre-flight and the
 12-19 Dominican Republic one.*
 
+### AND THE WHOLE OPENING WAS RE-PROVED ON 2026-12-20 BY THE SECOND CONTENT RUN, ON TODAY'S TREE RATHER THAN ON THE PRE-FLIGHT'S — IT BUILDS GREEN ON THE FIRST ATTEMPT, WHICH IS THE THREE BILLS OF 12-19 STILL PAID
+
+**The 12-19 pre-flight was taken on a worktree at `ee01549` and FOUR commits have landed since** — the
+Dominican Republic ship, the weekly review's four, and this day's two content commits — **so what it proved
+was a tree nobody will open tomorrow.** The rail arithmetic was re-scored this afternoon and holds; the
+build was not re-run, and the build is the thing the opening commit actually is. *A proof is about the tree
+it was taken on, and under a directive that ships daily that tree is two days old by the time the commit
+lands.*
+
+**Re-run in full on a real git worktree at `c2f17d5`, Edition 09's whole opening commit assembled from
+scratch: the registry row spliced, both pairs flipped, both reciprocal rails written.**
+
+| | measured 2026-12-20 on a worktree at `c2f17d5` |
+|---|---|
+| registry row | **EXTRACTED AND NOT RETYPED**, again: the ledger's three fenced `ts` blocks parsed, **exactly one** carrying `number: 9` asserted, all ten fields asserted present before the splice |
+| the en-dashes | **READ OFF `number: 7`'s OWN `periodEn`** and asserted to be **U+2013** — the ledger's literal carries a plain hyphen, so a run that pastes it unaltered writes a row that disagrees with its eight neighbours |
+| the splice | **nine rows, exactly ONE `current` (Ed09) and Edition 08 moved to `'closed'`** — counted after the edit, and the count was checked against the type union on line 25, which carries the string `'current'` and is not a row |
+| the two reciprocal rails | morocco → row 1 and turkiye → row 2, **both editions**, inbound at each new slug **0 → 1**, which is the inbound limb's minimum |
+| the five target rooms | **every figure of the 12-19 table and of this afternoon's re-score reproduces a third time** — sudan 2, morocco 2, chad 2, qatar 2, turkiye 3 to the cap of six, all five approved in both editions |
+| **full build: registry + four flags + two rails** | **exit 0, ZERO FAIL and ZERO REFUSED of forty, on the FIRST attempt** |
+| sitemap | **246 → 252, which is the +6 this section predicted** — four article URLs plus `browse/country/colombia` in both editions |
+| the injection is asserted to have changed the artefact | `browse/country/colombia` is **present in both editions of the pre-flight's sitemap and ABSENT from the control's**, and all four new article URLs are served |
+| control | the main tree at the same commit: **246 URLs, no Colombia facet**, and `git status` clean after the worktree was removed |
+
+**THE ONE THING THIS RE-PROOF ADDS THAT THE FIRST COULD NOT: it went green on the FIRST build where 12-19
+red three gates.** Those three — `qa_claim_registers --check` on ten unasked registers,
+`qa_annotation_figures` on 34 quantities, and `qa_body_links`'s inbound limb — were paid **on disk** that
+day, and disk persists across commits. *So the difference between a bill measured and a bill paid is
+visible exactly here: a measurement would have had to be re-taken on this tree and a payment did not.*
+
 ### THE PRE-FLIGHT'S RAIL ARITHMETIC WAS RE-SCORED ON 2026-12-20 AFTER THE DOMINICAN REPUBLIC FLIP SPENT SIX SLOTS, AND IT HOLDS — BUT THE RE-SCORE REPLACED THE INSTRUMENT, BECAUSE THE PER-ROW COUNT THIS OPERATION HAS USED FOR A FORTNIGHT CANNOT SEE CONTENTION AT ALL
 
 **The claim tested:** the table above reads **EIGHT of eight** with the five target rooms named, and it was
