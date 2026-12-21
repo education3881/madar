@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-20",
+ "observed": "2026-12-21",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -4611,6 +4611,112 @@
    "observed": "2026-12-15",
    "archived": true,
    "snapshot": "2026-11-15",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/about-us/the-ecw-team",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "archived": true,
+   "snapshot": "2026-09-22",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/about-us/who-we-are",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/annual-report-2025",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "archived": true,
+   "snapshot": "2026-10-01",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/contact-us",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "archived": true,
+   "snapshot": "2026-10-03",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/impact-results",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "archived": true,
+   "snapshot": "2026-09-05",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/our-investments/where-we-work/chad",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "archived": true,
+   "snapshot": "2026-09-26",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/our-investments/where-we-work/tanzania",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "archived": true,
+   "snapshot": "2024-04-19",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/our-investments/where-we-work/venezuela",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/sitemap.xml",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "archived": true,
+   "snapshot": "2026-05-12",
    "archive_note": "200",
    "state": "archived"
   },

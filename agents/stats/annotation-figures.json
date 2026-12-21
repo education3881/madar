@@ -12730,6 +12730,356 @@
    "slug": "2026-12-18-adek-twenty-headlines-cut-in-one-edition",
    "token": "39",
    "provenance": "Not a figure at all: the digits inside the HTML character reference &#39;, one of the four marks in the hand-built control document this piece's own instrument was tested against. Licence a3's class - a digit inside a name - met in an entity reference rather than in a colour. Confirmed by reading the annotation's own sentence at a fourth desk on 2026-12-20."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "06-0400",
+   "provenance": "NOT A QUANTITY: a fragment of the JSON-LD datePublished timestamp 2026-09-18T11:20:06-0400, cut at the digit boundary licence a's pattern draws - the seconds and the UTC offset read as one token. The timestamp is the landing page's only machine-readable date and is named in the annotation without quotation marks because it is markup and not served text. #114's boundary artefact, recorded as one rather than traced."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "101,339",
+   "provenance": "The bytes of https://www.educationcannotwait.org/annual-report-2025, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "107,338",
+   "provenance": "The bytes of https://www.educationcannotwait.org/our-investments, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "11,889",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/brazil, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "12",
+   "provenance": "A count of declared addresses in the register's own sitemap.xml: ar-prefixed and es-prefixed resource-library items, twelve each, counted at this desk on 21 December 2026 and RE-COUNTED AT CELL 6 by classifying all 239 prefixed addresses by path family. A count of somebody else's URLs, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "1202",
+   "provenance": "Not a quantity at all: the digits of the Swiss postal code in the register's own postal address, 'ECW Headquarters Rue de Varembe 7 CH-1202 Geneva Switzerland', quoted verbatim from contact-us and the page this piece's `country:` field is read off. Licence a's class with the boundary on the hyphen rather than on a letter."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "121,580",
+   "provenance": "The bytes of https://www.educationcannotwait.org/about-us/who-we-are, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "155,787",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/colombia, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "160,871",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/myanmar, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "178,573",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/nepal, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "186,028",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/burundi, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "19",
+   "provenance": "A count of declared addresses in the register's own sitemap.xml: fr-prefixed resource-library items, counted at this desk on 21 December 2026 and RE-COUNTED AT CELL 6 by classifying all 239 prefixed addresses by path family. A count of somebody else's URLs, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "2,005",
+   "provenance": "The served characters of https://www.educationcannotwait.org/impact-results/main-results-dashboard, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "2,496",
+   "provenance": "The served characters of https://www.educationcannotwait.org/contact-us, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "228,242",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/zimbabwe, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "261,000",
+   "provenance": "Venezuela: the number of children the register reports as being in the situation Venezuela describes, read in served text at this desk on 21 December 2026 and confirmed at cell 6 as one of that page's only three thousands-grouped figures. Explicitly EXCLUDED from every total in this piece, because it describes the situation the page reports and not the fund's reach."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "298,681",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/mozambique, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "3,123",
+   "provenance": "The served characters of https://www.educationcannotwait.org/our-investments, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "3,730",
+   "provenance": "The served characters of https://www.educationcannotwait.org/impact-results, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "301",
+   "provenance": "An HTTP status, not a figure: the response https://www.educationcannotwait.org/main-results-dashboard gives at this desk, redirecting to the declared /impact-results/main-results-dashboard. Measured at CELL 6 on 21 December 2026 while re-reading an annotation that measured three pages and named one address, and recorded in the annotation so the next reader meets the redirect knowingly."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "301,551",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/afghanistan, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "312,882",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/ecuador, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "33,626",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/papua-new-guinea, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "346,457",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/libya, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "351,669",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/malawi, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "358,867",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/south-sudan, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "37,150",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/madagascar, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "373,706",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/sudan, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "376,030",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/somalia, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "390,831",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/cameroon, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "398",
+   "provenance": "The byte count of that same 301 response body, measured at cell 6 on 21 December 2026. A measurement of a redirect, not a figure about education - and the reason the absence it would have implied was not reported: a reading that stopped at 398 bytes would have called this annotation's own figures unreproducible on evidence that was a property of the guessed address."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "42",
+   "provenance": "A count of declared addresses in the register's own sitemap.xml: es-prefixed press releases, counted at this desk on 21 December 2026 and RE-COUNTED AT CELL 6 by classifying all 239 prefixed addresses by path family. A count of somebody else's URLs, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "42,089",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/comoros, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "441,460",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/niger, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "442,018",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/pakistan, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "46",
+   "provenance": "A count of declared addresses in the register's own sitemap.xml: the count of declared country addresses, and separately the forty-six Arabic pages family, counted at this desk on 21 December 2026 and RE-COUNTED AT CELL 6 by classifying all 239 prefixed addresses by path family. A count of somebody else's URLs, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "47,850",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/moldova, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "492,265",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/ukraine, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "499,116",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/bangladesh, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "5,087",
+   "provenance": "The served characters of https://www.educationcannotwait.org/annual-report-2025, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "5,487",
+   "provenance": "The served characters of https://www.educationcannotwait.org/our-investments/where-we-work/venezuela, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "5,900,000",
+   "provenance": "Venezuela: the second of the three situation figures on the Venezuela page, read in served text at this desk on 21 December 2026 and confirmed at cell 6 as one of that page's only three thousands-grouped figures. Explicitly EXCLUDED from every total in this piece, because it describes the situation the page reports and not the fund's reach."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "5,919",
+   "provenance": "The served characters of https://www.educationcannotwait.org/about-us/who-we-are, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "507,249",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/burkina-faso, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "53,117",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/kenya, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "561,927",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/mali, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "567,209",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/central-african-republic, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "6,300",
+   "provenance": "The served characters of https://www.educationcannotwait.org/our-investments/where-we-work/tanzania, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "6,448",
+   "provenance": "The served characters of https://www.educationcannotwait.org/our-investments/where-we-work/zambia, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "63,302",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/indonesia, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "63,739",
+   "provenance": "The bytes of https://www.educationcannotwait.org/impact-results/main-results-dashboard, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "699,344",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/haiti, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "7,009",
+   "provenance": "The served characters of https://www.educationcannotwait.org/about-us/the-ecw-team, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "7,130,000",
+   "provenance": "Venezuela: the third of the three situation figures on the Venezuela page, read in served text at this desk on 21 December 2026 and confirmed at cell 6 as one of that page's only three thousands-grouped figures. Explicitly EXCLUDED from every total in this piece, because it describes the situation the page reports and not the fund's reach."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "7,190",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/armenia, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "70",
+   "provenance": "A count of declared addresses in the register's own sitemap.xml: fr-prefixed press releases, counted at this desk on 21 December 2026 and RE-COUNTED AT CELL 6 by classifying all 239 prefixed addresses by path family. A count of somebody else's URLs, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "718,079",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/syria, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "74,511",
+   "provenance": "The bytes of https://www.educationcannotwait.org/contact-us, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "76,017",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/iraq, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "760,169",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/ethiopia, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "77,759",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/peru, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "779,085",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/uganda, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "79,721",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/yemen, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "87,011",
+   "provenance": "The bytes of https://www.educationcannotwait.org/impact-results, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "876,208",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/lebanon, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "88,602",
+   "provenance": "The figure the register's own `Children Reached:` stat prints on our-investments/where-we-work/egypt, read in served text at this desk on 21 December 2026 and RE-READ at cell 6 the same day from a fresh fetch of all forty-six declared country pages. It is one of the forty-three this piece adds to 16,066,331; the body names only the highest, the lowest, the median and the three above a million, so the other thirty-eight live in the annotation. A figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "90,122",
+   "provenance": "The bytes of https://www.educationcannotwait.org/our-investments/where-we-work/venezuela, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "93,426",
+   "provenance": "The bytes of https://www.educationcannotwait.org/our-investments/where-we-work/tanzania, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "93,907",
+   "provenance": "The bytes of https://www.educationcannotwait.org/our-investments/where-we-work/zambia, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
+   "token": "97,702",
+   "provenance": "The bytes of https://www.educationcannotwait.org/about-us/the-ecw-team, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
   }
  ],
  "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
