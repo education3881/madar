@@ -1,6 +1,6 @@
 ---
 title: "مجموعان تحت عنوانٍ واحد، وقائمةٌ من ستٍّ وأربعين"
-dek: "يطبع صندوق «التعليم لا يمكن أن ينتظر» مجموعَي وصولِه تحت عنوانٍ واحد: أكثر من 16 مليونًا منذ التأسيس، و10.4 ملايين في 33 بلدًا بين 2023 و2025. وسجلُّه يُعلن ستًّا وأربعين صفحةَ بلد. ثلاثٌ وأربعون منها تطبع رقمًا، ومجموعُها هو المجموعُ الأكبر."
+dek: "مجموعان تحت عنوانٍ واحد: أكثر من 16 مليونًا منذ التأسيس، و10.4 ملايين في 33 بلدًا. ويُعلن سجلُّ الصندوق ستًّا وأربعين صفحةَ بلد؛ والثلاثُ والأربعون التي تطبع رقمًا مجموعُها هو الأكبر."
 date: 2026-12-21
 country: Switzerland
 region: Europe
@@ -17,13 +17,13 @@ contains_composites: false
 englishVersion: 2026-12-21-education-cannot-wait-two-totals-one-heading
 approved: false
 sources:
-  - title: "Education Cannot Wait — خريطةُ الموقع عند المسار /sitemap.xml، وهي فهرسُ الصندوق المقروءُ آليًّا عن نفسه. قُرئت يوم 2026-12-21 (بتوقيت دبي) مباشرةً من هذا المنفِّذ بترويسةِ متصفِّح، بلا أرشيفٍ ولا خلاصةٍ من طرفٍ ثالث. http 200، و614,758 بايتًا، وتُعلن ألفًا ومئتين وثمانيةَ عناوين، 1,208 كلُّها متمايزة. ستٌّ وأربعون منها تحت المسار our-investments/where-we-work/ وتسمّي بلدًا لكلٍّ منها؛ والسابعُ والأربعون هو فهرسُ هذه العائلة نفسِه ولا يُعَدُّ منها. وبحسب بادئةِ اللغة تنقسم الـ1,208 إلى 969 بلا بادئة، و101 بالبادئة fr، و62 بالبادئة ar، و59 بالبادئة es، و10 بالبادئة zh، و4 بالبادئة pt-pt، و3 بالبادئة ru - ولا تحمل واحدةٌ من عناوين البلدان الستّةِ والأربعين بادئةً البتّة."
+  - title: "Education Cannot Wait — خريطةُ الموقع عند المسار /sitemap.xml، وهي فهرسُ الصندوق المقروءُ آليًّا عن نفسه. قُرئت يوم 2026-12-21 (بتوقيت دبي) مباشرةً من هذا المنفِّذ بترويسةِ متصفِّح، بلا أرشيفٍ ولا خلاصةٍ من طرفٍ ثالث. http 200، و614,758 بايتًا، وتُعلن ألفًا ومئتين وثمانيةَ عناوين، 1,208 كلُّها متمايزة. ستٌّ وأربعون منها تحت المسار our-investments/where-we-work/ وتسمّي بلدًا لكلٍّ منها؛ والسابعُ والأربعون هو فهرسُ هذه العائلة نفسِه ولا يُعَدُّ منها. وبحسب بادئةِ اللغة تنقسم الـ1,208 إلى 969 بلا بادئة، و101 بالبادئة fr، و62 بالبادئة ar، و59 بالبادئة es، و10 بالبادئة zh، و4 بالبادئة pt-pt، و3 بالبادئة ru - ولا تحمل واحدةٌ من عناوين البلدان الستّةِ والأربعين بادئةً البتّة. والعناوينُ الـ239 ذاتُ البادئة ليست نوعًا واحدًا من الوثائق، وقد صُنِّفت هنا بحسب عائلةِ المسار عند الخليّة السادسة: 168 منها news-stories/press-releases (fr 70، ar 45، es 42، zh 8، pt-pt 2، ru 1)، و43 موادُّ resource-library (fr 19، ar 12، es 12)، و27 news-stories/featured-content، وواحدٌ مسارٌ مُضاعَفٌ es/es/. و276 بيانًا صحفيًّا آخرَ بلا بادئة. وقد وصف المتنُ الـ239 بأنّها بياناتٌ صحفيّةٌ بسبعِ لغات، بعبارته هو ولا سجلَّ وراء ذلك الوصف، حتّى صنّفتها الخليّةُ السادسة."
     url: "https://www.educationcannotwait.org/sitemap.xml"
-  - title: "Education Cannot Wait — 'Annual Results Report 2025'، صفحةُ الهبوط. قُرئت في نصِّها المخدوم يوم 2026-12-21 مباشرةً من هذا المنفِّذ. http 200، و101,339 بايتًا، و5,087 حرفًا من النصّ المخدوم بالمسطرة المسمّاة هنا (تُحذف عناصرُ script وstyle وnoscript وtemplate، ثمّ التعليقات، ثمّ الوسوم، ثمّ تُطوى المسافات). تحت العنوانِ الواحد 'Number of children reached' تخدم جملتين: 'Over 16 million children and adolescents reached by ECW-supported programmes since inception.' و'10.4 million children and adolescents reached across 33 crisis-affected countries between 2023 and 2025 — 51% of them girls.' والجملتان منقولتان في هذه المادّة بنصِّهما وبترتيبِ الصفحةِ لهما. ولا تطبع هذه الصفحةُ تاريخًا في نصِّها المخدوم البتّة: بياناتُها المقروءةُ آليًّا تعطي 2026-09-18، والملفّان اللذان تربطهما يقعان في دليلٍ اسمُه 2026-09، وكلاهما مقروءٌ من الترميز لا من النصّ. والملفّان، عند /sites/default/files/2026-09/ecw-annual-report-2025.pdf و/sites/default/files/2026-09/ecw-executive-summary-2025.pdf، لم يُفتحا في هذا المكتب: لا يستند شيءٌ في هذه المادّة إلى التقرير نفسِه."
+  - title: "Education Cannot Wait — 'Annual Results Report 2025'، صفحةُ الهبوط. قُرئت في نصِّها المخدوم يوم 2026-12-21 مباشرةً من هذا المنفِّذ. http 200، و101,339 بايتًا، و5,087 حرفًا من النصّ المخدوم بالمسطرة المسمّاة هنا (تُحذف عناصرُ script وstyle وnoscript وtemplate، ثمّ التعليقات، ثمّ الوسوم، ثمّ تُطوى المسافات). تحت العنوانِ الواحد 'Number of children reached' تخدم جملتين: 'Over 16 million children and adolescents reached by ECW-supported programmes since inception.' و'10.4 million children and adolescents reached across 33 crisis-affected countries between 2023 and 2025 — 51% of them girls.' والجملتان منقولتان في هذه المادّة بنصِّهما وبترتيبِ الصفحةِ لهما. ولا تطبع هذه الصفحةُ تاريخًا خاصًّا بها في نصِّها المخدوم، والغيابُ محدودٌ لا مُطلَق: لا يرد في النصِّ المخدوم مقطعٌ على هيئةِ تاريخٍ البتّة، وترد ثلاثُ سنواتٍ مجرَّدة - 2023 و2025 داخل المقاطع المنقولة وجملةِ الخطّة، و'Education Cannot Wait © 2026' في الذيل. وبياناتُها المقروءةُ آليًّا تعطي 2026-09-18، والملفّان اللذان تربطهما يقعان في دليلٍ اسمُه 2026-09، وكلاهما مقروءٌ من الترميز لا من النصّ. والملفّان، عند /sites/default/files/2026-09/ecw-annual-report-2025.pdf و/sites/default/files/2026-09/ecw-executive-summary-2025.pdf، لم يُفتحا في هذا المكتب: لا يستند شيءٌ في هذه المادّة إلى التقرير نفسِه."
     url: "https://www.educationcannotwait.org/annual-report-2025"
   - title: "Education Cannot Wait — صفحاتُ البلدان الستُّ والأربعون تحت المسار our-investments/where-we-work/، وقد طُلبت كلُّ واحدةٍ منها مرّةً واحدةً من هذا المكتب يوم 2026-12-21 وقُرئت في نصِّها المخدوم. http 200 على 46 من 46، بلا إعادةِ توجيهٍ على أيٍّ منها. وثلاثٌ وأربعون تطبع 'Children Reached:' يتلوها رقم، وهي بأسماءِ مساراتِ السجلّ نفسِها وبأرقامه هو: state-palestine 1,591,773؛ chad 1,114,587؛ nigeria 1,052,052؛ lebanon 876,208؛ uganda 779,085؛ ethiopia 760,169؛ syria 718,079؛ haiti 699,344؛ central-african-republic 567,209؛ mali 561,927؛ burkina-faso 507,249؛ bangladesh 499,116؛ ukraine 492,265؛ pakistan 442,018؛ niger 441,460؛ cameroon 390,831؛ somalia 376,030؛ sudan 373,706؛ south-sudan 358,867؛ malawi 351,669؛ libya 346,457؛ democratic-republic-the-congo 318,749؛ ecuador 312,882؛ afghanistan 301,551؛ mozambique 298,681؛ zimbabwe 228,242؛ burundi 186,028؛ nepal 178,573؛ myanmar 160,871؛ colombia 155,787؛ egypt 88,602؛ yemen 79,721؛ peru 77,759؛ iraq 76,017؛ indonesia 63,302؛ kenya 53,117؛ moldova 47,850؛ comoros 42,089؛ madagascar 37,150؛ papua-new-guinea 33,626؛ brazil 11,889؛ armenia 7,190؛ greece 6,554. ومجموعُ الثلاثِ والأربعين هو 16,066,331، وهو جمعُ هذا المكتب ولا يطبعه السجلُّ في أيِّ موضعٍ بُحث فيه. وعلى كلٍّ من الثلاثِ والأربعين يرد الرقمُ مرّتين أو ثلاثًا: في الرقم المعنون، وفي جملةٍ ماضيةٍ مفتتحُها الثابت 'To date, ECW investments have reached' وتقرأ على صفحةِ هذا المدخلِ بتمامها 'To date, ECW investments have reached 1,114,587 crisis-affected children and adolescents'، وعلى خمسٍ وثلاثين من الثلاثِ والأربعين في جملةٍ حاضرةٍ أيضًا، تقرأ على هذه الصفحة 'Education Cannot Wait (ECW) is reaching around 1,114,587 children and adolescents, including 0.3% of children with disabilities.' ولا يحمل أيُّ مقطعٍ منقولٍ في هذا الهامش حرفًا نائبًا عن رقم. وعلى الصفحاتِ الثلاثِ والأربعين جميعًا يوافق كلُّ ورودٍ كلَّ ورودٍ آخر: صفرُ تناقضٍ داخليّ، وهو الضابطُ الذي أُجري قبل أيِّ جمع. والثماني التي لا تحمل جملةً حاضرةً هي afghanistan وcomoros وdemocratic-republic-the-congo وmyanmar وstate-palestine وsudan وsyria وukraine."
     url: "https://www.educationcannotwait.org/our-investments/where-we-work/chad"
-  - title: "Education Cannot Wait — 'Venezuela'. قُرئت في نصِّها المخدوم يوم 2026-12-21 مباشرةً من هذا المنفِّذ. http 200، و90,122 بايتًا، و5,487 حرفًا من النصّ المخدوم. وهي تحمل كتلةَ الاستثمارات والرقمُ فيها خالٍ: الرقمُ المعنونُ مخدومٌ هكذا 'Children Reached: —'، والجملةُ فوقه هكذا 'To date, ECW investments have reached — in Venezuela, with total funding of $10.0M.'، والشرطةُ الطويلةُ قائمةٌ داخل الجملة في موضع الرقم. والأرقامُ الثلاثةُ التي تخدمها الصفحةُ فعلًا - 261,000 و5,900,000 و7,130,000 - تصف الحالةَ لا وصولَ الصندوق، وهي مستثناةٌ من كلِّ مجموعٍ في هذه المادّة."
+  - title: "Education Cannot Wait — 'Venezuela'. قُرئت في نصِّها المخدوم يوم 2026-12-21 مباشرةً من هذا المنفِّذ. http 200، و90,122 بايتًا، و5,487 حرفًا من النصّ المخدوم. وهي تحمل كتلةَ الاستثمارات والرقمُ فيها خالٍ: الرقمُ المعنونُ مخدومٌ هكذا 'Children Reached: —'، والجملةُ فوقه هكذا 'To date, ECW investments have reached — in Venezuela, with total funding of $10.0M.'، والشرطةُ الطويلةُ قائمةٌ داخل الجملة في موضع الرقم. والأرقامُ الثلاثةُ التي تخدمها الصفحةُ فعلًا - 261,000 و5,900,000 و7,130,000 - تصف الحالةَ لا وصولَ الصندوق، وهي مستثناةٌ من كلِّ مجموعٍ في هذه المادّة. ورقمُ التمويلِ مخدومٌ ثلاثَ مرّاتٍ لا مرّتين: في الجملة، وبوصفه 'Total Investments: $10.0M'، وبوصفه السطرَ الوحيدَ في التفصيلِ حسب البرنامج 'First Emergency Response : $10.0M'. وقد قال المتنُ 'مرّتين' حتّى عدّت الخليّةُ السادسةُ الصفحة."
     url: "https://www.educationcannotwait.org/our-investments/where-we-work/venezuela"
   - title: "Education Cannot Wait — 'Tanzania' و'Zambia'. قُرئتا في نصِّهما المخدوم يوم 2026-12-21 مباشرةً من هذا المنفِّذ، كلتاهما http 200، و93,426 بايتًا و6,300 حرفًا، و93,907 بايتًا و6,448 حرفًا. ولا تحمل أيٌّ منهما كتلةَ استثماراتٍ البتّة: لا ترد كلمتا Programmes Overview على أيٍّ منهما، ولا ترد كلمةُ reached على أيٍّ منهما ولا مرّةً واحدة، ولا تخدم أيٌّ منهما رقمًا واحدًا مفصولَ الآلاف. وهما مذكورتان هنا بوصفهما صفحتين بلا كتلة، لا بوصفهما بلدين برقمِ صفر، لأنّ الصفرَ رقمٌ لا يطبعه السجلّ."
     url: "https://www.educationcannotwait.org/our-investments/where-we-work/tanzania"
@@ -33,7 +33,7 @@ sources:
     url: "https://www.educationcannotwait.org/about-us/the-ecw-team"
   - title: "Education Cannot Wait — 'Who we are'. قُرئت في نصِّها المخدوم يوم 2026-12-21 مباشرةً من هذا المنفِّذ. http 200، و121,580 بايتًا، و5,919 حرفًا من النصّ المخدوم: 'Education Cannot Wait (ECW) is the global fund for education in crises within the United Nations.'"
     url: "https://www.educationcannotwait.org/about-us/who-we-are"
-  - title: "Education Cannot Wait — 'Impact & Results' و'Main Results Dashboard' و'Our Investments'، قُرئت ثلاثتُها في نصِّها المخدوم يوم 2026-12-21 مباشرةً من هذا المنفِّذ، وثلاثتُها http 200: 87,011 بايتًا و3,730 حرفًا، و63,739 بايتًا و2,005 حرفًا، و107,338 بايتًا و3,123 حرفًا. وهي ثلاثٌ من الصفحات الخمس التي قرأها هذا المكتبُ بحثًا عن البلدان الثلاثةِ والثلاثين، ولا تسمّي واحدةٌ منها ذلك العددَ ولا تُدرِج تلك البلدان. وحدُّ الغياب في هذه المادّةِ خمسُ صفحاتٍ مقروءةٌ باليد، وهو مذكورٌ بوصفه خمسًا، لأنّ محرّكَ بحثِ السجلّ نفسِه يجيب هذا المنفِّذَ بـ http 403 - ويجيب بـ 403 أيضًا على استعلامٍ ضابطٍ يحمل اسمَ شخصٍ يطبعه السجلُّ نفسُه، فالرفضُ خاصّيّةُ المَنْفَذِ لا خاصّيّةُ السؤال."
+  - title: "Education Cannot Wait — 'Impact & Results' و'Main Results Dashboard' و'Our Investments'، قُرئت ثلاثتُها في نصِّها المخدوم يوم 2026-12-21 مباشرةً من هذا المنفِّذ، وثلاثتُها http 200: 87,011 بايتًا و3,730 حرفًا، و63,739 بايتًا و2,005 حرفًا، و107,338 بايتًا و3,123 حرفًا. وعناوينُها الثلاثةُ هي /impact-results و/impact-results/main-results-dashboard و/our-investments، وثلاثتُها مُعلَنةٌ في خريطةِ الموقع ومسمّاةٌ هنا لأنّ حقلَ url أدناه لا يحمل إلّا واحدًا - وقد جلب مكتبُ الخليّةِ السادسة لوحةَ النتائج عند المسار الأقصر /main-results-dashboard، فأجاب http 301 بـ 398 بايتًا محوِّلًا إلى العنوان المُعلَن، وقراءةٌ تقف عند ذلك كانت ستُبلِّغ أنّ هذه الأرقامَ غيرُ قابلةٍ للإعادة بدليلٍ هو خاصّيّةُ التخمين. وهي ثلاثٌ من الصفحات الخمس التي قرأها هذا المكتبُ بحثًا عن البلدان الثلاثةِ والثلاثين، ولا تسمّي واحدةٌ منها ذلك العددَ ولا تُدرِج تلك البلدان. وحدُّ الغياب في هذه المادّةِ خمسُ صفحاتٍ مقروءةٌ باليد، وهو مذكورٌ بوصفه خمسًا، لأنّ محرّكَ بحثِ السجلّ نفسِه يجيب هذا المنفِّذَ بـ http 403 - ويجيب بـ 403 أيضًا على استعلامٍ ضابطٍ يحمل اسمَ شخصٍ يطبعه السجلُّ نفسُه، فالرفضُ خاصّيّةُ المَنْفَذِ لا خاصّيّةُ السؤال."
     url: "https://www.educationcannotwait.org/impact-results"
 ---
 
@@ -52,9 +52,11 @@ sources:
 ثلاثًا وثلاثين، وثلاثٌ وأربعون منها تطبع رقمًا. **ومجموعُ هذه الثلاثِ والأربعين 16,066,331** — وهو المجموعُ
 الأكبرُ من الاثنين لا الأصغر.
 
-وتلك الصفحةُ قائمةٌ منذ نحوِ ثلاثةِ أشهرٍ ولا تقول ذلك. **فهي لا تطبع تاريخًا في نصِّها المخدوم البتّة**:
-بياناتُها المقروءةُ آليًّا تعطي 18 أيلول 2026، والملفّان اللذان تربطهما يقعان في دليلٍ اسمُه `2026-09`.
-وكلاهما مقروءٌ من الترميز، وهو الموضعُ الذي يُحفَظ فيه التاريخُ الوحيدُ على صفحةٍ عن نتائجِ سنة.
+وتلك الصفحةُ قائمةٌ منذ نحوِ ثلاثةِ أشهرٍ ولا تقول ذلك. **فهي لا تطبع تاريخًا خاصًّا بها في نصِّها
+المخدوم** — سنتان مجرَّدتان لا غير: 2023 إلى 2025، وهي مدّةُ الخطّةِ التي تُبلِّغ تحتها، وسنةُ حقوقِ النشر في
+الذيل. وبياناتُها المقروءةُ آليًّا تعطي 18 أيلول 2026، والملفّان اللذان تربطهما يقعان في دليلٍ اسمُه
+`2026-09`. وكلاهما مقروءٌ من الترميز، وهو الموضعُ الذي يُحفَظ فيه التاريخُ الوحيدُ الذي تعطيه الصفحةُ عن
+نفسها.
 
 ## ستٌّ وأربعون عنوانًا، وكلُّها تُجيب
 
@@ -66,7 +68,9 @@ sources:
 
 ومن الـ1,208، 969 بلا بادئةِ لغة، و239 بإحدى ستٍّ: `fr` 101، و`ar` 62،
 و`es` 59، و`zh` 10، و`pt-pt` 4، و`ru` 3. **ولا يحمل أيٌّ من عناوين البلدان الستّةِ والأربعين بادئةً.**
-فالصندوقُ ينشر بياناتِه الصحفيّةَ بسبعِ لغاتٍ ويُعلن برامجَه القُطْريّةَ بواحدة.
+ومن الـ239، **168 بياناتٌ صحفيّة**، و43 موادُّ مكتبةٍ مرجعيّة، و27 محتوًى مُبرَز؛ و276 بيانًا صحفيًّا آخرَ بلا
+بادئة. فالصندوقُ يُعلن موادَّه الصحفيّةَ بسبعِ لغاتٍ، ومكتبتَه المرجعيّةَ بأربع، وبرامجَه القُطْريّةَ
+بواحدة.
 
 ## ثلاثٌ وأربعون رقمًا، والثلاثُ التي ليست أرقامًا
 
@@ -75,7 +79,8 @@ sources:
 
 **فنزويلا تحمل الكتلةَ والرقمُ غائبٌ منها.** الرقمُ المعنونُ مخدومٌ هكذا `Children Reached: —`، والجملةُ فوقه
 تقرأ *To date, ECW investments have reached — in Venezuela, with total funding of $10.0M.*، والشرطةُ الطويلةُ
-قائمةٌ حيث كان الرقمُ ليقوم. والصفحةُ ليست صامتة: تذكر ذلك التمويلَ مرّتين. الأطفالُ هم ما لا تَعُدُّه.
+قائمةٌ حيث كان الرقمُ ليقوم. والصفحةُ ليست صامتة: تذكر ذلك التمويلَ ثلاثَ مرّات، ثالثتُها السطرُ الوحيدُ في
+تفصيلِها حسب البرنامج. الأطفالُ هم ما لا تَعُدُّه.
 
 **وتنزانيا وزامبيا لا تحملان كتلةَ استثماراتٍ البتّة.** لا ترد كلمتا *Programmes Overview* على أيٍّ منهما،
 ولا ترد كلمةُ *reached* على أيٍّ منهما، ولا تخدم أيٌّ منهما رقمًا مفصولَ الآلاف. وهما صفحتان في المجتمع
@@ -196,3 +201,24 @@ digits, and parity went from three missing to zero.)*
 - **The date rendered «18 أيلول 2026» and «21 كانون الأوّل 2026» in the body against `2026-09-18` and
   `2026-12-21` in the annotations.** The Levantine month names are this corpus's convention in body prose;
   confirm against the served pages of the sibling rows rather than against habit.
+
+---
+
+## CELL 6 — the Verifier's verdict on the pair, 2026-12-21
+
+**FAIL WITH ITEMS → FIVE ITEMS → ALL FIVE REPAIRED IN-RUN → RE-VERIFIED PASS. APPROVED FOR CELL 7.** Full
+verdict: `content-drafts/verdicts/2026-12-21-education-cannot-wait-two-totals-one-heading-verification.md`.
+
+**Three of the five items are repaired in THIS edition too** — the `dek`, the funding figure served three
+times rather than twice, and the unbounded absolute about the landing page's date — and the two annotation
+items are repaired in both annotations.
+
+- `dek: 183/200 · title: 48/100` (code points, tashkeel +1 each) — **was 242/200. Repaired at this cell.**
+- `named humans — gender read from register: 1 of 1` — **مديرتُه**, feminine, read off the register's own
+  *She is a globally recognized education leader* and never off the name, which is #86's binding clause 1.
+- **Figure parity re-counted after every repair: 39 shared figures, ZERO in each direction.** The four new
+  quantities (168, 43, 27, 276) are in both bodies.
+- The Latin spans added at this cell carry the register's own characters, the `©` of `Education Cannot Wait
+  © 2026` included, asserted against freshly fetched served text before the file was saved.
+
+**Cell 6 closed. 6 of 8.**
