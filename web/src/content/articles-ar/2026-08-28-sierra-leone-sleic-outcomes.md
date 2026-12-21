@@ -15,6 +15,7 @@ related:
   - 2026-09-14-africa-best-system-ruler
   - 2026-09-27-rwanda-teacher-certification
   - 2026-09-01-sudan-cant-wait-to-learn
+  - 2026-12-12-sierra-leone-eight-counters-no-year
 contains_composites: false
 englishVersion: 2026-08-28-sierra-leone-sleic-outcomes
 sources:

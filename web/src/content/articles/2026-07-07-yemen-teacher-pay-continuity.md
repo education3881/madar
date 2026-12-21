@@ -12,6 +12,7 @@ related:
   - 2026-07-07-lebanon-crisis-schooling
   - 2026-05-28-iraq-mosul-library
   - 2026-09-27-rwanda-teacher-certification
+  - 2026-12-12-sierra-leone-eight-counters-no-year
 contains_composites: false
 arabicVersion: 2026-07-07-yemen-teacher-pay-continuity
 sources:

@@ -14,6 +14,7 @@ related:
   - 2026-06-16-vietnam-tuition-free-public-school
   - 2026-12-06-hunan-idle-campuses-eight-afterlives
   - 2026-12-14-panama-five-numbers-read-as-zero
+  - 2026-12-12-sierra-leone-eight-counters-no-year
 contains_composites: true
 englishVersion: 2026-05-25-bo-teacher-chalk
 sources:
