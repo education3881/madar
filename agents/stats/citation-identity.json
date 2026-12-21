@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-19",
+ "observed": "2026-12-21",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -6033,9 +6033,7 @@
    "url": "https://luminosfund.org/blog/a-curriculum-refresh-strengthening-ghanas-cbe-program/",
    "pieces": [
     "2026-05-28-ghana-cbe-curriculum:en",
-    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
-    "2026-05-28-ghana-cbe-curriculum:ar",
-    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
+    "2026-05-28-ghana-cbe-curriculum:ar"
    ],
    "observed": "2026-11-28",
    "status": 202,
@@ -14137,6 +14135,317 @@
     }
    ],
    "state": "partial"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/about-us/the-ecw-team",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:5798",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ECW Director Maysa Jalbout Director of Education Cannot Wait",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/about-us/who-we-are",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4891",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Education Cannot Wait (ECW) is the global fund for education in crises within the United Nations",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/annual-report-2025",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4178",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Annual Results Report 2025",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Number of children reached",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Over 16 million children and adolescents reached by ECW-supported programmes since inception",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "10.4 million children and adolescents reached across 33 crisis-affected countries between 2023 and 2025 — 51% of them gi",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Education Cannot Wait © 2026",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/contact-us",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2091",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ECW Headquarters Rue de Varembé 7 CH-1202 Geneva Switzerland",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/impact-results",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3128",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Impact & Results",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Main Results Dashboard",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Our Investments",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/our-investments/where-we-work/chad",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:6174",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Children Reached",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "To date, ECW investments have reached",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "To date, ECW investments have reached 1,114,587 crisis-affected children and adolescents",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Education Cannot Wait (ECW) is reaching around 1,114,587 children and adolescents, including 0.3% of children with disab",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.educationcannotwait.org/our-investments/where-we-work/venezuela",
+   "pieces": [
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
+    "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4396",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Children Reached: —",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "To date, ECW investments have reached — in Venezuela, with total funding of $10.0M",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Total Investments: $10.0M",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "First Emergency Response : $10.0M",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.educationoutcomesfund.org/insight/challenge-accepted",
