@@ -37,8 +37,10 @@ answer to a planning question and 208 names a page that becomes wrong on 1 Janua
 are instruments, registers or measured absences with the served bytes right in every case. *The boundary did
 the deciding; this run made no judgment about priority.*
 
-**ONE ROW RAISED, NONE WORKED, and the row is this run's answer to the previous run's named forward
-question.** Item **209** prices the provenance register's licence failures at **42 of 3,168 annotation-only
+**TWO ROWS RAISED, NONE WORKED.** Item **210** is the growth function's — one `<p>` served in both editions,
+ungrammatical at n = 1 in English and countless in Arabic, with the better answer to its own problem sitting
+thirty lines above it in each file. Item **209** is this run's answer to the previous run's named forward
+question, and it prices the provenance register's licence failures at **42 of 3,168 annotation-only
 quantities, 1.3%**, all of them a number named by an **Arabic** identifier word against three licences written
 in Latin vocabulary alone.
 
@@ -50,6 +52,12 @@ the other 542 are in the population **because** #175's repair narrowed licence (
 because a repair and a defect leave the same residue — more rows in the population — and the only key that
 separates them is whether a licence covers the span today.* Had the first reading been written down, it would
 have proposed re-breaking a repair.
+
+### ITEM 210 RAISED — the browse hub's solo note is ungrammatical at n = 1 in English and silently countless in Arabic, thirty lines from a sentence that solves both
+
+| # | Item | Owner | Raised | Verified how | Blocks |
+|---|---|---|---|---|---|
+| 210 | **THE SAME `<p>` IN TWO TEMPLATES, AND NEITHER IS WRITTEN THE WAY ITS OWN SIBLING SENTENCE THIRTY LINES ABOVE IS WRITTEN.** `web/src/pages/browse/[...path].astro:174-177` serves `{g.solo.length} further countries carry a single piece.` with **no number agreement**, so at n = 1 it serves *1 further countries*; the facet-page intro in the same file, line 138, writes `${listed.length} ${listed.length === 1 ? 'piece' : 'pieces'} in the archive.` and handles exactly that case. `web/src/pages/ar/browse/[...path].astro:189-192` serves «وبلدانٌ أخرى تحمل كلٌّ منها قطعةً واحدة» — **the count dropped entirely, no interpolation at all** — while its own intro at line 153 writes `${listed.length} من المقالات في الأرشيف.`, the `عدد + من + جمع` construction, which **carries the number and is agreement-free by construction** because Arabic concord changes with the value. **The Arabic intro is the better piece of work in the building and is the model for the repair**: English solves concord with a ternary, Arabic solves it by choosing a shape in which the question does not arise. **Neither template carries a comment saying the drop is deliberate**, in two files where every other decision does — the `.facet--solo` rule immediately below it is dated 2026-10-18, reasoned, and points at `taxonomy.ts`. **The repair is one sentence in each file and it is a CHOICE, not a sweep:** either the Arabic gains an agreement-free count and the English gains its ternary, or the English drops its count to match the Arabic and both gain the comment saying so. Measured 2026-12-21 over the built hub in both editions: the solo list is served **identically in EN and AR**, 45 names on the flipped tree and 44 on the held one, resolving to 40 distinct article URLs at zero new pages. | **[WD]** + Arabic Editor | **2026-12-21** | The growth function's reading of the 2026-10-18 `soloCountries` bet: the built hub's solo block was enumerated in both editions, its prose compared against each file's own sibling counted sentence, and every interpolated count in the Arabic chrome swept — exactly two, solved two different ways | **Nothing is served wrong today, and the English half is wrong only because of the corpus.** The Arabic sentence is true; the English sentence is true at 44 and ungrammatical at 1, which is the 2026-09-13 shape again — *a template that is correct because of the data rather than because of the template*. The cost until then is an Arabic reader who cannot learn from the hub a number the English reader is given. Note: `agents/growth/2026-12-21-the-browse-surface-grows-by-a-field-and-not-by-the-cadence.md` |
 
 ### ITEM 209 RAISED — 42 provenance rows exist because three of the gate's licences enumerate Latin vocabulary only
 
