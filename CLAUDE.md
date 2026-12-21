@@ -430,7 +430,42 @@ Read on every run, in this order:
    rather than easing it. Two candidates anchored, SEVEN still owed, nothing blocked by a door.** The one other row, `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled,
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
-   **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last pieces to ship are
+   **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
+   `2026-12-12-sierra-leone-eight-counters-no-year` on 2026-12-22** — **EDITION 09's THIRD**, flipped at
+   `40641e9` by the SECOND CONTENT RUN of the 2026-12-21 UTC day, a run that opened 17:57Z = 21:57 +04
+   and is killed 00:57 +04, **so it straddles Dubai midnight and the flip was HELD past it on purpose.**
+   Derived with the prescribed form and its control: `TZ=Asia/Dubai … --date=short-local` returns
+   **2026-12-22** and the same command without `-local` returns **2026-12-21**, so this is **THE FIFTEENTH
+   TWO-CLOCK SHIP AND THE FIFTH A RUN CHOSE RATHER THAN DISCOVERED.** **The choosing is the whole of the
+   judgment and it is arithmetic, not taste:** 2026-12-21's floor was met twice over at 03:0x by the opening
+   pair, and the board stood at **seven rows at 7 of 8 against the window's six remaining days** — one day of
+   margin, bought hours earlier by the 12-21 daily run advancing a row on a day whose floor was already met.
+   Committing before midnight would have served a redundant third piece on a covered day and left **six rows
+   against six days with zero margin**; committing after it covers **2026-12-22** and leaves six rows against
+   **five** days, so the margin survives the ship. *A flag held across midnight converts a redundant second
+   ship into the next day's first one, and the only thing that decides which it is, is the clock.* **ZERO RED
+   GATES of forty on the first build with the flags already flipped**, against a control build of the same
+   parent also exit 0 on all forty, sitemap **252 → 254** at exactly the **+2** derived from `taxonomy.ts`'s
+   own facet bars before either sitemap was read — net facet change **zero**, `dist/browse` 39 → 39 — and the
+   registry NOT touched. **All three bills came back free on a flags-flipped tree measured at cell 7 rather
+   than discovered at the gate: `qa_annotation_figures` OK, `qa_claim_registers --check` CLEAN at 537
+   registers, `qa_citation_identity --check` CLEAN at 407, with ZERO provenance rows hand-written.** **AND
+   ITS CELL 8 IS THE FIRST IN THIS OPERATION'S RECORD TO EXERCISE THE 2026-12-20 SPLIT CAP, WHICH IS THE ONE
+   THING TO CARRY OUT OF IT:** three reciprocal rails were written in both editions — Bo 5 → 6, Yemen 3 → 4,
+   and **`2026-08-28-sierra-leone-sleic-outcomes` 6 → SEVEN** — and a fourth, `sierra-leone-tsc-teacher-matching`
+   at the cap, was declined. *A target at six is no longer a target with nothing to spend: the split says a
+   piece's OWN rails stay at six while a reciprocal written back at cell 8 may take a target past it, and the
+   seventh rail was spent on the one target this piece cites as a source entry rather than on the one it
+   merely rails at.* Inbound at the new slug **0 → 3**, twice the limb's minimum, and the injection was
+   asserted to have changed the artefact — both rendered twins of `sleic-outcomes` serve **7** related links
+   where they served 6. **The board was re-scored from disk after the three writes and all twelve remaining
+   held rows can still pay one rail back, 12 of 12 under the cap of six and under the split cap of eight; the
+   board minimum is ONE — row 9, whose single permissible target this flip did not touch and wrote down.**
+   *(This clause named the Edition 09 OPENING PAIR on 2026-12-21 until the second content run of the
+   2026-12-21 UTC day, and the superseded reading follows and is correct as history. It went stale at
+   00:00:41 Dubai, forty-one seconds into the day, and was corrected by the same run in the commit after the
+   flip — the maintenance rule below doing exactly what the 2026-12-14 review narrowed it to do, on the one
+   subject that rule still names, for the second consecutive day.)* It read: **the last pieces to ship are
    `2026-12-12-fe-y-alegria-thirteen-years-ten-entries` and
    `2026-12-12-entreculturas-spanish-in-july-english-in-october` on 2026-12-21** — **EDITION 09's FIRST AND
    SECOND, served in ONE COMMIT with the registry row, which the row's floor of two demands rather than the

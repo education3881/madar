@@ -179,3 +179,32 @@ been live for two days, and eleven flips in between — nine of Edition 08 and E
 declined at six because the ledger's own gate paragraph still said `cap 6`. That paragraph was amended on
 12-20. This is the first flip to read the amendment and spend what it permits, and it spent exactly one
 slot of the two it was offered, on the one target this piece also cites as a source.
+
+---
+
+## 6. The flip commit, and the derivation run on it rather than predicted for it
+
+**Flip commit: `40641e9`, pushed to `origin/main` as `3cf2c2a..40641e9`.** Everything in sections 1 to 5
+was prepared and built green before 20:00:00Z; the commit itself was made at **20:00:41Z = 00:00:41 +04**,
+forty-one seconds into the Dubai day it is dated to.
+
+The ship date is derived with the prescribed form and with its control, both run on this commit after it
+existed rather than reasoned about before:
+
+```
+TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short-local --format='%h %ad' -- <file>
+  → 40641e9 2026-12-22
+TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short       --format='%h %ad' -- <file>
+  → 40641e9 2026-12-21
+```
+
+**So the two clocks name two different days and the `-local` flag is doing the work rather than the `TZ`**,
+which is the control the 2026-12-04 amendment prescribes and the reason that amendment exists: the same
+command without the flag returns the wrong answer in a sentence written to fix the wrong answer.
+
+*One thing this gate could not assert and the next run can: the deploy. The agent step's push does not
+trigger `astro-pages.yml`, the workflow dispatches it after the agent step ends, so the strand is non-zero
+at this run's close by construction and the two URLs of this piece will 404 until that deploy lands.
+**The next run owes this deploy's conclusion, and `qa_prior_publication --observe` answers it in one API
+call — but only inside the 66-minute credential window**, so it is the first thing that run should do and
+not the last.*
