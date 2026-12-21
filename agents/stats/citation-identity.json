@@ -10055,6 +10055,60 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/About/Customer-Happiness-Charter",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:3264",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ADEK Customer Happiness Charter",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "Customer Happiness Charter",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "ميثاق سعادة المتعاملين",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "ميثاق سعادة المتعاملين بدائرة التعليم والمعرفة",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Education-System/Nurseries",
    "pieces": [
     "2026-12-16-adek-five-test-pages:ar"
@@ -10331,6 +10385,92 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-and-PureHealth-Partner-to-Develop-Emirati-Talent-and-Strengthen-Inclusive-Education",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:4732",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ADEK and PureHealth Partner to Develop Emirati Talent and Strengthen Inclusive Education",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "دائرة التعليم والمعرفة – أبوظبي و&amp;quot;بيورهيلث&amp;quot; تتعاونان لتأهيل الكفاءات الإماراتية وتعزيز التعليم الدامج ",
+     "verdict": "absent"
+    },
+    {
+     "token": "دائرة التعليم والمعرفة – أبوظبي و",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-reveals-details-of-the-Education-Partnership-Schools-EPS-programme",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:3353",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "دائرة التعليم والمعرفة تستعرض تفاصيل مشروع مدارس الشراكات التعليمية",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "ونطاقها الجغرافي",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
    "pieces": [
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
@@ -10383,6 +10523,41 @@
      "forms": [],
      "h1_served": true,
      "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Abu-Dhabi-Education-Landscape-Expands",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2077",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "&amp;quot;التعليم والمعرفة&amp;quot; تفتتح 7 حضانات جديدة ومدرستين خاصتين لتعزيز المنظومة التعليمية في أبوظبي",
+     "verdict": "absent"
+    },
+    {
+     "token": "التعليم والمعرفة",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     }
    ],
    "state": "partial"
@@ -10563,6 +10738,37 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Interactive-Experiences-at-the-Abu-Dhabi-International-Book-Fair",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:2954",
+   "forms_read": [
+    "h1",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "التعليم والمعرفة",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Programmes-and-Initiatives/Abu-Dhabi-Parents-Survey",
    "pieces": [
     "2026-12-17-adek-parent-survey-no-figure:en",
@@ -10645,6 +10851,7 @@
   {
    "url": "https://www.adek.gov.ae/ar-AE/Sitemap",
    "pieces": [
+    "2026-12-16-adek-five-test-pages:ar",
     "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
    "observed": "2026-12-17",
@@ -11268,6 +11475,50 @@
    "state": "partial"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Honors-Educators-and-School-Programs-in-Second-Annual-Awards-Ceremony",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3278",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ADEK Honors Educators and School Programs in Second Annual Awards Ceremony",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "with Cash Prizes up to AED 7 Million",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Introduces-First-ever-National-Identity-Mark-for-Abu-Dhabi-Private-Schools",
    "pieces": [
     "2026-12-17-adek-parent-survey-no-figure:en"
@@ -11364,6 +11615,38 @@
       "title",
       "og:title",
       "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-and-PureHealth-Partner-to-Develop-Emirati-Talent-and-Strengthen-Inclusive-Education",
+   "pieces": [
+    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en"
+   ],
+   "observed": "2026-12-21",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:5594",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ADEK and PureHealth Partner to Develop Emirati Talent and Strengthen Inclusive Education in Abu Dhabi",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
      ],
      "h1_served": true,
      "standing": "evidence"
@@ -11789,9 +12072,11 @@
   {
    "url": "https://www.adek.gov.ae/en/Sitemap",
    "pieces": [
+    "2026-12-16-adek-five-test-pages:en",
+    "2026-12-16-adek-five-test-pages:ar",
     "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
-   "observed": "2026-12-18",
+   "observed": "2026-12-21",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -11803,19 +12088,58 @@
    ],
    "tokens": [
     {
+     "token": "Nurseries Education Policies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Education System",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "/Education-System/NurseriesTest",
+     "verdict": "absent"
+    },
+    {
+     "token": "Education Policies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "/Education-System/Education-Policies",
+     "verdict": "absent"
+    },
+    {
+     "token": "qa_chrome_links",
+     "verdict": "absent"
+    },
+    {
      "token": "/Media-Centre/Public-Holidays",
      "verdict": "absent"
     }
    ],
-   "state": "absent"
+   "state": "partial"
   },
   {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
     "2026-12-17-adek-index-two-clocks-one-register:en",
-    "2026-12-17-adek-index-two-clocks-one-register:ar"
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar",
+    "2026-12-16-adek-five-test-pages:ar",
+    "2026-12-17-adek-index-two-clocks-one-register:ar",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
-   "observed": "2026-12-18",
+   "observed": "2026-12-21",
    "status": 200,
    "note": "",
    "ctype": "application/xml; charset=utf-8",
@@ -11851,8 +12175,71 @@
      "standing": "running-text"
     },
     {
+     "token": "تسمّي 343 عنوانًا متمايزًا، ولا مُدخلَ فيها بلا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "الإعلانان كلاهما وارِدان فيها بنسختيهما، وكلُّ نسختين من إعلانٍ تحملان",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "Public-Nurseries",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "هو 2026-08-06. والمسالكُ المقتبسةُ في هذه المادّة مأخوذةٌ من هذا الملفّ لا مبنيّةٌ من العناوين. - دائرة التعليم والمعرفة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
      "token": "&lt;lastmod&gt",
      "verdict": "absent"
+    },
+    {
+     "token": "/en/Education-System",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "/en/Education-System/Education-Policies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Early-Education-Policies",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Early-Education-Policies-Learning-Program-and-Practice",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "NurseriesTest/Nurseries-About",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
     },
     {
      "token": "/Media-Centre/Public-Holidays",

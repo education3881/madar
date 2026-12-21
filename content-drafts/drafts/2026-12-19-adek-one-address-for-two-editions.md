@@ -6,7 +6,7 @@ country: United Arab Emirates
 countries: [United Arab Emirates]
 region: MENA
 level: K-12
-themes: [government-ledprograms, statistics]
+themes: [government-led programs, statistics]
 type: curated
 edition: 10
 related:
@@ -26,10 +26,10 @@ sources:
     url: "https://www.adek.gov.ae/en/Get-In-Touch"
   - title: "ADEK — 'ADEK to Champion Education Sector Innovation and Digital Transformation at GITEX Global 2021', dated on the page as 10/17/2021 1:30:00 PM, read in served text at this desk on 2026-12-19. It is the nearest thing to an account of the department's digital publishing that this desk found anywhere in the 343, and it is four years old: it quotes H.E. Amer Al Hammadi, ADEK Undersecretary, on 'developing and enhancing digital stakeholder service delivery as part of our ongoing digital transformation'. No page in the 343 names a digital or communications office, publishes a web standard, or describes how these pages are built. The department was not asked, and this piece does not characterise what it does not publish."
     url: "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-to-Champion-Education-Sector-Innovation-and-Digital-Transformation-at-GITEX-Global-2021"
-  - title: "ADEK — the address the English and Arabic About pages both declare for themselves, requested at this desk on 2026-12-19 to establish whether anything is served at it. http 200, 127,859 bytes, sha256 47a65199812baf26..., identical in the same minute to the bytes served at /en/About/About-Us, while /ar-AE/About/About-Us is 130,585 bytes and a different digest. The same test was run on three further declared values and held on all three: /Get-In-Touch at 125,594 bytes, /Sitemap at 128,447 and, percent-encoded, /Education%20System/Private%20Schools at 134,250, each byte-identical to its English page and none to its Arabic one. The raw form of that last value, with its spaces unencoded as the register writes them, was refused by this desk's client before a request was sent. Two declared values answered 200 with an identical 247-byte body headed 'Request Rejected': the prefix-free /502 and the prefix-free address declared by one news item."
+  - title: "ADEK — the address the English and Arabic About pages both declare for themselves, requested at this desk on 2026-12-19 to establish whether anything is served at it. http 200, 127,859 bytes, sha256 47a65199812baf26..., identical in the same minute to the bytes served at /en/About/About-Us, while /ar-AE/About/About-Us is 130,585 bytes and a different digest. RE-MEASURED AT THIS DESK ON 2026-12-21 OVER THE WHOLE DECLARED SET RATHER THAN OVER A SAMPLE, each value percent-encoded: all 156 distinct declared values answer http 200, and 125 of the 156 answer with an identical 247-byte body headed 'Request Rejected'. The 31 that answer with a document were compared by sha256 against every one of the 343 saved documents: THIRTY are byte-identical to an English document of this same index and ZERO to an Arabic one. The thirty-first is the prefix-free front page, whose byte length is not fixed - two requests minutes apart returned 146,971 and 146,972 - so on that one address a digest comparison compares two draws rather than two documents, and it is reported as undetermined rather than counted either way. The raw, unencoded form of one space-carrying value, written as the register writes it, was refused by this desk's client before a request was sent. An earlier reading at this annotation tested four values and found all four served the English page; the census confirms that reading and gives it its denominator."
     url: "https://www.adek.gov.ae/About/About-Us"
-  - title: "Madar — qa_composition, this publication's own standing assertion number 34, run on every build since 2026-10-20. It asserts that this publication's hreflang alternates are reciprocal and that its canonical and og:url values are shared by no two pages. It is cited here as a statement of this operation's own practice and not as a recommendation to anybody."
-    url: "https://madar.press/"
+  - title: "Madar — qa_composition, this publication's own standing assertion number 34, run on every build since 2026-10-20. It asserts that this publication's hreflang alternates are reciprocal and that its canonical and og:url values are shared by no two pages. It is cited here as a statement of this operation's own practice and not as a recommendation to anybody. The address is this publication's own served origin, which is 'site' plus 'base' in its astro.config.mjs and the address its other self-citations use."
+    url: "https://education3881.github.io/madar/"
 ---
 
 Abu Dhabi's Department of Education and Knowledge publishes a sitemap of itself. It declares 347 entries
@@ -90,8 +90,10 @@ So the substitution is not applied everywhere. `/About/About-Us` keeps both of i
 `/Education-System/Private-Schools` loses all of its. **All twelve equal their own address with the
 language prefix removed, exactly, with nothing substituted.** That includes the two front pages: `/en` and
 `/ar-AE` both declare `https://www.adek.gov.ae/`, which is each of them minus its prefix. These twelve are
-the closest any page on this register comes to declaring where it is, and four of the six addresses they
-name were fetched at this desk and returned the English page.
+the closest any page on this register comes to declaring where it is. All six of the addresses they name
+were requested at this desk, and **five of the six answer with the English page byte for byte**: the front
+page, `/404`, `/About/About-Us`, `/Get-In-Touch` and `/Sitemap` each return exactly the bytes served at
+their own `/en/` address. The sixth is `/502`, which returns 247 bytes of *Request Rejected*.
 
 ## Nothing called canonical, and nothing called hreflang
 
@@ -119,22 +121,38 @@ three does serve a head: two are headed *Health Check Page* and the third is an 
 of 343 is 0.9% of the population, and the sentence above is true of 340.
 
 `/en/Services` is also the one address in the index with no twin. The 31 that serve no `og:url` are
-fifteen paths present in both editions, which is thirty, plus that one. The index declares 171 English
-addresses and 170 Arabic ones, and the single address that breaks the mirror is the single address that is
-not a document: `/en/Services` answers 302 to the Abu Dhabi government's own services portal at
+fifteen paths present in both editions, which is thirty, plus that one. The index declares 172 English
+addresses and 171 Arabic ones, which is the whole 343, and the single address that breaks the mirror is
+the single address that is not a document: `/en/Services` answers 302 to the Abu Dhabi government's own services portal at
 `tamm.abudhabi`, and `/ar-AE/Services` is not declared at all. Under it, the index declares six service
 pages in English and the same six in Arabic.
 
-Two of the addresses this desk requested answered http 200 with the same 247-byte body, headed *Request
-Rejected* and offering a support identifier: the prefix-free `/502`, and the prefix-free address one news
-item declares for itself. A 200 with 247 bytes behind it is a filter answering, not a page.
+**Every one of the 156 distinct addresses these pages declare was then requested from this desk, each with
+its spaces percent-encoded, and all 156 answer http 200. 125 of them — four in
+five — answer with the same 247-byte body, headed *Request Rejected* and offering a support identifier.**
+A 200 with 247 bytes behind it is a filter answering, not a page.
+
+**And of the 31 that answer with a document, thirty are byte-identical to an English document of this same
+index and not one is byte-identical to an Arabic one.** The thirty-first is the front page, whose length is
+not fixed: two requests minutes apart returned 146,971 and 146,972 bytes, so on that one address a digest
+comparison compares two draws rather than two documents. The claim this piece opens with — that the one
+address a pair declares between them is the address of the English edition — is therefore measured on
+thirty addresses, and the Arabic edition is at none of them.
 
 ## Who builds these pages
 
 No page among the 343 names a digital or communications office, publishes a web standard, or describes how
-these pages are produced. The nearest thing this desk found is four years old: a news item dated on its own
-page as 17 October 2021 quotes **H.E. Amer Al Hammadi, ADEK Undersecretary**, on *"developing and enhancing
-digital stakeholder service delivery as part of our ongoing digital transformation."*
+these pages are produced. The nearest thing this desk found is four years old: a news item quotes **H.E. Amer Al
+Hammadi, ADEK Undersecretary**, on *"developing and enhancing digital stakeholder service delivery as part
+of our ongoing digital transformation"*. The quoted sentence does not end where the quotation does — the
+register continues *", which is in full alignment with Abu Dhabi's..."* — so the closing mark is this
+publication's and no full stop stands inside it.
+
+**That item's two editions are dated with the month and the day transposed.** The English page prints
+`10/17/2021 1:30:00 PM` and the Arabic page prints `17/10/2021 01:30:00 م`, each the only date-shaped
+string its own page serves. Both are given in the register's own form, because the form is the subject
+here, and this piece does not say which number is the month: nothing on either page says so, and the two
+pages disagree about it.
 
 That is the department's own sentence about its own digital delivery and it is the only one available. The
 department was not asked about the channels in this piece, and nothing here characterises a bug, a system
@@ -159,9 +177,10 @@ scanner written at this desk, which ends a quoted attribute value at the first m
 parsing rules require.
 
 The 31 pages that serve no `og:url` are not counted as agreeing with anything. The three pages that serve
-no link element are named above. Nine further requests were made at this desk to ask whether the declared
-values are served: the six distinct addresses named by the twelve hyphen-keeping values, one space-carrying
-value in both its raw and its percent-encoded forms, and one news item's prefix-free address. Nothing in this piece was read from an archive, and nothing was carried from a
+no link element are named above. Every one of the 156 distinct declared values was then requested
+at this desk, percent-encoded, on 21 December 2026, to ask whether the declared values are served; the raw,
+unencoded form of one of them was requested too and refused by this desk's own client before it was sent.
+The front page was requested twice, minutes apart, which is how its two byte lengths were found. Nothing in this piece was read from an archive, and nothing was carried from a
 search summary.
 
 ---
