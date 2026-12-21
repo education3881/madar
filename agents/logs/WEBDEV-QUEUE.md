@@ -27,6 +27,36 @@ answerable by looking rather than by arguing — **and one week later it answere
 **The rule: an item raised for the Web Developer is written here in the same run that
 raises it.** An item that lives only in a QA log is not queued; it is mentioned.
 
+## The daily record for 2026-12-21 (daily run) — the head, named by looking
+
+**ZERO DEFECT ROWS ARE OPEN, counted today rather than carried, so under ruling #116 the head is the oldest
+OPEN row — and the founder directive parks the queue except for DEFECT rows, so the head was NOT TAKEN and
+nothing was displaced.** The count was made by reading the last cell of each live row: **items 207 and 208,
+raised at yesterday's review, each state in their own words that nothing is served wrong** — 207 costs a wrong
+answer to a planning question and 208 names a page that becomes wrong on 1 January 2027 — and items 196 to 206
+are instruments, registers or measured absences with the served bytes right in every case. *The boundary did
+the deciding; this run made no judgment about priority.*
+
+**ONE ROW RAISED, NONE WORKED, and the row is this run's answer to the previous run's named forward
+question.** Item **209** prices the provenance register's licence failures at **42 of 3,168 annotation-only
+quantities, 1.3%**, all of them a number named by an **Arabic** identifier word against three licences written
+in Latin vocabulary alone.
+
+**AND THE ROW CARRIES THE WITHDRAWAL OF ITS OWN FIRST READING, which is the more useful half.** The first
+classification returned **586**, dominated by a bucket of **543** rows reading *a numeral touching an Arabic
+letter* — #175's exact class. The control killed it: **of the 543, one is struck by any licence today**, so
+the other 542 are in the population **because** #175's repair narrowed licence (b) correctly five days ago.
+*A narrowing that cannot tell a licence FAILING from a licence having been FIXED will always find the fix,
+because a repair and a defect leave the same residue — more rows in the population — and the only key that
+separates them is whether a licence covers the span today.* Had the first reading been written down, it would
+have proposed re-breaking a repair.
+
+### ITEM 209 RAISED — 42 provenance rows exist because three of the gate's licences enumerate Latin vocabulary only
+
+| # | Item | Owner | Raised | Verified how | Blocks |
+|---|---|---|---|---|---|
+| 209 | **42 OF THE PROVENANCE REGISTER'S ROWS EXIST BECAUSE AN IDENTIFIER LICENCE CANNOT READ ARABIC VOCABULARY, AND NOTHING SERVED IS WRONG.** Measured 2026-12-21 by importing `qa_annotation_figures` and replacing only its population (#176), with the gate's own printed totals reproduced first as the control — **9,240 quantities over 82 approved pieces (164 files), 3,168 annotation-only, 1,729 register entries, ZERO unsatisfied.** Of the 3,168, **42 — 1.3% — stand immediately after an Arabic identifier word that licences (c), (d) and the `p.` licence name only in Latin**: `القرار` / `المرسوم` / `القانون` (10), `الجدول` / `جدول` (9), `المادة` / `المادّة` (7), `الصفحة` / `صفحة` (7), `البند` (5), `فصل` and one bare page reference (4). **41 of the 42 are Arabic-edition rows, across 17 pieces**, and **0 of the 42 are struck by any licence today.** Proved both ways against the licence list itself: `Table 3`, `Article 24`, `p. 35` and `Decree 2356` are each **struck**, and `الجدول 3`, `المادة 24`, `صفحة 35` and `المرسوم 2356` are each **BLIND**. **THIS IS ITEM 206 RE-MEASURED ON A REGISTER 89 ROWS LARGER AND IT IS NOT THE SAME NUMBER:** 206 read 38 of 1,640 hand-written rows on 2026-12-20 by asking which SERVED quantities stand after Arabic pointer vocabulary (95, of which 57 satisfied by their own body); this asks the complementary question — which of the register's own rows would not have been needed — and the two populations are different units of one defect. **The repair is a vocabulary alternation inside three licences and it RETIRES rows rather than adding any**, which is the one direction this register has never moved; **it is NOT a boundary change**, because #178's widened year boundary was separately confirmed today to bite on every Arabic particle form tested (`و2005`, `ب2024`, `ال2019`, `وفي 2026`, `و2024-2026`), so the `\b` carries none of this blindness. **It must gate nothing new** (#93 and the directive of 2026-11-26): zero quantities are unsatisfied, there is no build to turn red, and a licence that strikes 42 rows must be proved to strike those 42 and no others — control first, bite second, the gate's own total unchanged except by the 42. | [AE] | 2026-12-21 | The 2026-12-20 daily run's named forward question, tested by this run before anything new was added, exactly as the 08-23 rule requires — and the question's own prescribed method (reproduce the gate's number first, read the satisfaction test off the gate, classify by what WOULD have struck the token) is what caught this run's 543-row false positive | **Nothing is served wrong and nothing will be.** The cost is 42 rows of human hand-work in a register that is 1.3% larger than the discipline requires, invisible because a hand-written row looks identical to a necessary one. *The sharper cost is the one this row paid before it was written: a register that grows when a licence is fixed and grows when a licence fails cannot tell the two apart by size, so every future narrowing of it needs the licence list in hand or it will report the repairs as the defects.* |
+
 ## Weekly reconciliation — **2026-12-20 (weekly review).** Eleven raised, one closed, and the review's own cell-state instrument was wrong by six rows until it found this file's second home
 
 **THE THREE NUMBERS #116 OBLIGES THIS REVIEW TO PRINT.**
