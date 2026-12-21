@@ -1322,12 +1322,21 @@ reading the prose that says so:**
 **Count: Ed09 2 of 6 shipped — THE OPENING PAIR WENT OUT ON 2026-12-21, `2026-12-12-fe-y-alegria-thirteen-years-ten-entries` AND `2026-12-12-entreculturas-spanish-in-july-english-in-october`, IN ONE COMMIT WITH THE REGISTRY ROW, BY THE FIRST CONTENT RUN OF THE WINDOW'S FIRST DAY** (gate: `content-drafts/verdicts/2026-12-21-edition-09-opening-pair-publish-gate.md`; sitemap 246 to 252 at the +6 predicted from `taxonomy.ts`'s own bars before either sitemap was read, NINE reciprocal rails written against the pre-flight's two with nothing declined and nothing stranded, and **ONE RED GATE ON THE FIRST BUILD WHOSE DEFECT WAS IN A COMMENT THIS RUN HAD JUST WRITTEN** — the provenance comment above the new row named two ordinals in the registry's own field syntax and `qa_composition` limb 2, which greps this file for `number:`, read eleven rows against nine accents and REFUSED. *Neither pre-flight could have caught it: a rehearsal splices the literal and an opening commit also writes the paperwork.*) The day arithmetic is Edition 10's, done here for
 this edition too and for the same reason: seven days, one piece a day, **and the opening day takes TWO**
 because the registry row has a floor of two — so the window needs **2 + 6 = EIGHT** pieces and the board
-holds exactly eight. **Covered with zero margin, and the margin is no longer one row thick: luminos cleared cell 6 on
-2026-12-20**, FAIL with three items all repaired in-run, so eight rows against eight days are eight rows
-owing nothing but their flags. *The sentence this replaces said the only run that could prevent the
-shortfall was the one that opens tomorrow; the run that prevented it opened the same evening. A cell owed
-to a different RUN is owed to the next RUN and not to the next DAY — the 2026-12-02 reading of 2026-09-06,
-applied for the second time.*
+held exactly eight when the window opened. **AND THE BOARD IS NOW NINE, WHICH IS THE FIRST MARGIN THIS
+EDITION HAS HAD, bought on 2026-12-21 by the DAILY run taking row 9 from 5 of 8 to 7 of 8 rather than by
+finding a spare.** Two are shipped and **seven stand at 7 of 8 against the window's six remaining days** —
+22 to 27 December — so the edition is covered with **one row of margin** where it was covered with none.
+*The margin is a property of the board on the day and it was bought by a run whose own floor was already
+met: the day's two ships went out at 03:0x and the daily run opened at 15:55, so every content turn it had
+was spendable on depth or on nothing.* **A spare row buys slack against a FAILURE and not a day of cover**,
+which is the 2026-12-04 reading of the plan's floor and is the whole argument for having one.
+*(This clause read `holds exactly eight. Covered with zero margin, and the margin is no longer one row
+thick: luminos cleared cell 6 on 2026-12-20, FAIL with three items all repaired in-run, so eight rows
+against eight days are eight rows owing nothing but their flags` until the 2026-12-21 daily run, and the
+superseded reading is correct as history. The sentence IT replaced said the only run that could prevent the
+shortfall was the one that opens tomorrow; the run that prevented it opened the same evening. **A cell owed
+to a different RUN is owed to the next RUN and not to the next DAY** — the 2026-12-02 reading of 2026-09-06,
+applied for the second time.)*
 
 ### SHIPPED 2026-12-21 — THE OPENING PAIR, THE REGISTRY ROW AND EDITION 08 CLOSED, IN ONE COMMIT; AND THE ONE GATE THAT RED WAS RED BY THE PAPERWORK THAT NO PRE-FLIGHT WRITES
 
