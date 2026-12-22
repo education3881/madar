@@ -1361,6 +1361,64 @@ shortfall was the one that opens tomorrow; the run that prevented it opened the 
 to a different RUN is owed to the next RUN and not to the next DAY** — the 2026-12-02 reading of 2026-09-06,
 applied for the second time.)*
 
+### THE WINDOW'S LAST FIVE DAYS ARE ASSIGNED, AND TOMORROW'S FLIP IS PRE-FLIGHTED GREEN — 2026-12-22 BY THE FIRST CONTENT RUN, SO NO RUN THIS WEEK RE-DECIDES EITHER
+
+**The run that met this day's floor met it at 00:0x, so this run had every content turn to spend on depth or
+on nothing.** It spent them on a commission (row 10, to 5 of 8) and then on the cheapest coordination this
+operation has: **assigning the remaining days and proving tomorrow's flip before the day that needs it.**
+
+**THE ASSIGNMENT. One row per day, oldest row first, written down so no run re-decides it:**
+
+| Dubai day | row | slug | page cost |
+|---|---|---|---|
+| **2026-12-23** | 4 | `2026-12-13-education-above-all-five-figures-two-clocks` | **+2** |
+| **2026-12-24** | 6 | `2026-12-14-fe-y-alegria-twenty-three-three-ways` | **+2** |
+| **2026-12-25** | 9 | `2026-12-21-education-cannot-wait-two-totals-one-heading` | **+2** |
+| **2026-12-26** | 7 | `2026-12-15-alwaleed-mustaqbal-four-totals` | **+6** |
+| **2026-12-27** | 8 | `2026-12-19-luminos-sixty-two-counters-none-in-the-text` | **+6** |
+
+**Five rows for five days with ZERO slack, which is why row 5 is not in the table and row 10 is not either.**
+Row 5 (`dubai-cares-framework-only-one-is-searchable`) stands at 7 of 8 and **cannot be flipped at all** until
+`qa_annotation_figures` learns to read Arabic-Indic digits — so the board's apparent margin of one row IS the
+blocked row, and the effective margin was zero when this run opened. **Row 10 is the margin being built**: at
+5 of 8 it owes cells 6, 7 and 8, and cell 6 must be a different run, so it is not available for 12-23 and
+should be available well before 12-27.
+
+**NO ORDERING CONSTRAINT EXISTS AND THAT WAS DERIVED RATHER THAN ASSUMED.** Every rail of all six held
+Edition 09 rows points at a slug that is **approved and served** — checked from disk, 24 rails over 6 rows,
+zero pointing at a held slug — so none of these five waits on another and the order above is chosen on age
+alone. *The serial chain that cost Edition 06 three artefacts' worth of bookkeeping cannot arise on this
+board.*
+
+**AND THE ONE CONTENDED SLOT ON THE BOARD WAS RESOLVED BY COUNTING THE WHOLE BOARD AGAINST IT.** Row 9 holds
+exactly **one** permissible reciprocal target under the cap of six — `2026-12-12-fe-y-alegria-thirteen-years-ten-entries`
+at room 1, its other three rails all sitting at the cap with room 0. **Of the twelve held rows in this tree,
+exactly ONE names that target, and it is row 9 itself.** So the slot is uncontested by the entire board, and
+the worry three artefacts have carried about it is discharged by enumeration rather than by care. *A rail cap
+is a property of the board on the day — and so is a contest, which means it can be measured away as well as
+measured.*
+
+**THE PRE-FLIGHT OF 2026-12-23's FLIP, RUN ON THE REAL TREE AND PROVED IN FOUR BUILDS:**
+
+| | measured 2026-12-22 |
+|---|---|
+| control, before anything | **exit 0, zero red of forty, sitemap 254** — and 254 is the LIVE origin's own count, fetched from this desk, so the deploy is serving this tree |
+| flags flipped, no rails | **FAIL.** `qa_body_links` inbound limb, exit 1, both editions: *no piece points at it* |
+| flags flipped **plus all four reciprocal rails**, both editions | **exit 0, ZERO FAIL AND ZERO REFUSED OF FORTY**, sitemap **254 → 256**, the predicted **+2** exactly |
+| reverted, then rebuilt | **exit 0, zero red, sitemap back to 254** — the pre-flight left no residue, proved rather than assumed |
+| the three flip-sensitive bills, on the flipped tree | **ALL THREE OWE NOTHING.** `qa_annotation_figures` **OK** at 9,661 annotation quantities over 84 approved pieces; `qa_claim_registers --check` **CLEAN** at **541** registers; `qa_citation_identity --check` **CLEAN** at **411**. **ZERO provenance rows hand-written** |
+| the four rails | `kuwait-ccet-arabic-tests` 5→6, `sudan-exam-continuity` 4→5, `syria-certificate-recognition` 4→5, `lebanon-crisis-schooling` 5→6 — **all four at or below the cap of six, so the split cap is not exercised** |
+| can the four strand anybody? | **NO**, asked as a bipartite feasibility over the eleven other held rows: every one keeps at least one permissible target, **board minimum 1 before and 1 after**, and the single row at the minimum is row 9, whose one slot this flip does not touch |
+
+**THE RED IS NOT A DEFECT AND THE GREEN IS NOT LUCK, AND THE DISTINCTION IS THE WHOLE VALUE OF RUNNING THIS
+TODAY.** The inbound limb reds at the flip by construction — a newly approved piece nothing points at — and it
+is cleared only by rails written **in the flip commit**, which is why a cell 7 cannot pre-pay it. What this
+pre-flight establishes is the half that CAN be known a day early: **that the four rails which clear it are
+permissible, that writing all four strands nobody, that the sitemap moves exactly +2, and that the three
+bills every other flip of this edition has had to measure come back free.** *Tomorrow's run inherits a
+measured path instead of a prediction, which is the 2026-12-19 practice that found ruling #178 — and this
+time the pre-flight came back clean, which is the outcome that earns no ruling and saves a day.*
+
 ### SHIPPED 2026-12-22 — EDITION 09's THIRD, HELD PAST DUBAI MIDNIGHT ON PURPOSE; AND THE FIRST CELL 8 IN THIS OPERATION'S RECORD TO EXERCISE THE 2026-12-20 SPLIT CAP
 
 **`2026-12-12-sierra-leone-eight-counters-no-year` — *Eight numbers with no year, and fourteen documents
