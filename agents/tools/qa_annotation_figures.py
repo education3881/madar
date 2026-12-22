@@ -178,6 +178,44 @@ def _arabic(ch):
     o = ord(ch)
     return any(lo <= o <= hi for lo, hi in AR_BLOCKS)
 
+
+# The `in_body` comparison's own numeral system, repaired 2026-12-22 under standing-
+# queue item 211 and ruling #180.  `"in_body": tok in body` was a LITERAL substring
+# test of a Latin-digit annotation token against a body that may be written in a
+# different numeral system, so an Arabic body printing «١٨٢٬٧٥٦» satisfied this gate
+# for ZERO of its own figures while printing every one of them to its reader.
+#
+# THIS IS #175 AND #178'S PROPOSITION ON THE OTHER SIDE OF THE SAME FILE.  Those two
+# repaired the LICENCES' boundary — a Latin `\b` cannot match «و2005» — three and six
+# days ago, and nobody then asked whether the comparison the licences feed read Arabic
+# either.  A repair reaches the limb that failed; only a measurement reaches the gate.
+#
+# THE FOLD IS 1:1 AND LENGTH-PRESERVING ON PURPOSE, which is what makes it safe: a
+# character-wise substitution applied to BOTH sides can turn `in_body` from False to
+# True and can never turn it from True to False, so the repair is monotone and no
+# quantity that satisfied this gate yesterday can fail it today.  Dropping the
+# separators instead would have been wider — it would let an unseparated `182756` in a
+# body satisfy a `182,756` annotation — so the Arabic separators are TRANSLATED to
+# their Latin counterparts rather than deleted.
+#
+# THE SCRIPTS ARE NAMED, per #175: Arabic-Indic (U+0660-U+0669) and EXTENDED
+# Arabic-Indic (U+06F0-U+06F9, the Persian and Urdu forms), plus U+066C ARABIC
+# THOUSANDS SEPARATOR and U+066B ARABIC DECIMAL SEPARATOR.  The extended block is
+# folded although this corpus is Arabic and does not use it: a numeral system the fold
+# does not name is a numeral system this gate is still blind to, and naming it costs
+# ten entries in a table.
+NUMERAL_FOLD = str.maketrans(
+    {**{0x0660 + i: str(i) for i in range(10)},      # ٠١٢٣٤٥٦٧٨٩
+     **{0x06F0 + i: str(i) for i in range(10)},      # ۰۱۲۳۴۵۶۷۸۹
+     0x066C: ",",                                    # ٬ thousands
+     0x066B: "."},                                   # ٫ decimal
+)
+
+
+def fold_numerals(s):
+    """Both sides of the `in_body` test are read in one numeral system (#180)."""
+    return s.translate(NUMERAL_FOLD)
+
 PLACEHOLDERS = {"", "-", "--", "tbd", "todo", "unknown", "n/a", "na", "?", "xxx"}
 
 
@@ -252,6 +290,7 @@ def sweep(root):
     corpus = read_corpus(root)
     rows = []
     for slug, lang, frontmatter, body in corpus:
+        folded_body = fold_numerals(body)      # #180, folded once per file not per token
         for ann in annotations(frontmatter):
             # The WHOLE annotation, not only its parentheticals. Item 19 named the
             # parenthetical because that is where its own instance was; the first
@@ -262,7 +301,8 @@ def sweep(root):
             for tok in quantities(ann):
                 rows.append({
                     "slug": slug, "lang": lang, "token": tok,
-                    "paren": ann, "in_body": tok in body,
+                    "paren": ann,
+                    "in_body": fold_numerals(tok) in folded_body,
                 })
     return corpus, rows
 
