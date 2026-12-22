@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-21",
+ "observed": "2026-12-22",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -110,7 +110,7 @@
     "2026-05-28-kuwait-ccet-arabic-tests:en",
     "2026-05-28-kuwait-ccet-arabic-tests:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-10-24",
    "archive_note": "200",
@@ -282,7 +282,7 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-10-04",
    "archive_note": "200",
@@ -294,7 +294,7 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-05-17",
    "archive_note": "200",
@@ -306,7 +306,7 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-03-30",
    "archive_note": "200",
@@ -318,7 +318,7 @@
     "2026-09-27-rwanda-teacher-certification:en",
     "2026-09-27-rwanda-teacher-certification:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-08-31",
    "archive_note": "200",
@@ -342,7 +342,7 @@
     "2026-07-06-morocco-ecoles-pionnieres:en",
     "2026-07-06-morocco-ecoles-pionnieres:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2025-04-24",
    "archive_note": "200",
@@ -450,7 +450,7 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-02-06",
    "archive_note": "200",
@@ -462,7 +462,7 @@
     "2026-07-07-gaza-education-continuity:en",
     "2026-07-07-gaza-education-continuity:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-08-09",
    "archive_note": "200",
@@ -474,9 +474,9 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
-   "snapshot": "2026-10-24",
+   "snapshot": "2026-12-16",
    "archive_note": "200",
    "state": "archived"
   },
@@ -486,7 +486,7 @@
     "2026-07-06-morocco-ecoles-pionnieres:en",
     "2026-07-06-morocco-ecoles-pionnieres:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2025-10-09",
    "archive_note": "200",
@@ -498,12 +498,11 @@
     "2026-07-16-australia-naplan-reset:en",
     "2026-07-16-australia-naplan-reset:ar"
    ],
-   "observed": "2026-11-21",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "observed": "2026-12-22",
+   "archived": true,
+   "snapshot": "2025-09-12",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://blogs.worldbank.org/en/education",
@@ -523,7 +522,7 @@
     "2026-07-07-chad-sudanese-refugee-schooling:en",
     "2026-07-07-chad-sudanese-refugee-schooling:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-07-21",
    "archive_note": "200",
@@ -547,7 +546,7 @@
     "2026-05-28-kuwait-ccet-arabic-tests:en",
     "2026-05-28-kuwait-ccet-arabic-tests:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-10-24",
    "archive_note": "200",
@@ -559,7 +558,7 @@
     "2026-05-31-uruguay-eduia-lab-ceibal:en",
     "2026-05-31-uruguay-eduia-lab-ceibal:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-05-09",
    "archive_note": "200",
@@ -631,7 +630,7 @@
     "2026-05-28-iraq-mosul-library:en",
     "2026-05-28-iraq-mosul-library:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-03-27",
    "archive_note": "200",
@@ -668,7 +667,7 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-10-24",
    "archive_note": "200",
@@ -692,7 +691,7 @@
     "2026-07-07-chad-sudanese-refugee-schooling:en",
     "2026-07-07-chad-sudanese-refugee-schooling:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2025-08-11",
    "archive_note": "200",
@@ -704,7 +703,7 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-03-26",
    "archive_note": "200",
@@ -716,7 +715,7 @@
     "2026-06-20-oman-school-performance-ratings:en",
     "2026-06-20-oman-school-performance-ratings:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-05-18",
    "archive_note": "200",
@@ -728,7 +727,7 @@
     "2026-07-07-poland-ukrainian-students:en",
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2025-05-17",
    "archive_note": "200",
@@ -740,7 +739,7 @@
     "2026-06-18-egypt-npda-arabic-literacy:en",
     "2026-06-18-egypt-npda-arabic-literacy:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-10-24",
    "archive_note": "200",
@@ -752,7 +751,7 @@
     "2026-07-07-yemen-teacher-pay-continuity:en",
     "2026-07-07-yemen-teacher-pay-continuity:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-10-24",
    "archive_note": "200",
@@ -764,7 +763,7 @@
     "2026-06-19-philippines-mtb-mle-reversal:en",
     "2026-06-19-philippines-mtb-mle-reversal:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2025-08-01",
    "archive_note": "200",
@@ -776,7 +775,7 @@
     "2026-06-08-sierra-leone-tsc-teacher-matching:en",
     "2026-06-08-sierra-leone-tsc-teacher-matching:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 403,
@@ -789,7 +788,7 @@
     "2026-06-08-sierra-leone-tsc-teacher-matching:en",
     "2026-06-08-sierra-leone-tsc-teacher-matching:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 403,
@@ -802,7 +801,7 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-09-18",
    "archive_note": "200",
@@ -814,7 +813,7 @@
     "2026-07-07-netherlands-doorstroomtoets:en",
     "2026-07-07-netherlands-doorstroomtoets:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-05-15",
    "archive_note": "200",
@@ -826,7 +825,7 @@
     "2026-05-28-kuwait-ccet-arabic-tests:en",
     "2026-05-28-kuwait-ccet-arabic-tests:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-04-14",
    "archive_note": "200",
@@ -838,7 +837,7 @@
     "2026-06-08-sierra-leone-tsc-teacher-matching:en",
     "2026-06-08-sierra-leone-tsc-teacher-matching:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-03-13",
    "archive_note": "200",
@@ -850,7 +849,7 @@
     "2026-06-08-sierra-leone-tsc-teacher-matching:en",
     "2026-06-08-sierra-leone-tsc-teacher-matching:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-01-18",
    "archive_note": "200",
@@ -862,9 +861,9 @@
     "2026-06-08-sierra-leone-tsc-teacher-matching:en",
     "2026-06-08-sierra-leone-tsc-teacher-matching:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
-   "snapshot": "2026-03-11",
+   "snapshot": "2026-09-04",
    "archive_note": "200",
    "state": "archived"
   },
@@ -880,6 +879,18 @@
    "origin": 200,
    "origin_note": "HEAD",
    "state": "live-only"
+  },
+  {
+   "url": "https://education3881.github.io/madar/",
+   "pieces": [
+    "2026-12-19-adek-two-editions-one-address:en",
+    "2026-12-19-adek-two-editions-one-address:ar"
+   ],
+   "observed": "2026-12-22",
+   "archived": true,
+   "snapshot": "2026-11-28",
+   "archive_note": "200",
+   "state": "ours-git-archived"
   },
   {
    "url": "https://education3881.github.io/madar/ar/articles/2026-05-26-bahrain-bqa-public-grades/",
@@ -998,11 +1009,10 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-21",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
+   "observed": "2026-12-22",
+   "archived": true,
+   "snapshot": "2026-12-04",
+   "archive_note": "200",
    "state": "ours-git-archived"
   },
   {
@@ -1086,9 +1096,9 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
-   "snapshot": "2026-10-14",
+   "snapshot": "2026-12-05",
    "archive_note": "200",
    "state": "archived"
   },
@@ -1112,9 +1122,9 @@
     "2026-06-10-rak-iqra-arabic-diglossia:ar",
     "2026-06-18-egypt-npda-arabic-literacy:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
-   "snapshot": "2026-03-08",
+   "snapshot": "2026-08-18",
    "archive_note": "200",
    "state": "archived"
   },
@@ -1124,10 +1134,10 @@
     "2026-06-19-philippines-mtb-mle-reversal:en",
     "2026-06-19-philippines-mtb-mle-reversal:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
-   "snapshot": "2026-08-09",
-   "archive_note": "200",
+   "snapshot": "2026-12-16",
+   "archive_note": "204",
    "state": "archived"
   },
   {
@@ -1136,7 +1146,7 @@
     "2026-06-16-vietnam-tuition-free-public-school:en",
     "2026-06-16-vietnam-tuition-free-public-school:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-10-24",
    "archive_note": "200",
@@ -1148,7 +1158,7 @@
     "2026-05-31-indonesia-permen-13-coding-ai:en",
     "2026-05-31-indonesia-permen-13-coding-ai:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2024-11-09",
    "archive_note": "200",
@@ -1160,7 +1170,7 @@
     "2026-06-16-vietnam-tuition-free-public-school:en",
     "2026-06-16-vietnam-tuition-free-public-school:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-08-10",
    "archive_note": "200",
@@ -3356,6 +3366,17 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/About/About-Us",
+   "pieces": [
+    "2026-12-19-adek-two-editions-one-address:en",
+    "2026-12-19-adek-two-editions-one-address:ar"
+   ],
+   "observed": "2026-12-22",
+   "archived": null,
+   "archive_note": "not yet asked",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/",
    "pieces": [
     "2026-12-17-adek-index-two-clocks-one-register:en",
@@ -3366,6 +3387,17 @@
    "snapshot": "2026-08-14",
    "archive_note": "200",
    "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/About/About-Us",
+   "pieces": [
+    "2026-12-19-adek-two-editions-one-address:en",
+    "2026-12-19-adek-two-editions-one-address:ar"
+   ],
+   "observed": "2026-12-22",
+   "archived": null,
+   "archive_note": "not yet asked",
+   "state": "archive-unknown"
   },
   {
    "url": "https://www.adek.gov.ae/ar-AE/About/Customer-Happiness-Charter",
@@ -3615,6 +3647,17 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/en/About/About-Us",
+   "pieces": [
+    "2026-12-19-adek-two-editions-one-address:en",
+    "2026-12-19-adek-two-editions-one-address:ar"
+   ],
+   "observed": "2026-12-22",
+   "archived": null,
+   "archive_note": "not yet asked",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/About/Our-Leadership",
    "pieces": [
     "2026-12-17-adek-index-two-clocks-one-register:en",
@@ -3711,6 +3754,17 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Get-In-Touch",
+   "pieces": [
+    "2026-12-19-adek-two-editions-one-address:en",
+    "2026-12-19-adek-two-editions-one-address:ar"
+   ],
+   "observed": "2026-12-22",
+   "archived": null,
+   "archive_note": "not yet asked",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Celebrates-the-First-Blue-Tier-School-Within-Blue-Schools-Initiative",
    "pieces": [
     "2026-12-17-adek-parent-survey-no-figure:en",
@@ -3792,6 +3846,17 @@
    "origin": 200,
    "origin_note": "HEAD",
    "state": "live-only"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-to-Champion-Education-Sector-Innovation-and-Digital-Transformation-at-GITEX-Global-2021",
+   "pieces": [
+    "2026-12-19-adek-two-editions-one-address:en",
+    "2026-12-19-adek-two-editions-one-address:ar"
+   ],
+   "observed": "2026-12-22",
+   "archived": null,
+   "archive_note": "not yet asked",
+   "state": "archive-unknown"
   },
   {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-to-Open-10-Public-Nurseries-over-2-Years--across-Abu-Dhabi-Emirate",
@@ -3902,8 +3967,8 @@
   {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
-    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:en",
-    "2026-12-18-adek-twenty-headlines-cut-in-one-edition:ar"
+    "2026-12-19-adek-two-editions-one-address:en",
+    "2026-12-19-adek-two-editions-one-address:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,

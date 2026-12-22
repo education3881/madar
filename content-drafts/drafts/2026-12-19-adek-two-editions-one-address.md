@@ -3,7 +3,6 @@ title: "One address for two editions, and no canonical at all"
 dek: "Abu Dhabi's education department declares 343 addresses. The English page and the Arabic page of a path declare one address between them, and the page served at that address is the English one."
 date: 2026-12-19
 country: United Arab Emirates
-countries: [United Arab Emirates]
 region: MENA
 level: K-12
 themes: [government-led programs, statistics]
@@ -13,8 +12,12 @@ related:
   - 2026-12-11-colombia-icfes-four-calendars-no-fonts
   - 2026-07-07-nz-ncea-corequisite
 contains_composites: false
-arabicVersion: 2026-12-19-adek-one-address-for-two-editions
+arabicVersion: 2026-12-19-adek-two-editions-one-address
 approved: false
+hero:
+  src: "/stills/2026-12-19-adek-two-editions-one-address.svg"
+  alt: "A paper-cream page in ink. Ten horizontal rules are stacked down the page in groups, every one of them a count of addresses at one fixed scale, so that a rule's length is the only thing that says how many. The longest rule at the top is every address the department's own index declares. Beneath it two rules lie end to end and together they reach exactly as far: the longer is the pages that declare an address of their own, the shorter at its right end is the pages that declare none. Below them stands a rule exactly half the length of the longer one: the distinct addresses those pages name between them, each one named twice. Then two more rules end to end, spanning the same longer one again, dividing it into the declared addresses whose hyphens come out as spaces and the few that keep them. Then clear page where the rhythm says two rules belong, and that void is the finding: not one of these pages serves a canonical link or a language attribute, so there is nothing to draw. Below the void a rule of the half length is divided in three. Its long left part is the declared addresses that answer with a filter rather than a page. A gap of three pixels is one address whose byte length is not fixed and which is therefore left undecided. The right part is drawn in warm kiln-orange and ends exactly where the half-length rule above it ends: those are the declared addresses that answer with a document, and every one of them is an English document and none is an Arabic one. The two rules at the foot are the control, spanning the top rule once more: the pages that do serve some link element, and the three that serve none. Nothing is labelled and nothing is numbered."
+  caption: "سكون · The Still · Department of Education and Knowledge"
 sources:
   - title: "Abu Dhabi Department of Education and Knowledge (ADEK) — the department's own declared index of itself, the XML sitemap at /sitemap.xml, 193,378 bytes, read at this desk on 2026-12-19 (Asia/Dubai) and re-read independently at a second desk the same day. It declares 347 location entries naming 343 DISTINCT addresses, the surplus of four being two news items each declared twice in both editions. Every rate in this piece is stated over 343 or over a named subset of it, and the 31 addresses that serve no og:url at all are named as out of the comparison rather than counted as agreeing."
     url: "https://www.adek.gov.ae/sitemap.xml"

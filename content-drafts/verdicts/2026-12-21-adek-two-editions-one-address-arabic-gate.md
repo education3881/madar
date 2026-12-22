@@ -1,4 +1,4 @@
-# Arabic Editor's gate — 2026-12-19-adek-one-address-for-two-editions
+# Arabic Editor's gate — 2026-12-19-adek-two-editions-one-address
 
 **Cell 5 of 8. Edition 10, row 8. Gate run 2026-12-21 (Asia/Dubai) by the first content run of the
 Dubai day — a DIFFERENT RUN AND A DIFFERENT DESK from the one that composed the Arabic, which is the

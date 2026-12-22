@@ -1,6 +1,6 @@
 # Editor's brief — Edition 10, row 8
 
-**`2026-12-19-adek-one-address-for-two-editions`** *(working slug)*
+**`2026-12-19-adek-two-editions-one-address`** *(working slug)*
 **Working title: One address for two editions, and no canonical at all**
 «عنوانٌ واحدٌ لطبعتين، ولا رابطَ معياريَّ البتّة» *(working, cell 4 composes its own)*
 

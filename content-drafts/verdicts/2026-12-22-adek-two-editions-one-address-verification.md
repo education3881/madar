@@ -1,4 +1,4 @@
-# Verifier's verdict — `2026-12-19-adek-one-address-for-two-editions`, cell 6
+# Verifier's verdict — `2026-12-19-adek-two-editions-one-address`, cell 6
 
 **Edition 10, row 8.** Closed **2026-12-22 (Asia/Dubai)** by the second content run of the 2026-12-21 UTC
 day — a run that took none of cells 1 to 5. Cell 1 was the 12-19 content run, cell 2 the first content run

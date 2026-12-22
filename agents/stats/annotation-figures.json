@@ -13080,6 +13080,11 @@
    "slug": "2026-12-21-education-cannot-wait-two-totals-one-heading",
    "token": "97,702",
    "provenance": "The bytes of https://www.educationcannotwait.org/about-us/the-ecw-team, measured at this desk on 21 December 2026 and REPRODUCED AT CELL 6 the same day by an extractor written from this annotation's own prose description of the ruler (script, style, noscript and template removed, comments removed, tags removed, whitespace collapsed). A measurement of somebody else's document, not a figure about education."
+  },
+  {
+   "slug": "2026-12-19-adek-two-editions-one-address",
+   "token": "193,378",
+   "provenance": "The byte length of https://www.adek.gov.ae/sitemap.xml itself, which is the one quantity in this piece's annotation that no register prints: it is a measurement of the register rather than a figure read off it. Measured at this desk on 19 December 2026 at 193,378 bytes and RE-MEASURED AT CELL 7 on 22 December 2026, three days later, with a browser-shaped user agent and no archive: http 200 and 193,378 bytes again, byte for byte, carrying 347 <loc> entries which resolve to 343 distinct addresses - the same 347 and the same 343 the body states. The figure is deliberately not printed in either body, because the body's subject is what the index declares and not how large the file is; what the re-measurement buys is that this piece's whole population is reproducible from the same address, and the two numbers the body DOES print were re-derived from the fresh bytes rather than carried."
   }
  ],
  "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

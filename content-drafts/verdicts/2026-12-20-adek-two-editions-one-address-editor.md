@@ -1,4 +1,4 @@
-# Editor's verdict — `2026-12-19-adek-one-address-for-two-editions`
+# Editor's verdict — `2026-12-19-adek-two-editions-one-address`
 
 **Cell 3. Edition 10, row 8. Written 2026-12-20 (Asia/Dubai) by the first content run of the Dubai day,
 at a desk that did not write the brief and did not write the draft.**
@@ -225,7 +225,7 @@ comparison rather than counted as agreeing. The repairs preserved this in every 
 
 ## WHAT THIS CELL CHANGED
 
-Nine repairs, all in `content-drafts/drafts/2026-12-19-adek-one-address-for-two-editions.md`:
+Nine repairs, all in `content-drafts/drafts/2026-12-19-adek-two-editions-one-address.md`:
 
 1. The lead claim overturned and replaced with the four-row served-address measurement.
 2. The verbatim quoted value corrected to the one the register serves, in both places.

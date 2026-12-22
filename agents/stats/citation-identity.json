@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-21",
+ "observed": "2026-12-22",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -4091,19 +4091,39 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:10922",
+   "written_in": "latin:11059",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
+    {
+     "token": "Seventeen years of one regulator's own verdicts",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
     {
      "token": "سبعةَ عشرَ عامًا من أحكامِ جهةٍ منظِّمةٍ واحدة",
      "verdict": "script-mismatch",
      "token_script": "arabic"
     }
    ],
-   "state": "script-mismatch"
+   "state": "confirmed"
   },
   {
    "url": "https://education3881.github.io/madar/articles/2026-11-26-jordan-pisa-2025-counts-from-2022/",
@@ -10027,6 +10047,35 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/About/About-Us",
+   "pieces": [
+    "2026-12-19-adek-two-editions-one-address:en",
+    "2026-12-19-adek-two-editions-one-address:ar"
+   ],
+   "observed": "2026-12-22",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:2282",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Request Rejected",
+     "verdict": "absent"
+    },
+    {
+     "token": "عن دائرة التعليم والمعرفة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "absent"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/",
    "pieces": [
     "2026-12-17-adek-index-two-clocks-one-register:en",
@@ -10053,6 +10102,31 @@
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/About/About-Us",
+   "pieces": [
+    "2026-12-19-adek-two-editions-one-address:en",
+    "2026-12-19-adek-two-editions-one-address:ar"
+   ],
+   "observed": "2026-12-22",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:1822",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "https://www.adek.gov.ae/About/About-Us",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "script-mismatch"
   },
   {
    "url": "https://www.adek.gov.ae/ar-AE/About/Customer-Happiness-Charter",
@@ -11650,6 +11724,58 @@
      ],
      "h1_served": true,
      "standing": "evidence"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-to-Champion-Education-Sector-Innovation-and-Digital-Transformation-at-GITEX-Global-2021",
+   "pieces": [
+    "2026-12-19-adek-two-editions-one-address:en",
+    "2026-12-19-adek-two-editions-one-address:ar"
+   ],
+   "observed": "2026-12-22",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3763",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ADEK to Champion Education Sector Innovation and Digital Transformation at GITEX Global 2021",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "developing and enhancing digital stakeholder service delivery as part of our ongoing digital transformation",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "سعادة عامر الحمادي، وكيل دائرة التعليم والمعرفة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "تُبرز مشاريعنا التزام الدائرة بتطوير قنوات تقديم الخدمات الرقمية لمختلف المستفيدين",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
     }
    ],
    "state": "confirmed"
