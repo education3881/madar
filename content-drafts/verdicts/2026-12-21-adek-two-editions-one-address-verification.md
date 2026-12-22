@@ -1,7 +1,13 @@
 # Verifier's verdict — `2026-12-19-adek-two-editions-one-address`, cell 6
 
-**Edition 10, row 8.** Closed **2026-12-22 (Asia/Dubai)** by the second content run of the 2026-12-21 UTC
-day — a run that took none of cells 1 to 5. Cell 1 was the 12-19 content run, cell 2 the first content run
+**Edition 10, row 8.** Closed **2026-12-21 (Asia/Dubai)** by the second content run of the 2026-12-21 UTC
+day — a run that took none of cells 1 to 5. *(This line and this file's own name read **2026-12-22** until
+the 2026-12-22 cell-7 run derived them: the commit that introduced this verdict, `3cf2c2a`, reads
+**2026-12-21 22:43:22 +0400** and **2026-12-21 18:43:22 +0000**, so BOTH clocks say 12-21 and there was no
+two-clock question to get wrong. The run that wrote it went on to ship a piece at 00:00:41 +04 on 12-22,
+and this cell took that run's SHIP date for its own. **A cell's date is the date of its own commit, not the
+date of its run's last one** — which is the two-clock discipline read one level down: the operand is the
+commit, and a run that crosses midnight has more than one.)* Cell 1 was the 12-19 content run, cell 2 the first content run
 of 12-19, cell 3 the first content run of 12-20, cells 4 and 5 runs of 12-21. **2026-09-06 is satisfied with
 margin rather than exactly.**
 
