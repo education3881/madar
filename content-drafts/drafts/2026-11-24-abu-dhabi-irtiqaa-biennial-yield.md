@@ -130,12 +130,16 @@ December 2026: `web.khda.gov.ae/en/` returns 200 with 258,035 bytes direct, and 
 200 with 255,663 and 262,206 bytes after their redirects. The document KHDA serves at that origin answers
 200 at **2,511,203 bytes**, 130 pages, with a text layer that extracts clean, and it was read here in full.
 
-**What it says about the bar is not what ADEK's news page says.** The document defines a six-level scale and
-separates two of the levels the news page runs together: *"Good — Quality of performance meets the
-expectation of the UAE (This is the expected level for every school in the UAE)"* and *"Acceptable — Quality
-of performance meets the minimum level of quality required in the UAE (This is the minimum level for every
-school in the UAE)."* **Expected and minimum are two rows of that table, and ADEK's page puts Good in
-both** — *"In line with national expectations, Good is the minimum standard for every school in the UAE."*
+**What it says about the bar is not what the English face of ADEK's news page says.** The document defines a
+six-level scale — *"Inspectors will make judgements using a six-level scale"* — and gives each level a row.
+The row for **Good** reads *"Quality of performance meets the expectation of the UAE"* and carries the
+parenthetical *"(This is the expected level for every school in the UAE)."* The row for **Acceptable** reads
+*"Quality of performance meets the minimum level of quality required in the UAE"* and carries *"(This is the
+minimum level for every school in the UAE)."* Each of those four spans occurs once, and **the grade name and
+its definition are set as two cells of a row rather than joined by any punctuation**, so they are quoted here
+as the separate spans they are. **Expected and minimum are two rows of that table, and the English face of
+ADEK's page puts Good in both** — *"In line with national expectations, Good is the minimum standard for
+every school in the UAE."*
 
 **And it sets no inspection cadence at all.** Across 259,950 characters of extracted text, *biennial* occurs
 **zero** times and *every two years* **zero**; *annual* occurs **twice**, once about a school's review of
@@ -171,14 +175,29 @@ The five rows are headed differently too. The English face heads them *"Sector-w
 the Arabic heads them *«نتائج تحسن الأداء على مستوى الإمارة»* — performance **improvement** results, which
 is a claim five static counts for one year do not carry.
 
-Neither face is the translation of the other and this publication does not say which is right. What it says
-is that the same regulator, on the same page, on the same day, tells a parent reading in English and a
-parent reading in Arabic two different things about what the six names count.
+**And the two faces put Good in two different rows of the framework's own table.** The English face says
+*"In line with national expectations, Good is the minimum standard for every school in the UAE."* The Arabic
+face says *«ويُعد تصنيف «جيد» المستوى المتوقع لجميع المدارس في دولة الإمارات العربية المتحدة»* — Good is the
+**expected** level for every school. Those are the framework's two phrases, and the framework attaches them
+to two different grades: *"(This is the expected level for every school in the UAE)"* sits under **Good**,
+and *"(This is the minimum level for every school in the UAE)"* sits under **Acceptable**. **So the Arabic
+face of this page says what the framework says, and the English face moves the phrase up one row.**
+
+Counted, because a claim about a word is a claim about bytes: *minimum standard* occurs once on the English
+face and *expected level* **zero** times; on the Arabic face «المستوى المتوقع» occurs once and «الحد الأدنى»
+and «أدنى» **zero** times each. This piece's own sentence above — *the page states the bar plainly* — is
+therefore a sentence about the **English** face, and the bar a parent reads depends on which face they open.
+
+Neither face is the translation of the other and this publication does not say which is right about the
+scale. On the bar it does not have to: the framework prints both phrases and assigns them, and only one
+face matches the assignment. What this piece says is that the same regulator, on the same page, on the same
+day, tells a parent reading in English and a parent reading in Arabic two different things about what the
+six names count and about where the line sits.
 
 ### The bar, and the band with no row
 
-The page states the bar plainly: *"In line with national expectations, Good is the minimum standard for
-every school in the UAE."* Against that bar, 47 of the 204 schools in the printed rows are below it. The
+The English face of the page states the bar plainly: *"In line with national expectations, Good is the
+minimum standard for every school in the UAE."* Against that bar, 47 of the 204 schools in the printed rows are below it. The
 page attaches a consequence, and attaches it in the past tense: schools rated Acceptable or lower *"were
 subject to restrictions on capacity growth and grade expansion,"* and those restrictions *"have been lifted
 only for schools demonstrating verified improvement."* One restriction is not lifted at all: *"Schools
@@ -241,7 +260,15 @@ each tested as a literal substring of its served text with tags closed up rather
 *«ويرتكز تقييم المدارس على ستة معايير رئيسية للأداء هي: متميز، جيد جداً، جيد، مقبول، ضعيف، ضعيف جداً»* (once),
 *«وفق ستة معايير و17 مؤشراً للأداء. وتشمل هذه المعايير: إنجازات الطلبة …»* (once) and the heading of the five
 rows, *«نتائج تحسن الأداء على مستوى الإمارة»* (once). **«معايير» occurs SIX times in the Arabic face**, and
-the two referents the body reports are two of those six. **The control is reported with the finding:
+the two referents the body reports are two of those six. **AND THE BAR IS THE SHARPER OF THE TWO
+DIFFERENCES, COUNTED ON BOTH FACES AND AGAINST THE FRAMEWORK:** the Arabic face carries
+*«ويُعد تصنيف «جيد» المستوى المتوقع لجميع المدارس في دولة الإمارات العربية المتحدة»* **once**, and
+«الحد الأدنى» and «أدنى» occur **zero** times anywhere on it; the English face carries *minimum standard*
+**once** and *expected level* **zero** times; and annotation 3's framework carries both phrases once each,
+*the expected level for every school in the UAE* under **Good** and *the minimum level for every school in
+the UAE* under **Acceptable**. **Three registers, two phrases, and the two faces of one page assign them to
+two different grades.** The Arabic rendering of the English face's sentence is nowhere given in this piece,
+and the Arabic face's sentence is quoted as the Arabic it is. **The control is reported with the finding:
 `Sector-wide Performance Results` occurs ZERO times in the Arabic face**, so the two headings are two
 strings and not one string rendered twice. **And one hypothesis was checked and refuted before the
 paragraph was written, so the revision did not chase it:** the English face DOES enumerate all six graded
@@ -296,11 +323,20 @@ extracted here to **259,950 characters**. *(The character count is a property of
 recipe as well as of the document and nothing in this piece rests on it; the byte length is not, and it
 reproduces the 2026-11-25 reading exactly.)* **The address was LOCATED through a domain-restricted search
 and the register was then read in its own bytes, never cited from a result list (#41).** The spans this
-piece carries from it, each tested against that extracted text: *"Good — Quality of performance meets the
-expectation of the UAE"* with *"(This is the expected level for every school in the UAE)"*, and
-*"Acceptable — Quality of performance meets the minimum level of quality required in the UAE"* with *"(This
-is the minimum level for every school in the UAE)"* — each once, and both inside the document's own
-six-level table introduced by *"Inspectors will make judgements using a six-level scale."*
+piece carries from it, **each tested against that extracted text as a separate span, which is a correction
+of this revision's own first draft**: *"Quality of performance meets the expectation of the UAE"*,
+*"(This is the expected level for every school in the UAE)"*, *"Quality of performance meets the minimum
+level of quality required in the UAE"* and *"(This is the minimum level for every school in the UAE)"* —
+**each once** — inside the document's own six-level table, introduced by *"Inspectors will make judgements
+using a six-level scale"* (once). **THE GRADE NAME AND ITS DEFINITION ARE NOT QUOTED AS ONE SPAN, AND THE
+REASON IS MEASURED: the string `Good — Quality` occurs ZERO times in this document, and the document contains
+ZERO em dashes anywhere in 259,950 characters.** Its table sets the grade name and the definition as two
+cells, which the text layer serves as `GoodQuality of performance meets the expectation` — so a span reading
+*"Good — Quality of performance meets the expectation of the UAE"* is a concatenation with a separator this
+desk supplied. **It stood in this revision's first draft, in both editions, and it came from this operation's
+own cell-3 verdict, which writes it that way** — the second span in one revision recovered from our own
+verdict rather than from the register, after the apostrophe in annotation 1. *A quotation mark around a
+concatenation is a quotation mark around text nobody wrote.*
 **THE ABSENCES IN THIS DOCUMENT ARE COUNTED AND THE COUNTS ARE THE EVIDENCE FOR THIS PIECE'S SENTENCE ABOUT
 THEM:** *biennial* **0**, *every two years* **0**, *annual* **2** — one about a school's own annual review of
 its curriculum and one about health and safety procedures being reviewed at least annually, neither about
