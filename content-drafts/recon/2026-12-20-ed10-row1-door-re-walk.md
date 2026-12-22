@@ -40,6 +40,21 @@ References. It is the ADEK Quality Assurance Policy and it is not an error page.
 Read three times at this desk two seconds apart: **288,836 bytes on all three, one sha256
 (`c57538c2…`).** So it is stable *today* and the disagreement is with the *record*, not between readings.
 
+> **RESOLVED 2026-12-22 BY THE SECOND CONTENT RUN, AND THE ANSWER IS IN THIS PARAGRAPH'S OWN FOURTH
+> SENTENCE.** The document read above **is** the ADEK Quality Assurance Policy, as that sentence says, and
+> **288,836 is the byte length the 2026-11-25 verdict's own table records for the ADEK policy, reproduced to
+> the digit.** The 2,511,203 belongs to a different address that this walk never fetched:
+> `web.khda.gov.ae/getattachment/…KHDAINSPECTIONFRAMEWORKEN.pdf.aspx`, which answered **200 at 2,511,203
+> bytes, `%PDF-1.5`, 130 `/Type /Page` objects, sha256 `687bee04…`** on 2026-12-22, reproducing the 11-25
+> reading exactly. Both were fetched and parsed side by side at that desk, and the policy returned
+> **`%PDF-1.6`, 12 pages, 288,836 bytes, sha256 `c57538c2…`** — the same sha this walk recorded. **So both
+> figures reproduce and neither document moved; the comparison was between one document's bytes and the
+> other's record.** The prohibition below is lifted on its own stated condition, which was met: the document
+> was re-read and which document it is was stated. *The heading of this section says "The framework PDF" and
+> its fourth sentence says "It is the ADEK Quality Assurance Policy", and the run that acted on this
+> paragraph acted on the heading — #135's shape with no gate in it, one paragraph holding two statements,
+> each internally tidy, that identify two different documents.*
+
 **The cause is UNRESOLVED and is recorded as unresolved.** It could be a replaced document, a differently
 served variant, or an error in the 11-25 reading, and nothing available from this desk adjudicates between
 them. **What follows for the run that resumes the row: the 2,511,203 may not be quoted, in the brief, the
