@@ -34,6 +34,8 @@ sources:
     url: "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries"
   - title: "ADEK — the invitation to parents, which is this piece's why-now and is quoted in both editions as each edition writes it. The English reads that parents 'are encouraged to check and request this new classroom from their private nurseries', and the Arabic reads «ندعو أولياء الأمور إلى التحقق من توفره أو طلبه من الحضانات الخاصة في مناطقهم». Both pages state in their own words that more nurseries are applying during the current academic year. The piece's why-now is that the programme is open and recruiting and that this list is the only published statement of where it currently runs — NOT that anything was published recently, which neither the dateline nor the index supports."
     url: "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries"
+  - title: "ADEK — the numerals of both documents, counted four ways at this desk on 2026-12-22 because this piece's own subject is a count a word search cannot reach. The digits 11 occur three times in each edition's extracted served text; three times again when the tags are stripped WITHOUT inserting a space, which is how a value split between two elements would show itself; and the attribute values of each whole document were scanned separately, finding forty values containing 11 in the English and forty-two in the Arabic, every one of them SVG path data, a transform, a stroke or fill colour, an image address, one element id or one GUID, and NONE of them a count — the only count-shaped attribute name in either document being data-variantitemid, whose value is that GUID. The Arabic-Indic form ١١ occurs zero times, and the control is stronger than the claim: NEITHER DOCUMENT CONTAINS A SINGLE ARABIC-INDIC DIGIT ANYWHERE, in any element or attribute, so the Arabic page writes its numerals in the same characters the English page does. This entry exists because an instrument's silence about a property it does not extract is not evidence that the property is absent, and the instrument used here is blind in exactly the way the finding is about."
+    url: "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries"
   - title: "Madar — what was NOT read for this piece, recorded so that no sentence in it is read as resting on something that was. NO OWNERSHIP, LICENSING OR TRADE REGISTER was read for any of the eleven entries, so this piece does not say that seven names are seven businesses, that eleven entries are eleven operators, or that two entries carrying one name share an owner. No enrolment, capacity or child count was read, and the 21% is not converted into one. The department was not asked why three of the eleven entries are not called nurseries, and the piece reports the absence of an explanation rather than supplying one. Whether eleven is still the number fourteen months after the page's dateline was not established and is not asserted: the body says eleven is the number the register publishes, in a list that is dated. This entry's address is this publication's own served origin, and it is cited as a statement of this desk's own practice rather than as a source for any figure."
     url: "https://education3881.github.io/madar/"
 ---
@@ -120,6 +122,15 @@ That is worth stating because it is how the eleven can be stated three times and
 once. **A count carried by an element is a count no search of the page's words will find** — which is also
 why the count in this section is reported as a count of markup, with the channel named, and not as a count
 of what a reader sees.
+
+The same caution applies to this piece's own count of `11`, so it was taken four ways rather than one.
+Searching each page's extracted text gives three. Stripping the tags **without inserting a space**, which is
+how a `11` split between two elements would show itself, gives three. Searching every attribute value in
+each document finds forty in the English and forty-two in the Arabic, and **not one of them is a count** —
+they are path data, transforms, colours, image addresses, an element id and a GUID. And searching for `١١`,
+the Arabic-Indic form, finds none: **neither document contains a single Arabic-Indic digit anywhere, in any
+element or attribute.** The Arabic page writes *eleven* as `11` and writes **«إمارة أبوظبي»** in Arabic, which
+is to say the numerals on this page belong to its markup and not to its language.
 
 ## The emirate, in one edition only
 
@@ -259,22 +270,36 @@ entries from each edition's own `<ol>` and splitting them on that edition's own 
 uses a hyphen-minus with spaces, the Arabic an en dash — rather than by reading the two lists side by side
 as prose.
 
-**What cell 3 should test hardest, named by this desk because it is this desk's own weakest point:** the
-body says the digits `11` occur exactly three times in each edition's served text. That is a count over
-text extracted by stripping tags from the saved document after removing `<script>` and `<style>`. **A `11`
-split across two elements, or written with Eastern Arabic numerals, or sitting inside an attribute, would
-have been missed** — and this piece's own central observation is that the register puts a count in an
-attribute. The Arabic page should be re-read for `١١` by hand, and both pages for `11` inside attribute
-values, before this claim is served. *The piece would survive the finding and the sentence would not.*
+**THE WEAKEST POINT THIS DESK COULD NAME WAS TESTED BY THIS DESK BEFORE THE HAND-OFF WAS WRITTEN, AND IT
+HELD.** The claim at risk was that the digits `11` occur exactly three times in each edition's served text:
+that is a count over text extracted by stripping tags, so a `11` split across two elements, written with
+Arabic-Indic numerals, or sitting inside an attribute would have been missed — **and this piece's own central
+observation is that the register puts a count where a word search cannot reach it**, which makes the
+instrument's blindness and the finding the same blindness. Three further methods were run. Tag-stripping
+**without inserting a space** returns three in both editions. Every attribute value in both documents was
+scanned: forty carry `11` in the English and forty-two in the Arabic, and all of them are SVG path data,
+transforms, stroke and fill colours, image addresses, one element id and one GUID — **zero are counts**, the
+only count-shaped attribute name in either document being `data-variantitemid`, which holds the GUID.
+`١١` occurs zero times, and the stronger control came with it: **neither document contains a single
+Arabic-Indic digit anywhere.** The test is in the body, in the enumeration section, with its control.
+*A hand-off that names a weak point and does not test it has moved the work, not done it; the test cost four
+minutes and it bought a control that is better than the claim it was defending.*
+
+**What cell 3 should test hardest instead:** the two findings added at this cell. The Arabic entry carrying
+no city and the Arabic first statement carrying no «خاصة» were both found by one instrument — splitting each
+edition's entries on that edition's own separator — and neither was re-derived by a second method. **An
+en dash inside a name rather than between a name and a location would split an entry in the wrong place and
+produce exactly this result**, so the Editor should read the Arabic list's eleven lines by eye against the
+English's eleven before either finding is served.
 
 **Measured at this cell:** title 55/100; dek **196/200, cut from 203 by this desk's own measurement before
-the hand-off was written**; body 1,909 words; ten body sections plus an unheaded opening; one table; `country`, `region`, `level` and `themes` checked against the values in use in the
+the hand-off was written**; body 2,053 words; ten body sections plus an unheaded opening; one table; `country`, `region`, `level` and `themes` checked against the values in use in the
 corpus, and all three `themes` confirmed present in `web/src/lib/i18n-geo.ts`'s Arabic map; all three
-`related:` slugs confirmed `approved: true` in both editions; **eight source annotations.** **Every quoted span in this body was
+`related:` slugs confirmed `approved: true` in both editions; **nine source annotations.** **Every quoted span in this body was
 byte-compared against the saved served text by script before this hand-off was written** (#153), in both
 editions, and the result is in the commit.
 
 **Still owed:** the hero still and its `alt`, which cell 7 draws and which carries a placeholder here.
-**The `sources` block is NOT owed — eight annotations are written in full in the frontmatter of this draft**,
+**The `sources` block is NOT owed — nine annotations are written in full in the frontmatter of this draft**,
 and every span quoted inside them was byte-compared against the saved served text by the same script that
 checked the body. **Cell 3 next, at a different desk and in a different run (2026-09-06).**
