@@ -99,9 +99,9 @@ parent has to take on trust from a sector total; by policy, it is on their own s
 publication of ratings is weaker and is written as a right rather than a duty: *"ADEK reserves the right to
 publish inspection ratings and/or reports on its website and other relevant government websites."*
 
-The second is the shape of the number before it becomes public. A school *"shall receive a draft inspection
-report after inspections to check for factual inaccuracies,"* and then receives the finalised report and
-*"ha[s] 10 working days to appeal the result."* A published distribution is therefore a post-appeal
+The second is the shape of the number before it becomes public. Schools *"shall receive a draft inspection
+report after inspections to check for factual inaccuracies,"* then receive the finalised report and
+*"have 10 working days to appeal the result."* A published distribution is therefore a post-appeal
 artefact. That is ordinary administrative practice and it is worth a reader knowing, because it is one more
 reason a year's figures are not a photograph of a year.
 
@@ -123,10 +123,57 @@ instruments under which inspectors apply it — *"Law No. 9 of 2018 Establishing
 and Knowledge and Federal Decree-Law No. (18) of 2020 on Private Education and its amendments."*
 
 Unified across the authorities that wrote it is a different claim from national, and it is the one the
-register supports. The framework's own document is published by KHDA, and KHDA's origin answers every
-client this publication owns with a 200 and a 954-byte block page, measured on 2026-11-22. We have not read
-the framework itself. We have read the policy that cites it, defines it and dates it, which is the nearest
-first-party register available from here, and that is the limit of what this piece claims about it.
+register supports.
+
+The framework's own document is published by KHDA, and **KHDA's origin answers this runner.** Read on 22
+December 2026: `web.khda.gov.ae/en/` returns 200 with 258,035 bytes direct, and the two apex forms return
+200 with 255,663 and 262,206 bytes after their redirects. The document KHDA serves at that origin answers
+200 at **2,511,203 bytes**, 130 pages, with a text layer that extracts clean, and it was read here in full.
+
+**What it says about the bar is not what ADEK's news page says.** The document defines a six-level scale and
+separates two of the levels the news page runs together: *"Good — Quality of performance meets the
+expectation of the UAE (This is the expected level for every school in the UAE)"* and *"Acceptable — Quality
+of performance meets the minimum level of quality required in the UAE (This is the minimum level for every
+school in the UAE)."* **Expected and minimum are two rows of that table, and ADEK's page puts Good in
+both** — *"In line with national expectations, Good is the minimum standard for every school in the UAE."*
+
+**And it sets no inspection cadence at all.** Across 259,950 characters of extracted text, *biennial* occurs
+**zero** times and *every two years* **zero**; *annual* occurs **twice**, once about a school's review of
+its own curriculum and once about health and safety procedures, neither about how often a school is
+inspected. So *biennially* is ADEK's own word.
+
+**What is not established is whether this is the document ADEK's 2025 page means, and this piece does not
+treat it as that document.** Its own title page reads *United Arab Emirates School Inspection Framework*;
+the word **unified** occurs **zero** times in it; it carries no edition statement and no publication year —
+the strings `2015`, `2016`, `2017` and `2018` each occur zero times, as do *edition* and *version*. The only
+date recoverable from it is its own production stamp, `D:20170111115432+04'00'`, which the file's metadata
+gives as 11 January 2017 at 11:54 and which is a property of the document rather than of its filename.
+**So the two sentences above are reported as what the document KHDA serves says, and not as what the UAE
+Unified School Inspection Framework says**, because nothing read here shows those to be one instrument.
+
+*This paragraph replaces one that said KHDA's origin answers every client this publication owns with a
+954-byte block page. That measurement was taken on 22 November 2026 and was true then; the block lifted
+within three days and had not returned a month later. A park's reason has a shelf life and the park does not
+inherit it, which is a rule this piece's own recon wrote and gave no date.*
+
+### Two faces of one page
+
+The regulator publishes this page in English and in Arabic, and the two faces do not draw the same line
+between the grades and the standards. The English face keeps them apart: a **6-point scale** for the
+grades, **six core standards** for the graded domains, and it enumerates all six domains — *"These
+standards are: Students' achievement … Leadership and management."* The Arabic face calls both of them
+**معايير**. It introduces the grades as *«ويرتكز تقييم المدارس على ستة معايير رئيسية للأداء هي: متميز،
+جيد جداً، جيد، مقبول، ضعيف، ضعيف جداً»* and the domains as *«وفق ستة معايير و17 مؤشراً للأداء. وتشمل هذه
+المعايير: إنجازات الطلبة …»*, and it distinguishes the two nowhere. **An Arabic reader meets *six معايير*
+twice, with two different referents.**
+
+The five rows are headed differently too. The English face heads them *"Sector-wide Performance Results"*;
+the Arabic heads them *«نتائج تحسن الأداء على مستوى الإمارة»* — performance **improvement** results, which
+is a claim five static counts for one year do not carry.
+
+Neither face is the translation of the other and this publication does not say which is right. What it says
+is that the same regulator, on the same page, on the same day, tells a parent reading in English and a
+parent reading in Arabic two different things about what the six names count.
 
 ### The bar, and the band with no row
 
@@ -175,11 +222,33 @@ improvement"*; *"Schools remain restricted from enrolling new Emirati students u
 requirements are met"*; and *"operating under the UAE Unified School Inspection Framework, remains the core
 regulatory tool to drive school improvement."* **The apostrophe in this register's "Irtiqa'a" is U+2019**
 and is reproduced as U+0027 in this draft's prose for the house's ASCII body convention, which is a
-transcription choice and is recorded here because a quotation is a claim about bytes (#153, #150).
+transcription choice and is recorded here because a quotation is a claim about bytes (#153, #150). **THE
+SAME DECLARATION COVERS A SECOND SPAN ADDED AT THE REVISION, AND IT WAS ADDED BECAUSE THE SPAN FAILED ITS
+OWN CHECK FIRST:** the register writes *"These standards are: Students’ achievement"* with U+2019, and the
+revision's first draft of that sentence carried U+0027 — zero occurrences against the register's one. **The
+character was folded not by this desk's reading instrument but by this operation's own cell-3 verdict**,
+which quotes the span with a straight apostrophe and from which the revision copied it. *A quotation
+recovered from our own verdict is a quotation recovered from a summary, and #41 forbids that for somebody
+else's register in exactly these words.* Verified against the live bytes on 2026-12-22, 128,722 again,
+byte-for-byte with the 2026-11-24 and 2026-11-25 readings.
 **204 is NOT in this register.** It is the sum of the five printed rows, computed by this publication, and
 the body says so where it appears. **No percentage of 204 is written anywhere in this piece**, because
 whether 204 is the population is owed read 3 and is open (guardrail 3, #111).
+**THE ARABIC FACE OF THIS SAME PAGE IS NOW LEANED ON AND IS CITED AS ITS OWN SURFACE**, read in served text
+at this desk on 2026-12-22: http 200, **132,501 bytes**, reproducing the 2026-11-22 and 2026-11-25 readings
+byte-for-byte, against the English face's 128,722 on the same day. The spans this piece carries from it,
+each tested as a literal substring of its served text with tags closed up rather than space-separated:
+*«ويرتكز تقييم المدارس على ستة معايير رئيسية للأداء هي: متميز، جيد جداً، جيد، مقبول، ضعيف، ضعيف جداً»* (once),
+*«وفق ستة معايير و17 مؤشراً للأداء. وتشمل هذه المعايير: إنجازات الطلبة …»* (once) and the heading of the five
+rows, *«نتائج تحسن الأداء على مستوى الإمارة»* (once). **«معايير» occurs SIX times in the Arabic face**, and
+the two referents the body reports are two of those six. **The control is reported with the finding:
+`Sector-wide Performance Results` occurs ZERO times in the Arabic face**, so the two headings are two
+strings and not one string rendered twice. **And one hypothesis was checked and refuted before the
+paragraph was written, so the revision did not chase it:** the English face DOES enumerate all six graded
+domains, *"These standards are: Students’ achievement … Leadership and management"*, once — the two faces
+agree there, and the difference the body reports is only the word each uses for the two kinds of six.
 `https://www.adek.gov.ae/Media-Centre/News/Strengthening-Parent-Confidence-in-Quality-Education`
+`https://www.adek.gov.ae/ar-AE/Media-Centre/News/Strengthening-Parent-Confidence-in-Quality-Education`
 
 **2. ADEK — *School Policy on Quality Assurance*, version 1.1, served as a PDF from ADEK's own origin.**
 Read in served text by the Researcher on 2026-11-23 (owed read 1) and **re-opened independently by the
@@ -219,19 +288,49 @@ to a damaged text. The letters were never damaged. The addendum's diagnosis is c
 annotation, which is the served half — see today's ruling.)*
 `https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Policies/School-Policies/Teaching-and-Learning/ADEK_S_Quality-Assurance-Policy_EN.pdf`
 
-**3. Madār — *Seventeen years of one regulator's own verdicts*, published 2026-11-09.** The piece whose
+**3. KHDA — *United Arab Emirates School Inspection Framework*, served as a PDF from KHDA's own origin,
+and READ HERE AT THE REVISION BECAUSE THE ACCESS FAILURE THAT PARKED IT HAS LIFTED.** Read in its own served
+bytes on 2026-12-22 (Asia/Dubai) direct from this runner with a browser-shaped user agent, no archive and no
+third-party summary in the loop: **http 200, 2,511,203 bytes, application/pdf, 130 pages**, text layer
+extracted here to **259,950 characters**. *(The character count is a property of this desk's extraction
+recipe as well as of the document and nothing in this piece rests on it; the byte length is not, and it
+reproduces the 2026-11-25 reading exactly.)* **The address was LOCATED through a domain-restricted search
+and the register was then read in its own bytes, never cited from a result list (#41).** The spans this
+piece carries from it, each tested against that extracted text: *"Good — Quality of performance meets the
+expectation of the UAE"* with *"(This is the expected level for every school in the UAE)"*, and
+*"Acceptable — Quality of performance meets the minimum level of quality required in the UAE"* with *"(This
+is the minimum level for every school in the UAE)"* — each once, and both inside the document's own
+six-level table introduced by *"Inspectors will make judgements using a six-level scale."*
+**THE ABSENCES IN THIS DOCUMENT ARE COUNTED AND THE COUNTS ARE THE EVIDENCE FOR THIS PIECE'S SENTENCE ABOUT
+THEM:** *biennial* **0**, *every two years* **0**, *annual* **2** — one about a school's own annual review of
+its curriculum and one about health and safety procedures being reviewed at least annually, neither about
+inspection frequency, both read in full before the absence was reported. **AND THE EDITION OF THIS DOCUMENT
+IS NOT ESTABLISHED, WHICH IS WHY THIS PIECE REPORTS IT AS *the document KHDA serves* AND NEVER AS *the UAE
+Unified School Inspection Framework*:** its title page reads *United Arab Emirates School Inspection
+Framework*; **unified** occurs **0** times; *edition* and *version* occur **0** times each; and the strings
+`2015`, `2016`, `2017` and `2018` occur **0** times each, so the text layer carries no year at all. **The
+only date recoverable from the document is its own production stamp in the file's metadata dictionary,
+`/CreationDate D:20170111115432+04'00'`, which is 11 January 2017 at 11:54:32 +04** — a property of the
+document, unlike the `20170112135640` in its filename, which is an upload timestamp. The embedded
+`xmp:CreateDate` values of 2015-06-02 and 2015-06-30 belong to placed artwork and not to the document.
+**Nothing read here shows this and the instrument ADEK's 2025 page cites to be one document, and nothing
+read here shows they are two.** Every finding above is stated of the file at the address below and of
+nothing else.
+`https://web.khda.gov.ae/getattachment/25c64451-95ea-43c6-b6c3-6942eb7d7182/20170112135640_KHDAINSPECTIONFRAMEWORKEN.pdf.aspx`
+
+**4. Madār — *Seventeen years of one regulator's own verdicts*, published 2026-11-09.** The piece whose
 closing question this one takes in a new unit. Cross-link rail.
 `https://education3881.github.io/madar/articles/2026-10-23-bahrain-bqa-five-cycles/`
 
-**4. Madār — *Bahrain grades its schools, by name, in public*, 2026-05-26.** The first
+**5. Madār — *Bahrain grades its schools, by name, in public*, 2026-05-26.** The first
 published-distribution piece in this corpus. Cross-link rail.
 `https://education3881.github.io/madar/articles/2026-05-26-bahrain-bqa-public-grades/`
 
-**5. Madār — *The cohort that was frozen by rule*, published 2026-11-12.** The same question asked in the
+**6. Madār — *The cohort that was frozen by rule*, published 2026-11-12.** The same question asked in the
 scale's unit rather than the cadence's. Cross-link rail.
 `https://education3881.github.io/madar/articles/2026-11-12-england-ofsted-exempt-cohort/`
 
-**6. Madār — *Oman publishes school performance ratings*, 2026-06-20.** A second Gulf regulator publishing
+**7. Madār — *Oman publishes school performance ratings*, 2026-06-20.** A second Gulf regulator publishing
 school ratings. **Carried as a rail only.** The brief asked the drafter to check whether Oman's bands are
 the same set before claiming any of them are; that check has not been made against Oman's own register in
 served text, so **this piece makes no claim at all about Oman's bands**, and the rail is a rail rather than
@@ -258,7 +357,8 @@ publication worse, which is what item 158's own row asks the Editor not to do.
 ## Hand-off lines — the draft cannot reach the Editor without these
 
 - `dek: 187/200 · title: 47/100` (code points, tashkeel +1 each; counted at compose, 2026-07-27).
-- `annotation == sentence`: **6 of 6 sources.** Every hedge the body leans on is the register's own word and
+- `annotation == sentence`: **7 of 7 sources** — six at the draft and a seventh added at the revision, the
+  KHDA framework, whose every quoted span and every counted absence was read off its own bytes at this desk. Every hedge the body leans on is the register's own word and
   appears in the sentence that uses it — *typical*, *reserves the right*, *at its discretion*, *latest
   results*, *in one academic year*, *verified improvement*, *until further regulatory requirements are met*,
   *reserves the right to publish*. No hedge was recovered from the annotation; every one was read off the
@@ -267,16 +367,23 @@ publication worse, which is what item 158's own row asks the Editor not to do.
   named in the body, so no determination was made (#86).
 - `acronyms expanded in the body: 4, each expanded in sources[]: ☑` — **ADEK**, **KHDA**, **ACTVET** and
   **MoE**, all four expanded in annotation 2 in the register's own words, from the reference entry that
-  prints them. *Irtiqa'a* is a programme name and not an acronym; **UAE** is carried unexpanded as a
+  prints them — and **KHDA is now expanded in annotation 3's own register as well**, which adds a second
+  evidencing entry for one acronym and removes none. *Irtiqa'a* is a programme name and not an acronym; **UAE** is carried unexpanded as a
   country name. **No acronym is expanded in the body that annotation 2 does not expand** (#101).
 - `editorial futures: 0, each attributed to a dated register: ☑ (vacuously)`. The piece writes no sentence
   whose verb points past its own publication. The two forward-looking clauses in the registers are quoted
   in the register's own tense and attributed — *until further regulatory requirements are met* is the
   page's, and *reserves the right* is the policy's standing permission rather than a prediction (#117).
-- `quoted spans byte-compared against the register: 25 of 25`, both registers re-fetched to disk on
+- `quoted spans byte-compared against the register: 25 of 25, normalisations declared: PDF spacing 15,
+  terminal punctuation 6, sentence-initial case 3, words changed 0`. Both registers re-fetched to disk on
   2026-11-24 before any sentence was written, and the comparison run by script over every `*"..."*` span in
-  the body rather than read by eye (#153). **One of the 25 matched only after the PDF's own string escapes
-  were decoded** — see annotation 2.
+  the body rather than read by eye (#153). **A bare integer here is not a measurement**: the first three
+  normalisations are invisible to a reader and legitimate, and only the fourth changes what the register is
+  reported to have said, so a count that folds it in cannot see the one difference this publication cares
+  about. **The last figure is the one that has to be zero, and it is zero only after this revision** — the
+  Editor's independent run returned 24 of 25 against this line's earlier bare `25 of 25`, the one span being
+  the policy's *"have 10 working days to appeal the result"*, which the body had printed as `ha[s]` to fit a
+  singular host sentence. The host sentence is now plural and the register's own verb stands.
 - **Prohibitions from the 2026-11-23 recon addendum, each honoured and checkable:** *biennially* appears
   once, inside a quotation, in the same paragraph as the policy's *typical*, both attributed · no visit type
   is called an inspection · *national* appears only inside the register's own quoted phrase *"in line with
