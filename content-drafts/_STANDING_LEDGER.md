@@ -1326,15 +1326,22 @@ held exactly eight when the window opened. **AND THE BOARD IS NOW NINE, WHICH IS
 EDITION HAS HAD, bought on 2026-12-21 by the DAILY run taking row 9 from 5 of 8 to 7 of 8 rather than by
 finding a spare.** **THE COUNT OF SHIPPED ROWS, OF HELD ROWS AND OF EACH ROW'S CELL IS IN THIS SECTION'S OWN NUMBERED TABLE AND
 THIS SENTENCE NAMES NONE OF THEM.** What belongs here is the judgment no table can hold, and as of the
-2026-12-22 morning content run it is this: **A MARGIN THAT IS ALSO A BLOCKED ROW IS NOT A MARGIN.** The board
-reads as one row deeper than the calendar needs, and the spare row is row 5 — which `qa_annotation_figures`
-cannot flip, because the gate's `in_body` test is a literal substring match that cannot read the
-Arabic-Indic digits row 5's own Arabic body prints, and the repair belongs to the run that owns quality.
-**So the flippable board and the remaining days were LEVEL, at zero slack, on a day whose floor was already
-met and served** — which is why the 2026-12-22 morning run commissioned row 10 instead of shipping a
-redundant second piece and leaving a day nothing could reach. *A row counted as margin because it stands at
-7 of 8 is counted wrong if a gate will refuse its flip: the operand that buys slack is not the CELL, it is
-whether the flip can pass.* *(This clause read `THREE are shipped and SIX stand at 7 of 8 against the
+2026-12-22 DAILY run it is this: **A MARGIN THAT IS ALSO A BLOCKED ROW IS NOT A MARGIN — AND THE SAME DAY
+THAT WROTE THAT SENTENCE UNBLOCKED THE ROW, SO THE EDITION'S MARGIN IS NOW REAL FOR THE FIRST TIME.** The
+morning content run found row 5 unflippable, measured why, refused to pay the bill for the right reason and
+raised it as standing-queue item 211 naming the owner; **the daily run of the same Dubai day closed it at
+zero days.** `qa_annotation_figures`'s `in_body` test now folds Arabic-Indic and extended Arabic-Indic
+digits and both Arabic separators on either side of the comparison, monotone by construction, proved with a
+control green either side and three bites, and **the full build is exit 0 on all forty gates at sitemap
+254.** Seven of row 5's nine quantities are seen because the fold reads its numerals; the other two are a
+citation of this publication's own ruling 28b and carry a register row saying so. **So the flippable board
+is six rows against five remaining days with ONE row of real margin, where it was level at zero this
+morning.** *A row counted as margin because it stands at 7 of 8 is counted wrong if a gate will refuse its
+flip: the operand that buys slack is not the CELL, it is whether the flip can pass — and the cheapest way to
+buy a day of slack this week turned out to be a thirty-line fold in an assertion, not a commission.*
+**AND THE SUPERSEDED HALF OF THE MORNING'S JUDGMENT STANDS AS WRITTEN**: with the board level at zero when it
+opened, commissioning row 10 rather than shipping a redundant second piece on a covered day was right on the
+arithmetic it had, and it is the reason the board is ten rows deep rather than nine today. *(This clause read `THREE are shipped and SIX stand at 7 of 8 against the
 window's FIVE remaining days — 23 to 27 December — so the margin is still exactly one row, and the ship
 that spent a row bought a day with it` until the 2026-12-22 morning content run, and the superseded reading
 is correct as history and was correct on its own arithmetic. **What it did not carry is that its one row of
@@ -1377,10 +1384,17 @@ operation has: **assigning the remaining days and proving tomorrow's flip before
 | **2026-12-26** | 7 | `2026-12-15-alwaleed-mustaqbal-four-totals` | **+6** |
 | **2026-12-27** | 8 | `2026-12-19-luminos-sixty-two-counters-none-in-the-text` | **+6** |
 
-**Five rows for five days with ZERO slack, which is why row 5 is not in the table and row 10 is not either.**
-Row 5 (`dubai-cares-framework-only-one-is-searchable`) stands at 7 of 8 and **cannot be flipped at all** until
-`qa_annotation_figures` learns to read Arabic-Indic digits — so the board's apparent margin of one row IS the
-blocked row, and the effective margin was zero when this run opened. **Row 10 is the margin being built**, and
+**Five rows for five days, which is why row 5 was not in the table and row 10 is not either — AND ROW 5 IS NO
+LONGER THE REASON, BECAUSE THE SAME DUBAI DAY UNBLOCKED IT.** The assignment above is NOT re-decided and needs
+no re-deciding: five named rows still cover the five named days, in the order age gave them, and nothing in
+this table moves. **What changed is behind it.** Row 5
+(`2026-12-14-dubai-cares-framework-only-one-is-searchable`) stands at 7 of 8 and **could not be flipped at
+all** until `qa_annotation_figures` learned to read Arabic-Indic digits — so the board's apparent margin of
+one row WAS the blocked row and the effective margin was zero when the morning run opened. **The 2026-12-22
+DAILY run closed that gate's blindness as standing-queue item 211, at zero days, proved both ways, with the
+full build exit 0 on all forty gates — so row 5 is flippable and is now this edition's SPARE rather than its
+shortfall.** *The assignment holds and the slack behind it is real: a sixth flippable row against five
+assigned days is the first margin this edition has had that a gate will not refuse.* **Row 10 is the margin being built**, and
 **its own numbered row above carries which cells it owes, because this sentence named one and went stale in
 four hours**: the 2026-12-22 DAILY run closed its cell 6 the same Dubai day the morning run commissioned it,
 PASS with three repairs, so what the prose owes here is the judgment and not the cell. *(It read `at 5 of 8
@@ -1546,7 +1560,7 @@ rows costs the same as asking for one.*
 | row | `qa_annotation_figures` | `qa_claim_registers --check` | `qa_citation_identity --check` | page cost, re-derived at corpus 83 |
 |---|---|---|---|---|
 | 4 `education-above-all-five-figures-two-clocks` | **nothing owed** | CLEAN | CLEAN | **+2** |
-| 5 `dubai-cares-framework-only-one-is-searchable` | **NINE QUANTITIES, ALL `[ar]` — AND THE PIECE IS NOT AT FAULT. SEE BELOW** | CLEAN | CLEAN | **+2** |
+| 5 `dubai-cares-framework-only-one-is-searchable` | **NOTHING OWED AS OF 2026-12-22, and the row's own history is the reason: nine quantities, all `[ar]`, with the PIECE NOT AT FAULT — seven are now read by the gate's numeral fold and two are paid by one register row. SEE BELOW** | CLEAN | CLEAN | **+2** |
 | 6 `fe-y-alegria-twenty-three-three-ways` | **nothing owed** | CLEAN | CLEAN | **+2, NOT +4** — row 1 took the Colombia crossing on 12-21 |
 | 7 `alwaleed-mustaqbal-four-totals` | **nothing owed** | CLEAN | CLEAN | **+6** — creates `country/Saudi Arabia` (1 → 2) and `country/Yemen` |
 | 8 `luminos-sixty-two-counters-none-in-the-text` | **nothing owed** | CLEAN | CLEAN | **+6** — creates `country/Ghana` and `country/United States` (1 → 2) |
@@ -1559,7 +1573,32 @@ contested one crossing. **And no topic crosses either bar this week in either di
 sits at 7 against a ceiling of 42, and `access` (56) and `government-led programs` (74) are above the
 ceiling now and were before, so nothing is gained and nothing is deleted.
 
-#### ROW 5's NINE: THE FIGURES **ARE** PRINTED IN ITS OWN BODY, AND THE GATE CANNOT SEE THEM BECAUSE THE BODY IS WRITTEN IN ARABIC-INDIC DIGITS
+#### ROW 5's NINE: **RESOLVED 2026-12-22 BY THE DAILY RUN — SEVEN WERE PRINTED IN ITS OWN BODY AND THE GATE NOW READS THEM, AND THE OTHER TWO WERE NOT AND ARE PAID**
+
+**THE ROW IS FLIPPABLE. Standing-queue item 211 was closed at zero days by the daily run of the same Dubai day
+that raised it**, and the record of the repair is `agents/logs/qa-2026-12-22.md` sections 2 and 3. The fold
+translates Arabic-Indic `U+0660`-`U+0669`, extended Arabic-Indic `U+06F0`-`U+06F9`, `U+066C` and `U+066B` on
+**both** sides of the `in_body` comparison; it is monotone by construction, so nothing that satisfied the gate
+before can fail it now; it was proved with a control green either side and three bites, one of them for the
+extended block that had been folded on reasoning alone; and the full build is **exit 0 on all forty gates at
+sitemap 254**.
+
+**AND THE ITEM PREDICTED SEVEN GENUINE FAILURES AND THE GATE NOW CLEARS NINE, WHICH IS A DIFFERENCE THAT HAD
+TO BE RUN DOWN RATHER THAN BANKED.** Seven are satisfied for the right reason. **The remaining two — the pair
+of `28` this section below correctly calls the only genuine annotation-only quantities — are satisfied only
+because `28` sits inside «٣٢٨»**, a different number in the same body: `in_body` has no digit boundary and
+never had one, and the numeral blindness had been MASKING that in Arabic bodies. **Both are «الحكم 28ب», a
+citation of this publication's own ruling 28b**, so they are paid with ONE register row of disposition
+**NOT A QUANTITY** — licence a3's class from 2026-10-27, arriving in Arabic for the first time, which is why
+licences (c) and (d) are blind to it. *The row is written rather than left to the gate's own green light,
+because after the fold the gate reports those two as printed in their own body and they are not.* The
+boundary itself is priced at **747 of 6,231 satisfactions across 73 of 83 served pieces, 736 of them owing a
+provenance row** — raised as standing-queue item **212** and deliberately not fixed, because unlike the fold
+it is not monotone and nothing served is wrong.
+
+**The superseded record of the blockage follows and is correct as the measurement that earned the repair.**
+
+#### ROW 5's NINE, AS MEASURED 2026-12-22 BY THE MORNING CONTENT RUN: THE FIGURES **ARE** PRINTED IN ITS OWN BODY, AND THE GATE CANNOT SEE THEM BECAUSE THE BODY IS WRITTEN IN ARABIC-INDIC DIGITS
 
 `qa_annotation_figures` fails nine quantities in row 5's **Arabic** annotation — `182,756`, `729,158`,
 `227`, `182`, `82`, `65`, `147` and `28` twice — as *neither printed in their own body nor recorded in the
