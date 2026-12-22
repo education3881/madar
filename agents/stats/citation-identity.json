@@ -23739,6 +23739,66 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.unrwa.org/activity/education-gaza-strip",
+   "pieces": [
+    "2026-12-22-unrwa-one-total-stated-twice:en",
+    "2026-12-22-unrwa-one-total-stated-twice:ar"
+   ],
+   "observed": "2026-12-22",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
+  },
+  {
+   "url": "https://www.unrwa.org/ar/activity/altlym-fy-swrya",
+   "pieces": [
+    "2026-12-22-unrwa-one-total-stated-twice:en",
+    "2026-12-22-unrwa-one-total-stated-twice:ar"
+   ],
+   "observed": "2026-12-22",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
+  },
+  {
+   "url": "https://www.unrwa.org/ar/what-we-do/key-areas-of-work/education",
+   "pieces": [
+    "2026-12-22-unrwa-one-total-stated-twice:en",
+    "2026-12-22-unrwa-one-total-stated-twice:ar"
+   ],
+   "observed": "2026-12-22",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
+  },
+  {
+   "url": "https://www.unrwa.org/what-we-do/education",
+   "pieces": [
+    "2026-12-22-unrwa-one-total-stated-twice:en",
+    "2026-12-22-unrwa-one-total-stated-twice:ar"
+   ],
+   "observed": "2026-12-22",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
+  },
+  {
+   "url": "https://www.unrwa.org/who-we-are/our-leadership",
+   "pieces": [
+    "2026-12-22-unrwa-one-total-stated-twice:en",
+    "2026-12-22-unrwa-one-total-stated-twice:ar"
+   ],
+   "observed": "2026-12-22",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
    "url": "https://www.uruguayxxi.gub.uy/en/news/article/80-000-uruguayan-students-trained-in-artificial-intelligence-by-2023/",
    "pieces": [
     "2026-05-31-uruguay-eduia-lab-ceibal:en",

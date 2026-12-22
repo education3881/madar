@@ -679,7 +679,7 @@
     "2026-07-07-india-parakh-hpc:en",
     "2026-07-07-india-parakh-hpc:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2025-10-18",
    "archive_note": "200",
@@ -1182,9 +1182,9 @@
     "2026-06-17-korea-aidt-reversal:en",
     "2026-06-17-korea-aidt-reversal:ar"
    ],
-   "observed": "2026-11-21",
+   "observed": "2026-12-22",
    "archived": true,
-   "snapshot": "2026-10-14",
+   "snapshot": "2026-12-20",
    "archive_note": "200",
    "state": "archived"
   },
@@ -7613,6 +7613,43 @@
    "state": "archived"
   },
   {
+   "url": "https://www.unrwa.org/activity/education-gaza-strip",
+   "pieces": [
+    "2026-12-22-unrwa-one-total-stated-twice:en",
+    "2026-12-22-unrwa-one-total-stated-twice:ar"
+   ],
+   "observed": "2026-12-22",
+   "archived": true,
+   "snapshot": "2026-05-20",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.unrwa.org/ar/activity/altlym-fy-swrya",
+   "pieces": [
+    "2026-12-22-unrwa-one-total-stated-twice:en",
+    "2026-12-22-unrwa-one-total-stated-twice:ar"
+   ],
+   "observed": "2026-12-22",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 403,
+   "origin_note": "GET",
+   "state": "walled-no-snapshot"
+  },
+  {
+   "url": "https://www.unrwa.org/ar/what-we-do/key-areas-of-work/education",
+   "pieces": [
+    "2026-12-22-unrwa-one-total-stated-twice:en",
+    "2026-12-22-unrwa-one-total-stated-twice:ar"
+   ],
+   "observed": "2026-12-22",
+   "archived": true,
+   "snapshot": "2026-12-17",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.unrwa.org/resources/reports/unrwa-situation-report-203-situation-gaza-strip-and-west-bank-including-east-jerusalem",
    "pieces": [
     "2026-07-07-gaza-education-continuity:en",
@@ -7636,6 +7673,30 @@
    "origin": 403,
    "origin_note": "GET",
    "state": "walled-no-snapshot"
+  },
+  {
+   "url": "https://www.unrwa.org/what-we-do/education",
+   "pieces": [
+    "2026-12-22-unrwa-one-total-stated-twice:en",
+    "2026-12-22-unrwa-one-total-stated-twice:ar"
+   ],
+   "observed": "2026-12-22",
+   "archived": true,
+   "snapshot": "2026-12-19",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.unrwa.org/who-we-are/our-leadership",
+   "pieces": [
+    "2026-12-22-unrwa-one-total-stated-twice:en",
+    "2026-12-22-unrwa-one-total-stated-twice:ar"
+   ],
+   "observed": "2026-12-22",
+   "archived": true,
+   "snapshot": "2026-12-12",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.uruguayxxi.gub.uy/en/news/article/80-000-uruguayan-students-trained-in-artificial-intelligence-by-2023/",
