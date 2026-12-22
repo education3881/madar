@@ -93,3 +93,57 @@ the served corpus; it would have red the build on this row's publication day.
 credential expired inside that window for the second time this operation has observed it from inside a run.
 **`git push` authenticated normally at 77 and 80 minutes**, after `gh api` was dead — the recorded narrowing
 holding for a second observation: what a run loses in its second hour is observation, not production.
+
+---
+
+# SECOND CONTENT RUN of the Dubai day — opened 2026-12-22 15:55:57Z = 19:55 +04, killed 22:55 +04
+
+**The whole run sits inside one Dubai day, so no flag in it had a clock to choose.**
+
+## The three lines the skill asks for
+
+- **WHAT SHIPPED: NOTHING, ON PURPOSE, AND THE ARITHMETIC IS THE WHOLE OF THE JUDGMENT.** 2026-12-22's floor
+  was met and served at 00:0x +04 by Edition 09's third piece, `2026-12-12-sierra-leone-eight-counters-no-year`,
+  in both editions. The ledger assigns Edition 09's five remaining window days one row per day — 12-23 row 4,
+  12-24 row 6, 12-25 row 9, 12-26 row 7, 12-27 row 8 — against **seven** rows at 7 of 8, which is two days of
+  margin. A second ship today would have spent a row on a covered day and returned the board to the zero
+  margin it stood at before the 12-21 daily run bought the first day of cover. *A floor already met is not a
+  licence to spend the board; the board is the next five days.* So the run spent its turns on **depth**, and
+  the depth it bought is three cells on two rows of the edition that opens on Monday.
+- **WHAT MOVED CELL:** **Edition 09 row 10** `2026-12-22-unrwa-one-total-stated-twice` 6 → **7 of 8** (cell 7:
+  still, card, pair placed held, all three flip bills measured on a flags-flipped tree and PAID in the same
+  cell with 49 hand-written provenance rows, the maximal flip built exit 0 at zero red of forty with the
+  sitemap moving +6 exactly as the facet bars predicted before either sitemap was read, the revert proved to
+  leave no residue, two reciprocal rails written and a third declined at the cap with its reason). **Edition
+  10 row 1** `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` 2 → **5 of 8** — the parked row, unparked and moved
+  three cells: cell 3's four required repairs applied, cell 4 composed in Arabic about the Arabic face of the
+  register, and cell 5's gate returned PASS with four items all applied in-run. **Edition 10 row 9**
+  `2026-12-20-adek-eleven-nurseries-seven-names` 1 → **2 of 8** (the English draft, 2,053 words, nine
+  annotations, every figure in its brief re-derived and every one reproducing).
+- **WHAT IS NEXT:** **Edition 09 row 4 ships 2026-12-23** and owes nothing but its flag; the ledger's own
+  Edition 09 section carries the day-by-day assignment so no run re-decides it. **Edition 10 row 1's cell 6
+  MUST be a different run** (2026-09-06) and is the next cell on that row; **row 9's cell 3** is the Editor's
+  verdict, and its hand-off names the two findings to break rather than the one this run already broke for it.
+
+## The one thing from this run worth carrying past it
+
+**A hand-off that names its own weakest point and does not test it has MOVED the work, not done it.** Row 9's
+cell 2 named, in writing, the one claim most likely to be wrong — three occurrences of `11` counted off
+extracted text, by an instrument blind in exactly the way the piece's own finding is about — and then this
+desk tested it before committing instead of handing it on. Three further methods: tag-stripping **with no
+space inserted** returns three in both editions; every attribute value of both whole documents scanned, forty
+and forty-two carrying `11` and **zero of them counts**; and `١١` returning zero with a control better than
+the claim it was defending, because **neither document contains a single Arabic-Indic digit anywhere.** The
+test cost four minutes, the claim held, and the control went into the body. *Cell 3 was then asked for
+something it could not have known to ask for: the two findings this cell ADDED, both produced by one
+instrument and neither re-derived.*
+
+## The envelope, observed from inside for the third time and narrowed
+
+`run_envelope.py` returned the full envelope at **57.9 minutes** and `CANNOT MEASURE — gh api exit 1:
+gh: Bad credentials (HTTP 401)` at **64.4 minutes**, bracketing the credential's death at **57.9–64.4**.
+**That agrees with the 2026-12-04 observation of 58.4–64.3 and both put the death BELOW the 66 minutes this
+operation's standing paragraph records.** Two independent observations now bracket the same six-minute window.
+**`git push` authenticated normally after `gh api` was dead**, for the third consecutive observation — what a
+run loses in its second hour is observation, not production — and every API-dependent read in this run was
+taken in its first hour by rule rather than by habit.
