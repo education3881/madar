@@ -1,10 +1,10 @@
 ---
 title: "Eleven nurseries, seven names, and one of them a school"
-dek: "Abu Dhabi's education department says three times that eleven private nurseries run its Emirati classroom. It lists eleven entries carrying seven names, and three of them are not called a nursery."
+dek: "Abu Dhabi's education department says three times in English that eleven private nurseries run its Emirati classroom. It lists eleven entries carrying seven names, and three are not called a nursery."
 date: 2026-12-20
 country: United Arab Emirates
 region: MENA
-level: pre-primary
+level: ECE
 themes: [ECE access, language and heritage preservation, national identity]
 type: curated
 edition: 10
@@ -20,9 +20,9 @@ hero:
   alt: "PLACEHOLDER — cell 7."
   caption: "سكون · The Still · Department of Education and Knowledge"
 sources:
-  - title: "Abu Dhabi Department of Education and Knowledge (ADEK) — 'Al Saff Al Emirati: A New Provision to Enhance National Identity and Arabic Literacy Across Abu Dhabi’s Private Nurseries', the English edition of the page, dated on the page itself as '22 Oct 2025, 12:00 PM Abu Dhabi'. Read in served text at this desk on 2026-12-22 (Asia/Dubai), requested direct from this host by a client presenting as a browser, with no archive and no third-party summary in the path: http 200, 129,911 bytes, sha256 d2121e0ad211f5ba..., which reproduces the 2026-12-20 reading of the same address to the byte, two days later. EVERY SPAN THIS PIECE QUOTES FROM IT IS A LITERAL SUBSTRING OF THOSE BYTES after tag closure, checked by script before publication, and ONE TRANSCRIPTION FOLD IS DECLARED: the tenth list entry carries a non-breaking space (U+00A0) before its separator, written here as an ordinary space, and it is the only non-breaking space inside either list. Counted from this document: the digits '11' occur three times in its served text and all three are the three prose statements of the count; the list is an ol element holding eleven li elements in the raw markup; the eleven entries carry seven distinct names, Redwood Nursery three times, Little Helpers Nursery twice and Blossom Education Investment twice; eight of the eleven entry names contain the word Nursery and three do not; ten of the eleven location fields end with 'Abu Dhabi' and one with 'Al Ain'; the string 'emirate' occurs zero times, case-insensitively; '21%' occurs once."
+  - title: "Abu Dhabi Department of Education and Knowledge (ADEK) — 'Al Saff Al Emirati: A New Provision to Enhance National Identity and Arabic Literacy Across Abu Dhabi’s Private Nurseries', the English edition of the page, dated on the page itself in TWO ELEMENTS, '22 Oct 2025, 12:00 PM' and then 'Abu Dhabi', which the body quotes as the two spans the register writes rather than as one - the space a reader sees between them is supplied by the browser and is in no byte this host served, and cell 2's single-span quotation of it was the one span in this piece that was literal only when the tag boundary was replaced by a space. Read in served text at this desk on 2026-12-22 (Asia/Dubai), requested direct from this host by a client presenting as a browser, with no archive and no third-party summary in the path: http 200, 129,911 bytes, sha256 d2121e0ad211f5ba..., which reproduces the 2026-12-20 reading of the same address to the byte, two days later. EVERY SPAN THIS PIECE QUOTES FROM IT IS A LITERAL SUBSTRING OF THOSE BYTES after tag closure - tags removed and the pieces CLOSED UP, never space-joined, which is the stricter of the two methods and the one that catches a quotation written across an element boundary - re-checked by script at cell 3 over all twenty-two bold-quoted spans of both editions with twenty of twenty-two literal closed-up at cell 2 and TWENTY-TWO of twenty-two after this cell's dateline repair, and TWO TRANSCRIPTION FOLDS ARE DECLARED, both in the English list and both counted at cell 3 rather than at cell 2, where the declaration read ONE and asserted uniqueness: the TENTH entry carries a non-breaking space before its separator, and the ELEVENTH carries one at its very end, after 'Abu Dhabi'. Both are written in the markup as the entity &nbsp; rather than as the codepoint, so they are U+00A0 after entity decoding and are not U+00A0 in the bytes - which is stated because a quotation is a claim about bytes. Both are written here as ordinary spaces. There is no non-breaking space anywhere in the Arabic list, and the trailing one on the eleventh entry falls outside the name this piece quotes. Counted from this document: the digits '11' occur three times in its served text and all three are the three prose statements of the count; the list is an ol element holding eleven li elements in the raw markup; the eleven entries carry seven distinct names, Redwood Nursery three times, Little Helpers Nursery twice and Blossom Education Investment twice; eight of the eleven entry names contain the word Nursery and three do not; ten of the eleven location fields end with 'Abu Dhabi' and one with 'Al Ain'; the string 'emirate' occurs zero times, case-insensitively; '21%' occurs once."
     url: "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries"
-  - title: "ADEK — the Arabic edition of the same page, at the ar-AE prefix, dated on the page as «22/10/2025 12:00:00 م أبوظبي». THIS IS THE REGISTER THIS PUBLICATION'S ARABIC EDITION IS COMPOSED ABOUT, and it is read here as a surface of its own rather than as a rendering of the English one. Read in served text at this desk on 2026-12-22 (Asia/Dubai), direct from this host: http 200, 134,210 bytes, sha256 f9ae4223a3564a64..., reproducing the 2026-12-20 reading to the byte. Counted from this document: '11' occurs three times in served text, all three in the three prose statements; the list is an ol element holding eleven li elements in the raw markup; the eleven entries carry seven distinct names; «حضانة» occurs in NONE of the eleven entries and «مدرسة» in exactly one, «مدرسة ليوا الدولية – القطارة، العين»; ten of the eleven location fields carry a district and a city and one, «كيدز فانتسي – الخالدية», carries a district only; «إمارة أبوظبي» occurs twice; «خاصة» stands in the second and third statements of the count and not in the first. No span of this document is presented in this piece as a translation of an English span or as its original."
+  - title: "ADEK — the Arabic edition of the same page, at the ar-AE prefix, dated on the page in TWO ELEMENTS, «22/10/2025 12:00:00 م» and then «أبوظبي», quoted in the body as the two spans the register writes for the reason given in annotation 1. THIS IS THE REGISTER THIS PUBLICATION'S ARABIC EDITION IS COMPOSED ABOUT, and it is read here as a surface of its own rather than as a rendering of the English one. Read in served text at this desk on 2026-12-22 (Asia/Dubai), direct from this host: http 200, 134,210 bytes, sha256 f9ae4223a3564a64..., reproducing the 2026-12-20 reading to the byte. Counted from this document: '11' occurs three times in served text, all three in the three prose statements; the list is an ol element holding eleven li elements in the raw markup; the eleven entries carry seven distinct names; «حضانة» occurs in NONE of the eleven entries and «مدرسة» in exactly one, «مدرسة ليوا الدولية – القطارة، العين»; ten of the eleven location fields carry a district and a city and one, «كيدز فانتسي – الخالدية», carries a district only; «إمارة أبوظبي» occurs twice; «خاصة» stands in the second and third statements of the count and not in the first. No span of this document is presented in this piece as a translation of an English span or as its original."
     url: "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries"
   - title: "ADEK — the department's own declared index of itself, the XML sitemap at /sitemap.xml, read at this desk on 2026-12-22: http 200, 193,378 bytes, 347 url blocks, which reproduces the readings of 2026-12-16, 12-18, 12-19 and 12-20 in both length and block count and is therefore the sixth consecutive day this index has answered identically. It declares FOUR addresses under the Al Saff Al Emirati name. The two this piece reads each carry lastmod 2025-12-17. Two further addresses are declared at a shorter path, one in each edition, carrying lastmod 2025-12-04 and 2025-11-04; THIS PIECE DOES NOT READ THEM AND PRINTS NO FIGURE FROM THEM, and says only that the index declares more than one address under the programme's name so that a reader counting Al Saff entries in the index is not told there is one. A lastmod is the index's declaration about an address and is cited here as nothing else: it is not treated as a publication date, and the body names the fifty-six days between it and the page's own dateline as two statements rather than as a discrepancy either one of them makes."
     url: "https://www.adek.gov.ae/sitemap.xml"
@@ -138,12 +138,17 @@ The Arabic page says **«إمارة أبوظبي»** — *the emirate of Abu Dha
 statement of the count, **«جرى حتى الآن تطبيق برنامج الصف الإماراتي في 11 حضانة خاصة على مستوى إمارة
 أبوظبي»**, and once inside the quotation from ADEK's early-education director.
 
-The word **"emirate" occurs zero times in the English page**, in any case. Its second statement reads
+The word **"emirate" occurs zero times in the English page's served text**, in any case. The document
+itself holds the string once, inside an image address in the footer — `the-emirates-logo.svg` — which is
+not a word on the page, and the channel is named here because this piece's own method scans a document's
+attribute values separately from its words. Its second statement reads
 **"across Abu Dhabi"**, and its heading reads *Abu Dhabi’s private nurseries*.
 
 The distinction is not decorative, because the list's own location field puts **Al Ain** beside **Abu
 Dhabi** as a peer. Ten of the eleven English entries end their location field with *Abu Dhabi*; entry 2
-ends with *Al Ain*. Al Ain is in the emirate of Abu Dhabi and is not in the city of it. **So the Arabic
+ends with *Al Ain*. **The register's own location field therefore treats Al Ain as a peer of Abu Dhabi and
+not as a place inside it** — that is the page's own structure, and no register read for this piece states
+the administrative relation between the two, so this piece does not state it either. **So the Arabic
 sentence covers all eleven entries and the English sentence covers ten of them — or eleven, if *Abu Dhabi*
 there means the emirate.** Both readings are available from the page's own words. This desk picks neither,
 and reports that the two editions' sentences are not interchangeable.
@@ -190,10 +195,34 @@ cannot say, because no register read for this piece states it — not the share'
 measurement, not whether it counts families enrolled or families enquiring. The figure is printed once in
 each edition and explained in neither.
 
+## The one person the page names
+
+The page carries one named human, and both editions carry her. The English names
+**"Mariam Al Hallami, Executive Director of the Early Education Sector at ADEK"**; the Arabic names
+**«سعادة مريم الحلامي، المدير التنفيذي لقطاع التعليم المبكر في دائرة التعليم والمعرفة»** — the same post, with
+an honorific the English does not carry and the department's name written out where the English writes the
+acronym.
+
+Her sentence about parents is the page's statement of what the provision is for. The English edition prints
+**"For parents, our comprehensive approach ensures Arabic literacy and national identity are embedded in Abu
+Dhabi’s youngest learners."** The Arabic edition prints
+**«ومن خلال نهجنا الشامل، نضمن لأولياء الأمور ترسيخ مهارات اللغة العربية وتعزيز الهوية الوطنية في نفوس الطلبة
+الصغار في إمارة أبوظبي»**. Each is quoted here as its own edition writes it, and neither is offered as a
+rendering of the other: **the Arabic says «في إمارة أبوظبي», in the emirate of Abu Dhabi, where the English
+says *Abu Dhabi’s youngest learners*** — the same difference this piece reports two sections above, in the
+same two words, inside a quotation attributed to one person.
+
+She says nothing about the list, and nothing in this piece rests on her words. She is here because she is
+the one person this register names, and because the difference between her two published sentences is the
+piece's own subject arriving in the place a reader is least likely to look for it.
+
 ## What the register dates, and what it does not
 
-Both editions of the page carry the same dateline: the English **"22 Oct 2025, 12:00 PM Abu Dhabi"** and the
-Arabic **«22/10/2025 12:00:00 م أبوظبي»** — one instant, two formats, and the place of issue named in both.
+Both editions of the page carry the same dateline, and each writes it in two elements rather than one. The
+English carries **"22 Oct 2025, 12:00 PM"** and then **"Abu Dhabi"**; the Arabic carries
+**«22/10/2025 12:00:00 م»** and then **«أبوظبي»**. One instant, two formats, and the place of issue named in
+both. *Each is quoted here as the two spans the register writes, because the space a reader sees between
+them is the browser's and not the document's.*
 
 The department's own index of itself declares something else. In `sitemap.xml`, read at this desk on 22
 December 2026 at 193,378 bytes and 347 location entries, this page's two addresses each carry
@@ -212,8 +241,10 @@ Counted, at this desk on 22 December 2026, from the bytes the department served:
 134,210 bytes; three occurrences of `11` in the English served text and three in the Arabic; eleven `<li>`
 elements in each edition's list in raw markup; eleven entries, seven names and eight names containing
 *Nursery*; ten of eleven English location fields ending *Abu Dhabi* and one ending *Al Ain*; ten of eleven
-Arabic location fields carrying a city; zero occurrences of *emirate* in English and two of «إمارة أبوظبي»
-in Arabic; one occurrence of 21% in each edition.
+Arabic location fields carrying a city; zero occurrences of *emirate* in the English page's served text
+and one in its markup, inside an image address; two of «إمارة أبوظبي» in the Arabic; one occurrence of 21%
+in each edition; and **twenty-seven quoted spans, every one of them a literal substring of the bytes its own
+edition served, with the tags removed and closed up rather than space-joined.**
 
 Not counted, because nothing read states it: how many children are in these classrooms, how many Emirati
 educators the eleven employ between them, whether eleven is still the number fourteen months after the
