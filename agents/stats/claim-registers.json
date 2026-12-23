@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-22",
+ "observed": "2026-12-23",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -958,7 +958,9 @@
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:en",
     "2026-11-12-england-ofsted-exempt-cohort:en",
-    "2026-11-12-england-ofsted-exempt-cohort:ar"
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
+    "2026-11-12-england-ofsted-exempt-cohort:ar",
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
    ],
    "observed": "2026-12-10",
    "archived": true,
@@ -976,6 +978,17 @@
    "archived": true,
    "snapshot": "2026-12-04",
    "archive_note": "200",
+   "state": "ours-git-archived"
+  },
+  {
+   "url": "https://education3881.github.io/madar/articles/2026-06-20-oman-school-performance-ratings/",
+   "pieces": [
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
+   ],
+   "observed": "2026-12-23",
+   "archived": null,
+   "archive_note": "HTTPError",
    "state": "ours-git-archived"
   },
   {
@@ -1007,12 +1020,25 @@
    "url": "https://education3881.github.io/madar/articles/2026-10-23-bahrain-bqa-five-cycles/",
    "pieces": [
     "2026-11-12-england-ofsted-exempt-cohort:en",
-    "2026-11-12-england-ofsted-exempt-cohort:ar"
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
+    "2026-11-12-england-ofsted-exempt-cohort:ar",
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
    ],
    "observed": "2026-12-22",
    "archived": true,
    "snapshot": "2026-12-04",
    "archive_note": "200",
+   "state": "ours-git-archived"
+  },
+  {
+   "url": "https://education3881.github.io/madar/articles/2026-11-12-england-ofsted-exempt-cohort/",
+   "pieces": [
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
+   ],
+   "observed": "2026-12-23",
+   "archived": null,
+   "archive_note": "HTTPError",
    "state": "ours-git-archived"
   },
   {
@@ -3258,6 +3284,17 @@
    "state": "cited-as-archive"
   },
   {
+   "url": "https://web.khda.gov.ae/getattachment/25c64451-95ea-43c6-b6c3-6942eb7d7182/20170112135640_KHDAINSPECTIONFRAMEWORKEN.pdf.aspx",
+   "pieces": [
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
+   ],
+   "observed": "2026-12-23",
+   "archived": null,
+   "archive_note": "HTTPError",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://www.aa.com.tr/tr/egitim/milli-egitim-bakani-tekinden-deprem-bolgesindeki-derslik-sayisi-hedefine-iliskin-aciklama/3473826",
    "pieces": [
     "2026-07-07-turkiye-earthquake-school-recovery:en",
@@ -3366,6 +3403,17 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Policies/School-Policies/Teaching-and-Learning/ADEK_S_Quality-Assurance-Policy_EN.pdf",
+   "pieces": [
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
+   ],
+   "observed": "2026-12-23",
+   "archived": null,
+   "archive_note": "HTTPError",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://www.adek.gov.ae/About/About-Us",
    "pieces": [
     "2026-12-19-adek-two-editions-one-address:en",
@@ -3375,6 +3423,18 @@
    "archived": null,
    "archive_note": "not yet asked",
    "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.adek.gov.ae/Media-Centre/News/Strengthening-Parent-Confidence-in-Quality-Education",
+   "pieces": [
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
+   ],
+   "observed": "2026-12-23",
+   "archived": true,
+   "snapshot": "2026-11-15",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.adek.gov.ae/ar-AE/",

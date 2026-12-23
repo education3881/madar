@@ -307,16 +307,16 @@ report after inspections to check for factual inaccuracies`؛ `have 10 working d
 **4. مدار — *سبعَ عشرةَ سنةً من أحكام جهةٍ منظِّمةٍ واحدة*، منشورةً 2026-11-09.** المادّةُ التي تسأل السؤالَ نفسَه
 عن جهةٍ منظِّمةٍ أخرى في الخليج، ومذكورةٌ بنسختها العربيّةِ ليبلغ القارئُ بالعربيّةِ النسخةَ العربيّة، وهي قاعدةُ
 البيت المستقرّةُ منذ 2026-11-27.
-`https://madar.pub/ar/articles/2026-10-23-bahrain-bqa-five-cycles/`
+`https://education3881.github.io/madar/ar/articles/2026-10-23-bahrain-bqa-five-cycles/`
 
 **5. مدار — *البحرين تُصنِّف مدارسها بالاسم، علنًا*، 2026-05-26.** أوّلُ جهةٍ منظِّمةٍ خليجيّةٍ قرأتها هذه النشرة.
-`https://madar.pub/ar/articles/2026-05-26-bahrain-bqa-public-grades/`
+`https://education3881.github.io/madar/ar/articles/2026-05-26-bahrain-bqa-public-grades/`
 
 **6. مدار — *الفوجُ الذي جمّدته قاعدة*، منشورةً 2026-11-12.** السؤالُ نفسُه مطروحًا على جهةٍ منظِّمةٍ خارج الخليج.
-`https://madar.pub/ar/articles/2026-11-12-england-ofsted-exempt-cohort/`
+`https://education3881.github.io/madar/ar/articles/2026-11-12-england-ofsted-exempt-cohort/`
 
 **7. مدار — *عُمان تنشر تصنيفاتِ أداءِ المدارس*، 2026-06-20.** جهةٌ خليجيّةٌ ثانيةٌ تنشر تصنيفات.
-`https://madar.pub/ar/articles/2026-06-20-oman-school-performance/`
+`https://education3881.github.io/madar/ar/articles/2026-06-20-oman-school-performance-ratings/`
 
 ---
 

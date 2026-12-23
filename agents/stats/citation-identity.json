@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-22",
+ "observed": "2026-12-23",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -9896,6 +9896,17 @@
    "state": "partial"
   },
   {
+   "url": "https://web.khda.gov.ae/getattachment/25c64451-95ea-43c6-b6c3-6942eb7d7182/20170112135640_KHDAINSPECTIONFRAMEWORKEN.pdf.aspx",
+   "pieces": [
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en"
+   ],
+   "observed": "2026-12-23",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
    "url": "https://www.aa.com.tr/tr/egitim/milli-egitim-bakani-tekinden-deprem-bolgesindeki-derslik-sayisi-hedefine-iliskin-aciklama/3473826",
    "pieces": [
     "2026-07-07-turkiye-earthquake-school-recovery:en",
@@ -10047,6 +10058,17 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/-/media/Project/TAMM/ADEK/Policies/School-Policies/Teaching-and-Learning/ADEK_S_Quality-Assurance-Policy_EN.pdf",
+   "pieces": [
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en"
+   ],
+   "observed": "2026-12-23",
+   "status": 200,
+   "note": "",
+   "ctype": "application/pdf",
+   "state": "unreadable-format"
+  },
+  {
    "url": "https://www.adek.gov.ae/About/About-Us",
    "pieces": [
     "2026-12-19-adek-two-editions-one-address:en",
@@ -10074,6 +10096,148 @@
     }
    ],
    "state": "absent"
+  },
+  {
+   "url": "https://www.adek.gov.ae/Media-Centre/News/Strengthening-Parent-Confidence-in-Quality-Education",
+   "pieces": [
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
+   ],
+   "observed": "2026-12-23",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:3387",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Abu Dhabi Private Schools Demonstrate Steady Improvement, Strengthening Parent Confidence in Quality Education",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "23 private schools have advanced in Irtiqa'a inspection results from Acceptable to Good in one academic year",
+     "verdict": "absent"
+    },
+    {
+     "token": "23 schools advanced to Good within a single year according to the latest Irtiqa'a results",
+     "verdict": "absent"
+    },
+    {
+     "token": "Irtiqa'a inspections are conducted biennially and evaluate schools across six core standards and 17 performance indicato",
+     "verdict": "absent"
+    },
+    {
+     "token": "Sector-wide Performance Results",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Schools are assessed on a 6-point scale: Outstanding, Very Good, Good, Acceptable, Weak, and Very Weak",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "In line with national expectations, Good is the minimum standard for every school in the UAE",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "were subject to restrictions on capacity growth and grade expansion",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "only for schools demonstrating verified improvement",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Schools remain restricted from enrolling new Emirati students until further regulatory requirements are met",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "operating under the UAE Unified School Inspection Framework, remains the core regulatory tool to drive school improvemen",
+     "verdict": "absent"
+    },
+    {
+     "token": "ويرتكز تقييم المدارس على ستة معايير رئيسية للأداء هي: متميز، جيد جداً، جيد، مقبول، ضعيف، ضعيف جداً",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "وفق ستة معايير و17 مؤشراً للأداء. وتشمل هذه المعايير: إنجازات الطلبة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "نتائج تحسن الأداء على مستوى الإمارة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "المدارس الخاصة في أبوظبي تُظهر تحسناً مستمراً، مما يعزز ثقة أولياء الأمور بجودة التعليم",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "الذي يعمل ضمن إطار معايير الرقابة والتقييم المدرسية الموحدة في دولة الإمارات",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "الأداة التنظيمية الأساسية التي تهدف إلى ضمان التحسين المستمر لجودة التعليم",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "خضعت لقيود على زيادة طاقتها الاستيعابية وإضافة صفوف دراسية جديدة، ولم تُرفع هذه القيود إلا عن المدارس التي أثبتت تسجيل ت",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "علماً أن هذه المدارس غير مسموح لها بتسجيل طلبة إماراتيين جدد حتى استيفاء المعايير المطلوبة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "دائرة التعليم والمعرفة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://www.adek.gov.ae/ar-AE/",

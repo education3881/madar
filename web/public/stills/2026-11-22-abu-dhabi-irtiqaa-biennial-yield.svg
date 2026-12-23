@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="Four horizontal ink rules of equal length, stacked and each displaced a little to the right of the one above, every rule carrying five strokes at one equal spacing, and one orange stroke crossing the lowest rule midway between two of its five, on none of the four cadences.">
+  <desc>A paper-cream page in ink with one warm kiln-orange accent, used once. Four horizontal rules are stacked one above another, 600 pixels long each and the same length as each other, set 80 pixels apart, and each one begins 40 pixels to the right of the rule above it. Every rule carries 5 short strokes at one spacing, 120 pixels from each stroke to the next, so the four rules are identical in length and in spacing and differ only in where they start. Each stroke crosses its own rule unbroken, 14 pixels above and 14 pixels below, the same above as below, and every rule begins 60 pixels before its first stroke and ends 60 pixels after its last, so the plain paper at the two ends of each rule measures the same. That is the whole of the ink: 4 rules and 20 strokes, one cadence drawn four times out of step with itself. One further stroke crosses the lowest rule, in the orange, the same 14 pixels above and 14 below as every ink stroke, and it stands exactly midway between the first two strokes of that rule, 60 pixels from the one on its left and 60 pixels from the one on its right. Midway is the one position on the rule furthest from every stroke of the cadence, which is why it was chosen and is the only claim the position makes. It is the only colour on the page and it is used once. Nothing is labelled and there are no numerals anywhere.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <line x1="240" y1="180" x2="840" y2="180" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="280" y1="260" x2="880" y2="260" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="320" y1="340" x2="920" y2="340" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="360" y1="420" x2="960" y2="420" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="300" y1="166" x2="300" y2="194" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="420" y1="166" x2="420" y2="194" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="540" y1="166" x2="540" y2="194" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="660" y1="166" x2="660" y2="194" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="780" y1="166" x2="780" y2="194" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="340" y1="246" x2="340" y2="274" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="460" y1="246" x2="460" y2="274" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="580" y1="246" x2="580" y2="274" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="700" y1="246" x2="700" y2="274" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="820" y1="246" x2="820" y2="274" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="380" y1="326" x2="380" y2="354" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="500" y1="326" x2="500" y2="354" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="620" y1="326" x2="620" y2="354" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="740" y1="326" x2="740" y2="354" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="860" y1="326" x2="860" y2="354" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="420" y1="406" x2="420" y2="434" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="540" y1="406" x2="540" y2="434" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="660" y1="406" x2="660" y2="434" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="780" y1="406" x2="780" y2="434" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="900" y1="406" x2="900" y2="434" stroke="#0E1B2C" stroke-opacity="0.9" stroke-width="2.4"/>
+  <line x1="480" y1="406" x2="480" y2="434" stroke="#D94F2A" stroke-width="2.4"/>
+</svg>

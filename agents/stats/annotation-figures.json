@@ -13335,6 +13335,91 @@
       "slug": "2026-12-22-unrwa-one-total-stated-twice",
       "token": "137,000",
       "provenance": "READ OFF THE REGISTER: 'Since its launch in 1953, the TVET programme has graduated over 137,000 VTC students and 9,000 ESF and FESA graduates', on the English overview, read 2026-12-22 (Asia/Dubai) and re-measured at cell 7 against the revised bytes, where it occurs once in the bytes and once in the served text. It is cited ONLY as one of the five figures by which the two English addresses were shown to carry the same document; no claim in this piece rests on the TVET programme and neither body prints the figure. Register: https://www.unrwa.org/what-we-do/education"
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "128,722",
+      "provenance": "READ OFF THE REGISTER AS A PROPERTY OF ITS BYTES, not off its prose: the Content-Length of ADEK's English news page 'Abu Dhabi Private Schools Demonstrate Steady Improvement' as this publication fetched it, 128,722 bytes at HTTP 200. Three desks have now measured it on three days - the drafter on 2026-11-24, the Arabic composition on 2026-12-22 and the Verifier on 2026-12-23 - and all three return the same number over byte-identical bytes. The annotation cites it three times because the piece's whole method is that a quotation is a claim about bytes, and the byte length is the one thing that says WHICH bytes were read. It is not a figure about education and names no quantity on the page. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "132,501",
+      "provenance": "READ OFF THE REGISTER AS A PROPERTY OF ITS BYTES: the Content-Length of the ARABIC face of that same ADEK news page, 132,501 bytes at HTTP 200, read at this desk on 2026-12-22 and re-read by the Verifier on 2026-12-23, reproducing the 2026-11-22 and 2026-11-25 readings byte-for-byte. It sits in the annotation beside the English face's 128,722 because this piece's finding is that the two faces of one page do not say the same thing, and the pair of byte lengths is the evidence that they are two documents and not one document rendered twice. Not a figure about education. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "288,836",
+      "provenance": "READ OFF THE REGISTER AS A PROPERTY OF ITS BYTES: the Content-Length of ADEK's 'School Policy on Quality Assurance', version 1.1, served as a PDF from ADEK's own origin - 288,836 bytes at HTTP 200, with sha256 beginning c57538c2. Recorded by the drafter on 2026-11-24 and re-fetched independently by the Verifier on 2026-12-23, identical. It is the operand of every count this piece makes inside that document, and a count inside a static file is meaningless without the identity of the file. Not a figure about education. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "1.6",
+      "provenance": "READ OFF THE REGISTER'S OWN FIRST LINE: the policy PDF declares '%PDF-1.6' in its header, quoted in the Arabic annotation as one of the four properties that identify the document this piece counted inside - the format version beside the byte length, the page-object count and the sha256 prefix. It is a FILE FORMAT VERSION and not a quantity of anything; it enters this register only because #114's boundary is the digit and the digit cannot tell a version string from a measurement. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "1.5",
+      "provenance": "READ OFF THE REGISTER'S OWN FIRST LINE, as above, for the OTHER document: the KHDA 'School Inspection Framework' PDF declares '%PDF-1.5', recorded in the Arabic annotation beside its 2,511,203 bytes and its 130 page objects. A format version, not a quantity about education, and the two versions differ because the two registers are two documents from two regulators. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "12",
+      "provenance": "READ OFF THE REGISTER AS A PROPERTY OF ITS STRUCTURE: the policy PDF holds twelve '/Type /Page' objects, counted in the file's own objects at this desk and reported in the Arabic annotation as the document's extent. It is the denominator of the coverage figure this piece is obliged to print beside any extraction from a PDF (the 2026-11-06 method note: report the cmap glyph count and the page count beside any text layer you read). A count of pages, not of schools. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "82",
+      "provenance": "COUNTED IN THE REGISTER'S OWN BYTES: the policy PDF yields eighty-two inflated content streams, and it is the population over which the Verifier's count of the octal escape was taken on 2026-12-23 - fifteen occurrences across all eighty-two, zero in the uninflated file. It is written into the annotation for the reason #57 exists: a count means nothing until the population it was taken over is named. A second occurrence of the same three characters is a FRAGMENT of the KHDA framework's URL (the uuid segment ending 6942eb7d7182), cut out by the digit boundary and not a quantity at all. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "222",
+      "provenance": "READ OFF THE REGISTER'S OWN TEXT LAYER: '\\\\222' is the octal string escape by which the policy PDF writes the byte 0x92 - the CP1252 right single quotation mark - inside its content streams, so that ADEK's own possessive apostrophe arrives at a reader as an escape rather than as a character. It is a BYTE VALUE IN OCTAL, named in both editions' annotations as the mechanism of the apostrophe finding, and it is in this register because a digit boundary cannot tell an octal escape from a count. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "225",
+      "provenance": "READ OFF THE REGISTER'S OWN TEXT LAYER, as above: '\\\\225' is the policy PDF's octal escape for the bullet. The Verifier reports it on 2026-12-23 because it is the CONTROL on the apostrophe count - the file carries exactly two octal escape classes and they occur fifteen times each, thirty in all, which is how a count of fifteen was shown to be the whole of one class rather than part of a larger population. A byte value in octal, not a quantity. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "31",
+      "provenance": "A SUPERSEDED READING OF THIS PUBLICATION'S OWN, NAMED IN THE ANNOTATION AS SUPERSEDED: annotation 2 carried a count of thirty-one occurrences of the octal escape until cell 6 on 2026-12-23, when the Verifier re-fetched the same document at the same sha256 and returned FIFTEEN by three independent routes over byte-identical bytes - fifteen across the eighty-two inflated streams, zero in the uninflated file, and fifteen as U+2019 in the decoded extraction. The annotation now prints the correction with the old figure beside it, because a deterministic count inside one static PDF at one sha has no second ruler to declare and is therefore a correction rather than a disagreement between two readings of a live page. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "0027",
+      "provenance": "A UNICODE CODE POINT, NOT A QUANTITY: 'U+0027', the ASCII apostrophe, cut into this population by #114's digit boundary. It appears five times in the English annotation and every one of them is a statement about a character - the register's own /ToUnicode CMap maps code 0x27 to U+0027 and code 0x92 to U+2019, which is the producer's own statement that the policy serves BOTH apostrophes; this publication's body convention renders the register's U+2019 as U+0027 and the annotation declares the transcription. The pairing with U+2019 is the whole apostrophe finding of this piece, and neither code point is a figure about education. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "20170112135640",
+      "provenance": "READ OFF THE REGISTER'S OWN URL AND NAMED AS NOT BEING THE DOCUMENT'S DATE: the KHDA framework PDF is served from a path whose filename begins 20170112135640, an UPLOAD timestamp written by KHDA's content system. Both editions' annotations print it expressly in contrast with the document's own production stamp, D:20170111115432+04'00', which is a property of the document; the two differ by a day. It is a timestamp in a filename, not a quantity, and it is in this register because fourteen consecutive digits read as a number to any instrument whose boundary is the digit. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "120",
+      "provenance": "TWO DIFFERENT THINGS AT ONE TOKEN, BOTH COUNTED AND NEITHER A FIGURE ABOUT EDUCATION. In the ARABIC annotation: the Latin tag ADEK occurs zero times in the Arabic face's SERVED TEXT and one hundred and twenty times in its BYTES, counted at this desk on 2026-12-22 - a count of a string in markup, carried because the Arabic edition must justify keeping a Latin tag at first mention under house rule 28a. In the ENGLISH frontmatter: 120 pixels, the stroke spacing of the hero still, described in hero.alt and read out of the drawing's own coordinates. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "28",
+      "provenance": "A HOUSE RULE NUMBER IN THE ARABIC AND A DIGIT-BOUNDARY FRAGMENT IN THE ENGLISH. The Arabic annotation cites rule 28a - keep a Latin acronym in its own letters at first mention rather than transliterating it into Arabic script, so a bilingual reader can search this edition in both scripts - to justify ADEK appearing in Arabic prose. In the English annotation all three occurrences are FRAGMENTS of the byte lengths 128,722 and 288,836, produced by the comma inside a grouped numeral and not by anything anybody wrote. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "41",
+      "provenance": "A RULING NUMBER OF THIS PUBLICATION'S OWN: #41, which forbids citing a register from a summary or a result list rather than from its own served bytes. The annotation invokes it twice and the second invocation is the sharper one - it is the rule this desk BROKE and then repaired, because the revision's first draft of one quoted span carried a straight apostrophe copied out of this operation's own cell-3 verdict rather than out of the register, and a quotation recovered from our own verdict is a quotation recovered from a summary. Not a figure about education and not a figure about anything outside this repository. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "153",
+      "provenance": "A RULING NUMBER OF THIS PUBLICATION'S OWN: #153, cited in the annotation's declaration that a quotation is a claim about bytes, which is why the apostrophe transcription is declared rather than silently normalised. Not a quantity. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
+    },
+    {
+      "slug": "2026-11-22-abu-dhabi-irtiqaa-biennial-yield",
+      "token": "150",
+      "provenance": "A RULING NUMBER OF THIS PUBLICATION'S OWN: #150, cited beside #153 in the same declaration, for the same reason and in the same sentence. Not a quantity. Measured and written at cell 7 on 2026-12-23 (Asia/Dubai), before the flag moves, so the gate meets a bill already paid."
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
