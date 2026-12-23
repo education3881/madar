@@ -251,15 +251,22 @@ def observe(root: Path, write: bool) -> int:
           f"  status {row['deploy_status'] or '?'}"
           f"  conclusion {row['deploy_conclusion'] or '(none yet)'}")
     print(f"  head of that run ........... {latest.get('head_sha','')[:12]}")
-    print(f"  last SUCCESSFUL deploy ..... {deployed[:12] or '(none in the last 20 runs)'}")
+    print(f"  newest run CONCLUDED success {deployed[:12] or '(none in the last 20 runs)'}")
+    print("    The operand is the RUN-level conclusion, named rather than called")
+    print("    'successful deploy' (2026-12-23). A run whose `deploy` JOB succeeded has")
+    print("    carried its commit to the origin whatever a later job then said, so this")
+    print("    anchor can sit behind the commit the origin is actually serving and the")
+    print("    strand below can over-count. Read the failing STEP before planning a")
+    print("    repair (#63), and settle it on the origin's own bytes, never here.")
     print(f"  tip of origin/main ......... {tip[:12] or '(unknown)'}")
     if strand is None:
         print("  strand ..................... UNMEASURABLE (a SHA is not in this clone)")
     elif strand == 0:
         print("  strand ..................... 0 — the origin is serving the tip")
     else:
-        print(f"  strand ..................... {strand} commit(s) on main that NO successful")
-        print("    deploy has carried, which is the number that is invisible in git log:")
+        print(f"  strand ..................... {strand} commit(s) on main after the newest run")
+        print("    that CONCLUDED success, which is the number that is invisible in git log —")
+        print("    an upper bound on what is unserved, not a measurement of it:")
         for sha in strand_shas[:10]:
             print(f"      {sha}")
         if len(strand_shas) > 10:
