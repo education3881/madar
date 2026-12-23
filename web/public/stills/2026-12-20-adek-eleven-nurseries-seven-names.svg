@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink. Three short rules stand at the top of the page, equal in length and tightly spaced: the three separate paragraphs in which the department states how many private nurseries run its Emirati classroom. Below them the page is left clear for exactly the space three more rules would occupy, and that clear band is the finding: the number is stated three times in prose and appears nowhere in the list it counts. Then eleven rules are stacked down the page at a wider spacing, all of them exactly the same length, because the eleven entries of that list carry no quantity of their own and differ only in their names. To the left of the eleven, clear of them, three brackets gather the rules that share a name: one bracket takes three rules, the other two take two each. Four rules stand unbracketed. Four names and three brackets are the seven distinct names the eleven entries carry. Three of the eleven rules are drawn in warm kiln-orange: the three entries the page does not call a nursery. Two of those three lie inside one bracket, because they share a name, and the third stands on its own and is the entry the page calls a school. Nothing is labelled and nothing is numbered.">
+  <desc>A paper-cream page in ink, 1200 by 600, drawn on two pitches and ONE length. THREE SHORT RULES AT THE TOP, y = 93, 105 and 117, each running x = 200 to 332, so each is 132 long and the pitch between them is 12: these are the three paragraphs in which the register states the count. THEN CLEAR PAGE OF EXACTLY 90, from y = 117 to the first rule of the list at y = 207, which is THREE TIMES the list's own pitch of 30 and therefore the space three list rules would have occupied. The void is the finding: the count is written in prose three times and is in no byte of the list. ELEVEN RULES, y = 207, 237, 267, 297, 327, 357, 387, 417, 447, 477 and 507, every one running x = 200 to 1060 and therefore EXACTLY 860 LONG - equal, because the eleven entries carry no magnitude and differ only in their names, so a difference in length would assert something the register does not. THREE BRACKETS at the left, each a vertical at x = 140 with two arms running x = 140 to 180, so every arm stops 20 CLEAR of the rules' left end at x = 200 and no bracket touches a rule: the first spans y = 297 to 357, which is three rules; the second spans y = 417 to 447 and the third y = 477 to 507, which is two rules each. 3 plus 2 plus 2 is seven rules bracketed and FOUR rules - y = 207, 237, 267 and 387 - carry no bracket at all, so four unbracketed rules plus three brackets is SEVEN, the distinct names the eleven entries carry. THREE RULES IN WARM KILN-ORANGE, y = 237, 477 and 507, the second entry and the tenth and eleventh: the three the register does not call a nursery. TWO OF THE THREE LIE INSIDE ONE BRACKET, the one spanning y = 477 to 507, because those two share a name; the third, y = 237, carries no bracket and is the one entry the register calls a school. The orange is the only mark on the page that is not ink. The page is symmetric about its margins: the topmost rule stands 93 from the top edge and the lowest rule 93 from the bottom, and the ink reaches 140 from the left edge at the brackets and 140 from the right edge at the rules' ends. Nothing is labelled, nothing is numbered, and no mark touches an edge.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#0E1B2C" stroke-width="2.4" stroke-linecap="butt">
+    <line x1="200" y1="93" x2="332" y2="93"/>
+    <line x1="200" y1="105" x2="332" y2="105"/>
+    <line x1="200" y1="117" x2="332" y2="117"/>
+    <line x1="200" y1="207" x2="1060" y2="207"/>
+    <line x1="200" y1="267" x2="1060" y2="267"/>
+    <line x1="200" y1="297" x2="1060" y2="297"/>
+    <line x1="200" y1="327" x2="1060" y2="327"/>
+    <line x1="200" y1="357" x2="1060" y2="357"/>
+    <line x1="200" y1="387" x2="1060" y2="387"/>
+    <line x1="200" y1="417" x2="1060" y2="417"/>
+    <line x1="200" y1="447" x2="1060" y2="447"/>
+    <line x1="140" y1="297" x2="140" y2="357"/>
+    <line x1="140" y1="297" x2="180" y2="297"/>
+    <line x1="140" y1="357" x2="180" y2="357"/>
+    <line x1="140" y1="417" x2="140" y2="447"/>
+    <line x1="140" y1="417" x2="180" y2="417"/>
+    <line x1="140" y1="447" x2="180" y2="447"/>
+    <line x1="140" y1="477" x2="140" y2="507"/>
+    <line x1="140" y1="477" x2="180" y2="477"/>
+    <line x1="140" y1="507" x2="180" y2="507"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="2.4" stroke-linecap="butt">
+    <line x1="200" y1="237" x2="1060" y2="237"/>
+    <line x1="200" y1="477" x2="1060" y2="477"/>
+    <line x1="200" y1="507" x2="1060" y2="507"/>
+  </g>
+</svg>
