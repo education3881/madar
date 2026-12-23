@@ -13,6 +13,7 @@ related:
   - 2026-05-28-iraq-mosul-library
   - 2026-09-01-sudan-cant-wait-to-learn
   - 2026-12-10-costa-rica-twenty-two-series-seven-last-years
+  - 2026-12-13-education-above-all-five-figures-two-clocks
 contains_composites: false
 englishVersion: 2026-07-07-sudan-exam-continuity
 sources:

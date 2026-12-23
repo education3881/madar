@@ -14,6 +14,7 @@ related:
   - 2026-12-03-lebanon-pisa-2025-decade-without-three-years
   - 2026-12-06-hunan-idle-campuses-eight-afterlives
   - 2026-12-11-dominican-republic-three-sittings-two-years-no-aplica
+  - 2026-12-13-education-above-all-five-figures-two-clocks
 contains_composites: false
 englishVersion: 2026-07-07-lebanon-crisis-schooling
 sources:
