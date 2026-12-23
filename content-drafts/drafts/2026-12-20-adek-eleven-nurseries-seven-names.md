@@ -142,7 +142,7 @@ The word **"emirate" occurs zero times in the English page's served text**, in a
 itself holds the string once, inside an image address in the footer — `the-emirates-logo.svg` — which is
 not a word on the page, and the channel is named here because this piece's own method scans a document's
 attribute values separately from its words. Its second statement reads
-**"across Abu Dhabi"**, and its heading reads *Abu Dhabi’s private nurseries*.
+**"across Abu Dhabi"**, and its heading reads *Abu Dhabi’s Private Nurseries*.
 
 The distinction is not decorative, because the list's own location field puts **Al Ain** beside **Abu
 Dhabi** as a peer. Ten of the eleven English entries end their location field with *Abu Dhabi*; entry 2
@@ -237,7 +237,9 @@ the index is not told there is one.
 
 ## What was counted, and what was not
 
-Counted, at this desk on 22 December 2026, from the bytes the department served: two pages at 129,911 and
+Counted at this desk on 22 December 2026 and re-counted on 23 December 2026 against bytes identical in
+length and in sha256, from the bytes the department served — the two figures first taken on the later date
+being the one markup occurrence of *emirate* and the twenty-seven quoted spans: two pages at 129,911 and
 134,210 bytes; three occurrences of `11` in the English served text and three in the Arabic; eleven `<li>`
 elements in each edition's list in raw markup; eleven entries, seven names and eight names containing
 *Nursery*; ten of eleven English location fields ending *Abu Dhabi* and one ending *Al Ain*; ten of eleven
