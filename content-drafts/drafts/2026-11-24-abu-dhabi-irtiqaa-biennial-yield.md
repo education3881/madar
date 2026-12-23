@@ -185,8 +185,15 @@ face of this page says what the framework says, and the English face moves the p
 
 Counted, because a claim about a word is a claim about bytes: *minimum standard* occurs once on the English
 face and *expected level* **zero** times; on the Arabic face «المستوى المتوقع» occurs once and «الحد الأدنى»
-and «أدنى» **zero** times each. This piece's own sentence above — *the page states the bar plainly* — is
-therefore a sentence about the **English** face, and the bar a parent reads depends on which face they open.
+and «أدنى» **zero** times each. The section below this one opens *The English face of the page states the bar
+plainly*, and it says **English** because of this paragraph: the bar a parent reads depends on which face
+they open. *(This sentence read `This piece's own sentence above — the page states the bar plainly — is
+therefore a sentence about the English face` until cell 6 on 2026-12-23. It pointed at a sentence 721
+characters BELOW it, in the next section, and called it **above**; and that sentence had already been
+repaired at cell 3 to name the English face, so the correction was correcting prose that no longer said what
+the correction said it said. **A repair applied to a sentence does not reach the sentence that points at
+it** — the Verifier's re-read-scope row, pointed at this publication's own prose instead of at a
+register.)*
 
 Neither face is the translation of the other and this publication does not say which is right about the
 scale. On the bar it does not have to: the framework prints both phrases and assigns them, and only one
@@ -301,11 +308,26 @@ amendments."*
 from this PDF's TEXT LAYER, and the text layer inserts spaces inside words.** The cadence sentence is
 positioned in the glyph stream as `Th e t ypical i nspection c ycle for a School is 2 years`, the masthead
 as `Version 1. 1`, the visit type as `follow - through`, and the possessive apostrophe arrives as the
-octal string escape `\222` — a CP1252 byte 0x92, written into the page stream as four characters, and this
-document's text layer carries **31** of them. **One of this piece's 25 quoted spans failed its first
-byte-comparison for exactly that reason and passed once the escapes were decoded**, which is the whole of
-today's ruling in one line: the span was always in the document and the needle was looking at the wrong
-bytes. **Nothing is missing from the document; the spacing is an
+octal string escape `\222` — a CP1252 byte 0x92, written into the page stream as four characters, of which
+this document's inflated streams carry **15**. **RE-COUNTED AT CELL 6 ON 2026-12-23 OVER BYTE-IDENTICAL
+BYTES, AND THIS FIGURE READ 31 UNTIL THEN.** The Verifier re-fetched the file at 288,836 bytes and sha256
+`c57538c2…`, the same document both earlier desks recorded, and `\222` returns **15** across all 82
+inflated streams, 0 in the uninflated file, and 15 as U+2019 in the extraction — three routes, one number.
+The file carries exactly **two** octal escape classes, `\222` and `\225`, the bullet, at **15 each for 30
+in all**, and no method at this desk returns 31. *Two readings of a LIVE page are two rulers and are
+declared; two readings of one static document at one sha256 are not, because a deterministic count over
+identical bytes has to agree — so this is a correction and not a declaration.* **AND THE SENTENCE WAS TRUE
+OF SIX SPANS AND FALSE OF TWO: THIS DOCUMENT SERVES BOTH APOSTROPHES.** Its own `/ToUnicode` CMap maps code
+`0x27` to U+0027 and code `0x92` to U+2019 — the producer's own statement, not this desk's inference — and
+the policy writes *at ADEK's discretion* **five** times, **three** with U+2019 and **two** with U+0027, in
+definitions one paragraph apart; over all eight `ADEK`-possessives it is **six** curly and **two** straight.
+So the body's span at the Thematic Visits definition carries the register's own U+0027 and the span at the
+Follow-Through Visit definition is a declared fold of the register's U+2019, and they are two different
+characters in one document rather than one convention read twice. *One register, one word, two codepoints,
+and this piece's whole subject is a register that says two things at once.* **One of this piece's quoted
+spans failed its first byte-comparison for the spacing reason and passed once the escapes were decoded**,
+which is the whole of that day's ruling in one line: the span was always in the document and the needle was
+looking at the wrong bytes. **Nothing is missing from the document; the spacing is an
 artefact of how a laid-out PDF stores its glyphs, and a reader of the page sees none of it.** Every
 quotation above is therefore reproduced with whitespace normalised, and the normalisation is declared
 because the alternative is a quotation that matches no reader's experience of the page and no other
@@ -410,20 +432,37 @@ publication worse, which is what item 158's own row asks the Editor not to do.
   whose verb points past its own publication. The two forward-looking clauses in the registers are quoted
   in the register's own tense and attributed — *until further regulatory requirements are met* is the
   page's, and *reserves the right* is the policy's standing permission rather than a prediction (#117).
-- `quoted spans byte-compared against the register: 25 of 25, normalisations declared: PDF spacing 15,
-  terminal punctuation 6, sentence-initial case 3, words changed 0`. Both registers re-fetched to disk on
-  2026-11-24 before any sentence was written, and the comparison run by script over every `*"..."*` span in
-  the body rather than read by eye (#153). **A bare integer here is not a measurement**: the first three
-  normalisations are invisible to a reader and legitimate, and only the fourth changes what the register is
-  reported to have said, so a count that folds it in cannot see the one difference this publication cares
-  about. **The last figure is the one that has to be zero, and it is zero only after this revision** — the
+- `quoted spans byte-compared against the register: 36 of 36, 34 distinct; normalisations declared:
+  terminal punctuation 8, apostrophe 5, sentence-initial case 3, elision 1, words changed 0`. All FOUR
+  registers re-fetched to disk before any sentence was written, and the comparison run by script over every
+  `*"..."*` span in the body rather than read by eye (#153). **A bare integer here is not a measurement**:
+  the first four normalisations are invisible to a reader and legitimate, and only the last changes what the
+  register is reported to have said, so a count that folds it in cannot see the one difference this
+  publication cares about. **RE-DERIVED AT CELL 6 ON 2026-12-23, AND THE POPULATION HAD MOVED TWICE WHILE
+  THIS LINE HELD STILL.** It read `25 of 25 … PDF spacing 15, terminal punctuation 6, sentence-initial
+  case 3, words changed 0`, and that was EXACTLY right on 2026-11-24: `git show` over the three revisions of
+  this file returns **25 total / 25 distinct** at `26f90d2`, **30 / 29** at the cell-3 revision `7aac074`,
+  and **36 / 34** at the cell-4 composition `9d771bb`. *The cell-3 revision rewrote this very line to add
+  the normalisation ledger and left its population at the figure the same revision had just made false.*
+  **No span is wrong and that is the point: the work was done and the certificate was not moved** — the
+  Verifier re-tested all 34 distinct spans against bytes fetched at its own desk and every one reduces to a
+  declared class, with `words changed` still **0**. **Two classes were missing from the ledger rather than
+  from the piece:** the apostrophe fold is declared in annotations 1 and 2 and the elision in annotation 1,
+  and neither had a row here. **And `PDF spacing 15` is struck, because it is a property of an instrument
+  and not of the document:** the Verifier's extractor concatenates the kerning-split runs with nothing
+  instead of a space, and under it every policy span is a literal substring with zero spacing
+  normalisation — which is #27's second independent channel arriving as a cheaper reading rather than as a
+  disagreement. **The last figure is the one that has to be zero, and it is zero only after this revision** — the
   Editor's independent run returned 24 of 25 against this line's earlier bare `25 of 25`, the one span being
   the policy's *"have 10 working days to appeal the result"*, which the body had printed as `ha[s]` to fit a
   singular host sentence. The host sentence is now plural and the register's own verb stands.
 - **Prohibitions from the 2026-11-23 recon addendum, each honoured and checkable:** *biennially* appears
   once, inside a quotation, in the same paragraph as the policy's *typical*, both attributed · no visit type
-  is called an inspection · *national* appears only inside the register's own quoted phrase *"in line with
-  national expectations"* and never as this publication's word for the framework · **no claim that the 23
+  is called an inspection · *national* occurs **four** times, **three** of them inside the register's own
+  quoted phrase *"in line with national expectations"* and **one** outside any quoted span — *a different
+  claim from national* — where it names the claim this piece DECLINES to make rather than the framework;
+  counted at cell 6 on 2026-12-23, against this line's earlier *only inside the register's own quoted
+  phrase*, which the prohibition's substance survives and the count did not · **no claim that the 23
   were re-inspected.**
 
 ---
