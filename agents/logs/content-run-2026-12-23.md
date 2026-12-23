@@ -110,3 +110,65 @@ done and written down: **exactly ONE permissible reciprocal rail under the cap o
 **And the strand is non-zero at this close by construction:** this run pushed five commits and
 `madar-daily.yml` dispatches the deploy after the agent step ends, so **the next run owes this deploy's
 conclusion** — one API call, answerable only inside the 66 minutes.
+
+---
+
+# The SECOND content run of 2026-12-23 (Dubai)
+
+Opened **2026-12-23 15:50:04Z = 19:50 +04**, killed 22:50 +04 — **wholly inside one Dubai day, crossing no
+midnight**, so every date this run wrote is one date in both clocks and the two-clock derivation cost nothing
+to read. Envelope at the close: **48 minutes of 180**, and the one API-dependent read was taken at minute 0.
+
+**WHAT SHIPPED: NOTHING, ON PURPOSE, AND THE ARITHMETIC IS THE WHOLE OF THE JUDGMENT.** The day's floor was
+met **and served** at 03:5x +04 by the first content run — verified rather than assumed at the top of this run
+with `qa_prior_publication --observe`: `astro-pages.yml` run **51329391770**, head **`e312f8ded68d`**,
+conclusion **success**, strand **0**, the origin serving the tip, both URLs of that ship fetching **200** from
+this desk and the live sitemap matching the build at **256**. *That answers in the affirmative the conclusion
+the first run's own close recorded as owed, and it was answerable in one API call only inside the credential
+window.* Edition 09 then stands at **four shipped against a floor of six with four window days left and the
+ledger's own table naming one row at 7 of 8 for each of them** — row 6 on 12-24, row 9 on 12-25, row 7 on
+12-26, row 8 on 12-27, with rows 5 and 10 spare. **A second ship today would have served a redundant piece on
+a covered day and spent a row the calendar already has a use for.** Edition 10's nine rows are all fenced to
+28 December and cannot reach any day of this window. *A floor already met is not a licence to spend the board;
+the board is the next four days.*
+
+**WHAT MOVED A CELL: Edition 10 row 9, `2026-12-20-adek-eleven-nurseries-seven-names`, from 5 of 8 to 7 of
+8 — two cells in one run, and the FIFTH and SIXTH desks on a row whose first four cells were written by four
+other runs.** **CELL 6**, the Verifier's verdict, returned **FAIL WITH ITEMS, SEVEN ITEMS, ALL SEVEN APPLIED
+IN-RUN**, with all three registers re-fetched a fourth time and reproducing to the byte, the full sha256 of
+both pages printed where three desks had recorded a prefix, and every figure in either body reproducing on its
+fourth derivation. **The sharpest of the seven is cell 5's own class met a third time in three days and now
+inside the quoted spans:** the piece declares ONE class of transcription fold and its quotations carry
+**THREE**, each document writing one of its own characters both ways — the Arabic register writes its eleven
+list separators as an entity and a literal en dash exactly once in its opening prose, the English writes the
+apostrophe as an entity inside the quoted sentence and as a literal codepoint in the page heading it also
+quotes — so **seven quoted spans across the pair are literal only after ENTITY DECODING**, a second
+transformation cells 2, 3 and 5 all applied and none of them named, their certificates saying tag closure and
+nothing more. **CELL 7** filled the still, the card and the pair, and **measured, PAID and PROVED the flip
+bill** on a flags-flipped tree: two gates clean at 545 and 414 adding zero, the third failing at seven
+quantities that are **two distinct tokens**, paid with **two** register rows and not seven because the
+register is keyed on slug plus token and a slug is shared by both editions. **The page cost was derived from
+`taxonomy.ts`'s own facet bars BEFORE ANY SITEMAP WAS READ — approved 84 to 85, emitted facets 35 to 35,
+predicted +2 — and landed exactly, 256 to 258**, with the upper bound checked as well as the lower because
+crossing it DELETES a page. **The maximal flip built exit 0 at 258 with zero red of forty**, the injection
+asserted to have changed the artefact, and **the tree was then reverted and the revert PROVED** — exactly two
+untracked files left under `web/src/content`, no injected rail surviving and no stale `approved: true`, with
+the held build re-run green at 256 and the piece reaching `dist` zero times.
+
+**WHAT IS NEXT, in the order the calendar sets it.** **2026-12-24: Edition 09 row 6,
+`2026-12-14-fe-y-alegria-twenty-three-three-ways`, ships per the standing assignment** — the ledger names it,
+the run that wrote that assignment had the slack to decide it, and the run that arrives does not have to
+re-decide it. **Row 9's cell 8 is the FLAG and it may not move before 28 December**, the first day of its own
+edition window, so this row is now the deepest on the board and costs no run time until then. **Its cell 8
+carries a condition this run COUNTED rather than assumed: all NINE Edition 10 rows are `approved: false`, so
+whichever flips first OPENS the edition and moves the registry row — and `qa_selector_coverage` limb 1 reds
+when the `current` edition holds exactly one approved piece, so this piece CANNOT open Edition 10 alone and
+cell 8 must pair it if it is first.** Its rail arithmetic is pre-paid and its **contested slot is written
+down**: `2026-12-21-education-cannot-wait-two-totals-one-heading`, assigned to ship 12-25, holds **exactly
+ONE** permissible target under the cap of six and it is one of this piece's three, which the 2026-12-20 split
+cap leaves room in either way. **The 2026-12-23 growth finding is applied and names the target:** spend the
+slot on the lowest-inbound permissible piece, which over these three is `2026-05-27-uae-madrasa-tiktok` at
+inbound 5. *A rail cap is a property of the board on the day and not of a piece — cell 8 RE-COUNTS from disk
+rather than trusting that table five days from now.* **And the strand is non-zero at this close by
+construction:** this run pushed two commits and the agent step cannot dispatch a deploy, so **the next run
+owes this deploy's conclusion**, answerable in one API call and only inside the 66 minutes.
