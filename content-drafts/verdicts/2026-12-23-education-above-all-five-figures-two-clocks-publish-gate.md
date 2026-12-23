@@ -207,8 +207,22 @@ per the 2026-12-06 amendment, and an `edition: 9` piece shipping inside Edition 
 TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short-local --format='%h %ad' -- <file>
 ```
 
-Filled in section 10 from the flip commit itself. The control is the same command **without** `-local`:
-if the two disagree the flag is doing the work and not the `TZ`, and the published date is the Dubai one.
+Run against the flip commit itself, in both editions:
+
+| | `%h %ad` |
+|---|---|
+| `--date=short-local`, `TZ=Asia/Dubai` | **`e6e7d9f 2026-12-23`** — EN and AR identically |
+| control, the same command **without** `-local` | **`e6e7d9f 2026-12-23`** — EN and AR identically |
+
+**THE TWO CLOCKS AGREE, AND THIS IS THEREFORE *NOT* A TWO-CLOCK SHIP — THE FIRST FLIP IN ELEVEN DAYS OF
+WHICH THAT IS TRUE.** The last five ships of Editions 08 and 09 each carried two different dates in the two
+clocks; this one does not, because the run opened at 23:57:33Z on the 22nd and the flip commit landed
+**after 00:00Z**, so the UTC day moved before the commit did and both clocks now read 2026-12-23.
+
+*The control is doing exactly what it was added for: it says nothing is being done by the `TZ`, which on
+a two-clock ship is the evidence that the FLAG is doing the work, and on this one is the evidence that
+nothing needed to be.* **A run wholly inside one Dubai day can still straddle UTC midnight, and the
+derivation that catches a two-clock ship is the same derivation that proves this is not one.**
 
 ---
 
