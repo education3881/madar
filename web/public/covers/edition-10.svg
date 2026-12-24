@@ -1,0 +1,50 @@
+<svg class="ed-cover ed-cover-10" viewBox="0 0 680 880" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Madār — Edition 10, 28 December 2026 to 3 January 2027 — cover</title>
+<desc>Line-art cover in deep petrol ink on a pale stone ground: one vertical rule three hundred pixels long runs down the page's centre line, and seven horizontal arms leave it to the left and seven to the right, one pair at each of seven levels fifty pixels apart. Every left arm is the same length, one hundred and twenty pixels, and every one of the seven ends in an open circle. Five of the seven right arms are the same length as their partner; two are shorter, at sixty and eighty-five pixels, and stop short of the line their five neighbours reach. Thirteen of the fourteen arms end in an open circle and one does not: the right arm of the fifth level runs its full hundred and twenty pixels and arrives at bare page. Abu Dhabi's Department of Education and Knowledge, read through the index it declares of itself, and the places its own two editions disagree.</desc>
+<style>
+.ed-cover-10 .wm{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;fill:#1A1410}
+.ed-cover-10 .ar{font-family:'Amiri',Georgia,serif;fill:#1A1410}
+.ed-cover-10 .kick{font-family:'JetBrains Mono','Courier New',monospace;fill:#1F5C63;letter-spacing:3px}
+.ed-cover-10 .th{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;fill:#1A1410}
+.ed-cover-10 .thm{font-family:'JetBrains Mono','Courier New',monospace;fill:#1F5C63;letter-spacing:2px}
+</style>
+<rect x="40" y="40" width="600" height="800" fill="#EFEDE6" stroke="#1A1410" stroke-width="1"/>
+<rect x="54" y="54" width="572" height="772" fill="none" stroke="#1A1410" stroke-width="0.5"/>
+<g stroke="#1A1410" stroke-width="0.7">
+<path d="M74 68 V80 M68 74 H80"/><path d="M606 68 V80 M600 74 H612"/>
+<path d="M74 800 V812 M68 806 H80"/><path d="M606 800 V812 M600 806 H612"/>
+</g>
+<text class="wm" x="340" y="120" text-anchor="middle" font-size="40">Madār</text>
+<text class="ar" x="340" y="150" text-anchor="middle" font-size="22" direction="rtl">مدار</text>
+<text class="kick" x="340" y="180" text-anchor="middle" font-size="12">EDITION 10 · DEC 2026–JAN 2027</text>
+<line x1="300" y1="192" x2="380" y2="192" stroke="#1F5C63" stroke-width="1"/>
+<!-- one index, two editions: a single stem with seven pairs of arms, every left
+     arm the same length, two right arms short of their partner, and one arm
+     that runs its full length and ends at bare page -->
+<line x1="340" y1="370" x2="340" y2="670" stroke="#1F5C63" stroke-width="1.6" stroke-linecap="round"/>
+<g stroke="#1F5C63" stroke-width="1.6" stroke-linecap="round">
+<line x1="220" y1="370" x2="340" y2="370"/><line x1="340" y1="370" x2="460" y2="370"/>
+<line x1="220" y1="420" x2="340" y2="420"/><line x1="340" y1="420" x2="460" y2="420"/>
+<line x1="220" y1="470" x2="340" y2="470"/><line x1="340" y1="470" x2="400" y2="470"/>
+<line x1="220" y1="520" x2="340" y2="520"/><line x1="340" y1="520" x2="460" y2="520"/>
+<line x1="220" y1="570" x2="340" y2="570"/><line x1="340" y1="570" x2="460" y2="570"/>
+<line x1="220" y1="620" x2="340" y2="620"/><line x1="340" y1="620" x2="425" y2="620"/>
+<line x1="220" y1="670" x2="340" y2="670"/><line x1="340" y1="670" x2="460" y2="670"/>
+</g>
+<g fill="#EFEDE6" stroke="#1A1410" stroke-width="1.1">
+<circle cx="220" cy="370" r="4.4" opacity="0.9"/><circle cx="460" cy="370" r="4.4" opacity="0.9"/>
+<circle cx="220" cy="420" r="4.4" opacity="0.9"/><circle cx="460" cy="420" r="4.4" opacity="0.9"/>
+<circle cx="220" cy="470" r="4.4" opacity="0.9"/><circle cx="400" cy="470" r="4.4" opacity="0.9"/>
+<circle cx="220" cy="520" r="4.4" opacity="0.9"/><circle cx="460" cy="520" r="4.4" opacity="0.9"/>
+<circle cx="220" cy="570" r="4.4" opacity="0.9"/>
+<circle cx="220" cy="620" r="4.4" opacity="0.9"/><circle cx="425" cy="620" r="4.4" opacity="0.9"/>
+<circle cx="220" cy="670" r="4.4" opacity="0.9"/><circle cx="460" cy="670" r="4.4" opacity="0.9"/>
+</g>
+<text class="th" x="340" y="752" text-anchor="middle" font-size="21">One register, read in both its editions</text>
+<text class="thm" x="340" y="780" text-anchor="middle" font-size="11">EVERY ADDRESS DECLARED · TWO EDITIONS OF EACH</text>
+<g transform="translate(340,802)">
+<line x1="-34" y1="0" x2="34" y2="0" stroke="#1F5C63" stroke-width="1"/>
+<line x1="-34" y1="-5" x2="-34" y2="5" stroke="#1F5C63" stroke-width="1"/>
+<line x1="34" y1="-5" x2="34" y2="5" stroke="#1F5C63" stroke-width="1"/>
+</g>
+</svg>

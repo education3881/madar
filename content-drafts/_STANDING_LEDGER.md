@@ -2543,6 +2543,91 @@ sponsored by nobody.
 
 **Count: Ed10 0 of 6 shipped.** The window opens 28 December. **THE REGISTRY FLOOR OF TWO IS MET BY THE BOARD AND NOT BY THE CALENDAR, IT IS MET WITHOUT THE PARKED ROW CLEARING AT ALL, AND THIS SENTENCE NAMES NO COUNT OF ROWS** — **which rows stand where is read off the table below, and the floor is satisfied the moment two of them owe nothing but their flags.** *The count of rows and the cell of each row are in the table below; what belongs here is that the floor is a property of the REGISTRY and not of the calendar, so it is met by commissioning and not by waiting.* *(This line read **THREE ROWS ON THE BOARD AS OF THE 2026-12-16 MORNING CONTENT RUN, TWO OF THEM COMMISSIONED IN THAT ONE RUN** until the 2026-12-17 second content run, and it was stale by **two rows** when that run read it: the 12-17 daily run commissioned rows 4 and 5 and this headline was not told. **Its own next clause had already said the count belongs in the table**, which is this file's own *a headline is a sentence too* lesson recurring one section further in — the body of the note stopped naming an operand the work can move and the sentence in front of it kept one. Removed rather than corrected, so there is nothing here for the next commission to make wrong.)* **The edition's slate is DELIVERED — nine candidates, seven of them anchored on 2026-12-16 — at `content-drafts/recon/2026-12-16-ed10-slate.md`.**
 
+### THE COVER IS DRAWN AND THE REGISTRY ROW IS COMPOSED — 2026-12-24 BY THE DAILY RUN, FOUR DAYS BEFORE THE WINDOW, WHICH IS THE TWO THINGS THE LEAD-IN STILL OWED
+
+**The 2026-12-24 first content run closed its own log by naming the risk this edition carries that is not a
+cell and is not on its board: `web/public/covers/edition-10.svg` was not on disk and no registry row for
+this edition had been composed anywhere in this file, against an edition that opens on the 28th with only
+one run — the 12-27 weekly review, one day out — scheduled before it.** Edition 09's cover sat on disk six
+days before its window and its row was build-tested two days before it. **Both are now on disk for Edition
+10 with four days in hand, which is the plan's own instruction executed rather than quoted:** *the Designer
+makes the cover in the lead-in, not on ship day.*
+
+| owed by the plan | state at 2026-12-24, by looking |
+|---|---|
+| slate, 9+ candidates, 2+ primary registers each | **`content-drafts/recon/2026-12-16-ed10-slate.md`**, delivered 2026-12-16, twelve days before the window |
+| cover in the house style | **`web/public/covers/edition-10.svg`**, 4,505 bytes, drawn in this run |
+| hero stills, one batch | **9 of 9 rows carry a still AND an og card** under `web/public/stills/` and `web/public/og/` |
+| registry row, composed and build-tested, NOT written to `editions.ts` | **composed here, in the single fenced `ts` block below, and build-tested on a real worktree in this run.** The 2026-12-06 amendment holds: the row goes into `web/src/lib/editions.ts` in the **same commit as the edition's first two pieces** and NOT at a review — `qa_selector_coverage` limb 1 reds on a `current` edition holding exactly one approved piece and limb 2 on a registry with no `current` edition at all |
+
+**THE COVER, AND ITS PROSE WAS VERIFIED AGAINST ITS OWN COORDINATES RATHER THAN WRITTEN BESIDE THEM.** The
+figure is one vertical rule 300 px down the centre line with **seven pairs of arms** leaving it, one pair at
+each of seven levels 50 px apart: every one of the seven left arms is 120 px and ends in an open circle,
+**five of the seven right arms are the same length as their partner and two are shorter at 60 and 85**, and
+**13 of the 14 arms end in a circle while one does not** — the right arm of the fifth level runs its full
+120 px and arrives at bare page. *One index, two editions, and the places the two do not agree.* Every one of
+those eight quantities was read back out of the file by parsing its own `line` and `circle` elements and
+comparing the ends against the circle centres, **before the `<desc>` was believed** — which is the six
+asset-prose defects of 2026-12-02 to 12-10 answered with an instrument instead of with care, and the reason
+the description can be quoted into `themeEn` at all.
+
+**THE ROW. `accent` and `ground` are READ off the SVG's own bytes and not chosen at the keyboard** — the
+cover's `.kick` rule declares `fill:#1F5C63` and its ground rect `fill="#EFEDE6"`, and `qa_composition`
+limb 2 asserts the accent against the inlined cover's kicker fill, so the pair is checked rather than
+preferred. **`themeEn` is the cover's own `<desc>` closing sentence**, extracted from the file rather than
+retyped, because an asset's description and the registry are two statements of one fact. **The en-dash in
+`periodEn` was READ off the four weekly rows already in `editions.ts` and asserted to be U+2013** with a
+space either side, because this file's own markdown carries plain hyphens and a row pasted unaltered would
+disagree with its nine neighbours in the one channel no reading cell checks. **`periodAr` renders the two
+months and the two years in Arabic-Indic numerals**, the convention of the four weekly rows above it.
+**`motif` is `throughline`**, the registry's key for a continuous rule, which is what the drawing is.
+
+```ts
+  {
+    number: 10,
+    periodEn: '28 December 2026 – 3 January 2027',
+    periodAr: '٢٨ ديسمبر ٢٠٢٦ – ٣ يناير ٢٠٢٧',
+    themeEn: "Abu Dhabi's Department of Education and Knowledge, read through the index it declares of itself, and the places its own two editions disagree.",
+    themeAr: 'دائرةُ التعليم والمعرفة في أبوظبي، مقروءةً من الفهرس الذي تُعلنه عن نفسها، والمواضعُ التي تختلف فيها نسختاها.',
+    ground: '#EFEDE6',
+    accent: '#1F5C63',
+    motif: 'throughline',
+    cover: 'edition-10.svg',
+    status: 'current',
+  },
+```
+
+**AND THE PROVENANCE COMMENT THAT GOES ABOVE IT IN `editions.ts` IS WRITTEN HERE AND NOT LEFT TO THE
+OPENING RUN, BECAUSE IT IS THE ONE PART OF AN OPENING THAT NO PRE-FLIGHT REHEARSES.** The 2026-12-21
+opening red `qa_composition` limb 2 on the first build with a defect in a comment that run had written
+twenty minutes earlier: the comment named two ordinals in the registry's own field syntax, the gate greps
+this file with a plain `number:` pattern, and it counted eleven rows against nine accents and REFUSED,
+correctly. *A rehearsal splices the literal; an opening commit is that splice plus the paperwork, and the
+paperwork is the half that has never been built.* **So the comment below carries no field name followed by
+a value anywhere in it, and that constraint is why it names the colours in words.**
+
+```
+  // Ed10 (founder directive, 2026-11-26): the UAE, with the focus on Abu Dhabi.
+  // Cover drawn 2026-12-24 by the daily run, four days before the window, and
+  // the row composed in the same run off that cover's own bytes. The accent is
+  // the hex the cover's .kick rule declares and the ground is the hex its
+  // ground rect declares - both READ rather than chosen, because
+  // qa_composition limb 2 asserts the accent against the inlined cover's
+  // kicker fill - and the English theme is the cover's own <desc> closing
+  // sentence, extracted from the file and never retyped. The literal was
+  // EXTRACTED from the one fenced ts block in _STANDING_LEDGER.md's Edition 10
+  // section, found by parsing the fenced blocks and never by grepping the
+  // file. The en-dash is U+2013 with a space either side, read off the four
+  // weekly rows above. DO NOT write a field name followed by its value
+  // anywhere in this comment: limb 2 string-searches this file and prose about
+  // a literal is indistinguishable from a literal, which cost the Edition 09
+  // opening its first build. Moves to the open state in the flip commit of
+  // this edition's first two pieces and never at a review, because
+  // qa_selector_coverage limb 1 reds on an open edition holding exactly one
+  // approved piece and limb 2 on a registry with none open at all.
+```
+
+
 ### TWO DATED OBLIGATIONS FALL DUE ON 2026-12-31, INSIDE THIS WINDOW AND ON A DAY NO WEEKLY REVIEW RUNS — WRITTEN HERE BY THE 2026-12-20 REVIEW BECAUSE THIS IS A FILE THAT DAY'S RUN WILL READ
 
 **The 2026-12-27 review is the LAST one before both, and the 2027-01-03 review is three days after both.**
