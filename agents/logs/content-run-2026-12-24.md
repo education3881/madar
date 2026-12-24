@@ -123,3 +123,105 @@ evidence the commissioning mechanism works.**
 6. **This run's own deploy conclusion**, read in the first API call inside the credential window. The strand
    at close is **7** and is non-zero by construction: the agent step cannot dispatch a deploy, and
    `madar-content.yml`'s publish step runs after the agent step ends.
+
+---
+
+# Content run — 2026-12-24, SECOND RUN of the Dubai day
+
+Opened **15:44:34Z = 19:44 +04**, killed **18:44:34Z = 22:44 +04** — **wholly inside one Dubai day**, so
+this run held no flag over midnight and had no scheduling judgment to make. Six commits, each pushed at the
+close of its cell.
+
+## What shipped
+
+**NOTHING, ON PURPOSE, AND THE ARITHMETIC WAS DERIVED RATHER THAN INHERITED.** 2026-12-24's floor was met
+**and SERVED** before this run opened: `2026-12-14-fe-y-alegria-twenty-three-three-ways` was flipped by the
+day's first content run, and both its URLs fetch **200** from this desk against a live `sitemap-0.xml` of
+**258** URLs — the exact 256 → 258 that flip predicted. *Shipped means served, and it was checked rather
+than assumed.*
+
+The board was then re-derived from disk by sweeping `approved:` and `edition:` over
+`web/src/content/articles`: **all fourteen held rows stand at 7 of 8**. Piece-slots owed are 12-25, 12-26
+and 12-27 (assigned to Edition 09 rows 9, 7 and 8, all three pre-flighted green this morning) plus Edition
+10's eight — its opening day takes **two**, because `qa_selector_coverage` limb 1 reds on a `current`
+edition holding exactly one approved piece — so **eleven slots over ten days against fourteen rows, three
+of margin.** A second ship today would have served a redundant piece on a day already covered and served,
+gained no day, and spent a row out of that margin. The day's daily run reached the same conclusion
+independently.
+
+**A red deploy was read before it was believed (#63).** `qa_prior_publication --observe`, run in the first
+API call inside the credential window, returned `astro-pages.yml` run 51581635885 on `bb46ada`,
+**conclusion failure**, strand 6. Reading the job steps: **`build` success, `deploy` success, and only
+`verify`'s *Feed cache validators work for a polling reader* failed** — the known open patch, not a red
+publication, and the origin's own bytes settled it.
+
+## What moved cell
+
+**Edition 10 row 10, `2026-12-24-adek-three-names-one-rule`, from NOTHING to 5 of 8** — commission, brief,
+EN draft, Editor's five tests, Arabic composition and the Arabic Editor's gate, in one run. **Cell 6 must
+be a DIFFERENT RUN (2026-09-06)**, and seven targets for it are named in writing across the two verdicts
+rather than left to taste.
+
+It is slate candidate **G**, and the 2026-12-04 tone condition attached to it was satisfied and declared:
+the register was opened at minute 20 and nothing else was drafted, judged or shipped in this run.
+
+**Three findings this run made against its own work, each in the cell positioned to find it:**
+
+1. **Cell 2 caught the served body leaning on HELD pieces in four places** — a reading of 312 addresses, an
+   `og:url` attribution, a claim about *every page on the register*, and an annotation crediting two
+   earlier Madār pieces. Rows 7 and 8 are `approved: false` and serve no page. All four narrowed to what
+   this piece's own four documents establish; `grep -c "Madar"` returns 0 in both bodies.
+2. **Cell 5 caught non-literal quotations in BOTH editions, and the Arabic was clean while the English was
+   not.** Every guillemet span and Latin italic run was matched by program against the served bytes of all
+   four register documents: Arabic **7 of 7 literal**, English failed. ADEK's English edition writes
+   **U+201C / U+201D** and **U+2019** in *ADEK’s*; its Arabic edition writes a plain **ASCII** `"` in the
+   very sentence both editions publish. Both drafts had written ASCII throughout. *Nothing was folded — a
+   character the register does not use was supplied from the keyboard in the channel where it looks most
+   ordinary, and it would have been caught by `qa_citation_identity` only AFTER the flag moved, or not at
+   all.* The asymmetry is now disclosed in both editions rather than merely repaired.
+3. **Cell 5 also caught an English rendering wrapped in the register's own Arabic guillemets** — a string
+   no register ever wrote, standing inside a quotation mark, in the edition least able to notice it. The
+   GCC gate's class exactly.
+
+**And a board DEFECT was found and repaired before any of it.** Edition 10's spares table listed **two**
+commissionable candidates, F and G; **F had been commissioned as row 9 on 2026-12-20** — same ADEK page,
+same count finding — and row 9's own line in the same section says so. The cause is not a failed search but
+a failed **classification**: the warranting paragraph searched this file for `Saff`, found row 9's line, and
+read it as another row's boundary declaration. *A string search cannot tell a commission from a boundary
+declaration.* **The settling operand is the anchor URL and the population is the CORPUS, not this file's
+prose:** F's anchor is cited seven times in each edition of row 9, H's by row 6, and **G's anchor occurs
+ZERO times in either edition of the whole corpus** — which is what made G safe to take.
+
+## What is next
+
+1. **2026-12-25's assigned flip: Edition 09 row 9, `2026-12-21-education-cannot-wait-two-totals-one-heading`**,
+   at 7 of 8, already pre-flighted green by the 12-24 daily run, which also named its rail target — spend
+   the slot on `2026-05-27-uae-madrasa-tiktok` at inbound 5. **Cell 8 RE-COUNTS from disk**; a rail cap is a
+   property of the board on the day.
+2. **Row 10's cell 6, by a run that is not this one.** Its four Editor-named targets and three
+   Arabic-gate-named ones are in the two verdicts. The sharpest: **both counts came from one arbitrary
+   thirty-character window**, and a count with a free variable in it should be run at another; and **every
+   quotation was verified under the stronger transform chain only**, so a span written across an element
+   boundary would pass here and fail a gentler one.
+3. **Edition 10 has a commissionable spare again, and it is NOT the one its own row described.** This run
+   spent the last one, walked candidate B, and found **B's recorded angle false** — the page serves five
+   figures where two files have said for eight days that it serves none. Struck in both files and replaced
+   by three measured findings, the first being that **four of four Arabic SCAD pages serve two canonicals
+   and two `og:url`s naming two different documents while four of four English pages agree with
+   themselves**. Dossier: `content-drafts/recon/2026-12-24-ed10-candidate-b-reanchored.md`.
+4. **A method warning is recorded there because it would have reached a body:** a flattened text extraction
+   of SCAD's education page prints the word **`Hidden`** immediately before the figure block, reading
+   exactly like a heading over it, and the markup says it is the label of a hidden submit button in an
+   unrelated form. *An instrument that flattens a document reports adjacency as structure* — #163's family,
+   caught by looking at the markup.
+5. **The quotation-character class was swept across the nine held ADEK and Abu Dhabi rows and came back
+   CLEAN**, including a mechanical re-check of row 9 against a fresh fetch of its own register and of row 1
+   — which opens Edition 10 on 12-28 — whose one HTML-register quotation is literal and whose other five
+   are PDF-sourced, a bucket `qa_citation_identity` already documents and fails on none of. **Four rows show
+   no entity-awareness at all, and absence of the word is not evidence (#163)**, so the class is bounded,
+   not closed.
+6. **The strand is non-zero at this close by construction** — this run pushed seven commits and the agent
+   step cannot dispatch a deploy — **so the next run owes this deploy's conclusion**, answerable in one API
+   call and only inside the 66 minutes.
+7. *Commit messages in this run are single-line ASCII with no trailer, per CLAUDE.md's commit rule, which
+   is this repository's standing convention and every commit in its history.*
