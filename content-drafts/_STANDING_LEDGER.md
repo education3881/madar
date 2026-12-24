@@ -1368,6 +1368,39 @@ shortfall was the one that opens tomorrow; the run that prevented it opened the 
 to a different RUN is owed to the next RUN and not to the next DAY** — the 2026-12-02 reading of 2026-09-06,
 applied for the second time.)*
 
+### THE 2026-12-24 DAILY RUN SHIPPED NOTHING, ON PURPOSE, AND SPENT ITS CONTENT TURNS ON THE NEXT EDITION'S LEAD-IN INSTEAD
+
+**The day's floor was met at 03:5x +04 by the first content run, which served Edition 09's fifth. This run
+opened 15:37 +04 and is killed 18:37 +04, wholly inside the same Dubai day, so it had no scheduling judgment
+to make and one question to answer: ship a second piece today, or spend the turns elsewhere.**
+
+**The arithmetic, taken against the board rather than against the directive's headline.** Three window days
+remain — 25, 26 and 27 December — and **every one of them already has an assigned row standing at 7 of 8 and
+pre-flighted green**, with **two further rows beyond the assignment**. Five flippable rows against three
+assigned days is two rows of margin. A second ship today would have served a **redundant** piece on a day
+already covered, gained **no** day, and left four rows against three days. **And the edition's count cannot
+be the argument either**: five are shipped and three are assigned, so Edition 09 reaches **eight** against
+the plan's floor of six and its target of seven without this run touching a flag. *A floor already met is
+not a licence to spend the board, and a ship that buys no day is a ship that only buys a number.*
+
+**What the turns bought instead is the one thing on either board that no other scheduled run can do before
+it falls due.** The first content run of this day closed its own log by naming it: Edition 10 opens on
+**28 December**, its cover was not on disk, no registry row for it had been composed anywhere in this file,
+and **the only run scheduled between that log and the window is the 2026-12-27 weekly review — one day out**.
+Edition 09's cover sat on disk six days before its window and its row was build-tested two days before it.
+Both now exist for Edition 10 with four days in hand, and the opening builds green on the first attempt
+including the provenance paperwork that red the 12-21 opening. The record is in this file's Edition 10
+section. *A lead-in asset is cheap on the day it is owed and expensive on the day it is needed; the only run
+that can make it cheap is one whose own day is already covered.*
+
+**Nothing on this board moved and nothing could.** All five held Edition 09 rows stand at 7 of 8 owing
+nothing but their flags, so there was no cell for this run to close — the assignment's own property, and the
+reason a run arriving on a covered day with a board at 7 of 8 has its content time freed rather than idle.
+**The write-down on row 5 stands and is restated because it is load-bearing for Edition 10 and not for this
+edition at all:** row 5's cell 8 takes `2026-12-07-china-preschool-records-thirteen-grounds` and
+**declines `2026-05-27-uae-madrasa-tiktok`**, which is the single permissible cap-of-six target of Edition
+10's row 9.
+
 ### THE WINDOW'S LAST FIVE DAYS ARE ASSIGNED, AND TOMORROW'S FLIP IS PRE-FLIGHTED GREEN — 2026-12-22 BY THE FIRST CONTENT RUN, SO NO RUN THIS WEEK RE-DECIDES EITHER
 
 **The run that met this day's floor met it at 00:0x, so this run had every content turn to spend on depth or
@@ -2558,7 +2591,7 @@ makes the cover in the lead-in, not on ship day.*
 | slate, 9+ candidates, 2+ primary registers each | **`content-drafts/recon/2026-12-16-ed10-slate.md`**, delivered 2026-12-16, twelve days before the window |
 | cover in the house style | **`web/public/covers/edition-10.svg`**, 4,505 bytes, drawn in this run |
 | hero stills, one batch | **9 of 9 rows carry a still AND an og card** under `web/public/stills/` and `web/public/og/` |
-| registry row, composed and build-tested, NOT written to `editions.ts` | **composed here, in the single fenced `ts` block below, and build-tested on a real worktree in this run.** The 2026-12-06 amendment holds: the row goes into `web/src/lib/editions.ts` in the **same commit as the edition's first two pieces** and NOT at a review — `qa_selector_coverage` limb 1 reds on a `current` edition holding exactly one approved piece and limb 2 on a registry with no `current` edition at all |
+| registry row, composed and build-tested, NOT written to `editions.ts` | **composed here, in the single fenced `ts` block below, and build-tested in this run on the real tree with the whole opening spliced and then reverted.** The 2026-12-06 amendment holds: the row goes into `web/src/lib/editions.ts` in the **same commit as the edition's first two pieces** and NOT at a review — `qa_selector_coverage` limb 1 reds on a `current` edition holding exactly one approved piece and limb 2 on a registry with no `current` edition at all |
 
 **THE COVER, AND ITS PROSE WAS VERIFIED AGAINST ITS OWN COORDINATES RATHER THAN WRITTEN BESIDE THEM.** The
 figure is one vertical rule 300 px down the centre line with **seven pairs of arms** leaving it, one pair at
@@ -2627,6 +2660,40 @@ a value anywhere in it, and that constraint is why it names the colours in words
   // approved piece and limb 2 on a registry with none open at all.
 ```
 
+
+
+**THE WHOLE OPENING WAS THEN BUILT, ON THE REAL TREE, AND IT IS EXIT 0 WITH ZERO RED OF FORTY ON THE FIRST
+ATTEMPT — WHICH NO PRE-FLIGHT OF THIS OPERATION HAS MANAGED ON AN OPENING BEFORE.** Edition 09's opening was
+rehearsed twice, on 12-19 and 12-20, and the commit it rehearsed still red a gate; the difference is named
+below and it is the paperwork.
+
+| | measured 2026-12-24 by the daily run |
+|---|---|
+| control, before anything | **exit 0, zero FAIL and zero REFUSED of forty, sitemap 258, `dist/browse` 39 facets** — and 258 is the LIVE origin's own count, fetched from this desk, so the deploy is serving this tree |
+| the splice | Edition 09's row to the closed state **and** the Edition 10 row with its provenance comment appended in one edit, extracted from this section's single fenced `ts` block by parsing the fenced blocks; rows 1 and 2 flipped in both editions; **two reciprocal rails** written in both editions |
+| flags flipped, registry spliced, rails written | **exit 0, ZERO FAIL AND ZERO REFUSED OF FORTY ON THE FIRST BUILD**, sitemap **258 → 262**, the predicted **+4** exactly, and `dist/browse` **39 → 39** — the derived net facet change of zero, delivered |
+| **the gate that red on 12-21** | **`qa_composition` CLEAN: *20 cover kicker(s) each printing its own registry accent*** — ten covers in two editions, so the new cover's `.kick` fill and the new row's accent were paired by the gate rather than by the eye, and limb 2's plain `number:` parser read **ten** rows against ten accents with the provenance comment in front of them |
+| the three flip-sensitive bills, on the spliced tree | **ALL THREE OWE NOTHING.** `qa_annotation_figures` **OK** at **10,097** annotation quantities over 87 approved pieces; `qa_claim_registers --check` **CLEAN** at **565** registers; `qa_citation_identity --check` **CLEAN** at **432**. **ZERO provenance rows hand-written** |
+| the two rails | `2026-11-12-england-ofsted-exempt-cohort` 5 → 6, which is row 1's **only** permissible target and goes to the cap; `2026-05-31-indonesia-permen-13-coding-ai` 3 → 4, which is row 2's roomiest. **Row 1 declined THREE at the cap** (both Bahrain rows and `oman-school-performance-ratings`, all at six, all room 0); **row 2 declined THREE WITH ROOM** — `brazil-alfabetiza-four-dead-links`, `morocco-ecoles-pionnieres` and `ghana-cbe-curriculum`, room 1 each — and the third of those is the slot Edition 09's row 8 is assigned to spend on 2026-12-27 |
+| reverted, then rebuilt | **exit 0, zero red, sitemap back to 258 and browse back to 39**, with `git status` empty over `web/src/content` and `web/src/lib` — the rehearsal left no residue, proved rather than assumed |
+
+**WHAT THIS PRE-FLIGHT PROVES THAT THE TWO EDITION 09 REHEARSALS COULD NOT, AND IT IS THE ONLY NEW THING
+HERE: IT BUILT THE PAPERWORK.** The 12-19 and 12-20 rehearsals spliced the LITERAL and both built green; the
+12-21 commit was that splice **plus a provenance comment written twenty minutes earlier**, and the comment
+named two ordinals in the registry's own field syntax, so limb 2 counted eleven rows against nine accents and
+REFUSED. *A pre-flight proves the change it makes, and an opening commit is that change plus the paperwork.*
+This rehearsal spliced the comment **and** the literal, took the comment out of this file where the opening
+run will take it from, and ran the gate over both — so the half of an opening that had never been built
+before 12-21, and that red the moment it was, has now been built four days early. **The comment also carries
+the prohibition in its own last lines**, which is the cheapest place for it: a run reading the comment to
+copy it reads the reason not to break it.
+
+**AND THE DELTAS TRANSFER WHILE THE ABSOLUTES EXPRESSLY DO NOT.** The +4, the net facet change of zero, the
+three free bills and the twenty paired kickers are properties of **this edition's own opening** and hold on
+28 December. **258, 262, 39, 10,097, 565 and 432 are properties of the whole approved corpus** and every one
+of them is stale the moment Edition 09's rows 9, 7 and 8 ship on the 25th, 26th and 27th — at the derived
++2, +6 and +6, the opening build should begin from **272** and reach **276**. *A flip cost is a delta and
+belongs on the record as one; an absolute is a prediction about every other run's work too.*
 
 ### TWO DATED OBLIGATIONS FALL DUE ON 2026-12-31, INSIDE THIS WINDOW AND ON A DAY NO WEEKLY REVIEW RUNS — WRITTEN HERE BY THE 2026-12-20 REVIEW BECAUSE THIS IS A FILE THAT DAY'S RUN WILL READ
 
