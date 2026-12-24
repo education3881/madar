@@ -27,6 +27,25 @@ answerable by looking rather than by arguing — **and one week later it answere
 **The rule: an item raised for the Web Developer is written here in the same run that
 raises it.** An item that lives only in a QA log is not queued; it is mentioned.
 
+## The daily record for 2026-12-24 (daily run) — one row RAISED, no head taken, and zero DEFECT rows open
+
+**ZERO DEFECT ROWS ARE OPEN, counted today by reading the last cell of each live row rather than carried
+from the 12-22 count**, so under #116 the head would be the oldest OPEN row — and the founder directive
+parks the queue except for DEFECT rows, so **the head was NOT TAKEN and nothing was displaced.** Rows 212
+to 215 each say in their own words that nothing is served wrong.
+
+**ITEM 216 IS RAISED OUT OF THE GROWTH LANE, AND ITS SUBJECT IS A POPULATION RATHER THAN A BYTE:** an asset
+drawn for five pages is serving eighty-eight, and it got there by a default in a template rather than by a
+decision anybody took. Full record in
+`agents/growth/2026-12-24-a-card-drawn-for-five-doors-is-serving-eighty-eight.md`.
+
+### ITEM 216 RAISED — a share card drawn for five front doors now serves 88 pages, and the two it fits worst are the two whose subject is a set of drawings
+
+| # | Item | Owner | Raised | Verified how | Blocks |
+|---|---|---|---|---|---|
+| 216 | **`/og/brand-card.png` WAS DRAWN ON 2026-08-26 FOR THE FIVE PAGES THAT THEN HAD NO CARD AT ALL, AND IT NOW SERVES 88 OF THE 259 SERVED DOCUMENTS — A POPULATION 17.6× LARGER, REACHED BY A TEMPLATE DEFAULT RATHER THAN BY A DECISION.** Enumerated from `dist` rather than grouped: **78 browse facet pages** (36 `country`, 28 `topic`, 14 `region`, across both editions) and ten more — `404.html`, `about/`, both browse hubs, **both `/editions/` pages**, both home pages and both `/map/` pages. The other **171** documents declare their own raster card (85 approved pieces in two editions, plus VALENCE), and the corpus holds **87** distinct `og:image` values. **The cause is measured and is last week's growth finding read in a second lane:** *the browse surface grows by a field and not by the cadence* (12-21) — a new `country` or `topic` value crossing `taxonomy.ts`'s `n >= 2` bar emits two more pages, and each one inherits the brand card silently. **THE TWO PAGES IT FITS WORST ARE `/editions/` AND `/ar/editions/`**, which inline **nine edition covers** — ten from the day Edition 10 opens — each drawn for its own edition, each on disk as an SVG, and **not one of them reaching a social consumer in any form**: no raster of a cover has ever been generated, and the 2026-08-18 ruling applies unchanged, *no major consumer renders SVG*. So a reader who shares the editions page shares the same image as a reader who shares `/browse/topic/enrolment/`. **THE REPAIR IS PRICED AND DELIBERATELY NOT APPLIED:** the article pipeline already rasterises `public/stills/<slug>.svg` → `public/og/<slug>.png` at 1200×600; the same generator pointed at `public/covers/edition-NN.svg` yields ten files of roughly 10 KB, and the two editions pages then declare the **current** edition's card, `currentEdition` being already exported by `editions.ts` and already read by both pages. **The browse facets keep the brand card and should** — a facet page's subject is a list and a list has no portrait, so this is not a sweep. | **[WD]** + Designer | **2026-12-24** | Parsed the `og:image` of all 259 served documents in a green control build, counted the distinct values, and enumerated the 88 by path; then read `agents/logs/qa-2026-08-26.md` for the card's own origin and population at the time it was wired | **Nothing is served wrong and nothing is unreachable.** Every page has a card, every card is a raster, and `qa_consumer_surface` is correctly green. The cost is that the one surface whose subject is a set of pictures shares with none of them, and that an asset's audience grew 17.6× with nobody deciding it should |
+
+
 ## The daily record for 2026-12-22 (daily run) — one row CLOSED at zero days, one RAISED, and no head taken
 
 **ZERO DEFECT ROWS ARE OPEN, counted today by reading the last cell of each live row rather than carried from
