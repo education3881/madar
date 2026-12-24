@@ -4,7 +4,7 @@ dek: "Abu Dhabi's education department states which term it uses for children in
 date: 2026-12-24
 country: United Arab Emirates
 region: MENA
-level: K-12
+level: Both
 themes: [access, government-led programs]
 type: curated
 edition: 10
@@ -40,7 +40,14 @@ disabilities. On that page it tells a reader which term it uses for them, and na
 from.** The department's own index declares the page at two addresses, one for each of its languages, and
 both answered this desk directly on 24 December 2026.
 
-**In the body of that page the rule is followed. In the channels that name the page itself it is not.**
+**In the body of that page the rule is followed throughout. Of the three names the page gives itself, one
+uses neither term and two use the other one.**
+
+The page carries no date in its prose and the department's index gives it a `lastmod` of 2025-12-04, so
+nothing here is news. **What is current is the page**: it is the address a family in Abu Dhabi reaches today
+when they look for what the department provides for a child with a disability, and that family meets one
+name in the page's footer, a second in the breadcrumb near the top, and a third in the heading above the
+breadcrumb.
 
 ## The rule, printed in both editions
 
@@ -56,7 +63,8 @@ and states the rule in its own words: «يُطلق مصطلح "الطلبة أص
 *the term «students of determination» is used to refer to those receiving education.*
 
 **The rule is the register's own.** Nothing below prefers one term to the other, and this publication did
-not read Federal Law No. 29 of 2006; the quotation of it is ADEK's, presented as ADEK's.
+not read Federal Law No. 29 of 2006; the quotation of it is the department's, presented as the
+department's.
 
 ## Eleven uses in one edition, ten in the other, and eight of each follow the rule
 
@@ -71,7 +79,11 @@ by a form of the word *student*. Three are not.**
 The same instrument with the same window was run over the Arabic edition, where the phrase is «أصحاب
 الهمم». **It carries ten. Eight are preceded by a form of «طلبة». Two are not.**
 
-**Eight and eight, and the difference between the editions is one occurrence.**
+**Eight and eight, and the difference between the editions is one occurrence.** The parity itself is not
+the finding and is not offered as one: the two bodies are one document written in two languages, so prose
+that agrees is what a reader should expect. **What it establishes is where the editions do NOT agree.** The
+eight uses that follow the rule are the same eight passages in both. Every divergence between the two
+editions sits in a channel that names the page.
 
 **The two languages mark the distinction differently, and a sentence built on the shape of the English pair
 would be false of the Arabic.** In English the head noun changes: *People* of Determination becomes
