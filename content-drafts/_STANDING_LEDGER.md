@@ -1380,7 +1380,7 @@ operation has: **assigning the remaining days and proving tomorrow's flip before
 |---|---|---|---|
 | ~~**2026-12-23**~~ **SHIPPED** | 4 | `2026-12-13-education-above-all-five-figures-two-clocks` | **+2 — PREDICTED HERE AND DELIVERED, 254 → 256** |
 | ~~**2026-12-24**~~ **SHIPPED** | 6 | `2026-12-14-fe-y-alegria-twenty-three-three-ways` | **+2 — PREDICTED HERE AND DELIVERED, 256 → 258** |
-| **2026-12-25** | 9 | `2026-12-21-education-cannot-wait-two-totals-one-heading` | **+2** |
+| **2026-12-25** | 9 | `2026-12-21-education-cannot-wait-two-totals-one-heading` | **+2 — PRE-FLIGHTED GREEN ON 2026-12-24 WITH ITS BITE PROVED, 258 → 260, one rail, three bills free** |
 | **2026-12-26** | 7 | `2026-12-15-alwaleed-mustaqbal-four-totals` | **+6** |
 | **2026-12-27** | 8 | `2026-12-19-luminos-sixty-two-counters-none-in-the-text` | **+6** |
 
@@ -1449,6 +1449,83 @@ permissible, that writing all four strands nobody, that the sitemap moves exactl
 bills every other flip of this edition has had to measure come back free.** *Tomorrow's run inherits a
 measured path instead of a prediction, which is the 2026-12-19 practice that found ruling #178 — and this
 time the pre-flight came back clean, which is the outcome that earns no ruling and saves a day.*
+
+### SHIPPED 2026-12-24 — EDITION 09's FIFTH, AND TOMORROW'S FLIP IS PRE-FLIGHTED GREEN WITH ITS BITE PROVED
+
+**`2026-12-14-fe-y-alegria-twenty-three-three-ways` — *Twenty-three países, counted three ways* /
+«ثلاثةٌ وعشرون países، معدودةً ثلاثَ مرّات» — is Edition 09's FIFTH, served in both editions.**
+Gate: `content-drafts/verdicts/2026-12-24-fe-y-alegria-twenty-three-three-ways-publish-gate.md`.
+
+**THE RUN OPENED 2026-12-23 23:51:46Z = 2026-12-24 03:51 +04 AND IS KILLED 06:51 +04, SO IT SITS WHOLLY
+INSIDE ONE DUBAI DAY AND HAD NO SCHEDULING JUDGMENT TO MAKE AT ALL.** It executed the assignment the first
+content run of 2026-12-22 wrote into this file rather than re-deciding it — 12-24 → row 6, one row per day,
+oldest first. *The fourth consecutive edition in which a held row's ship date was decided by the run before
+the one that shipped it.* **AND THE TWO CLOCKS AGREE ON THIS ONE**, derived with the prescribed form and its
+control: `--date=short-local` returns **2026-12-24** and the same command without `-local` returns
+**2026-12-24** as well, because the flip commit landed just after 00:00Z. *A one-clock ship is not news; what
+is worth the line is that the control was still run, because the only way to know the clocks agree is to ask
+them both.*
+
+**THE ONE THING TO CARRY OUT OF THIS FLIP: THE FACET MODEL WAS VALIDATED BEFORE IT WAS USED TO PREDICT, AND
+FOR THE FIRST TIME IN NINE FLIPS THE VALIDATION CAUGHT SOMETHING.** The first model read **37** facets
+against the control build's own **39** second-level `dist/browse` directories. The cause is
+`countriesOf` (`web/src/lib/taxonomy.ts:80-83`), which is the **UNION** of `country` and `countries`
+deduped, where the instrument had replaced one with the other — so two country facets vanished from the
+model and would have vanished from the prediction. Repaired and re-validated **name for name, 39 of 39,
+zero in either direction**, and only then used. *Eight flips of this operation have validated the model and
+said so in their verdicts, and nobody until now had seen the validation fail. A delta predicted off an
+unvalidated model is a guess wearing a measurement's clothes, and the validation cost one command.*
+
+| | measured at the flip, 2026-12-24 |
+|---|---|
+| page cost, PREDICTED before any sitemap was read | **net facet change ZERO.** `region/LatAm-Caribbean` 14→15 and `country/Colombia` 2→3 are already facets; `topic/statistics` 8→9 stays inside the bar; **`topic/access` 57→58 sits ABOVE the `total/2` ceiling both before (42.0) and after (42.5)**, so it is not a facet either way and **nothing is DELETED**. Colombia's crossing was taken by row 1 on 2026-12-21, which is why this row cost +2 and not the +4 its cell-1 pricing carried |
+| the model, validated first | region 7 · topic 14 · country 18 = **39** against **39** `dist/browse` directories in the control build, name for name — **after the first model was found wrong by two** |
+| sitemap | **256 → 258**, the predicted **+2**; `dist/browse` **39 → 39** |
+| control | **exit 0, zero FAIL and zero REFUSED of forty, sitemap 256** — and **256 is the LIVE origin's own count**, fetched from this desk, so the deploy is serving this tree |
+| build | **flipped build exit 0, ZERO FAIL AND ZERO REFUSED OF FORTY, ON THE FIRST ATTEMPT** |
+| the three flip-sensitive bills | **ALL THREE OWE NOTHING**, measured on the flags-flipped tree — `qa_annotation_figures` **OK** at **9,793** quantities over **85** approved pieces, 3,399 of 3,399 annotation-only registered; `qa_claim_registers --check` **CLEAN** at **547**; `qa_citation_identity --check` **CLEAN** at **416**. **ZERO rows hand-written**, the cell-7 bill of 2026-12-17 having measured, paid and PROVED them a week early |
+| reciprocal rails | **FOUR written in both editions, NOTHING DECLINED** — `nz-ncea-corequisite` 3→4, `poland-ukrainian-students` 3→4, `ghana-cbe-curriculum` 4→5, `uae-madrasa-tiktok` 4→5 |
+| the split cap | **NOT EXERCISED.** All four land at or below six. *The right reason not to use a permission is not needing it* |
+| the rail sweep, re-taken from disk as cell 7 required | **REPRODUCES THE CELL-7 READING EXACTLY** — room 3 · 3 · 2 · 2, ten slots, all four `approved` in both editions with EN and AR outbound counts identical and **not one of the four railing back**. *That it did not move across seven days is a fact about those days and not a reason the sweep could have been skipped* |
+| inbound at the new slug | **0 → 4**, four times the limb's minimum, **asserted on the served artefact**: the eight target documents each render the slug **exactly once** and their rendered related-reading blocks carry **4 · 4 · 5 · 5** `related__link`s where they carried 3 · 3 · 4 · 4 |
+| can the four strand anybody? | **NO.** A bipartite feasibility re-scored from disk over the **fourteen** remaining held rows: **14 of 14 under the cap of six AND under the split cap of eight**, board minimum **1** and **2**, and **NOT ONE ROW MOVED** |
+| row 9's last slot | **NOT TOUCHED AND WRITTEN DOWN** — `fe-y-alegria-thirteen-years-ten-entries` at room 1, which row 9 needs tomorrow. Edition 10's row 1 is the board's other row at one and is likewise untouched |
+| the two fences | **BOTH DISCHARGED BY LOOKING.** The window's fourth day; and **both of row 1's URLs fetched 200 from this desk at the top of the run** — source 7 of this piece cites row 1 by URL, and **that edge lives in `sources:` where no gate and no dependency sweep of ours reads** |
+| registry | **NOT TOUCHED.** An `edition: 9` piece shipping inside Edition 09's own week moves no row |
+| held pieces still invisible | **14 held rows, ZERO reaching `dist` and ZERO in the sitemap**, counted |
+
+**THE PRE-FLIGHT OF 2026-12-25's FLIP — ROW 9, THE TIGHTEST ROW ON THE BOARD — RUN ON THE REAL TREE AND
+PROVED IN THREE BUILDS, WITH THE BITE PROVED AS CAREFULLY AS THE CONTROL:**
+
+| | measured 2026-12-24, after the ship above |
+|---|---|
+| control, the shipped tree | **exit 0, zero red of forty, sitemap 258** |
+| flags flipped **plus the ONE permissible rail** | **exit 0, ZERO FAIL AND ZERO REFUSED OF FORTY**, sitemap **258 → 260**, the predicted **+2** exactly, `dist/browse` **39 → 39** |
+| flags flipped, **NO rail** — the bite | **FAIL, exit 1.** `qa_body_links` inbound limb, **exactly two rows, `[en]` and `[ar]`**: *no piece points at it*. **So the one rail is doing the work and the green above is not luck** |
+| reverted, then rebuilt | **exit 0, zero red, sitemap back to 258** and `git status --short` empty — the pre-flight left no residue, proved rather than assumed |
+| page cost, derived before any sitemap was read | **net facet change ZERO.** `region/Europe` 8→9 already a facet; **`country/Switzerland` 0 → 1, BELOW the `n >= 2` bar, so it creates nothing** — which closes in the affirmative the `+2 at least` its own cell-7 bill left open; `topic/statistics` 9→10 inside the bar; `topic/access` 58→59 above the ceiling both ways. **The model was re-validated at 39 of 39 against the POST-SHIP build** rather than carried from an hour earlier |
+| the three bills, on the pre-flight tree | **ALL THREE OWE NOTHING.** `qa_annotation_figures` **OK** at **10,030** quantities over **86** approved pieces, 3,542 of 3,542 annotation-only registered; `qa_claim_registers --check` **CLEAN** at **556**; `qa_citation_identity --check` **CLEAN** at **423**. **ZERO provenance rows hand-written** |
+| inbound at row 9's slug | **0 → 1, WHICH IS THE LIMB'S MINIMUM AND ITS WHOLE MARGIN**, asserted on the served artefact: both editions of `fe-y-alegria-thirteen-years-ten-entries` render the slug once and carry **6** related links where they carried 5 |
+| the rails, re-scored from disk | row 9 holds **exactly ONE** permissible target under the cap of six and **FOUR** under the split cap — its other three rails (`sudan-cant-wait-to-learn`, `chad-sudanese-refugee-schooling`, `qatar-humanity-spark-strategy`) all sit at **6 with room 0**. **EN and AR rail lists identical, and none of the four rails back** |
+
+***THE TIGHTEST ROW ON THE BOARD NOW HAS THE MOST MEASURED PATH, WHICH IS THE RIGHT WAY ROUND.*** Row 9 is
+the only Edition 09 row whose inbound limb can be cleared exactly one way, and tomorrow's run inherits that
+way proved green, with the failure it would otherwise have met first shown to be a failure and then shown to
+be cleared by the single write available. *The 12-19 pre-flight found ruling #178 and the 12-22 one came
+back clean; this one came back clean AND proved its bite, which is the shape the non-negotiable asks for and
+the shape neither of the two before it had.*
+
+**AND ONE THING EDITION 10 IS OWED IS NOT ON DISK, RECORDED HERE BECAUSE THIS IS THE FILE ITS OWNER READS
+FIRST:** `web/public/covers/edition-10.svg` **does not exist** — the directory holds `edition-01` through
+`edition-09` and nothing else, enumerated at this run — and **no `editions.ts` row for Edition 10 has been
+composed anywhere in this file**, where Edition 09's was composed on 2026-12-15 and build-tested on a
+worktree on 2026-12-19, six and two days before its window. **Edition 10 opens Monday 2026-12-28 and the only
+weekly review before it runs on Sunday 2026-12-27, one day out.** The plan's own words are *the Designer makes
+the cover in the lead-in, not on ship day*, and the 2026-12-21 opening is the measured reason why: it red
+`qa_composition` limb 2 on the provenance COMMENT above the new registry row, which no rehearsal that
+splices only the literal can catch. *A content run does not draw covers and does not write the registry —
+this is a pointer and not a repair — but the gap is four days from falling due on a day with one run in it.*
+
 
 ### SHIPPED 2026-12-23 — EDITION 09's FOURTH, AND THE FIRST FLIP OF THIS EDITION WHOSE PRIOR DEPLOY HAD FAILED
 
