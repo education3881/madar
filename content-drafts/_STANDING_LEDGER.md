@@ -1380,9 +1380,9 @@ operation has: **assigning the remaining days and proving tomorrow's flip before
 |---|---|---|---|
 | ~~**2026-12-23**~~ **SHIPPED** | 4 | `2026-12-13-education-above-all-five-figures-two-clocks` | **+2 — PREDICTED HERE AND DELIVERED, 254 → 256** |
 | ~~**2026-12-24**~~ **SHIPPED** | 6 | `2026-12-14-fe-y-alegria-twenty-three-three-ways` | **+2 — PREDICTED HERE AND DELIVERED, 256 → 258** |
-| **2026-12-25** | 9 | `2026-12-21-education-cannot-wait-two-totals-one-heading` | **+2 — PRE-FLIGHTED GREEN ON 2026-12-24 WITH ITS BITE PROVED, 258 → 260, one rail, three bills free** |
-| **2026-12-26** | 7 | `2026-12-15-alwaleed-mustaqbal-four-totals` | **+6** |
-| **2026-12-27** | 8 | `2026-12-19-luminos-sixty-two-counters-none-in-the-text` | **+6** |
+| **2026-12-25** | 9 | `2026-12-21-education-cannot-wait-two-totals-one-heading` | **+2 — PRE-FLIGHTED GREEN 2026-12-24 WITH ITS BITE PROVED**, 258 → 260, ONE rail at the limb's minimum, three bills free |
+| **2026-12-26** | 7 | `2026-12-15-alwaleed-mustaqbal-four-totals` | **+6 — PRE-FLIGHTED GREEN 2026-12-24**, 258 → 264 and browse 39 → 41 gaining exactly `country/saudi-arabia` and `country/yemen`, FOUR rails, three bills free |
+| **2026-12-27** | 8 | `2026-12-19-luminos-sixty-two-counters-none-in-the-text` | **+6 — PRE-FLIGHTED GREEN 2026-12-24**, 258 → 264 and browse 39 → 41 gaining exactly `country/ghana` and `country/united-states`, TWO rails with lebanon DECLINED at the cap, three bills free. **It spends BOTH of `adek-five-test-pages`'s contested slots, 4 permissible → 2, written down** |
 
 **Five rows for five days, which is why row 5 was not in the table and row 10 is not either — AND ROW 5 IS NO
 LONGER THE REASON, BECAUSE THE SAME DUBAI DAY UNBLOCKED IT.** The assignment above is NOT re-decided and needs
@@ -1525,6 +1525,64 @@ the cover in the lead-in, not on ship day*, and the 2026-12-21 opening is the me
 `qa_composition` limb 2 on the provenance COMMENT above the new registry row, which no rehearsal that
 splices only the literal can catch. *A content run does not draw covers and does not write the registry —
 this is a pointer and not a repair — but the gap is four days from falling due on a day with one run in it.*
+
+
+### THE WHOLE REMAINING WEEK IS PRE-FLIGHTED GREEN — ALL THREE FLIPS SEPARATELY AND ALL THREE COMPOSED, 2026-12-24 BY THE FIRST CONTENT RUN, IN SEVEN BUILDS ON THE REAL TREE
+
+**Edition 09 has three days and three assigned rows left, and after shipping row 6 this run had its whole
+envelope to spend on depth or on nothing. The board owed no cell — all fourteen held rows stand at 7 of 8 —
+so what it spent them on is the one thing a run with slack can buy that a run on the day cannot: the next
+three flips, measured instead of predicted.**
+
+| flip | predicted page cost, DERIVED FROM THE BARS BEFORE ANY SITEMAP WAS READ | build | delivered |
+|---|---|---|---|
+| **12-25 · row 9** `education-cannot-wait-two-totals-one-heading` | **+2.** `region/Europe` 8→9 already a facet; **`country/Switzerland` 0 → 1, BELOW the `n >= 2` bar, creating nothing** — which closes in the affirmative the *+2 at least* its own cell-7 bill left open; `topic/statistics` 9→10 inside the bar; `topic/access` 58→59 above the ceiling both ways | **exit 0, zero FAIL and zero REFUSED of forty** | **258 → 260**, `dist/browse` 39 → 39 |
+| **12-26 · row 7** `alwaleed-mustaqbal-four-totals` | **+6.** `country/Saudi Arabia` **1 → 2** and `country/Yemen` **1 → 2**, both CROSSING the `n >= 2` bar, so two facet pages in two editions on top of the piece's own two; `region/MENA` 26→27 already a facet | **exit 0, zero FAIL and zero REFUSED of forty** | **258 → 264**, `dist/browse` **39 → 41**, gaining exactly `country/saudi-arabia` and `country/yemen` and **losing nothing** |
+| **12-27 · row 8** `luminos-sixty-two-counters-none-in-the-text` | **+6.** `country/Ghana` **1 → 2** and `country/United States` **1 → 2**, both crossing; `region/N-America` already a facet. *Its `countries:` list holds six and only two cross, which is why the cost is +6 and not +14* | **exit 0, zero FAIL and zero REFUSED of forty** | **258 → 264**, `dist/browse` **39 → 41**, gaining exactly `country/ghana` and `country/united-states` |
+| **ALL THREE AT ONCE** | **+14**, the three deltas composed, and the four facet keys are pairwise distinct so nothing collides | **exit 0, zero FAIL and zero REFUSED of forty** | **258 → 272** and `dist/browse` **39 → 43**, gaining exactly those four and losing nothing |
+| **reverted, then rebuilt** | — | **exit 0, zero red** | **sitemap back to 258, `dist/browse` back to 39, `git status --short` EMPTY.** The pre-flights left no residue, proved rather than assumed |
+
+**THE BILLS FOR THE WHOLE REMAINING WEEK ARE MEASURED AND ALL FREE — ZERO PROVENANCE ROWS HAND-WRITTEN
+ACROSS ALL THREE FLIPS:**
+
+| tree | `qa_annotation_figures` | `qa_claim_registers --check` | `qa_citation_identity --check` |
+|---|---|---|---|
+| shipped, 85 approved | OK at 9,793 | CLEAN at 547 | CLEAN at 416 |
+| + row 9 | **OK** at 10,030 over 86 | **CLEAN** at 556 | **CLEAN** at 423 |
+| + row 7 | **OK** at 9,984 over 86 | **CLEAN** at 555 | **CLEAN** at 423 |
+| + row 8 | **OK** at 10,000 over 86 | **CLEAN** at 562 | **CLEAN** at 430 |
+| all three, 88 approved | **OK** at 10,428 | **CLEAN** at 579 | **CLEAN** at 444 |
+
+**THE INBOUND LIMB, ASSERTED ON THE SERVED ARTEFACT RATHER THAN ON THE FRONTMATTER, AND THE BITE PROVED
+ONCE:** row 9 pays **0 → 1** with its single permissible rail, the limb's minimum and its whole margin, both
+editions of the target carrying **6** related links where they carried 5 — **and with that one rail removed
+the build FAILS, exit 1, exactly two rows, `[en]` and `[ar]`, *no piece points at it***, so the rail is doing
+the work and the green is not luck. Row 7 pays **0 → 4** with all four, its targets rendering the slug once
+each at **5 · 4 · 5 · 4** links where they carried 4 · 3 · 4 · 3. Row 8 pays **0 → 2** with its two and
+**declines `2026-07-07-lebanon-crisis-schooling` at the cap, room 0, which is free bookkeeping**; both its
+targets land at **6** exactly.
+
+**THE BOARD SURVIVES ALL THREE, COMPUTED AS A MATCHING WITH A WITNESS AND NOT AS A TALLY:** feasible
+**14 of 14** today, **13 of 13** after row 7's four writes, **13 of 13** after row 8's two, and **11 of 11**
+with all three flipped — at the cap of six AND at the split cap of eight, every time. **ONE NAMED ROW MOVES
+AND IT IS WRITTEN DOWN: `2026-12-16-adek-five-test-pages` goes from FOUR permissible targets to TWO when
+row 8 flips**, losing `ghana-cbe-curriculum` and `brazil-alfabetiza-four-dead-links` to the cap and keeping
+`indonesia-permen-13-coding-ai` (room 3) and `morocco-ecoles-pionnieres` (room 1). It is an Edition 10 row
+fenced to 2026-12-28 and it keeps two, so nothing is stranded — *but the run that flips row 8 should know
+it is spending both of a named row's contested slots, because the write-down is the only thing that has ever
+protected a held row's last target.*
+
+**WHAT THE WEEK CLOSES AT, IF THE THREE SHIP AS ASSIGNED: EDITION 09 AT EIGHT OF SIX, EVERY ONE OF THE
+WINDOW'S SEVEN DAYS SERVED, THE APPROVED CORPUS AT 88 AND THE SITEMAP AT 272** — counted off the tree with
+all three flipped rather than projected. **Two spares survive it**, `dubai-cares-framework-only-one-is-searchable`
+and `unrwa-one-total-stated-twice`, which is slack against a failure and not a day of cover.
+
+***AND THE ONE CAVEAT IS A UNIT: EVERY ABSOLUTE ABOVE IS MEASURED FROM TODAY'S TREE AND ONLY THE DELTAS
+TRANSFER.*** Row 8's `258 → 264` is not what its own day will read — on 12-27 the baseline is 258 + 2 + 6 =
+**266** and the flip lands at **272** — because an absolute is a prediction about every other run's work too.
+*The 2026-12-09 China gate earned this exact sentence when five predicted absolutes went stale between the
+prediction and its due date while all three deltas reproduced to the digit. The deltas are the asset here;
+the absolutes are this afternoon's weather.*
 
 
 ### THE WEEK'S LAST TWO FLIPS CANNOT STRAND EACH OTHER, MEASURED — AND THIS RUN'S OWN FEASIBILITY CLAIM WAS WEAKER THAN IT READ
