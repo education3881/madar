@@ -1527,6 +1527,55 @@ splices only the literal can catch. *A content run does not draw covers and does
 this is a pointer and not a repair — but the gap is four days from falling due on a day with one run in it.*
 
 
+### THE WEEK'S LAST TWO FLIPS CANNOT STRAND EACH OTHER, MEASURED — AND THIS RUN'S OWN FEASIBILITY CLAIM WAS WEAKER THAN IT READ
+
+**Written 2026-12-24 by the run that shipped row 6, against its own verdict rather than against somebody
+else's.** The flip above reported *a bipartite feasibility re-scored over the fourteen remaining held rows,
+14 of 14, and NOT ONE ROW MOVED.* **Both halves are true and the first measures something weaker than its
+name.** What was computed is a **per-row count** — does every held row still name at least one approved
+target with room? — which is a **necessary and not a sufficient** condition, because two rows can each name
+the same single remaining slot and be counted satisfied twice. The question the board actually faces is
+whether all fourteen can be paid **at once**, since every held row flips eventually.
+
+**SO IT WAS COMPUTED AS A MATCHING, WITH CAPACITIES AND A WITNESS: FEASIBLE 14 of 14 AT THE CAP OF SIX AND
+14 of 14 AT THE SPLIT CAP OF EIGHT**, one target per held row, no target over its room, printed in full.
+The verdict's conclusion survives its own correction. *A claim that reads like a flow problem and is
+computed as a tally agrees with the flow problem on every board that is not tight, which is why nothing has
+caught it: the two answers separate only where the slack runs out, and that is the day the tally is the one
+you read.*
+
+**AND THE PRICE OF THE FOUR RAILS IS MEASURED RATHER THAN CALLED FREE.** Counted over the thirty-five
+distinct approved targets that any held row names: **the board held 41 slots before this run's four writes
+and holds 37 after, over the same thirty-five targets.** Three of the four landed in slots another held row
+claims, and **two took a contested slot from room 2 to room 1**:
+
+| this run's write | room before → after | held rows claiming that target |
+|---|---|---|
+| `2026-07-07-nz-ncea-corequisite` | 3 → 2 | **2** — `adek-nursery-slug-school-page`, `adek-two-editions-one-address` |
+| `2026-07-07-poland-ukrainian-students` | 3 → 2 | 1 — `adek-index-two-clocks-one-register` |
+| `2026-05-28-ghana-cbe-curriculum` | **2 → 1** | **2** — `adek-five-test-pages`, **`luminos-sixty-two-counters-none-in-the-text`, which ships 2026-12-27** |
+| `2026-05-27-uae-madrasa-tiktok` | **2 → 1** | **2** — `dubai-cares-framework-only-one-is-searchable`, `adek-eleven-nurseries-seven-names` |
+
+*A decline at the cap is free bookkeeping and a decline with room is a payment (2026-12-12). This flip
+declined nothing, and the matching says it did not have to — but the honest entry is that it spent four
+slots of a board holding 41, two of them contested, and the reason that was permissible is the matching and
+not the tally.*
+
+**THE PRACTICAL HALF, FOR THE THREE DAYS LEFT:**
+
+- **ROW 7 (2026-12-26) AND ROW 8 (2026-12-27) HAVE ZERO TARGETS IN COMMON**, enumerated: row 7 names
+  `yemen-teacher-pay-continuity` (room 2), `gaza-education-continuity` (3), `turkiye-earthquake-school-recovery`
+  (2) and `rohingya-myanmar-curriculum` (3); row 8 names `ghana-cbe-curriculum` (1),
+  `brazil-alfabetiza-four-dead-links` (1) and `lebanon-crisis-schooling` (**0, at the cap**). **So the 12-26
+  flip cannot strand the 12-27 one, and that is a fact about the two target sets rather than a hope.**
+- **ROW 8 HOLDS EXACTLY TWO PERMISSIBLE TARGETS AND BOTH ARE CONTESTED — but only by `adek-five-test-pages`,
+  an Edition 10 row fenced to 2026-12-28.** No row that can flip inside this window wants either slot, so the
+  contest cannot bite before row 8 ships. *A fence read in the direction that pays.*
+- **ROW 9 (2026-12-25) HOLDS EXACTLY ONE AND IT IS UNTOUCHED**, pre-flighted green above.
+- Row 7 holds **four**, all at or below the cap, and its EN and AR rail lists are identical with none of the
+  four railing back.
+
+
 ### SHIPPED 2026-12-23 — EDITION 09's FOURTH, AND THE FIRST FLIP OF THIS EDITION WHOSE PRIOR DEPLOY HAD FAILED
 
 **`2026-12-13-education-above-all-five-figures-two-clocks` — *Five figures, two clocks, and a summary with

@@ -91,3 +91,27 @@ editions, the assets served, in one commit with this row's line in `_STANDING_LE
 **Edition 09 stands at FIVE of six with three window days left — 25, 26 and 27 December — and the ledger
 names one row at 7 of 8 for each of them, so the floor of six is reached tomorrow and the target of seven
 on the 26th.**
+
+## Amended by the same run, after the flip: the feasibility claim above was weaker than it reads
+
+The table says *a bipartite feasibility re-scored from disk over the fourteen remaining held rows: 14 of 14
+… and NOT ONE ROW MOVED.* Both halves are true and the first **measures something weaker than its name**.
+What was computed is a **per-row count** — does every held row still name at least one approved target with
+room? — and that is a **necessary and not a sufficient** condition, because two rows can each name the same
+last remaining slot and be counted satisfied twice.
+
+**Re-computed as a matching, with capacities and a printed witness: FEASIBLE 14 of 14 at the cap of six and
+14 of 14 at the split cap of eight.** The conclusion survives its own correction; the method is now the one
+the sentence claimed.
+
+*A claim that reads like a flow problem and is computed as a tally agrees with the flow problem on every
+board that is not tight. The two answers separate only where the slack runs out — which is the one day
+somebody would be reading the tally for an answer it cannot give.*
+
+**And the price of the four rails is measured rather than called free.** Over the thirty-five distinct
+approved targets any held row names, **the board held 41 slots before these four writes and holds 37
+after**. Three of the four landed in slots another held row claims, and **two took a contested slot from
+room 2 to room 1** — `ghana-cbe-curriculum`, wanted by `luminos-sixty-two-counters-none-in-the-text` which
+ships 2026-12-27, and `uae-madrasa-tiktok`. Nothing is stranded and the matching says nothing had to be
+declined, but the honest entry is that this flip spent four slots of a board holding 41, two of them
+contested, and **the thing that made that permissible is the matching and not the tally.**
