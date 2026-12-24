@@ -2920,22 +2920,52 @@ only as good as the run that executes it on the day — so this repair does what
 `CLAUDE.md`'s own clause settled on: **it stops naming an operand the work can move.**)*
 
 **THE SPARES EXIST AND ARE NAMED, SO NO RUN HAS TO RE-DERIVE THEM AT THE MOMENT IT NEEDS ONE.** The
-2026-12-16 slate ranked nine candidates and **five became rows** — C to row 2, E to row 3, D to row 4, A to
-row 5, H to row 6 — while **rows 7 and 8 came from off-slate sweeps of row 7's own subject rather than from
-the slate at all.** Checked against this file by search and not by memory: `Showing 10 Indicators`, `Early
-Childhood Authority` and `1,056` occur **zero** times here, and `Saff` occurs only inside other rows'
-boundary declarations, never as a commission. **So FOUR candidates are unused and two are commissionable as
-they stand:**
+2026-12-16 slate ranked nine candidates and **SIX became rows** — C to row 2, E to row 3, D to row 4, A to
+row 5, H to row 6 **and F to row 9** — while **rows 7 and 8 came from off-slate sweeps of row 7's own subject
+rather than from the slate at all.** **SO THREE CANDIDATES ARE UNUSED AND EXACTLY ONE IS COMMISSIONABLE AS IT
+STANDS, WHICH IS HALF OF WHAT THIS TABLE SAID FOR FOUR DAYS:**
+
+*(This paragraph read `**five became rows** — C to row 2, E to row 3, D to row 4, A to row 5, H to row 6`
+and `**So FOUR candidates are unused and two are commissionable as they stand**` until the SECOND CONTENT RUN
+OF 2026-12-24, and the table below listed **F** as `ANCHORED, two registers read. Commissionable.` **F was
+commissioned as row 9 on 2026-12-20, four days before this run read it, and row 9's own table line in this
+very section says so in so many words — `Slate candidate F, ranked SIXTH of nine, taken over G at FIFTH`.**
+Two statements of one fact in one section, each internally tidy, disagreeing about whether this edition holds
+one spare or two: #135's shape with no gate in it, and the expensive half is that the stale one is a RISK
+assessment — a run arriving on 28 December short of a row reads this table to learn what it may commission,
+and it would have been sent at a page already published.
+**AND THE CAUSE IS THE METHOD THE PARAGRAPH NAMED AS ITS WARRANT.** It read *Checked against this file by
+search and not by memory: `Showing 10 Indicators`, `Early Childhood Authority` and `1,056` occur zero times
+here, and `Saff` occurs only inside other rows' boundary declarations, never as a commission.* The search ran
+and it found row 9's line; what failed is the CLASSIFICATION of what it found. **A string search cannot tell a
+commission from a boundary declaration** — #163's family for the second time in this edition's prose, and the
+three tokens checked beside it came back zero and were right, so four of the five readings in that sentence
+were correct and the sentence as a whole was false.
+**THE OPERAND THAT SETTLES IT IS NOT IN THIS FILE AT ALL, WHICH IS WHY SEARCHING THIS FILE COULD NOT SETTLE
+IT: IT IS THE ANCHOR URL, AND THE POPULATION IS THE CORPUS.** Re-derived at this run over
+`web/src/content/**` rather than over this ledger — F's anchor
+`/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries` is cited
+**seven times in each edition of row 9** and twice more as row 4's boundary declaration; H's anchor
+`/en/Programmes-and-Initiatives/Abu-Dhabi-Parents-Survey` is cited by row 6, the row that took it; and **G's
+anchor `/en/Education-of-People-of-Determination` occurs ZERO times in either edition of the whole corpus**,
+as does the second address G rests on. *A candidate is spent when a BODY cites its register as a subject, so
+the question is asked of the served directories and never of the board's own prose about them — the ledger is
+a record of commissions and the corpus is the population of them.*)*
 
 | spare | subject | slate rank | state |
 |---|---|---|---|
-| **F** | `Al Saff Al Emirati` — eleven private nurseries, and the register says eleven twice | 6 | **ANCHORED, two registers read. Commissionable.** |
+| ~~**F**~~ | `Al Saff Al Emirati` — eleven private nurseries, and the register says eleven twice | 6 | **SPENT — COMMISSIONED AS ROW 9 ON 2026-12-20 and standing at 7 of 8.** Struck at the second content run of 2026-12-24, which derived it from the corpus rather than from this file; the note above the table carries the cause |
 | **G** | the path says *People of Determination* and the page's own title says *Inclusive Education* | 5 | **ANCHORED, three registers read. Commissionable** — and rows 7 and 8 have since swept the title and `og:url` channels across all 343 declared addresses, **so whichever run takes G declares its boundary against both of them in writing before drafting**, exactly as row 1 owes one against candidate D. |
 | B | SCAD's education theme says `Showing 10 Indicators` and serves a figure for none | 8 | **PART-ANCHORED — values owed from a publication.** Not commissionable as it stands; the slate said so when it was written. |
 | I | the Early Childhood Authority — 1,056 URLs indexed, zero characters of text served | 9 | **CONDITIONAL.** It may rest on a sitemap and a `robots.txt` and on nothing else. |
 
-**So the arithmetic closes: eight rows for eight pieces, two commissionable spares behind them, and a door
-census already taken.** What it does **not** buy is slack for the two thin rows — a spare commissioned on 28
+**So the arithmetic closes: NINE rows for eight pieces, ONE commissionable spare behind them, and a door
+census already taken.** *(It read `eight rows for eight pieces, two commissionable spares behind them` until
+the second content run of 2026-12-24. **Both of its numbers moved and they moved in OPPOSITE directions** —
+the row count went up when F became row 9 on 12-20 and the spare count went down by the same commission, so
+this sentence was wrong twice over by one event, and the event is the one the table above it also missed.
+A sentence that reports a board as rows AND spares is reporting one quantity twice, and a commission moves
+both halves at once.)* What it does **not** buy is slack for the two thin rows — a spare commissioned on 28
 December cannot cover 28 December. **The rule this edition inherits from Edition 09, in its own words: the
 board is kept deep by COMMISSIONING and not by finding slack, and the commission has to happen before the
 day it covers.** *(This read `The honest statement of the risk is one sentence: if row 1 does not clear
