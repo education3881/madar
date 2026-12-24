@@ -2658,6 +2658,77 @@ non-empty, so a wrong sentence in it can outlive every repair made to the prose 
 whole board as a feasibility problem (14 of 14 payable in any flip order, slack 38), and the page-cost
 arithmetic in the section below. Those are the other two of the three bills, and both are already on file.
 
+### EDITION 10's SEVEN DAYS ARE ASSIGNED, ITS WHOLE PAGE COST IS DERIVED AND ITS RAIL ARITHMETIC IS PROVED FEASIBLE — 2026-12-24 BY THE FIRST CONTENT RUN, FOUR DAYS BEFORE THE WINDOW
+
+**The 12-20 sum did the day ARITHMETIC and never wrote the ASSIGNMENT. Edition 09's assignment has now been
+executed by four consecutive runs without one of them re-deciding it, which is the cheapest coordination
+this operation has, and Edition 10 had none. It has one now.**
+
+**THE ASSIGNMENT. Nine rows, seven days, the opening day taking TWO because the registry row's floor is two;
+ordered by COMMISSION DATE, oldest first, exactly as Edition 09's was:**
+
+| Dubai day | row | slug | page cost |
+|---|---|---|---|
+| **2026-12-28** *(opening, TWO in ONE commit with the registry row)* | **1** | `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` | **+2** |
+| **2026-12-28** *(the pair's second)* | **2** | `2026-12-16-adek-five-test-pages` | **+2** |
+| **2026-12-29** | 3 | `2026-12-16-abu-dhabi-nursery-seats-two-announcements` | **+2** |
+| **2026-12-30** | 4 | `2026-12-17-adek-nursery-slug-school-page` | **+2** |
+| **2026-12-31** | 5 | `2026-12-17-adek-index-two-clocks-one-register` | **+2** |
+| **2027-01-01** | 6 | `2026-12-17-adek-parent-survey-no-figure` | **+2** |
+| **2027-01-02** | 7 | `2026-12-18-adek-twenty-headlines-cut-in-one-edition` | **+2** |
+| **2027-01-03** | 8 | `2026-12-19-adek-two-editions-one-address` | **+2** |
+| — **SPARE** | 9 | `2026-12-20-adek-eleven-nurseries-seven-names` | **+2** |
+
+**ROW 1 OPENS BECAUSE THE FOUNDER'S PLAN SAYS SO IN SO MANY WORDS** — *finish its repairs in the Ed10 lead-in
+week and ship it as Ed10's first piece* — and the lead-in week finished them, cells 3 to 5 on 2026-12-22 and
+6 and 7 on 2026-12-23. **Row 9 is the spare because it is the newest, and that it is also the board's
+tightest row is a bonus rather than a choice**: the row whose rail arithmetic has the least margin is the one
+least likely to be called on. *Eight pieces across seven days meets the directive's target of seven and its
+floor of six with a row still in hand.*
+
+**THE WHOLE EDITION'S PAGE COST IS DERIVED AND IT IS UNIFORM, WHICH NO OTHER EDITION OF THIS OPERATION HAS
+BEEN: NINE ROWS AT +2 EACH, +18 FOR THE EDITION, WITH NET FACET CHANGE ZERO AT EVERY STEP.** Every one of the
+nine carries `region: MENA` and `country: United Arab Emirates` and **not one carries a `countries:` list** —
+both keys are already facets and the UAE sits far above the `n >= 2` bar — so **this edition creates no facet
+and deletes none, in any order.** Measured marginally against a running board, row by row, after the model
+was validated at **39 of 39** against a real build's own `dist/browse`. *An order-independent cost is the one
+kind a run can be handed four days early without the hand-off going stale: the assignment above can be made
+on age alone because page cost cannot argue with it.*
+
+**THE RAIL ARITHMETIC IS PROVED FEASIBLE FOR THE WHOLE EDITION AT ONCE, AND IT IS TIGHT.** Computed as a
+**matching with capacities and a printed witness**, over the board as it will stand **after Edition 09's
+three assigned flips have spent their rails**: **ALL NINE Edition 10 rows are simultaneously payable, 9 of 9
+at the cap of six and 9 of 9 at the split cap of eight.** Two rows hold **exactly ONE** permissible
+cap-of-six target each, and they are the opener and the spare:
+
+| row | permissible targets, cap 6 | the witness gives it |
+|---|---|---|
+| **1** `abu-dhabi-irtiqaa-biennial-yield` | **1** — `england-ofsted-exempt-cohort` at room 1; its other three all sit at the cap | `england-ofsted-exempt-cohort` — **and that slot is contested by row 4, which holds four targets and therefore yields** |
+| 2 `adek-five-test-pages` | 2 after row 8 of Edition 09 takes `ghana-cbe-curriculum` to the cap | `indonesia-permen-13-coding-ai` |
+| 3, 4, 5, 6 | 4 · 4 · 4 · 3 | chile · nz-ncea · poland · syria-certificate |
+| 7, 8 | 2 · 2, **both naming `colombia-icfes-four-calendars-no-fonts` at room 2**, which has room for both | colombia-icfes, twice |
+| **9** `adek-eleven-nurseries-seven-names` | **1** — `uae-madrasa-tiktok` | `uae-madrasa-tiktok` |
+
+***AND THAT LAST LINE IS WHY THE WRITE-DOWN ON EDITION 09's SPARE ROW 5 IS LOAD-BEARING FOR A WHOLE EDITION
+AND NOT FOR ONE ROW'S CONVENIENCE.*** Row 5's cell 8 is instructed to take
+`china-preschool-records-thirteen-grounds` and decline `uae-madrasa-tiktok`. **If it spends that slot
+instead, Edition 10 is 8 of 9 payable at the cap of six and its newest row can be flipped only under the
+2026-12-20 split cap.** The decline costs row 5 nothing — it needs one rail and holds two targets. *A decline
+with room is a payment (2026-12-12); this one is a payment made by one edition on behalf of the next, which
+is a thing no gate will ever ask for and no tally will ever show.*
+
+**AND THERE IS NO ORDERING CONSTRAINT ON THIS BOARD AT ALL, DERIVED RATHER THAN ASSUMED, AND BY BOTH OF THE
+TWO EDGES THAT CAN CREATE ONE.** Every `related:` rail of all nine rows points at an approved slug, and
+**every citation any of the nine makes of this publication's own work was enumerated and fetched**: only row
+1 makes any, four of them — `bahrain-bqa-public-grades`, `oman-school-performance-ratings`,
+`england-ofsted-exempt-cohort` and `bahrain-bqa-five-cycles` — and **all eight URLs, four slugs in two
+editions, fetch 200 from this desk.** There are **ZERO in-body internal links in any body of either edition**,
+which is the stronger edge: `qa_body_links.py:180` dereferences those against `dist` and would red the build,
+where a `sources:` URL is only asserted to be RENDERED. *Edition 09's row 6 carried exactly that `sources:`
+fence for ten days and no gate and no dependency sweep of ours would ever have reported it; this board was
+swept for both edges on purpose and holds neither.*
+
+
 ### THE DAY ARITHMETIC, WRITTEN DOWN BEFORE THE WINDOW RATHER THAN DISCOVERED INSIDE IT — 2026-12-20 BY THE DAILY RUN
 
 **Edition 09 had to commission a row mid-window because nobody had done this sum for it. This is the sum,
