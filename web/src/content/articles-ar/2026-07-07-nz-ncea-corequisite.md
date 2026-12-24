@@ -12,6 +12,7 @@ related:
   - 2026-07-16-australia-naplan-reset
   - 2026-06-17-korea-aidt-reversal
   - 2026-12-10-peru-umc-named-and-refused
+  - 2026-12-14-fe-y-alegria-twenty-three-three-ways
 contains_composites: false
 englishVersion: 2026-07-07-nz-ncea-corequisite
 sources:

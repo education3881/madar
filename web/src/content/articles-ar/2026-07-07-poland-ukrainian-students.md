@@ -12,6 +12,7 @@ related:
   - 2026-06-16-vietnam-tuition-free-public-school
   - 2026-07-04-kenya-cbe-grade10-pathways
   - 2026-07-07-ukraine-wartime-schooling
+  - 2026-12-14-fe-y-alegria-twenty-three-three-ways
 contains_composites: false
 englishVersion: 2026-07-07-poland-ukrainian-students
 sources:
