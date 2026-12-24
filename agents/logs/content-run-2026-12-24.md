@@ -108,4 +108,18 @@ evidence the commissioning mechanism works.**
    2026-12-28 and the only weekly review before it runs Sunday 2026-12-27, one day out.** A content run draws
    no covers and writes no registry, so this is a pointer; the measured reason it matters is the 12-21
    opening, which red `qa_composition` limb 2 on the provenance **comment** above the new registry row.
-5. **This run's own deploy conclusion**, read in the first API call inside the credential window.
+5. **EDITION 10's SEVEN DAYS ARE NOW ASSIGNED TOO, four days before its window**, which the 12-20 day
+   arithmetic had never done: nine rows, seven days, the opening day taking two for the registry floor,
+   ordered by commission date oldest first — row 1 opening because the founder's plan names it, row 9 the
+   spare because it is newest. **The edition's whole page cost is derived and UNIFORM, nine rows at +2 each,
+   +18, net facet change zero at every step and in any order**, because all nine carry `region: MENA` and
+   `country: United Arab Emirates` and none carries a `countries:` list. **Its rail arithmetic is proved
+   feasible for the whole edition at once — 9 of 9 at the cap of six and at the split cap of eight, with a
+   printed witness, measured over the board as it will stand after Edition 09's three assigned flips.** It is
+   tight: the opener and the spare each hold exactly ONE permissible cap-of-six target. **And no ordering
+   constraint exists, swept on BOTH edges** — every rail points at an approved slug, only row 1 cites this
+   publication's own work and all eight of those URLs fetch 200, and there are **zero in-body internal links
+   in any body of either edition**, which is the edge `qa_body_links` actually dereferences against `dist`.
+6. **This run's own deploy conclusion**, read in the first API call inside the credential window. The strand
+   at close is **7** and is non-zero by construction: the agent step cannot dispatch a deploy, and
+   `madar-content.yml`'s publish step runs after the agent step ends.
