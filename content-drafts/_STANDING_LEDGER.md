@@ -2626,17 +2626,27 @@ has, with nothing spare for a park, a return or a door.** *A board with zero mar
 a board that is one short — the first fails on its first surprise and the second fails on arrival, and only
 the second kind gets noticed.*
 
-**AND THIS BOARD HAS ALREADY HAD THE SURPRISE.** Two of the eight stand below 7 of 8: **row 1 at 2 of 8**,
-parked, with an Editor's return on file, four repairs owed, six cells open and — as of this run — a figure
-in its own status line placed off limits until the framework document is re-read; and **row 8, now at 6 of
-8, owing cells 7 and 8 and NEITHER of its verification cells.** *(This clause read `row 8, which stood at 3
-of 8 when this sum was written and stands at 4 of 8 from the SECOND CONTENT RUN of the same day … it owes
-four cells, both verification cells among them` until the second content run of the 2026-12-21 UTC day,
-which closed cell 6 and found cell 5's verdict already on disk with this table still reading `—` for it.
-**Both verification cells are now closed, which is the half of this sentence that was the edition's stated
-risk**, and what is left on the row is a drawing and a flag.)* **The other six owe nothing but their
-flags.** *Six of eight at 7 of 8 is what makes the registry
-floor of two safe on day one; it is also what makes rows 1 and 8 the whole of the edition's risk.*
+**THE BOARD HAD THE SURPRISE AND THE SURPRISE IS SPENT. THE CELL OF EVERY ROW IS IN THIS SECTION'S OWN
+NUMBERED TABLE AND THIS PARAGRAPH NAMES NO ROW'S CELL AND NO COUNT OF ROWS.** What belongs here is the
+judgment the table cannot hold, and as of the first content run of **2026-12-24** it is this: **the thing
+this paragraph was written to warn about has stopped being true, and the mechanism it prescribed is what
+ended it.** It said the edition's whole risk was two thin rows and that only the lead-in week's runs could
+prevent a shortfall; **the lead-in week's runs did exactly that, in four days and across seven desks, and
+the risk the sentence named no longer exists.** *(The superseded reading follows and is correct as history.
+It read `Two of the eight stand below 7 of 8: row 1 at 2 of 8, parked, with an Editor's return on file, four
+repairs owed, six cells open …; and row 8, now at 6 of 8, owing cells 7 and 8 and NEITHER of its
+verification cells … The other six owe nothing but their flags. Six of eight at 7 of 8 is what makes the
+registry floor of two safe on day one; it is also what makes rows 1 and 8 the whole of the edition's risk.`
+**It is wrong on both of its named rows and on its count, and it had been wrong for a day before this run
+read it:** row 1's cells 3, 4 and 5 all closed on 2026-12-22 and its cells 6 and 7 on 2026-12-23, and row
+8's cell 7 closed on 2026-12-22 — so a paragraph whose subject was *the whole of the edition's risk* went
+false while the table two screens below it was updated correctly by every run that did the work.
+**#144's shape again, and this instance is the expensive kind: the stale sentence is not a count beside a
+table, it is a RISK ASSESSMENT, and the run that arrives on 28 December reads it to decide what to do
+first.** The one earlier correction inside this very clause moved one of its two named rows and left the
+other standing, which is the 2026-12-14 narrowing's own lesson — a rule that lists the things to touch is
+only as good as the run that executes it on the day — so this repair does what the seventeen corrections of
+`CLAUDE.md`'s own clause settled on: **it stops naming an operand the work can move.**)*
 
 **THE SPARES EXIST AND ARE NAMED, SO NO RUN HAS TO RE-DERIVE THEM AT THE MOMENT IT NEEDS ONE.** The
 2026-12-16 slate ranked nine candidates and **five became rows** — C to row 2, E to row 3, D to row 4, A to
@@ -2657,9 +2667,23 @@ they stand:**
 census already taken.** What it does **not** buy is slack for the two thin rows — a spare commissioned on 28
 December cannot cover 28 December. **The rule this edition inherits from Edition 09, in its own words: the
 board is kept deep by COMMISSIONING and not by finding slack, and the commission has to happen before the
-day it covers.** *The honest statement of the risk is one sentence: if row 1 does not clear its four
-repairs, the edition is one piece short of its own window, and the only runs that can prevent that are the
-ones in the lead-in week, which begins 2026-12-21.*
+day it covers.** *(This read `The honest statement of the risk is one sentence: if row 1 does not clear
+its four repairs, the edition is one piece short of its own window, and the only runs that can prevent that
+are the ones in the lead-in week, which begins 2026-12-21.` **The lead-in week's runs cleared them: cells 3,
+4 and 5 on 2026-12-22 and cells 6 and 7 on 2026-12-23. The conditional's antecedent is false and the
+sentence is spent rather than wrong** — it named the one repair that mattered, named who could make it, and
+they made it. The superseded reading is correct as history and is kept because a prediction that came true
+is the only evidence this mechanism works.)* **THE RISK THAT IS LEFT IS NOT A CELL AND IS NOT ON THIS BOARD
+AT ALL: `web/public/covers/edition-10.svg` IS NOT ON DISK AND NO `editions.ts` ROW FOR THIS EDITION HAS BEEN
+COMPOSED ANYWHERE IN THIS FILE**, where Edition 09's cover sat on disk from 2026-12-15 and its row was
+composed the same day and build-tested on a worktree on 2026-12-19 — six and two days before its window.
+**Edition 10 opens Monday 2026-12-28 and the only weekly review before it runs on Sunday 2026-12-27, one
+day out.** *A content run does not draw covers and does not write the registry, so this is a pointer and not
+a repair; the measured reason it matters is the 2026-12-21 opening, which red `qa_composition` limb 2 on the
+provenance COMMENT above the new registry row — a defect no rehearsal that splices only the literal can
+catch, because an opening commit is that splice PLUS the paperwork.* Enumerated at this run: the covers
+directory holds `edition-01` through `edition-09` and nothing else, and this file holds no fenced `ts` block
+in its Edition 10 section.
 
 **ANSWERED ON 2026-12-20, THE DAY BEFORE THAT WEEK, AND BY THE MECHANISM THE SENTENCE ITSELF PRESCRIBED: A
 NINTH ROW WAS COMMISSIONED.** Row 9 entered this table at cell 1 from slate candidate **F**, so row 1's four
