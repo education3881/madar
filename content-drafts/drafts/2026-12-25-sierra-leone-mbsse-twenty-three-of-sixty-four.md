@@ -13,6 +13,10 @@ related:
   - 2026-12-10-peru-umc-named-and-refused
   - 2026-08-28-sierra-leone-sleic-outcomes
 contains_composites: false
+hero:
+  src: "/stills/2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four.svg"
+  alt: "A paper-cream page in ink with one orange accent. Two columns of short horizontal rules stand side by side, each rule 120 pixels long and 8 pixels below the one above it, with 100 pixels of plain paper between the columns. The left column has 64 rules, one for every page the register lists of itself, in the order it lists them: 23 of them are drawn in warm kiln-orange and the other 41 in ink, and the orange is the only colour on the page. They are not grouped - the longest unbroken run of orange is 6 rules and the longest unbroken run of ink is 8 - and the orange begins at the third rule from the top and ends on the last rule of all. The right column has 24 rules and no colour at all. Every one of them stands at exactly the height of a rule in the left column and never between two: 23 of the 24 stand level with an orange rule and exactly one stands level with an ink rule, and that one is the topmost rule on the page. No orange rule in the left column lacks a rule beside it in the right. So reading across, the right column is the orange set plus one, and the one is the first row of the left column. Nothing is labelled and there are no numerals anywhere."
+  caption: "سكون · The Still · Ministry of Basic and Senior Secondary Education"
 approved: false
 arabicVersion: 2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four
 sources:
