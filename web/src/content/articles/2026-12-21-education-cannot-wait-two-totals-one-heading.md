@@ -37,7 +37,7 @@ sources:
 hero:
   src: "/stills/2026-12-21-education-cannot-wait-two-totals-one-heading.svg"
   alt: "A paper-cream page in ink. Across the lower half, a long row of short uprights stands on one common baseline at one even spacing - forty-four marks in forty-six places. Forty-three are drawn in ink and are all the same length, so no height on this page stands for a quantity. One, near the right-hand end, is drawn in warm kiln-orange and is a short stub rising only a little way from the baseline: its place in the row is kept and its length is not. Two further places in the row carry nothing at all, leaving two clear gaps in the sequence, each twice the width of the spacing either side of it. Above the row, well clear of it, one short horizontal rule stands over two longer ones; the two longer rules begin at the same left edge as the short rule above them and end at different points, the shorter of the two reaching just under two thirds of the way along the longer. Nothing is labelled, nothing is numbered, no line touches any edge, and nothing else on the page is orange."
-approved: false
+approved: true
 ---
 
 Education Cannot Wait is, in its own words, *the global fund for education in crises within the United

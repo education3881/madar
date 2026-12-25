@@ -14,6 +14,7 @@ related:
   - 2026-07-07-chad-sudanese-refugee-schooling
   - 2026-05-31-qatar-humanity-spark-strategy
   - 2026-12-12-entreculturas-spanish-in-july-english-in-october
+  - 2026-12-21-education-cannot-wait-two-totals-one-heading
 contains_composites: false
 arabicVersion: 2026-12-12-fe-y-alegria-thirteen-years-ten-entries
 sources:
