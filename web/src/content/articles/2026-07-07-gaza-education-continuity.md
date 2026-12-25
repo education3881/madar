@@ -12,6 +12,7 @@ related:
   - 2026-05-28-iraq-mosul-library
   - 2026-07-07-syria-certificate-recognition
   - 2026-12-04-palestine-pisa-2025-widest-gap-one-reversal
+  - 2026-12-15-alwaleed-mustaqbal-four-totals
 contains_composites: false
 arabicVersion: 2026-07-07-gaza-education-continuity
 sources:

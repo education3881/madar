@@ -13,6 +13,7 @@ related:
   - 2026-05-28-iraq-mosul-library
   - 2026-12-04-palestine-pisa-2025-widest-gap-one-reversal
   - 2026-12-12-entreculturas-spanish-in-july-english-in-october
+  - 2026-12-15-alwaleed-mustaqbal-four-totals
 contains_composites: false
 englishVersion: 2026-07-07-turkiye-earthquake-school-recovery
 sources:
