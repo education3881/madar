@@ -142,9 +142,10 @@ and **5 · 4 · 5 · 4** in Arabic where they read 4 · 3 · 4 · 3. Both of the
 ## The two clocks
 
 Derived with the prescribed form and its control, `TZ=Asia/Dubai git log -S'approved: true'
---diff-filter=AM --date=short-local`, with the same command without `-local` as the control. The flip
-commit lands at **2026-12-25 23:5xZ = 2026-12-26 03:5x +04**, so **the two clocks name two different days
-and the published date is the Dubai one.** *A run wholly on one side of Dubai midnight has no choice to
+--diff-filter=AM --date=short-local`, with the same command without `-local` as the control, and run
+AFTER the commit rather than predicted. **The flip is `f1bdd35`: `--date=short-local` returns
+**2026-12-26** and the same command without `-local` returns **2026-12-25**, so the two clocks name two
+different days, the FLAG is doing the work and not the `TZ`, and the published date is the Dubai one.** *A run wholly on one side of Dubai midnight has no choice to
 make — the clocks disagree here by where the run sits in UTC and not by anything this run decided.*
 
 ## Verdict
