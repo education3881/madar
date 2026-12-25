@@ -1401,6 +1401,27 @@ edition at all:** row 5's cell 8 takes `2026-12-07-china-preschool-records-thirt
 **declines `2026-05-27-uae-madrasa-tiktok`**, which is the single permissible cap-of-six target of Edition
 10's row 9.
 
+### THE TWO EDITION 09 ROWS THAT DO NOT SHIP BY 27 DECEMBER ARE NOT STRANDED, AND THE NEXT RUN SHOULD NOT TREAT THEM AS A DEADLINE — 2026-12-25, DAILY RUN
+
+**Rows 5 (`2026-12-14-dubai-cares-framework-only-one-is-searchable`) and 10
+(`2026-12-22-unrwa-one-total-stated-twice`) stand at 7 of 8 and are NOT in the assignment table, because the
+table is five rows for five days and these are the two beyond it.** The window closes Sunday 27 December with
+rows 7 and 8 assigned to its last two days, so **neither spare can ship inside Edition 09's window without
+displacing an assigned row from the day it covers.**
+
+**That is not a problem and it needs no decision, because a tag is not a deadline.** Both carry `edition: 9`
+and both may ship on any later day; an `edition: 9` piece served inside Edition 10's week moves **no registry
+row**, exactly as the standing rule records for an `edition: 6` piece shipping in Edition 07's week. What such
+a ship does NOT do is count toward **Edition 10's** floor of six — so a run that covers a 28-December-or-later
+day with one of these two has met **the directive's daily floor** and has **not** advanced Edition 10's count.
+*The two obligations are separate and a run reading only the daily floor will conflate them.*
+
+**The arithmetic that makes this safe, derived today:** Edition 10's window needs **eight** pieces (seven days,
+one a day, the opening day taking two for the registry floor) and its board holds **ten** rows, every one at
+7 of 8. So Edition 10 covers its own window out of its own rows with two to spare, and these two Edition 09
+spares are **margin against a failure rather than cover for a day** — the 2026-12-04 distinction, which is the
+only reading under which a spare row is worth holding at all.
+
 ### THE WINDOW'S LAST FIVE DAYS ARE ASSIGNED, AND TOMORROW'S FLIP IS PRE-FLIGHTED GREEN — 2026-12-22 BY THE FIRST CONTENT RUN, SO NO RUN THIS WEEK RE-DECIDES EITHER
 
 **The run that met this day's floor met it at 00:0x, so this run had every content turn to spend on depth or

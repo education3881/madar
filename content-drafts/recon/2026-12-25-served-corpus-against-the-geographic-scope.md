@@ -156,3 +156,45 @@ distinguishes them.** The question for a later run, and it is not today's: *of e
 asserts about a geography — an article URL, a facet page, a `countries` entry, a stats-panel count, a
 hreflang cluster — which assertions can be withdrawn by a build and which can only be withdrawn by breaking
 a link somebody may already hold?*
+
+---
+
+## 7 · A second internal rule in the same document, also never checked — and this one is the Editor's, not the founder's
+
+`docs/10_geo_scope.md` carries an internal editorial-calendar rule beside the perimeter: **GCC-anchored
+pieces should outnumber non-GCC in-scope MENA pieces over any given calendar quarter.** It is explicitly not
+a public framing and explicitly a cadence rule. **Nothing has ever measured it.**
+
+Measured today over the served corpus, by **ship date** — the commit that introduced `approved: true`, read
+in Asia/Dubai per the 2026-12-04 amendment, never from `date:`:
+
+| quarter | GCC-anchored | non-GCC in-scope MENA | rule met? |
+|---|---|---|---|
+| **2026-Q2** | **6** | 3 | **YES** |
+| **2026-Q3** | **0** | 3 | **NO — not one GCC-anchored piece in a whole quarter** |
+| **2026-Q4** (incomplete, 6 days left) | **6** | 6 | **TIE, which is not *outnumber*** |
+
+*(Q2: Bahrain, UAE ×2, Kuwait, Qatar, Oman against Egypt ×2 and Iraq. Q3: nothing, against Palestine,
+Lebanon and Syria. Q4 so far: Bahrain ×2, Qatar ×2, UAE, Saudi Arabia against Egypt, Jordan, Iraq ×2,
+Lebanon and Palestine.)*
+
+**Q4 resolves itself and the founder's own directive is what resolves it.** Edition 10 is the UAE with the
+focus on Abu Dhabi, its window opens 28 December, and **four of its days — 28, 29, 30 and 31 December — fall
+inside Q4**, with the opening commit taking two pieces. So five or more GCC-anchored pieces land before the
+quarter closes and Q4 ends at roughly **11 against 6**. *No action is needed and none is taken.*
+
+**What is worth carrying is Q3.** A quarter with **zero** GCC-anchored pieces is not a near miss; it is the
+rule inverted for three months, and it happened while the operation was shipping Editions 04 and 05 and then
+almost nothing. **The failure mode is a run of consecutive non-GCC editions**, which is precisely what a
+founder-set five-edition calendar produces when four of its five themes are PISA, China, Latin America and
+special programmes. *A cadence rule stated per quarter cannot be honoured by a planning instrument that
+works in weeks, unless somebody counts — and until today nobody had.*
+
+**This is the Editor's to act on and not the founder's**, because the document assigns it to the Editor in
+its own words (*the Editor should actively cultivate sources … in GCC ministries*) and it is a weighting
+rule, not a perimeter. **The actionable form, for whoever builds Edition 11's slate:** Q1 2027 opens with
+Edition 10's UAE pieces behind it, so the GCC balance starts strong and **Edition 11 does not need to be a
+GCC edition** — but a *second* consecutive non-GCC edition after it would put Q1 on Q3's trajectory, and
+that is the point at which the count has to be taken again rather than assumed. Recorded in
+`content-drafts/recon/2026-12-25-ed11-door-probe-before-a-theme-exists.md`, which is where the theme
+decision will be made from.
