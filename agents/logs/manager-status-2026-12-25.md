@@ -61,6 +61,22 @@ should outnumber non-GCC in-scope MENA pieces per quarter. **Q2 met it 6–3; Q3
 mode is consecutive non-GCC editions. **Editor's to act on, not the founder's**, and it is recorded where
 Edition 11's theme will be chosen from.
 
+## Tomorrow's flip, built rather than derived
+
+Yesterday's pre-flight of row 7 proved a corpus of 85 and row 9 shipped in between, so this run **built** the
+maximal flip on today's tree: both flags plus all four reciprocal rails in both editions.
+**Exit 0, zero FAIL and zero REFUSED of forty; sitemap 260 → 266 at exactly the predicted +6; browse 39 → 41
+gaining precisely `country/saudi-arabia` and `country/yemen`, both named before any sitemap was read; all
+three flip bills free with zero provenance rows hand-written; inbound 0 → 4 per edition, asserted on the
+rendered artefact.** The bite was re-proved on the same tree — rails reverted with flags flipped reds
+`qa_body_links` at exactly two rows — and the revert left `git status` over `web/src` empty, rebuilt green at
+260 and 39.
+
+**Re-scored from disk: the maximal flip strands nothing.** All thirteen remaining held rows keep exactly as
+many permissible targets as before. **The board minimum is one and it is two rows**, both named in the ledger
+so the next flip does not spend them: `abu-dhabi-irtiqaa-biennial-yield` holds only
+`england-ofsted-exempt-cohort`, and `adek-eleven-nurseries-seven-names` holds only `uae-madrasa-tiktok`.
+
 ## Queued
 
 | for | what |

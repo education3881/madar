@@ -1401,6 +1401,47 @@ edition at all:** row 5's cell 8 takes `2026-12-07-china-preschool-records-thirt
 **declines `2026-05-27-uae-madrasa-tiktok`**, which is the single permissible cap-of-six target of Edition
 10's row 9.
 
+### TOMORROW'S FLIP IS NOT MERELY RE-DERIVED, IT IS BUILT — ROW 7 REHEARSED ON THIS DAY'S OWN TREE, 2026-12-25 BY THE DAILY RUN
+
+**The 12-24 pre-flight proved row 7's flip against a corpus of 85. Row 9 shipped on 12-25, so that build is a
+measurement of a tree that no longer exists.** This run re-derived the delta analytically and then **built
+it**, because a derivation that agrees with yesterday's build is agreeing with an instrument and not with
+today's artefact.
+
+| | measured 2026-12-25 on the real tree, spliced and reverted |
+|---|---|
+| control, before anything | **exit 0, zero FAIL and zero REFUSED of forty, sitemap 260, `dist/browse` 39** — and 260 is the LIVE origin's own count, fetched from this desk |
+| the splice | **eleven file edits: both flags, and the slug written into all FOUR rail targets in BOTH editions.** The maximal flip |
+| flags flipped, four rails written | **exit 0, ZERO FAIL AND ZERO REFUSED OF FORTY**, sitemap **260 → 266**, the predicted **+6** exactly, and `dist/browse` **39 → 41** gaining **exactly `country/saudi-arabia` and `country/yemen`** — both names derived from `taxonomy.ts`'s own bars before any sitemap was read |
+| the three flip-sensitive bills | **ALL THREE OWE NOTHING, with ZERO provenance rows hand-written.** `qa_annotation_figures` **OK**; `qa_claim_registers --check` **CLEAN at 564** registers; `qa_citation_identity --check` **CLEAN at 430** |
+| inbound at the new slug | **0 → 4 in each edition**, asserted on the rendered artefact rather than on the frontmatter: all four twins serve the link. **Four times the limb's minimum of one** |
+| **the bite, re-proved on this day's own tree** | rails reverted with the flags left flipped: **`qa_body_links` exit 1 with exactly TWO rows, `[en]` and `[ar]`, *no piece points at it*** — and the injection is asserted to have changed the artefact, the sitemap standing at 266 with the pair served |
+| reverted, then rebuilt | **exit 0, zero red, sitemap back to 260 and browse back to 39**, with `git status` over `web/src` **empty** — the rehearsal left no residue, proved rather than assumed |
+
+**THE WRITE-DOWN, RE-SCORED FROM DISK AFTER THE FOUR WRITES RATHER THAN ARGUED: THE MAXIMAL FLIP STRANDS
+NOTHING.** All **thirteen** remaining held rows hold **exactly as many permissible targets after row 7's four
+rails as before** — not one row loses a slot, because each of the four targets has room 2 or 3 and the flip
+takes one from each. **Three of the four ARE contested** and it costs nothing today: `gaza-education-continuity`
+by the UNRWA row, `turkiye-earthquake-school-recovery` by `adek-parent-survey-no-figure`, and
+`rohingya-myanmar-curriculum` by both `adek-index-two-clocks-one-register` and `adek-parent-survey-no-figure`.
+
+**THE BOARD MINIMUM AFTER THE FLIP IS ONE, AND IT IS TWO ROWS RATHER THAN ONE, SO BOTH SLOTS ARE NAMED HERE
+FOR WHICHEVER RUN FLIPS NEXT:** `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` holds only
+**`2026-11-12-england-ofsted-exempt-cohort`** (at five; its other three targets are all at the cap of six),
+and `2026-12-20-adek-eleven-nurseries-seven-names` holds only **`2026-05-27-uae-madrasa-tiktok`** (at five;
+its other two are at the cap). **Row 5's cell 8 already wrote down that it declines `uae-madrasa-tiktok` for
+exactly this reason.** *A rail cap is a property of the board on the day, and a flip that spends one of these
+two slots strands a row whose own flip will then red the inbound limb — the one moment the day cannot afford
+it.*
+
+**AND TWO OF ROW 7'S FOUR RAIL TARGETS ARE PIECES ISSUE #20 ASKS ABOUT**, which is recorded because it is a
+dependency nobody would look for: `yemen-teacher-pay-continuity` and `turkiye-earthquake-school-recovery` are
+two of the three served pieces this run found outside the perimeter. **Under the stated default (A2) nothing
+moves and these rails are permanent.** Under A1 they would point at 404s — which is costed on the issue
+itself: **11 approved-side rails, 22 rendered links, 4 held rows to rewrite, nothing orphaned and nothing left
+railless.** *The flip is correct either way and is not held for it; the arithmetic is written down so a later
+run does not discover it.*
+
 ### THE TWO EDITION 09 ROWS THAT DO NOT SHIP BY 27 DECEMBER ARE NOT STRANDED, AND THE NEXT RUN SHOULD NOT TREAT THEM AS A DEADLINE — 2026-12-25, DAILY RUN
 
 **Rows 5 (`2026-12-14-dubai-cares-framework-only-one-is-searchable`) and 10
