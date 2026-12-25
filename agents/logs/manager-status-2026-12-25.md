@@ -40,6 +40,27 @@ Record: `content-drafts/recon/2026-12-25-served-corpus-against-the-geographic-sc
 **217**, **218**, **219**, **220**. **None filed DEFECT**, on #116 clause (ii): a bucket states who can close
 a row, not how wrong it is, and a founder-owned row must not occupy a head a run is obliged to take.
 
+## Content, second pass
+
+With no cell to close and no permissible ship, the rest of the content time went to **Edition 11's doors** —
+the half of the 31-December slate that does not depend on the theme issue #19 still owes.
+**Sixteen registers probed**, three numbers each (status, bytes, characters of served text):
+**four answer in full** (both Sierra Leone registers, Lebanon at its `/ar` path, Rwanda), **four answer 200
+with 0 to 284 characters**, **three refuse or time out** (Egypt ×2, Jordan ×2 counted as two systems),
+and one is a class this operation had not met.
+
+**That one is the finding.** `education.go.ke` fails TLS verification because the server omits its
+intermediate certificate, and the same request with verification waived returns **200 with 106,191 bytes**.
+**A browser fetches the missing intermediate and `curl` does not**, so the register is readable by a reader
+and unreadable by every instrument here. *A chain failure is not evidence a register is down and is not a
+reason to swap a candidate under the plan's blocked-source rule.*
+
+**Also measured: the second internal rule in the scope document, never checked either** — GCC-anchored pieces
+should outnumber non-GCC in-scope MENA pieces per quarter. **Q2 met it 6–3; Q3 did not, at 0–3; Q4 stands
+6–6** and the founder's own Edition 10 resolves it inside the quarter. Q3's zero is the lesson: the failure
+mode is consecutive non-GCC editions. **Editor's to act on, not the founder's**, and it is recorded where
+Edition 11's theme will be chosen from.
+
 ## Queued
 
 | for | what |
