@@ -2842,7 +2842,7 @@ ordered by COMMISSION DATE, oldest first, exactly as Edition 09's was:**
 | **2027-01-02** | 7 | `2026-12-18-adek-twenty-headlines-cut-in-one-edition` | **+2** |
 | **2027-01-03** | 8 | `2026-12-19-adek-two-editions-one-address` | **+2** |
 | — **SPARE** | 9 | `2026-12-20-adek-eleven-nurseries-seven-names` | **+2** |
-| — **SECOND SPARE** | 10 | `2026-12-24-adek-three-names-one-rule` | **+2 — DERIVED, NOT MEASURED.** It carries `region: MENA` and `country: United Arab Emirates` and no `countries:` list, exactly as the nine above do, so the edition's uniform cost and its net facet change of zero both hold with it on the board. **Commissioned 2026-12-24 at 1 of 8 and it owes seven cells, so it is not available before the window** |
+| — **SECOND SPARE** | 10 | `2026-12-24-adek-three-names-one-rule` | **+2 — NO LONGER DERIVED: MEASURED ON A TRACKED FLAGS-FLIPPED TREE ON 2026-12-25 AT CELL 7**, sitemap 260 to 262 and `dist/browse` 39 to 39, with the facet model validated at 39 of 39 name for name against the control build first. The derivation below was right and is kept as the reasoning.** It carries `region: MENA` and `country: United Arab Emirates` and no `countries:` list, exactly as the nine above do, so the edition's uniform cost and its net facet change of zero both hold with it on the board. **Commissioned 2026-12-24 at 1 of 8 and it owes seven cells, so it is not available before the window** |
 
 **ROW 1 OPENS BECAUSE THE FOUNDER'S PLAN SAYS SO IN SO MANY WORDS** — *finish its repairs in the Ed10 lead-in
 week and ship it as Ed10's first piece* — and the lead-in week finished them, cells 3 to 5 on 2026-12-22 and
@@ -2893,6 +2893,60 @@ where a `sources:` URL is only asserted to be RENDERED. *Edition 09's row 6 carr
 fence for ten days and no gate and no dependency sweep of ours would ever have reported it; this board was
 swept for both edges on purpose and holds neither.*
 
+
+### THE OPENING COMMIT IS REHEARSED ON THE DAY'S OWN TREE AND BUILDS GREEN, INCLUDING THE ONE PART OF IT THAT HAS NEVER BEEN REHEARSED — 2026-12-25 BY THE SECOND CONTENT RUN, THREE DAYS BEFORE THE WINDOW
+
+**The 12-24 rehearsal proved the splice. This one proves the splice PLUS THE PAPERWORK, which is the part
+that red the Edition 09 opening, and it proves it against a corpus two pieces larger than the one the 12-24
+run measured.** Edition 09's sixth shipped hours earlier on this day and row 10 was placed, so the approved
+corpus moved 85 to 86 and the facet ceiling with it; a rehearsal is a measurement of a tree, and the tree
+had moved.
+
+| what | reading |
+|---|---|
+| control build, this tree | **exit 0, zero FAIL and zero REFUSED of forty**, sitemap **260**, `dist/browse` **39** |
+| facet model re-validated | **39 of 39 name for name** against the control build's own browse directories, 86 approved, before any prediction was made |
+| predicted page cost | **+4** — two pieces' four article pages and **net facet change ZERO** |
+| delivered page cost | sitemap **260 to 264**, `dist/browse` **39 to 39** — the prediction to the digit |
+| opening build | **exit 0, zero FAIL, zero REFUSED and zero DEFECT of forty**, 28 from `postbuild` and `CLEAN build_job_gates — all 12 build-job gates green`, zero `Duplicate id` |
+| the three flip bills | **ALL FREE, zero provenance rows hand-written** — `qa_annotation_figures` **OK at 10,334** quantities over 88 approved pieces, `qa_claim_registers --check` **CLEAN at 574**, `qa_citation_identity --check` **CLEAN at 439** |
+| reciprocal rails | **THREE written in both editions, nothing declined with room** — `england-ofsted-exempt-cohort` 5 to 6, `indonesia-permen-13-coding-ai` 3 to 4, `morocco-ecoles-pionnieres` 5 to 6, asserted on the served artefact at six, four and six rendered `related__link`s where five, three and five stood |
+| revert | tree restored, rebuild **exit 0, zero red, sitemap back to 260**, both pieces reaching `dist` **zero** times, both assets withheld, and **`ed-cover-10` gone from both editions indexes** |
+
+**THE ONE THING THIS REHEARSAL ADDS, AND IT IS THE ONLY PART OF AN OPENING THAT HAS EVER RED: THE PROVENANCE
+COMMENT WAS WRITTEN AND THE GATE READ IT AND PASSED.** The Edition 09 opening built twice because its
+comment named two ordinals in the registry's own field syntax and `qa_composition` limb 2 parses
+`web/src/lib/editions.ts` with two plain patterns, so the prose about a literal was counted as a literal.
+This run wrote the Edition 10 comment — seventeen lines, the full extraction provenance, the U+2013
+assertion and the warning inherited from that failure — **with every ordinal in words and no line naming a
+field beside a value**, and the gate returned `CLEAN qa_composition … 20 cover kicker(s) each printing its
+own registry accent`. **Twenty is ten rows in two editions, so limb 2 counted TEN registry rows against
+twenty accents and the comment is invisible to it.** *Both 12-19 and 12-20 rehearsed Edition 09's splice and
+both built green, and the opening still red, because a rehearsal splices the literal and an opening commit
+also writes the paperwork. This rehearsal writes the paperwork.*
+
+**AND THE RAIL ARITHMETIC WAS RE-SCORED FROM DISK RATHER THAN CARRIED FROM THE WITNESS TABLE ABOVE, WHICH
+FOUND IT UNDERSTATING ROW 2 BY TWO SLOTS.** That table gives row 2 **two** permissible targets *after row 8
+of Edition 09 takes `ghana-cbe-curriculum` to the cap*; today row 2 holds **FOUR**, because row 8 ships
+2026-12-27 and has not shipped yet. *The table was right as a forecast and is not a reading of the board,
+and the distinction matters in exactly one direction: a forecast of scarcity that turns out generous costs
+nothing, and the same forecast read as a reading would have had a run decline a slot it did not need to.*
+
+**THE ORDERING RISK WAS THEN SIMULATED AT ITS WORST CASE AND THE OPENING SURVIVES IT.** Row 1 holds
+**exactly ONE** permissible target, `england-ofsted-exempt-cohort` at room 1, and the question that matters
+is not how many rows name it but whether anything flips into it first. **Both assigned ships before the
+window — row 7 on 2026-12-26 and row 8 on 2026-12-27 — were enumerated and NEITHER names it**: row 7 rails
+at Yemen, Gaza, Türkiye and the Rohingya curriculum, row 8 at Ghana, Brazil and Lebanon. Simulated with both
+ships spending **every** permissible slot they hold, row 1 still holds **1** and row 2 still holds **2**. *A
+board with one slot is safe exactly when the runs between now and its flip are known not to want it, and
+that is an enumeration rather than a count.*
+
+**WHAT THIS DOES NOT SETTLE.** The rehearsal was run with `edition-09` moved to the closed state in the same
+splice, so the registry's floor of two is exercised and green — but the **Edition 09 count at close** is a
+figure the opening commit must read off the corpus at that commit and not off this table, and the edition
+still has two assigned days to serve. And the deploy is dispatched after the agent step ends, so **the next
+run owes this run's deploy conclusion**, answerable in one `qa_prior_publication --observe` call and only
+inside the sixty-six minutes.
 
 ### THE DAY ARITHMETIC, WRITTEN DOWN BEFORE THE WINDOW RATHER THAN DISCOVERED INSIDE IT — 2026-12-20 BY THE DAILY RUN
 
