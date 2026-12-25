@@ -1414,8 +1414,8 @@ operation has: **assigning the remaining days and proving tomorrow's flip before
 | ~~**2026-12-23**~~ **SHIPPED** | 4 | `2026-12-13-education-above-all-five-figures-two-clocks` | **+2 — PREDICTED HERE AND DELIVERED, 254 → 256** |
 | ~~**2026-12-24**~~ **SHIPPED** | 6 | `2026-12-14-fe-y-alegria-twenty-three-three-ways` | **+2 — PREDICTED HERE AND DELIVERED, 256 → 258** |
 | ~~**2026-12-25**~~ **SHIPPED** | 9 | `2026-12-21-education-cannot-wait-two-totals-one-heading` | **+2 — PREDICTED HERE AND DELIVERED, 258 → 260**, the ONE rail written at the limb's minimum, three bills free, bite re-proved on the day's own tree |
-| **2026-12-26** | 7 | `2026-12-15-alwaleed-mustaqbal-four-totals` | **+6 — PRE-FLIGHTED GREEN 2026-12-24**, 258 → 264 and browse 39 → 41 gaining exactly `country/saudi-arabia` and `country/yemen`, FOUR rails, three bills free |
-| **2026-12-27** | 8 | `2026-12-19-luminos-sixty-two-counters-none-in-the-text` | **+6 — PRE-FLIGHTED GREEN 2026-12-24**, 258 → 264 and browse 39 → 41 gaining exactly `country/ghana` and `country/united-states`, TWO rails with lebanon DECLINED at the cap, three bills free. **It spends BOTH of `adek-five-test-pages`'s contested slots, 4 permissible → 2, written down** |
+| **2026-12-26** | 7 | `2026-12-15-alwaleed-mustaqbal-four-totals` | **+6 — PRE-FLIGHTED GREEN 2026-12-24 AND ITS DELTA RE-DERIVED 2026-12-25 AGAINST A CORPUS ONE PIECE LARGER: the +6 HOLDS and the ABSOLUTES DO NOT — 258 → 264 becomes `260 → 266`**, because row 9 shipped in between and every absolute in a cell-7 bill is a count over the whole approved corpus (the 2026-12-09 lesson, met again). Browse 39 → 41 gaining exactly `country/saudi-arabia` and `country/yemen`, FOUR rails, three bills free. **THE SECOND OF THOSE TWO PAGES IS NOW A DECISION SOMEBODY READ RATHER THAN A DEFAULT OF `taxonomy.ts`:** Yemen is outside the perimeter `docs/10_geo_scope.md` sets, the page exists only because ONE ALREADY-SERVED PIECE also names it, and **this piece is NOT in breach** — its anchor is Saudi Arabia and its subject is a Saudi funder's own register, which the scope rule's *passing mention* clause permits. **It ships as assigned.** Standing-queue item **217**, issue **#20** |
+| **2026-12-27** | 8 | `2026-12-19-luminos-sixty-two-counters-none-in-the-text` | **+6 — PRE-FLIGHTED GREEN 2026-12-24 AND ITS DELTA RE-DERIVED 2026-12-25: the +6 HOLDS, the absolutes move to `260 → 266`** for the same reason as row 7's. Browse 39 → 41 gaining exactly `country/ghana` and `country/united-states`, TWO rails with lebanon DECLINED at the cap, three bills free. **It spends BOTH of `adek-five-test-pages`'s contested slots, 4 permissible → 2, written down.** **AND `country/united-states` IS A NAVIGATIONAL ASSERTION ABOUT A REDUCED-FOCUS GEOGRAPHY MADE BY A TEMPLATE BAR:** this row's `country` records where the Luminos Fund is INCORPORATED and its six measured programmes are in five other countries, which is standing-queue item **218** — the field doing two jobs, and an edition about funders being where they come apart. **It ships as assigned**: the subject is the fund's own register, holding it would strand the window's last day, and a facet page is build-derived and therefore withdrawn by a build where an article URL is not |
 
 **Five rows for five days, which is why row 5 was not in the table and row 10 is not either — AND ROW 5 IS NO
 LONGER THE REASON, BECAUSE THE SAME DUBAI DAY UNBLOCKED IT.** The assignment above is NOT re-decided and needs
@@ -4204,6 +4204,26 @@ ground.
   Arabic body keeps the Latin script's own conventions, italic included, because a journal title or a
   foreign-language phrase marks itself the way its own script marks it. The composer marks such a run
   with its `lang`, which the accessibility family has wanted since 2026-09-13.
+- **No piece is commissioned or flipped whose `country` is a geography `docs/10_geo_scope.md` places
+  outside scope (added 2026-12-25, daily run, prospectively and at no cost — no row on the board is
+  affected).** The perimeter is the founder's: that document's second sentence reserves expansion and
+  contraction to him, so this prohibition binds what is COMMISSIONED and settles nothing about what is
+  already served. Three approved pieces breach it and have since early July 2026; they are enumerated in
+  `content-drafts/recon/2026-12-25-served-corpus-against-the-geographic-scope.md`, raised as standing-queue
+  item **217**, and asked in issue **#20** with a default dated 2026-01-03 — **and they are not named here
+  or in that issue, because this repository is public and the document's own first line forbids publishing
+  its list (item 219).** *No gate exists for this and none is being built: `qa_geo_fields` asserts that a
+  geography RESOLVES IN THE DISPLAY MAP, which is green because the piece renders and is the opposite
+  question; and a gate whose only repair path runs through a founder decision would red every build until
+  he answered, forbidding the push that is the one thing able to clear it.*
+- **A commission whose `country` would record an INSTITUTION'S DOMICILE rather than the geography the piece
+  measures says so in the brief, in one line (added 2026-12-25).** `country` is read by three consumers as
+  *the geography this piece is about* — the browse surface, the statistics panel's *countries covered*, and
+  the scope rule above — and Edition 09's own founder-set theme makes the two come apart, because a funder
+  has a domicile and its programmes do not sit in it. Four of this edition's pieces write the field the
+  second way. **Both readings are true of the piece and the field cannot hold both**, so the declaration
+  goes in the brief where the Editor can see it rather than being inferred later off a facet page.
+  Standing-queue item **218**.
 - Where an acronym and a name are in **different languages**, the pair may be printed only if the **institution itself prints both together** in the body's language, and the annotation carries the owner's pairing in the owner's words with its register and date (**#141**). A translation is never silently promoted to an expansion; where the owner prints no name in our language, the body keeps the acronym.
 
 ## The hand-off lines a draft cannot reach the Editor without
