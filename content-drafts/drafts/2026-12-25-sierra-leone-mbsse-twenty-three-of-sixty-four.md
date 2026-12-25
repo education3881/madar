@@ -1,6 +1,6 @@
 ---
 title: "Twenty-three pages, and the sitemap that lists exactly those"
-dek: "Sierra Leone's basic education ministry lists sixty-four pages in its own sitemap. Twenty-three serve a betting advertisement at the same HTTP 200 as the rest. A second sitemap lists precisely those twenty-three."
+dek: "Sierra Leone's basic education ministry lists sixty-four pages in its own sitemap. Twenty-three serve a betting advertisement at the same HTTP 200 as the rest. A second sitemap lists exactly those."
 date: 2026-12-25
 country: Sierra Leone
 region: Africa
@@ -28,7 +28,7 @@ sources:
     url: "https://mbsse.gov.sl/npse-analysis/"
   - title: "MBSSE - the ministry's front page, cited for the reader's path and for the minister's name in the present tense. Fetched direct from this runner on 2026-12-25 (Asia/Dubai): http 200, 308,742 bytes. THE NAVIGATION FIGURES ARE COUNTED ON THIS DOCUMENT'S OWN HREFS and are labelled in the body as a statement about a reader rather than about the register: 57 DISTINCT internal page URLs after asset, upload and API paths are excluded, of which TWENTY are among the twenty-three, carried in FORTY-EIGHT separate href occurrences because this template repeats its mega-menu. EXACTLY THREE of the twenty-three are NOT linked from this page - '/directorate-of-inspectorate/', '/forms/' and '/policies/' - a number taken by differencing the sets and not by reading the menu. IT NAMES THE MINISTER IN ITS OWN WELCOME BLOCK IN THE PRESENT TENSE, a literal substring of its served text: 'Hon. Conrad Sackey, heads the Ministry and provides political leadership in delivering the Government&rsquo;s Free Quality School Education to all children in Sierra Leone.' - WITH THE REGISTER'S OWN RIGHT SINGLE QUOTATION MARK, U+2019, in 'Government&rsquo;s'. The only gendered forms used of any person in this piece are ones this register prints of him. NO BYTE LENGTH OF THIS PAGE IS LOAD-BEARING HERE: this publication established on 2026-12-12 that the page serves two lengths sixteen bytes apart because one of its own script tokens is drawn at random per request, and nothing in this piece rests on which length a given fetch drew."
     url: "https://mbsse.gov.sl/"
-  - title: "Internet Archive, Wayback Machine - three captures of 'https://mbsse.gov.sl/fqse/' from 2026, cited as an INDEPENDENT VANTAGE and for nothing else. The timeline was taken from the CDX index collapsed on digest; each of the three captures below was then fetched separately with the 'id_' modifier, which serves the archived bytes without the archive's own banner or rewriting, and classified on the same head markers used throughout. 2026-05-25 19:10:06 UTC, capture length 21,597, title 'FQSE &#8211; MBSSE' - the ministry's own page. 2026-07-11 17:46:17 UTC, length 31,395, title 'FQSE &#8211; MBSSE' - the ministry's own page. 2026-09-11 20:43:46 UTC, length 133,679, title 'HOKI234 * Agen Mbsse Gov Sl Situs Slot Gacor Hari Ini Slot88 Resmi' - not the ministry's. THE LENGTHS ARE REPORTED AS THE TELL THAT PROMPTED THE READING AND NOT AS ITS EVIDENCE: no classification in this piece is inferred from a capture length, and the four-fold jump is named in the body as what sent this desk to open the file. THE BRACKET IS A BRACKET AND NOT A DATE. These are two captures of a page, so what they establish is that the ministry's document was being served on 11 July and that the replacement was being served on 11 September; THEY DO NOT ESTABLISH WHEN THE PAGES WERE REPLACED, and no sentence in this piece says that they do. THE 25 MAY CAPTURE IS CITED FOR ONE FURTHER FACT: it is dated the same day as this publication's own piece that cites this URL. THIS IS THE ONE PLACE A BRAND STRING IS QUOTED IN THIS PIECE, and it is quoted because the finding is inside it: the string renders this ministry's own domain as a trading name."
+  - title: "Internet Archive, Wayback Machine - three captures of 'https://mbsse.gov.sl/fqse/' from 2026, cited as an INDEPENDENT VANTAGE and for nothing else. The timeline was taken from the CDX index collapsed on digest; each of the three captures below was then fetched separately with the 'id_' modifier, which serves the archived bytes without the archive's own banner or rewriting, and classified on the same head markers used throughout. 2026-05-25 19:10:06 UTC, archived document 104,553 bytes, title 'FQSE &#8211; MBSSE' - the ministry's own page. 2026-07-11 17:46:17 UTC, 184,480 bytes, title 'FQSE &#8211; MBSSE' - the ministry's own page. 2026-09-11 20:43:46 UTC, 742,553 bytes, title 'HOKI234 * Agen Mbsse Gov Sl Situs Slot Gacor Hari Ini Slot88 Resmi' - not the ministry's. TWO RULERS ARE IN PLAY HERE AND THE EDITOR'S CELL OF 2026-12-25 FOUND THIS ENTRY AND THE BODY PRINTING THE WRONG ONE AS THOUGH IT WERE THE PAGE'S. The CDX index reports a RECORD length, which is the stored and COMPRESSED payload - 21,597, 31,395 and 133,679 for the three captures - while the figures above are the DOCUMENTS, measured at this desk from the 'id_' fetches, at compression ratios of 4.84, 5.88 and 5.55. A sentence reading 'on 11 July the page was 31,395 bytes' is false about the page and true about the index row, and both numbers are now printed with the thing each measures named beside it. THE FOUR-FOLD JUMP SURVIVES BOTH RULERS - 4.03x in the documents and 4.26x in the records - so the claim that prompted the reading is unaffected, which is why it is kept rather than dropped. THE LENGTHS ARE REPORTED AS THE TELL THAT PROMPTED THE READING AND NOT AS ITS EVIDENCE: no classification in this piece is inferred from a capture length. THE BRACKET IS A BRACKET AND NOT A DATE. These are two captures of a page, so what they establish is that the ministry's document was being served on 11 July and that the replacement was being served on 11 September; THEY DO NOT ESTABLISH WHEN THE PAGES WERE REPLACED, and no sentence in this piece says that they do. THE 25 MAY CAPTURE IS CITED FOR ONE FURTHER FACT: it is dated the same day as this publication's own piece that cites this URL. THIS IS THE ONE PLACE A BRAND STRING IS QUOTED IN THIS PIECE, and it is quoted because the finding is inside it: the string renders this ministry's own domain as a trading name."
     url: "https://web.archive.org/web/20260911204346id_/https://mbsse.gov.sl/fqse/"
   - title: "Madar - 'Eight numbers with no year, and fourteen documents dated twice', this publication's own piece of 12 December 2026, cited because it read THIS register through one surface for a whole gate cycle and is the reason this piece exists. It reads the ministry's front page across nine fetches and requests all fourteen of that page's policy PDFs by HEAD; its declared population is that page and that page's own document hrefs, AND IT REQUESTS NO INTERIOR PAGE AT ALL. Counted in its served body on 2026-12-25: the strings 'fqse', 'emis', 'publications', 'syllabus', 'about-us', 'contact-us', 'bece', 'wassce', 'examination-entries', 'teacher-payroll', 'manuals' and 'leh-wi-lan' each occur ZERO times. THAT PIECE IS NOT IN ERROR AND ITS POPULATION IS DECLARED IN ITS OWN ANNOTATION; the twenty-three were already being served when it was written. It is also the source of this piece's count of prior coverage: 'grep -l' over the frontmatter 'country' field of both content trees returns FOUR Sierra Leone pieces, making this the fifth and the third to read this register - derived from the corpus at this desk rather than recalled, which is the discipline this operation earned on 2026-12-02 when five of its own artefacts called a piece the first on a country it had covered 187 days earlier."
     url: "https://education3881.github.io/madar/articles/2026-12-12-sierra-leone-eight-counters-no-year/"
@@ -48,6 +48,15 @@ stand in for, because beneath a head of Indonesian-language metadata each carrie
 text scraped from an unrelated American clothing retailer. The ministry's `/emis/` address serves 299,626
 bytes and more than nine thousand characters of readable English, and not one of those characters is about
 Sierra Leone. A reader who asked only whether the page answered would be told that it does.
+
+This is published today because three days ago this publication asked the same register whether it was open,
+and recorded that it was: 200 at the front page, 200 and nine thousand characters at `/emis/`, 200 and almost
+nine thousand at `/bece-analysis/`. Two of those three readings were of pages that are not the ministry's. And
+two of the addresses are in the sources of a Madār piece that has been served in both languages since May.
+Nothing below is a judgment about how this happened, which is not readable in any of these bytes, nor about a
+ministry's care, nor about whether anyone there knows. It is a reading of what a register serves at the
+addresses it publishes — and the last section of it is about this publication's own shelf, because the same
+measurement that found the register also found that three of our own instruments call it healthy.
 
 ## Which twenty-three
 
@@ -101,17 +110,20 @@ is not replaced, and that address is the ministry's front page. Zero replaced ad
 The intersection is twenty-three of twenty-three.
 
 So the second sitemap is the front page plus precisely the set of pages that are no longer the ministry's,
-with nothing left out and nothing extra. The register publishes an index of what it has stopped being. How
+with nothing left out and nothing extra. The register publishes an index of the pages that are no longer its
+own. How
 that came about is not readable in any of these bytes, and this piece does not guess at it. `/robots.txt`
 announces neither sitemap; it misspells the directive as `User-agents:` and its one `Sitemap:` line points at
 the front page, which is not a sitemap.
 
 ## How long
 
-Longer than this month. The Internet Archive holds `/fqse/` three times in 2026, and the capture lengths move
-in a way that sent this desk to open them. On 11 July the page was 31,395 bytes and titled *FQSE – MBSSE*. On
-11 September it was 133,679 and titled something else. Each capture was fetched in its archived form, without
-the archive's own banner, and read rather than inferred from its size.
+Longer than this month. The Internet Archive holds `/fqse/` three times in 2026, and its index showed the
+record for the page growing four-fold between two of them, which sent this desk to open all three. Fetched in
+their archived form, without the archive's own banner, the documents are 104,553 bytes on 25 May, 184,480 on
+11 July — both titled *FQSE – MBSSE* — and 742,553 on 11 September, titled something else. Those three figures
+are the archived documents, measured here; the index's own record lengths are 21,597, 31,395 and 133,679 and
+are a different quantity, being compressed. Each capture was read rather than classified from either number.
 
 Two captures are two captures. What they establish is that the ministry's document was being served on 11 July
 and that the replacement was being served on 11 September, which is one hundred and five days before this
@@ -150,11 +162,11 @@ the register and not an answer.
 
 ### Hand-off
 
-- `dek: 212/200 · title: 60/100` — **THE DEK IS OVER AND IS HANDED OVER ANYWAY, DECLARED RATHER THAN
-  QUIETLY CUT.** The schema caps `dek` at 200 and this desk cut its own 307 to 212; the remaining twelve
-  belong to the clause naming the status code, which is the sentence the Editor's ruling 4 makes
-  load-bearing, so the cut that fits is an editorial judgment and not a word count. **Cell 3 must make it,
-  and the build will refuse the pair until it does** — `dek: z.string().max(200)`.
+- `dek: 197/200 · title: 60/100` — **CUT AT CELL 3 FROM 212, WHICH THE DRAFT HANDED OVER AS OVER-LENGTH AND
+  DECLARED RATHER THAN HID.** The drafting cell cut 307 to 212 and said the remaining twelve belonged to the
+  clause naming the status code, which the Editor's ruling 4 makes load-bearing. **Cell 3 agreed with that
+  priority and found the twelve elsewhere**: the closing clause lost four words and the status-code clause is
+  untouched, so the sentence the piece turns on survives the cut whole. `dek: z.string().max(200)` satisfied.
 - `annotation == sentence` per leaned-on source: ☑ — nine entries. Every figure and every quoted span in
   the body appears in the entry for the document it was read from, with the fetch date, the status, the
   byte length and, where a count is the claim, the counting method and its ruler before the number.
