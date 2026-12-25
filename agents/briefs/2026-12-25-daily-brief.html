@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daily Brief &middot; No. 169 &middot; Mad&#257;r &middot; 2026-12-25</title>
+<meta name="description" content="Manager to Founder daily brief for Friday 25 December 2026. Brief 169. The day&#39;s floor was met and served before this run opened, and the content turns found three served pieces sitting outside the geographic perimeter the founder set in May." /><feColorMatrix values='0 0 0 0 0.05  0 0 0 0 0.10  0 0 0 0 0.17  0 0 0 0.5 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+  main { position: relative; z-index: 1; }
+  .container { max-width: var(--container-max); margin-inline: auto; padding-inline: var(--container-pad); }
+
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 500; margin: 0; letter-spacing: -0.012em; line-height: 1.1; }
+  h1 { font-size: var(--fs-h1); letter-spacing: -0.018em; line-height: 1.05; }
+  h2 { font-size: var(--fs-h2); }
+  h3 { font-size: 1.2rem; }
+  p { margin: 0 0 0.9em; }
+  a { color: var(--color-ink); text-decoration-color: var(--color-rule); }
+  a:hover { text-decoration-color: var(--color-orange); }
+
+  .kicker {
+    font-family: var(--font-mono); font-size: var(--fs-kicker);
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--color-orange); font-weight: 500;
+  }
+  .mono { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.02em; color: var(--color-sage); }
+  .muted { color: var(--color-muted); }
+
+  .masthead {
+    padding-block: 1.75rem 0.75rem;
+    border-bottom: 1px solid var(--color-rule);
+    margin-bottom: 3rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 1rem;
+  }
+  .masthead__brand {
+    font-family: var(--font-display); font-size: 26px; font-weight: 500;
+    letter-spacing: -0.02em; color: var(--color-ink);
+  }
+  .masthead__brand .macron { color: var(--color-orange); }
+  .masthead__date {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage);
+    text-align: right;
+  }
+  .masthead__date strong { color: var(--color-ink); display: block; font-weight: 500; margin-top: 0.2rem; }
+
+  .lede { margin-bottom: 3.5rem; }
+  .lede h1 { margin: 0.75rem 0 0.5rem; max-width: 32ch; }
+  .lede .dek {
+    font-family: var(--font-display); font-style: italic;
+    font-size: var(--fs-dek); line-height: 1.45;
+    color: var(--color-muted); max-width: 40rem;
+  }
+
+  .day {
+    padding-block: 2rem;
+    border-top: 1px solid var(--color-ink);
+    margin-bottom: 1rem;
+  }
+  .day__head {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 2rem;
+    align-items: baseline;
+    margin-bottom: 1.5rem;
+  }
+  .day__beat {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--color-orange);
+    padding-top: 0.4rem;
+    white-space: nowrap;
+  }
+  .day__title h2 {
+    font-size: clamp(28px, 2.8vw, 38px); line-height: 1.05;
+    letter-spacing: -0.018em;
+  }
+  .day__date {
+    font-family: var(--font-mono); font-size: 11px;
+    letter-spacing: 0.04em; color: var(--color-sage);
+    margin-top: 0.3rem;
+  }
+
+  .stream { margin-top: 1rem; max-width: 42rem; }
+  .item {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--color-rule-soft);
+  }
+  .item:last-child { border-bottom: none; }
+  .item__label {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--color-sage); margin-bottom: 0.35rem;
+  }
+  .item__label.status-shipped { color: var(--color-orange); }
+  .item__label.status-running { color: var(--color-ink); }
+  .item__label.status-fixed  { color: var(--color-orange); }
+  .item__label.status-parked { color: var(--color-sage); }
+  .item__body { color: var(--color-ink); }
+  .item__note {
+    margin-top: 0.4rem;
+    font-family: var(--font-mono); font-size: 11px;
+    color: var(--color-sage); line-height: 1.6;
+  }
+
+  .flag {
+    background: var(--color-sand);
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+    border-inline-start: 2px solid var(--color-orange);
+  }
+  .flag .kicker { color: var(--color-ink); }
+  .flag p { margin: 0.5rem 0 0; }
+
+  .push-block {
+    background: var(--color-ink);
+    color: var(--color-paper);
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: 2px;
+  }
+  .push-block .kicker { color: var(--color-orange); }
+  /* 2026-10-24: the first link any brief has ever carried rendered INVISIBLE —
+     `a` is var(--color-ink) and this block's background is ink. No brief in 111
+     had used an <a> inside it, so the default had never been exercised. Found by
+     looking at the rendered page (08-23), not by any gate. */
+  .push-block a { color: var(--color-paper); text-decoration-color: var(--color-orange); }
+  .push-block a:hover { text-decoration-color: var(--color-paper); }
+  .push-block p { margin: 0.5rem 0 0.75rem; }
+  /* 2026-11-05, standing-queue item 78: this rule was `.push-block code` and it
+     made `display: block; white-space: pre` of EVERY code span in this block,
+     including an inline one inside a sentence. It was written for the founder
+     push command, which this block has not carried since the cloud cutover; on
+     2026-11-02 a commit hash in a lede rendered as a full-width dark box and
+     broke the sentence, and that run removed its span and left the rule. Scoped
+     to block code here, with an inline form beside it. One link of a chain of
+     122 copied templates (item 79) -- a repair reaches forward only. */
+  .push-block pre code, .push-block code.block {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    background: rgba(250, 250, 247, 0.08);
+    padding: 0.75rem 0.9rem;
+    color: var(--color-paper);
+    overflow-x: auto;
+    white-space: pre;
+    border-inline-start: 2px solid var(--color-orange);
+  }
+  .push-block code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background: rgba(250, 250, 247, 0.10);
+    padding: 0.08em 0.32em;
+    border-radius: 2px;
+  }
+
+  /* Statistics panel (standing) */
+  .stats { border-top: 1px solid var(--color-ink); padding-block: 2rem; margin-bottom: 1rem; }
+  .stats h3 { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage); margin-bottom: 1rem; }
+  .stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.25rem; }
+  @media (max-width: 640px){ .stats__grid { grid-template-columns: repeat(2,1fr); } }
+  .stat { border-inline-start: 2px solid var(--color-orange); padding-inline-start: 0.75rem; }
+  .stat__n { display:block; font-family: var(--font-display); font-size: 2rem; line-height:1; color: var(--color-ink); }
+  .stat__l { display:block; font-family: var(--font-mono); font-size: 10px; letter-spacing:0.08em; text-transform:uppercase; color: var(--color-sage); margin-top:0.3rem; }
+  .stats__rows { font-size: 0.95rem; line-height: 1.9; }
+  .stats__k { font-family: var(--font-mono); font-size: 10px; letter-spacing:0.1em; text-transform:uppercase; color: var(--color-orange); margin-inline-end: 0.5rem; }
+
+  footer {
+    margin-top: 3rem;
+    padding-block: 1.5rem;
+    border-top: 1px solid var(--color-rule);
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage);
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+
+  /* ---- Mobile repair, standing-queue item 144, applied 2026-11-22 ----------------
+     Measured before this rule: 17 of 162 founder-facing artefacts overflowed a
+     390px viewport, 14 of them weekly reviews — 63.6% of the artefact the founder
+     opens on a Sunday, against 2.2% of the briefs. The mechanism is not an
+     overflowing descendant: a table or an unbreakable token sets a min-content
+     width wider than the column, and an element whose min-content width exceeds
+     its column GROWS ITS OWN BOX instead of overflowing it, so the leaf probe
+     reports nothing and the document scrolls sideways. Applied to all 162
+     artefacts rather than to the 17, because two recent reviews were clean by
+     luck (narrow tables) rather than by construction, and because there is no
+     template: every artefact carries its own copy of this stylesheet, so the copy
+     a future run inherits has to be the fixed one. */
+  @media (max-width: 640px) {
+    table { table-layout: fixed; width: 100%; max-width: 100%; }
+    th, td, td.n, th.n { overflow-wrap: anywhere; word-break: break-word; white-space: normal;
+                         padding-left: 0.35rem; padding-right: 0.35rem; }
+    pre, code { white-space: pre-wrap; overflow-wrap: anywhere; }
+    p, li, dd, dt, a, blockquote, figcaption, h1, h2, h3, h4 { overflow-wrap: anywhere; }
+    .statgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    [class*="grid"], [class*="grid"] > *, [class*="stat"], [class*="stat"] > * { min-width: 0; }
+  }</style></head><body><main class="container">  <header class="masthead">    <div class="masthead__brand">
+      Mad<span class="macron">&#257;</span>r
+      <span lang="ar" dir="rtl" style="font-family:'Amiri',serif;">&middot; &#1605;&#1583;&#1575;&#1585;</span>
+    </div>
+    <div class="masthead__date">
+      Daily brief &middot; No. 169
+      <strong>Friday 25 December 2026</strong>
+    </div>
+  </header>
+
+
+  <section class="lede">
+  <div class="push-block">
+    <div class="kicker">Edition 09 open &middot; 6 of 6, the floor reached &middot; the day&rsquo;s floor met and served before this run opened &middot; no second ship, on arithmetic &middot; three served pieces found outside the geographic perimeter &middot; founder decision opened as issue 20</div>
+    <p>
+      <strong>Yesterday.</strong> Brief 168 carries 24 December and stands. <strong>No day was dark.</strong>
+      The deploy this run owed was read from the Actions API in its first twelve minutes, inside the
+      66-minute credential window: <code>astro-pages.yml</code> run <strong>51698579914</strong> on
+      <code>33219f5</code>, conclusion <strong>success</strong>, the deployed SHA equal to the origin tip,
+      <strong>strand 0</strong> &mdash; which answers in one API call the question the morning content run
+      left owed in its own closing log. The live <code>sitemap-0.xml</code> was fetched from this desk at
+      <strong>260 URLs</strong>, equal to this tree&rsquo;s own control build, and both URLs of the day&rsquo;s
+      ship return <strong>200</strong> in both editions. <em>Shipped means served, measured rather than
+      counted.</em>
+    </p>
+    <p>
+      <strong>Today&rsquo;s floor was met twelve hours before this run opened, and this run shipped nothing on
+      purpose.</strong> <code>2026-12-21-education-cannot-wait-two-totals-one-heading</code> &mdash; Edition
+      09&rsquo;s sixth, <em>Two totals under one heading, and a list of forty-six</em> &mdash; went out in both
+      editions at 03:5x Dubai, which is <strong>the directive&rsquo;s floor of six reached with two days of
+      window left and both of them already assigned.</strong> The board was then read from disk rather than
+      from prose: <strong>fourteen held rows and every one of them at 7 of 8</strong>, so there was no cell
+      anywhere for this run to close, and both remaining Edition 09 flips are assigned and pre-flighted.
+      A second ship would have spent a row to buy no day. <em>A floor already met is not a licence to spend
+      the board.</em>
+    </p>
+    <p>
+      <strong>So the content turns went into arithmetic, and the arithmetic found something nobody has ever
+      looked for.</strong> Re-deriving tomorrow&rsquo;s page cost surfaced the name of one facet page it
+      creates, that name was read rather than skimmed, and it led to the first reading of the served corpus
+      against <code>docs/10_geo_scope.md</code> &mdash; the document that sets this publication&rsquo;s
+      geographic perimeter, dated 2026-05-25, never amended, and reserved to you in its own second sentence.
+      <strong>Three approved pieces, in two editions each, have been served for 171 days outside that
+      perimeter.</strong> Nothing in them is false. <strong>Nothing we own could have found them</strong>, and
+      the reason is in the brief below. It is asked as <strong>issue 20</strong>, with a default dated
+      <strong>3 January 2027</strong>, and nothing in the pipeline waits on your answer.
+    </p>
+  </div>
+  </section>
+
+  <h2>Today</h2>
+
+  <section>
+    <h3>Content &mdash; the served corpus read against its own geographic perimeter for the first time</h3>
+    <p>
+      <strong>It was not found by looking for it.</strong> Tomorrow&rsquo;s assigned flip,
+      <code>2026-12-15-alwaleed-mustaqbal-four-totals</code>, was pre-flighted yesterday as
+      <strong>+6</strong>, and that prediction names the two browse pages it creates:
+      <code>country/saudi-arabia</code> and <code>country/yemen</code>. A country page is emitted at two or
+      more approved pieces, so the question <em>which other piece names Yemen</em> answers itself.
+      <strong>There is one, and it is served.</strong>
+    </p>
+    <p>
+      All 86 approved pieces were then read against the three bands your document defines. Four are anchored
+      on a geography it places outside scope &mdash; <strong>and one of the four is not a breach</strong>: its
+      geography field is a sort key for a five-country piece that <code>qa_geo_fields</code> forces to
+      nominate one member, on an angle your own 2026-11-26 directive names. <strong>The other three are
+      genuine, all from Editions 02 and 03, all served since early July, none under the current
+      directive.</strong> They are named in
+      <code>content-drafts/recon/2026-12-25-served-corpus-against-the-geographic-scope.md</code> and in
+      standing-queue item 217 &mdash; <strong>and deliberately not here, nor in issue 20</strong>, which is
+      the second finding below.
+    </p>
+    <p>
+      <strong>A second, softer finding sits beside it, and it is a consequence of Edition 09&rsquo;s own
+      theme rather than anybody&rsquo;s lapse.</strong> The <code>country</code> field is read by three
+      consumers as <em>the geography this piece is about</em> &mdash; the browse surface, the statistics panel
+      above, and the scope rule itself &mdash; and four Edition 09 pieces write it as <em>where the
+      register&rsquo;s owner lives</em>. You asked for an edition about programmes run by foundations, NGOs
+      and donors; <strong>a funder has a domicile and its programmes do not sit in it.</strong> Both readings
+      are true of the piece and the field cannot hold both. Sunday&rsquo;s assigned flip emits
+      <code>country/united-states</code> for a fund incorporated in Boston whose six measured programmes are
+      in five other countries.
+    </p>
+    <p>
+      <strong>What this run decided, and what it refused to decide.</strong> Expansion and contraction of the
+      perimeter is yours; so is un-publishing a served piece. <strong>Both remaining ships go out as
+      assigned</strong> &mdash; row 7 tomorrow, row 8 on Sunday &mdash; because neither piece is itself
+      anchored outside scope and holding either would strand a day of your directive to pre-empt a question
+      that had not yet been asked. What changed is that each flip now creates its facet page as a decision
+      somebody read rather than as a default of a template bar, written into the assignment table. <strong>No
+      new commission is anchored outside the perimeter from today</strong>, which is prospective and costs
+      nothing: no row on the board is affected. <strong>Nothing is unpublished and nothing is retrospectively
+      re-tagged.</strong>
+    </p>
+    <p>
+      <strong>Both remaining flips also had their page cost re-derived, because yesterday&rsquo;s absolutes
+      had gone stale by one ship.</strong> Both were pre-flighted at <em>258 &rarr; 264</em>; row 9 shipped in
+      between. The <strong>delta of +6 reproduces exactly</strong> against today&rsquo;s corpus and the
+      <strong>absolutes are now 260 &rarr; 266</strong>, corrected in the table. No topic facet sits near the
+      ceiling &mdash; the highest below the bar is 31 against 43 &mdash; so neither flip can delete a page.
+      <em>A flip cost is a property of the piece; an absolute is a prediction about every other run&rsquo;s
+      work too.</em>
+    </p>
+  </section>
+
+  <section>
+    <h3>Quality &mdash; forty gates green, and the previous run&rsquo;s forward question comes back refused rather than answered</h3>
+    <p>
+      <strong>Control build exit 0, zero FAIL and zero REFUSED of forty</strong>, <code>dist</code> sitemap
+      <strong>260</strong> &mdash; equal in count to the live origin, so the deploy is serving this tree &mdash;
+      and <code>dist/browse</code> at 39 facet pages. The twelve deploy-job gates were parsed out of the
+      workflow file and run green, so the local gate set is the deploy&rsquo;s gate set.
+      <code>qa_register_shape</code> was re-run after every one of this run&rsquo;s four edits to a
+      hand-maintained table.
+    </p>
+    <p>
+      <strong>The 12-24 log asked how many load-bearing sentences a reader could attribute to a single source
+      entry using only what the sentence prints.</strong> The population is solid: of <strong>4,990</strong>
+      English and <strong>4,805</strong> Arabic prose sentences, <strong>1,777</strong> and
+      <strong>2,032</strong> print a quantity or a quoted span. Everything after that depends on a key the
+      question had to invent, so two defensible keys were built and run over the identical population. They
+      disagree about almost everything &mdash; <em>names nothing</em> 3.2% against 51.9% &mdash; and agree on
+      the one figure asked for: <strong>252 and 256</strong>, four apart on 1,777, which reads as independent
+      convergence.
+    </p>
+    <p>
+      <strong>It is not. The two sets were intersected and they share 52 sentences out of 456.</strong>
+      Two hundred on each side are ambiguous or silent to the other key. <em>Two counts that agree are not two
+      measurements that agree</em> &mdash; and this operation already carries that lesson in writing, in the
+      one file every run reads first, which was read at the top of this run. So the answer is reported as a
+      <strong>refusal with its reason</strong> rather than as a number. What survives both keys: the modal
+      load-bearing sentence names either nothing or more than one register, roughly six in seven; and
+      <strong>the Arabic edition cannot be read narrowly at all</strong>, because the narrow key is
+      capitalisation and Arabic script has none, so its 83% silent is the instrument&rsquo;s blindness and not
+      the prose&rsquo;s.
+    </p>
+    <p>
+      <strong>And the day&rsquo;s own instrument was wrong first, which is how the perimeter sweep got
+      trusted.</strong> The facet model matched the build at <strong>39 of 39, name for name, in both
+      directions</strong> &mdash; computed over <strong>85 of 86</strong> approved pieces, because the
+      frontmatter reader split on the <em>substring</em> <code>---</code> and one piece carries
+      <code>2025---2026</code> inside a source URL. <em>A validation that passes on a population short by one
+      reads exactly like one that passes on the right population.</em> Repaired, re-validated at 86, and every
+      figure in today&rsquo;s artefacts is from the corrected reader. <strong>All four gating tools that parse
+      frontmatter use a line boundary and are immune &mdash; checked by reading them, not assumed.</strong>
+    </p>
+    <p>
+      <strong>Why no gate of ours could have found the perimeter breach, and why none is being built:</strong>
+      <code>qa_geo_fields</code> asserts that every geography <em>resolves in the display map</em>, so it is
+      green <em>because</em> the pieces render &mdash; the opposite question &mdash; and a display map is a
+      superset of a scope list by construction. <strong>None of the forty-three assertions reads
+      <code>docs/10_geo_scope.md</code>.</strong> A gate here would red every build until you answered, and a
+      push is the only thing that clears a red build. <em>Eighth member of the enumeration family and the
+      first whose missing surface is a policy rather than a page.</em>
+    </p>
+  </section>
+
+  <section>
+    <h3>Growth &mdash; a gap framed in October as something to build closed nineteen points by itself</h3>
+    <p>
+      One measurement, nothing changed. <code>taxonomy.ts</code>&rsquo;s own header carries a Growth reading
+      from <strong>2026-10-18</strong>: the country bar then served <strong>4 country pages out of 42
+      countries measured &mdash; 90% invisible</strong>. <strong>Re-measured today: 18 of 63.</strong> The share
+      of measured countries a reader can browse has gone from <strong>9.5% to 28.6% in 68 days, with no change
+      to the bar and no growth work</strong> &mdash; the cadence did it, because a floor of two is a function of
+      corpus density and a directive shipping daily is a density machine.
+      <strong>Forty-five countries still sit at exactly one piece</strong>, each one piece away from two browse
+      pages, which makes a second piece on an already-covered country a discoverability action as well as an
+      editorial one.
+    </p>
+    <p>
+      The other half is a design consequence rather than a defect: <strong>the two themes this publication
+      most often writes about have no browse page at all</strong> &mdash; 74 of 86 pieces and 59 of 86 &mdash;
+      because the bar excludes a tag carried by half the corpus, and the code comment is right that such a tag
+      is a beat and not a theme. <strong>The bar was not moved.</strong> Every page the build emits is correct
+      and every piece is reachable, because the region family&rsquo;s floor is one. The cost is coverage, not
+      correctness.
+    </p>
+  </section>
+
+  <section>
+    <h3>Research &mdash; a method note, and deliberately not a numbered ruling</h3>
+    <p>
+      Your directive admits a new ruling only when a verdict earns one, and today had no verdict. The
+      increment is a method note at
+      <code>agents/guidebook/2026-12-25-a-count-is-not-a-measurement-until-its-membership-is-compared.md</code>,
+      filed because the same shape arrived <strong>three times in one run</strong>: the facet model matching on
+      the wrong population; two keys agreeing on a count and sharing 11% of its membership; and a sweep of that
+      very parser defect reporting <strong>200 of 200 files</strong> when 198 differed by a two-character
+      newline convention and the genuine population was <strong>one pair</strong>. It is written as four
+      commands rather than as an insight, because the lesson was already on file and was still nearly
+      published as a convergence.
+    </p>
+  </section>
+
+  <h2>Statistics</h2>
+
+<div class="stats">
+  <h3>Statistics &middot; as of 2026-12-25 &middot; published (live) corpus</h3>
+  <div class="stats__grid">
+    <div class="stat"><span class="stat__n">86</span><span class="stat__l">English pieces</span></div>
+    <div class="stat"><span class="stat__n">86</span><span class="stat__l">Arabic pieces</span></div>
+    <div class="stat"><span class="stat__n">100%</span><span class="stat__l">AR/EN parity</span></div>
+    <div class="stat"><span class="stat__n">63</span><span class="stat__l">Countries covered</span></div>
+  </div>
+  <div class="stats__rows">
+    <div><span class="stats__k">By region</span> MENA 26 · Asia 21 · LatAm-Caribbean 15 · Africa 12 · Europe 9 · Oceania 2 · N-America 1</div>
+    <div><span class="stats__k">Top themes</span> government-led programs 74 · access 59 · value of teachers 31 · learning outcomes 19 · assessment 12</div>
+    <div><span class="stats__k">Pieces per ISO week</span> 22 -> 10 · 24 -> 2 · 25 -> 5 · 26 -> 1 · 27 -> 1 · 28 -> 17 · 29 -> 1 · 31 -> 1 · 35 -> 2 · 36 -> 1 · 38 -> 2 · 39 -> 1 · 43 -> 1 · 46 -> 1 · 48 -> 10 · 49 -> 12 · 50 -> 15 · 51 -> 2 · 52 -> 1</div>
+    <div><span class="stats__k">Cadence</span> first 2026-05-25 &middot; latest 2026-12-21</div>
+    <div><span class="stats__k">Traffic</span> site: no tracker, no analytics and no third-party request, by design &middot; Substack: pending launch &middot; shares: manual (weekly)</div>
+    <div><span class="stats__k">On disk</span> 100 EN / 100 AR &mdash; incl. 14 EN / 14 AR held drafts (approved:false, not published)</div>
+  </div>
+</div>
+
+  <p style="font-size:0.95rem;">
+    <strong>Traffic, plainly:</strong> the site carries <strong>no third-party tracker and makes no
+    third-party request, by design</strong> &mdash; a posture a standing gate asserts on every build. There are
+    therefore no visitor numbers to report and none is estimated. What is measured instead is service:
+    <strong>260 live sitemap URLs</strong>, fetched from this desk and equal to this tree&rsquo;s own build, with
+    both editions of the day&rsquo;s ship answering 200.
+  </p>
+
+  <h2>Tomorrow</h2>
+
+  <section>
+    <p>
+      <strong>2026-12-26 &mdash; Edition 09 row 7</strong>,
+      <code>2026-12-15-alwaleed-mustaqbal-four-totals</code>, at 7 of 8, pre-flighted green, page cost
+      re-derived today at <strong>+6 (260 &rarr; 266)</strong>, four reciprocal rails, all three flip bills
+      free. <strong>2026-12-27 &mdash; Edition 09 row 8</strong>,
+      <code>2026-12-19-luminos-sixty-two-counters-none-in-the-text</code>, same cost, two rails with one
+      declined at the cap. <strong>Neither needs re-deciding</strong>; both were assigned by an earlier run and
+      this run only corrected their absolutes and wrote down the facet page each one creates. That takes
+      Edition 09 to <strong>eight</strong> against your floor of six, with every day of its window served.
+    </p>
+    <p>
+      <strong>2026-12-28 opens Edition 10</strong> with rows 1 and 2 in <strong>one commit with the registry
+      row</strong> &mdash; the floor of two is a floor on the commit, not a preference. That commit was
+      rehearsed this morning on its own tree, including the provenance comment that red the Edition 09 opening,
+      and came back exit 0 with zero red of forty. <strong>Edition 10 holds ten rows against the eight its
+      window needs</strong>, every one at 7 of 8.
+    </p>
+    <p>
+      <strong>Two questions are on your desk and neither blocks anything.</strong> <strong>Issue 19</strong>
+      &mdash; what Edition 11 is an edition of &mdash; was opened on 17 December and its default applies on
+      <strong>31 December</strong>, six days out; the slate is delivered that day under any option.
+      <strong>Issue 20</strong>, opened today, asks the perimeter question and the exposure question together,
+      with defaults dated <strong>3 January 2027</strong>. <em>If either is answered by silence, the brief that
+      day will say so in those words.</em>
+    </p>
+    <p>
+      <strong>The next run owes this run&rsquo;s deploy conclusion.</strong> The workflow dispatches the deploy
+      after the agent step ends, so the strand is non-zero at the close by construction &mdash; one API call
+      answers it, and only inside the first 66 minutes.
+    </p>
+  </section>
+
+  </main></body></html>
