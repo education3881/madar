@@ -30,7 +30,7 @@ sources:
     url: "https://www.adek.gov.ae/sitemap.xml"
 hero:
   src: "/stills/2026-12-24-adek-three-names-one-rule.svg"
-  alt: "Placeholder - the hero still for this piece is drawn at cell 7 and this field is filled then."
+  alt: "A paper-cream page in ink. Two columns of short rules stand in the lower two thirds, the left column one edition of a register page and the right column its other edition. Every rule in both columns is exactly the same length, because each one marks an occurrence of a phrase and an occurrence has no size. The left column has eleven rules and the right has ten, so the right column ends one step higher, and that one step is the only difference in the count. Three rules of the left column and two of the right are drawn in warm kiln-orange: these are the occurrences the page does not precede with the word it reserves for children in education. The eight ink rules of each column are the same number, which is the page keeping its own rule in both languages, and each run is eight rules unbroken with the left one sitting exactly one step lower at both of its ends, so the whole difference between the editions sits at the head of the sequence and the bodies run in step. A short ink tick crosses one orange rule in each column: the one occurrence in each edition that the rule itself makes correct, counted and set aside. Above the columns, well clear of them, six short rules of equal length: the three on the left stand at three different offsets and the three on the right at one, because three channels of one edition name this page three different ways and the same three channels of the other name it once. Nothing is labelled, nothing is numbered, and nothing else on the page is orange."
   caption: "سكون · The Still · Curated · United Arab Emirates"
 approved: false
 ---
@@ -126,13 +126,11 @@ The two editions serve the same breadcrumb in the same place, and their markup i
 
 The English anchor reads:
 
-> `<div class="navigation-title field-navigationtitle"><a title="Education for People of Determination"
-> href="/Education-of-People-of-Determination">Education of People of Determination</a></div>`
+> <code>&lt;div class=&quot;navigation-title field-navigationtitle&quot;&gt;&lt;a title=&quot;Education for People of Determination&quot; href=&quot;/Education-of-People-of-Determination&quot;&gt;Education of People of Determination&lt;/a&gt;&lt;/div&gt;</code>
 
 The Arabic anchor, at the same position in the same template, reads:
 
-> `<div class="navigation-title field-title"><a title="التعليم الدامج لجميع الأطفال"
-> href="/Education-of-People-of-Determination">التعليم الدامج لجميع الأطفال</a></div>`
+> <code>&lt;div class=&quot;navigation-title field-title&quot;&gt;&lt;a title=&quot;التعليم الدامج لجميع الأطفال&quot; href=&quot;/Education-of-People-of-Determination&quot;&gt;التعليم الدامج لجميع الأطفال&lt;/a&gt;&lt;/div&gt;</code>
 
 **The class the English carries is `field-navigationtitle` and the class the Arabic carries is
 `field-title`.** Those are the register's own words for where each string came from.

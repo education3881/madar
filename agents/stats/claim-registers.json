@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-23",
+ "observed": "2026-12-25",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -958,9 +958,7 @@
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:en",
     "2026-11-12-england-ofsted-exempt-cohort:en",
-    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
-    "2026-11-12-england-ofsted-exempt-cohort:ar",
-    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
+    "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
    "observed": "2026-12-10",
    "archived": true,
@@ -1020,9 +1018,7 @@
    "url": "https://education3881.github.io/madar/articles/2026-10-23-bahrain-bqa-five-cycles/",
    "pieces": [
     "2026-11-12-england-ofsted-exempt-cohort:en",
-    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
-    "2026-11-12-england-ofsted-exempt-cohort:ar",
-    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
+    "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
    "observed": "2026-12-22",
    "archived": true,
@@ -3495,6 +3491,18 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Education-of-People-of-Determination",
+   "pieces": [
+    "2026-12-24-adek-three-names-one-rule:en",
+    "2026-12-24-adek-three-names-one-rule:ar"
+   ],
+   "observed": "2026-12-25",
+   "archived": true,
+   "snapshot": "2026-06-08",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Celebrates-the-First-Blue-Tier-School-Within-Blue-Schools-Initiative",
    "pieces": [
     "2026-12-17-adek-parent-survey-no-figure:en",
@@ -3632,6 +3640,18 @@
    "observed": "2026-12-18",
    "archived": true,
    "snapshot": "2026-07-21",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Inclusive-Education-Initiative-as-Part-of-the-Abu-Dhabi-Strategy-for-People-of-Determination",
+   "pieces": [
+    "2026-12-24-adek-three-names-one-rule:en",
+    "2026-12-24-adek-three-names-one-rule:ar"
+   ],
+   "observed": "2026-12-25",
+   "archived": true,
+   "snapshot": "2026-08-14",
    "archive_note": "200",
    "state": "archived"
   },
@@ -3814,6 +3834,18 @@
    "state": "archived"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Education-of-People-of-Determination",
+   "pieces": [
+    "2026-12-24-adek-three-names-one-rule:en",
+    "2026-12-24-adek-three-names-one-rule:ar"
+   ],
+   "observed": "2026-12-25",
+   "archived": true,
+   "snapshot": "2026-08-31",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Get-In-Touch",
    "pieces": [
     "2026-12-19-adek-two-editions-one-address:en",
@@ -3988,6 +4020,18 @@
    "state": "archive-unknown"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/Inclusive-Education-Initiative-as-Part-of-the-Abu-Dhabi-Strategy-for-People-of-Determination",
+   "pieces": [
+    "2026-12-24-adek-three-names-one-rule:en",
+    "2026-12-24-adek-three-names-one-rule:ar"
+   ],
+   "observed": "2026-12-25",
+   "archived": true,
+   "snapshot": "2026-07-21",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Programmes-and-Initiatives/Abu-Dhabi-Parents-Survey",
    "pieces": [
     "2026-12-17-adek-parent-survey-no-figure:en",
@@ -4027,8 +4071,8 @@
   {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
-    "2026-12-19-adek-two-editions-one-address:en",
-    "2026-12-19-adek-two-editions-one-address:ar"
+    "2026-12-24-adek-three-names-one-rule:en",
+    "2026-12-24-adek-three-names-one-rule:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,
@@ -4757,10 +4801,11 @@
     "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
     "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
    ],
-   "observed": "2026-12-21",
-   "archived": null,
-   "archive_note": "archive error: timeout",
-   "state": "archive-unknown"
+   "observed": "2026-12-25",
+   "archived": true,
+   "snapshot": "2026-10-02",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.educationcannotwait.org/annual-report-2025",
@@ -4828,10 +4873,11 @@
     "2026-12-21-education-cannot-wait-two-totals-one-heading:en",
     "2026-12-21-education-cannot-wait-two-totals-one-heading:ar"
    ],
-   "observed": "2026-12-21",
-   "archived": null,
-   "archive_note": "archive error: timeout",
-   "state": "archive-unknown"
+   "observed": "2026-12-25",
+   "archived": true,
+   "snapshot": "2026-09-09",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.educationcannotwait.org/sitemap.xml",
@@ -5194,7 +5240,9 @@
    "url": "https://www.feyalegria.org/cifras",
    "pieces": [
     "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
    ],
    "observed": "2026-12-13",
    "archived": false,
@@ -5220,7 +5268,9 @@
    "url": "https://www.feyalegria.org/donde-estamos",
    "pieces": [
     "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
    ],
    "observed": "2026-12-14",
    "archived": true,

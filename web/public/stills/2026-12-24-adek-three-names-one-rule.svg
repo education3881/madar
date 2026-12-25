@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink. Two columns of short rules stand in the lower two thirds, the left column one edition of a register page and the right column its other edition. Every rule in both columns is exactly the same length, because each one marks an occurrence of a phrase and an occurrence has no size. The left column has eleven rules and the right has ten, so the right column ends one step higher, and that one step is the only difference in the count. Three rules of the left column and two of the right are drawn in warm kiln-orange: these are the occurrences the page does not precede with the word it reserves for children in education. The eight ink rules of each column are the same number, which is the page keeping its own rule in both languages, and the two ink runs end on the same line while the left one begins a step lower, so the whole difference between the editions sits at the head of the sequence and not in its body. A short ink tick crosses one orange rule in each column: the one occurrence in each edition that the rule itself makes correct, counted and set aside. Above the columns, well clear of them, six short rules of equal length: the three on the left stand at three different offsets and the three on the right at one, because three channels of one edition name this page three different ways and the same three channels of the other name it once. Nothing is labelled, nothing is numbered, and nothing else on the page is orange.">
+  <desc>A paper-cream page in ink, 1200 by 600, drawn on ONE length and ONE pitch so that no mark on it stands for a quantity. TWO COLUMNS OF RULES IN DOCUMENT ORDER, the left column the English edition of one register page and the right column its Arabic edition. The left column holds 11 rules at y = 220 to 500 on a pitch of 28, every one running x = 140 to 560 and therefore exactly 420 long; the right column holds 10 rules at the same pitch and the same 420 length, running x = 640 to 1060. The columns are EQUAL in rule length because an occurrence of a phrase carries no magnitude, so a difference in length would assert something the register does not; what differs is their HEIGHT, the right column ending 28 higher, which is exactly one pitch and therefore exactly one occurrence. 3 RULES OF THE LEFT COLUMN AND 2 OF THE RIGHT ARE DRAWN IN WARM KILN-ORANGE - left at y = 220 and 472 and 500, right at y = 444 and 472 - and they are the occurrences the page does not precede with its own reserved word. The remaining 8 and 8 are ink, and that they are the SAME NUMBER is the page keeping its own rule in both languages. THE TWO INK RUNS ARE EACH EIGHT RULES UNBROKEN AND THE LEFT ONE SITS EXACTLY ONE PITCH LOWER AT BOTH ITS ENDS - left from y = 248 to y = 444, right from y = 220 to y = 416, a shift of 28 at the head and 28 at the foot: the whole of the difference between the two editions sits at the HEAD of the sequence and the bodies run in step. ONE SHORT INK TICK CROSSES ONE ORANGE RULE IN EACH COLUMN, 20 long, at x = 350 on y = 472 and x = 850 on y = 444: these two are counted and set aside, being the one occurrence in each edition that the register's own rule makes correct, so 3 less one and 2 less one leaves 2 and 1. ABOVE THE COLUMNS, CLEAR OF THEM, SIX SHORT RULES AT y = 100, 124, 148, all 200 long. The three on the left stand at three DIFFERENT offsets, x = 140, 170, 200, and the three on the right stand at ONE offset, every one running x = 860 to 1060. Offset here means identity and not magnitude: three channel families of the English edition carry three different names for this page and the same three families of the Arabic edition carry one name three times, so the right-hand three coincide exactly and the left-hand three do not. The page is symmetric about its margins - 100 from the top edge to the first rule and 100 from the lowest rule to the bottom, 140 of clear page on the left and 140 on the right, with 80 between the two columns. Nothing is labelled, nothing is numbered, no mark touches an edge, and the orange is the only mark on the page that is not ink.</desc>
+  <rect x="0" y="0" width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#0E1B2C" stroke-width="2.4" stroke-linecap="butt">
+    <line x1="140" y1="100" x2="340" y2="100"/>
+    <line x1="170" y1="124" x2="370" y2="124"/>
+    <line x1="200" y1="148" x2="400" y2="148"/>
+    <line x1="860" y1="100" x2="1060" y2="100"/>
+    <line x1="860" y1="124" x2="1060" y2="124"/>
+    <line x1="860" y1="148" x2="1060" y2="148"/>
+    <line x1="140" y1="248" x2="560" y2="248"/>
+    <line x1="140" y1="276" x2="560" y2="276"/>
+    <line x1="140" y1="304" x2="560" y2="304"/>
+    <line x1="140" y1="332" x2="560" y2="332"/>
+    <line x1="140" y1="360" x2="560" y2="360"/>
+    <line x1="140" y1="388" x2="560" y2="388"/>
+    <line x1="140" y1="416" x2="560" y2="416"/>
+    <line x1="140" y1="444" x2="560" y2="444"/>
+    <line x1="640" y1="220" x2="1060" y2="220"/>
+    <line x1="640" y1="248" x2="1060" y2="248"/>
+    <line x1="640" y1="276" x2="1060" y2="276"/>
+    <line x1="640" y1="304" x2="1060" y2="304"/>
+    <line x1="640" y1="332" x2="1060" y2="332"/>
+    <line x1="640" y1="360" x2="1060" y2="360"/>
+    <line x1="640" y1="388" x2="1060" y2="388"/>
+    <line x1="640" y1="416" x2="1060" y2="416"/>
+    <line x1="350" y1="462" x2="350" y2="482"/>
+    <line x1="850" y1="434" x2="850" y2="454"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="2.4" stroke-linecap="butt">
+    <line x1="140" y1="220" x2="560" y2="220"/>
+    <line x1="140" y1="472" x2="560" y2="472"/>
+    <line x1="140" y1="500" x2="560" y2="500"/>
+    <line x1="640" y1="444" x2="1060" y2="444"/>
+    <line x1="640" y1="472" x2="1060" y2="472"/>
+  </g>
+</svg>

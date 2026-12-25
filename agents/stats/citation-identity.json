@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-23",
+ "observed": "2026-12-25",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -1994,11 +1994,11 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:8997",
+   "written_in": "latin:8985",
    "forms_read": [
     "h1",
     "og:title",
@@ -2015,6 +2015,7 @@
       "title",
       "og:title"
      ],
+     "h1_served": true,
      "standing": "evidence"
     },
     {
@@ -2031,11 +2032,11 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:6491",
+   "written_in": "latin:6479",
    "forms_read": [
     "h1",
     "og:title",
@@ -2050,6 +2051,7 @@
      "forms": [
       "title"
      ],
+     "h1_served": true,
      "standing": "warning"
     },
     {
@@ -2066,7 +2068,7 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
@@ -2087,6 +2089,7 @@
       "title",
       "og:title"
      ],
+     "h1_served": true,
      "standing": "evidence"
     },
     {
@@ -2103,7 +2106,7 @@
     "2026-09-27-rwanda-teacher-certification:en",
     "2026-09-27-rwanda-teacher-certification:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html",
@@ -2121,13 +2124,15 @@
       "title",
       "og:title"
      ],
-     "standing": "warning"
+     "h1_served": false,
+     "standing": "warning-no-h1-served"
     },
     {
      "token": "The announcement was made on Thursday, August 20, by State Minister for Education Claudette Irere during the release of ",
      "verdict": "found",
      "form": "body",
      "forms": [],
+     "h1_served": false,
      "standing": "running-text"
     },
     {
@@ -2135,6 +2140,7 @@
      "verdict": "found",
      "form": "body",
      "forms": [],
+     "h1_served": false,
      "standing": "running-text"
     }
    ],
@@ -2146,11 +2152,11 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:4703",
+   "written_in": "latin:4735",
    "forms_read": [
     "h1",
     "og:title",
@@ -2162,6 +2168,7 @@
      "verdict": "found",
      "form": "body",
      "forms": [],
+     "h1_served": true,
      "standing": "running-text"
     },
     {
@@ -2177,6 +2184,7 @@
      "verdict": "found",
      "form": "body",
      "forms": [],
+     "h1_served": true,
      "standing": "running-text"
     },
     {
@@ -2208,11 +2216,11 @@
     "2026-07-06-morocco-ecoles-pionnieres:en",
     "2026-07-06-morocco-ecoles-pionnieres:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "arabic:4132",
+   "written_in": "arabic:4101",
    "forms_read": [
     "h1",
     "headline",
@@ -2230,6 +2238,7 @@
       "og:title",
       "headline"
      ],
+     "h1_served": true,
      "standing": "evidence"
     }
    ],
@@ -3248,11 +3257,11 @@
     "2026-07-07-chad-sudanese-refugee-schooling:en",
     "2026-07-07-chad-sudanese-refugee-schooling:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:6823",
+   "written_in": "latin:6820",
    "forms_read": [
     "h1",
     "headline",
@@ -3271,6 +3280,7 @@
       "og:title",
       "headline"
      ],
+     "h1_served": true,
      "standing": "evidence"
     },
     {
@@ -3287,11 +3297,11 @@
     "2026-06-17-korea-aidt-reversal:en",
     "2026-06-17-korea-aidt-reversal:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:8836",
+   "written_in": "latin:8833",
    "forms_read": [
     "h1",
     "headline",
@@ -3311,6 +3321,7 @@
       "headline",
       "slug"
      ],
+     "h1_served": true,
      "standing": "evidence"
     },
     {
@@ -3318,6 +3329,7 @@
      "verdict": "found",
      "form": "body",
      "forms": [],
+     "h1_served": true,
      "standing": "running-text"
     },
     {
@@ -3454,11 +3466,11 @@
     "2026-05-28-iraq-mosul-library:en",
     "2026-05-28-iraq-mosul-library:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:3611",
+   "written_in": "latin:3607",
    "forms_read": [
     "h1",
     "og:title",
@@ -3474,6 +3486,7 @@
       "title",
       "og:title"
      ],
+     "h1_served": true,
      "standing": "evidence"
     },
     {
@@ -3514,11 +3527,11 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:6117",
+   "written_in": "latin:6398",
    "forms_read": [
     "h1",
     "headline",
@@ -3537,6 +3550,7 @@
       "og:title",
       "headline"
      ],
+     "h1_served": true,
      "standing": "evidence"
     },
     {
@@ -3548,6 +3562,7 @@
      "verdict": "found",
      "form": "body",
      "forms": [],
+     "h1_served": true,
      "standing": "running-text"
     },
     {
@@ -3555,6 +3570,7 @@
      "verdict": "found",
      "form": "body",
      "forms": [],
+     "h1_served": true,
      "standing": "running-text"
     },
     {
@@ -3562,6 +3578,7 @@
      "verdict": "found",
      "form": "body",
      "forms": [],
+     "h1_served": true,
      "standing": "running-text"
     },
     {
@@ -3628,11 +3645,11 @@
     "2026-07-07-poland-ukrainian-students:en",
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:15854",
+   "written_in": "latin:15882",
    "forms_read": [
     "og:title",
     "slug",
@@ -3646,7 +3663,8 @@
      "forms": [
       "og:title"
      ],
-     "standing": "warning"
+     "h1_served": false,
+     "standing": "warning-no-h1-served"
     },
     {
      "token": "الإلزام المدرسي لأطفال أوكرانيا: ما الذي يتغير من 1 سبتمبر؟",
@@ -3721,7 +3739,7 @@
     "2026-05-28-kuwait-ccet-arabic-tests:en",
     "2026-05-28-kuwait-ccet-arabic-tests:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -3744,6 +3762,7 @@
       "og:title",
       "headline"
      ],
+     "h1_served": true,
      "standing": "evidence"
     },
     {
@@ -3937,11 +3956,11 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:6944",
+   "written_in": "latin:7049",
    "forms_read": [
     "h1",
     "headline",
@@ -3960,6 +3979,7 @@
       "og:title",
       "headline"
      ],
+     "h1_served": true,
      "standing": "evidence"
     },
     {
@@ -4490,11 +4510,11 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:7631",
+   "written_in": "latin:7618",
    "forms_read": [
     "h1",
     "og:title",
@@ -4610,11 +4630,11 @@
     "2026-06-18-egypt-npda-arabic-literacy:en",
     "2026-06-18-egypt-npda-arabic-literacy:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:4505",
+   "written_in": "latin:4518",
    "forms_read": [
     "h1",
     "og:title",
@@ -4673,7 +4693,7 @@
     "2026-06-17-korea-aidt-reversal:en",
     "2026-06-17-korea-aidt-reversal:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
@@ -4721,11 +4741,11 @@
     "2026-07-07-ukraine-wartime-schooling:en",
     "2026-07-07-ukraine-wartime-schooling:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:6338",
+   "written_in": "latin:6955",
    "forms_read": [
     "h1",
     "headline",
@@ -4773,11 +4793,11 @@
     "2026-08-28-sierra-leone-sleic-outcomes:en",
     "2026-08-28-sierra-leone-sleic-outcomes:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:7092",
+   "written_in": "latin:7107",
    "forms_read": [
     "h1",
     "og:title",
@@ -5142,7 +5162,7 @@
    "pieces": [
     "2026-06-20-oman-school-performance-ratings:en"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
@@ -5310,11 +5330,11 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-11-24",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:9896",
+   "written_in": "latin:9853",
    "forms_read": [
     "h1",
     "og:title",
@@ -8276,7 +8296,7 @@
     "2026-07-07-us-naep-honesty-gap:en",
     "2026-07-07-us-naep-honesty-gap:ar"
    ],
-   "observed": "2026-11-23",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",
@@ -8422,11 +8442,17 @@
     "2026-07-07-ukraine-wartime-schooling:en",
     "2026-07-07-ukraine-wartime-schooling:ar"
    ],
-   "observed": "2026-11-23",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "cyrillic:10796",
+   "written_in": "cyrillic:10821",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "title"
+   ],
    "tokens": [
     {
      "token": "School Offline",
@@ -8447,11 +8473,16 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-11-23",
+   "observed": "2026-12-25",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:2896",
+   "written_in": "latin:2887",
+   "forms_read": [
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Transport and accommodation support for 2023-YKS candidates applying from the earthquake region",
@@ -8500,7 +8531,7 @@
    "pieces": [
     "2026-07-07-india-parakh-hpc:ar"
    ],
-   "observed": "2026-11-23",
+   "observed": "2026-12-25",
    "status": 404,
    "note": "HTTPError",
    "ctype": "",
@@ -8925,7 +8956,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-23",
+   "observed": "2026-12-25",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -10420,6 +10451,55 @@
    "state": "confirmed"
   },
   {
+   "url": "https://www.adek.gov.ae/ar-AE/Education-of-People-of-Determination",
+   "pieces": [
+    "2026-12-24-adek-three-names-one-rule:en",
+    "2026-12-24-adek-three-names-one-rule:ar"
+   ],
+   "observed": "2026-12-25",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:3264",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "القانون الاتحادي رقم 29 لعام 2006",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "يُطلق مصطلح &quot;الطلبة أصحاب الهمم&quot; للإشارة إلى الذين يتلقون التعليم",
+     "verdict": "absent"
+    },
+    {
+     "token": "إصدار بطاقة أصحاب الهمم",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "تعليم أصحاب الهمم",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-Celebrates-the-First-Blue-Tier-School-Within-Blue-Schools-Initiative",
    "pieces": [
     "2026-12-17-adek-parent-survey-no-figure:en",
@@ -10971,6 +11051,38 @@
      "forms": [],
      "h1_served": true,
      "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Inclusive-Education-Initiative-as-Part-of-the-Abu-Dhabi-Strategy-for-People-of-Determination",
+   "pieces": [
+    "2026-12-24-adek-three-names-one-rule:ar"
+   ],
+   "observed": "2026-12-25",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:5823",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "دائرة التعليم والمعرفة في أبوظبي تدعم استراتيجية حكومة أبوظبي لأصحاب الهمم مع برنامج التعليم الدامج",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     }
    ],
    "state": "confirmed"
@@ -11603,6 +11715,85 @@
    "state": "absent"
   },
   {
+   "url": "https://www.adek.gov.ae/en/Education-of-People-of-Determination",
+   "pieces": [
+    "2026-12-24-adek-three-names-one-rule:en",
+    "2026-12-24-adek-three-names-one-rule:ar"
+   ],
+   "observed": "2026-12-25",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4183",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "<strong>Students of Determination</strong>: Individuals with a",
+     "verdict": "absent"
+    },
+    {
+     "token": "of Determination",
+     "verdict": "found",
+     "form": "og:title",
+     "forms": [
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "Issue People of Determination Card",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "&lt;div class=&quot;navigation-title field-navigationtitle&quot;&gt;&lt;a title=&quot;Education for People of Determinat",
+     "verdict": "absent"
+    },
+    {
+     "token": "&lt;div class=&quot;navigation-title field-title&quot;&gt;&lt;a title=&quot;التعليم الدامج لجميع الأطفال&quot; href=&quo",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "Inclusive Education for Every Child",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "Education for People of Determination",
+     "verdict": "found",
+     "form": "og:title",
+     "forms": [
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "التعليم الدامج لجميع الأطفال",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-Celebrates-the-First-Blue-Tier-School-Within-Blue-Schools-Initiative",
    "pieces": [
     "2026-12-17-adek-parent-survey-no-figure:en",
@@ -12210,6 +12401,64 @@
     }
    ],
    "state": "partial"
+  },
+  {
+   "url": "https://www.adek.gov.ae/en/Media-Centre/News/Inclusive-Education-Initiative-as-Part-of-the-Abu-Dhabi-Strategy-for-People-of-Determination",
+   "pieces": [
+    "2026-12-24-adek-three-names-one-rule:en"
+   ],
+   "observed": "2026-12-25",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:6992",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ADEK Leads Inclusive Education Initiative as Part of the Abu Dhabi Strategy for People of Determination",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "the Abu Dhabi Strategy for People of Determination",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "slug"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "every Student of Determination",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "دائرة التعليم والمعرفة في أبوظبي تدعم استراتيجية حكومة أبوظبي لأصحاب الهمم مع برنامج التعليم الدامج",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "confirmed"
   },
   {
    "url": "https://www.adek.gov.ae/en/Programmes-and-Initiatives/Abu-Dhabi-Parents-Survey",
@@ -16327,7 +16576,9 @@
    "url": "https://www.feyalegria.org/cifras",
    "pieces": [
     "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
    ],
    "observed": "2026-12-19",
    "status": 200,
@@ -16511,7 +16762,9 @@
    "url": "https://www.feyalegria.org/donde-estamos",
    "pieces": [
     "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:en",
-    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar"
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:en",
+    "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar",
+    "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
    ],
    "observed": "2026-12-19",
    "status": 200,
