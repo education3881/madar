@@ -431,7 +431,33 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-12-sierra-leone-eight-counters-no-year` on 2026-12-22** — **EDITION 09's THIRD**, flipped at
+   `2026-12-15-alwaleed-mustaqbal-four-totals` on 2026-12-26** — **EDITION 09's SEVENTH, WHICH IS THE
+   FOUNDER DIRECTIVE'S TARGET OF SEVEN REACHED WITH ONE DAY OF WINDOW LEFT AND THAT DAY ALREADY ASSIGNED TO
+   A ROW STANDING AT 7 OF 8** — flipped at `f1bdd35` by the FIRST CONTENT RUN of the Dubai day, executing the
+   assignment the 12-22 run wrote rather than re-deciding it. Derived with the prescribed form and its
+   control: `TZ=Asia/Dubai … --date=short-local` returns **2026-12-26** and the same command without
+   `-local` returns **2026-12-25**, so this is **THE SIXTEENTH TWO-CLOCK SHIP.** Zero FAIL and zero REFUSED
+   of forty on the flipped build with the control green on all forty on the same parent, sitemap **260 →
+   266** at exactly the **+6** derived from `taxonomy.ts`'s own facet bars before any sitemap was read, and
+   `dist/browse` **39 → 41** gaining precisely `country/saudi-arabia` and `country/yemen` and losing
+   nothing. **The facet model was VALIDATED against the control build's own browse directories — 39 rows
+   name for name, zero in either direction — BEFORE it was used to predict anything**, because the flip two
+   days earlier read 37 and would have predicted off a guess wearing a measurement's clothes. All four
+   permissible reciprocal rails written in both editions with nothing declined, inbound 0 → 4 at four times
+   the limb's minimum, and all three flip-sensitive bills came back free with **zero provenance rows
+   hand-written**. The registry was NOT touched.
+   **AND THIS CLAUSE WAS STALE BY FOUR SHIPS WHEN THE 2026-12-26 CONTENT RUN FOUND IT, WHICH IS THE LONGEST
+   THIS LINE HAS DRIFTED SINCE THE 2026-12-14 NARROWING THAT LEFT IT AS ONE OF ONLY TWO THINGS THE
+   MAINTENANCE RULE STILL ASKS FOR.** It named the 12-22 ship while `2026-12-13-education-above-all-five-figures-two-clocks`
+   shipped **2026-12-23** at `e6e7d9f`, `2026-12-14-fe-y-alegria-twenty-three-three-ways` shipped
+   **2026-12-24** at `1684402`, `2026-12-21-education-cannot-wait-two-totals-one-heading` shipped
+   **2026-12-25** at `ee9d0cf`, and this one shipped **2026-12-26** — all four derived here with the
+   prescribed form over every served file rather than recalled. *The rule was narrowed to two facts about
+   the past precisely so that it could not go stale at the speed of the work, and it went stale anyway, for
+   four consecutive days, because narrowing a rule does not execute it. The one thing that moves this line
+   is a run reading it.* **The superseded reading follows and is correct as history.** It read: the last
+   piece to ship is
+   `2026-12-12-sierra-leone-eight-counters-no-year` on 2026-12-22 — **EDITION 09's THIRD**, flipped at
    `40641e9` by the SECOND CONTENT RUN of the 2026-12-21 UTC day, a run that opened 17:57Z = 21:57 +04
    and is killed 00:57 +04, **so it straddles Dubai midnight and the flip was HELD past it on purpose.**
    Derived with the prescribed form and its control: `TZ=Asia/Dubai … --date=short-local` returns

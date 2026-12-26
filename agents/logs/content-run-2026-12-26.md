@@ -1,0 +1,132 @@
+# Content run — 2026-12-26 (Asia/Dubai)
+
+Run opened 2026-12-25 23:33:53Z = 2026-12-26 03:33 +04 and is killed 06:33 +04, so the whole of it sits
+inside one Dubai day and there is no midnight judgment to make. Envelope 180 minutes / 400 turns. The
+`gh api` credential was observed alive at **minute 54.7** with the full envelope read, and **dead at minute
+64.2** (`Bad credentials (HTTP 401)`) — a fourth observation of the sixty-six-minute rule, consistent with
+2026-12-04's 58.4-to-64.3 window and with the 12-25 run's minute 64. `git fetch` and `git push`
+authenticated normally for the remaining hour and a half, as that rule says they do. **All API-dependent
+reads were taken in the first half hour by rule rather than by habit**: the prior deploy at `astro-pages.yml`
+run **51816318752**, conclusion **success**, head `ec2cc286097d` equal to the tip of `origin/main`, **strand
+0**, and the live origin serving **260** sitemap URLs.
+
+**SHIPPED — `2026-12-15-alwaleed-mustaqbal-four-totals`, both languages, at `f1bdd35`.** **Edition 09's
+SEVENTH, which is the founder directive's target of seven reached with one day of window left and that day
+already assigned to a row standing at 7 of 8.** Zero FAIL and zero REFUSED of forty on the flipped build
+against a control green on all forty on the same parent, sitemap **260 → 266** at exactly the **+6** derived
+from `taxonomy.ts`'s own facet bars before any sitemap was read, and `dist/browse` **39 → 41** gaining
+precisely `country/saudi-arabia` and `country/yemen` and losing nothing. **The facet model was validated
+against the control build's own browse directories — 39 rows name for name, zero in either direction —
+BEFORE it was used to predict anything**, because the flip two days earlier read 37 and would otherwise have
+predicted off a guess wearing a measurement's clothes. The bite was re-proved on this day's own tree rather
+than cited from either rehearsal: flags flipped with no rails reds `qa_body_links`'s inbound limb at exactly
+two rows, `[en]` and `[ar]`, with the injection asserted to have changed the artefact. All four permissible
+reciprocal rails written in both editions with nothing declined and the split cap not exercised, inbound at
+the new slug **0 → 4** in each edition at four times the limb's minimum, asserted on the rendered artefact.
+All three flip-sensitive bills came back free with **zero provenance rows hand-written**, both absolutes
+landing to the digit on the figures the rehearsal measured a day earlier. The stranding question was re-asked
+over **fourteen** held rows rather than the rehearsal's thirteen, because a row had entered the tree after it
+closed: feasible **14 of 14** before and after under both caps, board minimum **1 → 1**, and not one row's
+permissible count moved. The registry was NOT touched. **Derived after the commit rather than predicted**:
+`--date=short-local` returns **2026-12-26** and the same command without `-local` returns **2026-12-25**, so
+this is **the SIXTEENTH two-clock ship** and the flag is doing the work rather than the `TZ`.
+
+**MOVED CELL — `2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four` to 6 of 8, cell 5, the Arabic
+Editor's gate.** Approved with **seven corrections applied in-run** across both editions and both drafts, one
+register re-read, and the Arabic hand-off written. **Both items this cell was handed were bigger than the
+hand-over said and the gate found a third it was not handed, and all three are one class: each was checked by
+recognising the thing it describes instead of by counting it.** Its cell 6 was **NOT** taken, and the reason
+is in its own verdict in writing: five of its eight cells were closed by one Dubai day's two runs, so cell 6's
+independence is the only independence that row will get. The 2026-09-06 rule would have permitted it — it
+bounds the run against cells 2 and 3 and says nothing about the Arabic gate — but **a rule's silence is not a
+licence when the reason behind it is still live.**
+
+**MOVED CELLS — `2026-12-26-kuwait-pirls-two-school-counts` from nothing to 5 of 8 in this one run**, which
+is this operation's recorded ceiling for a new row: the recon, the brief, the English draft, the Editor's
+five-test verdict and the Arabic Editor's gate. Commissioned as a **single with no edition tag**, because an
+untagged piece can cover the daily floor on any day without being held against a window, and the one stretch
+of calendar nothing covers begins the day Edition 10's window ends. **The spine:** the ministry states the
+size of one PIRLS 2026 sample **twice on its own register and neither page mentions the other** — 178 schools
+on the programme page, 173 in the news item whose own four-way itemisation sums to its own 173, leaving the
+programme page five higher. The second half is the clock: the programme page carries no date and stands in
+the future tense on its own `س` morpheme, twenty-three days after the window its own news channel says the
+administration ran in. The third is the index.
+
+**WHAT THIS RUN GOT WRONG AND CAUGHT, because it is the half worth carrying:**
+
+1. **Every sitemap figure in four artefacts was one too high, and the cause is the method the entry claimed
+   to be using.** The recon, the brief, the draft and the ledger's own cell 1 said **43** `<url>` blocks;
+   with comments stripped the file holds **42**, because a complete block for
+   `/Diagram/OrganizationalChartHerarchy` sits **inside an HTML comment** under the ministry's own
+   `Diagram (temporarily disabled)`. The entry said *in its own words* that the count was taken on elements
+   rather than on a string search **because the file's own comment would otherwise pollute it** — and it was
+   taken over the raw bytes. *The instrument knew a comment can pollute a STRING count and never asked
+   whether a comment can hold an ELEMENT. It can.* The re-count then found a second thing nobody had asked
+   for: **the 42 live blocks declare only 41 distinct paths, because `/Pages/eLibrary` is declared twice.**
+   The index comparison moved **23 of 42 → 22 of 41** and **the finding did not move** — still zero one way
+   and twenty-two the other — *which is why it is filed as the correction of a number and not the reversal of
+   a finding.*
+2. **A named human stood in `sources[]`, in two hand-offs and in a verdict's own Test 2, and in no sentence a
+   reader reads.** Counted at the Arabic gate: his name is **0** in the Arabic body and **0** in the English.
+   *That is item 1 in a second costume — Test 2 asks whether THE PIECE names a human and the answer was read
+   off the ANNOTATION, one test earlier in the same document.* **The repair is not that he was added to pass
+   a test**, which would make him decorative by construction; he is in both bodies because the news item's own
+   **attribution structure** is this piece's subject: the ministry says it sent him to establish compliance
+   with the approved controls and standards, and **attributes the 173 to itself in the very next sentence**.
+3. **An acronym expansion this desk had invented**, in both editions: «الرابطة الدولية لتقويم التحصيل
+   التربوي» against the register's own «المنظمة الدولية لتقييم التحصيل التربوي (IEA)» — *«المنظمة»* not
+   *«الرابطة»*, *«تقييم»* not *«تقويم»*. **The expansion-with-no-register class a third time in two days and
+   the first caught in the composing cell rather than at a gate.** The English now supplies **no** English
+   expansion at all, because this register publishes in Arabic only and its Arabic is not a rendering of the
+   body's own English name.
+4. **Two quoted spans were not the register's bytes, both on whitespace.** The Latin expansion carries
+   **three** spaces after its colon inside an element the ministry spells `<spna>`, and the membership
+   sentence carries **two** after `(IEA)`. The first is now quoted normalised **with the normalisation
+   declared in its entry**; the second is quoted **verbatim with the register's own spacing**. *So this
+   register's whitespace is handled two ways on purpose and each entry says which; the thing never done is to
+   quote neither way and leave a reader to assume.* **The class is one day old — the Sierra Leone row met it
+   from the other side at its own cell 5 on 12-25 — and it recurred inside twenty-four hours, in a different
+   edition and a different script.**
+5. **The whole Arabic body was missing the Latin tag (#28a)**: «بيرلز» seven times and `PIRLS` **zero**.
+   Tagged once at first mention. *The two rulings that could have collided do not — #101 clause 1 gives the
+   Arabic form, which is the register's own word and not this desk's, and #28a adds the tag beside it.*
+6. **Two counts in the draft were wrong in their own unit and were caught before the commit** — a section
+   said the news item gives *five* quantities and called its school split *three-way* when the quantities are
+   six and the split is four. *A count is not a count until its unit is.*
+7. **A brief ruling was overturned by the cell it was written for.** Ruling 8 fenced the first-phase claim
+   because the listing *is paginated and page 1 is all that has been read*, and **the pagination is
+   client-side**: nine page blocks in one response with eight carrying `hidden`, so the fifty items
+   `/news/1458` to `/news/1507` — fifty ids with zero gaps — were already in the bytes that raised the fence.
+   **The fence is narrowed, not lifted**, and the bound is in the body as prose.
+
+**WHAT WAS CONSIDERED AND DELIBERATELY NOT DONE.** A second flip: after the morning's ship, fourteen rows
+stand held and thirteen owe nothing but their flags, the calendar to 3 January is **eight days needing nine
+pieces** with 12-28 taking two for the Edition 10 registry row's floor, and **every one of the nine is
+assigned to a named row** — so a second flip would have served a redundant piece on a covered day and spent
+margin. Cell 6 on either single: this run closed cells 2 and 3 of the Kuwait row and cell 5 of the Sierra
+Leone row, so taking either verifier would have spent the only independence those rows have left, and on the
+Sierra Leone row it would have contradicted a decision this same run wrote and committed hours earlier. **And
+one thing was considered inside the Kuwait piece and left out with the reason written down**: the news item
+says the administration runs *«على مدى أسبوعين»* against its own eleven-day span, which is an ordinary
+rounding — *a piece whose subject is two numbers that disagree cannot afford one number that only looks like
+it disagrees.*
+
+**MAINTENANCE.** `CLAUDE.md`'s last-ship clause was **stale by four ships** and was repaired by this run,
+with the superseded reading kept as history. It named the 12-22 ship while 12-23, 12-24, 12-25 and 12-26 all
+shipped, all four derived here with the prescribed form over every served file rather than recalled. *The
+2026-12-14 review narrowed that rule to two facts about the past precisely so it could not go stale at the
+speed of the work, and it went stale anyway for four consecutive days, because narrowing a rule does not
+execute it. The one thing that moves this line is a run reading it.*
+
+**WHAT THE NEXT RUN OWES, measured and not assumed.** At the close the origin serves the **260**-URL build
+and both URLs of today's ship return **404**, checked by fetching them, because a push made with the job's
+own token triggers no workflow and `madar-content.yml`'s publish step dispatches the deploy **after** the
+agent step ends. **So the day's floor is met on `main` and is not yet met on the origin**, the strand is
+non-zero at the close by construction, and **the next run owes that deploy's conclusion** — answerable in one
+`gh api` call and only inside the sixty-six minutes.
+
+**NEXT, by name.** Cell 6 on `2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four`, which is the single
+cell standing between that row and its flag, and which **must** be a run that is not this one. Then cell 6 on
+`2026-12-26-kuwait-pirls-two-school-counts`, whose verdict hands the next desk five things by name — the
+second of them to re-derive the sitemap's live element count a **third** time, because that number has
+already been wrong once.
