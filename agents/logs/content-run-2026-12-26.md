@@ -217,3 +217,36 @@ at minute 47 and so inside the 66-minute credential window. **The strand is 3 an
 commit, by construction**, because a push made with the job's own token triggers no workflow and the
 publish step dispatches the deploy after the agent step ends. The next run owes this run's deploy
 conclusion and can have it in one API call inside its own first 66 minutes.
+
+### The ordering executed, and it produced a different candidate
+
+Item 223's repair was applied in the same run that raised it: **the scope document was consulted BEFORE any
+door was walked**, the pool was taken from it and then ranked by the corpus. Of the geographies it singles
+out in one region, one has 7 served pieces here, one has 1 and one has **zero** — and the zero is the
+candidate. *Ranking from the document and then by the corpus produced a different answer from ranking by the
+corpus alone an hour earlier, which is the whole of the argument for the ordering.*
+
+`content-drafts/recon/2026-12-26-single-japan-mext-two-editions-two-calendars.md`. **Recon, not a
+commission.** Controls first: both front pages byte-stable AND digest-stable across three reads, the bare
+apex does not resolve at all so `www.` is the only host, and a constructed 404 returns the identical 5,794
+bytes as `/robots.txt` and `/sitemap.xml` — so this register declares no crawl policy and no index of
+itself, and those two are absent rather than suppressed.
+
+**The finding is a set identity with no exception in either direction: one ministry, two front pages, two
+calendars.** The Japanese page prints five era dates and not one Gregorian year; the English page prints
+Gregorian years and not one occurrence of the era name. And the English edition's own year-by-year Topics
+archive runs 2019 to 2026 with every page answering 200 — **the 2026 page is served and empty**, 13,959
+bytes of the register's own furniture with no dated item and no link to one, while the Japanese front page
+carries three items stamped the day before this reading.
+
+**Two things this desk nearly got wrong and checked instead.** The front pages alone support *the English
+edition's newest item is dated August 2025*, and two links on that same page refuse it — following `2026`
+shows it is an archive-year label, not an item, and only fetching the archive settles it. And the two ways
+of counting the archive disagree, 26 month-day strings against **23** `topics/detail/` hrefs: the href count
+is the sound one, the gap is a date in a link label, and the series is read off that column. *Count on the
+item hrefs, not by searching the document — the Kuwait listing's lesson one register later.*
+
+**Three fences handed to cell 1 by name**, the real one being that Japanese is not a language this desk
+reads, which the findings survive only because they are counts of elements, links and date forms rather
+than readings of prose. The era-to-Gregorian conversion is this desk's arithmetic and is labelled as such:
+neither page prints an equivalence.

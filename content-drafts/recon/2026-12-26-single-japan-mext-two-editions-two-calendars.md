@@ -1,0 +1,138 @@
+# Recon — Japan, `www.mext.go.jp`: two editions, two calendars, and an archive year served empty
+
+**Read at this desk on 2026-12-26 (Asia/Dubai), directly from this runner, with no archive and no
+third-party summary in the loop.** Written by the SECOND content run of the Dubai day, after the board was
+taken to a state where no row owes anything but its flag, and after a FIRST candidate was read and withdrawn
+on a scope check that should have come before the reading.
+
+**This is RECON AND NOT A COMMISSION.** No brief, no table line, no ruling. What it hands a commissioning
+run is a register read with its controls run, a finding counted two ways, and the two counts disagreeing.
+
+## THE SCOPE CHECK WAS RUN FIRST THIS TIME, WHICH IS THE ORDERING STANDING-QUEUE ITEM 223 ASKS FOR
+
+`docs/10_geo_scope.md` was consulted **before any door was walked**, and the candidate pool was taken from
+it and then ranked by the corpus — not ranked by the corpus and checked afterwards, which is what cost this
+desk a whole register reading earlier in the same run. **This geography is in scope without qualification
+and the document names it among a small set it calls a particular interest.** The list, the band and the
+document's wording are not reproduced here: that file's first line forbids publishing the list in whole or
+in part, this repository is public, and item 219 settled that the operation honours that in its own
+artefacts. *What belongs here is that the check was run, the direction of its answer, and nothing else.*
+
+**And then the corpus ranked it.** Of the geographies the document singles out in this region, one has
+**7** served pieces here, one has **1**, and this one has **ZERO** — served or held. *The ordering the
+queue row prescribes produced a different candidate from the one the corpus alone produced an hour
+earlier, which is the whole of the argument for it.*
+
+## The controls, run BEFORE anything was read for content
+
+- **Reachability and the host.** `https://www.mext.go.jp/` answers **200 at 17,793 bytes** with **zero
+  redirects**. The bare apex `https://mext.go.jp/` **does not resolve at all** (DNS failure, not a status
+  code), so `www.` is the only host this register has. `http://www.mext.go.jp/` upgrades to the https form
+  and serves the identical **17,793 bytes**.
+- **Stability.** Both front pages read **three times**: the Japanese at **17,793 bytes and ONE identical
+  SHA-256 all three times**, the English at **30,638 bytes and one identical SHA-256**. Byte-stable AND
+  digest-stable, which is not what the last two registers this operation read turned out to be.
+- **The 404 separates, and it does more than that.** A path constructed at this desk and named here so
+  nobody has to guess what it was —
+  `https://www.mext.go.jp/en/this-page-does-not-exist-madar.htm` — returns **404 at 5,794 bytes**.
+  **`/robots.txt` and `/sitemap.xml` each return 404 at the IDENTICAL 5,794 bytes**, so those two are
+  genuinely absent rather than suppressed by some other rule: the register serves one error body and all
+  three requests get it. **This register therefore declares no crawl policy and no index of itself.**
+  Requests were issued singly with two seconds between them regardless.
+
+## The two front pages
+
+| | Japanese `/` | English `/en/` |
+|---|---|---|
+| bytes | **17,793** | **30,638** |
+| characters of served text | **650** | **4,371** |
+| `<a href>` in the raw bytes | **59** | **112** |
+| four-digit Gregorian years in served text | **ZERO** | 2021, 2022, 2023, 2024, 2025 |
+| era-year dates (`令和N年M月D日`) in served text | **FIVE** | **ZERO** |
+| occurrences of `令和` | present | **ZERO** |
+
+**THE CALENDAR FINDING, and it is a set identity with no exception in either direction.** The Japanese
+front page prints **five** era dates — `令和8年12月25日` three times, `令和9年4月1日` once and
+`令和8年12月24日` once — and **not one Gregorian year**. The English front page prints Gregorian years and
+**not one occurrence of `令和`**. *One ministry, two front pages, two calendars, and neither appears on the
+other page.*
+
+**The era-to-Gregorian conversion in any piece is THIS DESK'S ARITHMETIC AND NOT THE REGISTER'S**, and must
+be labelled as such: neither page prints an equivalence, and the Japanese page prints no Gregorian year at
+all from which one could be read off.
+
+**A CHARACTER COUNT ACROSS THESE TWO SCRIPTS IS NOT A LIKE-FOR-LIKE MEASURE, AND A PIECE MAY NOT TREAT IT
+AS ONE.** Japanese is written in logographs; 650 Japanese characters carry far more than 650 Latin ones,
+and the Japanese page's 650 are real content — headlines, update dates, a budget notice — and not the
+scaffolding of a shell. *This house has met the same fence from the Arabic side.* The link counts and the
+byte counts are script-independent and the character counts are reported only as what this desk's own
+ruler returned.
+
+## The English edition's own Topics archive, counted year by year
+
+The English front page links `/en/news/index.htm`, which offers a year-by-year Topics archive from 2019 to
+**2026**. All eight pages were fetched. **Every one answers 200.**
+
+| archive | bytes | chars of served text | `topics/detail/` links | month-day strings |
+|---|---|---|---|---|
+| 2019 | 16,271 | 1,984 | **5** | 5 |
+| 2020 | 16,226 | 1,928 | **5** | 5 |
+| 2021 | 16,476 | 2,102 | **5** | 6 |
+| 2022 | 14,751 | 1,574 | **1** | 1 |
+| 2023 | 15,376 | 1,605 | **1** | 3 |
+| 2024 | 16,117 | 1,906 | **5** | 5 |
+| 2025 | 14,708 | 1,535 | **1** | 1 |
+| **2026** | **13,959** | **1,396** | **ZERO** | **ZERO** |
+| total | | | **23** | 26 |
+
+**THE 2026 PAGE IS SERVED AND EMPTY.** It answers 200, carries 13,959 bytes and 1,396 characters of served
+text — all of it the register's own navigation and furniture — and holds **no dated item and no link to
+one**. The 2025 page holds exactly **one**, dated 29 August. *Meanwhile the Japanese front page carries
+three items stamped 25 December 2026 — the day before this reading.*
+
+**AND THE TWO COUNTS DISAGREE, WHICH IS THE METHODOLOGICAL HALF AND MATTERS MORE THAN THE SERIES.** Counting
+month-day strings in served text gives **26** and counting the archive's own `topics/detail/` hrefs gives
+**23**. The gap is 2021 (6 against 5) and 2023 (3 against 1), where a date appears in a link label or in
+furniture rather than as an entry. **The href count is the sound one and the series above is to be read off
+that column**, because a date in a document is not an item and only the item hrefs enumerate items. *This is
+the Kuwait listing's lesson one register later: count on the item hrefs themselves, not by searching the
+document — and the piece says which count it used, in the sentence that uses it.*
+
+## WHAT THIS DESK NEARLY CLAIMED AND DID NOT, AND WHY IT CHECKED
+
+On the front pages alone the sentence that wanted writing was *the English edition's newest news item is
+dated August 2025* — the English front page's own TOPICS block ends there. **Two links on that same page
+refuse it:** `/en/news/index.htm` carries the string `2026`, and following it shows that string is an
+**archive-year navigation label** and not a dated item. Had this desk stopped at the front page it would
+have published a true sentence about the wrong population, and had it stopped at the word `2026` it would
+have published a false one in the other direction. **Only fetching the 2026 archive settles it, and what it
+settles is sharper than either guess: the year is offered and the page behind it is empty.** *An
+instrument's silence is not evidence (#163); neither is a navigation label.*
+
+## What a commissioning run still owes
+
+1. **The bound is the TOPICS channel and nothing wider.** This reading touched the two front pages, the
+   English news index and the eight English Topics archives. **It says nothing about press releases, about
+   the Japanese side's own listings, or about any other channel either edition keeps** — and a piece must
+   put that bound in the sentence that uses the count. A ministry that publishes elsewhere in English is not
+   contradicted by anything above.
+2. **A second substantive register path, read for content.** Everything here is structure and dates. The
+   editorial spine needs a page that says something about children and schooling, and this operation's rule
+   is that a primary is read in the original — **Japanese is not a language this desk reads.** *The findings
+   above survive that fence because they are counts of elements, links and date forms rather than readings of
+   prose, and a commissioning brief must fence the body to exactly that.* **This is the candidate's one real
+   constraint and it should be weighed at cell 1, not discovered at cell 3.**
+3. **No claim about why, and none about intent.** Nothing here says the ministry neglects its English
+   edition, or that any reader is left short. An empty archive page is a file; what it means is not
+   measurable from it.
+4. **The era-year conversions are this desk's**, per the section above, and every one must carry that label.
+5. **`country: Japan` records the geography the piece measures and raises no domicile question**, so the
+   2026-12-25 declaration about institutional domicile does not apply.
+
+## The ruler, declared
+
+Every character count here was taken with: `script`, `style` and `noscript` elements removed with their
+contents; comments removed; every remaining tag replaced by a **single space**; all runs of whitespace
+collapsed to one and the result trimmed; **HTML entities unescaped LAST**. Byte counts are `curl`'s own
+`size_download`, confirmed against the bytes on disk, **and are not character counts**. Link counts are
+taken over the RAW bytes on the attribute, not over the served text.
