@@ -1392,6 +1392,59 @@ daily run met and recorded, now for the second time in three days. *A run arrivi
 edition's board at 7 of 8 has its content time freed rather than idle, and what it is free for is whatever
 board still has a cell. This week that is the singles, which are the only cover January has.*
 
+### TOMORROW'S FLIP IS BUILT, NOT MERELY DERIVED — ROW 8 PRE-FLIGHTED ON A REAL WORKTREE, 2026-12-26 BY THE DAILY RUN, AFTER ITS FIVE FUNCTIONS CLOSED
+
+The day's floor was met twelve hours before this run opened and **2026-12-27 is the window's last day**, so
+the one thing a run with envelope left can buy is certainty about the flip that covers it. Row 8,
+`2026-12-19-luminos-sixty-two-counters-none-in-the-text`, was flipped in both editions on a detached
+worktree at `ec2d9ed` with its two reciprocal rails written, and **the build exited 0 with zero FAIL and
+zero REFUSED; all 43 tools reported and every one of them is green.** Nothing of it reached `main`; the
+worktree is removed.
+
+**THE ARTEFACT LANDED ON EVERY PREDICTED NUMBER.** Sitemap **266 → 272**, exactly the **+6** derived from
+`taxonomy.ts`'s own facet bars; `dist/browse` **41 → 43**, gaining precisely `country/ghana` and
+`country/united-states` and losing nothing; `qa_pair_frontmatter` 101 pairs at 88 approved and 13 held;
+`qa_body_links` approved pages **176**; and all three held slugs occur **zero** times in `dist`. The
+registry is NOT touched — an `edition: 9` piece shipping inside Edition 09's own week moves no row.
+
+**AND THE FACET MODEL FAILED ITS OWN VALIDATION BEFORE IT PASSED, WHICH IS THE THING TO CARRY OUT OF THIS
+PRE-FLIGHT RATHER THAN THE SIX.** The 12-26 flip's record says to validate the model against the control
+build's own browse directories *before* using it to predict anything, and this run did — and the first
+model answered **39 against the control's 41**, wrong in three places, all of them in the model and none in
+the bars. Two topic facets were invisible to it because `themes:` is written as a YAML **block list** in
+most files and the parser only read the inline form (`topic/national-identity`, `topic/sustainability`),
+and `country/türkiye` was predicted at a slug the build does not use, because `facetSlug` runs
+`collationKey` first and folds the diacritic. Corrected, the model reads **41 name for name, zero in either
+direction**, and only then was it asked about tomorrow.
+
+***THE PREDICTION MADE BEFORE THAT VALIDATION WAS RIGHT IN ITS DELTA AND WRONG IN BOTH ITS ABSOLUTES.*** It
+said 39 → 41 and the truth is 41 → 43; the two missing topic facets are **constants that cancel in a
+subtraction**, so the +6 survived an error that would have made every absolute beside it wrong. *A delta
+can be right for a reason that makes every absolute in the same sentence false — which is why the rule is
+to validate the model and not to check the answer.*
+
+**THE RAIL BILL: THREE TARGETS, TWO PERMISSIBLE, AND THE SPLIT CAP WAS NOT NEEDED.**
+`2026-05-28-ghana-cbe-curriculum` 5 → 6 and `2026-12-09-brazil-alfabetiza-four-dead-links` 5 → 6, written
+in BOTH editions; `2026-07-07-lebanon-crisis-schooling` declined at the cap of six, room 0, which is free
+bookkeeping and not a payment. Two is **twice the inbound limb's minimum**, so the 2026-12-20 split cap of
+eight had nothing to do here. Inbound at the new slug **0 → 2**, and the injection is asserted to have
+changed the artefact: the rendered English `ghana-cbe-curriculum` page serves the link.
+
+**STRANDING RE-SCORED FROM DISK OVER EVERY OTHER HELD ROW, BEFORE AND AFTER THE SPEND: NO ROW GOES TO
+ZERO, AND THE MINIMUM AFTER IS ONE, 13 OF 13.** The only row the spend touches at all is
+`2026-12-16-adek-five-test-pages`, which shares **both** targets with this one and goes **4 → 2**, keeping
+`2026-05-31-indonesia-permen-13-coding-ai` (room 3) and `2026-07-06-morocco-ecoles-pionnieres` (room 1).
+**The two rows that hold exactly ONE permissible target each are untouched by this flip and are written
+down here because the mechanism requires it** — `2026-11-22-abu-dhabi-irtiqaa-biennial-yield`
+(`2026-11-12-england-ofsted-exempt-cohort`, room 1) and `2026-12-20-adek-eleven-nurseries-seven-names`
+(`2026-05-27-uae-madrasa-tiktok`, room 1). Both are Edition 10 rows whose own windows open on 28 December.
+
+**ALL THREE FLIP-SENSITIVE BILLS CAME BACK FREE WITH ZERO PROVENANCE ROWS HAND-WRITTEN**, measured on the
+flipped tree rather than discovered at the gate: `qa_annotation_figures` **OK** over 10,448 annotation
+quantities on 88 approved pieces, `qa_claim_registers --check` **CLEAN** at 579 distinct registers, and
+`qa_citation_identity --check` **CLEAN** at 445 quotation-bearing registers over 2,403 tokens. *So the
+run that ships row 8 tomorrow owes the flip, two rails in four files, and nothing else.*
+
 ### THE 2026-12-24 DAILY RUN SHIPPED NOTHING, ON PURPOSE, AND SPENT ITS CONTENT TURNS ON THE NEXT EDITION'S LEAD-IN INSTEAD
 
 **The day's floor was met at 03:5x +04 by the first content run, which served Edition 09's fifth. This run
