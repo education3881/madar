@@ -71,10 +71,16 @@ dates the start of the second phase of administration to the morning of Monday 2
 Primary School for Girls and says it would run to 3 December. **This piece is dated 23 days after that.**
 
 **The third element is the index, and it is this publication's third register in a week to publish an index
-of itself that does not describe itself.** `/sitemap.xml` holds **43 `<url>` blocks**, each with a `<loc>`,
+of itself that does not describe itself.** `/sitemap.xml` holds **42 live `<url>` blocks**, each with a `<loc>`,
 a `<changefreq>` and a `<priority>`, and **zero `<lastmod>` elements** — while the file's own opening comment
 reads `Update <lastmod> when significant content changes.` and `Generated from the application's MVC route
 table.` **With comments stripped, the string `lastmod` occurs zero times in the file.**
+
+**THIS LINE READ 43 UNTIL THE EDITORIAL GATE RE-COUNTED IT ON THE SAME DAY.** A forty-third `<url>` block is
+in the bytes and is **commented out**, under the ministry's own `Diagram (temporarily disabled)`; the live
+42 declare only **41 distinct paths**, `/Pages/eLibrary` being declared twice. *A comment can hold an
+element, and the count that said otherwise was taken by an instrument whose own stated method was to avoid
+exactly that pollution in a string search.*
 
 ## Eleven rulings. Nine of them fence what the draft may not say.
 

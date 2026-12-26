@@ -40,13 +40,28 @@ The file's own opening comment, quoted in full:
 Counted on the file's own elements and not on a string search of the whole text, which the comment would
 otherwise pollute:
 
-| element | count |
-|---|---|
-| `<url>` | **43** |
-| `<loc>` | **43** |
-| `<changefreq>` | **43** |
-| `<priority>` | **43** |
-| `<lastmod>` | **0** |
+| element | raw bytes | comments stripped |
+|---|---|---|
+| `<url>` | 43 | **42** |
+| `<loc>` | 43 | **42** |
+| `<changefreq>` | 43 | **42** |
+| `<priority>` | 43 | **42** |
+| `<lastmod>` | 1 | **0** |
+
+**CORRECTED AT THE EDITORIAL GATE ON THE SAME DAY, AND THE CORRECTION IS THIS RECON'S OWN STATED METHOD
+FAILING ON ITS OWN TERMS.** The paragraph above says the count was taken on the elements and not on a
+string search *which the comment would otherwise pollute* — and the count that produced the four 43s was
+taken over the raw bytes, where **a complete `<url>` block for `/Diagram/OrganizationalChartHerarchy` sits
+inside an HTML comment**, under the ministry's own line `<!-- ============ Diagram (temporarily disabled)
+============ -->`. So the instrument knew the comment could pollute a *string* count and did not ask
+whether it could pollute an *element* count. **A comment can hold an element.** The live file holds 42
+blocks. *#163's family and the Iraq lesson at one more remove: the instrument that produced the 43 was an
+element count that did not know what a live element was, exactly as the 87th-of-91 was a row count that
+did not know what a row was.*
+
+**AND THE RE-COUNT FOUND A SECOND THING NOBODY HAD ASKED FOR: the 42 live blocks declare only 41 DISTINCT
+paths, because `/Pages/eLibrary` is declared TWICE, in two separate `<url>` blocks.** An index generated
+from a route table can hold one route twice, and this one does.
 
 **With comments stripped, the string `lastmod` occurs ZERO times in the file.** With comments kept it
 occurs exactly once, inside the instruction. **And the comment states the file's own provenance: it is
@@ -90,12 +105,20 @@ one.*
 Compared after normalising case, stripping fragments, dropping asset extensions and excluding the twelve
 other hosts the human page routes to:
 
-| | count |
-|---|---|
-| distinct same-host paths in `/sitemap.xml` | **42** |
-| distinct same-host paths linked anywhere on `/Pages/SiteMap`, navigation included | **17** |
-| in the human page and **not** in the XML | **0** |
-| in the XML and **not** linked from the human page | **25**, and `/Pages/pirls` is one of them |
+| | raw-byte count | live-element count |
+|---|---|---|
+| distinct same-host paths in `/sitemap.xml` | 42 | **41** |
+| distinct same-host paths linked anywhere on `/Pages/SiteMap`, navigation included | 17 | **17** |
+| in the human page and **not** in the XML | 0 | **0** |
+| in the XML and **not** linked from the human page | 25 | **24**, and `/Pages/pirls` is one of them |
+| in the XML and linked from **neither** the human page nor the front page | 23 | **22**, and `/Pages/pirls` is one of them |
+
+**THE RIGHT-HAND COLUMN IS THE ONE THIS PIECE PUBLISHES, AND THE LEFT-HAND COLUMN IS WHAT THIS RECON
+ORIGINALLY MEASURED.** The correction is Finding 1's and arrives with it: the commented-out
+`/Diagram/OrganizationalChartHerarchy` block inflated every sitemap-side figure by one, and
+`/Pages/eLibrary`'s double declaration is why 42 live blocks give 41 distinct paths. **Neither the finding
+nor its direction survives or dies on the difference** — zero one way and twenty-two the other — *which is
+why the correction is recorded as a correction of a number and not as a reversal of a finding.*
 
 **Without the case normalisation the same comparison returns 37 and 38, and the 37 are false** — the
 application answers both `/Pages/Statistics` and `/pages/Statistics`, and the human page writes the
