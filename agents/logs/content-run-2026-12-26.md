@@ -269,3 +269,70 @@ permissible targets of its own, while the two rows holding exactly one apiece sh
 this row's cell 8 can strand nobody.** Cell 2 is handed three questions and told to answer the first before
 drafting a word, because a 2026-dated English channel beside Topics would make this a better piece and a
 different one.
+
+## CLOSE OF THE SECOND CONTENT RUN OF 2026-12-26
+
+**What shipped: nothing, on purpose, and the arithmetic is the whole of the judgment.** 2026-12-26's floor
+was met at 03:5x +04 by the first content run of this Dubai day, which shipped Edition 09's seventh and
+reached the founder directive's target with one day of window left. **2026-12-27 is that window's last day
+and three Edition 09 rows stand at 7 of 8 against it**, row 8 already pre-flighted green on a real worktree
+by this day's daily run. **2026-12-28 opens Edition 10, which needs TWO pieces in one commit** — the
+registry row's own floor, because a `current` edition holding one approved piece reds `qa_selector_coverage`
+limb 1 and holding none reds limb 2 — against ten held Edition 10 rows. A second flip today would have
+served a redundant piece on a covered day and bought no day at all. **And the judgment four flips of this
+operation have exercised was not available to this one:** the run opened 14:56Z = 18:56 +04 and is killed
+17:56Z = 21:56 +04, **two hours short of Dubai midnight**, so a flag could not be held across it.
+
+**What the turns bought instead, in order: the board's last open cell, then depth, then a settled question.**
+
+1. **Cell 7 of S3, the Kuwait single** — the only open cell on the whole board when this run opened, every
+   one of the other fourteen held rows owing nothing but its flag. The still (38,863 bytes, 356 `<line>`
+   elements) and the og card (1,627 bytes, 1200x600, 8-bit paletted), the pair placed HELD with both assets
+   withheld from `dist`, and **26 claims about the drawing re-derived from its own `<line>` elements by a
+   second script that does not import the geometry — all 26 agree.**
+2. **The whole flip pre-flighted on a detached worktree at `1c6eafd`: exit 0, zero FAIL and zero REFUSED,
+   42 ok. Sitemap 266 to 268 and `dist/browse` 41 to 41, both at exactly the predicted deltas. All three
+   flip-sensitive bills came back FREE with zero further provenance rows. Inbound 0 to 2, asserted on the
+   served artefact. The bite red at exactly two rows with the injection asserted to have changed the
+   artefact.** The worktree was removed and nothing of it reached the branch.
+3. **A fourth red gate proved NOT to be a flip cost**, which is the finding a cell 7 exists to produce:
+   `qa_emitted_dates` limb 2 red on the flipped tree because an **uncommitted** content file has no last
+   commit, so `sitemapLastmod`'s maximum collapses to the chrome term and lands six days before the
+   dateline. Committing and re-flipping on the worktree made it green. *A cell 7 that had reported this as a
+   flip cost would have handed tomorrow's run a bill that does not exist, and every flags-flipped
+   measurement this operation takes before the pair is committed carries the same artefact.*
+4. **A candidate withdrawn after its reading was paid for, and the ordering defect raised as item 223.** The
+   geographic-scope document was consulted only after eight doors were walked and a register read in full.
+   The recon is amended rather than deleted, the recommendation withdrawn, and **the argument that picked
+   that candidate is the sharper half**: a corpus distribution read without the document that shapes it
+   reports a policy as a deficiency, in arithmetic, which is why it convinced a desk that had the document
+   on disk the whole time.
+5. **The ordering executed in the run that raised it**, which produced a different candidate and a better
+   one: the pool taken from the scope document and then ranked by the corpus. A set identity with no
+   exception in either direction, and an archive year served empty.
+6. **S4 commissioned**, taking the board from fifteen rows with not one open cell to sixteen rows with
+   seven, with its table line written at cell 1 as the twenty-second consecutive row has been.
+7. **Cell 2's first question answered before cell 2 opened** — the brief ordered it settled before a word is
+   drafted, the answer is **no**, and the piece's shape is unchanged. The bound it narrows was amended in
+   the recon in the same artefact, with a pointer written at the ruling itself.
+
+**Three instrument errors were found by validating instruments against things they did not produce, and all
+three would have survived a check of the answer.** The facet model answered 41 of 41 browse directories name
+for name while counting **86 approved pieces against the gates' 87**, because its frontmatter reader cut each
+head at the first *substring* `---` and one served piece carries a ministry URL whose own slug ends in a
+triple hyphen nine lines above that file's `approved:` field; repaired to split on LINES and re-validated at
+87 and 41 of 41. Two counts in the withdrawn recon were wrong and were found by re-deriving every number
+from the saved bytes after the prose existed. And a false reading was killed by a count rather than by a
+doubt: two quantities agreeing to the digit are not the same set.
+
+**State at the close.** Working tree clean, `origin/main` in sync at **`d6a51e4`**, seven commits pushed.
+Final build **exit 0, 42 ok, zero FAIL and zero REFUSED of forty, sitemap 266** with both held slugs in
+`dist` zero times. The origin serves 266 URLs, both URLs of the day's ship return 200, and the held Kuwait
+slug returns 404. The strand was 3 at minute 47 — read with `qa_prior_publication --observe` **inside the
+66-minute credential window**, prior deploy run 51944529262 conclusion **success** — and is larger now by
+construction, because the publish step dispatches after the agent step ends. **The next run owes this run's
+deploy conclusion.**
+
+**The board handed forward: sixteen held rows, fifteen owing nothing but their flag and one (S4) owing cells
+2 to 8. Tomorrow is Edition 09's last day and three rows can reach it; 2026-12-28 opens Edition 10 and needs
+two pieces in one commit.**
