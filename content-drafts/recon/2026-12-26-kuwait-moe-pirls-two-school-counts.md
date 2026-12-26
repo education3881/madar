@@ -113,6 +113,41 @@ running.** The control is the one this publication already owns: run the search 
 decoding in the sentence. *An instrument's silence about a property it does not decode is not evidence that
 the property is absent — #163, met at a register that encodes rather than at a parser that does not extract.*
 
+## FINDING 7 — the statistics page's "time of update" is the time of the request, proved by a control, and the figures themselves sit behind a path `robots.txt` forbids
+
+`/Pages/Statistics`, **http 200 at 111,803 bytes, 2,254 characters of served text, read TWICE ten minutes
+apart**. It tables eight data series — schools by stage, teachers by sex, schools by region, schools by
+type of education, new teachers, students by stage, students by region, students by nationality — under
+three column heads the register writes itself: `البيان`, `المصدر`, `وقت التحديث`. **All eight give their
+source as `مباشر من قاعدة البيانات`**, live from the database.
+
+**THE THIRD COLUMN MOVED WITH THE REQUEST, AND IT WAS TESTED RATHER THAN SUSPECTED.** The first read
+stamped all eight rows at `2026-12-26 03:06:51` or `03:06:52`; the second, ten minutes later, at
+`2026-12-26 03:16:10` or `03:16:11`. **The stamps are in Kuwait's own clock (+03), three hours behind this
+publication's dateline**, which is why they read as the small hours on a page fetched at 06:0x +04. *A
+column headed "time of update" that advances by exactly the interval between two fetches is reporting the
+fetch, not the data — and a single read of that page would have been published as a freshness claim.*
+
+**AND THE FIGURES ARE NOT IN THE SERVED BYTES AT ALL.** The page's own markup names its series data as
+`item.schoolCount` and fetches it at render time; the path it fetches from is under `/api/`, which this
+ministry's `robots.txt` **disallows**. So this desk did not request it, and **the fourth of the eight
+series is `schools by type of education`, which is exactly the dimension the news item itemises**. *A third
+reading of Kuwait's school count exists on this register and sits in the one place this publication has
+agreed not to look; the number is therefore absent from the piece rather than wrong in it, and the body
+says so.*
+
+**ONE MORE THING ON THIS PAGE AND ON `/Pages/pirls` BOTH**, recorded because it is the sort of detail that
+becomes a false finding if a later run meets it cold: the site-wide footer carries a calendar widget that
+opens on **`مايو 2020`** on both pages. It is furniture, it is identical on both, and **it is not evidence
+of either page's age.**
+
+**THIS IS A CANDIDATE FOR A ROW OF ITS OWN AND IS NOT A SECTION OF THE KUWAIT PIECE.** The piece cites this
+page for what it does not let a reader do, in one short passage, and stops there. **A register that stamps
+every statistic with the reader's own clock, sources all eight to a live database, and serves none of the
+eight from a path a crawler may follow, is a finding that needs its own structure** — the standing rule
+earned on 2026-12-01, when a compose-time walk of `gov.krd` became the Kurdistan row rather than a longer
+section of the Iraq one. *A finding that needs its own structure is a new row, not a longer section.*
+
 ## The Editor's standing condition: MET, on the register, in the present tense
 
 The 23 November news item names **`المهندس حمد الحمد، الوكيل المساعد للشؤون التعليمية`** — Eng. Hamad
@@ -126,6 +161,16 @@ satisfied off printed morphemes with no determination of this desk's.
    read **page 1 only**. So *no news item on this register names a first phase* is **NOT** established —
    only that none on the page read does. The one occurrence of `المرحلة الأولى` on that page belongs to an
    unrelated environmental memorandum of understanding.
+
+   **SUPERSEDED BY CELL 2 ON THE SAME DAY, AND THE SUPERSESSION NARROWS THE FENCE RATHER THAN LIFTING IT.**
+   The pagination is **client-side**: the one response holds nine `<div id="news-page-N"
+   data-news-page="N">` blocks, **eight of them `hidden`**, and the fifty items — `/news/1458` to
+   `/news/1507`, **fifty ids with zero gaps** — were in the bytes this recon already had. So *page 1 only*
+   was a reading of the markup's own page controls and not of what the address served. **The establishable
+   claim is bounded to the fifty**: none of the fifty announces a first phase, and nothing here says the
+   register holds no such item. *The two literals that raised this fence read exactly like server
+   pagination and are not — #163's noise half: an instrument's output is evidence about the instrument
+   until somebody checks what the response actually contained.*
 2. **Why either school count is what it is.** Nothing here explains the five. A sample drawn, a school
    withdrawn, a count taken at two moments — all are available and none is evidenced.
 3. **Any result.** No score, no outcome and no comparison exists for PIRLS 2026 anywhere in this reading,

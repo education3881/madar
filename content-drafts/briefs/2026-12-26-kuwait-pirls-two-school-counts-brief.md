@@ -102,6 +102,21 @@ table.` **With comments stripped, the string `lastmod` occurs zero times in the 
    no item names a first phase. **Cell 2 walks the pagination** and the piece states the bound it actually
    read, in prose, in the body — *N pages of the listing, read on this date* — or says nothing about the
    first phase at all.
+
+   **AMENDED BY CELL 2 ON THE SAME DAY, AND THE AMENDMENT IS A MEASUREMENT RATHER THAN A SECOND OPINION:
+   THE PAGINATION IS CLIENT-SIDE AND THE WHOLE LISTING ARRIVES IN ONE RESPONSE.** The document holds nine
+   `<div id="news-page-N" data-news-page="N">` blocks, **eight of them carrying `hidden`**, and the fifty
+   items are all in the bytes this desk already had: the paths `/news/1458` to `/news/1507`, **fifty ids
+   with zero gaps inside the range**. So the walk this ruling ordered was already done by the fetch that
+   raised the ruling, and the fence is **lifted to its true bound**: the piece MAY say that no item among
+   the fifty the listing serves announces a first phase — the string «المرحلة الأولى» occurs once in the
+   whole listing and belongs to an unrelated memorandum on environmental sustainability, read to check it
+   — and it may NOT say the register holds no such item, because fifty is what the address serves and not
+   what the ministry has published. **The ruling was raised on two literals that read like server
+   pagination and are not**, `pagination` twice and `page=` nine times in the markup. *An instrument's
+   silence is not evidence (#163) and neither is its noise: the same markup that hid the items from a
+   keyword reading served every one of them to a reader of the bytes.* The body states the bound as prose
+   in the sentence that uses it, which is what this ruling asked for and all it asked for.
 9. **THE ARABIC ENTITY TRAP IS DECLARED, NOT HIDDEN.** This application serves Arabic as numeric character
    references: `بيرلز` occurs **0** times in the raw bytes of `/News/AllNews` and **4** after entity
    decoding. **Every occurrence count in this piece names the decoding before the number.** *A sweep of the
