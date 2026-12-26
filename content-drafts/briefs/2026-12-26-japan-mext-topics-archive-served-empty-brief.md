@@ -150,3 +150,37 @@ each); the bare apex does not resolve; `http://` upgrades at an identical length
 the two absent files all at 5,794 bytes; the eight archive pages' bytes, served-text characters, href counts
 and month-day counts; and the two front pages' link counts over the raw bytes. **Every count in the recon
 was re-derived from the saved bytes after its prose existed and all of them reproduce.**
+
+---
+
+## AMENDED AT CELL 2, 2026-12-27, BY THE DRAFTING RUN — FOUR OF THIS BRIEF'S STATEMENTS ARE WRONG
+
+Recorded here, in the brief itself, so that no later cell reads any of them as still standing. The reasoning
+is in the recon's second amendment and in the draft's hand-off; this is the list.
+
+1. **The five-year gap does not exist.** The cell-2 section above offers, as a finding the draft may use,
+   that *2014 to 2018 is covered by neither* of the two channels. Those five years, and 2011 to 2013 with
+   them, are offered from `topics/index.htm` under a section the ministry heads **PAST TOPICS**, all eight
+   pointing at the National Diet Library. **WITHDRAWN. The draft does not carry it.** The recon had fetched
+   that page and searched it for one token; #163, for the second time on one register.
+
+2. **The archive count is 25, not 23.** Ruling 6 directs the body to read the series off the
+   `topics/detail/` href column. That column is short by two, both on the 2023 page, where two of three
+   entries link outside the channel. **The body counts on the register's own entry element, `li
+   class="article"`, and says so in the sentence that uses the number.** Ruling 6's *a date in a document is
+   not an item* is kept and is why the 26 is also rejected.
+
+3. **`country: Japan` did NOT resolve in the Arabic display map.** The frontmatter-plan section states that
+   both `themes` and `country` were checked in `web/src/lib/i18n-geo.ts` at cell 1. The two themes resolve;
+   `Japan` was absent from `COUNTRY_AR`, which held 73 entries including China, Hong Kong and South Korea.
+   **Paid at cell 2, one row.** *A check asserted at cell 1 that was run on one of its two operands.*
+
+4. **The rail rooms are 2, 2, 1 and 0, not 2, 2, 1 and 1.** `2026-12-09-brazil-alfabetiza-four-dead-links`
+   reached the cap of six when the 2026-12-27 content run — the same run that drafted this piece — flipped
+   Edition 09's eighth piece three hours earlier and wrote a reciprocal rail into it. **The four rails stand
+   as briefed**; cell 8 declines brazil at the cap and holds three permissible reciprocals against the
+   inbound limb's minimum of one.
+
+**The spine, the eleven rulings and the fences are otherwise unchanged and were all honoured.** Question 2's
+answer — the Japanese edition keeps no year archive, only a self-declared rolling month of 183 entries —
+sharpens the spine rather than replacing it.

@@ -59,6 +59,7 @@ export const COUNTRY_AR: Record<string, string> = {
   Indonesia: 'إندونيسيا',
   Iraq: 'العراق',
   Jamaica: 'جامايكا',
+  Japan: 'اليابان',
   Kenya: 'كينيا',
   Kuwait: 'الكويت',
   Lebanon: 'لبنان',

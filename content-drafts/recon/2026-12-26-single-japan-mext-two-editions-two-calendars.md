@@ -93,7 +93,7 @@ three items stamped 25 December 2026 — the day before this reading.*
 **AND THE TWO COUNTS DISAGREE, WHICH IS THE METHODOLOGICAL HALF AND MATTERS MORE THAN THE SERIES.** Counting
 month-day strings in served text gives **26** and counting the archive's own `topics/detail/` hrefs gives
 **23**. The gap is 2021 (6 against 5) and 2023 (3 against 1), where a date appears in a link label or in
-furniture rather than as an entry. **The href count is the sound one and the series above is to be read off
+furniture rather than as an entry. **The href count is the sound one and the series above is to be read off *(**WITHDRAWN 2026-12-27 — SEE THIS PAGE'S SECOND AMENDMENT: it is short by TWO and the register's own entry element gives 25. Read that amendment before using any number in the table above.**)*
 that column**, because a date in a document is not an item and only the item hrefs enumerate items. *This is
 the Kuwait listing's lesson one register later: count on the item hrefs themselves, not by searching the
 document — and the piece says which count it used, in the sentence that uses it.*
@@ -171,7 +171,7 @@ fetching the page behind it, is navigation rather than a dated item.
 commissions is not changed by this reading. What the reading adds is a bound that is now measured rather
 than left open, and one new finding:
 
-**Between the two channels the English edition offers, FIVE YEARS have no channel at all.** The Topics
+**Between the two channels the English edition offers, FIVE YEARS have no channel at all.** *(**WITHDRAWN 2026-12-27 — SEE THIS PAGE'S SECOND AMENDMENT. The gap does not exist**: those five years, and 2011 to 2013, are offered from `topics/index.htm` under a section headed PAST TOPICS.)* The Topics
 archive's own year labels begin at **2019**; the press channel's own label fences it at **before 2013** and
 its served dates end **in 2013**. **2014 to 2018 is covered by neither** — a gap derived from the two
 channels' own labels and their own served dates, bounded to these two channels and asserting nothing about
@@ -183,3 +183,76 @@ read for its **date range and its item count**, and for nothing else. The bound 
 unchanged — the 23 dated items are Topics items and the sentence that uses that number still has to say so.
 *A bound is amended by the reading that narrows it, in the same artefact, rather than left standing as prose
 a later run would have to discover is stale.*
+
+---
+
+## SECOND AMENDMENT, 2026-12-27, BY THE DRAFTING RUN AT CELL 2 — TWO OF THIS PAGE'S CLAIMS ARE WITHDRAWN AND ITS CERTIFIED COUNT IS REPLACED
+
+**A reader meeting the two sections above should read this one before relying on either.** Both corrections
+were made by re-deriving, not by re-reasoning, and both were found by reading a page this recon had already
+fetched.
+
+### 1. THE FIVE-YEAR GAP IS WITHDRAWN. It does not exist.
+
+The first amendment's new finding — *between the two channels the English edition offers, FIVE YEARS have no
+channel at all … 2014 to 2018 is covered by neither* — is **false**, and so is the premise under it that the
+Topics archive's coverage begins at 2019.
+
+`/en/news/topics/index.htm` carries a section the ministry heads **PAST TOPICS**, listing eight further
+years as *List of 2018 Topics* down to *List of 2011 Topics*, beside a link the ministry labels *Link to
+National Diet Library Internet document collection preservation business (WARP) homepage*. All eight point
+at `warp.ndl.go.jp`, each embedding the ministry's own former address for that year, all eight sharing one
+capture identifier. **So the English edition offers sixteen years, not eight, and 2014 to 2018 is among
+them.**
+
+**The cause is the thing to carry, and it is this page's own instrument.** The first amendment DID fetch
+`topics/index.htm`. It searched it for one token, `2026`, and reported — correctly — that the token occurs
+once, as an archive label. **An instrument scoped to one string is blind to the section beside it.** This
+recon invoked ruling #163 twice in its own prose, about a navigation label and about a string search that
+cannot count rows, and then produced a third instance of the same family two sections later. *A desk that
+has just written the lesson down is not thereby protected by it.*
+
+One of the eight was requested once at the drafting desk and returned **403 at 430 bytes** with the
+Library's own body naming high traffic as the reason. **No claim is made here or in the piece about whether
+those eight years can be read**; what is claimed is where the ministry's links point.
+
+### 2. THE CERTIFIED COUNT IS REPLACED. It is 25, not 23, and not 26 either.
+
+The section above rules that *the href count is the sound one and the series above is to be read off that
+column*. **It is not sound.** Counted on the register's own entry element — `li class="article"`, each
+carrying its own `span class="month"`, `span class="date"` and `div class="title"` link — the eight archives
+hold **25 entries**, distributed **5, 5, 5, 1, 3, 5, 1, 0** by page.
+
+- **The href count is short by two.** Both are on the 2023 page, which lists three entries where two link
+  outside the channel: `/en/about/relatedsites/g7_toyama_kanazawa.html` and `/en/mext_00006.html`. *An entry
+  is still an entry when its link leaves the channel, and a count keyed to the path cannot see it.*
+- **The 26 is long by one**, on the 2021 page, where a ruler matching a month name followed by digits with
+  no trailing word boundary catches `May 31` out of the prose note *※ This scheme had been finished by May
+  31st, 2022.* — a date inside another entry's title block. *This page's own sentence, a date in a document
+  is not an item, is correct and was applied to the wrong number.*
+- **A STRICT month-day count returns 25 and agrees with the entry element page by page, not merely in
+  total.** Two independent instruments, one answer.
+
+***Both rulers this page compared were wrong, in opposite directions, and the one it certified was the one
+that silently lost entries.*** The disagreement it found was real and its adjudication was not: a tie
+between two wrong instruments is not broken by preferring one of them, it is broken by finding the unit the
+register itself declares.
+
+### 3. One claim this page made is confirmed, and one is narrowed
+
+**Confirmed by re-reading on a second Dubai day:** every byte count in the tables above reproduces exactly —
+both front pages, all eight archives, the press channel, and the three 404s at 5,794. Nothing in this
+register moved overnight.
+
+**Narrowed:** the calendar finding is a property of the **two front pages** and this page said so. The
+drafting cell then read the Japanese news listing, which prints `2025` once and `2026` three times inside
+item titles, **so the wider claim this page carefully did not make would have been false** rather than
+merely unproven. A bound honoured in the writing is now a bound tested in the reading.
+
+### 4. A reading this page never took, which answers its own question 2
+
+The Japanese edition keeps **no year-by-year archive**. `/b_menu/news/index.html` declares its window in its
+own title — `新着情報　最新1か月分の一覧`, the most recent one month's worth — and carries **23 date headings and
+183 entries**, running `令和8年11月25日` to `令和8年12月25日`. So the comparison the brief hoped for does not
+become two archives; it becomes **two retention shapes for one ministry's news**, and that is the piece's
+spine.
