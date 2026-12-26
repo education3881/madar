@@ -10,6 +10,37 @@ filed. The run that commissions this owes cell 1; what it inherits is a register
 run, a finding measured over a whole population, and **a false reading of that population caught before
 it reached any artefact** (below, and it is the most useful thing on this page).
 
+## NOT COMMISSIONABLE AS FRAMED — CHECKED AGAINST `docs/10_geo_scope.md` AFTER THE READING, WHICH IS THE WRONG ORDER AND IS THE MOST USEFUL THING ON THIS PAGE
+
+**The standing prohibition added on 2026-12-25 reads: no piece is commissioned or flipped whose `country`
+is a geography that document places outside scope.** This desk walked eight doors and read a register in
+full before consulting it. **Consulted afterwards: this candidate's geography is NOT commissionable on the
+frame this page gives it.** The document reserves an exception, and the exception is a property of the
+EDITORIAL FRAME rather than of the subject — so a piece on this register could exist, and it is not the
+piece this reading describes.
+
+**The band, the list and the document's wording are deliberately not reproduced here.** That file's own
+first line forbids publishing the list in whole or in part, this repository is public, and standing-queue
+item 219 settled that the operation honours that in its own artefacts: Edition 09's scope audit named its
+three breaching pieces nowhere. *Naming the country a piece is about is fine; naming who is out and why is
+not, and a recon page is not an exemption.* What belongs here is the outcome and the pointer.
+
+**SO THE READING STANDS AND THE RECOMMENDATION IS REVERSED.** Everything measured below was measured and is
+re-usable; what is withdrawn is the conclusion that this is the next row to brief. *A candidate is not
+improved by having been read carefully.*
+
+**AND THE ARGUMENT THAT PICKED IT IS ITSELF THE DEFECT, WHICH IS WORTH MORE THAN THE CANDIDATE.** The
+paragraph below derives the choice from the corpus: Europe at 9 pieces of 87, fifth of seven regions, read
+as a coverage gap. **It is not a gap. It is the scope rule working, and the distribution is its output.**
+A corpus distribution read WITHOUT the document that shapes it reports a policy as a deficiency — and it
+reports it in the register's own voice, as arithmetic, which is why it was convincing. *The check that
+would have caught this costs one grep and belongs BEFORE the door sweep, not after the register is read:
+the doors to walk are chosen from the scope document and ranked by the corpus, never ranked by the corpus
+alone.* Three served pieces already breach this prohibition prospectively, raised as standing-queue item
+217 and asked in issue #20 with a default dated 2026-01-03; **this page is the first evidence that the
+prohibition also needs to reach the RECON step and not only the commissioning one**, because by the time a
+brief is written the reading is already paid for. Handed to the standing queue in those terms.
+
 ## Why Finland, and why a single with no edition tag
 
 **Derived from the corpus rather than chosen.** Over the 87 served pieces the regions stand at MENA 27,

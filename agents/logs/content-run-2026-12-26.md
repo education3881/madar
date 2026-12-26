@@ -186,3 +186,34 @@ states the bound and names the one pair whose translation relation was confirmed
 `hreflang` rather than inferred from the index. **Two further counts in the recon were wrong when written
 and are corrected in it as corrections**, found by re-deriving every number from the saved bytes after the
 prose existed.
+
+### The candidate is withdrawn, and the reason arrived after the reading was paid for
+
+**`docs/10_geo_scope.md` was consulted AFTER the doors were walked and the register was read, which is the
+wrong order.** The 2026-12-25 standing prohibition binds what is commissioned and flipped; it does not
+reach the door sweep or the recon, so a whole register can be read before anybody asks whether the piece
+may exist. Consulted, it places this candidate's geography where the piece is **not commissionable on the
+frame the reading gives it**. The recon is amended in place: the reading stands and is re-usable, the
+recommendation is withdrawn, and the band, the list and the document's wording are deliberately not
+reproduced, per item 219 and the document's own first line.
+
+**And the argument that picked the candidate is the sharper half.** It was derived from the corpus — one
+region fifth of seven at 9 pieces of 87 — and read as a coverage gap. **It is the scope rule's own output.**
+A corpus distribution read without the document that shapes it reports a policy as a deficiency, in
+arithmetic, which is why it convinced a desk that had the document on disk the whole time. Raised as
+standing-queue item **223**, OPEN and not DEFECT, with the repair stated as an ordering rather than an
+instrument: the doors to walk are chosen **from** the scope document and ranked **by** the corpus, never
+ranked by the corpus alone.
+
+**What this run leaves on the board: fifteen held rows, every one owing nothing but its flag, and no
+commissioned row added.** The next run that wants depth should pick its doors from the scope document
+first; the Finland reading is on disk and costs nothing to re-use if a transferability frame is ever
+wanted.
+
+**At the close the origin serves 266 URLs and today's ship is live** — both URLs of
+`2026-12-15-alwaleed-mustaqbal-four-totals` fetch 200 from this desk, which answers the deploy conclusion
+the 12-26 daily run left owed: `astro-pages.yml` run 51944529262 on `16d95e5`, conclusion **success**, read
+at minute 47 and so inside the 66-minute credential window. **The strand is 3 and becomes 4 with this
+commit, by construction**, because a push made with the job's own token triggers no workflow and the
+publish step dispatches the deploy after the agent step ends. The next run owes this run's deploy
+conclusion and can have it in one API call inside its own first 66 minutes.
