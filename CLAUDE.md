@@ -431,7 +431,57 @@ Read on every run, in this order:
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
    **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
-   `2026-12-15-alwaleed-mustaqbal-four-totals` on 2026-12-26** — **EDITION 09's SEVENTH, WHICH IS THE
+   `2026-12-19-luminos-sixty-two-counters-none-in-the-text` on 2026-12-27** — **EDITION 09's EIGHTH AND
+   LAST, SERVING THE WINDOW'S FINAL DAY SO THAT ALL SEVEN OF ITS DAYS ARE SERVED AND THE EDITION CLOSES AT
+   EIGHT AGAINST A FLOOR OF SIX** — flipped at `2fc8820` by the FIRST CONTENT RUN of the Dubai day, which
+   opened **2026-12-26 23:01Z = 03:01 +04** and is killed 06:01 +04, so it sits WHOLLY INSIDE ONE DUBAI DAY
+   and executed the assignment the 12-22 run wrote rather than re-deciding it. Derived with the prescribed
+   form and its control: `TZ=Asia/Dubai … --date=short-local` returns **2026-12-27** and the same command
+   without `-local` returns **2026-12-26**, so this is **THE SEVENTEENTH TWO-CLOCK SHIP AND THE SECOND IN
+   TWO DAYS — AND THE FIRST IN SEVEN WHERE NO RUN COULD HAVE CHOSEN IT.** The five two-clock ships a run
+   CHOSE each held a flag across Dubai midnight; this run opened three hours past that midnight and is
+   killed twenty hours short of the next, so **both clocks were fixed before it took a single turn.** *A
+   two-clock ship is a judgment only for a run whose window contains the boundary; for every other run it is
+   a reading.* Zero FAIL and zero REFUSED of forty on the FIRST flipped build with the control green on all
+   forty on the same parent, sitemap **266 → 272** at exactly the **+6** derived from `taxonomy.ts`'s own
+   facet bars before any sitemap was read, `dist/browse` **41 → 43** gaining precisely `country/ghana` and
+   `country/united-states` and losing nothing, all fourteen held slugs absent from `dist`, and the registry
+   NOT touched. **The facet model was VALIDATED at 41 of 41 name for name against the control build's own
+   browse directories BEFORE it was used to predict anything**, rebuilt from the bars with both of the
+   12-26 pre-flight's corrections folded in — `themes:` read as a YAML block list, and `facetSlug` folding
+   diacritics through `collationKey`. BOTH permissible reciprocal rails written in both editions with
+   `2026-07-07-lebanon-crisis-schooling` declined at the cap of six, inbound **0 → 2** in each edition at
+   twice the limb's minimum and asserted on all four rendered pages, and all three flip-sensitive bills came
+   back free at 10,448 / 579 / 445 with **zero provenance rows hand-written**.
+   **AND THE ONE THING THIS FLIP LEARNED IS ABOUT A PRE-FLIGHT'S SHELF LIFE: IT WAS RIGHT ABOUT THE PIECE
+   AND STALE ABOUT THE CORPUS, IN THE SAME TABLE, OVERNIGHT.** The 12-26 daily run's rehearsal recorded
+   `qa_pair_frontmatter` at **101 pairs, 88 approved, 13 held**; today's build reads **102, 88, 14**,
+   because the 12-26 second content run closed S3's cell 7 in between and a cell 7 puts a pair in the
+   collection. **Every sitemap absolute survived that change and the pair absolute did not**, for exactly
+   the reason the four standing assertions about held pieces exist: a held pair contributes no page, no
+   sitemap entry and no bytes. *A cell-7 bill's DELTAS are properties of the piece; its ABSOLUTES are counts
+   over every other run's work too, and a rehearsal eight hours old is already a prediction.*
+   **AND THE 2026-12-25 GEOGRAPHIC PROHIBITION WAS ADJUDICATED BY THE FLIPPING RUN RATHER THAN INHERITED,
+   BECAUSE IT BINDS THE FLIP AND NOT ONLY THE COMMISSION AND THIS ROW PREDATES IT:** `docs/10_geo_scope.md`
+   places this piece's `country` under **reduced focus, which is a named third state and is not *outside
+   scope***, so the prohibition does not bite; the clause's own condition is met by the test that document
+   itself supplies two headings below — a cross-border initiative runs where at least one anchor geography
+   is in scope — and **five of this piece's six `countries` are in scope, all five checked at this desk on
+   the day.** *The band, the list and the document's wording are not reproduced, per item 219.* **The
+   genuinely contestable clause is a different one and the gate NAMES it rather than passing over it**: the
+   same section says an institution may be a source but the piece must not be *about the institution*, and
+   this piece is about an institution's register — **overridden for this edition by the founder's own frame
+   and by nothing else (#41)**, the directive commissioning programmes *run or funded by foundations, NGOs,
+   faith networks, companies or donors* and all seven already-served pieces of the edition being exactly
+   that. *An edition whose subject is funders cannot be delivered under a default forbidding writing about
+   funders — and the thing that settles it is the founder's frame, not the desk's preference.*
+   **AND THE REGISTER-SHAPE GATE RED ON THE LEDGER EDIT, WITH THE DEFECT IN THE SPLICE AND NOT THE
+   CONTENT:** replacing a table row's last cell dropped the row's closing pipe, because splitting a row on
+   `' | '` leaves that pipe inside the final cell. Caught before the commit by the 2026-11-28 binding — run
+   `qa_register_shape` before committing a hand-maintained table — which is the second time this week a gate
+   has been red by the paperwork around a change rather than by the change.
+   **THE SUPERSEDED READING FOLLOWS AND IS CORRECT AS HISTORY.** It read: the last piece to ship is
+   `2026-12-15-alwaleed-mustaqbal-four-totals` on 2026-12-26 — **EDITION 09's SEVENTH, WHICH IS THE
    FOUNDER DIRECTIVE'S TARGET OF SEVEN REACHED WITH ONE DAY OF WINDOW LEFT AND THAT DAY ALREADY ASSIGNED TO
    A ROW STANDING AT 7 OF 8** — flipped at `f1bdd35` by the FIRST CONTENT RUN of the Dubai day, executing the
    assignment the 12-22 run wrote rather than re-deciding it. Derived with the prescribed form and its
