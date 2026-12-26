@@ -79,10 +79,24 @@ neglect.** The third element is what makes the second one a finding rather than 
 
 ## Cell 2's questions, to be answered by reading and not by reasoning
 
-- **Does the English news index offer any channel BESIDES Topics, and is any of it dated into 2026?** The
-  index links `News` and `Topics` and the recon followed only the second. *If a press-release channel carries
-  2026 items in English, the piece's shape changes from an empty year to an empty CHANNEL beside a live one
-  — which is a better piece and a different one.* **This question must be answered before a word is drafted.**
+- **ANSWERED 2026-12-26 BY THE COMMISSIONING RUN, BEFORE CELL 2 OPENED — the answer is NO and the piece's
+  shape is unchanged.** The question was *does the English news index offer any channel besides Topics, and
+  is any of it dated into 2026*, and it was ordered answered before a word is drafted because a yes would
+  have made this a different and better piece. It was answered by reading rather than left for the drafter.
+  `/en/news/index.htm` offers **exactly two channels** under `/en/news/`, every href into that subtree
+  enumerated: Topics, and one other whose link text the register itself writes as
+  **«Press releases（before 2013）»**. `/en/news/press/index.htm` answers 200 at 37,606 bytes with 24
+  distinct hrefs into its own subtree, and its distinct four-digit years run **2005 to 2013 and stop** —
+  `2026` occurs **zero** times and `2025` **zero** times, so the label and the dates agree, which was
+  checked rather than assumed (#163: a navigation label is not evidence). `/en/news/topics/index.htm`
+  carries `2026` once, as the archive-year label this recon already proved is navigation. **The draft
+  therefore writes an empty YEAR, not an empty channel beside a live one.** *And the reading added a finding
+  the draft may use: the Topics archive's own labels begin at 2019 and the press channel's end at 2013, so
+  **2014 to 2018 is covered by neither** of the two channels the English edition offers — derived from the
+  two channels' own labels and served dates, bounded to those two channels.* Ruling 1 below is amended in
+  the recon accordingly: the press channel is now read for its date range and item count and for nothing
+  else, and the bound on the **23 dated items** is unchanged, because those are Topics items and the
+  sentence using that number must still say so.
 - **Does the Japanese side keep the same year-by-year archive structure?** If it does, its 2026 page is the
   control the English one needs, and the comparison becomes two archives rather than an archive and a front
   page.

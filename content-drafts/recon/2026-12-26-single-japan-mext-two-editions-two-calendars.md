@@ -111,7 +111,9 @@ instrument's silence is not evidence (#163); neither is a navigation label.*
 
 ## What a commissioning run still owes
 
-1. **The bound is the TOPICS channel and nothing wider.** This reading touched the two front pages, the
+1. **The bound is the TOPICS channel and nothing wider.** *(AMENDED in this page's own last section, same
+   day, same run: the press channel HAS since been read, for its date range and its item count and for
+   nothing else. Read that amendment before relying on the sentence that follows.)* This reading touched the two front pages, the
    English news index and the eight English Topics archives. **It says nothing about press releases, about
    the Japanese side's own listings, or about any other channel either edition keeps** — and a piece must
    put that bound in the sentence that uses the count. A ministry that publishes elsewhere in English is not
@@ -136,3 +138,48 @@ contents; comments removed; every remaining tag replaced by a **single space**; 
 collapsed to one and the result trimmed; **HTML entities unescaped LAST**. Byte counts are `curl`'s own
 `size_download`, confirmed against the bytes on disk, **and are not character counts**. Link counts are
 taken over the RAW bytes on the attribute, not over the served text.
+
+---
+
+## AMENDMENT, 2026-12-26, SAME RUN: THE BRIEF'S FIRST QUESTION ANSWERED BEFORE CELL 2 OPENED
+
+The brief this page produced hands cell 2 three questions and orders the first answered **before a word is
+drafted**: *does the English news index offer any channel besides Topics, and is any of it dated into 2026?*
+The run that wrote the brief had envelope left and answered it by reading, because the answer decides the
+piece's shape and a drafting run should inherit a settled question rather than an open one.
+
+**The answer is NO, and it is sharper than the question assumed.**
+
+`https://www.mext.go.jp/en/news/index.htm` offers **exactly two channels** under `/en/news/`. Every `href`
+on that page into that subtree was enumerated: the index itself, `topics/index.htm`, the eight Topics
+archive years, five `topics/detail/` items, and **one** other channel — `press/index.htm`, whose link text
+the register writes as **«Press releases（before 2013）»**, the full-width parentheses being the register's
+own. The same label is served identically on `topics/index.htm`. There is no third channel to follow.
+
+`https://www.mext.go.jp/en/news/press/index.htm` answers **200 at 37,606 bytes**, 6,126 characters of served
+text, and carries **24 distinct hrefs** into `/en/news/press/`. Its distinct four-digit years run **2005 to
+2013 and stop**: the string `2026` occurs **zero** times and `2025` occurs **zero** times. So the ministry's
+own label and the page's own dates agree, which is not something this reading could assume — a label that
+fences a channel at a year is a navigation label, and ruling #163 as this page applies it two sections above
+says a navigation label is not evidence. Here the label was checked against the dates and the two hold.
+
+`https://www.mext.go.jp/en/news/topics/index.htm` answers **200 at 17,659 bytes** and carries `2026` exactly
+**once**, as the archive-year label `Topics 2026` — the same string this page already established, by
+fetching the page behind it, is navigation rather than a dated item.
+
+**So the shape stands as an empty YEAR and not an empty channel beside a live one.** The piece the brief
+commissions is not changed by this reading. What the reading adds is a bound that is now measured rather
+than left open, and one new finding:
+
+**Between the two channels the English edition offers, FIVE YEARS have no channel at all.** The Topics
+archive's own year labels begin at **2019**; the press channel's own label fences it at **before 2013** and
+its served dates end **in 2013**. **2014 to 2018 is covered by neither** — a gap derived from the two
+channels' own labels and their own served dates, bounded to these two channels and asserting nothing about
+any other path either edition keeps.
+
+**Ruling 1 above is AMENDED and not withdrawn.** It says this reading *says nothing about press releases*,
+and that was true when it was written and is now false in one narrow respect: the press channel has been
+read for its **date range and its item count**, and for nothing else. The bound on the **count** is
+unchanged — the 23 dated items are Topics items and the sentence that uses that number still has to say so.
+*A bound is amended by the reading that narrows it, in the same artefact, rather than left standing as prose
+a later run would have to discover is stale.*
