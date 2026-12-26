@@ -94,7 +94,20 @@ Country: Kuwait, by `^country:`. Institution: the Ministry of Education, named, 
 addresses. Named school: **مدرسة مشرف الابتدائية للبنات**, named because the ministry named it. Named
 human: **المهندس حمد الحمد، الوكيل المساعد للشؤون التعليمية**, present at the testing he is reported at,
 with the masculine forms the register prints of him — #86 clause 1 as amended by #134 satisfied off printed
-morphemes. Dates: 23 November 2026, 3 December 2026, 2001, 1995, and this dateline. **This piece cannot be
+morphemes.
+
+> **AMENDED THE SAME DAY BY THE ARABIC EDITOR'S GATE, AND THE AMENDMENT IS THIS TEST'S OWN WORDING READ
+> AGAINST ITS OWN EVIDENCE.** When this verdict was written **the named human appeared in NEITHER body**.
+> He was in `sources[]`, in both hand-offs' `named humans: 1 of 1` line, and in the paragraph above — and
+> in no sentence a reader reads. *Test 2 asks whether **the piece** names a human; this gate checked the
+> annotation and wrote down the answer as though it had checked the piece, which is the same move as
+> counting a sitemap element inside a comment, one test earlier in the same verdict.* **The repair is not
+> that he was added to pass the test** — a human added to satisfy Test 2 is decorative by construction,
+> which is the one thing Test 2 forbids. He is in both bodies now because the news item's own attribution
+> structure is this piece's subject: the ministry says it sent him *to establish the extent of compliance
+> with the approved controls and standards*, and then **attributes the 173 to itself in the next sentence**.
+> Who a figure is and is not attributed to is what this piece is about. Both quoted spans were verified
+> verbatim against the re-fetched listing before either body was changed. Dates: 23 November 2026, 3 December 2026, 2001, 1995, and this dateline. **This piece cannot be
 relocated by find-and-replace**: its subject is two numbers published by one ministry on two of its own
 pages.
 

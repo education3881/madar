@@ -62,6 +62,14 @@ Primary School for Girls, the second phase of administration began, and it would
 The ministry puts the sample at about **5,620** students across **173** schools, with the four-way
 itemisation above.
 
+**Who the 173 is attributed to is worth reading carefully, because the item does the attributing itself.**
+The ministry states that its Assistant Undersecretary for Educational Affairs — Eng. Hamad Al-Hamad, in
+this desk's romanisation of the Arabic the register prints — visited the school *to observe the course of
+the tests, follow the study's administration procedures, and establish the extent of compliance with the
+approved controls and standards*. **The sample figure comes in the next sentence, and the ministry
+attributes it to itself, not to him.** He is the official the ministry sent to check that the
+administration matched its plan; he states no number.
+
 So the ministry's two statements differ by five schools, and the difference is not visible from either
 page on its own.
 
@@ -180,10 +188,19 @@ the study it is running. **Every occurrence count in this piece was taken after 
   in the body appears in the entry for the document it was read from, with the fetch date, the status, the
   byte length, the served-character count and, where a count is the claim, the counting method and its
   ruler **before** the number.
-- `named humans — gender read from register: 1 of 1` — the Assistant Undersecretary for Educational
-  Affairs, named in the news item with his post, and **the masculine forms used for him are forms that
-  register prints of him** (#86 clause 1 as amended by #134). No name is read for gender and no post is
-  inferred. **He is named in 11 of the fifty items**, counted after decoding.
+- `named humans — gender read from register: 1 of 1, IN THE BODY` — the Assistant Undersecretary for
+  Educational Affairs, named in the news item with his post, and **the masculine forms used for him are
+  forms that register prints of him** (#86 clause 1 as amended by #134). No name is read for gender and no
+  post is inferred. **He is named in 11 of the fifty items**, counted after decoding. **The Latin
+  romanisation *Eng. Hamad Al-Hamad* is THIS DESK'S and is labelled as such in the body**, because the
+  register prints the name in Arabic only; the Arabic is quoted in `sources[]`.
+  **THIS LINE READ `1 of 1` WHILE HE APPEARED IN NEITHER BODY, AND THE ARABIC EDITOR'S GATE CAUGHT IT.** He
+  was in `sources[]` and in the cell-3 verdict's Test 2 and in both hand-offs, and in no sentence a reader
+  reads. **The repair is NOT that he was added to meet a test** — a human added to satisfy Test 2 is
+  decorative by construction, which is the thing Test 2 forbids. He is in the body because the news item's
+  own attribution structure is the piece's business: *the ministry says it sent him to establish the extent
+  of compliance with the approved controls and standards, and then attributes the 173 to ITSELF in the next
+  sentence.* **Who a figure is and is not attributed to is this piece's subject.**
 - `acronyms expanded in the body: 2, each expanded in sources[]: ☑` — **PIRLS** is expanded by the
   programme page itself, in Latin script, *Progress in International Reading Literacy Study*, and that
   expansion is quoted in `sources[]` **with its whitespace normalised and the normalisation declared in the
