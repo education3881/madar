@@ -3289,6 +3289,60 @@ quotation. *The pair has a hole in it and neither limb is wrong.* **Raised for t
 row with its owner named: the repair is editorial, belongs to a run with a verdict, and a content run does not
 make it.**
 
+### S3 TAKEN TO 7 OF 8 AND ITS WHOLE FLIP PRE-FLIGHTED GREEN — 2026-12-26 BY THE SECOND CONTENT RUN OF THE DUBAI DAY, WHICH SHIPPED NOTHING ON PURPOSE
+
+**The day's floor was met at 03:5x +04 by the first content run** and **2026-12-27 is Edition 09's last
+day with three of that edition's rows standing at 7 of 8 against it**, row 8's flip already rehearsed
+green by the daily run. A second flip today serves a redundant piece on a covered day and buys no day.
+**And this run could not have banked one either: it opened 18:57 +04 and is killed 21:56 +04, two hours
+short of Dubai midnight**, so the midnight judgment four flips of this operation have exercised was not
+available to it. *A flag held across midnight converts a redundant second ship into the next day's first
+one, and a run that dies before midnight does not hold that option — which is worth writing down because
+nothing in the envelope tool says so and the arithmetic is one subtraction.*
+
+**SO THE ONE OPEN CELL ON THE WHOLE BOARD WAS THIS ONE.** Every Edition 09 row, every Edition 10 row and
+S2 owe nothing but their flags. S3 was the only row with a cell in it, and the cell is cell 7.
+
+**WHAT IT COST AND WHAT IT PAID.** Still and card generated from ONE geometry module so the drawing and
+the raster cannot disagree; 26 claims in the still's own `desc` read back out of its `line` elements by a
+second script and all 26 agree; the pair moved into both collections in the SAME commit as its assets,
+which is the 12-25 cell 7's finding executed rather than quoted. Cell 4's handed item discharged: the
+Arabic self-citation moved to the Arabic route, the asymmetry declared inside `qa_pair_frontmatter`'s own
+source, **and both urls fetched 200 from this desk before the declaration saying they answer was
+written**. **Three bills measured on a flags-flipped tree and PAID — 8 claim registers asked and
+answered, 8 citation registers emitted, and 78 annotation quantities in 28 distinct tokens paid as 28
+hand-written provenance rows of which ZERO is a figure about education.** Bill:
+`content-drafts/verdicts/2026-12-26-kuwait-pirls-two-school-counts-cell7-bill.md`.
+
+**THE FOURTH FLIP-SENSITIVE GATE IS NOT A FLIP COST, AND THAT IS THE THING TO CARRY.**
+`qa_emitted_dates` limb 2 red on both editions — *dateModified 2026-12-20 is BEFORE datePublished
+2026-12-26* — because an **uncommitted** content file has no last commit, so `sitemapLastmod`'s maximum
+of (its own file's last commit, the newest chrome file's) collapses to the chrome term. **Proved by
+committing and re-flipping on a worktree: both editions then emit dateModified 2026-12-26 and the gate is
+green.** *A cell 7 that had reported it as a flip cost would have handed tomorrow's run a bill that does
+not exist, and every flags-flipped measurement this operation takes before the pair is committed carries
+the same artefact.*
+
+**THE WHOLE FLIP THEN PRE-FLIGHTED GREEN on a detached worktree at `1c6eafd`, exit 0 with zero FAIL and
+zero REFUSED, 42 ok**: sitemap **266 → 268** and `dist/browse` **41 → 41**, both exactly as predicted;
+the two rails the cap of six permits written in both editions (alwaleed 4 → 5, sierra-leone-eight-counters
+4 → 5) with the two at the cap declined and the split cap not exercised; inbound **0 → 2** asserted on the
+served artefact at 5 rendered links where 4 stood; all three bills free with zero further provenance rows;
+**and the BITE red at exactly two rows, `[en]` and `[ar]`, with the injection asserted to have changed the
+artefact.** The worktree is removed and nothing of the flip reached the branch.
+
+**AND THE FACET MODEL WAS RIGHT IN ITS ANSWER AND WRONG IN ITS POPULATION, WHICH IS THIS DAY'S OTHER RUN'S
+LESSON TWELVE HOURS LATER IN A DIFFERENT PART OF THE SAME MODEL.** Validated against the control build's
+own browse directories before predicting anything, it answered **41 of 41 name for name** while counting
+**86 approved pieces against the gates' 87**: its frontmatter reader cut each head at the first SUBSTRING
+`---`, and one served piece carries a ministry URL whose slug ends `...schooljaar-2025---2026-vastgesteld`,
+a triple hyphen nine lines above that file's `approved:` field. Dropping it moved no facet, because its
+region, both its countries and all three of its themes sit above the bars on other pieces anyway. Repaired
+to split on `---` LINES, re-validated at 87 and 41 of 41, and only then asked about the flip. *The daily
+run's model was right in the delta and wrong in both absolutes; this one was right in the answer and wrong
+in the corpus. Both cancelled, both would have survived a check of the answer, and both were caught only by
+validating the instrument against something it did not produce.*
+
 ### BOTH SINGLES WERE VERIFIED AT CELL 6 BY THE 2026-12-26 DAILY RUN, WHICH IS THE CELL THE TWO CONTENT RUNS DECLINED TO SPEND AND SAID SO IN WRITING
 
 **S2 went 6 of 8 to 7 of 8 and S3 went 5 of 8 to 6 of 8, and the paragraph below is correct as history and no

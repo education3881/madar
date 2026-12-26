@@ -213,3 +213,11 @@ sources:
 - **ودفاترُ الخليّةِ الثالثةِ محمولةٌ هنا كما صُحِّحت**: أعدادُ خريطةِ الموقعِ **42 حيّةً و41 مسارًا
   متمايزًا** لا 43، والمقارنةُ **22 من 41** لا 23 من 42، وفكُّ الاختصارِ منقولٌ بتسويةٍ معلنة. *كلُّ واحدٍ من
   هذه الثلاثةِ كان خطأً في نسخةٍ سابقةٍ من هذا المتنِ وصُحِّحَ قبلَ أن يُكتَبَ هذا السطر.*
+
+---
+
+**SUPERSEDED AS OF CELL 7, 2026-12-26.** The live file is the one in the content collection
+(`web/src/content/articles/` for the English, `web/src/content/articles-ar/` for the Arabic). This copy is
+kept as the hand-off record and is NOT the served text: it carries no `hero:` block, and on the Arabic side
+it still cites this publication's own 2 December piece at its ENGLISH url, which cell 7 moved to the Arabic
+route under the settled per-language rule of 2026-11-27. Read the collection, not this file.

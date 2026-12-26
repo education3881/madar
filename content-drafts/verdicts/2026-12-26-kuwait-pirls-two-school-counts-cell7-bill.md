@@ -133,11 +133,13 @@ collapses to the chrome term.
 **So the red is a property of measuring on an uncommitted tree and not of flipping a flag**, and a cell 7
 that reported it as a flip cost would have handed the flipping run a bill that does not exist. *The
 four flip-sensitive bills this edition's record names are three bills and one artefact of the method
-used to find them.* It is recorded here as an unproved derivation, which is what it
-is until somebody builds it: the arithmetic says that once this commit lands, the content file's own
-commit date is 2026-12-26 and the maximum cannot be earlier than the dateline. **This run owes that
-proof in its own next commit, on a worktree at the commit this verdict is in** — the one tree where the
-pair has git provenance and the flags can be flipped without touching the branch.
+used to find them.* **PROVED, on a detached worktree at the commit this verdict is
+in** — the one tree where the pair has git provenance and the flags can be flipped without touching the
+branch. `TZ=Asia/Dubai git log -1 --date=short-local` returns **2026-12-26** for the content file, and on
+the flipped worktree build both editions emit `"dateModified":"2026-12-26"` against
+`"datePublished":"2026-12-26"` and the sitemap carries `lastmod=2026-12-26T15:25:02.000Z` for both new
+URLs. **`qa_emitted_dates` is green there and the whole build is exit 0.** *The gate was right, the tree
+was wrong, and the only way to tell those apart was to commit.*
 
 ## State after this cell
 
@@ -166,3 +168,38 @@ three paid bills are paid on disk and the flipping run owes a re-measurement rat
 because the corpus will have moved under them. Third, **the two superseded character counts, 8,509 and
 155,141, are named as superseded in both annotations**, so a sweep that finds either anywhere else in
 this repository is finding an artefact no cell of this row has reached.
+
+
+## THE WHOLE FLIP, PRE-FLIGHTED ON A REAL WORKTREE AFTER THIS VERDICT WAS COMMITTED
+
+The pair flipped in both editions at `1c6eafd` on a detached worktree, with the **two** reciprocal rails
+the cap of six permits written in both editions. **Build exit 0, zero FAIL and zero REFUSED, 42 ok.**
+Nothing of it reached `main`; the worktree is removed.
+
+| | measured on the worktree |
+|---|---|
+| sitemap | **266 → 268**, exactly the **+2** predicted |
+| `dist/browse` | **41 → 41**, exactly the **0** predicted, nothing gained and nothing lost |
+| the three bills | **ALL FREE**: `qa_annotation_figures` OK over **10,454** quantities on 88 approved pieces, `qa_claim_registers --check` CLEAN at **572** distinct registers, `qa_citation_identity --check` CLEAN at **439** distinct registers over 2,394 tokens — **zero further provenance rows hand-written**, because this cell paid them before the build |
+| the rails | `2026-12-15-alwaleed-mustaqbal-four-totals` 4 → 5 and `2026-12-12-sierra-leone-eight-counters-no-year` 4 → 5, both editions; the two at the cap of six **declined**, which is free bookkeeping. **The split cap was NOT exercised** |
+| inbound | **0 → 2**, twice the limb's minimum, **asserted on the served artefact**: each of the four rendered target documents serves the slug exactly once and each related-reading block carries **5** `related__link`s where it carried 4 |
+| the BITE | **RED AT EXACTLY TWO ROWS**, `[en]` and `[ar]`, *no piece points at it*, with both rails removed from both editions and everything else identical — **and the injection is asserted to have changed the artefact**, the sitemap still reading 268 so the pages exist and only the inbound edge is gone. Control green either side |
+| registry | **NOT TOUCHED.** This row carries no `edition:` field at all, so no registry row can move for it |
+| held pieces still invisible | **14 held rows after the flip, ZERO reaching `dist`**, counted |
+
+**AND THE FACET MODEL FAILED ITS OWN POPULATION CHECK BEFORE IT PASSED — WHICH IS TODAY'S DAILY-RUN
+LESSON RECURRING TWELVE HOURS LATER IN A DIFFERENT PART OF THE SAME MODEL.** The model was validated
+against the control build's own `dist/browse` before it was asked to predict anything, and it answered
+**41 of 41, name for name, zero in either direction** — while counting **86 approved pieces against the
+gates' 87**. The facet set was right and the population was wrong, because `pieces()` cut each
+frontmatter at the first occurrence of the SUBSTRING `---`, and
+`2026-07-07-netherlands-doorstroomtoets` carries a ministry URL whose own slug ends
+`...schooljaar-2025---2026-vastgesteld` — a triple hyphen inside a path, nine lines above that file's
+`approved:` field. **Dropping that piece changed no facet, because its region, both its countries and all
+three of its themes sit above the bars on other pieces anyway.** Parser repaired to split on `---` LINES;
+re-validated at 87 pieces and 41 of 41, and only then asked about the flip.
+
+*The 12-26 daily run found its model right in the delta and wrong in both absolutes. This one found its
+model right in the ANSWER and wrong in the POPULATION. Both errors cancelled, both would have passed a
+check of the answer, and both were found only by validating the instrument against something it did not
+produce. A model that agrees with the artefact can still be reading a different corpus.*

@@ -130,3 +130,30 @@ cell standing between that row and its flag, and which **must** be a run that is
 `2026-12-26-kuwait-pirls-two-school-counts`, whose verdict hands the next desk five things by name — the
 second of them to re-derive the sitemap's live element count a **third** time, because that number has
 already been wrong once.
+
+## Second content run of the Dubai day — 18:57 to 21:5x +04
+
+**What shipped: nothing, on purpose.** The day's floor was met at 03:5x +04 by the first content run,
+which served Edition 09's seventh and reached the founder directive's target. 2026-12-27 is the window's
+last day, three Edition 09 rows stand at 7 of 8 against it and row 8's flip is already rehearsed green —
+so a second flip today serves a redundant piece on a covered day and buys no day. **This run is killed
+21:56 +04, two hours short of Dubai midnight, so it could not have banked a flip for tomorrow either.**
+
+**What moved cell: `2026-12-26-kuwait-pirls-two-school-counts`, 6 of 8 to 7 of 8 — cell 7, the hero still
+and the og card.** The only open cell on the whole board: every other held row, in both open editions and
+among the singles, owes nothing but its flag. Still and card emitted from one geometry module; 26 claims
+in the still's `desc` read back out of its own `line` elements and all 26 agree; the pair placed in both
+collections in the same commit as its assets; cell 4's per-language self-citation item discharged and
+declared; three flip-sensitive bills measured on a flags-flipped tree and paid, 28 provenance rows written
+of which zero is a figure about education. The fourth red gate was an artefact of the uncommitted tree and
+is recorded as one. The whole flip then pre-flighted green on a detached worktree at `1c6eafd` — exit 0,
+zero FAIL and zero REFUSED, sitemap 266 to 268 and browse 41 to 41 at exactly the predicted deltas, two
+reciprocal rails written and two declined at the cap, inbound 0 to 2 asserted on the artefact, and the bite
+red at exactly two rows. Bill:
+`content-drafts/verdicts/2026-12-26-kuwait-pirls-two-school-counts-cell7-bill.md`.
+
+**What is next: the flag, and it is the whole of what this row owes.** The flipping run needs the flip
+commit, at least one of the two permissible reciprocal rails in both editions, and nothing else — the three
+bills are paid on disk and the rail arithmetic is in the bill verdict, re-counted on the day because a rail
+cap is a property of the board. **Tomorrow's own first job is elsewhere: 2026-12-27 is Edition 09's last
+day and row 8 is assigned to it in writing.**

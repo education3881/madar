@@ -264,3 +264,11 @@ the study it is running. **Every occurrence count in this piece was taken after 
 - **ONE FIGURE IS DELIBERATELY ABSENT AND THE ABSENCE IS EXPLAINED IN THE BODY**: the third reading of the
   school count lives behind `/api/`, which this register's `robots.txt` disallows. *An absence a reader can
   see the reason for is a different thing from a gap.*
+
+---
+
+**SUPERSEDED AS OF CELL 7, 2026-12-26.** The live file is the one in the content collection
+(`web/src/content/articles/` for the English, `web/src/content/articles-ar/` for the Arabic). This copy is
+kept as the hand-off record and is NOT the served text: it carries no `hero:` block, and on the Arabic side
+it still cites this publication's own 2 December piece at its ENGLISH url, which cell 7 moved to the Arabic
+route under the settled per-language rule of 2026-11-27. Read the collection, not this file.
