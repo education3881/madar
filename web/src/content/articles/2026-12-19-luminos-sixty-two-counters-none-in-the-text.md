@@ -51,7 +51,7 @@ sources:
 hero:
   src: "/stills/2026-12-19-luminos-sixty-two-counters-none-in-the-text.svg"
   alt: "A paper-cream page in ink. Sixty-two frames stand on the page in fourteen upright groups, one group for each of the fourteen pages of the register that carries a number counter. Every frame is the same size, forty-four pixels wide and twenty-four tall, and every one of them is an open outline with nothing inside it. Within a group the frames are stacked on a common baseline, thirty-two pixels from one bottom edge to the next, so a taller group is a page with more counters on it. The fourteen groups are evenly spaced seventy-six pixels apart across the page and hold, from left to right, six, eight, seven, four, six, seven, one, one, two, one, twelve, three, three and one frame. The eleventh group is the tallest at twelve and is the only group that reaches the top row; four groups hold a single frame each. Four frames are drawn in warm kiln-orange and the rest in ink: one is the lowest frame of the first group and the other three are the single frame of the seventh, eighth and tenth groups, so all four orange frames rest on the common baseline and three of the four stand alone in their group. Nothing is labelled and there are no numerals anywhere."
-approved: false
+approved: true
 ---
 
 The Luminos Fund runs accelerated primary education for children who have never been to school or who left

@@ -14,6 +14,7 @@ related:
   - 2026-12-05-hong-kong-enrolment-one-level-crosses
   - 2026-07-16-australia-naplan-reset
   - 2026-07-07-netherlands-doorstroomtoets
+  - 2026-12-19-luminos-sixty-two-counters-none-in-the-text
 contains_composites: false
 arabicVersion: 2026-12-09-brazil-alfabetiza-four-dead-links
 sources:
