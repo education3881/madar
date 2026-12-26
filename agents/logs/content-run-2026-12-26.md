@@ -250,3 +250,22 @@ item hrefs, not by searching the document — the Kuwait listing's lesson one re
 reads, which the findings survive only because they are counts of elements, links and date forms rather
 than readings of prose. The era-to-Gregorian conversion is this desk's arithmetic and is labelled as such:
 neither page prints an equivalence.
+
+### S4 commissioned — the board goes from fifteen rows with no cell to sixteen rows with seven
+
+`2026-12-26-japan-mext-topics-archive-served-empty`, cell 1, **its table line written at cell 1** as the
+twenty-second consecutive row has been. Brief:
+`content-drafts/briefs/2026-12-26-japan-mext-topics-archive-served-empty-brief.md`. **Eleven rulings and
+eight of them are fences**, the load-bearing ones being the bound on the channel, the distinction between a
+page that is served and empty and one that is absent, the labelling of every era-year conversion as this
+desk's arithmetic, and the refusal to compare character counts across two scripts. **The row's one real
+constraint is named at cell 1 rather than discovered at cell 3: Japanese is not a language this desk
+reads**, and the findings survive it only because they are counts of elements, links and date forms.
+
+Four rails, all shipped slugs per the 2026-11-29 binding, so **this row forms no chain and waits on
+nothing**; rooms 2, 2, 1 and 1 against the inbound limb's minimum of one; and contention re-counted across
+all fifteen other held rows, where four share one target each and every one of those four holds two or more
+permissible targets of its own, while the two rows holding exactly one apiece share none of these four. **So
+this row's cell 8 can strand nobody.** Cell 2 is handed three questions and told to answer the first before
+drafting a word, because a 2026-dated English channel beside Topics would make this a better piece and a
+different one.
