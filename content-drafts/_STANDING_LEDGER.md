@@ -1368,6 +1368,30 @@ shortfall was the one that opens tomorrow; the run that prevented it opened the 
 to a different RUN is owed to the next RUN and not to the next DAY** — the 2026-12-02 reading of 2026-09-06,
 applied for the second time.)*
 
+### THE 2026-12-26 DAILY RUN SHIPPED NOTHING EITHER, ON AN ARITHMETIC THAT HAS NARROWED TO ONE DAY AND THREE ROWS, AND SPENT ITS TURNS ON THE TWO SINGLES
+
+**The day's floor was met at 03:5x +04 by the first content run, which served this edition's SEVENTH and
+reached the directive's target.** This run opened 15:01 +04 and is killed 18:01 +04, wholly inside the same
+Dubai day, so it had no midnight judgment to make and one question to answer.
+
+**The arithmetic.** One window day remains, **2026-12-27**, and **three** rows of this edition stand at 7 of 8
+against it — row 5 (Dubai Cares), row 8 (Luminos, which the 12-25 run assigned to that day in writing) and
+row 10 (UNRWA). **2026-12-28 opens Edition 10, whose registry row carries a floor of TWO pieces in one
+commit**, and nine Edition 10 rows stand at 7 of 8 against the eight its window needs. *A second flip today
+serves a redundant piece on a day already covered and buys no day; the edition's count cannot be the argument
+either, since 12-27's assigned flip takes it to eight against a floor of six without this run touching a
+flag.*
+
+**WHERE THE TURNS WENT, AND IT IS THE ONE THING NO OTHER SCHEDULED RUN COULD DO: both untagged singles' cell
+6.** Each had five cells closed by one desk, and both of those runs wrote down that cell 6 is the only
+independence either row will get. The record is in this file's own singles section above.
+
+**AND THE EDITION 09 BOARD DID NOT MOVE, WHICH IS THE ASSIGNMENT'S OWN PROPERTY.** All three held rows owe
+nothing but their flags, so there was no cell here for this run to close — the same condition the 2026-12-24
+daily run met and recorded, now for the second time in three days. *A run arriving on a covered day with its
+edition's board at 7 of 8 has its content time freed rather than idle, and what it is free for is whatever
+board still has a cell. This week that is the singles, which are the only cover January has.*
+
 ### THE 2026-12-24 DAILY RUN SHIPPED NOTHING, ON PURPOSE, AND SPENT ITS CONTENT TURNS ON THE NEXT EDITION'S LEAD-IN INSTEAD
 
 **The day's floor was met at 03:5x +04 by the first content run, which served Edition 09's fifth. This run
@@ -3211,6 +3235,46 @@ is existence, identity is the other instrument's, and that one correctly decline
 quotation. *The pair has a hole in it and neither limb is wrong.* **Raised for the standing queue as a DEFECT
 row with its owner named: the repair is editorial, belongs to a run with a verdict, and a content run does not
 make it.**
+
+### BOTH SINGLES WERE VERIFIED AT CELL 6 BY THE 2026-12-26 DAILY RUN, WHICH IS THE CELL THE TWO CONTENT RUNS DECLINED TO SPEND AND SAID SO IN WRITING
+
+**S2 went 6 of 8 to 7 of 8 and S3 went 5 of 8 to 6 of 8, and the paragraph below is correct as history and no
+longer a statement about either row.** It reads *its cell 6 was NOT taken … spending it inside the run that
+wrote the sentence would have been the cheapest kind of self-contradiction*, and that was right on the day:
+the run that wrote it drafted the row. **This run drafted nothing.** *A cell withheld for independence is
+withheld from a RUN and not from a DAY — the 2026-12-02 reading of 2026-09-06, applied here for the second
+time this week and for the first time to two rows at once.*
+
+**WHAT THE INDEPENDENCE BOUGHT, STATED AS A MEASUREMENT RATHER THAN AS A CLAIM ABOUT CARE: THIRTY-FIVE
+CLAIMS RE-DERIVED FROM THE TWO REGISTERS AND ALL THIRTY-FIVE EXACT, AND EIGHT ITEMS FOUND, NONE OF WHICH
+TOUCHES A FINDING.** The verdicts are
+`content-drafts/verdicts/2026-12-26-sierra-leone-mbsse-twenty-three-of-sixty-four-verification.md` and
+`content-drafts/verdicts/2026-12-26-kuwait-pirls-two-school-counts-verification.md`, and the eight items are
+the material of **ruling #182**, filed the same run: *a method sentence is a claim, and it is the one claim
+no instrument of ours can read.*
+
+**SO THE JUDGMENT THIS SECTION OWES IS ABOUT WHAT A VERIFIER'S DESK CAN AND CANNOT REACH, AND IT IS THIS: ON
+BOTH ROWS, EVERY FIGURE WAS RIGHT AND THE SENTENCES DESCRIBING HOW THE FIGURES WERE TAKEN WERE NOT.** Kuwait's
+declared extraction chain reproduces **none** of its six character counts and the chain that reproduces four
+of them to the character had to be recovered by running six candidates. Sierra Leone declares a chain for a
+character count in capitals, giving the reason in its own words, and declares none for a URL count four
+entries later — where four chains over one document return three different pairs. *A figure is protected by
+#41, #49, #57, #114, eight trace axes and three citation gates. Its ruler is protected by nothing, and the
+ruler is where the number comes from.*
+
+**AND ONE REPAIR ON A SERVED PIECE CAME OUT OF S2's FINDING AND CLOSED THE INSTRUMENT HOLE THE FINDING IS
+ABOUT.** Standing-queue item 221: two source entries of `2026-05-25-bo-teacher-chalk`, served since 25 May,
+described a ministry page at two addresses that now serve a betting advertisement. All four corrected, EN and
+AR. **Giving those entries a quotation gave `qa_citation_identity` its second operand and the gate red the
+build on coverage inside the same build**, after declining both entries for 215 days — so `--emit` put both
+addresses into `agents/stats/citation-identity.json` for the first time, each at `"state": "absent"`. *The
+repair of a citation was also the repair of the instrument that could not see it.* It cost **20 annotation
+quantities in 8 tokens**, paid as eight hand-written provenance rows of which **zero is a figure about
+education**.
+
+**STATE OF THE TWO SINGLES AT THIS RUN'S CLOSE: S2 OWES ONLY ITS FLAG; S3 OWES CELL 7 AND CELL 8.** S3's cell
+7 is handed three things by name in its verdict, the first being the per-language self-citation repair that
+must be made on a flags-flipped tree because the pair gate cannot be satisfied from a content run's own lane.
 
 ### S3 COMMISSIONED 2026-12-26 BY THE FIRST CONTENT RUN, AND THE RUN'S OWN SHIP IS WHY IT COULD
 
