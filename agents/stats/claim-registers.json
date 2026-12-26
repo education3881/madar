@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-25",
+ "observed": "2026-12-26",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -942,6 +942,18 @@
    "state": "ours-git-archived"
   },
   {
+   "url": "https://education3881.github.io/madar/ar/articles/2026-12-02-gcc-three-ministries-none-of-eleven-tables/",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "ours-git-archived"
+  },
+  {
    "url": "https://education3881.github.io/madar/ar/articles/2026-12-12-fe-y-alegria-thirteen-years-ten-entries/",
    "pieces": [
     "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
@@ -1074,6 +1086,17 @@
    "archive_note": "no snapshot",
    "origin": 200,
    "origin_note": "HEAD",
+   "state": "ours-git-archived"
+  },
+  {
+   "url": "https://education3881.github.io/madar/articles/2026-12-02-gcc-three-ministries-none-of-eleven-tables/",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en"
+   ],
+   "observed": "2026-12-26",
+   "archived": true,
+   "snapshot": "2026-12-04",
+   "archive_note": "200",
    "state": "ours-git-archived"
   },
   {
@@ -6379,10 +6402,24 @@
    "state": "live-only"
   },
   {
+   "url": "https://www.moe.edu.kw/",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "archived": true,
+   "snapshot": "2026-12-06",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://www.moe.edu.kw/News/AllNews",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-03",
    "archived": true,
@@ -6391,14 +6428,77 @@
    "state": "archived"
   },
   {
+   "url": "https://www.moe.edu.kw/Pages/SiteMap",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "archived": true,
+   "snapshot": "2026-12-07",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.moe.edu.kw/Pages/Statistics",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "archived": true,
+   "snapshot": "2026-12-09",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.moe.edu.kw/Pages/ThisPageDoesNotExistMadar",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 404,
+   "origin_note": "GET",
+   "state": "GONE"
+  },
+  {
    "url": "https://www.moe.edu.kw/Pages/pirls",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-03",
    "archived": true,
    "snapshot": "2026-08-08",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.moe.edu.kw/robots.txt",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "archived": true,
+   "snapshot": "2026-10-06",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.moe.edu.kw/sitemap.xml",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "archived": true,
+   "snapshot": "2026-10-05",
    "archive_note": "200",
    "state": "archived"
   },

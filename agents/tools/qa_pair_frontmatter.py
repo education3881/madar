@@ -308,6 +308,25 @@ DECLARED = {
         "sources[] where no dependency sweep of ours reads - every one of them "
         "reads related[]",
     ),
+    "2026-12-26-kuwait-pirls-two-school-counts": (
+        {"https://education3881.github.io/madar/articles/2026-12-02-gcc-three-ministries-none-of-eleven-tables/"},
+        {"https://education3881.github.io/madar/ar/articles/2026-12-02-gcc-three-ministries-none-of-eleven-tables/"},
+        "one self-citation, each edition pointing at the other edition of the SAME "
+        "piece in the reader's own language - the settled house rule of 2026-11-27. "
+        "The cited piece is the one that PRODUCED this one and is cited as cause "
+        "rather than as correction, so the edge is editorial as well as "
+        "bibliographic. Unlike the Fe y Alegria entry above, the cited pair is "
+        "SERVED in both editions and both URLs answered 200 from this desk before "
+        "this declaration was written, so this row carries no ordering constraint "
+        "at all: nothing in sources[] waits on a held slug. The AR side carried the "
+        "ENGLISH url from cell 4 until this cell, exactly as that entry records of "
+        "its own pair - the second consecutive row to arrive at cell 7 with the "
+        "Jordan shape in it, which is twice now that the composing cell has "
+        "mirrored the EN annotation's url set rather than applied the rule. The "
+        "defect is cheap to find and cheap to fix only while the pair is held, "
+        "because every citation instrument this operation owns is scoped to the "
+        "approved corpus",
+    ),
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree": (
         {"https://education3881.github.io/madar/articles/2026-11-26-qatar-pisa-2025-two-of-three/"},
         {"https://education3881.github.io/madar/ar/articles/2026-11-26-qatar-pisa-2025-two-of-three/"},

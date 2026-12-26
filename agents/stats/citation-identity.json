@@ -3939,6 +3939,43 @@
    "state": "confirmed"
   },
   {
+   "url": "https://education3881.github.io/madar/ar/articles/2026-12-02-gcc-three-ministries-none-of-eleven-tables/",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:21676",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "ثلاثُ وزارات، ولا واحدٌ من الجداول الأحد عشر",
+     "verdict": "absent"
+    },
+    {
+     "token": "المنظمة الدولية لتقييم التحصيل التربوي",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "الاختبارات التي وضعتها الكويت بالعربية",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://education3881.github.io/madar/ar/articles/2026-12-12-fe-y-alegria-thirteen-years-ten-entries/",
    "pieces": [
     "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
@@ -4255,6 +4292,49 @@
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://education3881.github.io/madar/articles/2026-12-02-gcc-three-ministries-none-of-eleven-tables/",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en"
+   ],
+   "observed": "2026-12-26",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:23134",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Three ministries, and none of the eleven tables",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "المنظمة الدولية لتقييم التحصيل التربوي",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "The tests Kuwait set in Arabic",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://education3881.github.io/madar/articles/2026-12-12-fe-y-alegria-thirteen-years-ten-entries/",
@@ -21035,16 +21115,43 @@
    "state": "partial"
   },
   {
-   "url": "https://www.moe.edu.kw/News/AllNews",
+   "url": "https://www.moe.edu.kw/",
    "pieces": [
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
-   "observed": "2026-12-03",
+   "observed": "2026-12-26",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "arabic:101343",
+   "written_in": "arabic:7077",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "https://moe.edu.kw/",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
+   "url": "https://www.moe.edu.kw/News/AllNews",
+   "pieces": [
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:129743",
    "forms_read": [
     "h1",
     "og:title",
@@ -21053,51 +21160,27 @@
    "tokens": [
     {
      "token": "واصلت وزارة التربية تعاونها مع منظمة التعاون الاقتصادي والتنمية (OECD)",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
+     "verdict": "absent"
     },
     {
      "token": "ورشة عمل متخصصة لمراجعة المناهج الوطنية لمواد اللغة الإنجليزية والعلوم والرياضيات",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
+     "verdict": "absent"
     },
     {
      "token": "صباح اليوم الثلاثاء الموافق 24 نوفمبر 2026، عبر الاتصال المرئي",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
+     "verdict": "absent"
     },
     {
      "token": "نتائج مراجعة منهج الرياضيات",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
+     "verdict": "absent"
     },
     {
      "token": "نتائج مراجعة منهج العلوم",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
+     "verdict": "absent"
     },
     {
      "token": "امتداداً لمسار التعاون",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
+     "verdict": "absent"
     },
     {
      "token": "وكيل وزارة التربية الدكتور خالد الرشيد",
@@ -21137,6 +21220,67 @@
      "token_script": "latin"
     },
     {
+     "token": "id=news-page-N data-news-page=N",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "وزارة التربية : إنطلاق المرحلة الثانية من تطبيق دراسة «بيرلز 2026» بمشاركة 5,620 طالبًا وطالبة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "يبلغ نحو 5,620 طالبًا وطالبة، موزعين على 173 مدرسة، تشمل 108 مدارس حكومية في مختلف المناطق التعليمية، و24 مدرسة عربية خا",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "ويستهدف طلبة الصف الخامس الابتدائي، وذلك وفق خطة التطبيق الاستثنائية المعتمدة لدولة الكويت",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "الاختبار يُنفذ إلكترونيًا عبر الإنترنت (Online)، داخل مختبرات الحاسوب بالمدارس المشاركة",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "المهندس حمد الحمد",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "الوكيل المساعد للشؤون التعليمية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "المرحلة الأولى",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
      "token": "الوكيل المساعد للشؤون التعليمية المهندس حمد الحمد",
      "verdict": "found",
      "form": "body",
@@ -21145,15 +21289,112 @@
      "standing": "running-text"
     }
    ],
+   "state": "partial"
+  },
+  {
+   "url": "https://www.moe.edu.kw/Pages/SiteMap",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:1731",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/Pages/SiteMap",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "/Pages/Statistics",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
+   "state": "script-mismatch"
+  },
+  {
+   "url": "https://www.moe.edu.kw/Pages/Statistics",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:1741",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/Pages/Statistics",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "مباشر من قاعدة البيانات",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "2026-12-26 03:06:51",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "and the second, ten minutes later, at",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "item.schoolCount",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "2026-12-26 03:16:10",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    }
+   ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.edu.kw/Pages/ThisPageDoesNotExistMadar",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "status": 404,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "dead"
   },
   {
    "url": "https://www.moe.edu.kw/Pages/pirls",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
-   "observed": "2026-12-03",
+   "observed": "2026-12-26",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -21204,9 +21445,195 @@
      "token": "is the standard Arabic transliteration of both TIMSS and Microsoft Teams, and on this ministry's FRONT page it is Teams ",
      "verdict": "script-mismatch",
      "token_script": "latin"
+    },
+    {
+     "token": "__RequestVerificationToken",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "وفي دورة عام 2026م ستطبق إلكترونياً في جميع الدول المشاركة، والبالغ عددها أكثر من 55 دولة، من بينها دولة الكويت، حيث ستش",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "THE GRADE SENTENCE, also quoted as read",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "IT NAMES THE SUPERVISING BODY IN ITS OWN ARABIC -",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "ضمت دولة الكويت إلى المنظمة الدولية لتقييم التحصيل التربوي (IEA)  في عام 1995م، كأول دولة عربية تشارك في دراسة تيمز الدو",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "PIRLS:   (Progress in International Reading Literacy Study)",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
+    {
+     "token": "وتجرى كل خمس سنوات، بهدف قياس المستوى التعليمي ومهارات الفهم القرائي لدى طلبة الصف الرابع",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "المنظمة الدولية لتقييم التحصيل التربوي (IEA)",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.edu.kw/robots.txt",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "status": 200,
+   "note": "",
+   "ctype": "text/plain",
+   "written_in": "latin:376",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "Allow search engines to crawl important pages",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Disallow crawling of administrative and system pages",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "https://www.moe.edu.kw/sitemap.xml",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Crawl-delay: 1",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://www.moe.edu.kw/sitemap.xml",
+   "pieces": [
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+   ],
+   "observed": "2026-12-26",
+   "status": 200,
+   "note": "",
+   "ctype": "text/xml",
+   "written_in": "latin:4077",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "/Diagram/OrganizationalChartHerarchy",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Diagram (temporarily disabled)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "https://www.moe.edu.kw/Pages/elibrary",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "https://www.moe.edu.kw/Pages/elibrary?isuniversityexams=1",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Sitemap for the Ministry of Education Kuwait public website",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Generated from the application's MVC route table",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Update <lastmod> when significant content changes",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Reference: https://www.sitemaps.org/protocol.html",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "one is the apex and ONE is",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://www.moe.edu.ps/c/30862",
