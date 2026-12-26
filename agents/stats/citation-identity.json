@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-25",
+ "observed": "2026-12-26",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -6743,6 +6743,54 @@
     }
    ],
    "state": "partial"
+  },
+  {
+   "url": "https://mbsse.gov.sl/fqse/",
+   "pieces": [
+    "2026-05-25-bo-teacher-chalk:en",
+    "2026-05-25-bo-teacher-chalk:ar"
+   ],
+   "observed": "2026-12-26",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "latin:7236",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "https://web.archive.org/web/20260711174617id_/https://mbsse.gov.sl/fqse/",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://mbsse.gov.sl/policies/",
+   "pieces": [
+    "2026-05-25-bo-teacher-chalk:en",
+    "2026-05-25-bo-teacher-chalk:ar"
+   ],
+   "observed": "2026-12-26",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html",
+   "written_in": "latin:9453",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Policies – MBSSE",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
   },
   {
    "url": "https://mbsse.gov.sl/wp-content/uploads/2021/04/Radical-Inclusion-Policy.pdf",
@@ -16580,7 +16628,7 @@
     "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar",
     "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
    ],
-   "observed": "2026-12-19",
+   "observed": "2026-12-26",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -16644,6 +16692,26 @@
     },
     {
      "token": "actualidad.feyalegria.org/cifras#memoria-federativa",
+     "verdict": "absent"
+    },
+    {
+     "token": "una comunidad global de más de 800.000 personas en 23 países",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "la labor que hacemos en 23 países",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "2026-12-12-fe-y-alegria-thirteen-years-ten-entries",
      "verdict": "absent"
     },
     {
@@ -16766,7 +16834,7 @@
     "2026-12-12-fe-y-alegria-thirteen-years-ten-entries:ar",
     "2026-12-14-fe-y-alegria-twenty-three-three-ways:ar"
    ],
-   "observed": "2026-12-19",
+   "observed": "2026-12-26",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -16830,6 +16898,80 @@
     },
     {
      "token": "Cuba | Fe y Alegría Internacional",
+     "verdict": "absent"
+    },
+    {
+     "token": "HOY ESTAMOS PRESENTES EN 23 PAÍSES, ACOMPAÑANDO A QUIENES MÁS LO NECESITAN",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Fe y Alegría Internacional",
+     "verdict": "found",
+     "form": "title",
+     "forms": [
+      "title"
+     ],
+     "h1_served": true,
+     "standing": "warning"
+    },
+    {
+     "token": "Burundi y Ruanda",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "R.D. del Congo",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Guinea Conacky",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "republica-democratica-del-congo",
+     "verdict": "absent"
+    },
+    {
+     "token": "guinea-conacky",
+     "verdict": "absent"
+    },
+    {
+     "token": "República Democrática del Congo",
+     "verdict": "absent"
+    },
+    {
+     "token": "/pais/fe-y-alegria-internacional",
+     "verdict": "absent"
+    },
+    {
+     "token": "Calle 35 # 21-19",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "Telefono (+57) 601 771 2362",
+     "verdict": "absent"
+    },
+    {
+     "token": "Copyright (c) 2026",
      "verdict": "absent"
     },
     {
@@ -20464,11 +20606,18 @@
     "2026-07-07-chile-simce-return:en",
     "2026-07-07-chile-simce-return:ar"
    ],
-   "observed": "2026-10-22",
+   "observed": "2026-12-26",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
    "written_in": "latin:7854",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
    "tokens": [
     {
      "token": "Resultados Simce 2024 revelan histórico avance en 4° básico",
