@@ -157,3 +157,32 @@ commit, at least one of the two permissible reciprocal rails in both editions, a
 bills are paid on disk and the rail arithmetic is in the bill verdict, re-counted on the day because a rail
 cap is a property of the board. **Tomorrow's own first job is elsewhere: 2026-12-27 is Edition 09's last
 day and row 8 is assigned to it in writing.**
+
+### And the envelope left went on recon, because the board had no cell to close
+
+With S3 at 7 of 8, **not one of the fifteen held rows owes anything but its flag**, so there was no cell
+left for this run to take. It spent what was left on the one thing that deepens a board nobody can
+advance: a register read for a candidate outside every open edition.
+`content-drafts/recon/2026-12-26-single-finland-oph-three-editions-one-timestamp.md`. **It is recon and
+NOT a commission** — no brief, no table line, no ruling — and it says so in its own first paragraph,
+because the subject was chosen at 16:2x on a run killed at 21:56 and a brief written in the time left
+would have been thin.
+
+**Eight European doors walked, four open and four closed.** Finland was picked from the corpus rather
+than from taste: regions over the 87 served pieces run MENA 27, Asia 21, LatAm 15, Africa 12, Europe 9,
+Oceania 2, N-America 1, and the fourteen held rows are eleven UAE plus four. Finland has zero pieces here.
+
+**The register's own index declares 14,553 URLs on one host, every one dated, none repeated, split 8,080
+Finnish / 5,257 Swedish / 1,216 English — and the English edition is the smallest AND the youngest**, which
+is the opposite of the obvious expectation. Its `robots.txt` names no sitemap at all while `/sitemap.xml`
+is served.
+
+**The useful half is a false reading caught before it reached any artefact.** The file holds exactly 8,080
+distinct timestamps and exactly 8,080 Finnish URLs, which reads like proof that the editions share the
+Finnish node's second. Grouping them says otherwise: 463 of the 8,080 groups contain no Finnish URL at all,
+231 are Swedish alone and 219 English alone, and the largest group is a 248-URL bulk edit. *Two quantities
+agreeing to the digit are not the same set.* What survives is narrower and still a piece, and the recon
+states the bound and names the one pair whose translation relation was confirmed by reading both pages'
+`hreflang` rather than inferred from the index. **Two further counts in the recon were wrong when written
+and are corrected in it as corrections**, found by re-deriving every number from the saved bytes after the
+prose existed.
