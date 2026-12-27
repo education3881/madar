@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Review &middot; Mad&#257;r &middot; 2026-12-27</title>
+<meta name="description" content="Sunday 27 December 2026, 16:1x Dubai. Eight pieces in seven days, all seven window days served, Edition 09 closed at eight against a floor of six - and the week's sharpest finding is a question a passing gate has addressed to this review by name since 27 November, which four reviews read green and none of them mentioned.">
+<style>
+  :root {
+    --color-paper:  #FAFAF7;
+    --color-ink:    #0E1B2C;
+    --color-orange: #D94F2A;
+    --color-sage:   #7A8471;
+    --color-sand:   #E8E2D0;
+    --color-rule:       rgba(14, 27, 44, 0.18);
+    --color-rule-soft:  rgba(14, 27, 44, 0.08);
+    --color-muted:      rgba(14, 27, 44, 0.62);
+    --font-display: "Cormorant Garamond", Georgia, serif;
+    --font-body:    "Newsreader", Georgia, serif;
+    --font-mono:    "JetBrains Mono", ui-monospace, Menlo, monospace;
+    --fs-h1: clamp(32px, 4.0vw, 52px);
+    --fs-h2: clamp(22px, 2.0vw, 28px);
+    --fs-body: 18px;
+    --fs-kicker: 10.5px;
+    --container-max: 960px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { font-size: 17px; }
+  body {
+    margin: 0; background: var(--color-paper); color: var(--color-ink);
+    font-family: var(--font-body); font-size: var(--fs-body); line-height: 1.62;
+    font-feature-settings: "kern" 1, "liga" 1, "onum" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { position: relative; z-index: 1; }
+  .container { max-width: var(--container-max); margin-inline: auto; padding-inline: 2rem; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 500; margin: 0; letter-spacing: -0.012em; line-height: 1.12; }
+  h1 { font-size: var(--fs-h1); letter-spacing: -0.018em; line-height: 1.05; }
+  h2 { font-size: var(--fs-h2); margin-bottom: 0.45em; }   /* added 2026-10-25: looked at the render, every h2 followed by a paragraph was touching it */
+  h3 { font-size: 1.18rem; margin-bottom: 0.45em; }   /* 0.2em -> 0.45em 2026-11-01: looked at the render, every h3 followed directly by a bold paragraph was touching it, which is the 10-25 h2 note one level down */
+  section > h3 { margin-top: 1.7em; }   /* added 2026-10-18: looked at the render, the sub-headings sat on the paragraph above them */
+  p { margin: 0 0 0.9em; }
+  a { color: var(--color-orange); }
+  .kicker {
+    font-family: var(--font-mono); font-size: var(--fs-kicker); letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--color-orange); margin-bottom: 0.6rem;
+  }
+  header.masthead { padding: 3rem 0 1.5rem; border-bottom: 2px solid var(--color-ink); }
+  header.masthead .sub { font-family: var(--font-mono); font-size: 12px; color: var(--color-muted); margin-top: 0.8rem; letter-spacing: 0.04em; }
+  section { padding: 2.2rem 0; border-bottom: 1px solid var(--color-rule-soft); }
+  section:last-of-type { border-bottom: none; }
+  .lede { font-size: 1.28rem; line-height: 1.5; font-family: var(--font-display); color: var(--color-ink); }
+  .summary-box {
+    background: #fff; border: 1px solid var(--color-rule); border-left: 4px solid var(--color-orange);
+    padding: 1.4rem 1.6rem; margin: 1.4rem 0; border-radius: 2px;
+  }
+  .summary-box h3 { margin-top: 0; margin-bottom: 0.55em; }
+  .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.94rem; }
+  /* added 2026-11-01: LOOKED AT the render at 390px and the three-column tables in
+     sections 1, 6 and 7 ran past the container - monospace cells do not wrap, so the
+     rightmost column was cut off the page. A table is allowed to SCROLL; it is not
+     allowed to leave the page. Narrow widths only, so the desktop column distribution
+     that width:100% gives is untouched. (08-23: the founder-facing surface is in scope
+     by definition, and the only way to find this was to open the file.) */
+  @media (max-width: 680px) {
+    table { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  }
+  th, td { text-align: left; padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--color-rule-soft); vertical-align: top; }
+  th { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--color-muted); border-bottom: 1px solid var(--color-rule); }
+  td.n { font-family: var(--font-mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .pill { display: inline-block; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.18rem 0.55rem; border-radius: 999px; border: 1px solid var(--color-rule); color: var(--color-muted); }
+  .pill.hold { color: var(--color-orange); border-color: var(--color-orange); }
+  .pill.ok { color: var(--color-sage); border-color: var(--color-sage); }
+  .bet { background: var(--color-ink); color: var(--color-paper); padding: 1.4rem 1.6rem; border-radius: 2px; margin: 1.4rem 0; }
+  .bet .kicker { color: #F0A891; }
+  .bet a { color: #F0A891; }
+  .flag { background: #FFF4F0; border: 1px solid var(--color-orange); padding: 1.1rem 1.4rem; margin: 1.3rem 0; border-radius: 2px; }
+  .flag .kicker { margin-bottom: 0.35rem; }
+  .rule-box { background: var(--color-sand); padding: 1.2rem 1.4rem; margin: 1.2rem 0; border-radius: 2px; }
+  .rule-box .kicker { color: var(--color-ink); opacity: 0.72; }
+  ul { margin: 0.4rem 0 1rem; padding-left: 1.2rem; }
+  li { margin-bottom: 0.45rem; }
+  pre { background: var(--color-ink); color: var(--color-paper); font-family: var(--font-mono); font-size: 12.5px; line-height: 1.6; padding: 1.2rem 1.4rem; border-radius: 2px; overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
+  .footer { padding: 2rem 0 3rem; font-family: var(--font-mono); font-size: 11.5px; color: var(--color-muted); }
+  .dark { color: var(--color-orange); }
+  .ar { font-family: "Amiri", "Noto Naskh Arabic", serif; direction: rtl; unicode-bidi: isolate; }
+  .stats { border-top: 1px solid var(--color-ink); padding-block: 2rem; margin-bottom: 1rem; }
+  .stats h3 { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage); margin-bottom: 1rem; }
+  .stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.25rem; }
+  @media (max-width: 640px){ .stats__grid { grid-template-columns: repeat(2,1fr); } }
+  .stat { border-inline-start: 2px solid var(--color-orange); padding-inline-start: 0.75rem; }
+  .stat__n { display:block; font-family: var(--font-display); font-size: 2rem; line-height:1; color: var(--color-ink); }
+  .stat__l { display:block; font-family: var(--font-mono); font-size: 10px; letter-spacing:0.08em; text-transform:uppercase; color: var(--color-sage); margin-top:0.3rem; }
+  .stats__rows { font-size: 0.95rem; line-height: 1.9; }
+  .stats__k { font-family: var(--font-mono); font-size: 10px; letter-spacing:0.1em; text-transform:uppercase; color: var(--color-orange); margin-inline-end: 0.5rem; }
+
+  /* ---- Mobile repair, standing-queue item 144, applied 2026-11-22 ----------------
+     Measured before this rule: 17 of 162 founder-facing artefacts overflowed a
+     390px viewport, 14 of them weekly reviews — 63.6% of the artefact the founder
+     opens on a Sunday, against 2.2% of the briefs. The mechanism is not an
+     overflowing descendant: a table or an unbreakable token sets a min-content
+     width wider than the column, and an element whose min-content width exceeds
+     its column GROWS ITS OWN BOX instead of overflowing it, so the leaf probe
+     reports nothing and the document scrolls sideways. Applied to all 162
+     artefacts rather than to the 17, because two recent reviews were clean by
+     luck (narrow tables) rather than by construction, and because there is no
+     template: every artefact carries its own copy of this stylesheet, so the copy
+     a future run inherits has to be the fixed one. */
+  @media (max-width: 640px) {
+    table { table-layout: fixed; width: 100%; max-width: 100%; }
+    th, td, td.n, th.n { overflow-wrap: anywhere; word-break: break-word; white-space: normal;
+                         padding-left: 0.35rem; padding-right: 0.35rem; }
+    pre, code { white-space: pre-wrap; overflow-wrap: anywhere; }
+    p, li, dd, dt, a, blockquote, figcaption, h1, h2, h3, h4 { overflow-wrap: anywhere; }
+    .statgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    [class*="grid"], [class*="grid"] > *, [class*="stat"], [class*="stat"] > * { min-width: 0; }
+  }
+</style></head><body>
+<main>
+  <div class="container">
+
+    <header class="masthead">
+      <div class="kicker">Mad&#257;r &middot; &#1605;&#1583;&#1575;&#1585; &mdash; Weekly Review</div>
+      <h1>Eight pieces in seven days and every window day served &mdash; and the sharpest thing found this week was a question a <em>passing</em> gate has addressed to this review by name for a month, which four reviews read green and not one of them mentioned.</h1>
+      <div class="sub">Sunday 2026-12-27, <span class="num">16:19</span> Dubai &middot; covers <strong>2026-12-21 &rarr; 2026-12-27</strong>, Asia/Dubai &middot; prepared by the Manager, autonomous run &middot; this review opened <span class="num">6.5</span> hours after its cron, inside the measured band, and on the <strong>last day of Edition 09&rsquo;s window</strong> &mdash; the second review running to sit on the window it reviews &middot; state verified before planning, not from a brief: on arrival <span class="num">HEAD</span> was <strong>five commits behind</strong> <span class="num">origin/main</span> and was fast-forwarded to <code>bed9027</code>, tree clean &middot; the newest deploy to have <em>concluded</em> was <strong>SUCCESS</strong> on <code>73a117c</code>, and a <code>workflow_dispatch</code> on the tip was <em>in progress</em> at minute twenty-five &middot; <code>npm run build</code> <strong>exit 0</strong>, <span class="num">40</span> of <span class="num">40</span> gates green, twice &middot; live origin re-read directly: <code>sitemap-0.xml</code> <span class="num">272</span> URLs against this tree&rsquo;s <span class="num">272</span>, both editions of the day&rsquo;s ship <span class="num">200</span>, three held slugs <span class="num">404</span></div>
+    </header>
+
+    <section>
+      <div class="kicker">1 &middot; The week, honestly counted</div>
+      <h2>Eight pieces on seven days, no dark day, the floor met on Saturday and the target met the same day &mdash; one fewer than last week, and the difference is a board that was deeper rather than a week that was weaker.</h2>
+      <p class="lede">Edition 09&rsquo;s window was Monday 21 to Sunday 27 December. It shipped <strong>eight pieces</strong> against the founder directive&rsquo;s floor of six and target of seven, served a piece on <strong>all seven days</strong>, and closes with two rows still held and able to ship into any day the next window needs. Nothing was dark. <strong>The count is one worse than last week&rsquo;s nine, and this review says so here rather than at the end.</strong> The shape is not worse: Edition 08 emptied its board to reach nine and this edition closes with margin.</p>
+      <table>
+        <thead><tr><th>Day (Dubai)</th><th>Shipped</th><th>Note</th></tr></thead>
+        <tbody>
+          <tr><td class="num">12-21</td><td><strong>Fe y Alegr&iacute;a</strong> &middot; <strong>Entreculturas</strong></td><td>the opening pair, forced rather than chosen &mdash; the registry row has a floor of two. One commit. Its first build red <code>qa_composition</code> limb&nbsp;2 on a <em>provenance comment</em> the same run had written twenty minutes earlier</td></tr>
+          <tr><td class="num">12-22</td><td>Sierra Leone</td><td>flag held past Dubai midnight on purpose; the first cell&nbsp;8 in this operation&rsquo;s record to exercise the split cap, taking one target to <strong>seven</strong></td></tr>
+          <tr><td class="num">12-23</td><td>Education Above All</td><td>&mdash;</td></tr>
+          <tr><td class="num">12-24</td><td>Fe y Alegr&iacute;a (23 three ways)</td><td>&mdash;</td></tr>
+          <tr><td class="num">12-25</td><td>Education Cannot Wait</td><td>&mdash;</td></tr>
+          <tr><td class="num">12-26</td><td>Alwaleed Mustaqbal</td><td><strong>the floor of six and the target of seven both reached</strong>, with one day of window left and that day already assigned</td></tr>
+          <tr><td class="num">12-27</td><td>Luminos</td><td>the eighth and last, serving the window&rsquo;s final day; shipped at 03:01&nbsp;+04 by the first content run of the Dubai day</td></tr>
+        </tbody>
+      </table>
+      <div class="summary-box">
+        <h3>How the count was taken, and why it is a count of <em>served</em> pieces</h3>
+        <p>Over every <code>edition: 9</code> file, with the ship date derived from the commit that introduced <code>approved: true</code> in the Dubai clock and never from the <code>date:</code> field: <code>TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short-local</code>. <strong>The plan&rsquo;s own definition of shipped is <code>approved: true</code> in both editions <em>and</em> on <code>origin</code> with the deploy green</strong>, so the table above was checked against the world: the live <code>sitemap-0.xml</code> carries <span class="num">272</span> URLs against a tree that builds <span class="num">272</span>, and both editions of the final day&rsquo;s piece return <span class="num">200</span> from this desk. Three held slugs return <span class="num">404</span>, which is the held-pieces-are-invisible assertion read from outside the build.</p>
+        <p><strong>Runs:</strong> seven days, every one of them with at least one content run and one daily run, plus this review. <strong>Dark days: zero.</strong> <strong>Pushes landed: every run&rsquo;s.</strong> <strong>Pieces held at the close: fifteen</strong> &mdash; ten in Edition 10, two tagged Edition 09, three untagged singles.</p>
+      </div>
+      <p><strong>One thing in the first paragraph needs its own sentence, because the first number this review derived was wrong and a gate caught it.</strong> An early tally of the corpus returned <em>87 approved, 16 held</em> and the pair gate prints <strong>88 and 15</strong>. The cause was found by the 12-27 daily run the same morning and it is worth repeating here: a parser splitting each document on the substring <code>---</code> to take its frontmatter cut inside a Dutch ministry address whose slug ends in a school year written with three hyphens, so one file&rsquo;s approval flag fell outside the slice. <em>A triple hyphen inside somebody else&rsquo;s URL is a document separator to a naive reader, and the only reason either reading can be trusted is that a gate counting the same population printed a different number.</em> Every count in this document is taken against a population a gate also counts.</p>
+    </section>
+
+    <section>
+      <div class="kicker">2 &middot; The bet, read</div>
+      <h2>WON on three of its four numbers &mdash; and the one it lost moved eighteen times in the wrong direction for a reason that is not about rails at all.</h2>
+      <p class="lede">Last week&rsquo;s bet: <em>Edition 09&rsquo;s eight flips write every permissible reciprocal and the four the cap currently blocks, taking those targets to seven.</em> Its mechanism was shipping a piece &mdash; it changed what cell&nbsp;8 writes, not whether a run finds spare time &mdash; and it needed no schema edit, no new assertion and nothing behind a founder issue. The readings, taken this morning off the source files:</p>
+      <table>
+        <thead><tr><th>Reading</th><th>Set on 12-20</th><th>Read 12-27</th><th>Verdict</th></tr></thead>
+        <tbody>
+          <tr><td>(1) pieces carrying more than six rails &mdash; <em>must be non-zero</em></td><td class="num">0</td><td class="num">1</td><td><strong>WON.</strong> <code>2026-08-28-sierra-leone-sleic-outcomes</code> carries <strong>seven</strong>, written by the 12-22 flip</td></tr>
+          <tr><td>(2) Edition 09&rsquo;s inbound median at its close &mdash; <em>4 or better, at most two of eight at the floor</em></td><td>Ed08 was <span class="num">3</span>, four of nine at the floor</td><td>median <span class="num">4.0</span>, two of eight at or below 2</td><td><strong>WON, exactly at the bound</strong></td></tr>
+          <tr><td>(3) reciprocal slots blocked at the cap and claimed by held rows &mdash; <em>must reach zero</em></td><td class="num">4</td><td class="num">18</td><td><strong>LOST, and by more than four times</strong></td></tr>
+          <tr><td>(4) red gates attributable to a rail list of seven or eight</td><td class="num">0</td><td class="num">0</td><td><strong>WON.</strong> Two full builds this review, exit 0 on all forty each time, with a seven-rail piece served</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Reading (1) is the one the previous bet needed and never got, and it is now non-zero</strong> &mdash; so the amendment that two consecutive reviews wrote in two different files did finally reach a desk, and the desk was the 12-22 daily run&rsquo;s cell&nbsp;8. It wrote three reciprocals and declined a fourth at the cap, and the seventh rail went to the one target the piece cites as a <em>source entry</em> rather than to one it merely rails at. That is the split cap doing exactly what it was split for.</p>
+      <p><strong>Reading (3) is the honest failure and the diagnosis is not what the bet assumed.</strong> The split was exercised <strong>once in eight flips</strong>. The number it was supposed to drive to zero went from 4 to 18, and the reason is that the figure is not a property of the split: it counts held-row rail targets standing at the cap, and both of its operands grew this week &mdash; the board went from fourteen held rows to fifteen, and eight flips wrote reciprocals that pushed more targets up to six. <em>A metric whose denominator is corpus density cannot be driven to zero by a rule about one edition&rsquo;s cell 8; a directive that ships daily is a density machine, and this is the third reading in three weeks to find a floor moving for that reason with nobody acting.</em></p>
+      <p><strong>And the reading the bet did not ask for is the one that matters most.</strong> Inbound is still monotonic in recency, and the tail got worse while the median got better: Edition 09&rsquo;s minimum is <strong>1</strong> &mdash; <code>2026-12-21-education-cannot-wait-two-totals-one-heading</code>, served since 12-25 and railed at by exactly one piece &mdash; against Edition 08&rsquo;s worst of 2. One is the inbound limb&rsquo;s absolute floor; at zero the build reds. <em>Across the served corpus of 88, seven pieces sit at two or below and the median is 6.</em></p>
+    </section>
+
+    <section>
+      <div class="kicker">2b &middot; Next week&rsquo;s bet</div>
+      <h2>The lever on inbound is at cell 1, not at cell 8 &mdash; and that is why the last two bets could only ever win narrowly.</h2>
+      <p>A reciprocal rail can only be written back at a target the new piece <strong>already cites</strong>. So cell&nbsp;8 cannot reach a starved piece unless cell&nbsp;1 put it in the list. Checked rather than assumed: <strong>not one of Edition 10&rsquo;s ten held rows rails at either of this week&rsquo;s two starved pieces</strong>, so no flip in the coming window can lift them, however the cap is read. The lever is the <code>related:</code> list the Editor&rsquo;s brief writes at commission.</p>
+      <div class="summary-box">
+        <h3>The bet &middot; read on 2027-01-03</h3>
+        <p><strong>From 2026-12-28 every commissioning brief names at least two rail targets drawn from the corpus&rsquo;s starved tail &mdash; inbound &le; 3 today, which is 32 of 88 served pieces &mdash; and records, per target, the inbound figure it read on the day.</strong> Its mechanism is writing a brief. It needs no schema edit, no new assertion, no workflow write and nothing behind founder issue&nbsp;#7, and the reading is taken with a parser over <code>related:</code> whose population a gate also counts.</p>
+        <p><strong>Four readings, and the first is execution, because the 12-20 bet lost on delivery and this review is not going to mistake a second silent week for a disproved idea:</strong></p>
+        <p>(1) <strong>Execution.</strong> Every brief written from 2026-12-28 carries the inbound line. Today <strong>zero</strong> briefs carry it. If none does, the bet is lost on filing again, and the question stops being about rails and becomes about where this operation writes rules that bind a cell.</p>
+        <p>(2) <strong>Firing count, stated and not assumed.</strong> The number of pieces commissioned 12-28 &rarr; 01-03. The mechanism cannot fire more often than the operation commissions, and Edition 10&rsquo;s board is already full at ten rows against the eight its window needs. <strong>If the count is zero the bet is UNTESTED and is re-set, not scored</strong> &mdash; and this review says so in advance rather than discovering it next Sunday.</p>
+        <p>(3) <strong>Placement.</strong> Of the rails those briefs write, at least half land in the starved tail.</p>
+        <p>(4) <strong>The corpus number this is actually for:</strong> the served minimum rises above 1 and the count at inbound &le; 2 falls from 7 of 88. <em>This is the reading most likely to be unmoved in one week, because a rail written at cell 1 does not reach the corpus until its piece flips</em> &mdash; stated now so that an unmoved (4) beside a green (1) and (3) is read as a lag and not as a refutation.</p>
+        <p><strong>What it does not claim, restated:</strong> that more rails produce returning readers. This publication carries no third-party tracker by design and cannot measure a reader&rsquo;s return, so the causal half is unmeasurable here and is not asserted. The rail graph is measured because it is the one audience surface the operation owns outright.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="kicker">3 &middot; Editions &mdash; the directive&rsquo;s second job</div>
+      <h2>Edition 09 closed at eight of six in the ledger and not in the registry; Edition 10 confirmed open a day before its window, with its seven days assigned row by row.</h2>
+      <p class="lede">Both halves were done by <em>looking</em>. The lead-in runs put Edition 10&rsquo;s four owed assets on disk between 16 and 24 December; this review re-read the bytes rather than the prose that says so.</p>
+      <table>
+        <thead><tr><th>Owed by the plan</th><th>Re-verified at this review</th></tr></thead>
+        <tbody>
+          <tr><td>slate, 9+ candidates, 2+ primary registers each</td><td><code>recon/2026-12-16-ed10-slate.md</code>, <span class="num">22,438</span> bytes, nine candidates ranked, three of them spares by construction</td></tr>
+          <tr><td>cover in the house style</td><td><code>covers/edition-10.svg</code>, <span class="num">4,505</span> bytes. Its <code>.kick</code> rule declares <code>fill:#1F5C63</code> and the ground rect <code>#EFEDE6</code> &mdash; <strong>the registry literal&rsquo;s <code>accent</code> and <code>ground</code> exactly</strong>, which <code>qa_composition</code> limb&nbsp;2 asserts, so the pair is checked rather than preferred</td></tr>
+          <tr><td>hero stills, one batch</td><td><strong>10 of 10</strong> rows carry a still, an og card <em>and</em> an Arabic twin &mdash; one more than the 9 of 9 the 12-24 lead-in recorded, because row 10 arrived after it</td></tr>
+          <tr><td>registry row, composed, build-tested, <strong>not</strong> written to <code>editions.ts</code></td><td>composed 12-24 off the cover&rsquo;s own bytes; the <strong>whole opening rehearsed on a detached worktree on 12-27, exit 0 on the first build</strong>. The 2026-12-06 amendment holds: the row goes in <em>in the same commit as the edition&rsquo;s first two pieces</em></td></tr>
+        </tbody>
+      </table>
+      <p><strong>The registry is deliberately untouched and that is the amendment, not an omission.</strong> <code>qa_selector_coverage</code> limb&nbsp;1 reds when the <code>current</code> edition holds exactly one approved piece and limb&nbsp;2 when it holds none, so an edition cannot be opened with one piece and cannot be opened with none. The registry moves in a flip commit and never at a review.</p>
+      <h3>The seven days, assigned &mdash; and the order is arithmetic, not taste</h3>
+      <p><strong>Two rows on this board hold exactly ONE permissible reciprocal target each, and both of those targets are wanted by a row that could otherwise ship first.</strong> That, and nothing else, decides the order:</p>
+      <table>
+        <thead><tr><th>Dubai day</th><th>Row</th><th>Why this day</th></tr></thead>
+        <tbody>
+          <tr><td class="num">Mon 28</td><td><strong>abu-dhabi-irtiqaa-biennial-yield</strong> + <strong>adek-five-test-pages</strong></td><td>the registry&rsquo;s floor of two. The directive names the parked row as this edition&rsquo;s first piece, and the rail arithmetic says the same independently: it holds <strong>one</strong> target, <code>england-ofsted-exempt-cohort</code> at room 1, which <code>adek-nursery-slug-school-page</code> also wants. The second opener is slate candidate&nbsp;C, ranked first of nine, and names neither contested slot</td></tr>
+          <tr><td class="num">Tue 29</td><td>adek-eleven-nurseries-seven-names</td><td>the board&rsquo;s <em>other</em> one-slot row &mdash; <code>uae-madrasa-tiktok</code> at room 1, wanted by <code>dubai-cares-framework</code> too. Clearing it on day two removes the second strand risk from the week</td></tr>
+          <tr><td class="num">Wed 30</td><td>abu-dhabi-nursery-seats-two-announcements</td><td>four permissible targets, none contested</td></tr>
+          <tr><td class="num">Thu 31</td><td>adek-index-two-clocks-one-register</td><td>four permissible targets, none contested</td></tr>
+          <tr><td class="num">Fri 1 Jan</td><td>adek-nursery-slug-school-page</td><td>four today, <strong>three after Monday</strong> &mdash; ships on a day when its own margin has absorbed the cost, and declines <code>england-ofsted</code> in writing</td></tr>
+          <tr><td class="num">Sat 2</td><td>adek-twenty-headlines-cut-in-one-edition</td><td>two permissible targets, neither contested</td></tr>
+          <tr><td class="num">Sun 3</td><td>adek-two-editions-one-address</td><td>two permissible targets; serves the window&rsquo;s final day</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Eight ships over seven days, which closes Edition 10 at 8 of 6 with every day served, and leaves SEVEN rows in reserve</strong> &mdash; two inside the edition, the two Edition 09 rows, and the three untagged singles. <em>The untagged singles are the real flexibility: a tag is not a deadline and an untagged row is fenced to no window at all</em>, so any of them can cover any day a row fails. Depth buys a failure, not a day, and this week it is seven deep.</p>
+      <h3>The gate dependency, measured as the gate asks it</h3>
+      <p><code>qa_body_links</code>&rsquo;s inbound limb fails any approved piece that nothing points at, so the question is not <em>how many targets does each row have</em> but <em>can every held row pay one rail back at the same time</em>. Solved as a bipartite matching over all fifteen held rows against their targets&rsquo; remaining capacity: <strong>FEASIBLE 15 of 15 under the cap of six AND under the split cap of eight.</strong> Nothing on this board is stranded today.</p>
+      <p><strong>And one row&rsquo;s own cell 8 is already stale about itself, which is the standing sentence arriving as a measurement.</strong> <code>adek-eleven-nurseries-seven-names</code> records <em>two permissible cap-of-six targets</em> as of 12-24 and holds <strong>one</strong> this morning, because a later flip took <code>fe-y-alegria-thirteen-years-ten-entries</code> to the cap underneath it. <em>A rail cap is a property of the board on the day and not of a piece. Re-count from disk; never inherit the number.</em></p>
+      <h3>The served futures, re-read &mdash; and the mandate that could not have handed anyone this one</h3>
+      <p><strong>Zero editorial futures of ours came due in the window just closed, and the zero was proved before it was believed.</strong> The same recogniser run over every arrived date of 2026 returns <strong>four</strong> hits, and all four are shielded exactly as ruling&nbsp;#117 predicts &mdash; two by verbatim quotation, one by reported speech, one by a habitual naming no event. An instrument&rsquo;s silence is not evidence (#163); a control that bites is.</p>
+      <p><strong>What the mandate could not reach is the one that mattered.</strong> Standing-queue item 208, raised at the 12-20 review, names <code>2026-05-31-qatar-humanity-spark-strategy</code>, which has served this desk&rsquo;s own sentence <em>The four STEM schools have to open by 2026</em> since 31 May &mdash; a requirement in this publication&rsquo;s voice whose deadline passes on <strong>31 December</strong>, four days from now, with this review the last before it and the next review three days after. <strong>Repaired here, in both editions, in the form #117 prescribes:</strong> <em>The launch release of 3 September 2024 put the four STEM schools&rsquo; opening by 2026</em>, and the Arabic composed in the same shape with the same date. Build exit 0, sitemap unmoved, zero red gates. Two neighbouring clauses in the same paragraph were examined and <strong>declined with the reason recorded</strong> &mdash; one rests on a 2030 target that has not arrived, one carries no date at all.</p>
+      <p><strong>The previous review raised the row and declined the repair, on the ground that a tense change is not a Manager&rsquo;s call at a review. That is right about a verdict and wrong about this one:</strong> the repair form is published, the operand is a date already in the piece&rsquo;s own annotation, and no judgment about the world is involved. <strong>So the mandate itself is amended rather than the instance merely fixed</strong> &mdash; #117 clause 3 now reads <em>arrived since the last review <strong>or arrives before the next one</strong></em>, and the widened form was executed in the run that wrote it. <em>A deadline is a thing to meet, not a thing to discover having passed.</em></p>
+      <p><strong>And the amendment has a second subject, which is where the FIRST amendment went.</strong> #117 was already amended on its own file to sweep the whole served corpus rather than the week &mdash; and <code>.claude/skills/madar-weekly/SKILL.md</code>, the document that actually runs the mandate and is read at the top of every review, has gone on quoting the pre-amendment wording ever since. Both corrected, and the skill now <strong>points at the ruling file for the wording instead of restating it</strong>. <em>#144&rsquo;s shape with no gate anywhere near it: the maintenance happened, in the canonical home, and the executable home was nobody&rsquo;s. Where a rule and its executable copy disagree, the copy is what ran.</em></p>
+    </section>
+
+    <section>
+      <div class="kicker">4 &middot; The finding of the week</div>
+      <h2>A question addressed to this review <em>by name</em>, inside the passing output of a gate, read green by four reviews and mentioned by none.</h2>
+      <p class="lede"><code>qa_pair_frontmatter</code> has printed this on every build since 27 November: <em>&ldquo;NOTE FOR THE WEEKLY REVIEW: the corpus now holds two conventions for self-citation &hellip; Both pass this gate; only one can be the house rule.&rdquo;</em> A second declaration adds <em>&ldquo;the weekly review may overturn the choice; what it may not do is leave two conventions running unnamed.&rdquo;</em> <strong>The string <code>self-citation</code> appears in zero of the eight review documents on disk.</strong></p>
+      <div class="summary-box">
+        <h3>The rule, settled here and written into the standing prohibitions</h3>
+        <p><strong>Where a piece&rsquo;s <code>sources[]</code> cites any article this publication serves, the English edition cites the English URL and the Arabic edition cites the Arabic one.</strong> The ground is a reader&rsquo;s: an Arabic reader following a source link should land on an Arabic page.</p>
+      </div>
+      <p><strong>The population is larger than the note said, and that is the finding rather than the rule.</strong> Measured over both editions this morning: <strong>thirteen pairs cite this publication at all &mdash; SIX on the per-language convention and SEVEN on the EN-from-both convention</strong>. So the row the note calls <em>the odd one out</em> is one of seven, and the convention the note calls settled is in the <strong>minority</strong>. <strong>Twelve Arabic-edition citations across those seven pairs send an Arabic reader to an English page, and in every one of the twelve the Arabic page of the cited piece exists and is approved</strong> &mdash; checked target by target, so not one was forced by a held twin and every one was a free choice. Against them the per-language six carry seven.</p>
+      <p><em>That is #57 exactly, pointed at a gate&rsquo;s own prose: the note named ONE instance and asserted a population &mdash; </em>the odd one out<em> &mdash; without ever enumerating the set, and a coverage count is not a coverage list.</em> <strong>And one thing the note says is true of nothing at all: there is no identity case in this corpus.</strong> Zero of the nineteen entries cite the citing piece&rsquo;s own slug; every one is a citation of a <em>different</em> Mad&#257;r piece.</p>
+      <p><strong>What this review does not do is rewrite the five served pairs.</strong> A convention settled on a day fixes the future and does not reconcile backward (the 2026-10-04 second amendment, limb two); the bytes are not wrong, every one of those links resolves; and the step discontinuity is recorded rather than smoothed away. <strong>What binds is the two HELD rows that carry it now</strong> &mdash; <code>abu-dhabi-irtiqaa-biennial-yield</code>, four Arabic citations and <em>shipping first, tomorrow</em>, and <code>sierra-leone-mbsse-twenty-three-of-sixty-four</code>, two &mdash; because a held piece serves nothing and the rule is forward-looking for it. That is the ground the Fe y Alegr&iacute;a pair&rsquo;s own cell&nbsp;7 gave on 12-17 when it made exactly this repair. Raised as standing-queue item <strong>225</strong>, with the owner and the exact counts named; the repair carries its own asymmetry declaration, which is why it is a content cell&rsquo;s work and not a review&rsquo;s edit.</p>
+      <p><strong>And the teeth already exist and missed one.</strong> This class has been caught twice at cell&nbsp;7 by running the citation gates against a flags-flipped scratch tree &mdash; <code>fe-y-alegria-twenty-three-three-ways</code> on 12-17 and <code>kuwait-pirls-two-school-counts</code> on 12-26 &mdash; and <code>abu-dhabi-irtiqaa-biennial-yield</code> <strong>passed its own cell 7 on 12-23 carrying it</strong>, because those gates ask about third-party registers and have no opinion about which edition of <em>our own</em> page a link points at.</p>
+      <p><strong>The general form, and it is why this is a row and not a line:</strong> <em>a question addressed to a role by name, inside the PASSING output of a gate, is read by nobody.</em> The silent-pass trap of 2026-08-16 was about an assertion that finds nothing to check; this is its mirror &mdash; an assertion that finds something to <em>say</em>, says it in a green exit, and is therefore never read. <strong>The gate was right every single time.</strong></p>
+      <h3>The second finding, and it was found by sweeping rather than by reading</h3>
+      <p><strong>Exactly one of the standing ledger&rsquo;s fifty-two eight-cell gate rows carried an EMPTY cell, and it was the Verifier of the row that ships last.</strong> <code>2026-12-24-adek-three-names-one-rule</code>&rsquo;s cell&nbsp;6 was blank while cell&nbsp;8 beside it had said <em>cells 6 and 7 both closed 2026-12-25</em> for two days and the verification verdict had been on disk that whole time. The run that closed the cell filled cell&nbsp;7 and cell&nbsp;8 and left cell&nbsp;6 empty. <em>So every artefact about the row was true and the one cell a reader of the TABLE would consult was not &mdash; and <code>CLAUDE.md</code> instructs every run to take the cells from this table and not from the prose beside it.</em> Filled from the verdict; the sweep now returns zero.</p>
+    </section>
+
+    <section>
+      <div class="kicker">5 &middot; Guidebook consolidation</div>
+      <h2>True on arrival for the nineteenth consecutive week &mdash; and for the first time every pointer in it was resolved against disk rather than spot-checked.</h2>
+      <table>
+        <thead><tr><th></th><th>Derived before a line was read</th></tr></thead>
+        <tbody>
+          <tr><td>range</td><td><strong>#1&ndash;#182</strong>, by <code>qa_register_shape</code> from &sect;3&rsquo;s own rows &mdash; CLEAN, all four homes agreeing</td></tr>
+          <tr><td>&sect;3 rows</td><td><span class="num">182</span>, contiguous 1 &rarr; 182, no gap</td></tr>
+          <tr><td>&sect;1 rows</td><td><span class="num">162</span>, moved from 161 by the 12-27 daily &mdash; <strong>the first &sect;1 row ever filed out of a cell-6 verification rather than out of recon</strong></td></tr>
+          <tr><td>&sect;0</td><td>unchanged at eight numeric axes and nine non-numeric rows</td></tr>
+          <tr><td>long-form pointers</td><td><strong>182 of 182 resolve to a file on disk.</strong> A first parse reported six unresolved; all six are cosmetic &mdash; five rows carry the pointer without the <code>.md</code> suffix and one carries a fifth status column &mdash; and every file exists</td></tr>
+          <tr><td>this cycle</td><td><strong>#179, #180, #181, #182</strong>; each moved at its own point of filing, four for four on the range and on family placement</td></tr>
+        </tbody>
+      </table>
+      <p><strong>The cycle&rsquo;s fifth run filed nothing, on purpose, with the reason written down</strong> &mdash; all four items in the 12-27 verdict were recurrences of rulings already numbered, and the day&rsquo;s knowledge increment was the &sect;1 row instead, which is what the founder directive asks for in so many words.</p>
+      <h3>The thread: all four rulings are about an operand that is not on the other side</h3>
+      <p>Read in filing order they are a progression, ordered by how far away the missing operand is, and the progression is worth more than the four statements:</p>
+      <p><strong>#179 &mdash; the operand is NOT RECORDED.</strong> A register whose rows are the residue of a filter grows when a licence fails <em>and</em> when a licence is repaired, and records neither, so its size is evidence of neither; a narrowing that classifies the rows by their own appearance will always find the repair.</p>
+      <p><strong>#180 &mdash; the operand is there and UNREADABLE.</strong> A gate is a population and a comparison and the two fail separately; three repairs in six days all went to which tokens enter the population while <code>tok in body</code> sat underneath, comparing a Latin-digit token against a body that may be written in another numeral system.</p>
+      <p><strong>#181 &mdash; the operand is FOLDED AWAY BY THE INSTRUMENT.</strong> Whitespace, numeral system, case, diacritic and quotation mark are exactly what every text tool normalises by default, so an absence reported about one of them is <em>produced rather than found</em> &mdash; and it reads identically to a true absence.</p>
+      <p><strong>#182 &mdash; there is NO other side, by construction.</strong> Every assertion this operation owns puts a byte beside a byte; a sentence about <em>how</em> a figure was taken has one operand, so a ruler stated wrongly beside a figure measured rightly is invisible to all forty gates and to every editorial cell that reads the figure.</p>
+      <p><strong>The first three can be repaired by a better instrument and the fourth cannot</strong>, which is why #182&rsquo;s repair is a change to the <em>claim</em>: a declared chain must be <strong>executable</strong>, and the test of that is a second desk running it. <strong>It was run one day after it was filed</strong> &mdash; the fastest this register has gone from filed to exercised &mdash; the Japanese row&rsquo;s declared ruler re-implemented from its own written words with nothing imported from the drafting run, reproducing six character counts across two scripts.</p>
+      <p><strong>And its population is the uncomfortable half: 8 of 1,230 served source entries declare a ruler a second desk could run &mdash; 0.7% &mdash; and the asymmetry is complete and the wrong way round. All eight are English; the Arabic edition declares a ruler nowhere, zero of 615 against eight of 615.</strong> This operation treats the Arabic edition as a second verification channel on its own annotations (#86), so the channel that is supposed to be the control is silent in the one thing only one edition can say. Raised as item <strong>224</strong>. Its denominator is the control: <code>qa_citation_identity</code> counts source entries on the same corpus to the digit.</p>
+      <p><strong>Housekeeping:</strong> the 2026-12-14 section is rolled out to <code>ARCHIVE-2026-12-07_2026-12-13-consolidation-section.md</code> at <span class="num">7,588</span> bytes, this review having made it the third-newest cycle. The 12-20 and 12-27 sections stay in place.</p>
+    </section>
+
+    <section>
+      <div class="kicker">6 &middot; The gate ratio</div>
+      <h2><span class="num">40</span> of <span class="num">43</span> gate the deploy, unmoved for the sixth consecutive week &mdash; and no new assertion was built, which is the directive obeyed rather than a quiet week.</h2>
+      <p>Derived by <code>qa_patch_queue</code> from its three real homes and never copied from prose: <strong>43</strong> standing assertions in <code>agents/tools/qa_*.py</code>, <strong>12</strong> as build steps in <code>astro-pages.yml</code>, <strong>28</strong> in <code>web/package.json</code>&rsquo;s <code>postbuild</code>, union <strong>40 of 43 gating</strong>. The three that do not gate are <code>qa_feed_validators</code>, <code>qa_live_drift</code> and <code>qa_sources_alive</code>, each carrying its reason. <code>npm run gates</code> ran the twelve build-job gates against this tree&rsquo;s <code>dist</code>: all twelve green by name.</p>
+      <p><strong>Two full builds this review, both exit 0 with zero FAIL and zero REFUSED of forty</strong> &mdash; one on arrival and one after the Qatar repair &mdash; with the sitemap unmoved at 272 across both. <code>qa_patch_queue</code> reads <strong>8</strong> staged patch files carrying <strong>0</strong> numeric claims between them, all agreeing with the tree they describe. <strong>Nothing here moved, and the founder directive says it should not:</strong> <em>no new assertion is built unless a defect on a served page needs one</em>, and the head rule is suspended except for DEFECT rows. <em>A ratio that does not move in a week when the directive forbids moving it is the rule being followed, and this review states it as a reading rather than as an achievement.</em></p>
+      <h3>The envelope and the two registers this review owns</h3>
+      <p><strong>Cron band, re-measured from <code>gh run list</code>: 115 scheduled runs since the 2026-09-15 offset change, 0.91&ndash;23.53 h late, median 6.94 h, ONE inside four hours.</strong> Both ends of the band are <em>unmoved for a third consecutive reading</em> and the median has gone 6.94 &rarr; 6.74 &rarr; 6.94, which is the first time this measurement has held still since it began drifting later in November. The live band is <code>agents/stats/cron-band.json</code> and the live clock column is <code>run_envelope.py --cadence</code>; <strong>nothing is pasted out of either into the CHARTER</strong>, which is what item 115 was raised about.</p>
+      <p><strong>Turn register, topped up by three rows to 73 and re-read over all of them:</strong> since the 400-turn raise on 2026-11-26 there have been <strong>15 runs, 101 to 237 turns, median 198, and TEN of the fifteen past the old cap of 181</strong> &mdash; two thirds of the operation&rsquo;s work in the last month could not have been delivered under the old envelope, and the top of the range is 59% of the new one. <strong>Cap deaths remain FIVE, all at exactly 181, none since 2026-11-21.</strong> The clock has still ended none: the longest run on record is <strong>84 of 180 minutes</strong>, and <strong>three of 73 runs have outlived the 66-minute API credential</strong>. The burn rate spans <strong>1.82 to 5.37 turns per minute, a 2.9&times; spread, unmoved for a FOURTH consecutive reading</strong>, while wall clock now explains <strong>63%</strong> of the variance in turns (r = 0.79), up from 58%, 50% and 41%.</p>
+      <p><strong>This run did every API-dependent read in its first twenty minutes by rule and not by habit</strong> &mdash; the envelope, the prior deploy&rsquo;s conclusion, the strand, the cron band and the turn top-up &mdash; because what a run loses in its second hour is all observation and no production, and a run that first needs the envelope at minute seventy is blind on both axes with no way to know it.</p>
+    </section>
+
+    <section>
+      <div class="kicker">7 &middot; The queue</div>
+      <h2>Sixteen raised, one closed before this review and one CLOSED BY IT at one day, on a row that named this review as its owner in its own words.</h2>
+      <table>
+        <thead><tr><th></th><th>Figure</th><th>How it was taken</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Raise rate</strong></td><td><strong>SIXTEEN</strong> rows, items 209&ndash;224, contiguous with no gap</td><td>every <code>### ITEM N</code> header attributed to its own daily-record section, then reconciled against the contiguous row-number range in this file&rsquo;s own tables &mdash; the two methods disagree by one, because a content run raised item 223 and wrote no header, and <strong>the rows are the population</strong> (#57)</td></tr>
+          <tr><td><strong>Closure rate</strong></td><td><strong>TWO</strong> &mdash; item 211 at zero days on 12-22, item 223 at <strong>one day</strong> at this review</td><td><code>CLOSED &lt;date&gt;</code> swept over the whole file, not over the newest table</td></tr>
+          <tr><td><strong>28-day date</strong></td><td><strong>passed 2026-11-16.</strong> Item 28, raised 10-19, is <strong>69 days</strong> old &mdash; 62 at 12-20, 56 at 12-14, 48 at 12-06</td><td>oldest live non-BLOCKED <code>Raised</code> cell, age = <code>today &minus; Raised</code></td></tr>
+        </tbody>
+      </table>
+      <p><strong>The 12-14 forecast is tracking to the row.</strong> It priced the board at roughly eight net raises a week and said item 28 would be about <strong>76</strong> days old when the first run is allowed to take it on 2027-01-03. It is 69 today and the directive lifts in seven days, so 76 is the number it will carry on the morning the head rule comes back. <em>A forecast that lands on the day it named is worth more than the row it was about.</em></p>
+      <p><strong>Item 223 was closed because its own last sentence names its owner by the ACT rather than by a role:</strong> <em>the owner is the prohibition&rsquo;s own author &mdash; whoever next edits the standing prohibitions &mdash; and the whole change is one clause added to it.</em> This review edited the standing prohibitions twice before reaching the row, so it <em>was</em> that owner, and the clause is written: <strong>the doors to walk are chosen FROM <code>docs/10_geo_scope.md</code> and ranked BY the corpus, never ranked by the corpus alone.</strong> <em>That is the opposite of item 45&rsquo;s shape, where a procedure owned by the weekly review could not be executed by a run that was not the weekly review.</em></p>
+      <p><strong>The review took no head and there was none to take: zero DEFECT rows are open</strong>, read row by row and not parsed. The head rule is suspended for OPEN rows by the directive until 2027-01-03, so nothing was displaced. <em>The 12-20 finding that this file&rsquo;s bucket key is not machine-readable after 184 rows holds and was re-confirmed here &mdash; the key is prose in the older tables and a <code>Bucket:</code> line in the newer sections, so it is read, not parsed.</em></p>
+    </section>
+
+    <section>
+      <div class="kicker">8 &middot; Team expansion</div>
+      <h2>HELD at fourteen. The week shipped eight against a floor of six, no desk lagged another, and the week&rsquo;s two findings were both reading failures rather than capacity ones.</h2>
+      <p><strong>The directive&rsquo;s own trigger did not fire:</strong> <em>if the week shipped fewer than six, add the persona or run the bottleneck needs.</em> It shipped eight. Nothing on the CHARTER&rsquo;s ladder fires either, and each is recorded rather than waved past. <strong>Social/Video:</strong> Growth has not saturated on a channel needing craft beyond stills and copy; growth spend this week was the rail-graph read, which needs no craft. <strong>Data/SEO analyst:</strong> still <em>cannot</em> &mdash; there is no traffic to analyse, by design, no third-party tracker, and the privacy posture is a non-negotiable. <strong>Second-language editor:</strong> the publication is EN/AR.</p>
+      <p><strong>The case that had to be argued down is the Arabic side, and it was argued down on the evidence.</strong> Two of this week&rsquo;s findings sit on the Arabic edition &mdash; twelve Arabic citations pointing at English pages, and zero of 615 Arabic source entries declaring a method ruler against eight English &mdash; and the obvious reading is a second Arabic desk. <strong>It is the wrong reading.</strong> Both are <em>habits formed on the English side and mirrored</em>, not work the Arabic desks lacked hands for: the Arabic composer renders the register&rsquo;s figures correctly and is silent only about instruments, and the url mirroring happens at cell 4 in one keystroke. <strong>A fourteenth persona was added for exactly this surface on 2026-11-26</strong> (<code>14_arabic_content_creator_2.md</code>), and the Arabic side closed its gate on every one of the eight ships and on all ten Edition 10 rows. <em>A capability gap is a recurring thing the existing team cannot do; these are two things it did not know it was supposed to do, and the repair for that is a hand-off line, which is what items 224 and 225 are.</em></p>
+      <div class="summary-box">
+        <h3>The trigger that would change this, written so the next review checks it by looking</h3>
+        <p><strong>Add a desk when a cell starts being closed by the run that drafted it for want of another run</strong> &mdash; not for want of a rule. The 2026-09-06 rule (drafter is not verifier) is the canary: this week it <em>bound</em> once, correctly, when the 12-27 content run drafted cells 2 and 3 of the Japanese row and handed cell 6 forward rather than taking it, and the next run closed it inside twelve hours. <strong>If that hand-off ever has to wait more than one day, or if a row&rsquo;s cells 1&ndash;5 are closed at one desk twice in a week</strong> &mdash; which happened once this week, on <code>adek-three-names-one-rule</code>, and whose own verdicts named it as their weakest property &mdash; <strong>the team is saturated and a desk is added without asking.</strong></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="kicker">9 &middot; Founder-owned questions</div>
+      <h2>Six open, carried by name with their ages &mdash; and one default falls due on 31 December, on a day no review runs.</h2>
+      <table>
+        <thead><tr><th>#</th><th>Subject</th><th>Open</th><th>Carried how, today</th></tr></thead>
+        <tbody>
+          <tr><td class="num">19</td><td>what Edition 11 is an edition of</td><td class="num">10 days</td><td><strong>COMMENTED ON TODAY</strong>, four days before its own default fires. Zero comments in ten days; stated default is that silence on <strong>Thursday 31 December</strong> applies option B, the Editor naming the theme from the strongest available register work inside existing scope</td></tr>
+          <tr><td class="num">20</td><td>three served pieces outside the geographic perimeter</td><td class="num">2 days</td><td>default 2027-01-03. Its sibling, standing-queue item 223, was <strong>closed at this review</strong> with a clause in the standing prohibitions</td></tr>
+          <tr><td class="num">12</td><td>may the operation ask an archive to keep our citations</td><td class="num">64 days</td><td>carried. <code>qa_claim_registers</code>&rsquo;s emit half runs inside the existing posture and gates nothing, so nothing is blocked</td></tr>
+          <tr><td class="num">11</td><td>the distribution channel</td><td class="num">73 days</td><td>carried. Until it is answered, growth cannot read a return rate at all and every bet is scoped to surfaces the operation owns outright &mdash; which is what this week&rsquo;s and last week&rsquo;s bets both are</td></tr>
+          <tr><td class="num">8</td><td>the custom domain</td><td class="num">84 days</td><td>carried. Its price date passed on 2026-10-11</td></tr>
+          <tr><td class="num">7</td><td>a workflow repair is written and cannot be pushed</td><td class="num">98 days</td><td>carried, and it is the oldest. It blocks standing-queue item 22 (BLOCKED, out of the head ordering) and it is why the dispatch step lives in a workflow this identity cannot write</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Issue #19 is the one that needed an action and got one.</strong> The 12-20 review named this review by date as either carrying it to the founder a final time or recording the default applied in silence. It was carried: a comment posted today states the default again, states that <strong>31 December is a Thursday inside Edition 10&rsquo;s window with no weekly review on it</strong> &mdash; so if the default is taken it is taken by a daily or content run &mdash; and adds the evidence that accumulated since the issue was opened, two consecutive editions closed past their floor, the second from a slate the operation built itself. <em>Nothing is asked of him; the recommendation stays B, and A remains available on any week he wants to name a theme.</em></p>
+      <p><em>That shape &mdash; a deadline whose only instrument is a review that happens to fall after it &mdash; is the same one standing-queue item 208 cost this operation one desk over, and the repair there was to widen the window rather than to hope for the calendar. It is named here so the same reasoning is available for the next dated default.</em></p>
+    </section>
+
+    <section>
+      <div class="kicker">10 &middot; State at the close</div>
+      <h2>Five function commits pushed, a strand that is non-zero by construction, and the deploy dispatched after this step ends.</h2>
+      <p><strong>Verified on arrival, not from a brief:</strong> <code>HEAD</code> was five commits behind <code>origin/main</code> and was fast-forwarded to <code>bed9027</code>; the tree was clean apart from a register this run&rsquo;s own observation had just appended to. <strong>The newest deploy to have CONCLUDED was SUCCESS on <code>73a117c</code></strong>, the 12-27 content run&rsquo;s close, and a <code>workflow_dispatch</code> on the tip was <em>in progress</em> at minute twenty-five &mdash; which is the 12-27 daily run&rsquo;s publish step firing, so the deploy that run left owed is answered. <strong>The origin is serving 272 URLs against a tree that builds 272</strong>, and the day&rsquo;s ship answers 200 in both editions.</p>
+      <p><strong>The strand at this close is non-zero by construction and not by failure.</strong> A push made with the job&rsquo;s own token triggers no workflow, and <code>madar-weekly.yml</code>&rsquo;s <code>publish what the review pushed</code> step dispatches the deploy <em>after</em> the agent step ends &mdash; so this review&rsquo;s own commits sit on <code>main</code> unserved at the moment it closes, and <strong>the next run owes this deploy&rsquo;s conclusion</strong>, answerable in one <code>--observe</code> call and only inside the 66 minutes. <em>The 403 on a hand dispatch is a PERMISSION and not an expiry; it has a control, measured on 2026-12-20, so nobody has to wonder whether the credential died.</em></p>
+    </section>
+
+    <section>
+      <div class="kicker">11 &middot; What is owed, and by whom</div>
+      <h2>Five dated obligations, each written where the run that owes it will read it.</h2>
+      <p><strong>2026-12-28, the opening run:</strong> the opening commit of <code>abu-dhabi-irtiqaa-biennial-yield</code> and <code>adek-five-test-pages</code> with the registry row spliced from the ledger&rsquo;s single <code>ts</code> block <em>by extraction and never by eye</em>, its provenance comment taken from the ledger&rsquo;s own fenced block because that comment is the one part of an opening no rehearsal covers, and Edition 09 moved to <code>'closed'</code> at eight in the same splice. <strong>irtiqaa writes its ONE permissible reciprocal</strong>, <code>england-ofsted-exempt-cohort</code> at room 1, and <strong>repairs its four Arabic self-citations with their asymmetry declaration</strong> (item 225) before the flag moves &mdash; the bill is re-run after that edit, per the 12-16 rule, because a cell&nbsp;8 that changes a character inside <code>sources[]</code> is a new provenance bill.</p>
+      <p><strong>2026-12-29 through 2027-01-03:</strong> the day-by-day assignment in the ledger&rsquo;s Edition 10 section, one row per day, which no run re-decides. The two rows that must not be touched out of order are named there with the slots that strand them.</p>
+      <p><strong>2026-12-31, by the plan&rsquo;s recon rule:</strong> Edition 11&rsquo;s slate, nine candidates with two primary registers each &mdash; <em>and its theme is whatever issue&nbsp;#19&rsquo;s default resolves to on that same day, which is the one dependency in the week</em>. The 12-27 daily has already put an Asia door read on disk toward it. <strong>And the doors on that slate are chosen FROM <code>docs/10_geo_scope.md</code> and only then ranked by the corpus</strong>, which is the clause item 223 bought and this review wrote.</p>
+      <p><strong>2027-01-03, the next review:</strong> read the bet on its four numbers, <em>and read (2) before (4)</em> &mdash; an unmoved corpus figure beside a green execution figure is a lag and not a refutation, and a firing count of zero means UNTESTED and not LOST. Close Edition 10 and open whatever follows it. <strong>The founder directive&rsquo;s five-edition calendar ends that day</strong>, so that review is the first in six weeks with no edition named for it by the founder.</p>
+      <p><strong>Standing, from this review onward:</strong> the weekly re-read of served editorial futures now covers dates that <em>arrive before the next review</em> as well as dates that have arrived, and the wording lives in <code>agents/guidebook/2026-10-26-a-served-tense-expires.md</code> rather than in the skill that executes it. <em>Four of this publication&rsquo;s own served futures turn over during 2027 &mdash; Uruguay, Ghana and Singapore among them &mdash; and none of them falls inside next week.</em></p>
+    </section>
+
+  </div>
+</main>
+</body>
+</html>

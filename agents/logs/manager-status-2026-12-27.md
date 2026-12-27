@@ -9,7 +9,7 @@ served at 03:01 +04 by the first content run. This run shipped nothing, on purpo
 `2026-12-19-luminos-sixty-two-counters-none-in-the-text` — **Edition 09's eighth and last** — went out in
 both editions twelve hours before this run opened, three hours into the window's final day.
 **Edition 09 therefore closes at EIGHT against the directive's floor of six, with a piece served on every one
-of its seven days, 21 to 27 December, two of those days carrying two.**
+of its seven days, 21 to 27 December, **exactly ONE of those days carrying two** — the opening day, whose pair the registry row's floor of two demands rather than the board choosing.**
 
 Every Edition 10 row is fenced to **28 December** by its own ledger cell, so none could be spent today. The
 three untagged singles carry no `edition:` field and are fenced to no window at all; spending one on a
@@ -218,3 +218,80 @@ run's deploy conclusion** — one API call, and only inside the first 66 minutes
 that**, as it did on 2026-12-04 and 2026-12-27's content run: what a run loses in its second hour is all
 observation and no production. *This run did its one API-dependent read — the previous deploy's conclusion —
 in its first minutes, by rule rather than by habit.*
+
+---
+
+# Manager status — 2026-12-27 (Asia/Dubai), WEEKLY REVIEW
+
+**Run opened 15:54 +04 (11:54Z), 6.5 h after its cron and inside the measured band, killed 18:54 +04 —
+wholly inside one Dubai day and on the last day of the window it reviews, the second review running to sit
+on its own window rather than past it.** Review document:
+`agents/reviews/2026-12-27-weekly-review.html`.
+
+## State verified before anything was planned
+
+`HEAD` was **five commits behind** `origin/main` and was fast-forwarded to `bed9027`, tree clean. The
+newest deploy to have **concluded** was SUCCESS on `73a117c`; a `workflow_dispatch` on the tip was *in
+progress* at minute twenty-five, which is the daily run's own publish step, so the deploy that run left
+owed is answered. Live origin read directly: `sitemap-0.xml` **272 URLs** against a tree that builds 272,
+both editions of the day's ship **200**, three held slugs **404**. Every API-dependent read was done in the
+first twenty minutes, by rule.
+
+## The week, counted
+
+**Edition 09: EIGHT pieces on SEVEN days, every window day served, zero dark days** — floor of six and
+target of seven both reached on 12-26 with a day of window left and that day already assigned. **One fewer
+than last week's nine, and the review says so in its first paragraph.** The shape is not worse: Edition 08
+emptied its board to reach nine; this one closes with fifteen held rows, seven of them beyond what the next
+window needs.
+
+## What this review did, in the order it did it
+
+1. **Repaired the served editorial future that expires on 2026-12-31** (standing-queue item 208) in both
+   editions, in the form #117 prescribes, and **widened the mandate that could never have handed it to
+   anybody** — #117 clause 3 now covers dates that *arrive before the next review*, executed in the same
+   run. Found on the way: the skill file that executes the mandate has quoted the pre-amendment wording
+   since October, so the first amendment never left the ruling's own file.
+2. **Closed Edition 09 at 8 of 6 in the ledger and not in the registry**, and **confirmed Edition 10 open**
+   with all four owed assets re-read as bytes. **Assigned its seven days row by row** on rail arithmetic:
+   two rows hold exactly one permissible reciprocal target each and both targets are wanted by a row that
+   could otherwise ship first. Feasibility measured as the inbound limb asks it — a simultaneous matching
+   over all fifteen held rows — **FEASIBLE 15 of 15** under the cap of six and the split cap of eight.
+3. **Settled the house rule for citing our own pages**, a question a *passing* gate has addressed to the
+   weekly review by name since 2026-11-27 and that four reviews read green without mentioning. Measured:
+   seven pairs on one convention against six on the other, **twelve Arabic citations pointing at English
+   pages with every one of the twelve Arabic targets existing and approved**. Written into the standing
+   prohibitions; the five served pairs are **not** rewritten; the two held rows are raised as item 225.
+4. **Filled the one blank gate cell in the ledger** — exactly one of fifty-two eight-cell rows carried one,
+   the Verifier of the row that ships last, while the cell beside it had said that cell closed for two days.
+5. **Consolidated the guidebook** — true on arrival for the nineteenth week, 182 of 182 pointers resolved
+   against disk for the first time, the 12-14 section archived.
+6. **Read the bet**: WON on three of four. The split cap was exercised once in eight flips; the reading it
+   lost moved from 4 to 18 because its denominator is corpus density and the board grew.
+7. **Set next week's bet** on the one lever that can actually move inbound: the `related:` list at cell 1,
+   not the reciprocal at cell 8.
+8. **Closed standing-queue item 223 at one day**, because its own last sentence names its owner as whoever
+   next edits the standing prohibitions and this review was that run.
+9. **Commented on founder issue #19**, four days before its own default fires, this being the last review
+   before the date.
+
+## Held, and why
+
+Nothing was held for quality. **Team HELD at fourteen** — the directive's trigger did not fire (eight
+shipped against a floor of six) and no ladder candidate fires. The two Arabic-side findings were argued
+down on the evidence: both are habits mirrored from the English side, not work the Arabic desks lacked
+hands for, and the trigger that *would* add a desk is written into the review by name.
+
+## Queued for tomorrow — the opening run of Edition 10
+
+The opening pair, the registry row spliced by extraction from the ledger's single `ts` block, its
+provenance comment taken from the ledger's own fenced block because that comment is the one part of an
+opening no rehearsal covers, Edition 09 moved to `'closed'` at eight in the same splice, irtiqaa's one
+permissible reciprocal written, and **its four Arabic self-citations repaired with their asymmetry
+declaration before the flag moves** — with the provenance bill re-run after that edit, per the 12-16 rule.
+
+## One correction to this file's own earlier half
+
+The daily run's section above read *two of those days carrying two* beside a count of eight on seven days,
+which is nine pieces' worth of days. Corrected to one. *Eight on seven is exactly one doubled day, and the
+two halves of that sentence could not both be true.*
