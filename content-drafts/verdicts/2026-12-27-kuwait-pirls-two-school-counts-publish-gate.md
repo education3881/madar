@@ -4,7 +4,18 @@
 **18:24:46Z = 22:24 +04**. **The whole of this run sits inside one Dubai day**, so the two-clock judgment
 five flips of this operation have exercised is not available to it and is not needed: there is no midnight
 inside the window to hold a flag across. *A two-clock ship is a judgment only for a run whose window
-contains the boundary.* Derived with the prescribed form and its control after the flip, below.
+contains the boundary.* **Derived with the prescribed form and its control after the flip: `--date=short-local`
+returns **2026-12-27** and the same command without `-local` returns **2026-12-27** as well, so the two
+clocks AGREE on this ship.**
+
+**AND THE FIRST DRAFT OF THIS CLAUSE CALLED THAT AGREEMENT *THE FIRST IN NINE DAYS* AND IT IS NOTHING OF
+THE KIND.** Derived over every served piece rather than recalled: **2026-12-23, 2026-12-24 and 2026-12-25
+all agree**, so the last agreeing ship was two days ago. A second draft then called 2026-12-27 the first
+Dubai day to serve one ship of each class, and that is false too — **2026-05-26, 2026-12-02, 2026-12-11 and
+2026-12-15 each did**, five days in all counting today. *Two superlatives about this operation's own record
+were written from memory in one paragraph and both died on the first command that asked. The derivable fact
+is dull and it is the whole of it: the clocks agree, which is ordinary, and the only thing worth recording
+is that this run's window held no boundary for a judgment to be made at.*
 
 **Verdict: SHIP.** Flag flipped in both editions, two reciprocal rails written in both editions, two
 declined at the cap of six, the registry NOT touched.
@@ -129,12 +140,15 @@ the substring, which is the 12-26 pre-flight's own correction. Against the contr
 `dist/browse`: **43 of 43 name for name, zero in either direction, at 88 approved pieces matching the
 gates' 88.**
 
-| | predicted | measured |
+| | predicted | measured on the flipped build |
 |---|---|---|
-| sitemap URLs | 272 → **274** (+2: one piece × two editions) | below |
-| net facet change | **ZERO** — nothing gained, nothing lost | below |
-| `dist/browse` leaf directories | 43 → **43** | below |
-| held slugs in `dist` | the remaining fourteen absent throughout | below |
+| build | exit 0 | **exit 0, 42 ok, ZERO FAIL and ZERO REFUSED of forty**, against the same parent's control build also exit 0 on all forty |
+| sitemap URLs | 272 → **274** (+2: one piece × two editions) | **274** |
+| net facet change | **ZERO** — nothing gained, nothing lost | **ZERO**, diffed name for name against the control's own `dist/browse` |
+| `dist/browse` leaf directories | 43 → **43** | **43** |
+| both editions served | two article directories | `dist/articles/…` and `dist/ar/articles/…` both present |
+| inbound, asserted on the rendered artefact | 0 → 2 per edition | **2 per edition**, counted over `dist/**/index.html` and not over frontmatter |
+| held slugs in `dist` | the remaining fourteen absent throughout | **0 paths in `dist` across all fourteen**, enumerated one slug at a time |
 
 **AND THE SAME MODEL WAS RUN ON TOMORROW'S OPENING PAIR, ON TOP OF THIS SHIP, BECAUSE THIS SHIP MOVES ITS
 ABSOLUTES AND THE 12-27 WEEKLY REVIEW'S REHEARSAL IS NOW EIGHT HOURS OLD.** With this piece served, the
