@@ -430,7 +430,49 @@ Read on every run, in this order:
    rather than easing it. Two candidates anchored, SEVEN still owed, nothing blocked by a door.** The one other row, `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (cells 1 and 2 filled,
    **SIX unfilled**, cell 3 attempted and RETURNED WITH NOTES on 2026-11-25 — the Editor's independent
    re-run confirmed **24 of 25** quoted spans against a hand-off reading 25 of 25, which is ruling #159), is
-   **PARKED to Edition 10** by the same directive and costs no run time until 28 December. So **the last piece to ship is
+   **PARKED to Edition 10** by the same directive — *and that park ENDED: its four repairs were applied
+   2026-12-22, cells 4 to 7 closed 12-22 and 12-23 across three desks, and it SHIPPED 2026-12-28 as Edition
+   10's FIRST piece, which is the founder directive's own instruction for this row executed to the letter.
+   The parenthesis above is correct as the record of 2026-11-25 and is not a statement about today.* So
+   **the last pieces to ship are `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` AND
+   `2026-12-16-adek-five-test-pages` on 2026-12-28** — **EDITION 10's FIRST AND SECOND, served in ONE
+   COMMIT with the registry row, which the row's floor of TWO demands rather than the board choosing, and
+   with EDITION 09 MOVED TO THE CLOSED STATE IN THE SAME SPLICE at eight pieces against a floor of six and
+   all seven of its days served, both numbers re-derived off the corpus at that commit** — flipped at
+   `a11fc0f` by the FIRST CONTENT RUN of the Dubai day, which opened **2026-12-27 23:15:51Z = 03:15:51
+   +04** and is killed 06:15 +04, so it sits WHOLLY INSIDE ONE DUBAI DAY and **executed the 2026-12-27
+   review's assignment rather than re-deciding it**, re-measuring every operand of it from disk first.
+   Derived with the prescribed form and its control: `TZ=Asia/Dubai … --date=short-local` returns
+   **2026-12-28** for all four files and the same command without `-local` returns **2026-12-27**, so this
+   is **THE NINETEENTH TWO-CLOCK SHIP — AND THE TALLY WAS DERIVED AT THAT GATE RATHER THAN INHERITED, WHICH
+   FOUND THE NUMBER THIS PARAGRAPH HAS CARRIED SINCE 2026-12-09 TO BE ONE SHORT.** Grouped by the flip
+   COMMIT rather than by the file, because a commit serving two pieces is one ship, there are **eighteen**
+   before this one against the seventeen named below, and the uncounted one is **`1e36d7c`, Edition 07's
+   own opening pair on 2026-12-08** — landed **02:07:24 +04 = 2026-12-07 22:07:24Z**. Every artefact
+   records that pair as *BOTH on 2026-12-08* and the floor of two as its reason, and **not one of them
+   noticed that its two clocks named two days.** *(A nineteenth candidate was found and REJECTED:
+   `b3b4041`, `Madār v0.1 — initial publish`, which answers `git log -S'approved: true'` for exactly one
+   file because the founding import introduced the whole corpus at once. **A derivation over a corpus
+   returns the instrument's own artefacts as well as the subject's** — #163's family read in the direction
+   that INFLATES a count rather than hiding one.)* *An ordinal is not a measurement until somebody counts
+   the population; a running tally kept in prose is maintained by whoever happens to look, and this one is
+   derivable in one command.* **Zero FAIL and zero REFUSED of forty on the FIRST flipped build with the
+   control green on all forty on the same parent, sitemap 274 → 278 at exactly the +4 derived from
+   `taxonomy.ts`'s own facet bars before any sitemap was read, `dist/browse` 43 → 43 at the derived net
+   facet change of ZERO, all thirteen remaining held slugs absent from `dist` throughout, and all three
+   flip-sensitive bills free at 605 and 469 — the two figures the 12-27 second content run predicted for
+   this commit, to the digit — with ZERO provenance rows hand-written.** THREE reciprocal rails written in
+   both editions against the assignment's two, each asserted to have changed both rendered twins of its
+   target, and FIVE declined with the reason written down; **the third rail is the one the review reserved
+   *for whoever needs it*, spent after a re-count from disk found that NOBODY does** — *a decline with room
+   is a payment, and a payment with no payee is only a cost.* Gate:
+   `content-drafts/verdicts/2026-12-28-edition-10-opening-publish-gate.md`.
+   **AND THIS CLAUSE WAS ALREADY STALE BY ONE SHIP WHEN THIS RUN READ IT**, because
+   `2026-12-26-kuwait-pirls-two-school-counts` shipped as an untagged single later on 2026-12-27 and the
+   clause still named the morning's Luminos flip. *The rule below owes two facts about the past precisely
+   so that it cannot go stale at the speed of the work, and a second ship on the same day is the cheapest
+   way there is to make it stale anyway.*
+   **THE SUPERSEDED READING FOLLOWS AND IS CORRECT AS HISTORY.** It read: the last piece to ship is
    `2026-12-19-luminos-sixty-two-counters-none-in-the-text` on 2026-12-27** — **EDITION 09's EIGHTH AND
    LAST, SERVING THE WINDOW'S FINAL DAY SO THAT ALL SEVEN OF ITS DAYS ARE SERVED AND THE EDITION CLOSES AT
    EIGHT AGAINST A FLOOR OF SIX** — flipped at `2fc8820` by the FIRST CONTENT RUN of the Dubai day, which
