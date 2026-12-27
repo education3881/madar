@@ -2961,6 +2961,50 @@ non-empty, so a wrong sentence in it can outlive every repair made to the prose 
 whole board as a feasibility problem (14 of 14 payable in any flip order, slack 38), and the page-cost
 arithmetic in the section below. Those are the other two of the three bills, and both are already on file.
 
+### EDITION 10's OPENING COMMIT IS REHEARSED AND GREEN, AND IT LEAVES ONE NAMED CASUALTY — 2026-12-27 BY THE FIRST CONTENT RUN, THE DAY BEFORE THE WINDOW
+
+`content-drafts/recon/2026-12-27-ed10-opening-pre-flight.md`. **Rehearsed on a detached worktree because
+this run had no cell it was allowed to take**: all fifteen held rows stand at 7 of 8 owing only their flags,
+and the sixteenth reached 6 of 8 in this run with its one remaining cell — the Verifier — **barred by the
+2026-09-06 rule**, the day's floor having been met at 03:0x. **Exit 0, zero FAIL and zero REFUSED of forty on
+the FIRST build**, with `qa_composition` and `qa_selector_coverage` — the two gates that specifically
+constrain an opening — CLEAN by name, sitemap **272 to 276** at facet delta zero and `dist/browse` 43 to 43.
+*The Edition 09 opening needed two builds and this rehearsal needed one, because it rehearsed the PAPERWORK
+and not only the flip.* **It rehearses the MECHANISM AND NAMES NO PAIR:** which two pieces open is tomorrow's
+run's call, and the floor of two is the registry row's property rather than the board's choice —
+`qa_selector_coverage` limb 1 reds on an open edition holding exactly one approved piece and limb 2 on one
+holding none.
+
+**THE OPERATIONALLY URGENT FINDING IS A RAIL CAP WITH A NAME ON IT:
+`2026-11-22-abu-dhabi-irtiqaa-biennial-yield` HAS ZERO MARGIN.** Three of its four rail targets sit at the
+cap of six — `2026-10-23-bahrain-bqa-five-cycles`, `2026-05-26-bahrain-bqa-public-grades` and
+`2026-06-20-oman-school-performance-ratings`, all at room 0 — and **exactly ONE can be written back**,
+`2026-11-12-england-ofsted-exempt-cohort` at room 1. **Any run that spends that one slot before this row
+flips strands it**, because `qa_body_links`'s inbound limb reds at the FLIP and nothing warns beforehand —
+and this is the FOUNDER-ASSIGNED row parked into this edition, so it is not one the board can quietly drop.
+*The standing sentence about a rail cap being a property of the board on the day, with a name attached.*
+`2026-12-16-abu-dhabi-nursery-seats-two-announcements`, by contrast, holds four permissible targets.
+
+**AND TWO FIELDS OF THE REGISTRY ROW ARE NOT CHOICES:** `public/covers/edition-10.svg` already exists,
+drawn before the row that describes it, and `qa_composition` limb 2 asserts every inlined cover's kicker fill
+equals its registry colour — so **the hex in that drawing decides the hex in the registry and a prettier one
+reds the build.** Both were read off the drawing and the rehearsed build then reported *20 cover kickers each
+printing its own registry accent*, which is the derivation confirmed by the gate rather than by the desk.
+*An asset drawn before the record that describes it is not an illustration of that record; for one field it
+is its source.* **The 2026-12-21 comment defect does not recur because the provenance comment spells every
+ordinal IN WORDS and says so in its own last lines** — checked with the gate's own two patterns, ten numbers
+against ten colours, paired.
+
+**AND THE CROSS-YEAR EXPOSURE IS ALREADY CLOSED, CHECKED RATHER THAN ASSUMED.** This is the first edition in
+this publication's history whose window crosses a year. The footer year was a build-clock read until
+2026-10-27 — the one claim that agrees with itself across any two builds, so on 1 January every page would
+silently carry a wrong one with nothing going red — and the repair holds: the year derives from the newest
+commit touching an approved file or the chrome, and `qa_emitted_dates` limb 5 asserts no file under
+`web/src` reads the clock at all against an empty exemption list. **So the year moves when a 2027 commit
+lands, deterministically, and this edition needs no action for it.** *Recorded as a negative finding on
+purpose: "nothing to do here" is worth something only when somebody checked, and the next run to think about
+this window should not have to re-derive it.*
+
 ### EDITION 10's SEVEN DAYS ARE ASSIGNED, ITS WHOLE PAGE COST IS DERIVED AND ITS RAIL ARITHMETIC IS PROVED FEASIBLE — 2026-12-24 BY THE FIRST CONTENT RUN, FOUR DAYS BEFORE THE WINDOW
 
 **The 12-20 sum did the day ARITHMETIC and never wrote the ASSIGNMENT. Edition 09's assignment has now been
