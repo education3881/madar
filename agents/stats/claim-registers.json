@@ -978,6 +978,17 @@
    "state": "ours-git-archived"
   },
   {
+   "url": "https://education3881.github.io/madar/articles/2026-05-25-bo-teacher-chalk/",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+   ],
+   "observed": "2026-12-27",
+   "archived": null,
+   "archive_note": "archive error: timeout",
+   "state": "ours-git-archived"
+  },
+  {
    "url": "https://education3881.github.io/madar/articles/2026-05-26-bahrain-bqa-public-grades/",
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:en",
@@ -1119,6 +1130,17 @@
    "archive_note": "no snapshot",
    "origin": 404,
    "origin_note": "GET",
+   "state": "ours-git-archived"
+  },
+  {
+   "url": "https://education3881.github.io/madar/articles/2026-12-12-sierra-leone-eight-counters-no-year/",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+   ],
+   "observed": "2026-12-27",
+   "archived": null,
+   "archive_note": "HTTPError",
    "state": "ours-git-archived"
   },
   {
@@ -1273,7 +1295,7 @@
     "2026-07-07-syria-certificate-recognition:en",
     "2026-07-07-syria-certificate-recognition:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "archived": true,
    "snapshot": "2025-12-12",
    "archive_note": "200",
@@ -1297,7 +1319,7 @@
     "2026-07-07-ukraine-wartime-schooling:en",
     "2026-07-07-ukraine-wartime-schooling:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "archived": true,
    "snapshot": "2025-08-28",
    "archive_note": "200",
@@ -2016,7 +2038,9 @@
    "url": "https://mbsse.gov.sl/",
    "pieces": [
     "2026-12-12-sierra-leone-eight-counters-no-year:en",
-    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
    ],
    "observed": "2026-12-14",
    "archived": true,
@@ -2025,16 +2049,55 @@
    "state": "archived"
   },
   {
+   "url": "https://mbsse.gov.sl/europe-union/",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+   ],
+   "observed": "2026-12-27",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 404,
+   "origin_note": "GET",
+   "state": "GONE"
+  },
+  {
    "url": "https://mbsse.gov.sl/fqse/",
    "pieces": [
     "2026-05-25-bo-teacher-chalk:en",
-    "2026-05-25-bo-teacher-chalk:ar"
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-05-25-bo-teacher-chalk:ar",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
    ],
    "observed": "2026-12-27",
    "archived": true,
    "snapshot": "2026-09-26",
    "archive_note": "200",
    "state": "archived"
+  },
+  {
+   "url": "https://mbsse.gov.sl/npse-analysis/",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+   ],
+   "observed": "2026-12-27",
+   "archived": null,
+   "archive_note": "HTTPError",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://mbsse.gov.sl/page-sitemap1.xml",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+   ],
+   "observed": "2026-12-27",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
   },
   {
    "url": "https://mbsse.gov.sl/policies/",
@@ -2047,6 +2110,19 @@
    "snapshot": "2026-05-21",
    "archive_note": "200",
    "state": "archived"
+  },
+  {
+   "url": "https://mbsse.gov.sl/sitemap.xml",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+   ],
+   "observed": "2026-12-27",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
   },
   {
    "url": "https://mbsse.gov.sl/wp-content/uploads/2021/04/Radical-Inclusion-Policy.pdf",
@@ -2151,7 +2227,7 @@
     "2026-07-06-morocco-ecoles-pionnieres:en",
     "2026-07-06-morocco-ecoles-pionnieres:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "archived": true,
    "snapshot": "2026-07-03",
    "archive_note": "200",
@@ -2337,7 +2413,7 @@
     "2026-07-07-ukraine-wartime-schooling:en",
     "2026-07-07-ukraine-wartime-schooling:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "archived": true,
    "snapshot": "2025-06-03",
    "archive_note": "200",
@@ -2387,7 +2463,7 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "archived": true,
    "snapshot": "2026-03-22",
    "archive_note": "200",
@@ -2399,7 +2475,7 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "archived": true,
    "snapshot": "2026-01-06",
    "archive_note": "200",
@@ -2411,7 +2487,7 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "archived": true,
    "snapshot": "2026-01-05",
    "archive_note": "200",
@@ -2423,7 +2499,7 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "archived": true,
    "snapshot": "2026-01-03",
    "archive_note": "200",
@@ -2435,7 +2511,7 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "archived": true,
    "snapshot": "2026-01-07",
    "archive_note": "200",
@@ -2447,7 +2523,7 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -3291,6 +3367,19 @@
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
    "observed": "2026-11-27",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "cited-as-archive"
+  },
+  {
+   "url": "https://web.archive.org/web/20260911204346id_/https://mbsse.gov.sl/fqse/",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+   ],
+   "observed": "2026-12-27",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -6605,7 +6694,9 @@
    "url": "https://www.moe.edu.kw/News/AllNews",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-03",
    "archived": true,
@@ -6654,7 +6745,9 @@
    "url": "https://www.moe.edu.kw/Pages/pirls",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-03",
    "archived": true,

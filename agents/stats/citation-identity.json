@@ -3999,6 +3999,108 @@
    "state": "dead"
   },
   {
+   "url": "https://education3881.github.io/madar/articles/2026-05-25-bo-teacher-chalk/",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+   ],
+   "observed": "2026-12-27",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:7880",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "The teacher in Bo who still uses last term's chalk",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "names TWO html pages on this register -",
+     "verdict": "absent"
+    },
+    {
+     "token": "Free Quality School Education (FQSE) - programme description and goals",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "agents/stats/citation-identity.json",
+     "verdict": "absent"
+    },
+    {
+     "token": "agents/stats/claim-registers.json",
+     "verdict": "absent"
+    },
+    {
+     "token": "{\\\"url\\\": \\\"https://mbsse.gov.sl/fqse/\\\"",
+     "verdict": "absent"
+    },
+    {
+     "token": "\\\"observed\\\": \\\"2026-11-26\\\", \\\"archived\\\": true, \\\"snapshot\\\": \\\"2026-09-26\\\", \\\"archive_note\\\": \\\"200\\\", \\\"state\\\": \\\"",
+     "verdict": "absent"
+    },
+    {
+     "token": "\\\"snapshot\\\": \\\"2026-05-21\\\"",
+     "verdict": "absent"
+    },
+    {
+     "token": "MODIFIER RATHER THAN TRUSTED: capture 20260926053021 of",
+     "verdict": "absent"
+    },
+    {
+     "token": "Policies &#8211; MBSSE",
+     "verdict": "absent"
+    },
+    {
+     "token": "https://mbsse.gov.sl/fqse/",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "}' and, for '/policies/', the same shape with '",
+     "verdict": "absent"
+    },
+    {
+     "token": "المعلّم في بو الذي ما زال يستعمل طباشيرَ الفصلِ الماضي",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "وصفَ برنامجِ التعليمِ المدرسيِّ المجّانيِّ الجيّدِ وأهدافَه",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "}`، ولـ`/policies/` الشكلَ نفسَه بـ`",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://education3881.github.io/madar/articles/2026-05-26-bahrain-bqa-public-grades/",
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:en",
@@ -4358,6 +4460,54 @@
    "note": "HTTPError",
    "ctype": "",
    "state": "dead"
+  },
+  {
+   "url": "https://education3881.github.io/madar/articles/2026-12-12-sierra-leone-eight-counters-no-year/",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+   ],
+   "observed": "2026-12-27",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:20125",
+   "forms_read": [
+    "h1",
+    "headline",
+    "og:title",
+    "slug",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "Eight numbers with no year, and fourteen documents dated twice",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title",
+      "headline"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "examination-entries",
+     "verdict": "absent"
+    },
+    {
+     "token": "teacher-payroll",
+     "verdict": "absent"
+    },
+    {
+     "token": "ثمانيةُ أرقامٍ بلا سنة، وأربعَ عشرةَ وثيقةً مؤرَّخةً مرّتَين",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://educationaboveall.org/",
@@ -6691,9 +6841,10 @@
    "url": "https://mbsse.gov.sl/",
    "pieces": [
     "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
     "2026-12-12-sierra-leone-eight-counters-no-year:ar"
    ],
-   "observed": "2026-12-14",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -6834,17 +6985,32 @@
     {
      "token": "1,400 characters",
      "verdict": "absent"
+    },
+    {
+     "token": "/directorate-of-inspectorate/",
+     "verdict": "absent"
     }
    ],
    "state": "partial"
   },
   {
+   "url": "https://mbsse.gov.sl/europe-union/",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en"
+   ],
+   "observed": "2026-12-27",
+   "status": 404,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "dead"
+  },
+  {
    "url": "https://mbsse.gov.sl/fqse/",
    "pieces": [
-    "2026-05-25-bo-teacher-chalk:en",
-    "2026-05-25-bo-teacher-chalk:ar"
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
    ],
-   "observed": "2026-12-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html",
@@ -6856,7 +7022,131 @@
    ],
    "tokens": [
     {
-     "token": "https://web.archive.org/web/20260711174617id_/https://mbsse.gov.sl/fqse/",
+     "token": "b6e853f9121359dd24b011f1f762393978d124ecbd0120f5107be85d9e92c6fa",
+     "verdict": "absent"
+    },
+    {
+     "token": "<link rel=\\\"canonical\\\" href=\\\"https://mbsse.gov.sl/fqse/\\\">",
+     "verdict": "absent"
+    },
+    {
+     "token": "<meta name=\\\"geo.region\\\" content=\\\"ID\\\">",
+     "verdict": "absent"
+    },
+    {
+     "token": "https://mbsse.gov.sl/fqse/",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
+  },
+  {
+   "url": "https://mbsse.gov.sl/npse-analysis/",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en"
+   ],
+   "observed": "2026-12-27",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:4182",
+   "forms_read": [
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "/npse-analysis/",
+     "verdict": "absent"
+    },
+    {
+     "token": "Friday 23rd July 2021",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Friday 28th May 2021",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "NPSE - National Primary School Examination 2021",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "NPSE - National Primary School Examination 2019",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "The 2021 National Primary School Examination (NPSE) results were released by the West African Examination Council (WAEC)",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Examination Council",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Examinations Council",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
+  },
+  {
+   "url": "https://mbsse.gov.sl/page-sitemap1.xml",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+   ],
+   "observed": "2026-12-27",
+   "status": 200,
+   "note": "",
+   "ctype": "application/xml; charset=utf-8",
+   "written_in": "latin:4081",
+   "forms_read": [
+    "slug"
+   ],
+   "tokens": [
+    {
+     "token": "page-sitemap1.xml",
+     "verdict": "absent"
+    },
+    {
+     "token": "elements, counted on the element and not on a string: 64",
+     "verdict": "absent"
+    },
+    {
+     "token": "elements, each holding exactly one",
+     "verdict": "absent"
+    },
+    {
+     "token": "XML or text declaration not at start of entity",
+     "verdict": "absent"
+    },
+    {
+     "token": "s first reading returned. The raw string",
      "verdict": "absent"
     }
    ],
@@ -6885,6 +7175,73 @@
     }
    ],
    "state": "absent"
+  },
+  {
+   "url": "https://mbsse.gov.sl/sitemap.xml",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en"
+   ],
+   "observed": "2026-12-27",
+   "status": 200,
+   "note": "",
+   "ctype": "application/xml",
+   "written_in": "latin:2388",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "Created with IncludeHelp XML Sitemap Generator",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "the WordPress sitemap index at",
+     "verdict": "absent"
+    },
+    {
+     "token": "post-sitemap1.xml",
+     "verdict": "absent"
+    },
+    {
+     "token": "<lastmod>2024-01-26T10:18:46+00:00",
+     "verdict": "absent"
+    },
+    {
+     "token": "page-sitemap1.xml",
+     "verdict": "absent"
+    },
+    {
+     "token": "<lastmod>2026-07-14T08:02:08+00:00",
+     "verdict": "absent"
+    },
+    {
+     "token": "category-sitemap1.xml",
+     "verdict": "absent"
+    },
+    {
+     "token": "2026-12-26T11:05:36+00:00",
+     "verdict": "absent"
+    },
+    {
+     "token": "2026-12-26T11:05:58+00:00",
+     "verdict": "absent"
+    },
+    {
+     "token": "https://mbsse.gov.sl/",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "User-agents: *",
+     "verdict": "absent"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://mbsse.gov.sl/wp-content/uploads/2021/04/Radical-Inclusion-Policy.pdf",
@@ -9528,7 +9885,7 @@
     "2026-06-08-sierra-leone-tsc-teacher-matching:en",
     "2026-06-08-sierra-leone-tsc-teacher-matching:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html",
@@ -9565,7 +9922,7 @@
     "2026-06-16-vietnam-tuition-free-public-school:en",
     "2026-06-16-vietnam-tuition-free-public-school:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -9604,11 +9961,11 @@
    "pieces": [
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html",
-   "written_in": "latin:14733",
+   "written_in": "latin:14913",
    "forms_read": [
     "h1",
     "headline",
@@ -9631,7 +9988,7 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -9687,7 +10044,7 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -9794,6 +10151,55 @@
     }
    ],
    "state": "confirmed"
+  },
+  {
+   "url": "https://web.archive.org/web/20260911204346id_/https://mbsse.gov.sl/fqse/",
+   "pieces": [
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+   ],
+   "observed": "2026-12-27",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:9483",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "https://mbsse.gov.sl/fqse/",
+     "verdict": "absent"
+    },
+    {
+     "token": "FQSE &#8211; MBSSE",
+     "verdict": "absent"
+    },
+    {
+     "token": "HOKI234 * Agen Mbsse Gov Sl Situs Slot Gacor Hari Ini Slot88 Resmi",
+     "verdict": "found",
+     "form": "h1",
+     "forms": [
+      "h1",
+      "title",
+      "og:title"
+     ],
+     "h1_served": true,
+     "standing": "evidence"
+    },
+    {
+     "token": "on 11 July the page was 31,395 bytes",
+     "verdict": "absent"
+    },
+    {
+     "token": "كانت الصفحةُ في 11 تمّوز/يوليو 31,395 بايتًا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
   },
   {
    "url": "https://web.archive.org/web/20261104162528id_/https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/student-performance-in-pisa-2025_23e075c2.html",
@@ -21349,7 +21755,9 @@
    "url": "https://www.moe.edu.kw/News/AllNews",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-26",
    "status": 200,
@@ -21594,7 +22002,9 @@
    "url": "https://www.moe.edu.kw/Pages/pirls",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-26",
    "status": 200,
