@@ -295,3 +295,20 @@ declaration before the flag moves** — with the provenance bill re-run after th
 The daily run's section above read *two of those days carrying two* beside a count of eight on seven days,
 which is nine pieces' worth of days. Corrected to one. *Eight on seven is exactly one doubled day, and the
 two halves of that sentence could not both be true.*
+
+## Added after the review document was first written — tomorrow's opening, rehearsed with the named pair
+
+The 12-27 content run rehearsed the opening *mechanism* and named no pair, because which two pieces open was
+this review's call. This review named the pair and then **built it** on a detached worktree.
+
+**Build 1 FAILED on `qa_body_links`'s inbound limb**, two rows, `[en]` and `[ar]` for
+`2026-12-16-adek-five-test-pages`, printing *no piece points at it*. The assignment as first written said
+*irtiqaa writes its ONE permissible reciprocal* and said nothing about the second opener. **Build 2, with
+`2026-05-31-indonesia-permen-13-coding-ai` taken 3 to 4 in both editions, was exit 0 with zero FAIL and zero
+REFUSED of forty** — sitemap **272 to 276** at exactly the **+4** the facet model predicted, net facet change
+zero, browse 43 to 43, and the model **validated at 43 of 43 name for name against the control build's own
+`dist/browse`** before it predicted anything. The worktree was removed and nothing in it was committed.
+
+*A rehearsal that proves the mechanism does not prove the pair: the registry's floor of two means TWO pieces
+become approved in one commit, and the inbound limb asks its question of each of them separately.* The
+ledger's assignment now says both openers write a reciprocal and names the slot each takes.

@@ -2782,7 +2782,7 @@ EACH AND BOTH OF THOSE TARGETS ARE WANTED BY A ROW THAT COULD OTHERWISE SHIP FIR
 
 | Dubai day | row assigned | why this day |
 |---|---|---|
-| **Mon 28 Dec** | `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` **AND** `2026-12-16-adek-five-test-pages` | The registry row's floor of TWO. **The founder directive names the parked row as this edition's first piece**, and the rail arithmetic says the same thing independently: it holds **ONE** permissible target, `2026-11-12-england-ofsted-exempt-cohort` at room 1, and `2026-12-17-adek-nursery-slug-school-page` wants that same slot. The second opener is slate candidate **C**, ranked FIRST of nine, and it names neither contested slot |
+| **Mon 28 Dec** | `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` **AND** `2026-12-16-adek-five-test-pages` | The registry row's floor of TWO. **The founder directive names the parked row as this edition's first piece**, and the rail arithmetic says the same thing independently: it holds **ONE** permissible target, `2026-11-12-england-ofsted-exempt-cohort` at room 1, and `2026-12-17-adek-nursery-slug-school-page` wants that same slot. The second opener is slate candidate **C**, ranked FIRST of nine, and it names neither contested slot. **IT MUST ALSO WRITE A RECIPROCAL OF ITS OWN** — `2026-05-31-indonesia-permen-13-coding-ai` at room 3, leaving `2026-07-06-morocco-ecoles-pionnieres` at room 1 free — because the inbound limb asks its question of each approved piece separately, and omitting it red the rehearsal's first build |
 | **Tue 29 Dec** | `2026-12-20-adek-eleven-nurseries-seven-names` | The board's OTHER one-slot row — `2026-05-27-uae-madrasa-tiktok` at room 1 — and `2026-12-14-dubai-cares-framework-only-one-is-searchable` wants it too. Clearing it on day two removes the second strand risk from the week |
 | **Wed 30 Dec** | `2026-12-16-abu-dhabi-nursery-seats-two-announcements` | 4 permissible targets, none of them contested by any held row |
 | **Thu 31 Dec** | `2026-12-17-adek-index-two-clocks-one-register` | 4 permissible targets, all four uncontested |
@@ -2800,6 +2800,36 @@ leaves SEVEN rows in reserve** — `2026-12-17-adek-parent-survey-no-figure` and
 **The three untagged singles are the week's real flexibility: a tag is not a deadline and an untagged row
 is fenced to no window at all**, so any of them can cover any day a row fails. *A failure, not a day, is
 what depth buys — the 2026-12-04 distinction, and this week it is seven deep.*
+
+**THE OPENING WAS THEN REHEARSED WITH THIS EXACT PAIR ON A DETACHED WORKTREE AT THE 2026-12-27 WEEKLY
+REVIEW, AND IT RED A GATE ON THE ASSIGNMENT ABOVE — WHICH IS WHY THE TABLE NOW SAYS *BOTH* OPENERS WRITE A
+RECIPROCAL AND NOT ONLY THE PARKED ROW.** The 12-27 content run's rehearsal proved the *mechanism* and named
+no pair, because which two pieces open was this review's call; this review named the pair and built it.
+**Build 1 FAILED on `qa_body_links`'s INBOUND limb with exactly two rows, `[en]` and `[ar]` for
+`2026-12-16-adek-five-test-pages`, printing *no piece points at it*.** The assignment as first written said
+*irtiqaa writes its ONE permissible reciprocal* and said nothing about the second opener, and the limb fails
+**any** approved piece nothing points at. **Build 2, with one further reciprocal written —
+`2026-05-31-indonesia-permen-13-coding-ai` 3 → 4 in both editions, chosen at room 3 so that
+`2026-07-06-morocco-ecoles-pionnieres` at room 1 is left free for whoever needs it — was EXIT 0 with ZERO
+FAIL AND ZERO REFUSED OF FORTY.** *A rehearsal that proves the mechanism does not prove the pair: the floor
+of two means TWO pieces become approved in one commit, and the inbound limb asks its question of each of
+them separately.*
+
+**WHAT THE REHEARSED OPENING MUST LOOK LIKE, MEASURED RATHER THAN PREDICTED:**
+
+| | rehearsed |
+|---|---|
+| registry | Edition 09 → `'closed'`, Edition 10's row appended with `status: 'current'`, **both spliced by EXTRACTION from this section's own fenced blocks and never retyped** |
+| four pre-splice assertions, all passing | `periodEn`'s dash is **U+2013 with a space either side**; the row's `accent` equals the cover's `.kick` fill and its `ground` the cover's ground rect, **read from the SVG**; and the provenance comment contains **zero** field-name-colon-value forms, which is what red the 12-21 opening |
+| flags | both editions of both openers |
+| reciprocals | `2026-11-12-england-ofsted-exempt-cohort` 5 → 6, and `indonesia-permen-13-coding-ai` 3 → 4, each in **both** editions |
+| build | **exit 0, zero FAIL and zero REFUSED of forty**, `qa_composition` reporting **20 cover kickers each printing its own registry accent**, so the new row's accent is confirmed by the gate rather than by this desk |
+| sitemap | **272 → 276**, exactly the **+4** the facet model predicted: two pieces × two editions, **net facet change ZERO** |
+| browse | **43 → 43**, nothing gained and nothing lost |
+| the model | **VALIDATED at 43 of 43 NAME FOR NAME against the control build's own `dist/browse`** before it predicted anything, rebuilt from `taxonomy.ts`'s own bars — region at `n >= 1`, topic at `n >= 2 && n < total/2`, country at `n >= 2`, with `facetSlug` folding diacritics |
+| held slugs | the remaining thirteen absent from `dist` throughout |
+
+*The worktree was removed after the reading and nothing in it was committed.*
 
 **THE RAIL FEASIBILITY WAS MEASURED AS THE GATE ACTUALLY ASKS IT AND NOT AS A PER-ROW COUNT.**
 `qa_body_links`'s inbound limb fails any approved piece that nothing points at, so the question is whether
