@@ -88,6 +88,36 @@ number this paragraph still owns is the human-readable Dubai clock-time column a
 from the figures in this sentence. *A literal is a measurement that has stopped being taken.*
 
 
+**2026-12-27 (weekly review) — THE BAND HELD STILL FOR THE FIRST TIME SINCE IT BEGAN DRIFTING, AND THAT IS
+THE ONLY INTERESTING THING ABOUT IT.** Re-measured by `--observe-turns` from `gh run list`: **115 scheduled
+runs, 0.91–23.53 h late, median 6.94 h, ONE inside four hours.** Both ends of the band are **unmoved for a
+third consecutive reading** — 0.91 and 23.53 since 2026-12-14 — and the median has gone 6.94 → 6.74 → 6.94,
+which is noise rather than drift. Five consecutive readings before these three moved the ceiling every
+single week. *(These figures are the dated record of this reading. The live band is
+`agents/stats/cron-band.json` and the live clock column is `--cadence`; paste nothing.)* **Nothing follows
+for planning that has not already followed: a band spanning a full day is not a start distribution a run
+can plan against, and a band that has stopped widening is still that wide.** This review's own run began
+**6.5 h late, at 15:54 Dubai**, which is almost exactly the median — and it landed on the **last day of the
+window it reviews** for the second week running, after five weeks of landing past it. *A cadence whose
+lateness spans a full day reassigns the day rather than delaying it, and for two weeks the reassignment has
+happened to be the right one. That is luck, not a control.*
+
+**AND THE TURN AXIS, READ THE SAME MORNING OVER 73 ROWS, SAYS THE SAME THING ABOUT THE RAISE AND A NEW THING
+ABOUT THE CREDENTIAL.** Since the envelope went `--max-turns 181 → 400` on 2026-11-26: **fifteen runs, 101
+to 237 turns, median 198 — and TEN OF THE FIFTEEN past the old cap of 181**, so two thirds of the last
+month's work could not have been delivered under the old envelope, and the top of the range is **59% of the
+new one** at both of the last two readings. **Cap deaths remain FIVE, all at exactly 181, none since
+2026-11-21**; the clock has still ended none and the longest run on record is **84 of 180 minutes**. The
+burn rate spans **1.82 to 5.37 turns per minute, a 2.9× spread, UNMOVED FOR A FOURTH CONSECUTIVE READING**,
+while wall clock now explains **63%** of the variance in turns (r = 0.79), up from 58%, 50% and 41% — *so
+the two axes keep getting more coupled while the ratio between them keeps refusing to narrow, which is the
+sharpest form the "neither axis identifies a doomed run" finding has taken.* **Three of 73 runs have now
+outlived the 66-minute API credential**, the same three as at 67 rows, so the exposure item 172 names is no
+longer widening at a run a fortnight; it widened twice and has since stood still. **This review paid it no
+attention by rule rather than by luck: every API-dependent read — the envelope, the prior deploy's
+conclusion, the strand, the cron band and the turn top-up — was done inside the first twenty minutes, and
+the two reads it still needed at minute fifty-eight were taken before that boundary deliberately.**
+
 **2026-12-14 (weekly review) — BOTH ENDS OF THE BAND BROKE IN ONE WEEK, AND THE FLOOR IS THE ONE THAT
 MATTERS, BECAUSE IT FALSIFIES A CLAIM THAT HAD HELD FOR NINETY-THREE RUNS.** Re-measured by
 `--observe-turns` from `gh run list`: **101 scheduled runs, 0.91–23.53 h late, median 6.94 h — and ONE
