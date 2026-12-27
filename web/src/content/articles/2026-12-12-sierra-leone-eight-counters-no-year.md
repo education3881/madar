@@ -13,6 +13,7 @@ related:
   - 2026-06-08-sierra-leone-tsc-teacher-matching
   - 2026-08-28-sierra-leone-sleic-outcomes
   - 2026-07-07-yemen-teacher-pay-continuity
+  - 2026-12-26-kuwait-pirls-two-school-counts
 contains_composites: false
 arabicVersion: 2026-12-12-sierra-leone-eight-counters-no-year
 sources:

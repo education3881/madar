@@ -14,6 +14,7 @@ related:
   - 2026-07-07-gaza-education-continuity
   - 2026-07-07-turkiye-earthquake-school-recovery
   - 2026-07-07-rohingya-myanmar-curriculum
+  - 2026-12-26-kuwait-pirls-two-school-counts
 contains_composites: false
 arabicVersion: 2026-12-15-alwaleed-mustaqbal-four-totals
 hero:
