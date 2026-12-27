@@ -27,6 +27,55 @@ answerable by looking rather than by arguing — **and one week later it answere
 **The rule: an item raised for the Web Developer is written here in the same run that
 raises it.** An item that lives only in a QA log is not queued; it is mentioned.
 
+## Weekly reconciliation — **2026-12-27 (weekly review).** Sixteen raised, one closed before this review and **one CLOSED BY IT at one day on a row that named this review as its owner in its own words**, plus one raised
+
+**THE THREE NUMBERS #116 OBLIGES THIS REVIEW TO PRINT.**
+
+| | Figure | How it was taken |
+|---|---|---|
+| **Raise rate** | **SIXTEEN rows in the window 2026-12-21 → 2026-12-27** — items **209 to 224**, contiguous with no gap, raised by the daily runs and by the content runs. Item **223** has no `### ITEM 223 RAISED` header because a content run raised it, which is why the count is taken from the row numbers and not from the headers | every `### ITEM N` header attributed to its own daily-record section, then reconciled against the contiguous row-number range 209–224 in this file's own tables, because the two methods disagree by one and the rows are the population (#57) |
+| **Closure rate** | **TWO.** Item **211**, closed 2026-12-22 by the daily run **at zero days**, on the day its own row named; and item **223**, **CLOSED AT THIS REVIEW at one day** — see below | `CLOSED <date>` swept over the whole file, not over the newest table |
+| **Date the oldest item reaches 28 days** | **It passed on 2026-11-16. Item 28, raised 2026-10-19, is SIXTY-NINE days old today**, up from sixty-two at the 12-20 reading, fifty-six at 12-14 and forty-eight at 12-06 — **exactly seven days per week for four consecutive readings, which is what an untouched row does** | oldest live non-BLOCKED `Raised` cell, age computed as `today − Raised` |
+
+**Sixteen against two is the directive being obeyed, and the 12-14 forecast is tracking to the row.** That
+review priced the board at roughly eight net raises a week and said item 28 would be about **seventy-six**
+days old when the first run is allowed to take it on 2027-01-03; it is sixty-nine today and the directive
+lifts in seven days, so **seventy-six is the number it will carry on the morning the head rule comes back**.
+*A forecast that lands on the day it named is worth more than the row it was about.*
+
+**ITEM 223 IS CLOSED BY THIS REVIEW AND THE REASON IS IN THE ROW'S OWN LAST SENTENCE.** It reads *the owner
+is the prohibition's own author — whoever next edits the standing prohibitions — and the whole change is one
+clause added to it.* This review edited the standing prohibitions in `content-drafts/_STANDING_LEDGER.md`
+twice before reaching this row, so it **was** that owner, and the clause is now written there: *the doors to
+walk are chosen FROM `docs/10_geo_scope.md` and ranked BY the corpus, never ranked by the corpus alone.*
+**It cost one paragraph and it was closed at ONE DAY, which is the shortest-lived row on this board after
+item 211's zero.** *A row that names its owner by the act rather than by the role gets closed by whoever
+performs the act — which is the opposite of standing-queue item 45's shape, where a procedure owned by the
+weekly review could not be executed by a run that was not the weekly review.*
+
+**THE REVIEW TOOK NO HEAD, AND THERE WAS NO DEFECT TO TAKE.** Every live row was read for its bucket and
+**zero DEFECT rows are open**, which the 12-26 daily also found; the head rule is suspended for OPEN rows by
+the founder directive until 2027-01-03. Nothing was displaced. *The 12-20 review's finding that this file's
+bucket key is not machine-readable after 184 rows holds and was re-confirmed here: the key is written as
+prose in the older tables and as a `Bucket:` line in the newer sections, so it is read and not parsed.*
+
+### ITEM 225 RAISED — the house rule for citing our own pages has been settled for a month inside a gate that passes, and twelve Arabic-edition links still send an Arabic reader to an English page
+
+| # | Item | Owner | Raised | How it was found | Cost of leaving it |
+|---|---|---|---|---|---|
+| 225 | **`qa_pair_frontmatter` has printed *NOTE FOR THE WEEKLY REVIEW: the corpus now holds two conventions for self-citation … Both pass this gate; only one can be the house rule* on every build since 2026-11-27, and a second declaration adds *the weekly review may overturn the choice; what it may not do is leave two conventions running unnamed.* **FOUR REVIEWS READ THAT GATE GREEN AND THE STRING `self-citation` APPEARS IN ZERO OF THE EIGHT REVIEW DOCUMENTS ON DISK.** The rule is settled at the 2026-12-27 review and written into the standing prohibitions: **where a piece's `sources[]` cites any article this publication serves, the English edition cites the English URL and the Arabic edition cites the Arabic one.** Measured at that review over both editions: **thirteen pairs cite this publication, SIX on the per-language convention and SEVEN on the EN-from-both convention**, so the row the gate's note calls *the odd one out* is one of seven and the convention it calls settled is in the **minority**. **Twelve Arabic-edition citations across those seven pairs point at an English page, and in every one of the twelve the Arabic page of the cited piece exists and is approved** — checked target by target, so not one was forced by a held twin. **What is owed is the TWO HELD rows only**: `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` (four AR citations, **and it ships first, on 2026-12-28**) and `2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four` (two). The five served pairs are **not** rewritten — a convention settled on a day fixes the future and does not reconcile backward, and their links all resolve. **The repair carries its own asymmetry declaration**, because changing the AR side's URL set makes the two sets differ and the gate requires the difference to be declared, which is why it belongs to a content cell and not to a review's edit. | **Arabic Content Creator** + Arabic Editor, at cell 8 of each row | **2026-12-27** | Measured at the weekly review by parsing both editions' `sources[]` for this site's own article URLs, grouping by the Arabic side's route prefix, and then checking every cited slug's Arabic twin for `approved: true` so that a forced choice could be told from a free one | **Nothing served is wrong — every one of those links resolves — so this is OPEN and not a DEFECT.** What it costs is the two held rows shipping into a third instance of a rule that is now written down. **And the teeth already exist and missed one:** this class was caught at cell 7 twice by running the citation gates against a flags-flipped scratch tree (`fe-y-alegria-twenty-three-three-ways` 12-17, `kuwait-pirls-two-school-counts` 12-26), and `abu-dhabi-irtiqaa-biennial-yield` **passed its own cell 7 on 2026-12-23 carrying it**, because those gates ask about third-party registers and have no opinion about which edition of OUR page a link points at |
+
+**The general form, and it is why this is a row rather than a line in a review:** *a question addressed to a
+role by name, inside the PASSING output of a gate, is read by nobody.* The silent-pass trap of 2026-08-16
+was about an assertion that finds nothing to check; this is its mirror — an assertion that finds something
+to SAY, says it in a green exit, and is therefore never read. **The gate was right every single time.**
+
+### ITEM 223 — **CLOSED 2026-12-27** at one day by the weekly review, which is the owner the row names
+
+| # | Item | Owner | Closed | How | Result |
+|---|---|---|---|---|---|
+| 223 | the scope document must choose the doors, and the corpus may only rank them | the standing prohibitions' next author | **2026-12-27** | One clause added to `content-drafts/_STANDING_LEDGER.md`'s standing prohibitions, in the same run as two other edits to that list, with the band, the list and the document's wording deliberately not reproduced per item 219 | **CLOSED.** The clause is written and the row's own named cost — a whole register reading spent before the question is asked — now has an ordering in front of it |
+
 ## The daily record for 2026-12-27 (daily run) — one row RAISED out of the previous run's forward question, and zero DEFECT rows open
 
 **ZERO DEFECT ROWS ARE OPEN, counted today by reading the last cell of each live row rather than carried from
