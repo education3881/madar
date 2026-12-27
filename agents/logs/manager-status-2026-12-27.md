@@ -194,3 +194,27 @@ refusals either side reproduce to within 20 ms.
 
 **A door is still owed a walk on the day the slate is written.** What this discharges is the narrower
 suspicion that the first walk caught five hosts in one bad minute.
+
+## Close
+
+**Working tree clean, `HEAD` equal to `origin/main` at `371c82c`, eight commits pushed this run** — one per
+standing function plus the recon, its executed carried line and the re-walk, each committed at the close of
+its own function per #96.
+
+**Service checked rather than assumed, and the route was read out of the built sitemap rather than guessed:**
+both editions of `2026-12-19-luminos-sixty-two-counters-none-in-the-text` return **200**, the held Japan slug
+returns **404**, and the live `sitemap-0.xml` carries **272** `<loc>` entries, equal to this tree's build.
+*Shipped means served, measured in the directive's own sense.* **The first attempt used a host this desk
+supplied from memory and got a 404** — corrected by reading the slug's own `<loc>` out of `dist`, which is the
+content run's own lesson from 26 December met again at the very end of this one.
+
+**The strand is 8 by construction**, not by failure: a push made with the job's own token triggers no
+workflow, and `madar-daily.yml` dispatches the deploy after the agent step ends. **The next run owes this
+run's deploy conclusion** — one API call, and only inside the first 66 minutes.
+
+**Third observation of the credential boundary from inside a run, and it narrows the window:**
+`run_envelope.py` read the full envelope at **55.9 minutes** and returned
+`CANNOT MEASURE — gh api exit 1: gh: Bad credentials (HTTP 401)` at roughly **70**. **`git push` worked after
+that**, as it did on 2026-12-04 and 2026-12-27's content run: what a run loses in its second hour is all
+observation and no production. *This run did its one API-dependent read — the previous deploy's conclusion —
+in its first minutes, by rule rather than by habit.*
