@@ -34,7 +34,7 @@ hero:
   src: "/stills/2026-11-22-abu-dhabi-irtiqaa-biennial-yield.svg"
   alt: "A paper-cream page in ink with one warm kiln-orange accent, used once. Four horizontal rules are stacked one above another, 600 pixels long each and the same length as each other, set 80 pixels apart, and each one begins 40 pixels to the right of the rule above it. Every rule carries 5 short strokes at one spacing, 120 pixels from each stroke to the next, so the four rules are identical in length and in spacing and differ only in where they start. Each stroke crosses its own rule unbroken, 14 pixels above and 14 pixels below, the same above as below, and every rule begins 60 pixels before its first stroke and ends 60 pixels after its last, so the plain paper at the two ends of each rule measures the same. That is the whole of the ink: 4 rules and 20 strokes, one cadence drawn four times out of step with itself. One further stroke crosses the lowest rule, in the orange, the same 14 pixels above and 14 below as every ink stroke, and it stands exactly midway between the first two strokes of that rule, 60 pixels from the one on its left and 60 pixels from the one on its right. Midway is the one position on the rule furthest from every stroke of the cadence, which is why it was chosen and is the only claim the position makes. It is the only colour on the page and it is used once. Nothing is labelled and there are no numerals anywhere."
   caption: "سكون · The Still · United Arab Emirates"
-approved: false
+approved: true
 ---
 Abu Dhabi's school regulator published a number on 1 October 2025, and the number is small enough to read
 in one breath: 23 private schools had moved up a grade. The page says it twice. The first time, in its own

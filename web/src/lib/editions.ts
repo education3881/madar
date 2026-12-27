@@ -199,7 +199,12 @@ export const editions: Edition[] = [
   // flip commit of this edition's first two pieces, which the registry row's
   // floor of two demands rather than the board choosing - qa_selector_coverage
   // limb 1 reds on a 'current' edition holding exactly one approved piece and
-  // limb 2 on one holding none.
+  // limb 2 on one holding none. Moved to 'closed' on 2026-12-28 in the flip
+  // commit of Edition 10's first two pieces, at EIGHT pieces against the
+  // plan's floor of six - the count read off the corpus at that commit
+  // rather than carried from prose, and every one of the window's seven
+  // days served, each ship date derived in the Dubai clock from the commit
+  // that introduced the flag and never from a dateline.
   {
     number: 9,
     periodEn: '21 – 27 December 2026',
@@ -210,6 +215,40 @@ export const editions: Edition[] = [
     accent: '#5B3A6E',
     motif: 'thread',
     cover: 'edition-09.svg',
+    status: 'closed',
+  },
+  // Ed10 (founder directive, 2026-11-26): the UAE, with the focus on Abu Dhabi.
+  // Cover drawn 2026-12-24 by the daily run, four days before the window, and
+  // the row composed in the same run off that cover's own bytes. The accent is
+  // the hex the cover's .kick rule declares and the ground is the hex its
+  // ground rect declares - both READ rather than chosen, because
+  // qa_composition limb 2 asserts the accent against the inlined cover's
+  // kicker fill - and the English theme is the cover's own <desc> closing
+  // sentence, extracted from the file and never retyped. The literal was
+  // EXTRACTED from the one fenced ts block in _STANDING_LEDGER.md's Edition 10
+  // section, found by parsing the fenced blocks and never by grepping the
+  // file. The en-dash is U+2013 with a space either side, read off the four
+  // weekly rows above. DO NOT write a field name followed by its value
+  // anywhere in this comment: limb 2 string-searches this file and prose about
+  // a literal is indistinguishable from a literal, which cost the Edition 09
+  // opening its first build. Moves to the open state in the flip commit of
+  // this edition's first two pieces and never at a review, because
+  // qa_selector_coverage limb 1 reds on an open edition holding exactly one
+  // approved piece and limb 2 on a registry with none open at all. That is
+  // what happened: moved to the open state on 2026-12-28 in the flip commit
+  // of this edition's first two pieces, by the first content run of the Dubai
+  // day, with the block above EXTRACTED unaltered rather than retyped - which
+  // is why the four sentences before this one are still written forward.
+  {
+    number: 10,
+    periodEn: '28 December 2026 – 3 January 2027',
+    periodAr: '٢٨ ديسمبر ٢٠٢٦ – ٣ يناير ٢٠٢٧',
+    themeEn: "Abu Dhabi's Department of Education and Knowledge, read through the index it declares of itself, and the places its own two editions disagree.",
+    themeAr: 'دائرةُ التعليم والمعرفة في أبوظبي، مقروءةً من الفهرس الذي تُعلنه عن نفسها، والمواضعُ التي تختلف فيها نسختاها.',
+    ground: '#EFEDE6',
+    accent: '#1F5C63',
+    motif: 'throughline',
+    cover: 'edition-10.svg',
     status: 'current',
   },
 ];
@@ -217,8 +256,8 @@ export const editions: Edition[] = [
 /**
  * Whether any edition is actually open. TRUE from 2026-11-26, when the founder
  * directive of that date set Editions 06 to 10 and answered issue #13; Edition
- * 07 carried it from 2026-12-08, Edition 08 from 2026-12-14 and Edition 09
- * from 2026-12-21. Consumers must not print the word
+ * 07 carried it from 2026-12-08, Edition 08 from 2026-12-14, Edition 09
+ * from 2026-12-21 and Edition 10 from 2026-12-28. Consumers must not print the word
  * "current" over the fallback, which is why this is derived and never stated.
  */
 export const hasOpenEdition: boolean = editions.some((e) => e.status === 'current');

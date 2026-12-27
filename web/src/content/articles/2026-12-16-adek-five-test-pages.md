@@ -15,7 +15,7 @@ hero:
   alt: "A paper-cream page in ink. Two groups of five short horizontal rules stand at the same five heights, one group on the left and one on the right, with a wide clear band of page between them that nothing crosses. On the left all five rules are the same length and their right-hand ends fall on one line: the five English test pages, which carry one title between them. On the right the five rules all begin together and each ends somewhere different, and the order of their endings is not the order of the rows: the five Arabic pages, which carry five different titles, and the scatter says only that they differ. Below each rule a shorter mark means the page serves the department's nursery prose. On the left there is a mark under every one of the five. On the right there are two, under the fourth rule and the fifth. Above each group a short upright in warm kiln-orange runs down onto the first rule of that group, the page the department's own site map reaches in one redirect: on the left it lands on a rule with a mark under it, and on the right it lands on a rule with nothing under it at all. Nothing is labelled, nothing is numbered, no line touches any edge, and nothing else on the page is orange."
   caption: "سكون · The Still · Department of Education and Knowledge"
 contains_composites: false
-approved: false
+approved: true
 related:
   - 2026-12-09-brazil-alfabetiza-four-dead-links
   - 2026-05-31-indonesia-permen-13-coding-ai

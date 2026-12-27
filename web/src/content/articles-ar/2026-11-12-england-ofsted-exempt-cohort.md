@@ -13,6 +13,7 @@ related:
   - 2026-07-28-england-report-cards-first-term
   - 2026-12-05-china-seven-penalties-one-clause-later
   - 2026-12-11-dominican-republic-three-sittings-two-years-no-aplica
+  - 2026-11-22-abu-dhabi-irtiqaa-biennial-yield
 contains_composites: false
 englishVersion: 2026-11-12-england-ofsted-exempt-cohort
 sources:
