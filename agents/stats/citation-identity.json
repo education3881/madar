@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-26",
+ "observed": "2026-12-27",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -596,6 +596,18 @@
     "2026-12-10-peru-umc-named-and-refused:ar"
    ],
    "observed": "2026-12-10",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
+  },
+  {
+   "url": "http://warp.ndl.go.jp/info:ndljp/pid/11293659/www.mext.go.jp/en/news/topics/archive2014.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -4108,11 +4120,11 @@
     "2026-11-26-pisa-2025-three-lists-of-risers:en",
     "2026-11-26-pisa-2025-three-lists-of-risers:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:21490",
+   "written_in": "latin:21515",
    "forms_read": [
     "h1",
     "headline",
@@ -4224,11 +4236,11 @@
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
     "2026-11-26-jordan-pisa-2025-counts-from-2022:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:9776",
+   "written_in": "latin:9957",
    "forms_read": [
     "h1",
     "headline",
@@ -5507,7 +5519,7 @@
     "2026-07-07-sudan-exam-continuity:en",
     "2026-07-07-sudan-exam-continuity:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -5673,11 +5685,11 @@
     "2026-05-31-indonesia-permen-13-coding-ai:en",
     "2026-05-31-indonesia-permen-13-coding-ai:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:6527",
+   "written_in": "latin:6567",
    "forms_read": [
     "headline",
     "og:title",
@@ -5768,11 +5780,11 @@
    "pieces": [
     "2026-05-31-indonesia-permen-13-coding-ai:en"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:8130",
+   "written_in": "latin:8167",
    "forms_read": [
     "h1",
     "og:title",
@@ -5801,11 +5813,11 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:2530",
+   "written_in": "latin:2684",
    "forms_read": [
     "h1",
     "headline",
@@ -5852,7 +5864,7 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -6153,7 +6165,9 @@
    "url": "https://luminosfund.org/blog/a-curriculum-refresh-strengthening-ghanas-cbe-program/",
    "pieces": [
     "2026-05-28-ghana-cbe-curriculum:en",
-    "2026-05-28-ghana-cbe-curriculum:ar"
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:en",
+    "2026-05-28-ghana-cbe-curriculum:ar",
+    "2026-12-19-luminos-sixty-two-counters-none-in-the-text:ar"
    ],
    "observed": "2026-11-28",
    "status": 202,
@@ -6622,11 +6636,11 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:6078",
+   "written_in": "latin:6146",
    "forms_read": [
     "h1",
     "og:title",
@@ -8436,11 +8450,11 @@
     "2026-07-07-india-parakh-hpc:en",
     "2026-07-07-india-parakh-hpc:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:8653",
+   "written_in": "latin:8553",
    "forms_read": [
     "h1",
     "headline",
@@ -8487,7 +8501,7 @@
    "pieces": [
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -8516,11 +8530,11 @@
     "2026-07-07-us-naep-honesty-gap:en",
     "2026-07-07-us-naep-honesty-gap:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:10606",
+   "written_in": "latin:10830",
    "forms_read": [
     "h1",
     "headline",
@@ -8630,11 +8644,11 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:2677",
+   "written_in": "latin:2668",
    "forms_read": [
     "og:title",
     "slug",
@@ -8991,11 +9005,11 @@
     "2026-06-17-korea-aidt-reversal:en",
     "2026-06-17-korea-aidt-reversal:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:8241",
+   "written_in": "latin:8169",
    "forms_read": [
     "h1",
     "headline",
@@ -9052,11 +9066,11 @@
     "2026-07-07-syria-certificate-recognition:en",
     "2026-07-07-syria-certificate-recognition:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "arabic:4565",
+   "written_in": "arabic:4590",
    "forms_read": [
     "h1",
     "og:title",
@@ -9096,7 +9110,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -9108,7 +9122,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -9120,7 +9134,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -9132,7 +9146,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -9144,7 +9158,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -9156,11 +9170,11 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "arabic:21291",
+   "written_in": "arabic:21175",
    "forms_read": [
     "h1",
     "headline",
@@ -9306,7 +9320,7 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -9334,11 +9348,11 @@
    "pieces": [
     "2026-07-07-syria-certificate-recognition:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:1357",
+   "written_in": "latin:1381",
    "forms_read": [
     "h1",
     "headline",
@@ -9361,7 +9375,7 @@
     "2026-05-31-uruguay-eduia-lab-ceibal:en",
     "2026-05-31-uruguay-eduia-lab-ceibal:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",
@@ -9373,11 +9387,11 @@
     "2026-05-31-qatar-humanity-spark-strategy:en",
     "2026-05-31-qatar-humanity-spark-strategy:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:6237",
+   "written_in": "latin:6341",
    "forms_read": [
     "h1",
     "og:title",
@@ -9416,11 +9430,11 @@
     "2026-06-20-oman-school-performance-ratings:en",
     "2026-06-20-oman-school-performance-ratings:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:3448",
+   "written_in": "latin:3431",
    "forms_read": [
     "h1",
     "og:title",
@@ -9463,11 +9477,11 @@
     "2026-06-20-oman-school-performance-ratings:en",
     "2026-06-20-oman-school-performance-ratings:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:1346",
+   "written_in": "latin:1366",
    "forms_read": [
     "h1",
     "og:title",
@@ -9502,7 +9516,7 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-27",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",
@@ -20681,6 +20695,198 @@
    "state": "partial"
   },
   {
+   "url": "https://www.mext.go.jp/",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/b_menu/news/index.html",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/about/member/index.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/index.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/news/index.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/news/press/index.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/news/topics/archive2019.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/news/topics/archive2020.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/news/topics/archive2021.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/news/topics/archive2022.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/news/topics/archive2023.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/news/topics/archive2024.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/news/topics/archive2025.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/news/topics/archive2026.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/news/topics/index.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
+   "url": "https://www.mext.go.jp/en/this-page-does-not-exist-madar.htm",
+   "pieces": [
+    "2026-12-26-japan-mext-topics-archive-served-empty:en",
+    "2026-12-26-japan-mext-topics-archive-served-empty:ar"
+   ],
+   "observed": "2026-12-27",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
    "url": "https://www.mineduc.cl/resultados-simce-2024-revelan-historico-avance-en-4basico/",
    "pieces": [
     "2026-07-07-chile-simce-return:en",
@@ -21143,9 +21349,7 @@
    "url": "https://www.moe.edu.kw/News/AllNews",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-26-kuwait-pirls-two-school-counts:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
-    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
    ],
    "observed": "2026-12-26",
    "status": 200,
@@ -21390,9 +21594,7 @@
    "url": "https://www.moe.edu.kw/Pages/pirls",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-26-kuwait-pirls-two-school-counts:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
-    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
    ],
    "observed": "2026-12-26",
    "status": 200,
