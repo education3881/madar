@@ -173,3 +173,24 @@ Thaana. *Two editions of one page in two scripts, not two editions with two cont
 — because all three said *a candidate shape on sight* and the shape had been measured by the time the run
 closed. *A predicate about work in flight goes stale at the speed of the work, and this run's work was its
 own.*
+
+## Addendum 3 — the five closed doors re-walked at +75 minutes, all five reproduce
+
+**The recon told the slate-writing run to re-walk them; this run had the turns, so it did one of the readings
+itself and STATES THE INTERVAL**, because a second reading without one is a new reading wearing a check's
+clothes — the same point as this run's own forward question. Second walk at **+75 minutes**, with the timeout
+raised from 25 s to **30 s** so the three slow doors got more rope rather than the same rope.
+
+| register | first walk | second walk |
+|---|---|---|
+| Pakistan, Sri Lanka, Nepal | no completion in 25 s | **no completion in 30.00 s, all three** |
+| Bhutan, `moe.gov.bt` | refused in 683 ms | **refused in 663 ms** |
+| Laos, `www.moes.edu.la` | TLS chain incomplete | **failed in 785 ms, same cause** |
+
+**The extra five seconds bought nothing on any of the three timeouts, and that is worth more than the
+reproduction**: a register needing more than twenty-five seconds and fewer than thirty would have shown up
+here and none did, so **the three do not complete at all from this runner** rather than being slow. The fast
+refusals either side reproduce to within 20 ms.
+
+**A door is still owed a walk on the day the slate is written.** What this discharges is the narrower
+suspicion that the first walk caught five hosts in one bad minute.

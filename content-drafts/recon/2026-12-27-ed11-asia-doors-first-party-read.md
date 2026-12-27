@@ -165,6 +165,31 @@ address under the same navigation.
 **None of these three is proposed as a piece.** They are what the register holds, measured, and they are the
 material option B's Editor would be choosing from on 31 December.
 
+## The five closed doors were re-walked in the same run, 75 minutes later, and all five reproduce
+
+**This file told the slate-writing run to re-walk them. The run that wrote the sentence had the turns, so it
+did one of the readings itself — and it states the interval, because a second reading without one is a new
+reading wearing a check's clothes.** Second walk at **+75 minutes**, with the timeout raised from 25 s to
+**30 s** so that the three slow doors were given more rope rather than the same rope:
+
+| register | first walk | second walk, +75 min |
+|---|---|---|
+| Pakistan, `mofept.gov.pk` | no completion in 25 s | **no completion in 30.00 s** |
+| Sri Lanka, `moe.gov.lk` | no completion in 25 s | **no completion in 30.00 s** |
+| Nepal, `moest.gov.np` | no completion in 25 s | **no completion in 30.00 s** |
+| Bhutan, `moe.gov.bt` | refused in 683 ms | **refused in 663 ms** |
+| Laos, `www.moes.edu.la` | TLS chain incomplete | **failed in 785 ms, same cause** |
+
+**All five reproduce, and the extra five seconds bought nothing on any of the three timeouts** — which is
+worth more than the reproduction, because it separates *slow* from *not answering*. A register that needs
+more than twenty-five seconds and less than thirty would have shown up here; none did. **The three are not
+slow from this runner, they do not complete at all**, and the fast refusals either side of them are a
+different fact again, reproduced to within 20 ms.
+
+*Two readings 75 minutes apart are not two readings a week apart, and this table says which it is. A door is
+still owed a walk on the day the slate is written; what this discharges is the suspicion that the first walk
+caught five hosts in one bad minute.*
+
 **Carried to the run that writes the slate:** the four open doors are **Kyrgyzstan, Tajikistan, the Maldives
 and Myanmar**, and only the Maldives has been read past its front page's byte count. **The other three are
 whole pages whose CONTENT is unread** — 6,556, 31,135 and 8,548 characters of served text, unexamined — and

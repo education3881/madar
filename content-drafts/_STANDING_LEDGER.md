@@ -2876,7 +2876,13 @@ the same lesson the 12-20 review learned at its own cost, the growth bet of 12-1
    all, and Laos completes TCP and **fails TLS because the server sends a leaf and no intermediate** — which is
    reader-facing rather than ours, a register reachable for a browser that has cached the chain elsewhere and not for a
    fresh one. **Re-walk all five before the slate is written**, per the Georgia precedent that a door called a WALL was
-   reopened. **The Cambodian control reproduced at 200 and 266 bytes 26 days on AND corrected how it is written down:
+   reopened — **AND THE RE-WALK WAS DONE IN THE SAME RUN AT +75 MINUTES WITH THE TIMEOUT RAISED FROM 25 s TO 30 s,
+   AND ALL FIVE REPRODUCE: the three still do not complete in 30.00 s, Bhutan refuses in 663 ms against 683, Laos fails in
+   785 ms on the same cause. The extra five seconds bought nothing on any of the three, which separates SLOW from NOT
+   ANSWERING** — a register needing more than twenty-five seconds and fewer than thirty would have shown up and none did.
+   *Two readings 75 minutes apart are not two a week apart and the recon says which it is; a door is still owed a walk on
+   the day the slate is written, and what this discharges is the suspicion that the first walk caught five hosts in one bad
+   minute.* **The Cambodian control reproduced
    the two bodies are NOT byte-identical** because the body carries a per-request support ID, so the length is
    assertable and the bytes are not. **And one hypothesis was disproved and is recorded because it was wrong**: Pakistan
    was first read as IPv6-only, which would have been a new named signature, and `getent ahostsv4` returns an A record —
