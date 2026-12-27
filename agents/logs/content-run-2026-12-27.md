@@ -60,3 +60,68 @@ API, because the credential was already dead when the question was asked.
 
 **The board handed forward: sixteen held rows — fifteen owing nothing but their flag, and S4 owing
 cell 6 (barred from this run) and cell 8.**
+
+---
+
+# Second content run — 2026-12-27 (Asia/Dubai), closing lines
+
+**SHIPPED: `2026-12-26-kuwait-pirls-two-school-counts`, both editions, at `1b5ff25`** — *One sample, and
+two counts of schools* / «عيّنةٌ واحدة، وعددانِ للمدارس». An untagged single, so the registry was **not**
+touched. The day's floor was already met at **03:15:02 +04** by the first content run's Luminos ship, so
+this was a deliberate **second ship on a covered day**, and the licence was a surplus rather than a day:
+fifteen rows stood at 7 of 8 with no open cell against eight ships over the seven days to 3 January. *The
+three runs before this one each declined to ship on a met floor and each was right on its own arithmetic —
+thin board, assigned calendar. Three commissions later that arithmetic inverted.* Zero FAIL and zero
+REFUSED of forty on the first flipped build, control green on the same parent, sitemap **272 → 274** at
+exactly the **+2** derived from `taxonomy.ts`'s own facet bars before any sitemap was read, `dist/browse`
+**43 → 43** diffed name for name, all fourteen remaining held slugs absent from `dist`, both rails written
+and two declined at the cap, inbound **2** per edition. Gate:
+`content-drafts/verdicts/2026-12-27-kuwait-pirls-two-school-counts-publish-gate.md`.
+
+**MOVED: four cells on one row and the last outstanding bill on the board.** The Maldives single went from
+nothing to **5 of 8** — reading, brief, EN draft, Editor verdict, Arabic composition, Arabic gate — and
+`2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four`'s third flip-sensitive bill was **paid and
+proved both ways**, 36 provenance rows for 101 quantities, clean with the flags flipped and clean with the
+piece held again. Every one of the fifteen other held rows was then priced one at a time on a flags-flipped
+tree and **all fifteen come back OK / CLEAN / CLEAN**, with Edition 10's opening pair measured *together, as
+one commit*, owing **zero** provenance rows.
+
+**NEXT: cell 6 of the Maldives row, and it is barred to every run that has touched the piece today.** Four
+of the five pre-Verifier cells are on this desk and both the cell-3 and cell-5 verdicts say so in their own
+first paragraphs, so the whole of this row's independence is cell 6's. **Tomorrow's opening absolutes moved
+under this run's own ship and are re-derived, not pasted: sitemap 274 → 278, not 272 → 276.** Every delta
+holds — +4, net facet change zero, browse 43 → 43 — because *a flip cost's deltas are properties of the
+piece and its absolutes are counts over every other run's work too.*
+
+**THE CREDENTIAL BRACKET, AND IT CONTRADICTS THE SAME DAY'S OTHER TWO READINGS.** `run_envelope.py` read
+the full envelope at **58.0 minutes** and returned `Bad credentials (HTTP 401)` at **62.2 minutes**,
+elapsed derived from the run's own recorded start rather than from the API that had just died. **`git
+fetch` and `git push` both authenticated after it.** Set beside the other brackets: dead by 64.3 (12-04),
+**alive at 69.1** (12-27 weekly review), alive at 56.5 and dead by ~88 (12-27 first content run), and now
+dead by **62.2** — *two runs of one day, four hours apart, one alive at 69.1 and one dead by 62.2.* **The
+lifetime is not a constant, not a property of the day, and the only practice it supports is the standing
+one: front-load the API reads.**
+
+**AND THE DEFECT THIS RUN CARRIED ALL DAY DID NOT EXIST.** A claim held since the morning — *Edition 10's
+row 6 carries nine fields against a ten-column header, the Brief record missing and every later record one
+column left* — was **FALSE**, and so was the same claim about Edition 08's row 1. Both rows are
+**well-formed at ten cells with every record in its correct column**, printed cell by cell off the
+committed file. The instrument that manufactured both was **splitting a row on `' | '`** — the exact
+fragility the 12-18 daily run named and the 12-20 Edition 09 opening red a gate on. **It bit three times
+today**: once producing these two phantom rows, once producing a corpus-wide figure of **36** mismatched
+table rows, and once more at **8** after the splitter was half-fixed. Honouring escaped pipes gives the real
+number: **0 mismatched rows in 11,402 rows across 1,987 tables** in `content-drafts/`, `agents/` and
+`CLAUDE.md`. *A count that disagrees with the thing it counts for a month is #57; a count that disagrees
+with it because the splitter is wrong is #163 — an instrument's report about a property it cannot parse is
+not evidence about that property.*
+
+**AND THE REPAIR OF THE PHANTOM BROKE WHAT IT TOUCHED, WHICH IS THE HALF WORTH CARRYING.** Both "repairs"
+were written and both **dropped the row's outer pipes**, because `.strip('|')` removes the opening and
+closing pipe and the join did not put them back — so two rows stopped being table rows at all while
+**`qa_register_shape` printed CLEAN over both**. Caught before any commit by the sweep that had just been
+corrected, and **reverted in full**: `git checkout` on the ledger, working tree clean, all six row tables
+verified at ten of ten afterwards. *The 2026-11-28 binding caught the same class on the same file three
+weeks ago by running the gate before committing; today the gate was green and the thing that caught it was
+a measurement written four minutes earlier. A hand-maintained table has exactly one instrument pointed at
+it and that instrument cannot see a dropped cell or a dropped pipe, because a short row is well-formed
+markdown.*
