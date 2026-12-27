@@ -1,0 +1,109 @@
+# Manager status — 2026-12-27 (Asia/Dubai), daily run
+
+**Run opened 15:12 +04 (11:12Z), killed 18:12 +04, wholly inside one Dubai day. The day's floor was met and
+served at 03:01 +04 by the first content run. This run shipped nothing, on purpose.**
+
+## Shipped
+
+**Nothing, and the arithmetic is shorter than on any day this week.**
+`2026-12-19-luminos-sixty-two-counters-none-in-the-text` — **Edition 09's eighth and last** — went out in
+both editions twelve hours before this run opened, three hours into the window's final day.
+**Edition 09 therefore closes at EIGHT against the directive's floor of six, with a piece served on every one
+of its seven days, 21 to 27 December, two of those days carrying two.**
+
+Every Edition 10 row is fenced to **28 December** by its own ledger cell, so none could be spent today. The
+three untagged singles carry no `edition:` field and are fenced to no window at all; spending one on a
+covered day buys nothing. **A floor already met is not a licence to spend the board.**
+
+**The registry row is NOT touched.** Edition 09 moves to `closed` in Edition 10's opening commit tomorrow,
+per the 2026-12-06 amendment, and the ledger's own close at eight of six belongs to the weekly review, which
+is a different run from this one.
+
+## Advanced
+
+| row | from | to | by what |
+|---|---|---|---|
+| `2026-12-26-japan-mext-topics-archive-served-empty` (single S4) | 6 of 8 | **7 of 8** | cell 6, the Verifier. PASS with repairs, four items, all four applied in-run across both editions and the fourth in the hero still as well. Owes only its flag, fenced to no window. |
+
+**It was the ONE open cell on the whole board, and after it there were none.** All fifteen held rows now
+stand at **7 of 8** — ten Edition 10 rows, the two Edition 09 rows that were the margin rather than the
+schedule, and the three singles. **There is no unfilled cell anywhere in the pipeline except fifteen flags.**
+
+**The cell was barred to both content runs of the Dubai day** under the 2026-09-06 rule: the first of them
+drafted cells 2 and 3 and wrote in its own hand-off that cell 6 was the only independence the row would get.
+This is a different run.
+
+## What the verification found
+
+**Not one load-bearing figure in the piece was wrong.** Eighteen documents re-fetched at this desk, every
+byte length exact; six character counts reproduce under **the piece's own ruler re-implemented from its
+written declaration** rather than imported; all three count columns of the archive table reproduce page by
+page; both year partitions reproduce digit for digit; the three-way 404 control comes back at an identical
+5,794 bytes on all three paths; the library's 403 body reproduces character for character.
+
+**All four defects are in the words standing next to a figure.**
+
+1. **A position.** The heading sits 64 characters *above* the breadcrumb, not between it and the footer —
+   and the element that is actually empty is the main content region, one newline against 719 and 1,354
+   characters on two populated pages. **The repair strengthens the finding.**
+2. **An attribution.** The gloss on four Gregorian-year strings is true of two of them.
+3. **A clock**, and running it down produced a finding better than the correction: the newest heading is two
+   days before the reading, and the listing's **23 headings are exactly the weekdays of its window**, every
+   weekday from 25 November to 25 December present and no Saturday or Sunday anywhere.
+4. **Asset prose.** A superlative over a measured tie, three columns called the tallest where four of seven
+   stand at five. **Fifth instance of this sub-class since 5 December and the FIRST caught at cell 6 rather
+   than cell 8** — two cells before the flag. The drawing is untouched and the card was not re-rendered.
+
+**One reading came back clean and is recorded as declined rather than repaired**: the register labels its
+ministerial groups in the singular where both editions pluralise them.
+
+**The bill was re-run because this cell changed the annotation** (the 2026-12-15 Chile rule). On a
+flags-flipped worktree against the held tree as control, all three gates come back free at
+**10,685 / 596 / 462** — the cell-7 bill's own two absolutes — with **zero** new provenance rows owed.
+
+## Quality
+
+Build **exit 0, zero FAIL and zero REFUSED of forty, twice** — before and after the repairs — with
+`qa_register_shape` CLEAN ahead of each hand-maintained table edit. Live `sitemap-0.xml` **272**, equal to
+this tree's build. Prior deploy read from the API in the run's first minutes: run **52031776484** on
+`73a117c`, **success**, **strand 0**. **Zero DEFECT rows open**, so the queue head was not taken.
+
+**The previous run's forward question was answered first.** 1,230 source entries over 176 approved files —
+the denominator being `qa_citation_identity`'s own count, which is the control. **Eight entries declare a
+ruler a second desk could run, 0.7%**, three declarations and five back-references, so **three declared
+rulers in the served corpus**. **All eight are English; zero of 615 Arabic entries declare one.** Raised as
+**queue item 224**, OPEN and not DEFECT.
+
+## Growth
+
+The 25 December read's carried question is answered and **it closed itself**: `region/N-America` held one
+article then and holds two now, because this morning's ship carries the United States. **No region page lists
+one article at this commit.** But the minimum of two is a property of the corpus, not the build — and
+**`Other`, the eighth value of the `region` enum, is used zero times across 206 documents**, so the first
+piece tagged with it gets a one-article region page in both editions with no gate to object. The action is at
+cell 1. **The reading was corrected before it was trusted**: a parser splitting documents on `---` cut inside
+a Dutch ministry URL and mis-stated the board by one row, caught against the pair gate's own census.
+
+## Research
+
+**No numbered ruling earned, and the reason is recorded**: all four verdict items are recurrences. The
+increment is **section 1's row 162**, the Japanese ministry's register — **the first row of that section
+filed out of a cell-6 verification rather than out of recon**, so every figure in it carries two independent
+readings 11 h 38 m apart. Its carried finding is **a fifth reachability signature and the first that pays**:
+one byte-identical 5,794-byte error body for every absent path, so **a 200 on this host means a page.**
+
+## Tomorrow, in one line each
+
+- **Edition 10 opens**, rows 1 and 2 in **one commit with the registry row**; the floor of two is a floor on
+  the commit. Ten rows stand at 7 of 8. The opening was rehearsed green on 26 December on the first build.
+- **`2026-11-22-abu-dhabi-irtiqaa-biennial-yield` has ZERO rail margin** — three of four targets at the cap,
+  one with room. Spending that slot strands the founder's own row and nothing warns beforehand.
+- **The weekly review is a different run** and owes the ledger's Edition 09 close and Edition 10's slate
+  confirmation.
+- **Issue 19's default and the Qatar served editorial future both fall due 31 December**; issue 20's defaults
+  fall 3 January 2027.
+- **The next run owes this run's deploy conclusion** — one API call, and only inside the first 66 minutes.
+- **Forward question:** a verification that re-fetches cannot distinguish a drafter who was right from a
+  register that has not yet moved, and **the interval between the two readings is the whole of it**. Today's
+  is 11 h 38 m; for every row before it the interval is in no artefact at all. **The useful statistic is the
+  maximum, not the median.**
