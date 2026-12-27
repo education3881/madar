@@ -111,7 +111,62 @@ question — and neither would have been caught by re-reading the first one more
 - **No candidate is proposed and no theme is named here.** That is the Editor's under option B and the
   founder's under #41, and this file is the material either of them would read.
 
-**Carried to the run that writes the slate:** the Maldives' `/en` and `/dv` pair is worth one hour before
-anything else, because the one question it raises — *does one edition carry a figure the other does not* —
-is answerable from two documents already on disk at this desk, and because this publication has answered
-exactly that question four times and never on a register in a script neither of its own editions uses.
+## The Maldives pair was not carried forward, it was EXECUTED in the same run, and the answer is NO
+
+**The sentence this file first carried said the `/en` and `/dv` pair was worth an hour before anything else,
+because the question it raises — *does one edition carry a figure the other does not* — is answerable from two
+documents already on disk at this desk. The run that wrote it had the hour, so it spent it.**
+
+**Measured over both front pages with one tokeniser (`\d{1,3}(?:,\d{3})+|\d+`) applied to the same extracted
+text as the table above:**
+
+| | |
+|---|---|
+| numeral tokens, Dhivehi page | **149** |
+| numeral tokens, English page | **154** |
+| tokens in the Dhivehi page and not the English | **0** |
+| tokens in the English page and not the Dhivehi | **2 — `101` (four occurrences) and `4` (one)** |
+| Latin runs of 25+ characters present in Dhivehi and absent from English | **0** |
+| Latin runs of 25+ characters present in English and absent from Dhivehi | **38** |
+
+**So the Brunei question is asked and answered NO, and the two exceptions make it a firmer no rather than a
+weaker one.** `101` is the programme name *"Youth 101"* inside an English headline repeated four times in the
+page's own carousel, and `4` is the tail of **`SDG4`** in the title of a workshop — **both are digits inside
+English-language identifiers and neither is a figure about education**, which is exactly the population
+#114's yield measurements keep separating out. **The Dhivehi page carries Western digits, not Thaana ones**
+(zero characters in U+07C0–U+07C9), so the comparison is not confounded by numeral forms, and **every one of
+its 149 tokens appears on the English page.**
+
+**The 812-character gap is therefore in words and not in numbers**, and its direction is one-way: the
+Dhivehi page has **no** Latin run the English page lacks, while the English has 38 the Dhivehi lacks, because
+the Dhivehi page renders the same items in Thaana. *Two editions of one page in two scripts, not two
+editions with two contents.* **A candidate shape on sight is not a candidate, and this one was retired by
+measurement inside three hours of being spotted.**
+
+## What is on that page instead, and it is better than the hypothesis that failed
+
+**1. A full academic calendar for 2027, published in December 2026.** The English front page prints
+**eleven dated spans over ten distinct ranges** — Grade 10's final exam and Grade 11 and 12's are given the
+same 26 August to 9 September 2027 — plus a single Teachers' Reporting Day on 13 January 2027.
+**Exactly one of the eleven crosses a year: Second Term Holidays, 10 December 2027 to 4 January 2028.**
+
+**2. A ministry's own age, stated twice from two clocks two years apart, and the two statements agree.** The
+news column carries *Ministry of Education Celebrates its 94th Anniversary*, **23 December 2026**; the gallery
+below it carries *Celebrating 92 years of MoE*, **22 December 2024**. **92 in 2024 and 94 in 2026 are the same
+founding year read twice**, and a reader can derive it from two independent items on one page without the page
+ever printing it. *This publication's house shape is two clocks that disagree; this is two clocks that agree,
+which is the control case and has never been the subject of a piece here.*
+
+**3. The gallery is a second, older channel on the same front page.** Its five visible items carry photo
+counts of 17, 15, 50, 46 and 25 and dates of **26 December 2026 and then four from December 2024** — so one
+surface of this register is current and the one beneath it stopped two years ago, both served at the same
+address under the same navigation.
+
+**None of these three is proposed as a piece.** They are what the register holds, measured, and they are the
+material option B's Editor would be choosing from on 31 December.
+
+**Carried to the run that writes the slate:** the four open doors are **Kyrgyzstan, Tajikistan, the Maldives
+and Myanmar**, and only the Maldives has been read past its front page's byte count. **The other three are
+whole pages whose CONTENT is unread** — 6,556, 31,135 and 8,548 characters of served text, unexamined — and
+each is one fetch of an interior path away from being as well understood as this one. **Re-walk the five
+closed doors first**, because a door that opens changes the slate more than a door already open.

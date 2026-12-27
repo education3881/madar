@@ -2866,11 +2866,11 @@ the same lesson the 12-20 review learned at its own cost, the growth bet of 12-1
    sentence above makes the recon the INPUT to the theme choice rather than its consequence. **Four doors answered and all
    four are whole pages, not shells**: Kyrgyzstan 6,556 characters over 114 anchors, Tajikistan 31,135 over 146, the
    Maldives and Myanmar beside them, measured with the Japan row's own declared ruler so the numbers are comparable.
-   **ONE OF THE FOUR IS A CANDIDATE SHAPE ON SIGHT:** the Maldives' apex redirects to `/dv` and serves its English at
+   **THE ONE THAT LOOKED LIKE A CANDIDATE ON SIGHT WAS TESTED IN THE SAME RUN AND RETIRED:** the Maldives' apex redirects to `/dv` and serves its English at
    `/en` from the same host with the SAME 99 anchors and 812 fewer characters, the Dhivehi page carrying 4,407 Thaana
    characters against the English page's 61 — *two editions of one register, one navigation, two text volumes*, which is
    the class this publication has already found on Brunei, on ADEK twice and on a Kuwaiti register, and **the first
-   right-to-left register in this pipeline that is not Arabic.** **Five doors closed and NONE of them finally** — three
+   right-to-left register in this pipeline that is not Arabic. **THE BRUNEI QUESTION WAS THEN ASKED OF IT AND THE ANSWER IS NO:** all 149 of the Dhivehi page's numeral tokens appear on the English page, the two the English carries alone are the digits inside *Youth 101* and *SDG4*, neither a figure about education, and the 812 characters are words rather than numbers. **WHAT IS THERE INSTEAD IS BETTER THAN THE HYPOTHESIS THAT FAILED:** a full 2027 academic calendar published in December 2026, eleven dated spans over ten distinct ranges with exactly one crossing into 2028; **a ministry's own age stated twice from two clocks two years apart that AGREE**, 94 years on 23 December 2026 beside 92 on 22 December 2024, one founding year derivable from two items on a page that never prints it, which is the CONTROL case of this publication's house shape and has never been a piece here; and a gallery channel on the same front page whose five visible items run 26 December 2026 and then four from December 2024. **A candidate shape on sight is not a candidate, and this one was retired by measurement inside three hours of being spotted.** **Five doors closed and NONE of them finally** — three
    resolve and never complete inside 25 s (Pakistan, Sri Lanka, Nepal, the 12-16 UAE signature three more times in one
    afternoon), Bhutan resolves at its APEX and refuses in 683 ms on both ports while the `www` host does not resolve at
    all, and Laos completes TCP and **fails TLS because the server sends a leaf and no intermediate** — which is

@@ -136,3 +136,40 @@ of them reads.
   would have been a sixth named signature, and `getent ahostsv4` returns an A record. The resolver answered a
   narrower question than the one being asked. **Second instance in this one run** after the growth
   function's parser, and both were caught the same way — by asking a second instrument the same question.
+
+## Addendum 2 — the carried line was executed by the run that wrote it
+
+**The recon's own closing sentence said the Maldives pair was worth an hour before anything else. The run that
+wrote it had the hour, so it spent it, and the answer is NO.**
+
+| | |
+|---|---|
+| numeral tokens, Dhivehi page / English page | **149 / 154** |
+| tokens in the Dhivehi page and not the English | **0** |
+| tokens in the English page and not the Dhivehi | **2 — `101` ×4 and `4` ×1** |
+| Latin runs of 25+ characters, DV-only / EN-only | **0 / 38** |
+
+**Both exceptions are digits inside English-language identifiers** — the programme name *Youth 101* and the
+tail of *SDG4* — **and neither is a figure about education**, which is the population #114's yield
+measurements keep separating out. The Dhivehi page carries **Western** digits, not Thaana ones, so the
+comparison is not confounded by numeral forms. **The 812-character gap is in words and not in numbers**, and
+it is one-way: zero DV-only Latin runs against 38 EN-only, because the Dhivehi page renders the same items in
+Thaana. *Two editions of one page in two scripts, not two editions with two contents.*
+
+**What is on that page instead is better than the hypothesis that failed:**
+
+1. **A full 2027 academic calendar published in December 2026** — eleven dated spans over ten distinct ranges,
+   Grade 10's and Grade 11/12's finals sharing one, **exactly one crossing a year** (10 December 2027 to 4
+   January 2028).
+2. **A ministry's own age stated twice from two clocks two years apart, and the two AGREE** — *94th
+   Anniversary*, 23 December 2026, beside *Celebrating 92 years of MoE*, 22 December 2024. One founding year,
+   derivable from two independent items on a page that never prints it. **This publication's house shape is
+   two clocks that disagree; this is the control case and has never been a piece here.**
+3. **A gallery channel on the same front page** whose five visible items run 26 December 2026 and then four
+   from December 2024 — one surface current, the one beneath it stopped two years ago, same address, same
+   navigation.
+
+**Three artefacts were corrected in the same run that wrote them** — the recon, the ledger note and the brief
+— because all three said *a candidate shape on sight* and the shape had been measured by the time the run
+closed. *A predicate about work in flight goes stale at the speed of the work, and this run's work was its
+own.*
