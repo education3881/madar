@@ -27,6 +27,25 @@ answerable by looking rather than by arguing — **and one week later it answere
 **The rule: an item raised for the Web Developer is written here in the same run that
 raises it.** An item that lives only in a QA log is not queued; it is mentioned.
 
+## The daily record for 2026-12-27 (daily run) — one row RAISED out of the previous run's forward question, and zero DEFECT rows open
+
+**ZERO DEFECT ROWS ARE OPEN, counted today by reading the last cell of each live row rather than carried from
+the 12-26 count.** Item 221 was raised and closed in that run; items 222 and 223 each say in their own last
+cell that nothing served is wrong. Under ruling #116 the head would therefore be the oldest OPEN row, and the
+founder directive parks the queue except for DEFECT rows, so **the head was NOT TAKEN and nothing was
+displaced.**
+
+**The row below is the answer to the 12-26 forward question, and it is filed here rather than left in the QA
+log, which is this file's own rule and the 12-26 run's own lesson: a sentence saying an item was raised is not
+the item.** It is **OPEN and not DEFECT on purpose** — the Arabic annotations are correct about every figure
+they carry and silent only about the instruments that took them, so no served byte is wrong.
+
+### ITEM 224 RAISED — the edition this operation uses as its control cannot be asked how any of its figures was taken
+
+| # | Item | Owner | Raised | Verified how | Blocks |
+|---|---|---|---|---|---|
+| 224 | **THE ARABIC EDITION DECLARES A MEASUREMENT RULER NOWHERE - 0 OF 615 SERVED ARABIC SOURCE ENTRIES AGAINST 8 OF 615 IN ENGLISH.** Ruling #182 asks cell 6 to execute a chain a source annotation declares; measured over the approved corpus today, **8 of 1,230 entries (0.7%) declare a ruler runnable by a second desk, across five pieces, and all eight are English.** #86 and #101 make the Arabic edition the control precisely because it is FORCED to answer questions the English edition may answer from memory. **A ruler is the opposite case:** the English composer declares the instrument and the Arabic composer, rendering the register's figures rather than the desk's instrument, declares nothing - so for half of this publication's served annotations there is no method sentence to execute, and the silent half is the half that was supposed to be checking the other. **The repair is a HAND-OFF LINE and not a tool**: where an English annotation declares a ruler, the Arabic annotation of the same source carries that declaration in Arabic, and the Arabic Editor's gate checks that it does - the same teeth as the dek/title cap (07-27), `annotation == sentence` (09-13), the named-humans gender line (#86) and the acronym line (#101). **No gate can carry this**, per #93: a method sentence has one operand and every instrument here needs two. | Editor + Arabic Editor | **2026-12-27** (daily run, from the 12-26 forward question) | Measured offline over 1,230 approved source entries in both editions. **The denominator is the control**: it equals `qa_citation_identity`'s own count of source entries on the same corpus to the digit, so the recogniser reads the population the gates read. All eight bucket-3 entries were printed with the phrase that matched them and every one is in `web/src/content/articles`. **And a naive vocabulary returned 242 of 1,230, 19.7%, with 282 of its hits the string `sha256`** - a hash is checkable and is not a method, which is why the buckets are printed and not just the total | Nothing served. It blocks #182 from ever reaching half the corpus |
+
 ## The daily record for 2026-12-26 (daily run) — one DEFECT row RAISED and CLOSED in the same run, which is the first of either on this board, and one OPEN row raised out of growth
 
 **ONE DEFECT ROW WAS OPEN WHEN THIS RUN READ THE BOARD, AND IT WAS NOT IN THIS FILE.** The second content
