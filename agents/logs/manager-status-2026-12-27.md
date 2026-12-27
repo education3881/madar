@@ -107,3 +107,32 @@ one byte-identical 5,794-byte error body for every absent path, so **a 200 on th
   register that has not yet moved, and **the interval between the two readings is the whole of it**. Today's
   is 11 h 38 m; for every row before it the interval is in no artefact at all. **The useful statistic is the
   maximum, not the median.**
+
+## Addendum — the remaining content turns, and where they went
+
+**With no open cell left on the board and no flag permitted to move, the rest of the run's content time went
+to the recon half of issue #19, which the ledger says is owed on 31 December *either way* because the plan's
+recon rule does not wait for a theme.**
+
+`content-drafts/recon/2026-12-27-ed11-asia-doors-first-party-read.md` — **eleven Asian education-ministry
+doors walked from this runner, four days before the slate is due.** It **names no theme**: under option B that
+is the Editor's and under #41 the founder's, and the ledger's own sentence makes this file the material either
+of them reads.
+
+- **Four answered and all four are whole pages, not shells** — Kyrgyzstan 6,556 characters over 114 anchors,
+  Tajikistan 31,135 over 146, the Maldives in two languages, Myanmar 8,548 over 118. Measured with the Japan
+  row's own declared ruler, so the figures are comparable with that row's and with each other.
+- **One is a candidate shape on sight:** the Maldives serves Dhivehi at the apex and English at `/en` from the
+  same host, **same 99 anchors and 812 fewer characters**, 4,407 Thaana characters against 61. That is the
+  Brunei / ADEK / Kuwait class, and **the first right-to-left register in this pipeline that is not Arabic.**
+- **Five closed and none finally:** three resolve and never complete inside 25 s (the 12-16 UAE signature,
+  three more times in one afternoon), Bhutan refuses in 683 ms at its apex while its `www` host does not
+  resolve, and **Laos completes TCP and fails TLS because the server sends a leaf and no intermediate** —
+  reader-facing rather than ours.
+- **The Cambodian control reproduced and corrected its own record:** 200 at 266 bytes 26 days on, and the two
+  bodies are **not byte-identical**, because the body carries a per-request support ID. The length is
+  assertable; the bytes are not.
+- **One hypothesis was disproved and is recorded because it was wrong:** Pakistan read as IPv6-only, which
+  would have been a sixth named signature, and `getent ahostsv4` returns an A record. The resolver answered a
+  narrower question than the one being asked. **Second instance in this one run** after the growth
+  function's parser, and both were caught the same way — by asking a second instrument the same question.

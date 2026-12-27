@@ -2860,6 +2860,28 @@ the same lesson the 12-20 review learned at its own cost, the growth bet of 12-1
    choice and its reasoning written into that week's brief. **The slate of nine candidates is delivered on 31
    December either way** — the plan's recon rule does not wait for a theme. *A default applied in silence is
    recorded as one, in the brief, in so many words, and the issue is re-opened at the next edition boundary.*
+   **AND THE RECON HALF IS STARTED RATHER THAN OWED: `content-drafts/recon/2026-12-27-ed11-asia-doors-first-party-read.md`,
+   ELEVEN ASIAN EDUCATION-MINISTRY DOORS WALKED FROM THIS RUNNER BY THE 2026-12-27 DAILY RUN, FOUR DAYS BEFORE THE SLATE
+   IS DUE.** It names no theme on purpose — that is the Editor's under option B and the founder's under #41 — because the
+   sentence above makes the recon the INPUT to the theme choice rather than its consequence. **Four doors answered and all
+   four are whole pages, not shells**: Kyrgyzstan 6,556 characters over 114 anchors, Tajikistan 31,135 over 146, the
+   Maldives and Myanmar beside them, measured with the Japan row's own declared ruler so the numbers are comparable.
+   **ONE OF THE FOUR IS A CANDIDATE SHAPE ON SIGHT:** the Maldives' apex redirects to `/dv` and serves its English at
+   `/en` from the same host with the SAME 99 anchors and 812 fewer characters, the Dhivehi page carrying 4,407 Thaana
+   characters against the English page's 61 — *two editions of one register, one navigation, two text volumes*, which is
+   the class this publication has already found on Brunei, on ADEK twice and on a Kuwaiti register, and **the first
+   right-to-left register in this pipeline that is not Arabic.** **Five doors closed and NONE of them finally** — three
+   resolve and never complete inside 25 s (Pakistan, Sri Lanka, Nepal, the 12-16 UAE signature three more times in one
+   afternoon), Bhutan resolves at its APEX and refuses in 683 ms on both ports while the `www` host does not resolve at
+   all, and Laos completes TCP and **fails TLS because the server sends a leaf and no intermediate** — which is
+   reader-facing rather than ours, a register reachable for a browser that has cached the chain elsewhere and not for a
+   fresh one. **Re-walk all five before the slate is written**, per the Georgia precedent that a door called a WALL was
+   reopened. **The Cambodian control reproduced at 200 and 266 bytes 26 days on AND corrected how it is written down:
+   the two bodies are NOT byte-identical** because the body carries a per-request support ID, so the length is
+   assertable and the bytes are not. **And one hypothesis was disproved and is recorded because it was wrong**: Pakistan
+   was first read as IPv6-only, which would have been a new named signature, and `getent ahostsv4` returns an A record —
+   the resolver answered a narrower question than the one being asked, #163's family on a resolver, the SECOND instance
+   in one run after the growth function's own parser.
 2. **A SERVED editorial future of this publication's own stops being a future.**
    `2026-05-31-qatar-humanity-spark-strategy` prints *The four STEM schools have to open by 2026* — this
    desk's own verb, correctly hedged, in a body a reader can load today. On 1 January it is a requirement

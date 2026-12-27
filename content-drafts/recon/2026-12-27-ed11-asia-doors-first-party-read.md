@@ -1,0 +1,117 @@
+# Edition 11 recon — eleven Asian education-ministry doors, walked from this runner
+
+**2026-12-27 (Asia/Dubai), daily run. Every figure below was read in served text at this desk on this day,
+direct from the host named, with no archive and no search summary in the loop.**
+
+## Why this sweep, and why it names no theme
+
+**The Edition 11 slate of nine candidates is owed on Thursday 31 December 2026 — four days out — and the
+ledger's own words are that it *is delivered on 31 December either way*: the plan's recon rule does not wait
+for a theme.** GitHub issue #19's default applies on the same date, and under option B the Editor names the
+theme *from the strongest available register work*. **So the recon is the input to the theme choice and not
+the other way round, which is the whole argument for doing it before the theme exists.** Nothing here
+proposes a subject.
+
+**Why Asia.** `docs/10_geo_scope.md` puts the whole continent in scope but one country and names three of
+particular interest. This publication has covered **sixteen** Asian systems, which is the widest of its
+regions after MENA — so the open doors are mostly in **South and Central Asia**, where it has read one
+register (Uzbekistan) and one Bangladeshi. **Every address below is a first walk except the Cambodian one,
+which is here as a CONTROL on a signature recorded 26 days ago.**
+
+**Why the doors and not the subjects.** Every edition of this publication has had its first blocker at a
+door, not at an idea, and the 2026-11-29 China reachability read and the 2026-12-16 UAE census both exist
+because that is where a week is lost. *A candidate behind a door that does not open is not a candidate.*
+
+## What answered
+
+| register | http | bytes | characters of served text | anchors |
+|---|---|---|---|---|
+| **Kyrgyzstan**, `edu.gov.kg` | **200** | 62,135 | **6,556** | 114 |
+| **Tajikistan**, `maorif.tj` | **200** | 569,299 | **31,135** | 146 |
+| **Maldives**, `www.moe.gov.mv` → `/dv` | **200**, 1 redirect | 219,806 | **5,195** | 99 |
+| **Maldives**, `www.moe.gov.mv/en` | **200** | 206,358 | **4,383** | 99 |
+| **Myanmar**, `www.moe.gov.mm` | **200** | 117,094 | **8,548** | 118 |
+
+**All four are whole pages and none is a shell.** This matters because the shell is the signature that has
+cost this operation the most time — `gcc-sg.org` at 589 characters, `abegs.org` at 79, the ADEK and Bahrain
+fronts — and a front page carrying four to thirty-one thousand characters over roughly a hundred anchors is a
+register a piece can be built on. *Measured with the same ruler the Japan row declares, so these numbers are
+comparable with that row's and with each other.*
+
+**The Maldives is the one door that is already a candidate shape.** The apex redirects to **`/dv`**, and the
+English edition is served at **`/en`** from the same host with the **same 99 anchors** and **812 fewer
+characters**. The Dhivehi page carries **4,407 characters of Thaana** against the English page's **61**.
+**Two editions of one register, one navigation, two text volumes** — which is the class this publication has
+now found on a Bruneian ministry (*the paragraph that is only in the Malay*), on ADEK (*twenty headlines, cut
+in one edition and whole in the other*; *one address for two editions*) and on a Kuwaiti register. **It is
+also the first right-to-left register in this pipeline that is not Arabic**, which is a question only this
+publication's Arabic edition can ask properly.
+
+## What did not answer, and the signature each one carries
+
+| register | what happened |
+|---|---|
+| **Pakistan**, `mofept.gov.pk` | **Resolves on both families** — A `203.101.184.89` and AAAA `2407:9e00:50:1:1:1:a1:c` — and **the connection does not complete within 25 s.** |
+| **Sri Lanka**, `moe.gov.lk` | Resolves, A `122.255.40.220`; connection does not complete within 25 s. |
+| **Nepal**, `moest.gov.np` | Resolves, A `103.69.124.8`; connection does not complete within 25 s. |
+| **Bhutan**, `www.moesd.gov.bt` | **Host does not resolve at all.** The apex `moe.gov.bt` DOES resolve, A `202.144.155.186`, and **refuses the connection in 683 ms on 443 and again on 80** — a fast refusal, not a timeout. |
+| **Laos**, `www.moes.edu.la` | Resolves, A `202.123.181.73`, completes the TCP connection and **fails TLS verification**: the server sends a leaf for `CN=*.moes.edu.la` and **no intermediate at all**, `Verify return code: 21 (unable to verify the first certificate)`. |
+| **Cambodia**, `www.moeys.gov.kh` | **200 with 266 bytes of `Request Rejected`** — the control, and it reproduced. |
+
+**Three distinct signatures here, and two of them are new to this operation's record.**
+
+1. **Resolves and never completes** — Pakistan, Sri Lanka, Nepal. This is the signature the 2026-12-16 UAE
+   census found on `www.moe.gov.ae` and `www.ese.gov.ae` and called a fourth kind of reachability failure.
+   **Three more instances, on three different hosts in three countries, on one afternoon.** It is not a
+   country's failure and it is probably not even the register's: it is what this runner sees.
+2. **Resolves and refuses fast** — Bhutan, 683 ms on both ports. *A refusal in under a second is a different
+   fact from a timeout at twenty-five, and reporting both as "unreachable" throws away the distinction that
+   tells you whether anything is listening.*
+3. **Completes TCP and fails TLS on a chain the server does not serve** — Laos. **This one is reader-facing
+   and not merely ours**: a browser that has cached the intermediate from another site will load the page and
+   a fresh client will not, so the register is reachable or not depending on where the reader has been. *This
+   publication has never recorded a register that is reachable for some readers and not others for a reason
+   the register itself controls.*
+
+## The control reproduced, and it corrects the way the control was written down
+
+**Cambodia's front page answered `200` with `266` bytes of `Request Rejected` on 2026-12-01 and answers
+exactly that today, 26 days later.** The signature holds.
+
+**But the two bodies are NOT byte-identical, and the length is.** The body carries a per-request
+`Your support ID is: <uuid>`, so **two consecutive fetches produce 266 bytes each and differ inside them**.
+*An identity check on these bytes would report a change the register has not made.* The stable, assertable
+properties are the status code, the byte length, the title and the sentence; the support ID is not one of
+them, and a piece quoting this body quotes it without the ID.
+
+## The hypothesis this sweep had and then disproved, recorded because it was wrong
+
+**The first reading of Pakistan's door said it is published on IPv6 only and that this runner has no IPv6
+route** — which would have been a *sixth* reachability signature, a register unreachable from here for a
+reason that is purely ours. `getent hosts mofept.gov.pk` returns the AAAA address and nothing else, and the
+runner's own `ip -6 route get` answers `Network is unreachable`, so both halves of the inference were true.
+
+**The conclusion was false. `getent ahostsv4` returns `203.101.184.89`: the host publishes an A record too,
+and the timeout is not an address-family problem.** The instrument answered a narrower question than the one
+being asked — `hosts` returns one family by its own ordering rules — and the finding would have been a new
+named signature in this operation's register, built on a default.
+
+*This is #163's family on a resolver instead of a table parser, and it is the second time in one run: the
+growth function's first tally mis-stated the board by one row because a parser split a document on three
+hyphens inside somebody else's URL. **Both were caught the same way — by asking a second instrument the same
+question — and neither would have been caught by re-reading the first one more carefully.***
+
+## What a slate can and cannot be built on, as of today
+
+- **Four open doors, all whole pages**: Kyrgyzstan, Tajikistan, the Maldives in two languages, Myanmar.
+- **One of the four is a candidate shape on sight** — the Maldives' two editions on one navigation.
+- **Five doors closed today, none of them finally**: three timeouts, one fast refusal, one TLS chain. **Every
+  one of them should be re-walked before the slate is written**, because a timeout is a statement about a
+  minute and the 2026-11-30 Georgia row exists because a door this desk had called a WALL was reopened.
+- **No candidate is proposed and no theme is named here.** That is the Editor's under option B and the
+  founder's under #41, and this file is the material either of them would read.
+
+**Carried to the run that writes the slate:** the Maldives' `/en` and `/dv` pair is worth one hour before
+anything else, because the one question it raises — *does one edition carry a figure the other does not* —
+is answerable from two documents already on disk at this desk, and because this publication has answered
+exactly that question four times and never on a register in a script neither of its own editions uses.
