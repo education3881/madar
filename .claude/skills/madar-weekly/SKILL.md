@@ -52,7 +52,9 @@ Everything else in this file (guidebook consolidation, gate counts, patch re-rea
    flags. The ledger is the Verifier's instrument and it is only useful if it is true.
    Re-check the **gate dependency** — which held pieces rail into which — before any
    flip is contemplated. Re-read every **editorial future in the SERVED corpus
-   whose date has arrived since the last review** against the calendar — rescoped
+   whose date has arrived since the last review OR arrives before the next one** against the calendar
+   — **both ends of that window are amendments to #117 and the WORDING LIVES IN
+   `agents/guidebook/2026-10-26-a-served-tense-expires.md`, not here** — rescoped
    2026-10-26 by **ruling #117**, because the previous wording said *in every held
    piece* and there have been zero held pieces since Edition 05 flipped on
    2026-10-13, so the mandate was vacuous at exactly the moment the exposure moved

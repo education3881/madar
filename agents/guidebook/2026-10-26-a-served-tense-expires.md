@@ -212,3 +212,42 @@ correctly labelled as an announcement is not a measurement.
 instance that carries the meaning without the feature. This ruling said in its own last line that no
 comparison of two bytes can see a tense. It is narrower than that — no comparison of two bytes can see a
 tense, and no match on a verb can see one either.*
+
+---
+
+## Second amendment — 2026-12-27 (weekly review). **The window is open at BOTH ends, and the first amendment never reached the file that executes it.**
+
+Standing-queue item **208** was raised at the 2026-12-20 review naming a served sentence of this
+publication's own voice — *The four STEM schools have to open by 2026*, on
+`2026-05-31-qatar-humanity-spark-strategy` — whose deadline passes on **2026-12-31**. Its own last clause
+is the finding: *a mandate scoped to dates that have ARRIVED can never hand a run a date that is COMING,
+so the operation's only defence against a served future is a review that happens to fall after it — which
+is a calendar coincidence and not a control.* It then named the coincidence exactly: **the 2026-12-27
+review is the last before the date and the 2027-01-03 review is three days after it.**
+
+**Amendment, in one clause.** Clause 3's mandate reads *every editorial future in the served corpus whose
+date has ARRIVED since the last review*; it now reads **whose date has arrived since the last review OR
+arrives before the next one**. The first amendment above already widened the arrived half to the whole
+served corpus; this widens the other end, and the two together make the window a window rather than a
+trailing edge. *A deadline is a thing to meet, not a thing to discover having passed.*
+
+**Executed in the run that wrote it**, which is the only part of this worth anything: the Qatar sentence is
+repaired in both editions, in the form clause 1 prescribes — *The launch release of 3 September 2024 put
+the four STEM schools' opening by 2026* / «وَضَعَ بيانُ الإطلاق، بتاريخ 3 سبتمبر 2024، افتتاحَ مدارس STEM
+الأربع بِحلول 2026.» — and the build is exit 0 with zero FAIL and zero REFUSED of forty, sitemap unmoved.
+Two neighbouring clauses in the same paragraph were examined and **declined with the reason written down**:
+one rests on a 2030 target that has not arrived, and one carries no date at all.
+
+**And the amendment has a second subject, which is where the first amendment went.** The first amendment
+widened the sweep to the whole served corpus **in this file**, and `.claude/skills/madar-weekly/SKILL.md`
+— the document that actually executes the mandate, read at the top of every review — has gone on saying
+*whose date has arrived since the last review* ever since. **A ruling amended in its own file and quoted
+stale in the file that runs it is #144's shape with no gate anywhere near it**: the maintenance happened,
+in the canonical home, and the executable home was nobody's. Both are corrected here, and the skill now
+points at this file for the wording rather than restating it. *Where a rule and its executable copy
+disagree, the copy is what ran.*
+
+**The zero this review reported was proved before it was believed.** Nothing of ours expires in the window
+just closed; the same recogniser run over every arrived date of 2026 returns **four** hits, and all four
+are shielded exactly as clause 1 predicts — two by verbatim quotation, one by reported speech, one by a
+habitual that names no event. So the zero is a reading and not a silence (#163).

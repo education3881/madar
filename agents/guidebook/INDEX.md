@@ -630,6 +630,86 @@ covered **two** weeks because the 2026-11-08 review's fifth commit never landed,
 that the derived cron band needed no edit for the first time while the clock column beside it went stale —
 **the defect that was finally closed on 2026-11-29 by deleting that column** (standing-queue item 115).
 
+## Consolidation — 2026-12-27 (weekly review; covers 2026-12-21 → 2026-12-27)
+
+**THE REGISTER WAS TRUE ON ARRIVAL FOR THE NINETEENTH CONSECUTIVE WEEK, AND FOR THE FIRST TIME EVERY
+POINTER IN IT WAS RESOLVED AGAINST DISK RATHER THAN SPOT-CHECKED.** Derived before a line of the register
+was read:
+
+| | derived at this review |
+|---|---|
+| range | **#1–#182**, by `qa_register_shape`, from §3's own rows — **CLEAN**, all four homes agreeing: §3's heading, the series-integrity line, §1's count line in word and numeral, and `CLAUDE.md`'s non-negotiables |
+| §3 rows | **182**, contiguous 1 → 182 with no gap, parsed row by row |
+| §1 rows | **162** — moved from 161 by the 2026-12-27 daily run, whose research function filed the Japanese ministry's register and which is **the first §1 row ever filed out of a cell-6 verification rather than out of recon** |
+| §0 | unchanged at **eight** numeric axes and **nine** non-numeric rows |
+| long-form pointers | **182 of 182 resolve to a file on disk**, checked by extracting every filename and date from each row's long-form cell and globbing for it. Five rows (#128, #129, #134, #135, #136) carry their pointer **without the `.md` suffix** and one (#124) carries a fifth status column, which is why a first parse reported six unresolved; all six are cosmetic and every file exists |
+| this cycle's rulings | **#179, #180, #181, #182** — four, each moved at its own point of filing by the run that earned it, four for four on the range and four for four on family placement |
+
+**AND THE CYCLE'S FIFTH RUN FILED NOTHING, ON PURPOSE, WITH THE REASON WRITTEN DOWN** — the 2026-12-27
+daily recorded that all four items in its verdict were recurrences of rulings already on the register, and
+filed the §1 row as the day's knowledge increment instead, which is what the founder directive asks for in
+so many words. *A cycle in which a run declines to number a lesson it has already numbered is the register
+working, not the register idle.*
+
+### The thread: all four rulings are about an operand that is not on the other side
+
+Read in filing order they are a progression, and the progression is the thing to carry rather than the four
+statements:
+
+1. **#179 — the operand is NOT RECORDED.** A register whose rows are the residue of a filter grows when a
+   licence fails **and** when a licence is repaired, and records neither, so its size is evidence of
+   neither. A narrowing that classifies the rows by their own appearance will always find the repair.
+2. **#180 — the operand is there and UNREADABLE.** A gate is a population and a comparison and the two fail
+   separately; three repairs in six days all went to which tokens enter the population, while
+   `tok in body` sat underneath comparing a Latin-digit token against a body that may be written in another
+   numeral system.
+3. **#181 — the operand is FOLDED AWAY BY THE INSTRUMENT.** Whitespace, numeral system, case, diacritic and
+   quotation mark are exactly what every text tool normalises by default, so an absence reported about one
+   of them is **produced rather than found** — and it reads identically to a true absence.
+4. **#182 — there is NO other side, by construction.** Every assertion this operation owns puts a byte
+   beside a byte; a sentence about *how* a figure was taken has one operand, so a ruler stated wrongly
+   beside a figure measured rightly is invisible to all forty gates and to every editorial cell that reads
+   the figure.
+
+**The first three can be repaired by a better instrument and the fourth cannot**, which is why #182's own
+repair is a change to the *claim* rather than to any tool: a declared chain must be **executable** — stated
+precisely enough that a second desk can run it — and the test of that is a second desk running it.
+
+**AND IT WAS RUN, ONE DAY AFTER IT WAS FILED, WHICH IS THE FASTEST ANY RULING ON THIS REGISTER HAS GONE
+FROM FILED TO EXERCISED.** The 2026-12-27 daily re-implemented the Japanese row's declared ruler from its
+own written words with nothing imported from the drafting run, and reproduced **six character counts across
+two scripts** — the first recorded execution of a declared chain by a desk that did not write it. The same
+run then measured the population the ruling applies to and the number is the uncomfortable half: **8 of
+1,230 served source entries declare a ruler a second desk could run — 0.7% — across five pieces, three of
+the eight being the declaration and five being back-references, so the served corpus holds THREE declared
+rulers.** Its denominator is the control: `qa_citation_identity` counts source entries on the same corpus
+**to the digit**, so the recogniser read the population the gates read. **The asymmetry is complete and it
+is the wrong way round: all eight are English and the Arabic edition declares a ruler nowhere, zero of 615
+against eight of 615** — and this operation treats the Arabic edition as a second verification channel on
+its own annotations (#86), so the channel that is supposed to be the control is silent in the one thing
+only one edition can say. Raised as standing-queue item **224**. *So #182 is a rule about the future and
+not a backlog: there is almost nothing already served for a verifier to go and execute, and the cost of
+honouring it on new pieces is one cell's work rather than a sweep.*
+
+### What this review added to the register's own maintenance
+
+**Ruling #117 gained a SECOND AMENDMENT and the amendment has two subjects, the second of which is where the
+FIRST amendment went.** Clause 3's mandate — *every editorial future in the served corpus whose date has
+ARRIVED since the last review* — now reads **arrived since the last review OR arrives before the next one**,
+executed in the same run on the one sentence standing-queue item 208 named. **And `.claude/skills/madar-weekly/SKILL.md`, the document that actually runs the mandate and is read at the top of
+every review, has gone on quoting the pre-amendment wording since 2026-10-26** — the first amendment
+widened the sweep to the whole served corpus in the ruling's own file and never reached the file that
+executes it. Both corrected, and the skill now **points at the ruling file for the wording rather than
+restating it**. *#144's shape with no gate anywhere near it: the maintenance happened, in the canonical
+home, and the executable home was nobody's. Where a rule and its executable copy disagree, the copy is what
+ran.*
+
+### Housekeeping
+
+The **2026-12-14** consolidation section is rolled out to
+`agents/guidebook/ARCHIVE-2026-12-07_2026-12-13-consolidation-section.md`, this review having made it the
+third-newest cycle, per the standing two-cycle rule. The 12-20 and 12-27 sections stay in place.
+
 ## Consolidation — 2026-12-20 (weekly review; covers 2026-12-14 → 2026-12-20)
 
 **THE REGISTER ITSELF WAS TRUE ON ARRIVAL AGAIN, AND THE COUNT THIS LINE HAS PRINTED ABOUT THAT FACT IS
@@ -681,92 +761,13 @@ carries no ordinal; the next consolidation that wants one can count the sections
 
 ## Consolidation — 2026-12-14 (weekly review; covers 2026-12-07 → 2026-12-13)
 
-**THE REGISTER WAS TRUE ON ARRIVAL FOR THE SIXTEENTH AND SEVENTEENTH CONSECUTIVE WEEKS.**
-`qa_register_shape` derived **#1–#173** from §3's own rows and confirmed all four homes of the range —
-§3's heading, the series-integrity line, §1's count line in word and numeral, and `CLAUDE.md`'s
-non-negotiables — before a line of this section was read. Five rulings this cycle, **#169 through #173,
-five for five on the range and five for five on family placement**, each moved at its own point of filing
-by the run that earned it. §1 holds 160 rows; §0 is unchanged at eight numeric axes and nine non-numeric
-rows.
-
-**EVERY REFERENCE RESOLVES, AND SIXTEEN OF THEM RESOLVE OUTSIDE THIS DIRECTORY, WHICH IS WHY THE FIRST
-SWEEP SAID THEY DID NOT.** 226 distinct `.md` references in `INDEX.md`; a sweep run inside
-`agents/guidebook/` reported **sixteen missing**, and all sixteen exist — twelve §1 source indices in
-`content-drafts/recon/`, plus `agents/11_verifier.md`, `agents/RUNBOOK.md`, `CLAUDE.md`,
-`content-drafts/_EDITIONS_06_10_PLAN.md` and `agents/patches/2026-10-06-build-served-manifest-check.md`.
-**Zero unresolved over the whole register.** *A reference sweep scoped to one directory reports the rest of
-the repository as absent — #166's shape before #166's subject even comes up, and the reason this is written
-down rather than fixed is that the scope was the sweep's and the pointers are correct.*
-
-### THE DEFECT: a family's count word read EIGHT over a membership list naming SEVEN, one day old
-
-The **operating-cost** family's header reads *standing at EIGHT* and its parenthesis says #173 was added
-*"in the same commit as its membership list"*. **The list, three paragraphs below, read SEVEN and named
-seven.** Repaired here against the population rather than by increment: six of the eight declare the family
-in their own files' `Family:` line, and the two that do not — #94 and #105 — were placed at reviews in the
-act of naming and placing them, which is #95's precedent exactly. **This is the SECOND failure of limb 3 of
-the 10-04 second amendment in THIS list, one filing apart:** the 2026-11-22 run that added #154 found the
-same list reading FIVE because **#136 had never been appended when it joined on 2026-11-08**, wrote that
-finding into the sentence it was repairing, and the very next filing repeated it. `qa_register_shape` reads
-**two** declared membership lists and this is not one of them, so the gate printed CLEAN over it both times.
-*A list wrong at two of its last three appendings is not suffering from carelessness. It is a list with no
-reader — and the sentence claiming the list had moved is ruling #165 pointed at a list instead of at a bill:
-naming the move and the list in one breath is read as having made both.*
-
-### The week's thread: FOUR RULINGS IN SIX DAYS ABOUT ONE FIELD OF ONE ANNOTATION
-
-**#170, #171 and #172 are three consecutive rulings about the `sha256` this publication prints beside its
-citations, and with #167 from the previous cycle that is four in six days on one annotation field** — the
-tightest convergence this register has ever recorded on a single object. They compose into one proposition
-read from four sides: **a digest offered to a reader as a reproducibility handle is a function of more than
-the document.** #167 found that a page which moves between readings cannot keep the offer. #170 found that a
-token not derived from the bytes — an mtime, a path, a build number, a run's conclusion — is not an identity
-token at all, and that no number of retries converts one into a content hash. #171 bounded #167's own
-repair: stability observed inside a window is a property of the window, so a digest is quotable with the
-**hour** it was taken or not at all. #172 closed the loop from the other end — where an edge layer injects a
-fixed-width per-request token, the digest is a function of the **request instant**, and the byte length is
-the only reproducible handle the response has. *Three of the four were earned at cell 6, on three different
-pieces, by three different desks, none of which was consolidating anything.*
-
-**The population the thread governs was measured here and it is large: 162 `sha256` declarations across 32
-of the 81 English source files, 24 of those files already served.** So this is not a thread about a
-convention somebody might adopt; it is a thread about a field that is already in the bytes a reader gets.
-
-### AND THE MEASUREMENT THIS SECTION WILL NOT MAKE — #166 DEMONSTRATED TWICE IN ONE HOUR, ON THE THREAD'S OWN SUBJECT
-
-This review tried to put a number on whether the two editions declare the same digests, and **got two
-answers, both of them claims about a needle.** Needle one, `sha256` in both editions: **EN 162 · AR 99**,
-with `2026-12-01-kurdistan-region-three-registers-one-ministry` reading **7 and ZERO**. Needle two, the
-union of `sha256` and the Arabic «بصمة»: **EN 164 · AR 320**, and the Arabic now *exceeds* the English
-everywhere. **Both are wrong and they are wrong in opposite directions.** The Arabic ordinarily writes
-«بصمةُ بايتاتٍ sha256», so the union double-counts it, *and* uses «البصمة» as a bare noun in discussion,
-which inflates it further — while the Kurdistan pair's Arabic writes «بصمةُ النصّ المستخرَج 7608e8bf…»
-with no `sha256` token anywhere, so needle one's zero was a claim about the string and not about the
-document. **The pair does declare its digests; this desk could not see them.** *#166 is one cycle old and it
-was earned again, twice, inside one hour, on the register the cycle's own thread is about — and in the
-direction that costs a finding rather than the direction that invents one.* **No number is reported, and no
-defect is claimed, because the unit of a digest declaration is a `sources[]` ENTRY and not a string.** That
-instrument is queued for the Assertions Engineer rather than built here: the founder directive forbids a new
-assertion unless a defect on a served page needs one, and nothing here has been shown to be a defect.
-
-### What this section does NOT claim
-
-It does not claim the two editions disagree about their digests — see immediately above; two sweeps
-disagreed with each other and neither is evidence. It does not claim the five rulings are a new **family**:
-#169 and #170 joined assertion discipline, #171 and #172 joined reachability, which keeps no running count,
-and #173 joined operating cost. **No new family for the thirteenth consecutive week and seventy-seven
-consecutive rulings** — the last was the operating-cost family at #94 and #96 on 2026-10-11 — which remains
-a claim about the taxonomy rather than about the weeks. It does not claim the pointer-column normalisation
-raised at the 12-06 consolidation was done; it was not, and it stays queued for the reason that review gave.
-
-**Owed to the next consolidation, written in the section so it is carried by the form and not by a memory:**
-the 2026-12-06 section's roll to archive, which this cycle's own two-cycle rule puts at the 2026-12-21
-review; the pointer-column normalisation, two cycles old; the digest-parity instrument named above; and
-**#173's forward question, which this review is the first artefact able to test — how many of this
-operation's running ORDINALS were computed by adding one to the sentence before them rather than against the
-population?** Asked once, over the two-clock ship count, it returned **eleven against a recorded eight**.
-
----
+**ARCHIVED 2026-12-27** → `agents/guidebook/ARCHIVE-2026-12-07_2026-12-13-consolidation-section.md`
+(7,588 bytes). Rolled out at the 2026-12-27 weekly review, which made it the
+third-newest cycle. Its headline was that the register was true on arrival for the sixteenth and
+seventeenth consecutive weeks, five rulings filed (#169–#173) and five for five on the range and on
+family placement — and that the review found BOTH of `CLAUDE.md`'s own edition counts wrong at once and
+disagreeing with each other, which is why the maintenance rule there now owes two facts about the past
+and not three.
 
 ## Consolidation — 2026-12-06 (weekly review; covers 2026-11-30 → 2026-12-06)
 
