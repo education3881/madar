@@ -2831,6 +2831,33 @@ them separately.*
 
 *The worktree was removed after the reading and nothing in it was committed.*
 
+**RE-MEASURED AGAINST A CORPUS ONE PIECE LARGER — 2026-12-27, SECOND CONTENT RUN, AFTER THAT RUN SHIPPED THE
+UNTAGGED SINGLE `2026-12-26-kuwait-pirls-two-school-counts`.** The approved corpus is **89** where the table
+above read 88, and the sitemap is **274** where it read 272.
+
+| | as the table above reads it | as tomorrow's commit will read it |
+|---|---|---|
+| sitemap | 272 → 276 | **274 → 278** |
+| the delta | +4 | **+4, unchanged** |
+| net facet change | ZERO | **ZERO** |
+| `dist/browse` | 43 → 43 | **43 → 43** |
+
+Re-derived with the same model, validated at 43 of 43 name for name against this run's own control build before
+it predicted anything, and run over the pair **on top of** today's second ship rather than on the morning's
+corpus. **Only the two absolutes move; every delta holds.** *A flip cost's deltas are properties of the piece
+and its absolutes are counts over every other run's work too, which is why a run rebuilds rather than pastes a
+number.*
+
+**AND THE PAIR'S THREE FLIP-SENSITIVE BILLS WERE MEASURED TOGETHER, AS ONE COMMIT AND NOT AS TWO PIECES:**
+`qa_annotation_figures` **OK**, `qa_claim_registers --check` **CLEAN at 605**, `qa_citation_identity --check`
+**CLEAN at 469**. **Zero provenance rows are owed by tomorrow's opening.**
+
+**THE SAME SWEEP PRICED EVERY OTHER ROW ON THE BOARD, ONE AT A TIME, WHICH IS THE UNIT A FLIP COMMIT ACTUALLY
+HAS:** all **fourteen** remaining held rows return `OK` / `CLEAN` / `CLEAN` on a flags-flipped tree — the ten
+Edition 10 rows, the two Edition 09 spares and both remaining untagged singles. **No day of this window can
+discover one of these three bills at its gate**, which is the 2026-12-02 lesson executed for a whole week
+instead of for a day.
+
 **THE RAIL FEASIBILITY WAS MEASURED AS THE GATE ACTUALLY ASKS IT AND NOT AS A PER-ROW COUNT.**
 `qa_body_links`'s inbound limb fails any approved piece that nothing points at, so the question is whether
 **every** held row can pay at least one rail back at the same time. Solved as a bipartite matching over all
