@@ -3151,6 +3151,39 @@ the same lesson the 12-20 review learned at its own cost, the growth bet of 12-1
    was first read as IPv6-only, which would have been a new named signature, and `getent ahostsv4` returns an A record —
    the resolver answered a narrower question than the one being asked, #163's family on a resolver, the SECOND instance
    in one run after the growth function's own parser.
+   **AND THE MENA HALF WAS WALKED ON 2026-12-28 BY THE DAILY RUN, AFTER THAT DAY'S THIRD SHIP:**
+   `content-drafts/recon/2026-12-28-ed11-door-census.md`, **THIRTEEN GCC AND NON-GCC MENA DOORS**, which is the
+   complement of the 12-27 Asian census and names no theme for the same reason. **Seven answered whole, and the
+   census's cheapest yield is that FOUR SHAPES THIS OPERATION ALREADY HAS NAMES FOR ALL RECUR IN ONE
+   AFTERNOON:** Oman serves **200 with 77 bytes and ZERO served characters** — the third register on record
+   under a hundred characters behind a 200, after `abegs.org` at 79 and `gcc-sg.org` at 589 — and its
+   `/sitemap.xml` and `/en/home` both 404; **Syria serves 174,397 bytes whose entire served text is SIXTY-FIVE
+   CHARACTERS of «جاري تحميل البيانات»**, the `eec.mn` and `moe.gov.cn` shell shape; Egypt answers **403 from an
+   Azure Application Gateway with a browser client name**, so the refusal is not the client name; and **Iraq's
+   own domain hands this runner to `securegateway.com`**, so that refusal is an intermediary's and the register
+   has not been reached at all. Saudi ETEC and Jordan timed out at **25 s and again at 30 s** — two probes, not
+   a disposition (#20).
+   **TWO FIGURES OF THE 12-02 GCC PIECE REPRODUCE FOUR WEEKS LATER AND THAT IS THE CONTROL:** Bahrain's index
+   declares **148** and Kuwait's **43**, exactly as that piece serves them — and the new fact beside Kuwait's is
+   that **42 of its 43 declared addresses carry no `<lastmod>` where Bahrain's 148 carry 148.** **Lebanon's
+   `/sitemap.xml` is a 404 that serves 43,954 bytes with zero `<url>`, zero `<loc>` and zero `<sitemap>`** — a
+   machine-readable request answered with a human-readable refusal. **And Syria's shell declares EIGHTEEN
+   addresses with eighteen dates**, so the door that is shut from the front is open from the side, which is #163
+   read through a renderer.
+   **THE STRONGEST CANDIDATE IS ANCHORED AND ITS CONTROL IS ALREADY RUN: `moe.gov.sa/sitemap.xml` answers 200 at
+   1,367,105 bytes declaring 6,013 distinct addresses, and NOT ONE OF THEM RESOLVES.** All 6,013 are `http` and
+   all 6,013 name `portal-new.moe.gov.sa`, a host with **no DNS record** from this runner, while `moe.gov.sa`
+   and `www.moe.gov.sa` both resolve. **Eight declared addresses were sampled at a fixed seed, four `/en` and
+   four `/ar`: all eight fail at the declared host and all eight of the SAME PATHS answer 200 on the host that
+   serves the index**, at 222,665 to 234,673 bytes each. *The index is right about every path and wrong about
+   the host and the scheme in all 6,013 entries — so the documents exist and the index points at none of them.*
+   Beside it: **5,585 `/ar` against 428 `/en`**, thirteen Arabic addresses for every English one; **5,048 of
+   6,013 dated**, the dates running **2008-05-28 to 2026-12-22**, and **2020 holding 54 against 2019's 540 and
+   2021's 490.** **The boundary is written into the recon so a brief inherits it:** no intent is inferred from a
+   hostname, the register is NOT called unreachable, and 428 of 6,013 is a property of the INDEX and not a
+   measurement of how much English the apex serves.
+   **So the slate stands at TWO anchored candidates and SEVEN owed, with nothing blocked by a theme.**
+
 2. **A SERVED editorial future of this publication's own stops being a future.**
    `2026-05-31-qatar-humanity-spark-strategy` prints *The four STEM schools have to open by 2026* — this
    desk's own verb, correctly hedged, in a body a reader can load today. On 1 January it is a requirement
