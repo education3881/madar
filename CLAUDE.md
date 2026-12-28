@@ -434,7 +434,43 @@ Read on every run, in this order:
    2026-12-22, cells 4 to 7 closed 12-22 and 12-23 across three desks, and it SHIPPED 2026-12-28 as Edition
    10's FIRST piece, which is the founder directive's own instruction for this row executed to the letter.
    The parenthesis above is correct as the record of 2026-11-25 and is not a statement about today.* So
-   **the last piece to ship is `2026-12-27-maldives-moe-two-founding-years` on 2026-12-28** — *One school,
+   **the last piece to ship is `2026-12-24-adek-three-names-one-rule` on 2026-12-28** — *One rule in two
+   languages, and three names for one page* — **EDITION 10's THIRD and the THIRD SHIP OF ONE DUBAI DAY**,
+   flipped at `b5716e7` by the **DAILY run**, which opened 13:16:28Z = 17:16 +04 and is killed 20:16 +04, so
+   its whole window sits inside one Dubai day. **NOT A TWO-CLOCK SHIP, AND THE CONTROL SAYS SO RATHER THAN
+   THE HABIT:** the prescribed form returns **2026-12-28** and the same command **without** `-local` returns
+   **2026-12-28**, so the tally of nineteen derived at this morning's Edition 10 gate is **unmoved** for the
+   second consecutive ship. **THE REGISTRY WAS NOT TOUCHED** — an `edition: 10` piece shipping inside Edition
+   10's own week moves no row. Zero FAIL and zero REFUSED of forty on the FIRST build with the flags already
+   flipped and the rails already written, control green on all forty on the same parent, all twelve
+   build-job gates CLEAN against the same `dist`, **sitemap 280 to 282 at exactly the +2 derived from
+   `taxonomy.ts`'s own facet bars before any sitemap was read, browse 43 to 43 at the derived net facet
+   change of ZERO** with the model validated at 43 of 43 name for name first, all **eleven** remaining held
+   slugs absent from `dist` and from the sitemap, and **all three flip-sensitive bills free at 613 and 476
+   with ZERO provenance rows hand-written**, all 13 having been paid and proved at cell 7 three days
+   earlier. **BOTH permissible reciprocal rails written in both editions and TWO declined at the cap**, each
+   of the four rendered twins asserted to name the new slug and each serving five related links where it
+   served four, inbound **0 to 2 in each edition**, and the board re-scored from disk after the writes as a
+   **maximum matching** — feasible 11 of 11 under the cap of six and 11 of 11 under the split cap of eight,
+   **no held row losing a target**, board minimum ONE at `2026-12-20-adek-eleven-nurseries-seven-names`,
+   whose single target this commit did not touch and wrote down. **AND THE ONE THING TO CARRY OUT OF IT IS
+   THAT A RESERVE ROW IS NOT A QUEUE: IT IS A SET RANKED BY RAIL MARGIN, AND THE RANKING RUNS OPPOSITE TO
+   AGE.** Two reserve rows inside this edition could have shipped today; this one held **two** permissible
+   reciprocal targets and `2026-12-17-adek-parent-survey-no-figure` held **three**, so the thinner margin
+   went first — and it is the YOUNGER row by a week, having reached 7 of 8 on 12-25 against the other's
+   12-18. *A rail cap is a property of the board on the day, so a row with two targets loses its margin to
+   somebody else's flip faster than a row with three; age is the wrong key and room is the right one, and
+   on this board the two keys disagree.* Gate:
+   `content-drafts/verdicts/2026-12-28-adek-three-names-one-rule-publish-gate.md`.
+   **AND THE CLAUSE THIS REPLACES WAS CORRECT WHEN IT WAS WRITTEN AND WENT STALE BY A THIRD SHIP ON ITS OWN
+   DAY, WHICH IS THE FOURTH CONSECUTIVE DAY THIS LINE HAS BEEN MOVED MORE THAN ONCE.** Its own text records
+   that it arrived stale because a second ship landed on 12-27, then that it had become the thing it
+   described; this is the third ship of the third day in a row to need it moved twice. *A rule narrowed to
+   two facts about the past cannot be made stale by work in flight, and under a directive whose floor is one
+   a day and whose board holds five rows of surplus, the thing that moves it is simply a day with three
+   ships in it.*
+   **THE SUPERSEDED READING FOLLOWS AND IS CORRECT AS HISTORY.** It read: the last piece to ship is
+   `2026-12-27-maldives-moe-two-founding-years` on 2026-12-28** — *One school,
    two founding years, and a calendar only one edition keeps* — **AN UNTAGGED SINGLE, so NO REGISTRY ROW
    MOVED**, flipped at `9527c2e` by the FIRST CONTENT RUN of the Dubai day, the same run that closed cells 6
    and 7. **NOT A TWO-CLOCK SHIP, AND THE CONTROL SAYS SO RATHER THAN THE HABIT:** the prescribed form
