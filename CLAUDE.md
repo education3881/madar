@@ -434,6 +434,60 @@ Read on every run, in this order:
    2026-12-22, cells 4 to 7 closed 12-22 and 12-23 across three desks, and it SHIPPED 2026-12-28 as Edition
    10's FIRST piece, which is the founder directive's own instruction for this row executed to the letter.
    The parenthesis above is correct as the record of 2026-11-25 and is not a statement about today.* So
+   **the last piece to ship is `2026-12-20-adek-eleven-nurseries-seven-names` on 2026-12-29** — *Eleven
+   nurseries, seven names, and one of them a school* / «إحدى عشرة حضانة، وسبعةُ أسماء، وواحدٌ منها مدرسة» —
+   **EDITION 10's FOURTH AND THE FIRST SHIP OF THAT DUBAI DAY**, flipped at `9d38422` by the content run that
+   opened **2026-12-28 19:10:40Z = 23:10:40 +04** and is killed **2026-12-29 02:10:40 +04**, so fifty minutes
+   of it sit on 28 December and two hours on 29 December. **A TWO-CLOCK SHIP, AND THE RUN CHOSE IT:** the
+   prescribed form returns **2026-12-29** and the same command without `-local` returns **2026-12-28**.
+   **THE TWENTIETH, AND THE TALLY WAS DERIVED AT THE GATE RATHER THAN INHERITED** — 62 distinct flip commits
+   over the approved corpus, **20 naming two different days in the two clocks**, less `b3b4041`, the founding
+   import the 12-28 gate had already examined and rejected, so nineteen stand before this one and the 12-28
+   figure is confirmed by re-derivation rather than carried. **THE CHOOSING IS THE WHOLE OF THE JUDGMENT AND
+   IT IS ARITHMETIC:** 2026-12-28's floor was met **four times over** — the opening pair at 03:15 +04, the
+   Maldives single, and the three-names row at 17:1x +04 — and **all eight of those URLs answered 200 from
+   this desk before any edit**, so a commit inside the run's first fifty minutes would have served a
+   **redundant fifth piece on a four-times-covered day**. Held past 00:00 +04 the same commit is 2026-12-29's
+   first ship and it ships **the row the 2026-12-27 review assigned to that exact day.** *A run whose window
+   contains the operation's own midnight is holding its deadline in its hand; every run on one side of it is
+   only reading a date.* **THE REGISTRY WAS NOT TOUCHED.** Zero FAIL and zero REFUSED of forty on the FIRST
+   build with the flag flipped and the rail written, control green on all forty on the same parent, all
+   twelve build-job gates CLEAN against the same `dist`, **sitemap 282 to 284 at exactly the +2 derived from
+   `taxonomy.ts`'s own facet bars before any sitemap was read, browse 43 to 43 at the derived net facet
+   change of ZERO** with the model validated at 43 of 43 name for name first, all **ten** remaining held
+   slugs absent from `dist` and from the sitemap, and **all three flip-sensitive bills free at 616 and 478
+   with ZERO provenance rows hand-written**, re-measured here against a corpus **four pieces larger** than
+   the 12-27 pre-flight that priced this row free. **ONE permissible reciprocal rail written in both
+   editions** — `2026-05-27-uae-madrasa-tiktok` 5 to 6, to the cap — **and TWO declined at the cap of six**,
+   each rendered twin of the target asserted to name the new slug exactly once and to serve six related
+   links where it served five, inbound **0 to 1 in each edition**, the limb's minimum exactly and the whole
+   of what this row's board position allowed. **AND THE ONE THING TO CARRY OUT OF IT IS THAT A FLIP SPENDS
+   THE NEXT ROW'S MARGIN AND NOT ONLY ITS OWN.** This row held **exactly one** permissible target and was
+   the board minimum, and that slot was contested by `2026-12-14-dubai-cares-framework-only-one-is-searchable`
+   — so clearing it first was the review's written reason for this day. The board re-scored from disk **after**
+   the write is feasible **10 of 10 under the cap of six and 10 of 10 under the split cap of eight**, and the
+   dubai-cares row goes **2 to 1**: **it is now the board minimum, exactly where this row stood an hour
+   before**, and its remaining slot, `2026-12-07-china-preschool-records-thirteen-grounds` at room 1, **is
+   wanted by `2026-12-26-japan-mext-topics-archive-served-empty` too, which holds three targets to its one.**
+   *So japan-mext's cell 8 declines that slot and spends one of its other two, or dubai-cares flips first —
+   and the only instrument that sees any of it is arithmetic over `related:` run AFTER the write rather than
+   before it.* **The split cap of eight was available and NOT used, because no held row names either declined
+   target**: a decline at the cap is free bookkeeping, a decline with room is a payment, and *a decline nobody
+   is waiting on is neither.* **AND ITS CELL 8 ASSERTED THE STILL'S PROSE AGAINST THE DRAWING AND 31 OF 32
+   CLAUSES PASSED**; the failure is the `<desc>`'s own opening summary, *drawn on two pitches and ONE length*,
+   where the page carries **five** distinct stroke lengths and the same `<desc>` states the true, LOCAL claim
+   correctly two sentences later. Repaired in the `<desc>` alone, **the drawing untouched** and re-parsed
+   after the write to prove it, with both `hero.alt` fields and the `aria-label` checked and clean. *Eight
+   deep by the count the 2026-12-22 cell-7 bill was keeping, and the FIRST instance whose defect is a SUMMARY
+   of claims the same document then makes correctly — the prose was not wrong about the drawing, it was wrong
+   about its own next paragraph.* Gate:
+   `content-drafts/verdicts/2026-12-29-adek-eleven-nurseries-seven-names-publish-gate.md`.
+   **AND THE CLAUSE THIS REPLACES WAS CORRECT AND WAS MOVED BY A SHIP ON THE NEXT DAY RATHER THAN ON ITS
+   OWN, WHICH ENDS A RUN OF FOUR CONSECUTIVE DAYS IN WHICH THIS LINE WAS MOVED MORE THAN ONCE.** *Four days
+   of multiple ships made this line look like a sentence that cannot be kept; one day with one ship in it
+   shows the rule working as the 2026-12-14 narrowing intended — two facts about the past, moved by the one
+   event that is allowed to move them.*
+   **THE SUPERSEDED READING FOLLOWS AND IS CORRECT AS HISTORY.** It read:
    **the last piece to ship is `2026-12-24-adek-three-names-one-rule` on 2026-12-28** — *One rule in two
    languages, and three names for one page* — **EDITION 10's THIRD and the THIRD SHIP OF ONE DUBAI DAY**,
    flipped at `b5716e7` by the **DAILY run**, which opened 13:16:28Z = 17:16 +04 and is killed 20:16 +04, so
