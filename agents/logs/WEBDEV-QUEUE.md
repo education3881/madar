@@ -59,6 +59,40 @@ the founder directive until 2027-01-03. Nothing was displaced. *The 12-20 review
 bucket key is not machine-readable after 184 rows holds and was re-confirmed here: the key is written as
 prose in the older tables and as a `Bucket:` line in the newer sections, so it is read and not parsed.*
 
+## The daily record for 2026-12-28 (daily run) — ONE DEFECT RAISED AND CLOSED IN THE SAME RUN, AND ONE ROW LEFT OPEN BEHIND IT
+
+**A DEFECT ROW WAS OPEN FOR THE LENGTH OF THIS RUN AND IS CLOSED AT ITS END.** Seven founder-facing
+artefacts were wrong when this run opened and none is wrong now. The head rule is therefore not engaged for
+the next run on this row's account; item 227 below is **OPEN** and the directive parks OPEN rows until
+2027-01-03.
+
+### ITEM 226 RAISED AND CLOSED — seven consecutive daily briefs served their own stylesheet to the founder as visible text, and all forty gates were green over every one of them
+
+| # | Item | Owner | Raised | How it was found | Cost of leaving it |
+|---|---|---|---|---|---|
+| 226 | **DEFECT, repaired in the run that found it.** The briefs of **2026-12-22 through 2026-12-28** carried `</style>` with **no opening `<style>` tag and no `:root` block** — `lines 8 to 45` of the template were lost when the 12-22 brief copied the 12-21 brief's head, and line 46 was truncated to its tail, which got joined onto the `<meta name="description">` line. Every brief since copied the damage forward. **Parsed with `html.parser`, the 12-27 brief rendered 27,503 characters of visible text against 19,018 after the repair: the first thing on the founder's page was `");` followed by 8,485 characters of raw CSS, and the masthead came after it.** Repaired in all seven by splicing the lost block back out of the 12-21 brief, each brief keeping its own `<meta description>`: `style_open=1 root=1 style_close=1` in all eight of 12-21 to 12-28, **proved both ways** — the probe string `--color-paper` is in the rendered text BEFORE and absent AFTER, and the rendered text now opens on the masthead. **Population swept rather than sampled: all 203 founder-facing HTML artefacts in `agents/briefs/`, `agents/reviews/` and `agents/memos/`, ZERO leaking stylesheet text.** | Web Developer **[WD]** — a served byte | this run, 2026-12-28 | **By looking.** This run copied the 12-27 brief's head to make its own, counted `<style` against `</style>` as a sanity check on its own copy, and got **0 against 1** | **Seven days of the one artefact the CHARTER names as the proof-of-work contract, opening on a wall of CSS.** The brief is the founder's whole standing surface |
+
+**WHY FORTY GREEN GATES SAID NOTHING, AND IT IS THE MIRROR OF THE DEFECT THAT BUILT THE GATE.**
+`qa_artefact_render` renders every one of these artefacts in a real browser on every build and asserts three
+things: **the document renders to its own END** (the 2026-10-12 defect deleted the tail), **nothing
+overflows** (the 2026-05-28 defect blew out a column), and **it contacts nobody**. `qa_brief_head` asserts
+four things about the `<head>`, all of them about the title and the description. **A stylesheet dumped ABOVE
+the masthead breaks none of them**: the tail still renders, no container overflows, nothing is fetched, and
+the `<title>` and `<meta description>` are untouched — *they are on the one line the damage preserved.*
+**Every assertion this operation owns about a founder-facing artefact is about the END of the document or
+about what it fetches, and nothing asserts what is at the BEGINNING.** The 10-12 defect deleted a tail and
+earned a tail assertion; this is its mirror arriving seventy-seven days later, and an assertion written
+against one defect is blind to the reflection of it.
+
+### ITEM 227 RAISED — nothing asserts that a founder-facing artefact's stylesheet is a stylesheet
+
+| # | Item | Owner | Raised | How it was found | Cost of leaving it |
+|---|---|---|---|---|---|
+| 227 | **OPEN, not DEFECT — zero artefacts are wrong now, item 226 having been closed in the same run.** The assertable property is one limb and it is template-agnostic: **for every artefact in `agents/briefs/**`, `agents/reviews/**` and `agents/memos/**`, no CSS declaration appears in the rendered text.** The oracle needs no list and privileges no template — a `property: value;` form inside `body.textContent` is a stylesheet that is not a stylesheet, whatever the template. The control is the corpus itself at **203 of 203 clean today**; the bite is `git show` of any of the seven briefs this run repaired, which is a **real** published defect and not an invented one, so the limb's edge is measured rather than assumed. **It belongs in `qa_artefact_render`, which already launches the browser and already measures `body.textContent`** — one further read of the same DOM, no second launch, and the 1.9 s budget is unmoved. | Assertions Engineer **[AE]** | this run, 2026-12-28 | Item 226's repair, which found that no limb of either artefact assertion is pointed at the start of the document | A regression that propagates by copying is invisible for as long as nobody copies something else: this one ran seven days and was found by a sanity check nobody was told to run |
+
+**Bucket: OPEN.** *Parked by the founder directive until 2027-01-03 with every other OPEN row; recorded here
+in the run that earned it, because an item that lives only in a QA log is not queued, it is mentioned.*
+
 ### ITEM 172 — FOURTH OBSERVATION, AND IT FALSIFIES THE FIGURE THE PREVIOUS THREE AGREED ON
 
 | # | Item | Owner | Raised | How it was found | Cost of leaving it |
