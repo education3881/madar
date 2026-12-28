@@ -13,6 +13,7 @@ related:
   - 2026-05-28-ghana-cbe-curriculum
   - 2026-12-09-brazil-alfabetiza-four-dead-links
   - 2026-07-07-lebanon-crisis-schooling
+  - 2026-12-27-maldives-moe-two-founding-years
 contains_composites: false
 arabicVersion: 2026-12-19-luminos-sixty-two-counters-none-in-the-text
 sources:

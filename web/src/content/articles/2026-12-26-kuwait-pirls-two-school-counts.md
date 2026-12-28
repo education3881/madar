@@ -12,6 +12,7 @@ related:
   - 2026-05-28-kuwait-ccet-arabic-tests
   - 2026-12-15-alwaleed-mustaqbal-four-totals
   - 2026-12-12-sierra-leone-eight-counters-no-year
+  - 2026-12-27-maldives-moe-two-founding-years
 contains_composites: false
 hero:
   src: "/stills/2026-12-26-kuwait-pirls-two-school-counts.svg"

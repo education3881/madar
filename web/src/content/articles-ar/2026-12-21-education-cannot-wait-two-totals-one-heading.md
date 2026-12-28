@@ -13,6 +13,7 @@ related:
   - 2026-07-07-chad-sudanese-refugee-schooling
   - 2026-05-31-qatar-humanity-spark-strategy
   - 2026-12-12-fe-y-alegria-thirteen-years-ten-entries
+  - 2026-12-27-maldives-moe-two-founding-years
 contains_composites: false
 englishVersion: 2026-12-21-education-cannot-wait-two-totals-one-heading
 sources:
