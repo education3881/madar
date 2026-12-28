@@ -14,6 +14,7 @@ related:
   - 2026-11-26-uae-pisa-2025-all-three-lists
   - 2026-12-08-china-ai-literacy-framework-two-warnings
   - 2026-12-14-fe-y-alegria-twenty-three-three-ways
+  - 2026-12-20-adek-eleven-nurseries-seven-names
 arabicVersion: 2026-05-27-uae-madrasa-tiktok
 sources:
   - title: "Madrasa — platform homepage (bilingual Arabic / English; self-description as free Arabic-language K-12 STEM video platform under Mohammed bin Rashid Al Maktoum Global Initiatives)"

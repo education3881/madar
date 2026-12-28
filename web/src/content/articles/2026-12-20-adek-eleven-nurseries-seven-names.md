@@ -14,7 +14,7 @@ related:
   - 2026-06-10-rak-iqra-arabic-diglossia
 contains_composites: false
 arabicVersion: 2026-12-20-adek-eleven-nurseries-seven-names
-approved: false
+approved: true
 hero:
   src: "/stills/2026-12-20-adek-eleven-nurseries-seven-names.svg"
   alt: "A paper-cream page in ink. Three short rules stand at the top of the page, equal in length and tightly spaced: the three separate paragraphs in which the department states how many private nurseries run its Emirati classroom. Below them the page is left clear for exactly the space three more rules would occupy, and that clear band is the finding: the number is stated three times in prose and appears nowhere in the list it counts. Then eleven rules are stacked down the page at a wider spacing, all of them exactly the same length, because the eleven entries of that list carry no quantity of their own and differ only in their names. To the left of the eleven, clear of them, three brackets gather the rules that share a name: one bracket takes three rules, the other two take two each. Four rules stand unbracketed. Four names and three brackets are the seven distinct names the eleven entries carry. Three of the eleven rules are drawn in warm kiln-orange: the three entries the page does not call a nursery. Two of those three lie inside one bracket, because they share a name, and the third stands on its own and is the entry the page calls a school. Nothing is labelled and nothing is numbered."
