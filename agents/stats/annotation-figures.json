@@ -14047,6 +14047,181 @@
       "provenance": "Written by hand on 2026-12-27 (Asia/Dubai) by the SECOND CONTENT RUN, on a flags-flipped scratch tree, and this row did NOT ship today: its bill was measured at this run own publish-gate triage, which is why a different piece shipped, and it is paid in the same run so that whichever run flips it owes nothing at the gate. 101 annotation quantities in 36 distinct tokens, every one owed by THIS pair and none by any other. EXACTLY THREE OF THE 36 ARE FIGURES ABOUT EDUCATION - 15,042, 6,780 and 8,262, the register own NPSE entry figures - AND ALL THREE COME FROM ONE SENTENCE THAT NEITHER BODY QUOTES, which is what this bill bought: both annotations said the register 2021 paragraph was quoted in the body \"verbatim and in full\" and both bodies quote THREE sentences of FOUR. Repaired in both editions in the same run, and the fourth sentence is left out of the bodies on the entry own stated ground, a year-on-year increase being an entry trend and this piece making no statement about entry trends. The other 33 are measurements OF DOCUMENTS or fragments of them: seven byte lengths, three character counts of served text, one HTTP status code, eight fragments of a date or a time string cut by #114 own digit boundary, five compression or growth ratios, two Wayback capture identifiers, one HTML numeric character reference, three counts of addresses or elements, and three of this publication own ruling and record numbers read as decimals. THIS TOKEN: THIS PUBLICATION OWN RULING NUMBER, #114 - the ruling this very register exists under - cited in the annotation repair this run made two paragraphs above, where the entry explains why the three withheld figures carry provenance rows rather than a body printing. IT IS BILLABLE BECAUSE THE REPAIR WROTE IT: the bill read 99 rows in 35 tokens before the repair and 101 in 36 after, so this run paid for its own correction, which is the third ruling number in this one bill and the clearest instance yet that #114 boundary is exact and the population it bounds is mostly not figures.",
       "lang_seen": "ar,en",
       "annotation": "see the sources[] entry named in THIS TOKEN above; the whole annotation is served in both editions"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "403",
+      "provenance": "MEASURED AT THIS DESK 2026-12-28 — the HTTP status `www.moe.gov.mv` returns to a request carrying curl's own default client name, read as the status line of `curl -s -o /dev/null -w '%{http_code}'` against `https://www.moe.gov.mv/en/about-us` with no client name set, against http 200 for the same URL under any other name. A status this desk OBSERVED, not a figure the register prints.",
+      "lang_seen": "en",
+      "annotation": "Ministry of Education, Higher Education and Skills Development, Maldives - '/en/about-us', the English edition of the ministry's own account"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "4,922",
+      "provenance": "MEASURED AT THIS DESK 2026-12-28 — the byte length of the challenge body served with that 403, the lower of two readings minutes apart; its entire served text by the reading chain the piece's own first source entry declares verbatim (script/style/noscript removed with contents, comments removed, every tag replaced by a newline, entities unescaped, lines trimmed, empty lines dropped, joined with single newlines) is the sixteen characters 'Just a moment...'. A length of somebody else's interstitial, not a figure about education.",
+      "lang_seen": "en",
+      "annotation": "Ministry of Education, Higher Education and Skills Development, Maldives - '/en/about-us', the English edition of the ministry's own account"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "4,924",
+      "provenance": "MEASURED AT THIS DESK 2026-12-28 — the byte length of the same challenge body on the second of two readings minutes apart, printed beside the 4,922 because the interstitial is not byte-stable and a single figure would have asserted that it is.",
+      "lang_seen": "en",
+      "annotation": "Ministry of Education, Higher Education and Skills Development, Maldives - '/en/about-us', the English edition of the ministry's own account"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "302",
+      "provenance": "MEASURED AT THIS DESK 2026-12-28 — the HTTP status `https://www.moe.gov.mv/about-us` returns, read with redirects NOT followed; its `location` is `/dv/about-us`. A status this desk observed.",
+      "lang_seen": "en",
+      "annotation": "Ministry of Education, Higher Education and Skills Development, Maldives - '/en/about-us', the English edition of the ministry's own account"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "163",
+      "provenance": "NOT A FIGURE — this publication's own ruling number, #163 in the canonical register at `agents/guidebook/INDEX.md` section 3, cited in the annotation as the name of a rule and read as a quantity by the digit boundary #114 sets. The Brunei flip of 2026-12-02 measured the same class on its own population (three ruling numbers among 28 distinct tokens); this is the third such token on this piece.",
+      "lang_seen": "en",
+      "annotation": "Ministry of Education, Higher Education and Skills Development, Maldives - '/en/about-us', the English edition of the ministry's own account"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "86",
+      "provenance": "NOT A FIGURE — this publication's own ruling number, #86 in the canonical register at `agents/guidebook/INDEX.md` section 3, cited as the name of the forced-determination rule the piece declines to force. Read as a quantity by the digit boundary and not by anything the register printed.",
+      "lang_seen": "en",
+      "annotation": "Ministry of Education, Higher Education and Skills Development, Maldives - '/en/about-us', the English edition of the ministry's own account"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "413",
+      "provenance": "MEASURED AT THIS DESK, 2026-12-27 and re-derived 2026-12-28 — the character length of the FIRST of the three paragraphs of the introduction on `https://www.moe.gov.mv/en/about-us`, by the reading chain the piece's own first source entry declares verbatim (script/style/noscript removed with contents, comments removed, every tag replaced by a newline, entities unescaped, lines trimmed, empty lines dropped, joined with single newlines), fetched direct from this runner with a generic client name, no archive and no search summary in the path. The second of the three is the paragraph the body quotes.",
+      "lang_seen": "en",
+      "annotation": "Ministry of Education, Higher Education and Skills Development, Maldives - '/en/about-us', the English edition of the ministry's own account"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "297",
+      "provenance": "MEASURED AT THIS DESK, 2026-12-27 and re-derived 2026-12-28 — the character length of the SECOND of those three paragraphs, the one the body quotes, by the same declared chain over the same fetch.",
+      "lang_seen": "en",
+      "annotation": "Ministry of Education, Higher Education and Skills Development, Maldives - '/en/about-us', the English edition of the ministry's own account"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "329",
+      "provenance": "MEASURED AT THIS DESK, 2026-12-27 and re-derived 2026-12-28 — the character length of the THIRD of those three paragraphs, by the same declared chain over the same fetch.",
+      "lang_seen": "en",
+      "annotation": "Ministry of Education, Higher Education and Skills Development, Maldives - '/en/about-us', the English edition of the ministry's own account"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "8,090",
+      "provenance": "MEASURED AT THIS DESK 2026-12-27 — the served-character count of `https://www.moe.gov.mv/dv/about-us` by the declared chain on the drafting day's fetch. Printed beside the 12-28 reading because the two disagree and the piece reports the disagreement rather than choosing one.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - '/dv/about-us', the DHIVEHI edition of the same page, served from the same host under the same navigation and with the same 5"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "8,086",
+      "provenance": "MEASURED AT THIS DESK 2026-12-28 — the served-character count of the same URL on five fetches at cell 6, four characters FEWER than the 12-27 reading, with both English documents reproducing exactly across the same interval. The change is not located and is not characterised, and neither edition of the piece says what the four characters were.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - '/dv/about-us', the DHIVEHI edition of the same page, served from the same host under the same navigation and with the same 5"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "1,039",
+      "provenance": "DERIVED AT THIS DESK from the three figures above, 413 + 297 + 329, and printed as the English introduction's total against the Dhivehi edition's single 1,739-character paragraph. Arithmetic over three measurements this desk made and declared, not a figure read from any register.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - '/dv/about-us', the DHIVEHI edition of the same page, served from the same host under the same navigation and with the same 5"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "206,358",
+      "provenance": "MEASURED AT THIS DESK, 2026-12-27 and reproduced EXACTLY 2026-12-28 — the byte length of `https://www.moe.gov.mv/en`, fetched direct from this runner with a generic client name, no archive and no search summary in the path, http 200 with zero redirects. Cited as the half of the control that did NOT move while the Dhivehi half did.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's English front page, cited for the two anniversary items, for the gallery beneath them and as the CONTROL that "
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "4,384",
+      "provenance": "MEASURED AT THIS DESK, 2026-12-27 and reproduced EXACTLY 2026-12-28 — the served-character count of `https://www.moe.gov.mv/en` by the reading chain the piece's own first source entry declares verbatim (script/style/noscript removed with contents, comments removed, every tag replaced by a newline, entities unescaped, lines trimmed, empty lines dropped, joined with single newlines).",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's English front page, cited for the two anniversary items, for the gallery beneath them and as the CONTROL that "
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "113",
+      "provenance": "MEASURED AT THIS DESK, 2026-12-27 and reproduced 2026-12-28 — occurrences of the string `href=` in the raw bytes of each front page, against 99 anchor ELEMENTS, the extra fourteen being `<link>` elements in the head. The unit was repaired at cell 5: the figure was right and its name was wrong.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's English front page, cited for the two anniversary items, for the gallery beneath them and as the CONTROL that "
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "17",
+      "provenance": "READ FROM THE REGISTER'S OWN SERVED TEXT, 2026-12-27 — the first of the six photo counts the gallery on `https://www.moe.gov.mv/en` prints beside its items (17, 15, 50, 46, 25, 10). A number the register publishes, counting photographs and not anything about education.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's English front page, cited for the two anniversary items, for the gallery beneath them and as the CONTROL that "
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "46",
+      "provenance": "READ FROM THE REGISTER'S OWN SERVED TEXT, 2026-12-27 — the fourth of those six gallery photo counts on the same page, by the same reading.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's English front page, cited for the two anniversary items, for the gallery beneath them and as the CONTROL that "
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "141",
+      "provenance": "NOT A FIGURE — this publication's own ruling number, #141 in the canonical register at `agents/guidebook/INDEX.md` section 3, cited as the acronym test the ministry's own front page satisfies. Read as a quantity by the digit boundary.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's English front page, cited for the two anniversary items, for the gallery beneath them and as the CONTROL that "
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "219,806",
+      "provenance": "MEASURED AT THIS DESK 2026-12-27 — the byte length of `https://www.moe.gov.mv/dv` on the drafting day's fetch, http 200 with zero redirects.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's Dhivehi front page, the other half of that control. Fetched direct from this runner on 2026-12-27 (Asia/Dubai)"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "5,196",
+      "provenance": "MEASURED AT THIS DESK 2026-12-27 — the served-character count of `https://www.moe.gov.mv/dv` by the declared chain on the drafting day's fetch.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's Dhivehi front page, the other half of that control. Fetched direct from this runner on 2026-12-27 (Asia/Dubai)"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "219,798",
+      "provenance": "MEASURED AT THIS DESK 2026-12-28 — the byte length of the same page on five fetches at cell 6, eight bytes FEWER, which is the same shortfall in the same direction as the Dhivehi `/about-us`. Printed beside the 12-27 figure with both dates.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's Dhivehi front page, the other half of that control. Fetched direct from this runner on 2026-12-27 (Asia/Dubai)"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "5,192",
+      "provenance": "MEASURED AT THIS DESK 2026-12-28 — the served-character count of the same page at cell 6, four characters fewer, by the same declared chain over five fetches.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's Dhivehi front page, the other half of that control. Fetched direct from this runner on 2026-12-27 (Asia/Dubai)"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "812",
+      "provenance": "DERIVED AT THIS DESK 2026-12-27 — the excess of the Dhivehi front page's served text over the English front page's, by subtraction of two measurements this desk made under one chain, and identical under the other chain. Cited to say that the excess is in WORDS and not in NUMBERS, which the 149-token comparison establishes separately.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's Dhivehi front page, the other half of that control. Fetched direct from this runner on 2026-12-27 (Asia/Dubai)"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "4,383",
+      "provenance": "MEASURED AT THIS DESK 2026-12-27 — the same page's served-character count under this publication's OWN EARLIER reading of it on the same day, one character lower. Both are correct for their own chain and neither is the page's own; the pair is printed because a single figure would have asserted that one ruler is the page's.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's Dhivehi front page, the other half of that control. Fetched direct from this runner on 2026-12-27 (Asia/Dubai)"
+    },
+    {
+      "slug": "2026-12-27-maldives-moe-two-founding-years",
+      "token": "5,195",
+      "provenance": "MEASURED AT THIS DESK 2026-12-27 — the same page's served-character count under this publication's own earlier reading of it on the same day, one character lower, the same one-character difference in the same direction as 4,384 against 4,383 and with the 812 gap identical under both rulers.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's Dhivehi front page, the other half of that control. Fetched direct from this runner on 2026-12-27 (Asia/Dubai)"
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

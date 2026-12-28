@@ -993,7 +993,9 @@
    "pieces": [
     "2026-10-23-bahrain-bqa-five-cycles:en",
     "2026-11-12-england-ofsted-exempt-cohort:en",
-    "2026-11-12-england-ofsted-exempt-cohort:ar"
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
+    "2026-11-12-england-ofsted-exempt-cohort:ar",
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
    ],
    "observed": "2026-12-10",
    "archived": true,
@@ -1019,9 +1021,9 @@
     "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
     "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
    ],
-   "observed": "2026-12-23",
+   "observed": "2026-12-27",
    "archived": null,
-   "archive_note": "HTTPError",
+   "archive_note": "archive error: timeout",
    "state": "ours-git-archived"
   },
   {
@@ -1052,7 +1054,9 @@
    "url": "https://education3881.github.io/madar/articles/2026-10-23-bahrain-bqa-five-cycles/",
    "pieces": [
     "2026-11-12-england-ofsted-exempt-cohort:en",
-    "2026-11-12-england-ofsted-exempt-cohort:ar"
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
+    "2026-11-12-england-ofsted-exempt-cohort:ar",
+    "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
    ],
    "observed": "2026-12-22",
    "archived": true,
@@ -1066,7 +1070,7 @@
     "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
     "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
    ],
-   "observed": "2026-12-23",
+   "observed": "2026-12-27",
    "archived": null,
    "archive_note": "HTTPError",
    "state": "ours-git-archived"
@@ -2038,9 +2042,7 @@
    "url": "https://mbsse.gov.sl/",
    "pieces": [
     "2026-12-12-sierra-leone-eight-counters-no-year:en",
-    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
-    "2026-12-12-sierra-leone-eight-counters-no-year:ar",
-    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+    "2026-12-12-sierra-leone-eight-counters-no-year:ar"
    ],
    "observed": "2026-12-14",
    "archived": true,
@@ -2065,9 +2067,7 @@
    "url": "https://mbsse.gov.sl/fqse/",
    "pieces": [
     "2026-05-25-bo-teacher-chalk:en",
-    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
-    "2026-05-25-bo-teacher-chalk:ar",
-    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
+    "2026-05-25-bo-teacher-chalk:ar"
    ],
    "observed": "2026-12-27",
    "archived": true,
@@ -3818,8 +3818,8 @@
   {
    "url": "https://www.adek.gov.ae/ar-AE/Sitemap",
    "pieces": [
-    "2026-12-17-adek-nursery-slug-school-page:en",
-    "2026-12-17-adek-nursery-slug-school-page:ar"
+    "2026-12-16-adek-five-test-pages:en",
+    "2026-12-16-adek-five-test-pages:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,
@@ -4183,8 +4183,8 @@
   {
    "url": "https://www.adek.gov.ae/en/Sitemap",
    "pieces": [
-    "2026-12-17-adek-nursery-slug-school-page:en",
-    "2026-12-17-adek-nursery-slug-school-page:ar"
+    "2026-12-16-adek-five-test-pages:en",
+    "2026-12-16-adek-five-test-pages:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,
@@ -4195,8 +4195,8 @@
   {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
-    "2026-12-24-adek-three-names-one-rule:en",
-    "2026-12-24-adek-three-names-one-rule:ar"
+    "2026-12-16-adek-five-test-pages:en",
+    "2026-12-16-adek-five-test-pages:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,
@@ -6854,6 +6854,51 @@
    "origin": 200,
    "origin_note": "HEAD",
    "state": "live-only"
+  },
+  {
+   "url": "https://www.moe.gov.mv/dv",
+   "pieces": [
+    "2026-12-27-maldives-moe-two-founding-years:en",
+    "2026-12-27-maldives-moe-two-founding-years:ar"
+   ],
+   "observed": "2026-12-27",
+   "archived": true,
+   "snapshot": "2026-11-02",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
+   "url": "https://www.moe.gov.mv/dv/about-us",
+   "pieces": [
+    "2026-12-27-maldives-moe-two-founding-years:en",
+    "2026-12-27-maldives-moe-two-founding-years:ar"
+   ],
+   "observed": "2026-12-27",
+   "archived": null,
+   "archive_note": "HTTPError",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.moe.gov.mv/en",
+   "pieces": [
+    "2026-12-27-maldives-moe-two-founding-years:en",
+    "2026-12-27-maldives-moe-two-founding-years:ar"
+   ],
+   "observed": "2026-12-27",
+   "archived": null,
+   "archive_note": "HTTPError",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.moe.gov.mv/en/about-us",
+   "pieces": [
+    "2026-12-27-maldives-moe-two-founding-years:en",
+    "2026-12-27-maldives-moe-two-founding-years:ar"
+   ],
+   "observed": "2026-12-27",
+   "archived": null,
+   "archive_note": "HTTPError",
+   "state": "archive-unknown"
   },
   {
    "url": "https://www.moe.gov.my/",

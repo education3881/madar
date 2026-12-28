@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink with one warm kiln-orange mark, used once. Eight horizontal rules stand one above another in a narrow band down the middle of the page, every one of them the same length and every one centred on the same vertical. The first seven are evenly spaced; the eighth stands a little further below the seventh than the seven stand from each other, so it reads as apart from them. Every one of the eight carries a shorter mark out to its left, all eight of those marks the same length and all of them beginning and ending on the same two verticals. Exactly one of the eight carries a mark out to its right as well, and it is the eighth, and that mark is the only colour on the page. One further mark of the same length stands out on the right below it, in the same right-hand position, with no rule beside it at all. Above the band, two short uprights stand on one horizontal, one in each half of the page and each the same distance from the centre, and the gap between their feet is nine times the spacing of the seven rows below. Nothing is labelled, there are no numerals anywhere, and no line touches any edge of the page.">
+  <desc>A paper-cream page in ink with one warm kiln-orange mark, used once. EIGHT HORIZONTAL RULES stand in a band down the middle, each 200 pixels long from x = 500 to x = 700 and so each centred on x = 600. THE FIRST SEVEN are at y = 180, 220, 260, 300, 340, 380 and 420, which is a pitch of 40 pixels; THE EIGHTH is at y = 480, 60 pixels below the seventh, so it stands further from the seven than they stand from one another. EVERY ONE OF THE EIGHT CARRIES A MARK TO ITS LEFT, each 110 pixels long from x = 360 to x = 470, so all eight begin on one vertical and end on one vertical. EXACTLY ONE OF THE EIGHT CARRIES A MARK TO ITS RIGHT, at y = 480, 110 pixels from x = 730 to x = 840, and it is the only kiln-orange in the file. ONE FURTHER MARK, in ink, stands at y = 540 from x = 730 to x = 840, the same length and the same position as that one, with no rule beside it. The left marks and the right marks are symmetric about x = 600, standing 130 to 240 pixels out on either side. ABOVE THE BAND, TWO UPRIGHTS of 50 pixels each run from y = 100 down to y = 150, their feet at x = 420 and x = 780, each 180 pixels from the centre vertical and 360 pixels apart, which is NINE TIMES the 40-pixel pitch of the seven rows. That is the whole of the ink: 19 lines, and 1 in orange. Nothing is labelled, there are no numerals, and the drawing spans x = 360 to 840 and y = 100 to 540 inside a 1200 by 600 frame, so no line touches an edge.</desc>
+  <rect width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#0E1B2C" stroke-width="2" stroke-linecap="butt">
+    <line x1="500" y1="180" x2="700" y2="180"/>
+    <line x1="500" y1="220" x2="700" y2="220"/>
+    <line x1="500" y1="260" x2="700" y2="260"/>
+    <line x1="500" y1="300" x2="700" y2="300"/>
+    <line x1="500" y1="340" x2="700" y2="340"/>
+    <line x1="500" y1="380" x2="700" y2="380"/>
+    <line x1="500" y1="420" x2="700" y2="420"/>
+    <line x1="500" y1="480" x2="700" y2="480"/>
+    <line x1="360" y1="180" x2="470" y2="180"/>
+    <line x1="360" y1="220" x2="470" y2="220"/>
+    <line x1="360" y1="260" x2="470" y2="260"/>
+    <line x1="360" y1="300" x2="470" y2="300"/>
+    <line x1="360" y1="340" x2="470" y2="340"/>
+    <line x1="360" y1="380" x2="470" y2="380"/>
+    <line x1="360" y1="420" x2="470" y2="420"/>
+    <line x1="360" y1="480" x2="470" y2="480"/>
+    <line x1="730" y1="540" x2="840" y2="540"/>
+    <line x1="420" y1="100" x2="420" y2="150"/>
+    <line x1="780" y1="100" x2="780" y2="150"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="3.2" stroke-linecap="butt">
+    <line x1="730" y1="480" x2="840" y2="480"/>
+  </g>
+</svg>
