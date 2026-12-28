@@ -434,7 +434,58 @@ Read on every run, in this order:
    2026-12-22, cells 4 to 7 closed 12-22 and 12-23 across three desks, and it SHIPPED 2026-12-28 as Edition
    10's FIRST piece, which is the founder directive's own instruction for this row executed to the letter.
    The parenthesis above is correct as the record of 2026-11-25 and is not a statement about today.* So
-   **the last pieces to ship are `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` AND
+   **the last piece to ship is `2026-12-27-maldives-moe-two-founding-years` on 2026-12-28** — *One school,
+   two founding years, and a calendar only one edition keeps* — **AN UNTAGGED SINGLE, so NO REGISTRY ROW
+   MOVED**, flipped at `9527c2e` by the FIRST CONTENT RUN of the Dubai day, the same run that closed cells 6
+   and 7. **NOT A TWO-CLOCK SHIP, AND THE CONTROL SAYS SO RATHER THAN THE HABIT:** the prescribed form
+   returns **2026-12-28** and the same command **without** `-local` returns **2026-12-28** as well, the flip
+   having landed after 00:00Z, so the tally of nineteen derived six hours earlier at this run's own Edition
+   10 gate is **unmoved** — *eleven consecutive ships had disagreed on their two clocks often enough that
+   the habit is now to assume they do, and the only thing that settles it is running the control.* **IT IS
+   THE SECOND SHIP OF A DAY WHOSE FLOOR WAS MET AT 03:15 +04 BY THE OPENING PAIR, AND THE LICENCE IS A
+   SURPLUS RATHER THAN A DAY — on arithmetic that runs the OTHER WAY from every judgment of this kind this
+   file records.** Twelve rows stand at 7 of 8 after it leaves the board, against the window's **six**
+   remaining days and a floor needing four more pieces: **so the board holds five rows of surplus, and the
+   binding risk is a row stranded past its window rather than a day left uncovered.** *The standing
+   sentence — a floor already met is not a licence to spend the board — was earned on boards of two and
+   three rows against the same number of days, and on a board of twelve against six it is answering a
+   question nobody is asking. A rule about scarcity does not become false when the scarcity ends; it
+   becomes silent, and a run that reads it as a prohibition strands the rows it was written to protect.*
+   Zero FAIL and zero REFUSED of forty on the FIRST build with the flags already flipped and the rails
+   already written, all twelve build-job gates green against the same `dist`, **sitemap 278 to 280 at
+   exactly the +2 cell 7 derived from `taxonomy.ts`'s own facet bars before any sitemap was read, browse 43
+   to 43 at the derived net facet change of ZERO**, all twelve held slugs absent from `dist` and from the
+   sitemap, and **all three flip-sensitive bills free at 609 and 472 — the two figures cell 7 predicted
+   hours earlier — with ZERO provenance rows hand-written at the gate**, because all **25** were written at
+   cell 7 and proved both ways there. **THREE reciprocal rails written in both editions and ONE declined at
+   the cap**, each of the six rendered twins asserted to name the new slug and each gaining exactly one
+   related link, inbound **0 to 3 in each edition** at three times the limb's minimum, and the board
+   re-scored from disk after the writes with **no held row losing a target** — the minimum being ONE, at
+   `2026-12-20-adek-eleven-nurseries-seven-names`, whose single target this commit did not touch and wrote
+   down. **AND THE ONE THING TO CARRY OUT OF IT IS THAT TWO OF THE RUN'S OWN INSTRUMENTS MANUFACTURED
+   ALARMS, AND BOTH WERE SPLITTERS.** A board score read `2026-07-07-netherlands-doorstroomtoets` as a HELD
+   row with **zero** permissible targets — a stranded row this flip would have had to protect — and it is
+   `approved: true` in both editions and has been since July: the script split the frontmatter on `---` as a
+   **substring** rather than on a **line that is exactly** `---`, so a `---` inside the block truncated it
+   above the `approved:` line. **It was caught because the gate that cares disagreed with the script**, a
+   held-slug sweep finding the piece's files in `dist` while `qa_held_assets` printed CLEAN, which cannot
+   both be true of a held piece. *That is 2026-12-27's own phantom-row lesson at one more remove — that day
+   split a table row on a spaced pipe, this one split a document on three hyphens, one day apart.* And a
+   **greedy** feasibility pass reported **11 of 12** held rows able to pay a rail back where a proper
+   augmenting-path **maximum** matching reports **12 of 12 under the cap of six and 12 of 12 under the split
+   cap of eight**. *A tally is not a matching — the 12-21 flip earned that — and a greedy matching is not a
+   maximum one, which is this flip's narrowing of it: the first pass gives each row the first target it
+   finds and never backs up, so one row taking a scarce slot reports the next as stranded when a swap would
+   have served both.* Gate:
+   `content-drafts/verdicts/2026-12-28-maldives-moe-two-founding-years-publish-gate.md`.
+   **AND THE CLAUSE THIS REPLACES WENT STALE BY THIS RUN'S OWN SECOND SHIP, WHICH IS THE THIRD CONSECUTIVE
+   DAY THIS LINE HAS BEEN MOVED TWICE AND THE SECOND TIME IN TWO DAYS THAT THE RUN THAT WROTE IT MADE IT
+   STALE.** Its own first sentence, written six hours ago, records that it arrived stale because a second
+   ship landed on 12-27 after the morning's; it then became the thing it had just described. *A maintenance
+   rule narrowed to two facts about the past cannot be made stale by work in flight, and it can still be
+   made stale by a ship — which is the one event the rule exists to track, so this is the rule working
+   rather than failing.* **THE SUPERSEDED READING FOLLOWS AND IS CORRECT AS HISTORY.** It read: the last
+   pieces to ship are `2026-11-22-abu-dhabi-irtiqaa-biennial-yield` AND
    `2026-12-16-adek-five-test-pages` on 2026-12-28** — **EDITION 10's FIRST AND SECOND, served in ONE
    COMMIT with the registry row, which the row's floor of TWO demands rather than the board choosing, and
    with EDITION 09 MOVED TO THE CLOSED STATE IN THE SAME SPLICE at eight pieces against a floor of six and
