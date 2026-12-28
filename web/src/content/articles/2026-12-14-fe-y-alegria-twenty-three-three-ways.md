@@ -13,6 +13,7 @@ related:
   - 2026-07-07-poland-ukrainian-students
   - 2026-05-28-ghana-cbe-curriculum
   - 2026-05-27-uae-madrasa-tiktok
+  - 2026-12-24-adek-three-names-one-rule
 contains_composites: false
 arabicVersion: 2026-12-14-fe-y-alegria-twenty-three-three-ways
 hero:

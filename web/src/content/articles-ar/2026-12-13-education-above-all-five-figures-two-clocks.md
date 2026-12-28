@@ -13,6 +13,7 @@ related:
   - 2026-07-07-sudan-exam-continuity
   - 2026-07-07-syria-certificate-recognition
   - 2026-07-07-lebanon-crisis-schooling
+  - 2026-12-24-adek-three-names-one-rule
 contains_composites: false
 englishVersion: 2026-12-13-education-above-all-five-figures-two-clocks
 sources:
