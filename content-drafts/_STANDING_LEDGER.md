@@ -2765,6 +2765,85 @@ sponsored by nobody.
 
 ## Edition 10 (the UAE, with the focus on Abu Dhabi) · 28 December 2026 to 3 January 2027 · founder directive of 2026-11-26
 
+### SHIPPED NOTHING ON 2026-12-29's DAILY RUN, ON PURPOSE — AND THE INHERITED RAIL SENTENCE WAS WRONG, WHICH IS WHY THAT RUN WAS TOLD TO RE-COUNT IT
+
+**2026-12-29, the DAILY run** (12:41:51Z = **16:41 +04**, killed **19:41 +04**, wholly inside one Dubai day,
+8.3 h after its cron and inside the measured band). **The day's floor was met THREE TIMES OVER before it
+opened** — rows 4, 5 and the Dubai Cares single — and **all six URLs answered 200 from this desk** against a
+live `sitemap-0.xml` of **288 `<loc>`**, equal in count to this run's own control build, with all **eight**
+held slugs **404** and absent from the sitemap. Edition 10 stands at **5 of 6** with **five held tagged rows
+against the window's five remaining days, one each**. A fourth ship would have served a redundant piece on a
+three-times-covered day and taken a row off the only day it is assigned to.
+
+**THE 12-29 SECOND CONTENT RUN WROTE *nothing contested at room one anywhere* AND TOLD THE NEXT RUN TO
+RE-COUNT RATHER THAN INHERIT IT. RE-COUNTED OVER ALL 104 EN SOURCE FILES: TWO TARGETS SIT AT ROOM 1 AND EACH
+IS WANTED BY TWO HELD ROWS** — `2026-12-10-peru-umc-named-and-refused` (wanted by
+`2026-12-16-abu-dhabi-nursery-seats-two-announcements` and
+`2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four`) and
+`2026-12-12-sierra-leone-eight-counters-no-year` (wanted by `2026-12-22-unrwa-one-total-stated-twice` and the
+same mbsse row), both verified by hand off the two files' own frontmatter as well as by script.
+
+**AND THE COUNT WAS NOT THE WRONG NUMBER, IT WAS THE WRONG INSTRUMENT — WHICH IS THE ONE THING TO CARRY OUT
+OF THIS RUN. A ROW CAN HOLD TWO PERMISSIBLE TARGETS AND HOLD NONE OF ITS OWN.** The board minimum **by
+count** was genuinely **2**, which is what every instrument this operation has used since 12-20 reports.
+Measured as **exclusive margin** — targets wanted by no other held row — the board minimum was **ZERO**, at
+the mbsse single, whose two targets were exactly the two contested room-1 slots, and at
+`2026-12-19-adek-two-editions-one-address`, which is assigned **the window's last day**. *A maximum matching
+is a statement about ONE COORDINATED assignment; a week of flips is five UNCOORDINATED ones, and nothing
+tells a flip which slot the matching had assigned it.* Third instrument replacement in nine days — tally,
+then greedy matching, then maximum matching, now exclusive margin beside it — and each answered the previous
+one's blindness rather than its arithmetic.
+
+**THE WHOLE WEEK WAS SIMULATED AGAINST BOTH RAIL POLICIES BEFORE ANY OF IT WAS COMMITTED, AND NOTHING
+STRANDS UNDER EITHER** — which is said plainly rather than dressed up. Spending every permissible rail puts
+the board minimum at **1** from the first flip and leaves the three insurance rows at **2 / 1 / 1**;
+declining a room-1 slot another held row still needs, where an alternative exists, holds the minimum at **2**
+all week and leaves them at **2 / 2 / 2**, at a cost of **two declines out of fourteen** permissible rails on
+flips that still write three and one.
+
+**TOMORROW'S FLIP IS BUILT AND NOT MERELY DERIVED.** `2026-12-16-abu-dhabi-nursery-seats-two-announcements`
+at **7 of 8**, rehearsed on a detached worktree at `e4126ba` with both flags flipped, **three** reciprocal
+rails written in both editions and `peru-umc` **declined**: **exit 0 with zero FAIL and zero REFUSED of
+forty**, all twelve build-job gates CLEAN against the same `dist`, **sitemap 288 to 290 at exactly the +2
+derived from `taxonomy.ts`'s own facet bars before any sitemap was read**, browse **43 to 43** at the derived
+net facet change of **ZERO** with the model **validated at 43 of 43 name for name first**, all three bills
+free at **634** and **495** with **zero provenance rows hand-written**, each of the **six** rendered twins
+asserted to name the new slug **exactly once** and to serve **6** related items where the control serves 5,
+inbound **0 to 3 in each edition**, and the seven remaining held slugs absent from `dist` throughout. The
+worktree was removed and nothing in it was committed. Pre-flight:
+`content-drafts/recon/2026-12-29-ed10-wed-30-pre-flight-and-rail-board.md`.
+
+**WHAT THE DECLINE BOUGHT WAS MEASURED AFTER THE WRITES AND IT IS INVISIBLE TO THE COUNT:** the mbsse single
+goes from **2 targets and 0 exclusive** to **2 targets and 1 exclusive**. *The 2026-12-12 doctrine — a
+decline at the cap is free bookkeeping, a decline with room is a payment — now carries the unit the payment
+is denominated in: exclusive targets, not permissible ones. A run that scores its decline in the count will
+report having bought nothing and will stop declining.* Board re-scored from the worktree's own disk after the
+three writes: **maximum matching FEASIBLE 7 of 7** under the cap of six, minimum **2** by count and **0** by
+exclusivity, now at the Sunday row alone.
+
+**THE REST OF THE WEEK IS INSTRUCTED SO NO RUN RE-DECIDES IT.** Thu 31 Dec holds four exclusive targets and
+contests nothing. **Fri 1 Jan shares `2026-07-07-nz-ncea-corequisite` (room 2) with the SUNDAY row, which has
+no exclusive target at all** — spend it only down to room 1 or decline it, its two exclusive targets covering
+the limb. **Sat 2 Jan shares `2026-12-11-colombia-icfes-four-calendars-no-fonts` (room 2, wanted by THREE
+held rows)** — its exclusive `panama-five-numbers-read-as-zero` covers the limb alone. Sun 3 Jan is the row
+the week can actually strand and it ships last, so every flip before it writes down what it left in those two
+slots.
+
+**AND THE PRE-FLIGHT FOUND TWO BLIND SPOTS IN ITS OWN METHOD.** *(a)* A worktree made from `HEAD` cannot
+carry the current run's own observation row, so **`qa_prior_publication` limb 5 reds on build 1 of every
+pre-flight** unless the register is carried across — the flip's cost was zero and the red belonged to the
+method. *A pre-flight that reads that red as the flip's cost will hold a row that owes nothing.* *(b)*
+**`themes:` is written in two YAML forms here — a flow sequence in 92 of 104 EN files and 95 of 104 AR, a
+block list in 12 and 9 — and the two editions disagree about the form on exactly three pieces, one of them
+tomorrow's flip.** Harmless to the build, because YAML is form-agnostic and `qa_pair_frontmatter` compares
+values rather than forms; not harmless to an instrument written by hand. The first facet model built here
+returned **44** against the build's **43**, with twelve phantom topic facets, because it read the flow form
+as one string. **The 2026-12-26 pre-flight recorded the opposite correction on the same field three days
+earlier**, so what caught it both times is the step and not the care: **the model is validated name for name
+against the build's own output before it predicts anything.** Without that step this pre-flight would have
+predicted 292 and the flip would have come in two under, which is the 2026-12-10 kindergarten failure mode
+exactly.
+
 ### SHIPPED 2026-12-29 — EDITION 10's FIFTH AND THE SECOND SHIP OF ONE DUBAI DAY; THE ROW WAS CHOSEN BY THE CALENDAR AND NOT BY ITS RAIL MARGIN, WHICH AMENDS THE RULE THE LAST TWO FLIPS EARNED
 
 **`2026-12-17-adek-parent-survey-no-figure`, Edition 10's FIFTH**, flipped by the SECOND CONTENT RUN of this
