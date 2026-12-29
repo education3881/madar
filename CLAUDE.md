@@ -434,7 +434,70 @@ Read on every run, in this order:
    2026-12-22, cells 4 to 7 closed 12-22 and 12-23 across three desks, and it SHIPPED 2026-12-28 as Edition
    10's FIRST piece, which is the founder directive's own instruction for this row executed to the letter.
    The parenthesis above is correct as the record of 2026-11-25 and is not a statement about today.* So
-   **the last piece to ship is `2026-12-20-adek-eleven-nurseries-seven-names` on 2026-12-29** — *Eleven
+   **the last piece to ship is `2026-12-14-dubai-cares-framework-only-one-is-searchable` on 2026-12-29** —
+   *One framework, two languages, and only one of them can be searched* — **EDITION 09's NINTH, SERVED AFTER
+   THAT EDITION WAS CLOSED, AND THE THIRD SHIP OF ONE DUBAI DAY**, flipped at `555131a` by the second content
+   run of 2026-12-29, which opened **02:36:05Z = 06:36:05 +04** and is killed **09:36 +04**, so the whole of
+   it sits inside one Dubai day. **NOT A TWO-CLOCK SHIP, AND THE CONTROL SAYS SO RATHER THAN THE HABIT:** the
+   prescribed form returns **2026-12-29** and the same command without `-local` returns **2026-12-29**, so
+   **the tally of twenty derived at that morning's own gate is unmoved for the second consecutive ship.**
+   **THE REGISTRY WAS NOT TOUCHED, AND HERE THAT IS A FINDING RATHER THAN A HABIT: THIS IS THE FIRST PIECE
+   THIS OPERATION HAS SERVED INTO AN EDITION IT HAD ALREADY CLOSED.** `editions.ts`'s Edition 09 row carries
+   period, theme, ground, accent, motif, cover and status and **no piece count at all** — read from the file
+   before the flip — and both `qa_selector_coverage` limbs ask about the **current** edition, which is
+   Edition 10 at five approved pieces. The 2026-12-25 note said in writing that the two remaining Edition 09
+   rows *may ship on any later day*; **it was verified by BUILDING rather than by quoting it**, at zero FAIL
+   and zero REFUSED of forty. *A window is a statement about days and a count is a statement about pieces,
+   and closing the first does not close the second.* **THE REASON FOR THE DAY IS THE SECOND BRANCH OF A
+   DISJUNCTION TWO ARTEFACTS WROTE DOWN, AND THE ARITHMETIC RUNS THE OPPOSITE WAY FROM THE SHIP BEFORE IT.**
+   This row had become **the board minimum at ONE** permissible reciprocal target,
+   `2026-12-07-china-preschool-records-thirteen-grounds` at room 1, **contested by
+   `2026-12-26-japan-mext-topics-archive-served-empty`, which held three to its one** — and the morning gate
+   and the run log both wrote *japan-mext declines that slot, or dubai-cares flips first.* This is the second
+   branch, re-counted from disk as those notes demanded. **The morning's flip moved the board minimum DOWN
+   onto a named row; this one raises it from ONE to TWO and leaves nothing contested at room 1 anywhere.**
+   *A flip that discharges the board's thinnest row is the only kind that leaves the board healthier than it
+   found it — and the cost was named by the run before this one and paid by this one, which is the cheapest
+   coordination this operation has.* Zero FAIL and zero REFUSED of forty on the FIRST build with the flag
+   flipped and the rail written, **and exit 0 again on the rebuild after the prose repair below**, all twelve
+   build-job gates CLEAN against the same `dist`, **sitemap 286 to 288 at exactly the +2 derived from
+   `taxonomy.ts`'s own facet bars before any sitemap was read, with the facet model RE-VALIDATED at 43 of 43
+   name for name — validated TWICE in one run against two different builds, because the corpus moved between
+   them**, browse 43 to 43 at the derived net facet change of ZERO, all **eight** remaining held slugs absent
+   from `dist` and from the sitemap, and **all three flip-sensitive bills free at 630 and 491 with ZERO
+   provenance rows hand-written.** **The ONE permissible reciprocal rail written in both editions, 5 to 6 to
+   the cap, and FOUR declined at the cap of six**, each of the two rendered twins asserted to name the new
+   slug exactly once in its own rail and to serve 6 related links where it served 5, inbound **0 to 1 in each
+   edition** — the limb's minimum exactly — and the board re-scored from disk as a **maximum matching:
+   feasible 8 of 8 under the cap of six and 8 of 8 under the split cap of eight**, `japan-mext` paying the
+   named cost at 3 to 2 and keeping two. **AND THE ONE THING TO CARRY OUT OF IT IS THAT AN ASSET-PROSE DEFECT
+   CAN BE INVISIBLE ON THE PAGE.** Fifty-one clauses of the still's prose were asserted against coordinates
+   re-parsed out of the written file and the first run returned **50 of 51**: the `<desc>` and **both
+   `hero.alt` fields** said the documents' sheet of 1434.33 by 1009.13 points is *a ratio of **1.4213**, and
+   420 by 295.5 is a ratio of **1.4213** as well* — and **1434.33 ÷ 1009.13 = 1.4213530, which at four decimal
+   places is 1.4214**, while the drawing's own division is 1.4213. *The force of the sentence was that it is
+   the same number twice, and it is not the same number; for the documents' own ratio it printed a truncation
+   rather than a reading.* The substantive claim survives and now carries its tolerance — the documents' ratio
+   on a drawn height of 295.5 asks for a width of **420.01**, so the rectangles are the documents' page to
+   within a hundredth of a pixel. Repaired in all three served channels with the Arabic **composed and not
+   translated**, re-run at **51 of 51**, and **the drawing PROVED untouched** by parsing its four shape
+   elements out of `HEAD`'s copy and out of the written file and comparing them attribute for attribute.
+   **The cause is the cell-7 bill's own line 20, and that dated verdict is left as the record and NOT
+   edited** (the 2026-12-09 precedent: a corrected bill hides where the figure entered). *Ninth asset-prose
+   defect of this run of editions, and the eight before it were a length, a direction, a count, an ordinal or
+   a summary's scope — every one of them something a reader could see on the page. This one is visible only
+   in the division, which is why nothing but running the arithmetic could have reached it.* Gate:
+   `content-drafts/verdicts/2026-12-29-dubai-cares-framework-only-one-is-searchable-publish-gate.md`.
+   **AND THE CLAUSE THIS REPLACES WAS WRITTEN BY THIS DAY'S OWN FIRST RUN AND WAS STALE BY TWO SHIPS WHEN
+   THIS RUN READ IT — SO THIS LINE HAS NOW BEEN MOVED THREE TIMES ON ONE DAY, WHICH IS A FIRST.** It named the
+   eleven-nurseries row while `2026-12-17-adek-parent-survey-no-figure` shipped at `2146739` earlier in this
+   same run and this row at `555131a` after it. *Yesterday's entry observed that one day with one ship in it
+   shows the rule working as the 2026-12-14 narrowing intended; a day with three shows the same rule costing
+   three edits, and both readings are of a rule that is doing exactly what it says. A maintenance rule
+   narrowed to two facts about the past cannot be made stale by work in flight — only by a ship — and the
+   only thing that bounds how often it moves is how often this operation ships.*
+   **THE SUPERSEDED READING FOLLOWS AND IS CORRECT AS HISTORY.** It read: the last piece to ship is
+   `2026-12-20-adek-eleven-nurseries-seven-names` on 2026-12-29** — *Eleven
    nurseries, seven names, and one of them a school* / «إحدى عشرة حضانة، وسبعةُ أسماء، وواحدٌ منها مدرسة» —
    **EDITION 10's FOURTH AND THE FIRST SHIP OF THAT DUBAI DAY**, flipped at `9d38422` by the content run that
    opened **2026-12-28 19:10:40Z = 23:10:40 +04** and is killed **2026-12-29 02:10:40 +04**, so fifty minutes
