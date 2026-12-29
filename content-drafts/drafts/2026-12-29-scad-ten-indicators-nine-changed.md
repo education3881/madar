@@ -16,7 +16,7 @@ related:
 contains_composites: false
 arabicVersion: 2026-12-29-scad-ten-indicators-nine-changed
 sources:
-  - title: "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE TIMES on 2026-12-29 (Asia/Dubai) at roughly four-minute spacing: http 200, zero redirects on every fetch, 425,654 bytes in BINARY on all three reads, sha256 of read 3 7d75779e96fc584d, 500 CRLF pairs, 7,073 characters of served text. IT SUPPLIES THE SECTION, THE STYLESHEET RULE, THE TEN CARDS, THE SUMMARY, THE LABEL AND THE THREE DIAGNOSTICS, AND NOTHING IN THIS PIECE'S ENGLISH MEASUREMENTS COMES FROM ANYWHERE ELSE. The section's opening tag reads, verbatim: '<section id=&quot;scad-ksi-ssr&quot; class=&quot;scad-ksi-ssr&quot; data-ksi-ssr=&quot;1&quot; dir=&quot;ltr&quot; aria-label=&quot;Key Statistics Indicators - Abu Dhabi&quot;>'. Its heading is 'Key Statistics Indicators - Abu Dhabi', its intro is 'Official statistics for the Emirate of Abu Dhabi, published by Statistics Centre - Abu Dhabi (SCAD).', and its summary opens 'Headline figures according to Statistics Centre - Abu Dhabi (SCAD):' and then lists FIVE of the ten. THE DOCUMENT CARRIES EXACTLY ONE CSS RULE FOR THAT SECTION AND IT IS '.scad-ksi-ssr {display:none;}' - every '.scad-ksi-ssr' rule in the document was enumerated, there is one, and no later rule re-shows it. THE POPULATION BOUNDARY IS POSITIONAL AND IS DECLARED BECAUSE ONE COUNT TURNS ON IT: the string 'class=&quot;card&quot;' occurs TEN times inside the section and ZERO times outside it, and the ten cards were enumerated by parsing the section rather than by searching the document, because a raw search of the document returns ELEVEN 'card-value' blocks and the eleventh is an unexpanded template inside a '<script>' element. The ten carry ten distinct 'data-indicator-id' attributes - 2660, 2573, 9487, 5759, 4772, 4756, 2582, 4755, 9491, 4753 - and all ten link to this register's own detail address carrying 'ThemeID=213&amp;tab=KSI&amp;IndicatorID=' and the card's own id. THE THREE DIAGNOSTICS ARE SERVED OUTSIDE THE SECTION IN THREE '<div class=&quot;alert alert-warning&quot;>' blocks and are quoted in this piece with their whitespace described rather than reproduced: the first carries a line break and four spaces between 'filter' and 'publications.', so the exact served string is not printable as a single-line span, and the body says so. The visible label 'Showing 10 Indicators' occurs twice, both times outside the section. The literal 'Jan 2026' occurs 18 times. A STABILITY CLAIM IN THIS PIECE NAMES ITS CHANNEL, because the two channels disagree: the SECTION is byte-identical across all three reads at sha256 a49bb880b2fd109f, while the DOCUMENT has a different sha256 on each read - 6e1bf8a9f325b0dd, 1d5e48b075289979, 2393a4c4fa9bc702 - the differing runs being six platform fields (a Liferay auth token, a fragment uuid, a four-letter portlet id appearing twice, an unnamed-component uuid, a login-form button id, and a cache-busting timestamp on the theme's own CSS that moved between reads), none of them content."
+  - title: "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE TIMES on 2026-12-29 (Asia/Dubai) at roughly four-minute spacing: http 200, zero redirects on every fetch, 425,654 bytes in BINARY on all three reads, sha256 of read 3 7d75779e96fc584d, 500 CRLF pairs, 7,073 characters of served text. IT SUPPLIES THE SECTION, THE STYLESHEET RULE, THE TEN CARDS, THE SUMMARY, THE LABEL AND THE THREE DIAGNOSTICS, AND NOTHING IN THIS PIECE'S ENGLISH MEASUREMENTS COMES FROM ANYWHERE ELSE. The section's opening tag reads, verbatim: '<section id=&quot;scad-ksi-ssr&quot; class=&quot;scad-ksi-ssr&quot; data-ksi-ssr=&quot;1&quot; dir=&quot;ltr&quot; aria-label=&quot;Key Statistics Indicators - Abu Dhabi&quot;>'. Its heading is 'Key Statistics Indicators - Abu Dhabi', its intro is 'Official statistics for the Emirate of Abu Dhabi, published by Statistics Centre - Abu Dhabi (SCAD).', and its summary opens 'Headline figures according to Statistics Centre - Abu Dhabi (SCAD):' and then lists FIVE of the ten. THE DOCUMENT CARRIES EXACTLY ONE CSS RULE FOR THAT SECTION AND IT IS '.scad-ksi-ssr {display:none;}' - every '.scad-ksi-ssr' rule in the document was enumerated, there is one, and no later rule re-shows it. THE POPULATION BOUNDARY IS POSITIONAL AND IS DECLARED BECAUSE ONE COUNT TURNS ON IT: the string 'class=&quot;card&quot;' occurs TEN times inside the section and ZERO times outside it, and the ten cards were enumerated by parsing the section rather than by searching the document, because a raw search of the document returns ELEVEN 'card-value' blocks and the eleventh is an unexpanded template inside a '<script>' element. The ten carry ten distinct 'data-indicator-id' attributes - 2660, 2573, 9487, 5759, 4772, 4756, 2582, 4755, 9491, 4753 - and all ten link to this register's own detail address carrying the three query parameters 'ThemeID=213', 'tab=KSI' and an 'IndicatorID' equal to that card's own id, the ampersands between them being entity-encoded in the register's markup as every well-formed href encodes them. THE THREE DIAGNOSTICS ARE SERVED OUTSIDE THE SECTION IN THREE '<div class=&quot;alert alert-warning&quot;>' blocks and are quoted in this piece with their whitespace described rather than reproduced: the first carries a line break and four spaces between 'filter' and 'publications.', so the exact served string is not printable as a single-line span, and the body says so. The visible label 'Showing 10 Indicators' occurs twice, both times outside the section. The literal 'Jan 2026' occurs 18 times. A STABILITY CLAIM IN THIS PIECE NAMES ITS CHANNEL, because the two channels disagree: the SECTION is byte-identical across all three reads at sha256 a49bb880b2fd109f, while the DOCUMENT has a different sha256 on each read - 6e1bf8a9f325b0dd, 1d5e48b075289979, 2393a4c4fa9bc702 - the differing runs being six platform fields (a Liferay auth token, a fragment uuid, a four-letter portlet id appearing twice, an unnamed-component uuid, a login-form button id, and a cache-busting timestamp on the theme's own CSS that moved between reads), none of them content."
     url: "https://www.scad.gov.ae/education"
   - title: "SCAD - the ARABIC edition of the same page, fetched direct from this runner THREE TIMES on 2026-12-29 (Asia/Dubai) by the same method: http 200, zero redirects on every fetch, 431,375 / 431,383 / 431,383 bytes in BINARY, sha256 of read 3 7c7789932445d51c, 6,733 characters of served text. CITED AS THE CONTROL FOR EVERY STRUCTURAL CLAIM AND FOR THE ARABIC WORDING. Its section opens '<section id=&quot;scad-ksi-ssr&quot; class=&quot;scad-ksi-ssr&quot; data-ksi-ssr=&quot;1&quot; dir=&quot;rtl&quot; aria-label=&quot;المؤشرات الإحصائية الرئيسية - أبوظبي&quot;>', its heading is «المؤشرات الإحصائية الرئيسية - أبوظبي», its intro «إحصاءات رسمية صادرة عن مركز الإحصاء - أبوظبي (SCAD).» and its summary opens «أبرز المؤشرات وفقاً لمركز الإحصاء - أبوظبي (SCAD):». IT CARRIES THE SAME TEN INDICATOR IDS IN THE SAME ORDER, the same ten figures and the same one CSS rule, and its section too is byte-identical across all three reads, at sha256 e0e0608505a1c22b, while its document sha256 differs on each. THE DIFFERENCES THIS PIECE REPORTS ARE THESE AND NO OTHERS: the visible label 'Showing 10 Indicators' is served IN ENGLISH on this page, twice; the literal 'Jan 2026' is served in Latin 18 times; and of the three «alert alert-warning» diagnostics, the first two read «لم يتم تحديد معرف الموضوع (ThemeID) في الرابط.» with nothing after it while only the third adds «يتعذر عرض المنهجيات.», against an English edition whose three all name the collection - publications, dashboards, methodologies. A NEAR-ERROR IS DECLARED HERE BECAUSE IT WOULD HAVE REACHED THE BODY: the string «الطلاب في التعليم المدرسي» occurs SIX times on this page and not one of them is a student-count indicator - every occurrence is inside the name of the ratio indicator, «نسبة النوع بين الطلاب في التعليم المدرسي حسب المنطقة - سنوي», so a search for the characters finds six and a reading of the indicators finds none."
     url: "https://www.scad.gov.ae/ar/education"
@@ -28,6 +28,10 @@ sources:
     url: "https://web.archive.org/web/20261212093722id_/https://www.scad.gov.ae/education"
   - title: "The Internet Archive's availability interface, queried at this desk on 2026-12-29 (Asia/Dubai) for both editions of the page. CITED FOR TWO FACTS AND NOTHING ELSE. For the English address it returns the 2026-12-12 capture above with status 200; for the Arabic address, 'https://www.scad.gov.ae/ar/education', the closest capture it names is 2026-03-28 at 01:23:33 UTC - roughly nine months older - so no comparison of the Arabic edition across seventeen days is available to anybody, and this piece does not attempt one. AND THE FIRST REQUEST FOR THE ENGLISH CAPTURE WAS REFUSED: the archive answered http 429, 1,867 bytes, with a page explaining that the traffic had been flagged, and served the capture on a second request about half a minute later. That refusal is recorded as an observation about this desk's requests and not about the archive's holdings, and the capture's content is quoted only from the successful read."
     url: "http://archive.org/wayback/available?url=www.scad.gov.ae/education"
+  - title: "SCAD - its own overview page, English edition, fetched direct from this runner on 2026-12-29 (Asia/Dubai): http 200, zero redirects, 242,540 bytes in BINARY, sha256 ad8725358d373b14, 13,844 characters of served text. CITED FOR THE MANDATE SENTENCE AND FOR THE NAME, AND FOR NOTHING ELSE IN THIS PIECE. It states the centre's responsibility in its own words: 'The Centre provides technical supervision of statistics and statistical data systems for government entities, and collects, classifies, stores, analyses, processes, archives, publishes, and protects Abu Dhabi's statistical data obtained from data sources.' It names the officer who heads the centre in the present tense, 'Abdulla Gharib Alqemzi' - ONE occurrence - above the heading 'Director General Message' and below the post 'Director General of Statistics Centre – Abu Dhabi (SCAD)', ALSO one occurrence. The page separately names 'H.E Ahmed Tamim Hisham Al Kuttab', 'Chairman of the Department of Government Enablement – Abu Dhabi', whom this piece does not name because one named officer is what the subject supports and a second would be decoration. NO CLAIM IN THIS PIECE RESTS ON ANYTHING EITHER MESSAGE SAYS ABOUT THE WEBSITE, and the Director General's message does contain such a sentence; it is deliberately not quoted, because placing it beside this piece's finding would assert a relation between a published intention and a served document that this desk has not established and cannot establish."
+    url: "https://www.scad.gov.ae/overview"
+  - title: "SCAD - its own overview page, ARABIC edition, fetched direct from this runner on 2026-12-29 (Asia/Dubai): http 200, zero redirects, 249,222 bytes in BINARY, sha256 f8f3ca4f0280d2d8, 11,676 characters of served text. CITED AS THE AUTHORITY FOR THE ARABIC RENDERING OF THE NAME AND THE POST, AND FOR THE GENDER DETERMINATION. The register itself pairs both in Arabic - «عبدالله غريب القمزي» (TWO occurrences, once above the message and once below it, where the English page carries the name once) and «مدير عام مركز الإحصاء – أبوظبي» - so neither is a rendering made at this desk and #101 needs no forced pairing in either edition. THE GENDER IS READ OFF A MORPHEME THE REGISTER PRINTS, per #86 clause 1 as amended by #134: the post is «مدير», the masculine form, where the feminine would be «مديرة». It is not read off the name, and the English page carries no pronoun for this officer at all - so the Arabic edition of the register is the evidence and the English edition would have forced the #86 clause 2 declination."
+    url: "https://www.scad.gov.ae/ar/overview"
 hero:
   src: "/stills/2026-12-29-scad-ten-indicators-nine-changed.svg"
   alt: "PLACEHOLDER OWED BY CELL 7 - this string must never reach the collection. Cell 7 draws the still and writes the alt from the drawing's own coordinates, in both editions."
@@ -49,6 +53,19 @@ same ten indicators in the same order, with two of the ten figures rounded.
 And the ten are not a fixed ten. **The Internet Archive holds a capture of the same address from 12
 December 2026. It has the same block, hidden by the same single line of stylesheet, under the same label.
 Nine of its ten indicators are different indicators.**
+
+## Whose figures these are
+
+Every one of the ten cards ends with the same line: *Source: Statistics Centre - Abu Dhabi (SCAD)*. The
+centre's own overview page, read at this desk on the same day, sets out what it is responsible for in its
+own words — it *collects, classifies, stores, analyses, processes, archives, publishes, and protects Abu
+Dhabi's statistical data obtained from data sources* — and it names the officer who heads it, in the
+present tense and in both of the register's languages: **Abdulla Gharib Alqemzi, Director General of
+Statistics Centre – Abu Dhabi (SCAD)**, «عبدالله غريب القمزي»، «مدير عام مركز الإحصاء – أبوظبي».
+
+He is named because the ten cards name his centre as their source, and because this publication names the
+office whose document it is reading. **Nothing below is attributed to a decision of his, or of anyone's.**
+What follows is a description of a document.
 
 ## What the page sends, and where it is
 
@@ -108,7 +125,7 @@ occurs twice, both times outside the section. The count it states is true of the
 A page's stylesheet is a declaration, not an observation, so the page was rendered — once at its live
 address, and once from the saved bytes with every hostname mapped away so that its scripts could not load.
 
-**At the live address, `<section id="scad-ksi-ssr">` is not in the rendered document**, while the rule that
+**At the live address, no element carrying `id="scad-ksi-ssr"` is in the rendered document**, while the rule that
 hides it still is. A grid of the same ten indicators in the same order is there instead, and two figures in
 it differ from the bytes:
 
@@ -159,8 +176,10 @@ published elsewhere on the register.** A capture is what was served at one insta
 days apart do not describe the days between them, and this piece does not pretend otherwise.
 
 One more dated reading exists and its limits are worse, so it is given as what it is: **this publication
-read the same page on 24 December 2026** and recorded five summary figures, the first of them
-*Students in School Education – Annually in Abu Dhabi: 466111 People (2026)*. Today the string `466111`
+read the same page on 24 December 2026** and recorded five summary figures, the first of them an indicator
+its note wrote down as *Students in School Education*, at **466111 People** for 2026. **That wording is this
+publication's own note and not a span from the register** — no bytes of the page as it stood on 24 December
+are available to this desk, and the note's own punctuation differs from the register's. Today the string `466111`
 occurs **zero times** in either edition, and so does the English label `Students in School Education`. Three
 of that reading's five figures are in today's summary unchanged, one of them is still on the page as the
 ninth card, and two of today's five were not in it. That is a third set under the same label. It is **not**
@@ -175,8 +194,8 @@ name what could not be shown:
 
 > `No ThemeID specified in the URL. Unable to filter publications.`
 
-and, in the two blocks after it, `… Unable to filter dashboards.` and `… Unable to filter methodologies.`
-The first of these carries a line break and four spaces between `filter` and `publications.` in the served
+and the two blocks after it close with `Unable to filter dashboards.` and `Unable to filter methodologies.`
+in place of the first's last two words. The first of these carries a line break and four spaces between `filter` and `publications.` in the served
 bytes, so the exact string is not printable here as one line; it is described rather than reproduced.
 
 Each of the ten cards inside the removed section links to this register's own detail address, and every one
@@ -205,14 +224,15 @@ across three reads. The document did not hold still at all.
 
 Whether any reader's browser behaves as this render did. What a reader with scripts disabled is shown.
 When, between 12 December and 29 December, the ten indicators changed, and whether they changed once. Why
-the warning blocks are served. Whether `Schools by District: 7`, `Private Schools by Region: 221` and
-`Schools by Region and Sector: 474` are reconcilable. Whether the three identical teacher figures are one
+the warning blocks are served. Whether the 7 printed under `Schools by District - Annually`, the 221 under
+`Private Schools by Region - Annually` and the 474 under `Schools by Region and Sector - Annually` are
+reconcilable. Whether the three identical teacher figures are one
 measurement or three. Whether the nine indicators no longer in the set are published at other addresses on
 this register. And whether an archive holds any capture of the Arabic edition from this month — it does
 not: the closest the archive names for that address is 28 March 2026, nine months older, so no
 seventeen-day comparison of the Arabic edition is available to anybody.
 
-**Nothing above says that anyone hid anything.** A stylesheet carries a declaration and a rendered
+**Nothing above says that anyone hid anything, and nothing above is attributed to any person.** A stylesheet carries a declaration and a rendered
 document differs from a fetched one; those are properties of a document, and no person, decision or
 intention is recorded anywhere in what this desk read.
 
@@ -224,8 +244,11 @@ intention is recorded anywhere in what this desk read.
 - `annotation == sentence` per leaned-on source: **6 of 6** — every figure in the body traces to the entry
   that declares the reading it came from, and the three claims that need a method (the card count, the
   render, the archive's unrewritten bytes) each declare it in their own entry.
-- `named humans — gender read from register: 0 of 0` — this piece names no person, and the subject is a
-  document.
+- `named humans — gender read from register: 1 of 1` — **Abdulla Gharib Alqemzi**, read off a morpheme the
+  register prints: the Arabic edition gives the post as «مدير», the masculine form, where the feminine form
+  the register does NOT print would be `مديرة` (#86 clause 1 as amended by #134). *The counterfactual stands in
+  code marks and not in guillemets, because a guillemet in this publication means a register wrote the span.* The English edition carries no pronoun for him, so the
+  Arabic register is the evidence and the English alone would have forced the clause 2 declination.
 - `acronyms expanded in the body: 1, each expanded in sources[]: ☑` — SCAD, which the register expands
   itself in the sentence this piece quotes, *Statistics Centre - Abu Dhabi (SCAD)*, carried verbatim in
   source entries 1 and 2.
