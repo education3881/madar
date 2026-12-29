@@ -155,10 +155,12 @@ the same way, on seven registers that teach children.**
 **Slate position: candidate 3, anchored, with its control run.** Two candidates were anchored on 12-28 (the
 Saudi index; the Qatar language pair) and a **fourth was anchored later in this same run** — Myanmar's
 ministry, nine dead departments in one edition,
-`content-drafts/recon/2026-12-29-ed11-myanmar-moe-nine-dead-departments-in-one-edition.md`. **Four anchored,
-five owed by Thursday 31 December.** Nothing is
-blocked by a theme, and all three anchored candidates are readings of a register against itself, which is a
-coherent spine for an edition under default B.
+`content-drafts/recon/2026-12-29-ed11-myanmar-moe-nine-dead-departments-in-one-edition.md`. A **fifth was anchored after it** —
+Tajikistan and Kyrgyzstan, a language edition with no address,
+`content-drafts/recon/2026-12-29-ed11-tajikistan-kyrgyzstan-a-language-edition-with-no-address.md`. **Five anchored, four owed by
+Thursday 31 December.** Nothing is blocked by a theme. Four of the five are readings of a register against
+itself and the fifth reads two registers against each other, which is a coherent spine for an edition under
+default B.
 
 ---
 

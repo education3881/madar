@@ -77,7 +77,7 @@ years) and Bahrain BQA (20) are the control. **Two dated artefacts of this desk 
 counted that comment as a date, and read Syria as *open from the side* when four of its declared paths serve
 the apex's own 75-to-86-character shell. **The instrument was pointed at our own register first** — 288
 addresses, 15 distinct dates, clusters that decompose by page kind into legible events, no defect. Source-index
-row **163** filed. **Four of nine candidates anchored, five owed Thursday** — a fourth was anchored after the five functions closed: **Myanmar's ministry, where nine links on the Burmese home page answer 404 and the nine English counterparts all serve**, each figure read twice, four Burmese controls serving at 200 byte-identically, and the obvious hypothesis — a Burmese-script slug fails — tested in the same run and **refuted** by a mixed slug that 404s beside a mixed slug that serves. `content-drafts/recon/2026-12-29-ed11-myanmar-moe-nine-dead-departments-in-one-edition.md`. Myanmar is fully in scope (*all Asian countries except Iran*) and no served piece carries that country.
+row **163** filed. **Five of nine candidates anchored, four owed Thursday** — two were anchored after the five functions closed. The fourth: **Myanmar's ministry, where nine links on the Burmese home page answer 404 and the nine English counterparts all serve**, each figure read twice, four Burmese controls serving at 200 byte-identically, and the obvious hypothesis — a Burmese-script slug fails — tested in the same run and **refuted** by a mixed slug that 404s beside a mixed slug that serves. `content-drafts/recon/2026-12-29-ed11-myanmar-moe-nine-dead-departments-in-one-edition.md`. Myanmar is fully in scope (*all Asian countries except Iran*) and no served piece carries that country. **The fifth, and the strongest of the five, is the only one that reads two registers against each other: Tajikistan serves three complete and genuinely translated editions — `tg`, `ru`, `en`, 572,042 / 588,481 / 552,933 bytes — all at one address, selected by a session cookie, with `/ru` and `/en` answering 404 and `Accept-Language` ignored on all three values; Kyrgyzstan advertises `/lang/ru/` and that path 302s back to an apex still declaring `lang="ky"`, because the request for the Russian switch sets `django_language=ky`.** So one register has an edition with no URL and the other a URL with no edition, and the archive holds exactly one of Tajikistan's three — the `tg` one, 2026-10-17, fetched and read. **Zero `hreflang` in all seven documents while every `<html lang>` is correct**, which is the combination that makes the editions invisible. And the reproducibility claim names its variation rather than asserting equality: 40 differing bytes on the Tajik interior page, all of it one Livewire CSRF token, and 2 on the Kyrgyz apex, a view counter this desk's own two reads incremented. `content-drafts/recon/2026-12-29-ed11-tajikistan-kyrgyzstan-a-language-edition-with-no-address.md`. Both countries are fully in scope, both sit at zero served pieces, and the growth tie-break is recorded as not applying.
 
 ## Growth
 
@@ -101,9 +101,10 @@ a third of the corpus's modal connectivity.* No action; a second inbound rail ne
    exclusive target at all and shares it.
 3. **This run's deploy conclusion is owed** — `qa_prior_publication --observe`, one API call, inside the
    credential window.
-4. **Edition 11's slate is owed Thursday 31 December** — **four of nine anchored, five owed.** Issue #19's
-   default stands, and all four anchored candidates are readings of a register against itself, which is a
-   spine the Editor can name a theme from.
+4. **Edition 11's slate is owed Thursday 31 December** — **five of nine anchored, four owed.** Issue #19's
+   default stands. Four of the five read a register against itself and the fifth reads two registers against
+   each other; three of them now turn on how a ministry's two or three language editions are addressed, which
+   is a spine the Editor can name a theme from.
 5. **The forward question:** of the 288 served URLs, how many take their `<lastmod>` from `served_dates.py`'s
    register and how many fall back to git provenance — and for how many does the register's row predate the
    bytes the origin is serving now.

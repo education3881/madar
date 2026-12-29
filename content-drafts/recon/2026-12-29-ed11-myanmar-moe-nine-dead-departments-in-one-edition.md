@@ -120,10 +120,12 @@ them answer, nothing about cause.**
 ## 7 · Slate position
 
 **Candidate 4, anchored, with its control run and its one hypothesis refuted.** Together with the Saudi index
-(12-28), the Qatar language pair (12-28) and today's seven-register `<lastmod>` reading, **four of nine are
-anchored and five are owed by Thursday 31 December**, a day on which no weekly review runs.
+(12-28), the Qatar language pair (12-28), today's seven-register `<lastmod>` reading and the Tajik and Kyrgyz
+language switches anchored after it (`content-drafts/recon/2026-12-29-ed11-tajikistan-kyrgyzstan-a-language-edition-with-no-address.md`),
+**five of nine are anchored and four are owed by Thursday 31 December**, a day on which no weekly review runs.
 
-**All four are readings of a register against itself**, which is a coherent spine for an edition under issue
+**Four of the five are readings of a register against itself and the fifth reads two registers against each
+other**, which is a coherent spine for an edition under issue
 #19's default B — *the Editor names the theme from the strongest available register work.* **And this
 candidate is the one with a named human cost at the other end**: eight of the nine dead addresses are the
 ministry's own departments, so a reader of the Burmese edition cannot reach, from the ministry's own front

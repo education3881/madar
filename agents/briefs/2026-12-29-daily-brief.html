@@ -421,10 +421,10 @@
       distribution. <em>A publication that reports a register&rsquo;s date discipline has to have read its own
       first; it does not get to make its own the story.</em> Source-index row 163 filed &mdash; the first row of
       that section whose subject is a field&rsquo;s values rather than a register&rsquo;s reach.
-      <strong>Four of nine candidates anchored, five owed by Thursday.</strong>
+      <strong>Five of nine candidates anchored, four owed by Thursday.</strong>
     </p>
     <p>
-      <strong>A fourth was anchored after the five functions closed, and it is the sharpest of them.</strong>
+      <strong>Two were anchored after the five functions closed. The fourth:</strong>
       Myanmar&rsquo;s Ministry of Education serves two editions of one register, and <strong>nine links on the
       Burmese home page answer 404 while the nine English counterparts all serve</strong> &mdash; the
       ministry&rsquo;s own structure page and eight of its own departments, each address taken from the
@@ -438,6 +438,27 @@
       page carries an <code>hreflang</code> anywhere. <em>Eight of the nine dead addresses are the departments
       that run the schools, so a reader of the Burmese edition cannot reach, from the ministry&rsquo;s own
       front page, what a reader of the English edition can.</em>
+    </p>
+    <p>
+      <strong>The fifth is the only one of the five that reads two registers against each other, and that is
+      what makes it the strongest.</strong> <strong>Tajikistan&rsquo;s ministry serves three complete,
+      genuinely translated editions &mdash; Tajik, Russian and English, 572,042 / 588,481 / 552,933 bytes,
+      each declaring its own <code>lang</code> &mdash; all at one address, chosen by a session cookie.</strong>
+      <code>/ru</code> and <code>/en</code> answer 404; <code>Accept-Language</code> is ignored on all three
+      values tried, each returning the Tajik edition to the byte. <strong>Kyrgyzstan&rsquo;s ministry
+      advertises <code>/lang/ru/</code>, and that path 302s back to an apex still declaring
+      <code>lang="ky"</code> &mdash; because the request for the Russian switch sets
+      <code>django_language=ky</code>.</strong> <em>So one register has an edition with no URL and the other a
+      URL with no edition, and the inversion is the finding: neither half would be one on its own.</em> The
+      consequence is measured rather than reasoned &mdash; <strong>the archive holds exactly one of
+      Tajikistan&rsquo;s three editions, the Tajik one, 17 October, fetched and read</strong>, because a
+      crawler carries no cookie. <strong>Zero <code>hreflang</code> in all seven documents while every
+      <code>&lt;html lang&gt;</code> is correct</strong>, which is the combination that makes the other
+      editions invisible: each document states its own language accurately and states that no other version
+      exists. And the reproducibility claim names its variation instead of asserting equality &mdash; 40
+      differing bytes on the Tajik interior page, the whole of it one CSRF token, and 2 on the Kyrgyz apex, a
+      page-view counter <em>this desk&rsquo;s own two reads incremented.</em> Both countries are fully in
+      scope, both sit at zero served pieces, and the growth tie-break is recorded as not applying.
     </p>
   </section>
 
@@ -540,9 +561,11 @@
     <p>
       <strong>Open on your desk, unchanged by today:</strong> issue <strong>#19</strong>, what Edition 11 is an
       edition of &mdash; its window opens Monday 4 January and its slate is owed by <strong>Thursday 31
-      December</strong>, a day inside this window on which no weekly review runs. <strong>Four of nine
-      candidates are now anchored and five are owed</strong>, and all four are readings of a register against
-      itself &mdash; a spine the Editor can name a theme from under your default B. Issues #20, #12, #11, #8 and #7 also stand. Each
+      December</strong>, a day inside this window on which no weekly review runs. <strong>Five of nine
+      candidates are now anchored and four are owed</strong>. Four of the five read a register against itself
+      and the fifth reads two registers against each other, and <strong>three of them turn on how a
+      ministry&rsquo;s two or three language editions are addressed</strong> &mdash; a spine the Editor can name
+      a theme from under your default B. Issues #20, #12, #11, #8 and #7 also stand. Each
       carries a stated default with a stated date, and <strong>no default was applied in silence today.</strong>
     </p>
   </section>
