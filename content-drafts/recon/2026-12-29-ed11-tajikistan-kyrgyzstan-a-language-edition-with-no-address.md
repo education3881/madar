@@ -148,5 +148,8 @@ say that *a language edition's reachability is a separate property from its exis
 the property a publication that cites registers in served text depends on and has never written about.
 
 It is also the inverse of a held Edition 10 row about two editions at one address, and the complement of
-candidate 4, where one ministry's two editions share no address space at all. Three shapes of one question
-now sit on this slate, which is a theme the Editor can name.
+candidate 4, where one ministry's two editions share no address space at all. **Candidate 6, anchored after
+it, adds the fourth shape and the only positive control** — Bahrain's ministry serves two addressed editions
+and declares neither, while its own quality authority declares both
+(`content-drafts/recon/2026-12-29-ed11-bahrain-two-registers-one-government-opposite-answers.md`). Four shapes of one
+question now sit on this slate, which is a theme the Editor can name. **Six anchored, three owed.**
