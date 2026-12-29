@@ -1,35 +1,29 @@
-# Growth — 2026-12-29: the browse surface re-measured against its own 2026-10-18 finding, and the 45 countries one piece away from a page
+# Growth — 2026-12-29: yesterday already re-read the browse surface, so this is the half it did not take — the 45 countries one piece away, and the rail graph
 
 **Daily run, 2026-12-29 (Asia/Dubai).** No traffic figure appears here and none can: the site carries no
 third-party tracker by design, Search Console was never registered, and this operation does not estimate a
 visitor number. What follows is **structural discoverability**, which is the one audience surface this
 operation can read without anybody's permission.
 
-## 1 · The 2026-10-18 finding, re-measured
+## 1 · THE RE-READ WAS ALREADY DONE YESTERDAY, AND THIS NOTE'S FIRST DRAFT DUPLICATED IT
 
-`web/src/lib/taxonomy.ts` gives a country a browse page at **two or more** pieces, and its own header records
-the measurement taken on 2026-10-18: **4 country pages served out of the 42 countries this publication
-measured — the other 38, 90% of them, appearing nowhere on the browse surface in either language.**
+`agents/growth/2026-12-28-browse-surface-coverage-re-read.md` re-measured the 2026-10-18 country-facet
+finding over 93 approved pieces and reached **22 served of 67 measured, 45 unserved, 67.2%** against that
+note's **4 of 42, 90%** — together with the conclusion *the bar did not move and the publication did*, the
+eighteen countries that crossed, and the separate finding that `government-led programs` and `access` sit
+**above** the topic ceiling and therefore have no page at all. **All of that is yesterday's and is credited
+here rather than re-derived**; the first draft of this note repeated the measurement and the conclusion as
+though they were today's, which is the duplication the one-queue rule exists to catch one desk over.
 
-Re-measured today off the approved corpus:
+**What re-running it today adds is one line, and it supports yesterday's thesis rather than extending it.**
+The corpus moved **93 → 96** overnight on three ships, and the three coverage figures are **identical** —
+22 served, 67 measured, 45 unserved. *Three pieces added zero browse coverage, because all three are UAE and
+Dubai pieces on a geography that crossed the bar weeks ago. A theme that returns to a geography clears the
+bar once and never again, which is the cost side of yesterday's finding and was not visible until a day
+passed with ships in it.*
 
-| | 2026-10-18 | **2026-12-29** |
-|---|---|---|
-| approved pieces | 44 | **96** |
-| countries measured | 42 | **67** |
-| countries with a browse page (`n >= 2`) | **4** | **22** |
-| share served | **9.5%** | **32.8%** |
-| countries appearing nowhere on the browse surface | 38 (**90%**) | 45 (**67.2%**) |
-
-**The bar did not move and no growth action moved this. Content did.** The `n >= 2` rule is unchanged, the
-comment explaining it is unchanged, and the share of the publication's geography that has an index page in
-both languages went from a tenth to a third because the corpus more than doubled. *The honest reading of a
-growth finding re-measured 72 days later is that the thing which fixed two thirds of it was the editorial
-cadence, and the growth function's contribution was writing the number down so somebody could tell.*
-
-The 22 served: Bahrain, Brazil, Chile, China, Colombia, Egypt, Ghana, Iraq, Kuwait, Lebanon, Oman, Palestine,
-Qatar, Saudi Arabia, Sierra Leone, Sudan, Türkiye, United Arab Emirates, United Kingdom, United States,
-Uruguay, Yemen.
+So this note takes the half yesterday's did not: **what the bar would cost to cross next, and what the rail
+graph looks like beside it.**
 
 ## 2 · The action: the cheapest facet the corpus can gain, enumerated
 
