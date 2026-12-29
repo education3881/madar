@@ -156,3 +156,21 @@ the same way, on seven registers that teach children.**
 Saudi index; the Qatar language pair). **Three anchored, six owed by Thursday 31 December.** Nothing is
 blocked by a theme, and all three anchored candidates are readings of a register against itself, which is a
 coherent spine for an edition under default B.
+
+---
+
+## 8 · The instrument was pointed at this publication's own register FIRST
+
+Before any of the seven readings above was written down, the same measurement was run on
+`education3881.github.io/madar/sitemap-0.xml`, read live today: **288 `<loc>`, 288 `<lastmod>`, 15 distinct
+values across 8 distinct days**, oldest 2026-10-31T10:32:46Z, newest 2026-12-29T03:03:34Z. Broken down by
+page kind the clusters decompose into legible events — 32 today (26 browse + 6 article, exactly three ships
+in two editions plus the listings they joined), 102 on 2026-11-30 (**102 article and zero browse**, an
+article-template change), 78 on 2026-12-03 (62 browse + 10 article + home + editions + map, a listing-wide
+change). Read in full in `agents/logs/qa-2026-12-29.md` §3b.
+
+**This matters to the candidate in two ways and both belong in the drafting brief.** It is the **control**: a
+first-party reading of the same field with the same instrument, which is what separates a measurement from a
+complaint. And it is the **boundary**: Madār does not write about Madār, so the control belongs in the
+annotation and in the method note, never in the body as a comparison. *A publication that reports a register's
+date discipline has to have read its own first; it does not get to make its own the story.*
