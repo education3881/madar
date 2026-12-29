@@ -14222,6 +14222,286 @@
       "provenance": "MEASURED AT THIS DESK 2026-12-27 — the same page's served-character count under this publication's own earlier reading of it on the same day, one character lower, the same one-character difference in the same direction as 4,384 against 4,383 and with the 812 gap identical under both rulers.",
       "lang_seen": "en",
       "annotation": "MoE Maldives - the ministry's Dhivehi front page, the other half of that control. Fetched direct from this runner on 2026-12-27 (Asia/Dubai)"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "200",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the HTTP status this runner received, identical on every one of the ten fetches this piece reports: three reads of the English education page, three of the Arabic, one of the archive capture (on the second attempt), and one each of the two overview pages. It is a property of this desk's requests and not a figure about education.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "425,654",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the binary length in bytes of the English education page, identical on all three reads taken roughly four minutes apart. Read with the standard library, not reported by the server.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "500",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the number of CRLF pairs in the served bytes of the English education page, counted because the served-character figure beside it depends on how line endings are counted and the ruler is declared rather than assumed.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "7,073",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the served-character count of the English education page's extracted text, this desk's own ruler, stated so that the Arabic figure beside it is comparable.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "2660",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — the 'data-indicator-id' attribute of card 1 of the ten served inside the section on 2026-12-29, read at this desk from the section's own markup. It identifies an indicator and measures nothing; the figure that card carries is printed in this piece's own body table.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "2573",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — the 'data-indicator-id' attribute of card 2 of the ten served inside the section on 2026-12-29, read at this desk from the section's own markup. It identifies an indicator and measures nothing; the figure that card carries is printed in this piece's own body table.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "9487",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — the 'data-indicator-id' attribute of card 3 of the ten served inside the section on 2026-12-29, read at this desk from the section's own markup. It identifies an indicator and measures nothing; the figure that card carries is printed in this piece's own body table.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "5759",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — the 'data-indicator-id' attribute of card 4 of the ten served inside the section on 2026-12-29, read at this desk from the section's own markup. It identifies an indicator and measures nothing; the figure that card carries is printed in this piece's own body table.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "4772",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — the 'data-indicator-id' attribute of card 5 of the ten served inside the section on 2026-12-29, read at this desk from the section's own markup. It identifies an indicator and measures nothing; the figure that card carries is printed in this piece's own body table.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "4756",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — the 'data-indicator-id' attribute of card 6 of the ten served inside the section on 2026-12-29, read at this desk from the section's own markup. It identifies an indicator and measures nothing; the figure that card carries is printed in this piece's own body table.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "2582",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — the 'data-indicator-id' attribute of card 7 of the ten served inside the section on 2026-12-29, read at this desk from the section's own markup. It identifies an indicator and measures nothing; the figure that card carries is printed in this piece's own body table. It is ALSO the one identifier of the ten that the 2026-12-12 capture carries, which is the whole of this piece's seventeen-day comparison.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "4755",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — the 'data-indicator-id' attribute of card 8 of the ten served inside the section on 2026-12-29, read at this desk from the section's own markup. It identifies an indicator and measures nothing; the figure that card carries is printed in this piece's own body table.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "9491",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — the 'data-indicator-id' attribute of card 9 of the ten served inside the section on 2026-12-29, read at this desk from the section's own markup. It identifies an indicator and measures nothing; the figure that card carries is printed in this piece's own body table.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "4753",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — the 'data-indicator-id' attribute of card 10 of the ten served inside the section on 2026-12-29, read at this desk from the section's own markup. It identifies an indicator and measures nothing; the figure that card carries is printed in this piece's own body table.",
+      "lang_seen": "en",
+      "annotation": "Statistics Centre - Abu Dhabi (SCAD) - the English edition of its education page, fetched direct from this runner THREE"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "431,375",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the binary length in bytes of the Arabic education page on the FIRST of three reads. It is printed beside the other two because the three are not equal, which is the piece's own stability finding and the reason its stability claim names a channel.",
+      "lang_seen": "en",
+      "annotation": "SCAD - the ARABIC edition of the same page, fetched direct from this runner THREE TIMES on 2026-12-29 (Asia/Dubai) by th"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "431,383",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the binary length in bytes of the Arabic education page on the SECOND and THIRD reads, eight bytes above the first. The eight bytes are one platform field, enumerated in the annotation; no content moved.",
+      "lang_seen": "en",
+      "annotation": "SCAD - the ARABIC edition of the same page, fetched direct from this runner THREE TIMES on 2026-12-29 (Asia/Dubai) by th"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "6,733",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the served-character count of the Arabic education page's extracted text, the same ruler as the 7,073 beside it.",
+      "lang_seen": "en",
+      "annotation": "SCAD - the ARABIC edition of the same page, fetched direct from this runner THREE TIMES on 2026-12-29 (Asia/Dubai) by th"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "20000",
+      "provenance": "AN INSTRUMENT SETTING AND NOT A MEASUREMENT — the value this desk passed to Chrome's '--virtual-time-budget' flag, in milliseconds, declared in the annotation because the render claim's bounds are part of the claim and a different budget is a different instrument.",
+      "lang_seen": "en",
+      "annotation": "SCAD - the English education page RENDERED, and the same bytes rendered again with the network blocked, both at this des"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "8,238",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the character count of the section in the CONTROL render, the saved bytes re-rendered from a local file with every hostname mapped away. It is the control's figure, and the control is what makes the live render reportable.",
+      "lang_seen": "en",
+      "annotation": "SCAD - the English education page RENDERED, and the same bytes rendered again with the network blocked, both at this des"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "426,525",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the binary length in bytes of the Internet Archive's 2026-12-12 capture as it was served to this desk with the 'id_' modifier, which returns captured bytes without the archive's own rewriting. Not comparable with the live figures above it: a capture is a different document.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's Wayback Machine - its capture of SCAD's English education page taken 2026-12-12 at 09:37:22 UTC,"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "8,486",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the character count of the captured section's own markup, parsed out of the capture, stated beside today's 8,238 so the two are a pair and neither stands alone.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's Wayback Machine - its capture of SCAD's English education page taken 2026-12-12 at 09:37:22 UTC,"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "4391",
+      "provenance": "AN IDENTIFIER THE CAPTURED REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes in the Internet Archive's 2026-12-12 capture, read at this desk from the captured section's own markup. It identifies an indicator and measures nothing, and it is NOT among today's ten, which is what the comparison reports.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's Wayback Machine - its capture of SCAD's English education page taken 2026-12-12 at 09:37:22 UTC,"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "4392",
+      "provenance": "AN IDENTIFIER THE CAPTURED REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes in the Internet Archive's 2026-12-12 capture, read at this desk from the captured section's own markup. It identifies an indicator and measures nothing, and it is NOT among today's ten, which is what the comparison reports.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's Wayback Machine - its capture of SCAD's English education page taken 2026-12-12 at 09:37:22 UTC,"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "9492",
+      "provenance": "AN IDENTIFIER THE CAPTURED REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes in the Internet Archive's 2026-12-12 capture, read at this desk from the captured section's own markup. It identifies an indicator and measures nothing, and it is NOT among today's ten, which is what the comparison reports.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's Wayback Machine - its capture of SCAD's English education page taken 2026-12-12 at 09:37:22 UTC,"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "2671",
+      "provenance": "AN IDENTIFIER THE CAPTURED REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes in the Internet Archive's 2026-12-12 capture, read at this desk from the captured section's own markup. It identifies an indicator and measures nothing, and it is NOT among today's ten, which is what the comparison reports.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's Wayback Machine - its capture of SCAD's English education page taken 2026-12-12 at 09:37:22 UTC,"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "4394",
+      "provenance": "AN IDENTIFIER THE CAPTURED REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes in the Internet Archive's 2026-12-12 capture, read at this desk from the captured section's own markup. It identifies an indicator and measures nothing, and it is NOT among today's ten, which is what the comparison reports.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's Wayback Machine - its capture of SCAD's English education page taken 2026-12-12 at 09:37:22 UTC,"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "4393",
+      "provenance": "AN IDENTIFIER THE CAPTURED REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes in the Internet Archive's 2026-12-12 capture, read at this desk from the captured section's own markup. It identifies an indicator and measures nothing, and it is NOT among today's ten, which is what the comparison reports.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's Wayback Machine - its capture of SCAD's English education page taken 2026-12-12 at 09:37:22 UTC,"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "2574",
+      "provenance": "AN IDENTIFIER THE CAPTURED REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes in the Internet Archive's 2026-12-12 capture, read at this desk from the captured section's own markup. It identifies an indicator and measures nothing, and it is NOT among today's ten, which is what the comparison reports.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's Wayback Machine - its capture of SCAD's English education page taken 2026-12-12 at 09:37:22 UTC,"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "4389",
+      "provenance": "AN IDENTIFIER THE CAPTURED REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes in the Internet Archive's 2026-12-12 capture, read at this desk from the captured section's own markup. It identifies an indicator and measures nothing, and it is NOT among today's ten, which is what the comparison reports.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's Wayback Machine - its capture of SCAD's English education page taken 2026-12-12 at 09:37:22 UTC,"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "2978",
+      "provenance": "AN IDENTIFIER THE CAPTURED REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes in the Internet Archive's 2026-12-12 capture, read at this desk from the captured section's own markup. It identifies an indicator and measures nothing, and it is NOT among today's ten, which is what the comparison reports.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's Wayback Machine - its capture of SCAD's English education page taken 2026-12-12 at 09:37:22 UTC,"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "01",
+      "provenance": "A FRAGMENT OF A TIMESTAMP THE INTERNET ARCHIVE PRINTS, not a quantity: the hour of '2026-03-28 at 01:23:33 UTC', the closest capture the archive names for the Arabic address. The digit boundary of #114 cuts a clock into decimals, and this row says so rather than leaving a reader to infer that a figure went untraced.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's availability interface, queried at this desk on 2026-12-29 (Asia/Dubai) for both editions of the"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "23",
+      "provenance": "A FRAGMENT OF THE SAME TIMESTAMP, the minute of '2026-03-28 at 01:23:33 UTC'. Same cause as the '01' row above and recorded for the same reason.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's availability interface, queried at this desk on 2026-12-29 (Asia/Dubai) for both editions of the"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "1,867",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the byte length of the page the Internet Archive served on the FIRST request, an http 429 saying request traffic was flagged. Recorded as an observation about this desk's requests and not about the archive's holdings, per #111.",
+      "lang_seen": "en",
+      "annotation": "The Internet Archive's availability interface, queried at this desk on 2026-12-29 (Asia/Dubai) for both editions of the"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "242,540",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the binary length in bytes of the English overview page, read once at the cell that needed a named officer.",
+      "lang_seen": "en",
+      "annotation": "SCAD - its own overview page, English edition, fetched direct from this runner on 2026-12-29 (Asia/Dubai): http 200, zer"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "13,844",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the served-character count of the English overview page's extracted text, this desk's own ruler.",
+      "lang_seen": "en",
+      "annotation": "SCAD - its own overview page, English edition, fetched direct from this runner on 2026-12-29 (Asia/Dubai): http 200, zer"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "249,222",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the binary length in bytes of the Arabic overview page, read at the same cell as its English twin.",
+      "lang_seen": "en",
+      "annotation": "SCAD - its own overview page, ARABIC edition, fetched direct from this runner on 2026-12-29 (Asia/Dubai): http 200, zero"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "11,676",
+      "provenance": "MEASURED AT THIS DESK 2026-12-29 (Asia/Dubai) — the served-character count of the Arabic overview page's extracted text, the same ruler as the 13,844 beside it.",
+      "lang_seen": "en",
+      "annotation": "SCAD - its own overview page, ARABIC edition, fetched direct from this runner on 2026-12-29 (Asia/Dubai): http 200, zero"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "101",
+      "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #101, read as a quantity by the digit boundary. It names the rule on acronyms and forced renderings, cited in the annotation to record that this register authorises the officer's name in BOTH languages and so forces no rendering in either.",
+      "lang_seen": "en",
+      "annotation": "SCAD - its own overview page, ARABIC edition, fetched direct from this runner on 2026-12-29 (Asia/Dubai): http 200, zero"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "86",
+      "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #86, read as a quantity by the digit boundary. It names the rule on gender read from a register, cited in the annotation because the Arabic post supplies the morpheme and the English page supplies no pronoun at all.",
+      "lang_seen": "en",
+      "annotation": "SCAD - its own overview page, ARABIC edition, fetched direct from this runner on 2026-12-29 (Asia/Dubai): http 200, zero"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "134",
+      "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #134, read as a quantity by the digit boundary. It is the amendment to #86 clause 1 under which a printed masculine post discharges the question, and it is cited beside #86 for that reason.",
+      "lang_seen": "en",
+      "annotation": "SCAD - its own overview page, ARABIC edition, fetched direct from this runner on 2026-12-29 (Asia/Dubai): http 200, zero"
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",

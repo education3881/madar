@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-27",
+ "observed": "2026-12-29",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -12,6 +12,19 @@
    "snapshot": "2026-11-08",
    "archive_note": "200",
    "state": "archived"
+  },
+  {
+   "url": "http://archive.org/wayback/available?url=www.scad.gov.ae/education",
+   "pieces": [
+    "2026-12-29-scad-ten-indicators-nine-changed:en",
+    "2026-12-29-scad-ten-indicators-nine-changed:ar"
+   ],
+   "observed": "2026-12-29",
+   "archived": false,
+   "archive_note": "no snapshot",
+   "origin": 200,
+   "origin_note": "HEAD",
+   "state": "live-only"
   },
   {
    "url": "http://en.moe.gov.cn/",
@@ -546,9 +559,9 @@
     "2026-06-17-korea-aidt-reversal:en",
     "2026-06-17-korea-aidt-reversal:ar"
    ],
-   "observed": "2026-11-28",
+   "observed": "2026-12-29",
    "archived": true,
-   "snapshot": "2026-11-10",
+   "snapshot": "2026-12-02",
    "archive_note": "200",
    "state": "archived"
   },
@@ -895,8 +908,8 @@
   {
    "url": "https://education3881.github.io/madar/",
    "pieces": [
-    "2026-12-19-adek-two-editions-one-address:en",
-    "2026-12-19-adek-two-editions-one-address:ar"
+    "2026-12-20-adek-eleven-nurseries-seven-names:en",
+    "2026-12-20-adek-eleven-nurseries-seven-names:ar"
    ],
    "observed": "2026-12-22",
    "archived": true,
@@ -921,11 +934,10 @@
    "pieces": [
     "2026-11-27-thailand-pisa-2025-fourth-list:ar"
    ],
-   "observed": "2026-11-27",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
+   "observed": "2026-12-29",
+   "archived": true,
+   "snapshot": "2026-11-29",
+   "archive_note": "200",
    "state": "ours-git-archived"
   },
   {
@@ -934,11 +946,10 @@
     "2026-11-26-qatar-pisa-2025-two-of-three:ar",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar"
    ],
-   "observed": "2026-11-27",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
+   "observed": "2026-12-29",
+   "archived": true,
+   "snapshot": "2026-11-30",
+   "archive_note": "200",
    "state": "ours-git-archived"
   },
   {
@@ -946,11 +957,10 @@
    "pieces": [
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar"
    ],
-   "observed": "2026-11-28",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
+   "observed": "2026-12-29",
+   "archived": true,
+   "snapshot": "2026-11-30",
+   "archive_note": "200",
    "state": "ours-git-archived"
   },
   {
@@ -1021,9 +1031,10 @@
     "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
     "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
    ],
-   "observed": "2026-12-27",
-   "archived": null,
-   "archive_note": "archive error: timeout",
+   "observed": "2026-12-29",
+   "archived": true,
+   "snapshot": "2026-12-04",
+   "archive_note": "200",
    "state": "ours-git-archived"
   },
   {
@@ -1070,9 +1081,10 @@
     "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
     "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:ar"
    ],
-   "observed": "2026-12-27",
-   "archived": null,
-   "archive_note": "HTTPError",
+   "observed": "2026-12-29",
+   "archived": true,
+   "snapshot": "2026-12-04",
+   "archive_note": "200",
    "state": "ours-git-archived"
   },
   {
@@ -1080,11 +1092,10 @@
    "pieces": [
     "2026-11-27-thailand-pisa-2025-fourth-list:en"
    ],
-   "observed": "2026-11-27",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
+   "observed": "2026-12-29",
+   "archived": true,
+   "snapshot": "2026-11-29",
+   "archive_note": "200",
    "state": "ours-git-archived"
   },
   {
@@ -1106,11 +1117,10 @@
    "pieces": [
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en"
    ],
-   "observed": "2026-11-28",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
+   "observed": "2026-12-29",
+   "archived": true,
+   "snapshot": "2026-11-30",
+   "archive_note": "200",
    "state": "ours-git-archived"
   },
   {
@@ -1311,9 +1321,9 @@
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:en",
     "2026-11-27-saudi-pisa-2025-two-clocks-disagree:ar"
    ],
-   "observed": "2026-11-28",
+   "observed": "2026-12-29",
    "archived": true,
-   "snapshot": "2026-11-16",
+   "snapshot": "2026-12-04",
    "archive_note": "200",
    "state": "archived"
   },
@@ -2265,9 +2275,9 @@
     "2026-11-26-uae-pisa-2025-all-three-lists:en",
     "2026-11-26-uae-pisa-2025-all-three-lists:ar"
    ],
-   "observed": "2026-11-28",
+   "observed": "2026-12-29",
    "archived": true,
-   "snapshot": "2026-11-10",
+   "snapshot": "2026-12-03",
    "archive_note": "200",
    "state": "archived"
   },
@@ -2340,7 +2350,7 @@
     "2026-06-18-egypt-npda-arabic-literacy:en",
     "2026-06-18-egypt-npda-arabic-literacy:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 403,
@@ -2450,7 +2460,7 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -2536,7 +2546,7 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-26",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-01-12",
    "archive_note": "200",
@@ -2548,7 +2558,7 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -2561,7 +2571,7 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2025-12-28",
    "archive_note": "200",
@@ -2573,9 +2583,9 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
-   "snapshot": "2026-05-21",
+   "snapshot": "2026-09-06",
    "archive_note": "200",
    "state": "archived"
   },
@@ -2585,7 +2595,7 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-07-17",
    "archive_note": "200",
@@ -2597,7 +2607,7 @@
     "2026-07-07-india-parakh-hpc:en",
     "2026-07-07-india-parakh-hpc:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2024-05-06",
    "archive_note": "200",
@@ -2609,12 +2619,11 @@
     "2026-07-07-us-naep-honesty-gap:en",
     "2026-07-07-us-naep-honesty-gap:ar"
    ],
-   "observed": "2026-11-27",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "observed": "2026-12-29",
+   "archived": true,
+   "snapshot": "2026-04-05",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://news.careers360.com/nep-2025-5-years-parakh-ncert-board-exams-assessment-report-national-education-policy-holistic-progress-card-learning-ceo",
@@ -2622,7 +2631,7 @@
     "2026-07-07-india-parakh-hpc:en",
     "2026-07-07-india-parakh-hpc:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-08-24",
    "archive_note": "200",
@@ -2634,7 +2643,7 @@
     "2026-07-07-india-parakh-hpc:en",
     "2026-07-07-india-parakh-hpc:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-04-19",
    "archive_note": "200",
@@ -2645,7 +2654,7 @@
    "pieces": [
     "2026-09-01-sudan-cant-wait-to-learn:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-08-12",
    "archive_note": "200",
@@ -2657,7 +2666,7 @@
     "2026-07-07-us-naep-honesty-gap:en",
     "2026-07-07-us-naep-honesty-gap:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-10-09",
    "archive_note": "200",
@@ -2669,12 +2678,11 @@
     "2026-07-07-us-naep-honesty-gap:en",
     "2026-07-07-us-naep-honesty-gap:ar"
    ],
-   "observed": "2026-11-27",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "observed": "2026-12-29",
+   "archived": true,
+   "snapshot": "2026-09-09",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://oko.press/800-plus-dzieci-z-ukrainy-polska-szkola",
@@ -2682,7 +2690,7 @@
     "2026-07-07-poland-ukrainian-students:en",
     "2026-07-07-poland-ukrainian-students:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-08-10",
    "archive_note": "200",
@@ -2694,9 +2702,9 @@
     "2026-07-07-ukraine-wartime-schooling:en",
     "2026-07-07-ukraine-wartime-schooling:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
-   "snapshot": "2026-04-26",
+   "snapshot": "2026-12-24",
    "archive_note": "200",
    "state": "archived"
   },
@@ -2706,7 +2714,7 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -2719,7 +2727,7 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -2732,7 +2740,7 @@
     "2026-07-07-india-parakh-hpc:en",
     "2026-07-07-india-parakh-hpc:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-09-12",
    "archive_note": "200",
@@ -2744,7 +2752,7 @@
     "2026-07-07-india-parakh-hpc:en",
     "2026-07-07-india-parakh-hpc:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-07-30",
    "archive_note": "200",
@@ -2756,7 +2764,7 @@
     "2026-07-07-india-parakh-hpc:en",
     "2026-07-07-india-parakh-hpc:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-05-09",
    "archive_note": "200",
@@ -2843,12 +2851,11 @@
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar"
    ],
-   "observed": "2026-11-27",
-   "archived": false,
-   "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "observed": "2026-12-29",
+   "archived": true,
+   "snapshot": "2026-11-29",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://pisathailand.ipst.ac.th/pisa-results/",
@@ -2856,9 +2863,9 @@
     "2026-11-27-thailand-pisa-2025-fourth-list:en",
     "2026-11-27-thailand-pisa-2025-fourth-list:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
-   "snapshot": "2026-06-07",
+   "snapshot": "2026-11-29",
    "archive_note": "200",
    "state": "archived"
   },
@@ -2868,7 +2875,7 @@
     "2026-06-10-rak-iqra-arabic-diglossia:en",
     "2026-06-10-rak-iqra-arabic-diglossia:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-07-15",
    "archive_note": "200",
@@ -2880,7 +2887,7 @@
     "2026-07-07-lebanon-crisis-schooling:en",
     "2026-07-07-lebanon-crisis-schooling:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-04-05",
    "archive_note": "200",
@@ -2892,7 +2899,7 @@
     "2026-07-07-yemen-teacher-pay-continuity:en",
     "2026-07-07-yemen-teacher-pay-continuity:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-06-29",
    "archive_note": "200",
@@ -2904,7 +2911,7 @@
     "2026-06-17-korea-aidt-reversal:en",
     "2026-06-17-korea-aidt-reversal:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-11-09",
    "archive_note": "200",
@@ -2916,7 +2923,7 @@
     "2026-07-07-sudan-exam-continuity:en",
     "2026-07-07-sudan-exam-continuity:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2026-10-08",
    "archive_note": "200",
@@ -2928,7 +2935,7 @@
     "2026-07-07-chile-simce-return:en",
     "2026-07-07-chile-simce-return:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-29",
    "archived": true,
    "snapshot": "2025-04-03",
    "archive_note": "200",
@@ -3404,6 +3411,17 @@
    "state": "cited-as-archive"
   },
   {
+   "url": "https://web.archive.org/web/20261212093722id_/https://www.scad.gov.ae/education",
+   "pieces": [
+    "2026-12-29-scad-ten-indicators-nine-changed:en",
+    "2026-12-29-scad-ten-indicators-nine-changed:ar"
+   ],
+   "observed": "2026-12-29",
+   "archived": null,
+   "archive_note": "not yet asked",
+   "state": "archive-unknown"
+  },
+  {
    "url": "https://web.khda.gov.ae/getattachment/25c64451-95ea-43c6-b6c3-6942eb7d7182/20170112135640_KHDAINSPECTIONFRAMEWORKEN.pdf.aspx",
    "pieces": [
     "2026-11-22-abu-dhabi-irtiqaa-biennial-yield:en",
@@ -3746,8 +3764,8 @@
   {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
    "pieces": [
-    "2026-12-17-adek-nursery-slug-school-page:en",
-    "2026-12-17-adek-nursery-slug-school-page:ar"
+    "2026-12-20-adek-eleven-nurseries-seven-names:en",
+    "2026-12-20-adek-eleven-nurseries-seven-names:ar"
    ],
    "observed": "2026-12-18",
    "archived": true,
@@ -4123,8 +4141,8 @@
   {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
    "pieces": [
-    "2026-12-17-adek-nursery-slug-school-page:en",
-    "2026-12-17-adek-nursery-slug-school-page:ar"
+    "2026-12-20-adek-eleven-nurseries-seven-names:en",
+    "2026-12-20-adek-eleven-nurseries-seven-names:ar"
    ],
    "observed": "2026-12-18",
    "archived": true,
@@ -4196,7 +4214,13 @@
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
     "2026-12-16-adek-five-test-pages:en",
-    "2026-12-16-adek-five-test-pages:ar"
+    "2026-12-17-adek-parent-survey-no-figure:en",
+    "2026-12-20-adek-eleven-nurseries-seven-names:en",
+    "2026-12-24-adek-three-names-one-rule:en",
+    "2026-12-16-adek-five-test-pages:ar",
+    "2026-12-17-adek-parent-survey-no-figure:ar",
+    "2026-12-20-adek-eleven-nurseries-seven-names:ar",
+    "2026-12-24-adek-three-names-one-rule:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,
@@ -7604,6 +7628,50 @@
    "snapshot": "2026-03-11",
    "archive_note": "200",
    "state": "archived"
+  },
+  {
+   "url": "https://www.scad.gov.ae/ar/education",
+   "pieces": [
+    "2026-12-29-scad-ten-indicators-nine-changed:en",
+    "2026-12-29-scad-ten-indicators-nine-changed:ar"
+   ],
+   "observed": "2026-12-29",
+   "archived": null,
+   "archive_note": "not yet asked",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.scad.gov.ae/ar/overview",
+   "pieces": [
+    "2026-12-29-scad-ten-indicators-nine-changed:en",
+    "2026-12-29-scad-ten-indicators-nine-changed:ar"
+   ],
+   "observed": "2026-12-29",
+   "archived": null,
+   "archive_note": "not yet asked",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.scad.gov.ae/education",
+   "pieces": [
+    "2026-12-29-scad-ten-indicators-nine-changed:en",
+    "2026-12-29-scad-ten-indicators-nine-changed:ar"
+   ],
+   "observed": "2026-12-29",
+   "archived": null,
+   "archive_note": "not yet asked",
+   "state": "archive-unknown"
+  },
+  {
+   "url": "https://www.scad.gov.ae/overview",
+   "pieces": [
+    "2026-12-29-scad-ten-indicators-nine-changed:en",
+    "2026-12-29-scad-ten-indicators-nine-changed:ar"
+   ],
+   "observed": "2026-12-29",
+   "archived": null,
+   "archive_note": "not yet asked",
+   "state": "archive-unknown"
   },
   {
    "url": "https://www.sciencedirect.com/science/article/pii/S0738059325002068",
