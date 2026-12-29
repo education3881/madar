@@ -1,4 +1,14 @@
-# Commission — `2026-12-29-scad-ten-indicators-two-rounded`
+# Commission — `2026-12-29-scad-ten-indicators-nine-changed`
+
+**RENAMED AT CELL 2 ON 2026-12-29 BY THE SAME RUN. The slug read `2026-12-29-scad-ten-indicators-two-rounded` and the
+working title read "Ten indicators, and the exact figures only in the part that is removed" through cell 1.**
+Cell 2 fetched the Internet Archive's capture of 2026-12-12 and found that **nine of the ten indicators are
+different indicators seventeen days apart** — exactly one indicator id, 2582, is on both dates — which is a
+finding the brief did not have and which is larger than the rounding. *A working title is the best sentence
+available at the cell that wrote it, and cell 2's job is to go and look.* The rulings below are unchanged
+and all fifteen still bind; **ruling 7 now governs a THIRD dated reading and is strengthened rather than
+superseded**, because the archive's capture is a register reading this desk did not take and did not
+commission, and it still says nothing about when or why anything changed.
 
 **Working title: "Ten indicators, and the exact figures only in the part that is removed"**
 **Commissioned 2026-12-29 (Asia/Dubai) by the SECOND CONTENT RUN of the Dubai day. Cell 1.**
