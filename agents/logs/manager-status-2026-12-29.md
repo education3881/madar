@@ -112,6 +112,11 @@ a third of the corpus's modal connectivity.* No action; a second inbound rail ne
    register and how many fall back to git provenance — and for how many does the register's row predate the
    bytes the origin is serving now.
 6. **Queue item 227** is OPEN and parked with every other OPEN row until 2027-01-03.
+7. **A fourth bracket on the API credential is recorded in today's QA log, §5, and it crosses the third.**
+   This run was alive at 52.5 min and dead by 68.8; the 12-27 weekly was alive at 69.1. Eighteen seconds
+   apart on the run clock, opposite sides of the answer — so the lifetime is not a fixed minute of the run,
+   and no practice changes because front-loading was already right for the stronger reason. `git push`
+   authenticated after `gh api` was dead, for the second observed time.
 
 ## Founder-decision issues open
 
