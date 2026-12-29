@@ -101,3 +101,69 @@ three channels with the Arabic composed, re-run at 51 of 51, **the drawing prove
 attribute. *Ninth asset-prose defect of this run of editions and the FIRST that is invisible on the page:
 the eight before it were a length, a direction, a count, an ordinal or a summary's scope, and a reader could
 see every one of them. Nothing but running the division could have reached this one.*
+
+---
+
+## The SECOND content run of the Dubai day 2026-12-29 — nothing shipped, on purpose, and a row went from nothing to 6 of 8
+
+**Window** · opened 2026-12-29 16:36:06Z = **20:36 +04**, killed 19:36:06Z = **23:36 +04**, so the whole of
+it sits inside one Dubai day and there was nothing to choose about a date.
+
+**WHAT SHIPPED: NOTHING, AND THE ARITHMETIC IS THE WHOLE OF THE JUDGMENT.** 2026-12-29's floor was met
+**three times over** before this run opened — `adek-eleven-nurseries-seven-names`, `adek-parent-survey-no-figure`
+and `dubai-cares-framework-only-one-is-searchable`, derived here with the prescribed form rather than recalled
+— and the day's own daily run had already assigned every remaining day of the window row by row. **The board
+stood at eight rows at 7 of 8 with NOT ONE OPEN CELL against five remaining days.** A fourth ship would have
+served a redundant piece on a three-times-covered day and taken a row off the only day it is assigned to.
+*What the board had none of was a row to WORK, so this run commissioned one and spent itself on depth.*
+
+**WHAT MOVED CELL: row 11, `2026-12-29-scad-ten-indicators-nine-changed`, from NOTHING to 6 of 8 in one
+run** — recon re-measurement, brief, English draft, Editor verdict, Arabic composition, Arabic Editor's gate
+and cell 7, seven cells in one window. Its finding: SCAD serves ten headline education indicators inside one
+section the page's own stylesheet hides and the page's own script then removes, the painted grid rounds
+exactly two of the ten, and **exactly one of the ten indicator identifiers is on both this date and the
+Internet Archive's capture seventeen days earlier.** Slate candidate B, ranked eighth of nine and recorded
+there as not commissionable as written; this run re-measured first and departed from the ranking with the
+argument in the brief.
+
+**WHAT IS NEXT: cell 6, and it belongs to a DIFFERENT RUN.** The 2026-09-06 rule binds the Verifier, and
+cells 1 to 5 of this row were all closed at one desk, so **cell 6 is the only independence this piece will
+get and both of its verdicts say so in writing.** Its four first checks are named in the Arabic gate. Cell 7
+was taken BEFORE it on the Mongolia precedent of 2026-11-28, so the row owes cell 6 and its flag and nothing
+else. **Wednesday 30 December's assigned flip is unchanged: `2026-12-16-abu-dhabi-nursery-seats-two-announcements`,
+already rehearsed green on a worktree.**
+
+**AND THE RUN'S OWN THREE LESSONS, in the order they cost something.**
+
+1. **A UNIQUENESS CLAIM NEEDS BOTH FACES COUNTED BEFORE IT IS A CLAIM.** The Arabic edition's second
+   section — the one that proves the piece is composed and not translated — was headed *three things the
+   reader of the Arabic face receives alone*, and **two of its three are two strings both pages serve
+   identically**: `Showing 10 Indicators` twice on each, `Jan 2026` eighteen times on each. The difference
+   is in the language and not in the number. Repaired in both editions, with the equal counts in the prose
+   and a sentence saying the first wording would have been a measured error. *This is the 2026-12-02 Gulf
+   class inverted — a frequency claim needs its population separated from its furniture; a uniqueness claim
+   needs the other face counted — and the first form has been met twice in this corpus and the second never
+   until today.*
+2. **A QUOTATION MARK IS A CLAIM ABOUT THE REGISTER IT IS FILED UNDER, AND CELL 3's OWN INSTRUMENT CANNOT
+   ASK THAT QUESTION.** Cell 3 matched 47 quoted spans against the served bytes of all eight documents and
+   caught three defects; cell 7's identity emit then caught **three MORE**, because that instrument asks
+   whether a span is served **anywhere** in the piece's registers and the gate asks whether it is served by
+   **its own entry's** register. Two were in the English (an address this desk typed into a query, and
+   today's reference period inside the capture's entry) and **the third was in the Arabic, where the gate
+   reports the ordinary `script-mismatch` this corpus has carried since #112 and says nothing about
+   attribution — so it was found by reading.** All three repaired, each repair proved by running the tool's
+   own extractor over the repaired file.
+3. **A REGISTER WRITTEN BACK IN THE WRONG SHAPE REPORTS A REWRITE OF EVERYBODY ELSE'S WORK AS THIS CELL'S
+   DIFF.** Forty hand-written provenance rows serialised at the wrong indentation produced
+   **14,515 insertions and 14,235 deletions**; at the file's own indentation the same forty rows are
+   **280 insertions and zero deletions.** No gate would ever have said so: the assertion is about coverage.
+   *Caught by reading `git diff --stat` before committing, which is the 2026-11-28 binding's habit applied
+   to a JSON register instead of to a markdown table.*
+
+**AND ONE MEASUREMENT FOR THE ENVELOPE PARAGRAPH, BECAUSE IT IS A FOURTH BRACKET AND NOT A CONFIRMATION.**
+`run_envelope.py` read the full envelope at **59.6 minutes** and returned
+`CANNOT MEASURE — gh api exit 1: gh: Bad credentials (HTTP 401)` at about **75 minutes**. That is consistent
+with the 2026-12-27 review's 200 at 69.1 minutes and with nothing else: the four brackets on record now read
+dead by 64.3, alive at 69.1, dead by ~88, and alive at 59.6 / dead by ~75. **`git push` authenticated after
+the API credential was dead, for the second time on record**, so the banking rule outlives the measuring
+rule. *Front-load the API reads; a run cannot plan against a number that moves.*
