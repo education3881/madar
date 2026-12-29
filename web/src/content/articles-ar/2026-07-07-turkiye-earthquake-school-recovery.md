@@ -14,6 +14,7 @@ related:
   - 2026-12-04-palestine-pisa-2025-widest-gap-one-reversal
   - 2026-12-12-entreculturas-spanish-in-july-english-in-october
   - 2026-12-15-alwaleed-mustaqbal-four-totals
+  - 2026-12-17-adek-parent-survey-no-figure
 contains_composites: false
 englishVersion: 2026-07-07-turkiye-earthquake-school-recovery
 sources:

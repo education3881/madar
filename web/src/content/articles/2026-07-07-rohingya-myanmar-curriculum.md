@@ -13,6 +13,7 @@ related:
   - 2026-05-28-ghana-cbe-curriculum
   - 2026-12-08-argentina-190-days-three-hour-floors
   - 2026-12-15-alwaleed-mustaqbal-four-totals
+  - 2026-12-17-adek-parent-survey-no-figure
 contains_composites: false
 arabicVersion: 2026-07-07-rohingya-myanmar-curriculum
 sources:
