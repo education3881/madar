@@ -77,7 +77,7 @@ years) and Bahrain BQA (20) are the control. **Two dated artefacts of this desk 
 counted that comment as a date, and read Syria as *open from the side* when four of its declared paths serve
 the apex's own 75-to-86-character shell. **The instrument was pointed at our own register first** — 288
 addresses, 15 distinct dates, clusters that decompose by page kind into legible events, no defect. Source-index
-row **163** filed. **Three of nine candidates anchored, six owed Thursday.**
+row **163** filed. **Four of nine candidates anchored, five owed Thursday** — a fourth was anchored after the five functions closed: **Myanmar's ministry, where nine links on the Burmese home page answer 404 and the nine English counterparts all serve**, each figure read twice, four Burmese controls serving at 200 byte-identically, and the obvious hypothesis — a Burmese-script slug fails — tested in the same run and **refuted** by a mixed slug that 404s beside a mixed slug that serves. `content-drafts/recon/2026-12-29-ed11-myanmar-moe-nine-dead-departments-in-one-edition.md`. Myanmar is fully in scope (*all Asian countries except Iran*) and no served piece carries that country.
 
 ## Growth
 
@@ -101,8 +101,9 @@ a third of the corpus's modal connectivity.* No action; a second inbound rail ne
    exclusive target at all and shares it.
 3. **This run's deploy conclusion is owed** — `qa_prior_publication --observe`, one API call, inside the
    credential window.
-4. **Edition 11's slate is owed Thursday 31 December** — three of nine anchored, six owed. Issue #19's default
-   stands.
+4. **Edition 11's slate is owed Thursday 31 December** — **four of nine anchored, five owed.** Issue #19's
+   default stands, and all four anchored candidates are readings of a register against itself, which is a
+   spine the Editor can name a theme from.
 5. **The forward question:** of the 288 served URLs, how many take their `<lastmod>` from `served_dates.py`'s
    register and how many fall back to git provenance — and for how many does the register's row predate the
    bytes the origin is serving now.

@@ -153,7 +153,10 @@ the same way, on seven registers that teach children.**
   inside forty-three seconds prove *on-demand generation* and not *always*. One probe tomorrow settles it.
 
 **Slate position: candidate 3, anchored, with its control run.** Two candidates were anchored on 12-28 (the
-Saudi index; the Qatar language pair). **Three anchored, six owed by Thursday 31 December.** Nothing is
+Saudi index; the Qatar language pair) and a **fourth was anchored later in this same run** — Myanmar's
+ministry, nine dead departments in one edition,
+`content-drafts/recon/2026-12-29-ed11-myanmar-moe-nine-dead-departments-in-one-edition.md`. **Four anchored,
+five owed by Thursday 31 December.** Nothing is
 blocked by a theme, and all three anchored candidates are readings of a register against itself, which is a
 coherent spine for an edition under default B.
 
