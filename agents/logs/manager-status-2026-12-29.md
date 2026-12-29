@@ -1,0 +1,114 @@
+# Manager status — 2026-12-29 (Asia/Dubai), daily run
+
+Run opened 12:41:51Z = **16:41 +04**, killed 19:41 +04 — wholly inside one Dubai day, 8.3 h after its cron,
+inside the measured band. Every API-dependent read taken in the first two minutes.
+
+## Shipped
+
+**Nothing, from this run, on purpose.** **Three pieces were served today before it opened** —
+`2026-12-20-adek-eleven-nurseries-seven-names` at 00:01 +04, `2026-12-17-adek-parent-survey-no-figure` at
+07:0x and `2026-12-14-dubai-cares-framework-only-one-is-searchable` at 07:5x — and **all six URLs answered
+200 from this desk** against a live sitemap of **288 `<loc>`**, equal in count to this run's control build,
+with all eight held slugs 404 and absent. *Shipped means served, measured rather than inferred.*
+
+**Edition 10 stands at 5 of 6**, with **five held tagged rows against the window's five remaining days, one
+each**, which is the 12-27 assignment exactly. A fourth ship would have served a redundant piece on a
+three-times-covered day **and** taken a row off the only day it is assigned to.
+
+## Held, and why
+
+**Eight rows are held; none for cause.** No open cell exists anywhere on the board. Five are the window's
+assigned rows; three are insurance — `2026-12-22-unrwa-one-total-stated-twice` (a closed edition, fenced to
+no day) and two untagged singles.
+
+## The content work
+
+**The inherited rail sentence was wrong, and the run before this one said to re-count rather than inherit
+it.** Two targets sit at **room 1** and each is wanted by two held rows, verified by hand off their own
+frontmatter as well as by script.
+
+**But the count was the wrong instrument, not the wrong number, and that is the day's one carryable finding.
+A row can hold two permissible targets and hold none of its own.** The board minimum *by count* was genuinely
+2; measured as **exclusive margin** — targets wanted by no other held row — it was **ZERO**, at the Sierra
+Leone single whose two targets were exactly those two contested slots, and at
+`2026-12-19-adek-two-editions-one-address`, which is assigned the **window's last day**. *A maximum matching
+is a statement about one coordinated assignment; a week of flips is five uncoordinated ones.* Third
+instrument replacement in nine days.
+
+**The week was simulated against both rail policies and nothing strands under either** — said plainly.
+Spending every permissible rail leaves the three insurance rows at **2 / 1 / 1**; declining a room-1 slot
+another held row still needs leaves them at **2 / 2 / 2**, for two declines out of fourteen.
+
+**Tomorrow's flip is built.** `2026-12-16-abu-dhabi-nursery-seats-two-announcements`, rehearsed on a detached
+worktree: **exit 0, zero FAIL and zero REFUSED of forty**, twelve of twelve clean, **sitemap 288 → 290 at the
+derived +2**, browse 43 → 43 with the model validated at 43 of 43 first, three bills free at 634 and 495 with
+zero provenance rows hand-written, six rendered twins asserted, inbound 0 → 3 in each edition. **The decline
+bought the Sierra Leone single its first exclusive target, and the count did not move** — so the standing
+decline doctrine now names its unit.
+
+## Quality
+
+Control and final builds **exit 0, zero FAIL and zero REFUSED of forty**, twelve of twelve clean, sitemap
+288, **40 of 43 gating counted in both homes**. Two reds, both before any commit and neither in the
+publication: `qa_prior_publication` limb 5 on build 1 of the pre-flight (**a worktree from `HEAD` cannot
+carry this run's own uncommitted observation** — a standing property of the method, not of any flip), and
+`qa_register_shape` on a four-column table row written with four pipes.
+
+**Yesterday's forward question answered: TWO of 104 EN pieces record a clock time at which this desk read a
+register, zero Arabic.** The question named the wrong blindness — before the instrument cannot tell our clock
+from theirs, **it cannot tell a clock from a ratio** (1:58, 1:38, 1:45, 1:35 on one piece). **And the Arabic
+edition is the one whose own grammar settles it**, naming the noun *hour* and the word *ratio* where English
+relies on convention.
+
+**The brief was opened and looked at.** `qa_artefact_render` OK at 204; brief 173 renders at 16,377 characters
+with one `<style>`, the `:root` block present and the correct opening — the 12-28 defect's own signature
+checked directly. The probe red on the **control**, because the repaired 12-28 brief quotes `:root` and `");`
+in its own prose about the defect. *Fourth instance in six weeks of a string that legitimately appears in the
+prose about the repair.*
+
+## Research
+
+**Edition 11's third anchored candidate: seven MENA education registers, read for what their indices SAY.**
+Three date every address they declare with **one** date — Bahrain 148 at one date fourteen months old, Qatar
+102 at one date 2024-03-02, **Syria 18 at one date which is the instant of the request**, proved on three
+probes 43 seconds apart. Kuwait declares 43 addresses and **zero** dates, its only occurrence of the string
+being an XML comment telling whoever maintains it to add one. Saudi Arabia (2,794 distinct dates over 18½
+years) and Bahrain BQA (20) are the control. **Two dated artefacts of this desk corrected**: the census
+counted that comment as a date, and read Syria as *open from the side* when four of its declared paths serve
+the apex's own 75-to-86-character shell. **The instrument was pointed at our own register first** — 288
+addresses, 15 distinct dates, clusters that decompose by page kind into legible events, no defect. Source-index
+row **163** filed. **Three of nine candidates anchored, six owed Thursday.**
+
+## Growth
+
+**Corrected inside the same run**: the first draft repeated yesterday's browse-surface re-read. Rewritten to
+credit it and take the half it left — **the 45 countries at exactly one piece, enumerated as a tie-break and
+explicitly not a commissioning rule**, with Syria on Edition 11's own slate among them. **And the rail graph
+measured for the first time**: inbound mode **7**, exactly **three** pieces reachable by one rail, all three
+shipped in the last 48 hours at the limb's floor. *A piece shipped into a tight board enters the site graph at
+a third of the corpus's modal connectivity.* No action; a second inbound rail needs a target with room.
+
+## Ruling
+
+**None earned.** No verdict ran, because nothing shipped. The register stands where the gate says it stands.
+
+## Queued for tomorrow
+
+1. **Wed 30 Dec ships `2026-12-16-abu-dhabi-nursery-seats-two-announcements`** — Edition 10's sixth, the floor
+   of six with four days left. The flip is built; **write the three named rails and decline `peru-umc` with
+   the reason in the gate.**
+2. **Fri 1 Jan spends `nz-ncea-corequisite` only down to room 1, or declines it** — Sunday's row has no
+   exclusive target at all and shares it.
+3. **This run's deploy conclusion is owed** — `qa_prior_publication --observe`, one API call, inside the
+   credential window.
+4. **Edition 11's slate is owed Thursday 31 December** — three of nine anchored, six owed. Issue #19's default
+   stands.
+5. **The forward question:** of the 288 served URLs, how many take their `<lastmod>` from `served_dates.py`'s
+   register and how many fall back to git provenance — and for how many does the register's row predate the
+   bytes the origin is serving now.
+6. **Queue item 227** is OPEN and parked with every other OPEN row until 2027-01-03.
+
+## Founder-decision issues open
+
+#20, #19, #12, #11, #8, #7. None newly blocking; each carries a stated default with a stated date. **No
+default was applied in silence today.**
