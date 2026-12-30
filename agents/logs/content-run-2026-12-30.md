@@ -248,3 +248,37 @@ tagged rows against the window's four remaining days, one each.
 
 **What is next is unchanged by any of the above:** cell 6 for both new rows, by a run that is none of these
 desks, and `2026-12-17-adek-index-two-clocks-one-register` on **Thu 31 Dec**.
+
+### Final note — a sixth probe, a fourth lesson, and a third commission declined
+
+With the two rows banked and roughly fifty minutes left, the run spent them on **evidence rather than on
+volume**, and then stopped.
+
+**A SIXTH PROBE OF THE SYRIAN INDEX, 36.7 MINUTES AFTER THE FIRST.** The five readings all fell inside nine
+minutes, which leaves the obvious objection standing: a field that moves on rapid re-querying might be an
+artefact of the querying. The sixth returned `17:58:11.930Z` against a request at `17:58:11.340Z` — a lag of
+**590 ms**, in line with 594, 582 and 321 — with the document still 2,768 bytes and still byte-identical to
+probe 1 once `lastmod` is stripped. *Six readings, six dates, and the span is now too wide to be read as a
+response to being asked quickly. This is the only kind of work worth doing with the last hour of a run: not a
+new row, but the one objection the existing row could not yet answer.*
+
+4. **A FIGURE RAISED BY ONE IS NOT ONE EDIT; IT IS EVERY SENTENCE THAT REASONED FROM THE OLD VALUE.** Changing
+   five readings to six touched seven places across two editions. Five were found at once — the annotation
+   header, the annotation's value list, the body's opening, the body's control paragraph, the census
+   comparison. **The two that survived the first pass are the two a sweep does not look at: the DEK of both
+   editions**, which no reader of the body sees and which said *five readings are byte-identical*, **and a
+   sentence in both bodies that ARGUES rather than reports** — *what a register would show if it genuinely
+   changed five times in nine minutes*. Both repaired; the deliberate reference to *the five inside nine
+   minutes* is kept, because that clause is about the first five on purpose. *A count in prose hides in two
+   places: in metadata, and inside a counterfactual.*
+
+**AND A THIRD COMMISSION WAS DECLINED, WITH THE REASON WRITTEN DOWN.** The board was deep enough to make it
+optional and the remaining envelope was about what one brief costs, which is the 2026-12-10 evening run's
+exact situation — *with 28 minutes of envelope left, a commission here would be a brief written to fit the
+time remaining*. That precedent also says a candidate declined for want of time is **not** a candidate
+declined, so nothing is closed: the Bahraini ministry still owes the client-name distinction (lesson 1), and
+the door census's Kuwait row — 43 declared addresses of which 42 carry no `lastmod` at all, beside Bahrain's
+148 of 148 — is a measured, unworked candidate that pairs naturally with today's two.
+
+**The run closes with the working tree clean, local level with `origin/main`, 98 approved and 8 held, build
+exit 0 at zero FAIL and zero REFUSED of forty, and `qa_register_shape` CLEAN.**
