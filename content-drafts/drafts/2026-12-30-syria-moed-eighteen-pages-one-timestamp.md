@@ -80,8 +80,21 @@ machine about when its pages changed is the one that carries the millisecond you
 
 Two days before this reading, a survey run from this same desk walked twelve education ministries
 across the region and recorded `moed.gov.sy` as a client-rendered shell whose entire served text is
-sixty-five characters of *loading, please wait*. That measurement reproduces exactly. By the
-extraction this publication uses — remove script, style, noscript and template elements with their
+sixty-five characters of *loading, please wait*, at 174,397 bytes.
+
+The index reproduces exactly: 2,768 bytes on that reading and on all five of today's. The page does
+not. The apex answers this desk at **177,005 bytes**, 2,608 more than two days ago, and it is
+byte-identical across two readings taken forty minutes apart this evening — the same sha256 both
+times. The served-text count differs by one character, sixty-six against sixty-five, and no
+explanation is offered for the difference, because the earlier extraction is not re-derivable from
+the record it left.
+
+That two-day gap is the stronger control, and it matters more than the nine minutes. If these pages
+never changed, a date frozen in the past would be defensible and this would be a technicality. They
+change. The front page is 2,608 bytes different from its reading on Sunday, and stable within a day,
+so the question the field exists to answer is a live one on this register.
+
+By the extraction this publication uses — remove script, style, noscript and template elements with their
 contents, remove comments, replace every remaining tag with nothing, unescape entities, collapse
 whitespace — the apex yields sixty-six characters, and fourteen other declared pages yield between
 sixty-six and eighty-seven.
@@ -106,19 +119,31 @@ The Minister of Education is named in those bytes forty-one times by post and fo
 full name, «وزير التربية والتعليم الدكتور محمد عبد الرحمن تركو», with his deputy for educational
 affairs, «الأستاذ يوسف عنان», named six times beside him.
 
-A parent looking for the date of an examination can find it on this register. A crawler cannot find
-out whether it has changed.
+The date of an examination is in the bytes this register serves, at three of its eighteen declared
+addresses. Whether a given reader's browser turns those bytes into a page was not tested here and
+cannot be tested by this method. What can be said is narrower and is the point: the dates are in
+there, and the one field a machine reads to learn whether anything has changed does not report them.
 
 ## Nine of the eighteen name the subject not once
 
 The register is not uniformly full either, and the same method that corrected the first reading
 refuses the opposite overstatement.
 
-Each of the fifteen declared addresses that answer was decoded separately. Six carry a substantial
-payload: the apex at 108,168 characters, `/news` at 106,565, `/decisions` at 34,753, `/services` at
-11,220, `/events` at 11,127 and `/cultural-overview` at 10,269. The other nine carry payloads of
-between 6,613 and 6,871 characters — a span of 258 — and in all nine the word «التعليم» occurs zero
-times. Compared against one another they match at similarity ratios between 0.8153 and 1.0000, and
+Each of the fifteen declared addresses that answer was decoded separately, and they fall into three
+bands rather than two.
+
+Three carry the corpus: the apex at 108,168 characters with «التعليم» three hundred and sixty-six
+times, `/news` at 106,565 with three hundred and sixty-one, and `/decisions` at 34,753 with a hundred
+and one. The apex and `/news` are near twins on both measures, which is to say the ministry's front
+page is substantially its news list, and the whole of this register's declared corpus sits at three
+addresses out of eighteen.
+
+Three more sit above the furniture without carrying much: `/services` at 11,220 characters names
+«التعليم» four times, `/events` at 11,127 names it five, and `/cultural-overview` at 10,269 names it
+fifteen.
+
+The remaining nine carry payloads of between 6,613 and 6,871 characters — a span of 258 — and in all
+nine the word «التعليم» occurs zero times. Compared against one another they match at similarity ratios between 0.8153 and 1.0000, and
 what differs is a build hash, the path, and the page's own name. They are the furniture: the
 navigation, the footer, the shell.
 
@@ -192,5 +217,7 @@ two different quantities and both appear above with their units attached. No cla
 many pages the ministry has, about what a browser would paint at any of these addresses, or about
 anything at `api-testgov.syriantec.com`, which was quoted from the document and not probed.
 
-This is not this publication's first piece on Syria: `2026-07-07-syria-certificate-recognition`
-examined the recognition of Syrian school certificates and is on the record.
+This is not this publication's first piece on Syria. This desk's piece on the exam that was switched off
+(`2026-07-07-syria-certificate-recognition`) reported that Syria suspended the equivalency exam for
+foreign school certificates for two years, so returning children now enrol before their papers
+arrive.
