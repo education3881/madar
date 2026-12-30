@@ -136,7 +136,7 @@ index reaches none of them: **it is right about every path and wrong about the h
 
 ## 5 · The Editor's standing condition, met on the register and dated on the name
 
-`https://moe.gov.sa/en` answers this runner **200 at 468,650 bytes, 29,987 characters of served text** — and
+`https://moe.gov.sa/en` answers this runner **200 at 468,650 bytes**, and **29,734 characters of served text under the chain declared in the draft's own third source annotation** — this file's first reading said 29,987 under an undeclared chain, and *both are correct for their own chain while neither is the page's own* — and
 the `http` form of the same address **302s to it**, which is the same redirect as everything else on this
 host. It names the office-holder in the present tense in its own served prose: **His Excellency the Minister
 of Education, Mr. Yousef bin Abdullah Al-Benyan**, under two dated news items — **2 Safar 1448 AH (16 July
