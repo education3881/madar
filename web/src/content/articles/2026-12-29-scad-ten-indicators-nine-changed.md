@@ -38,7 +38,7 @@ hero:
   src: "/stills/2026-12-29-scad-ten-indicators-nine-changed.svg"
   alt: "Three columns of ten short horizontal marks stand on ONE set of ten evenly spaced levels, 40 pixels apart, so the three columns read as three readings of one list of ten. The left column and the middle column are drawn identically, every mark 120 pixels long, all twenty beginning and ending on four verticals. In the right column eight marks are that same 120 pixels and TWO reach only 60, which is exactly half, and the two short ones are the FOURTH AND FIFTH levels from the top. EXACTLY ONE MARK CROSSES A GAP: at the SEVENTH level it runs the whole 160 pixels between the left column and the middle one, closing that space entirely, and it is the only colour on the page. A bracket - an upright 400 pixels tall, standing 20 pixels past the ten rows at each end, with a 30-pixel arm at each end - stands 30 pixels clear of the middle column and encloses that column alone; the right column stands 100 pixels past its upright and is outside it. Nothing is labelled, there are no numerals, and no line touches an edge."
   caption: "سكون · The Still · Curated · United Arab Emirates"
-approved: false
+approved: true
 ---
 
 **Abu Dhabi's statistics centre keeps a page for education. Near the bottom of what it sends a reader sits

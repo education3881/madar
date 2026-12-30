@@ -12,6 +12,7 @@ related:
   - 2026-12-12-fe-y-alegria-thirteen-years-ten-entries
   - 2026-05-27-uae-madrasa-tiktok
   - 2026-06-10-rak-iqra-arabic-diglossia
+  - 2026-12-29-scad-ten-indicators-nine-changed
 contains_composites: false
 englishVersion: 2026-12-20-adek-eleven-nurseries-seven-names
 approved: true

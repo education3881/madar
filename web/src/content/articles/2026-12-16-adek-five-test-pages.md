@@ -21,6 +21,7 @@ related:
   - 2026-05-31-indonesia-permen-13-coding-ai
   - 2026-07-06-morocco-ecoles-pionnieres
   - 2026-05-28-ghana-cbe-curriculum
+  - 2026-12-29-scad-ten-indicators-nine-changed
 arabicVersion: 2026-12-16-adek-five-test-pages
 sources:
   - title: "Department of Education and Knowledge, Abu Dhabi — XML sitemap - Department of Education and Knowledge (ADEK), Abu Dhabi, read in served text at this desk on 2026-12-16. Fetched direct from this desk on 2026-12-16: http 200, 193,378 bytes transferred. 347 &lt;url&gt; entries, 343 distinct &lt;loc&gt;, zero entries without a &lt;lastmod&gt;, 80 distinct &lt;lastmod&gt; values. 171 addresses under /en/, 170 under /ar-AE/, and two apex entries, https://www.adek.gov.ae/en at 2026-09-17 and https://www.adek.gov.ae/ar-AE at 2026-06-29. Four &lt;loc&gt; values occur twice, being two news slugs in both editions. Of the 170 paths present in both editions, 55 declare a different &lt;lastmod&gt; in each."

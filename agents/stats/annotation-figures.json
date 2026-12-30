@@ -14565,6 +14565,76 @@
       "provenance": "A COUNT OF MARKUP ELEMENTS, not of anything the ministry teaches: the `<link rel=\"alternate\" hreflang>` elements across the thirty documents of the two samples, counted at this desk 2026-12-30, of which 60 name the unreachable host and 60 are `http`. The token occurs five times in each edition's annotations because the same count is reported in three fields and two totals; this register is keyed on slug and token, so ONE row discharges all ten occurrences.",
       "lang_seen": "en",
       "annotation": "MoE Saudi Arabia - the resolution control and the sample census, read at this desk 2026-12-30"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "426,015",
+      "provenance": "MEASURED AT THIS DESK 2026-12-30 (Asia/Dubai) — the binary length in bytes of the English education page as fetched by the VERIFICATION desk, identical on both of two reads twenty seconds apart. A measurement this desk made of somebody else's served bytes, not a figure the register prints.",
+      "lang_seen": "en",
+      "annotation": "SCAD - BOTH editions of the education page re-read on 2026-12-30 (Asia/Dubai) at a SECOND desk, and the English edition rendered again with the same instrument and the same control. ADDED AT THE VERIFICATION CELL"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "431,418",
+      "provenance": "MEASURED AT THIS DESK 2026-12-30 (Asia/Dubai) — the binary length in bytes of the Arabic education page as fetched by the verification desk. Same cause as the English length above.",
+      "lang_seen": "en",
+      "annotation": "SCAD - BOTH editions of the education page re-read on 2026-12-30 (Asia/Dubai) at a SECOND desk, and the English edition rendered again with the same instrument and the same control. ADDED AT THE VERIFICATION CELL"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "2630",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes served on 2026-12-30. It names an indicator card and measures nothing.",
+      "lang_seen": "en",
+      "annotation": "SCAD - BOTH editions of the education page re-read on 2026-12-30 (Asia/Dubai) at a SECOND desk, and the English edition rendered again with the same instrument and the same control. ADDED AT THE VERIFICATION CELL"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "2974",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes served on 2026-12-30. Same cause.",
+      "lang_seen": "en",
+      "annotation": "SCAD - BOTH editions of the education page re-read on 2026-12-30 (Asia/Dubai) at a SECOND desk, and the English edition rendered again with the same instrument and the same control. ADDED AT THE VERIFICATION CELL"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "2944",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes served on 2026-12-30. Same cause.",
+      "lang_seen": "en",
+      "annotation": "SCAD - BOTH editions of the education page re-read on 2026-12-30 (Asia/Dubai) at a SECOND desk, and the English edition rendered again with the same instrument and the same control. ADDED AT THE VERIFICATION CELL"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "2943",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes served on 2026-12-30. Same cause.",
+      "lang_seen": "en",
+      "annotation": "SCAD - BOTH editions of the education page re-read on 2026-12-30 (Asia/Dubai) at a SECOND desk, and the English edition rendered again with the same instrument and the same control. ADDED AT THE VERIFICATION CELL"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "2878",
+      "provenance": "AN IDENTIFIER THE REGISTER PRINTS, READ AS A DECIMAL BY THE #114 BOUNDARY — one of the ten 'data-indicator-id' attributes served on 2026-12-30. Same cause.",
+      "lang_seen": "en",
+      "annotation": "SCAD - BOTH editions of the education page re-read on 2026-12-30 (Asia/Dubai) at a SECOND desk, and the English edition rendered again with the same instrument and the same control. ADDED AT THE VERIFICATION CELL"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "25000",
+      "provenance": "AN INSTRUMENT SETTING AND NOT A MEASUREMENT — the millisecond value this desk passed to Chrome's '--virtual-time-budget' at the verification render. It is a bound this desk chose, and the annotation declares it so that the render claim carries its own instrument; the cell-7 reading used 20000 and is registered above.",
+      "lang_seen": "en",
+      "annotation": "SCAD - BOTH editions of the education page re-read on 2026-12-30 (Asia/Dubai) at a SECOND desk, and the English edition rendered again with the same instrument and the same control. ADDED AT THE VERIFICATION CELL"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "127.0.0.1",
+      "provenance": "NOT A QUANTITY AT ALL — the loopback address in the control render's '--host-resolver-rules=MAP * 127.0.0.1', read as four decimals by the #114 boundary. It is the instrument's own configuration, declared in the annotation so the control is reproducible.",
+      "lang_seen": "en",
+      "annotation": "SCAD - BOTH editions of the education page re-read on 2026-12-30 (Asia/Dubai) at a SECOND desk, and the English edition rendered again with the same instrument and the same control. ADDED AT THE VERIFICATION CELL"
+    },
+    {
+      "slug": "2026-12-29-scad-ten-indicators-nine-changed",
+      "token": "503",
+      "provenance": "MEASURED AT THIS DESK 2026-12-30 (Asia/Dubai) — the HTTP status archive.org returned to the verification desk, over both http and https, when asked for a capture. A status this runner received, which is why the ten figures of 2026-12-29 are confirmed on one channel only.",
+      "lang_seen": "en",
+      "annotation": "SCAD - BOTH editions of the education page re-read on 2026-12-30 (Asia/Dubai) at a SECOND desk, and the English edition rendered again with the same instrument and the same control. ADDED AT THE VERIFICATION CELL"
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
@@ -14577,5 +14647,6 @@
   "licence_a_is_case_sensitive_and_the_bill_says_so": "2026-12-19 at the Colombia flip - THE FIRST REGISTER ROW WHOSE PROVENANCE IS A PROPERTY OF THIS GATE'S OWN LICENCE RATHER THAN OF THE DOCUMENT CITED. Licence (a)'s month pattern is compiled without re.I, so '19 November 2026' is licensed as a publication date and '19 NOVEMBER 2026' is not. Proved both ways at this cell: the lower-case form returns no quantity and the capitalised form returns '19'. This house writes a clause in capitals for emphasis, so the licence misses dates exactly where an annotation is emphatic. The row is PAID rather than the licence widened - a content run does not touch an assertion - and the observation is handed to the quality function. The 2026-12-16 narrowing of licence (b) made the population bigger on purpose; this is the opposite direction and is somebody else's call to make.",
   "licence_note_2026_12_20": "The Luminos row's bill carries a class the register had not seen: SEVERAL of its tokens are ONE number written in the register's two notations, the attribute literal without a separator and the human form with one, because the register supplies the thousands separator from a SECOND attribute - which is this piece's own finding. A piece that quotes both channels necessarily prints both forms and the gate counts them as two quantities: 19840/19,840, 3045/3,045 and 414761/414,761 each have one notation in the body and the other in the annotation, and rows are written here for the annotation's side. AND TWO MORE OF THAT CLASS PAID THEMSELVES OFF INSIDE THE SAME CELL: rows for 262,000,000 and 69,000,000 were written and then REMOVED, because the repair that split one three-page annotation entry into four one-page entries rewrote those two values as the attribute literals the body already prints. A provenance row is a property of a wording, not of a figure, and re-pricing after an annotation edit is how you find the rows the edit retired.",
   "licence_note_2026_12_23": "The Al Saff row's bill is TWO rows for SEVEN reported quantities, because this register is keyed on slug and token and a slug is shared by both editions: one `200` row discharges six occurrences across three English and three Arabic annotations. The whole bill is apparatus - one HTTP status and one count of an attribute channel - and ZERO of the two is a figure about education, which is licence a6's class met a second time, on a register whose own subject is that it states its one count in prose and nowhere in the list it counts. AND THE `16` ROW RECORDS A PASS THIS GATE GIVES FOR THE WRONG REASON: its companion `17` is not owed because the digits occur in both bodies inside `2025-12-17`, which is ruling #62 inside the in_body limb. Written at cell 7, before the flag moves.",
-  "licence_note_2026_12_30": "The Saudi index row's bill is NINE rows for 24 reported quantities, because this register is keyed on slug and token and a slug is shared by both editions: one `60` row discharges ten occurrences across five English and five Arabic annotation fields, and the two character counts and the `29,987` are English-only because the Arabic edition prints no character count at all. ZERO of the nine is a figure about education. They are two random seeds, four measurements of served bytes made at this desk, two served-text character counts under two different chains, and one count of markup elements - which is licence (a) exactly. Every education-bearing figure this piece carries is a count over a register's own elements and is printed in its own body."
+  "licence_note_2026_12_30": "The Saudi index row's bill is NINE rows for 24 reported quantities, because this register is keyed on slug and token and a slug is shared by both editions: one `60` row discharges ten occurrences across five English and five Arabic annotation fields, and the two character counts and the `29,987` are English-only because the Arabic edition prints no character count at all. ZERO of the nine is a figure about education. They are two random seeds, four measurements of served bytes made at this desk, two served-text character counts under two different chains, and one count of markup elements - which is licence (a) exactly. Every education-bearing figure this piece carries is a count over a register's own elements and is printed in its own body.",
+  "licence_note_2026_12_30_cell8": "The SCAD row's cell-8 bill is TEN rows for 20 reported quantities, because this register is keyed on slug and token and a slug is shared by both editions. It exists because cell 7 was taken BEFORE cell 6 on the Mongolia precedent and cell 6 then ADDED a source entry: the 2026-12-16 rule says a cell 8 that changes a character inside sources[] re-runs this bill even where cell 7 says PAID AND PROVED, and taking cell 7 out of order puts a whole editorial cell after the measurement, so the bill grows back by construction rather than by accident. ZERO of the ten is a figure about education: five are indicator identifiers the register prints, two are byte lengths measured at this desk, one is an instrument setting, one is a loopback address that is not a quantity, and one is an HTTP status this runner received."
 }

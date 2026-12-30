@@ -434,7 +434,50 @@ Read on every run, in this order:
    2026-12-22, cells 4 to 7 closed 12-22 and 12-23 across three desks, and it SHIPPED 2026-12-28 as Edition
    10's FIRST piece, which is the founder directive's own instruction for this row executed to the letter.
    The parenthesis above is correct as the record of 2026-11-25 and is not a statement about today.* So
-   **the last piece to ship is `2026-12-14-dubai-cares-framework-only-one-is-searchable` on 2026-12-29** —
+   **the last piece to ship is `2026-12-29-scad-ten-indicators-nine-changed` on 2026-12-30** — *Ten
+   indicators, nine of them changed, and all of it in the part the page removes* — **EDITION 10's SEVENTH,
+   WHICH IS THE FOUNDER DIRECTIVE'S TARGET OF SEVEN REACHED ON THE WINDOW'S THIRD DAY WITH FOUR DAYS OF IT
+   LEFT**, flipped by the DAILY run, which opened 11:57:05Z = 15:57:05 +04 and is killed 18:57 +04, so its
+   whole window sits inside one Dubai day. **NOT A TWO-CLOCK SHIP, AND THE CONTROL SAYS SO RATHER THAN THE
+   HABIT:** the prescribed form returns **2026-12-30** and the same command without `-local` returns
+   **2026-12-30**, so the tally of twenty is unmoved for a FOURTH consecutive ship. **THE REGISTRY WAS NOT
+   TOUCHED.** Zero FAIL and zero REFUSED of forty on the FIRST flipped build, control green on all forty on
+   the same parent, all twelve build-job gates CLEAN against the same `dist`, **sitemap 290 to 292 at exactly
+   the +2 derived from `taxonomy.ts`'s own facet bars before any flipped sitemap was read, browse 43 to 43 at
+   the derived net facet change of ZERO** with the facet model VALIDATED at 43 of 43 name for name first, and
+   all **eight** remaining held slugs absent from `dist` and from the sitemap. **THREE reciprocal rails
+   written in both editions and ONE DECLINED WITH ROOM IN IT FOR A PAYEE THAT IS NAMED AND THREE HOURS OLD**
+   — `2026-12-30-saudi-moe-every-address-one-dead-host`, held at 7 of 8 since this morning, whose entire
+   capacity is two targets at room 1 each — inbound **0 to 3 in each edition**, and the board re-scored from
+   disk after the writes as a **maximum matching: feasible 8 of 8 under the cap of six and 8 of 8 under the
+   split cap of eight, with NO held row losing a target.** *The morning's flip declined `peru-umc` with room
+   and then found the only other claimant was the piece that was shipping, so that decline bought nothing;
+   this one has a payee. A decline at the cap is free bookkeeping, a decline with room is a payment, and a
+   decline nobody is waiting on is neither.*
+   **AND THE ONE THING TO CARRY OUT OF IT IS THAT TAKING CELL 7 OUT OF ORDER PUTS A WHOLE EDITORIAL CELL
+   AFTER THE PROVENANCE BILL.** The 2026-12-16 rule names **cell 8** as the hazard to a paid #114 bill because
+   cell 8 is normally the only cell after cell 7. This row took cell 7 first on the Mongolia precedent — the
+   2026-09-06 rule binds cell 6 alone — and **cell 6 then added a whole source entry**, so
+   `qa_annotation_figures` **FAILED at 20 quantities on a bill four artefacts record as measured, paid and
+   PROVED both ways.** Priced by running the gate (#176) the 20 are **TEN distinct tokens**, the register
+   being keyed on slug and token; paid as ten rows at the file's own indentation, **72 insertions and 1
+   deletion**; **ZERO of the ten a figure about education**, and one of them not a quantity at all — the
+   loopback address in `--host-resolver-rules=MAP * 127.0.0.1`, read as four decimals. *An out-of-order cell 7
+   buys a run's reach and sells the bill's finality, and the cell it lets in afterwards is the one whose whole
+   job is to go back to the registers.* **Its cell 8 asserted the still's prose against the drawing at 34 of
+   35** and repaired the `<desc>`'s closing summary — *the whole of the **ink**: 34 lines, and 1 in orange*,
+   where the file holds 34 lines of which 33 are ink, **and the same `<desc>` names the orange one two clauses
+   earlier** — re-run at 35 of 35 with the drawing proved untouched. *Eleventh asset-prose defect of this run
+   of editions and the THIRD CONSECUTIVE one whose subject is the document's own other sentences rather than
+   the page.* Gate:
+   `content-drafts/verdicts/2026-12-30-scad-ten-indicators-nine-changed-publish-gate.md`.
+   **AND THIS CLAUSE WAS STALE BY TWO SHIPS WHEN THIS RUN READ IT**, naming the 12-29 Dubai Cares flip while
+   `2026-12-16-abu-dhabi-nursery-seats-two-announcements` had shipped at 04:57 +04 this same morning. *The
+   morning content run moved the ledger's own count line and the row beside it and did not move the sentence
+   in the one file every run reads first — #144's shape, and the rule below names exactly this half of this
+   sentence. A maintenance rule narrowed to two facts about the past is executed by whichever run reads it.*
+   **THE SUPERSEDED READING FOLLOWS AND IS CORRECT AS HISTORY.** It read: the last piece to ship is
+   `2026-12-14-dubai-cares-framework-only-one-is-searchable` on 2026-12-29 —
    *One framework, two languages, and only one of them can be searched* — **EDITION 09's NINTH, SERVED AFTER
    THAT EDITION WAS CLOSED, AND THE THIRD SHIP OF ONE DUBAI DAY**, flipped at `555131a` by the second content
    run of 2026-12-29, which opened **02:36:05Z = 06:36:05 +04** and is killed **09:36 +04**, so the whole of

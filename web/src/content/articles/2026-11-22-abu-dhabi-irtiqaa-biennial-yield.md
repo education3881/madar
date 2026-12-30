@@ -13,6 +13,7 @@ related:
   - 2026-05-26-bahrain-bqa-public-grades
   - 2026-11-12-england-ofsted-exempt-cohort
   - 2026-06-20-oman-school-performance-ratings
+  - 2026-12-29-scad-ten-indicators-nine-changed
 contains_composites: false
 arabicVersion: 2026-11-22-abu-dhabi-irtiqaa-biennial-yield
 sources:
