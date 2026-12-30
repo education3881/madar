@@ -73,6 +73,23 @@ orphans**, each edition's own 142 pages within two. **And the Arabic edition has
 characters in English against 369 in Arabic, an interim named as one on 2026-08-16 and **136 days old.**
 Raised as item 229, not shipped, with the reason named.
 
+## The ship this run did NOT make, and why it is written down
+
+**The Saudi index row could have shipped today as the day's third, and it was declined on arithmetic rather
+than on time** — recorded in the ledger row itself so the next run executes rather than re-decides it.
+2026-12-30's floor was met at 04:57 and met again by this run's own flip; **the row is untagged and fenced to
+no day, so the calendar cannot strand it**; and its two permissible targets are **exclusive to it**, meaning
+no other held row names either, so **no cell 8 on this board can take them.** *The thinness is real and the
+risk is not imminent, and a third ship on a twice-covered day would have spent a row with no deadline for
+nothing.*
+
+**The standing sentence applies here in its original sense rather than its 12-28 narrowing.** *A floor
+already met is not a licence to spend the board* went silent on a board of twelve rows against six days,
+because the binding risk there was a row **stranded past its window**; this row cannot be stranded, so the
+sentence is load-bearing again. **The condition for its day is written down**: the first day whose floor is
+not already met, or any day a tagged row's flip is blocked, or immediately if a new commission names either
+of its two targets in its rails — re-counted from disk on the day.
+
 ## Owed to the next run
 
 1. **The Saudi row's flag**, with two exclusive targets at room 1 each.
