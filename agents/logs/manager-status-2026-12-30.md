@@ -73,6 +73,27 @@ orphans**, each edition's own 142 pages within two. **And the Arabic edition has
 characters in English against 369 in Arabic, an interim named as one on 2026-08-16 and **136 days old.**
 Raised as item 229, not shipped, with the reason named.
 
+## Recon, after the five functions closed
+
+**Nine doors walked for Edition 11's slate, which is owed Thursday 31 December.** The three the 12-28 census
+left undecided are **resolved and all three stay closed from this desk with three different causes** — ETEC
+publishes both address families and neither answers, Jordan refuses the port at a single live address, Egypt
+is refused by a named gateway at **exactly 179 bytes on three paths**. **A false exoneration was caught before
+it shipped**: `getent hosts` returned one address family for ETEC and `dig` returned both, and the fetch times
+out on the one `getent` hid. *One tool returned an answer and the other returned the answer.*
+
+**Six registers the census never walked: exactly one answers.** Morocco, Tunisia, Algeria and Yemen are live
+names accepting no connection, **one probe each and not a disposition**; Libya is behind a challenge page
+naming its own vendor five times. **Palestine is ANCHORED with a condition** — 200 at 14,315 bytes,
+**251 characters of served text**, `lang="en"` declared twice over Arabic chrome, the ministry's own
+copyright line misspelling the ministry twice, **no machine-readable index at all**, and both language paths
+404 at an identical 10,786 bytes on an error page carrying the same defect. *The mismatch is the template's,
+not one page's.* The 12-04 editorial objection to a Palestinian candidate was raised against a **different**
+front page and is **untested here rather than resolved.**
+
+`content-drafts/recon/2026-12-30-ed11-three-undecided-doors-resolved.md` and
+`content-drafts/recon/2026-12-30-ed11-six-unprobed-mena-registers.md`.
+
 ## The ship this run did NOT make, and why it is written down
 
 **The Saudi index row could have shipped today as the day's third, and it was declined on arithmetic rather
