@@ -15,7 +15,7 @@ hero:
   alt: "A paper-cream page in ink. Two long horizontal rules lie side by side at the same height, one on the left and one on the right, with a wide clear band of page between them that nothing crosses. Two short uprights hang below each rule, four in all, every one the same length - the first of each pair drawn in ink and the second in warm kiln-orange, so the two orange uprights are the second date the register publishes for each of the two announcements. Below each rule a block of short horizontal rules is stacked at one length and one even spacing, one rule to the thousand seats: four rules under the left announcement and twelve under the right. Nothing joins the two halves, nothing is labelled, nothing is numbered, no line touches any edge, and nothing else on the page is orange."
   caption: "سكون · The Still · Department of Education and Knowledge"
 contains_composites: false
-approved: false
+approved: true
 related:
   - 2026-12-10-chile-categoria-desempeno-seven-years-two-counts
   - 2026-12-06-hunan-idle-campuses-eight-afterlives

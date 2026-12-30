@@ -15,6 +15,7 @@ related:
   - 2026-07-07-ukraine-wartime-schooling
   - 2026-09-19-egypt-baccalaureate-published-first
   - 2026-12-08-china-ai-literacy-framework-two-warnings
+  - 2026-12-16-abu-dhabi-nursery-seats-two-announcements
 sources:
   - title: "اليونسكو — دراسة حالة عن بنك المعرفة المصري (EKB)، مبادرة Gateways (صفحة الدراسة؛ التقرير الكامل في unesdoc)"
     url: "https://www.unesco.org/en/learning-platforms-gateway/case-study-egyptian-knowledge-bank-ekb"

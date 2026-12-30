@@ -14,6 +14,7 @@ related:
   - 2026-10-23-bahrain-bqa-five-cycles
   - 2026-12-06-hunan-affordable-kindergartens-fourteen-then-eighty
   - 2026-07-16-australia-naplan-reset
+  - 2026-12-16-abu-dhabi-nursery-seats-two-announcements
 contains_composites: false
 englishVersion: 2026-12-10-chile-categoria-desempeno-seven-years-two-counts
 sources:
