@@ -1,6 +1,6 @@
 ---
 title: "Eighteen pages, and the only date is the moment you asked"
-dek: "Syria's education ministry declares eighteen addresses in its own site map, and every one of them is dated to the millisecond your request arrives. Strip the dates and five readings are byte-identical."
+dek: "Syria's education ministry declares eighteen addresses in its own site map, and every one of them is dated to the millisecond your request arrives. Strip the dates and six readings are byte-identical."
 date: 2026-12-30
 country: Syria
 region: MENA
@@ -15,7 +15,7 @@ related:
 contains_composites: false
 arabicVersion: 2026-12-30-syria-moed-eighteen-pages-one-timestamp
 sources:
-  - title: "Syrian Ministry of Education - the ministry's own XML site map at `moed.gov.sy`, fetched direct from this runner on 2026-12-30 (Asia/Dubai), FIVE TIMES between 17:21:27Z and 17:30:11Z: http 200 on all five, zero redirects, 2,768 bytes measured in BINARY on all five, `application/xml; charset=utf-8`. IT SUPPLIES EVERY COUNT OF DECLARED ADDRESSES IN THIS PIECE AND THE WHOLE OF ITS CENTRAL CLAIM. Parsed as XML rather than searched as text: it is a `urlset` and not a `sitemapindex`, with 18 `url` elements, 18 `loc` elements, 18 distinct addresses, 18 `lastmod`, 18 `changefreq` and 18 `priority`, and zero `sitemap` elements, so it declares no second index. Scheme https on 18 of 18 and host `moed.gov.sy` on 18 of 18. The document carries zero XML comments. THE FIVE READINGS ARE THE EVIDENCE AND THE CONTROL IS PART OF IT: within each reading all 18 `lastmod` values are one identical string, and across the five readings that string is 2026-12-30T17:21:27.944Z, 17:21:55.957Z, 17:22:05.840Z, 17:25:09.603Z and 17:30:11.774Z, each landing after its own request was issued by 594, 582 and 321 milliseconds for the three whose request instants were recorded to the millisecond. WITH THE `lastmod` ELEMENTS REPLACED BY EMPTY ONES, ALL FIVE DOCUMENTS ARE BYTE-IDENTICAL; with them left in, no two are. `changefreq` is `daily` on the apex and `weekly` on the other seventeen; `priority` is 1.0 on the apex and 0.7 on the other seventeen. THE POPULATION IN THIS PIECE IS THIS INDEX'S AND NOT THE REGISTER'S: a page this index does not declare is not in any count here, and no claim is made about how many pages the ministry has. NO CLAIM IS MADE ABOUT WHY THE DATES BEHAVE THIS WAY."
+  - title: "Syrian Ministry of Education - the ministry's own XML site map at `moed.gov.sy`, fetched direct from this runner on 2026-12-30 (Asia/Dubai), SIX TIMES between 17:21:27Z and 17:58:11Z, a span of 36.7 minutes: http 200 on all six, zero redirects, 2,768 bytes measured in BINARY on all six, `application/xml; charset=utf-8`. IT SUPPLIES EVERY COUNT OF DECLARED ADDRESSES IN THIS PIECE AND THE WHOLE OF ITS CENTRAL CLAIM. Parsed as XML rather than searched as text: it is a `urlset` and not a `sitemapindex`, with 18 `url` elements, 18 `loc` elements, 18 distinct addresses, 18 `lastmod`, 18 `changefreq` and 18 `priority`, and zero `sitemap` elements, so it declares no second index. Scheme https on 18 of 18 and host `moed.gov.sy` on 18 of 18. The document carries zero XML comments. THE FIVE READINGS ARE THE EVIDENCE AND THE CONTROL IS PART OF IT: within each reading all 18 `lastmod` values are one identical string, and across the six readings that string is 2026-12-30T17:21:27.944Z, 17:21:55.957Z, 17:22:05.840Z, 17:25:09.603Z, 17:30:11.774Z and 17:58:11.930Z, each landing after its own request was issued by 594, 582, 321 and 590 milliseconds for the four whose request instants were recorded to the millisecond. WITH THE `lastmod` ELEMENTS REPLACED BY EMPTY ONES, ALL SIX DOCUMENTS ARE BYTE-IDENTICAL; with them left in, no two are. THE SIXTH READING WAS TAKEN 36.7 MINUTES AFTER THE FIRST and behaves exactly as the five inside nine minutes did, so the behaviour is not an artefact of rapid re-querying. `changefreq` is `daily` on the apex and `weekly` on the other seventeen; `priority` is 1.0 on the apex and 0.7 on the other seventeen. THE POPULATION IN THIS PIECE IS THIS INDEX'S AND NOT THE REGISTER'S: a page this index does not declare is not in any count here, and no claim is made about how many pages the ministry has. NO CLAIM IS MADE ABOUT WHY THE DATES BEHAVE THIS WAY."
     url: "https://moed.gov.sy/sitemap.xml"
   - title: "Syrian Ministry of Education - the apex page, fetched direct from this runner on 2026-12-30 (Asia/Dubai): http 200, zero redirects, 177,005 bytes in BINARY, sha256 a1b42953ce43f0bf, and 66 CHARACTERS of served text BY THE CHAIN THIS ENTRY DECLARES. CITED FOR THE SELF-DESCRIPTION, FOR THE PAYLOAD AND FOR THE MINISTER'S NAME. THE EXTRACTION CHAIN IS DECLARED BECAUSE THE PIECE TURNS ON IT: script, style, noscript and template elements are removed WITH THEIR CONTENTS, comments are removed, every remaining tag is replaced by nothing, HTML entities are then unescaped and whitespace is collapsed. The 66 characters that survive are this page's title followed by the two labels of a loading spinner, WHICH THE DOCUMENT WRITES AS TWO SEPARATE ELEMENTS and this chain therefore RUNS TOGETHER: a `div` containing «جاري تحميل البيانات» and a `p` containing «الرجاء الانتظار لحظات...». Because the chain replaces each tag with nothing rather than with a space, the extracted string joins the last word of the first element to the first word of the second, producing a sequence that occurs nowhere in the document; the two elements are therefore quoted separately here and never as one sentence. Its opening tag reads, verbatim: '&lt;html lang=&quot;ar&quot; dir=&quot;rtl&quot; class=&quot;rtl&quot;&gt;'. Its title element is «بوابة الخدمات الحكومية». Its `meta name=\"description\"` reads «بيئة التطوير المحلية لبوابة الخدمات الحكومية.»; its `meta name=\"keywords\"` reads «سوريا,بوابة حكومية,تجريبي»; its `meta name=\"application-name\"` and its `og:site_name` both read 'Syriantec Platform'; its `meta name=\"robots\"` reads 'index, follow' and its `meta name=\"googlebot\"` reads 'index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1'; its `og:locale` reads 'ar_SY'. Its first `og:image` names the host `api-testgov.syriantec.com` - QUOTED AND NOT CHARACTERISED, and that host was not probed by this desk. The words «وزارة التربية» occur zero times in the document's `head`. THE SAME FILE CARRIES TWO `self.__next_f.push` CHUNKS WHICH DECODE, as JSON string literals, TO 108,168 CHARACTERS, COUNTED WITH NEWLINES PRESERVED - the payload contains 140 CRLF pairs, so a reader who re-derives this figure through a text-mode read that collapses them will get 108,028, and this desk's own checker did exactly that before the figure was settled by two independent extractions agreeing at 108,168. The same caveat applies to the `/news` figure of 106,565, which also contains 140 CRLF pairs; the nine small payloads contain none, and their figures read identically either way: in them «التعليم» occurs 366 times, «التربية» 259, «وزارة» 196, «المدارس» 47 and «الطلاب» 44, «وزير التربية والتعليم» 41 times, «محمد عبد الرحمن تركو» 14 times, «يوسف عنان» 6 times, «الجمهورية العربية السورية» 7 times and «بيان صادر عن وزارة التربية والتعليم» once. Every Arabic span this piece quotes was extracted programmatically from that decoded payload and asserted present in it, never retyped. The payload's `date` field occurs 100 times in 34 distinct values, every one of them at exactly 00:00:00.000Z, running from 2026-10-08 to 2026-12-29; a further 6 `start_date` and 6 `end_date` values extend the earliest timestamp in the file to 2026-02-05."
     url: "https://moed.gov.sy/"
@@ -46,19 +46,22 @@ it needs to fetch again and what it can leave alone.
 All eighteen carry the same date. That is not unusual on a small register, and it was not the
 finding. The finding is which date it is.
 
-This desk read the index five times on 30 December 2026, between 17:21:27Z and 17:30:11Z. The
+This desk read the index six times on 30 December 2026, between 17:21:27Z and 17:58:11Z. The
 first reading gave every one of the eighteen a `lastmod` of `2026-12-30T17:21:27.944Z`. The second,
 issued at `17:21:55.363Z`, gave every one of them `2026-12-30T17:21:55.957Z` — five hundred and
 ninety-four milliseconds after the request left. The third, issued at `17:22:05.258Z`, gave
 `17:22:05.840Z`, a lag of five hundred and eighty-two. The fourth, issued at `17:25:09.282Z`, gave
-`17:25:09.603Z`, a lag of three hundred and twenty-one. The fifth gave `17:30:11.774Z`.
+`17:25:09.603Z`, a lag of three hundred and twenty-one. The fifth gave `17:30:11.774Z`. The sixth,
+issued at `17:58:11.340Z` — thirty-six minutes and forty seconds after the first — gave
+`17:58:11.930Z`, a lag of five hundred and ninety.
 
-Five readings, five dates, each one the moment the question arrived.
+Six readings, six dates, each one the moment the question arrived. The last of them is far enough
+from the others that the behaviour cannot be an artefact of asking quickly.
 
-A field that moves on every reading is also what a register would show if it genuinely changed five
-times in nine minutes, so the reading on its own proves nothing. The control is this: with the
-eighteen `lastmod` elements replaced by empty ones, all five documents are byte-identical, at 2,768
-bytes each. With the dates left in, no two of the five are identical. Across nine minutes the only
+A field that moves on every reading is also what a register would show if it genuinely changed six
+times in thirty-seven minutes, so the reading on its own proves nothing. The control is this: with the
+eighteen `lastmod` elements replaced by empty ones, all six documents are byte-identical, at 2,768
+bytes each. With the dates left in, no two of the six are identical. Across thirty-seven minutes the only
 thing that moved in this index is the date, and it moved to wherever the clock was standing when
 somebody asked.
 
@@ -82,7 +85,7 @@ Two days before this reading, a survey run from this same desk walked twelve edu
 across the region and recorded `moed.gov.sy` as a client-rendered shell whose entire served text is
 sixty-five characters of *loading, please wait*, at 174,397 bytes.
 
-The index reproduces exactly: 2,768 bytes on that reading and on all five of today's. The page does
+The index reproduces exactly: 2,768 bytes on that reading and on all six of today's. The page does
 not. The apex answers this desk at **177,005 bytes**, 2,608 more than two days ago, and it is
 byte-identical across two readings taken forty minutes apart this evening — the same sha256 both
 times. The served-text count differs by one character, sixty-six against sixty-five, and no
