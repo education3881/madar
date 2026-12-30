@@ -59,6 +59,50 @@ the founder directive until 2027-01-03. Nothing was displaced. *The 12-20 review
 bucket key is not machine-readable after 184 rows holds and was re-confirmed here: the key is written as
 prose in the older tables and as a `Bucket:` line in the newer sections, so it is read and not parsed.*
 
+## The daily record for 2026-12-30 (daily run) — ONE ROW RAISED out of a defect found and repaired in the same run, and zero DEFECT rows open
+
+**ZERO DEFECT ROWS ARE OPEN, counted today by reading the last cell of each live row rather than carried**
+from the 12-27 review or the two runs after it. Item 226 was raised and closed inside one run; items 222,
+224, 225 and 227 each say in their own last cell that nothing served is wrong. Under #116 the head would be
+the oldest OPEN row, and the founder directive parks OPEN rows until 2027-01-03, so **the head was NOT TAKEN
+and nothing was displaced.**
+
+The row below is **OPEN and not DEFECT on purpose**: the one artefact that was wrong was repaired in the run
+that found it, and what is left is a class with no instrument pointed at it.
+
+### ITEM 229 RAISED — the Arabic edition has no About page, the interim that stood in for it is 136 days old, and the comment that says it is an interim is still correct
+
+| # | Item | Owner | Raised | How it was found | Cost of leaving it |
+|---|---|---|---|---|---|
+| 229 | **`/ar/about/` has never existed.** On 2026-08-16 the Arabic chrome was pointed at `#about` on the Arabic home as a named interim, with the standalone page **commissioned to the Arabic Editor** and a comment in `SiteHeader.astro` and `SiteFooter.astro` saying so *"so the interim cannot silently harden."* Measured today on the built output: the chrome resolves (every Arabic page carries `href="/madar/ar/#about"`, the Arabic home carries exactly one `id="about"`), so **nothing is broken and the published statement is unequal** — the English `/about/` serves **6,701 characters and 1,140 words** of served text against the Arabic section's **369** (**501** under the wider of two controlled boundaries), which is **5.5% to 7.5%**. The English edition serves five non-article pages and the Arabic three. | **the Arabic Editor**, with **[WD]** owing the chrome href and the hreflang pair | **2026-12-30** | By the daily run's growth function, walking the served graph from both home pages — the walk found **292 of 292 pages reachable within three clicks and zero orphans**, and the About asymmetry fell out of the depth-1 sets differing by one link. `agents/growth/2026-12-30-the-arabic-reader-gets-five-per-cent-of-the-about.md` | An Arabic reader who wants to know who writes this, how a figure is cited, or why the Arabic edition is composed rather than translated gets **forty-eight words and no URL to send anybody.** The CHARTER's standing claim is that the Arabic edition is a peer and not a translation, and the one page that would say so is the one page it does not have. **Bucket: OPEN** — no served byte is wrong and no link is dead; the defect is an absence. |
+
+**Why this is a queue row and not a line in a growth note:** the commission is **five weeks older than this
+file**, so it lived in `agents/logs/qa-2026-08-16.md` and nowhere else, which is this queue's own definition
+of *mentioned, not queued.* **The comment in the two components did its job and the thing it was written to
+prevent happened anyway** — it still reads *interim* and it is still accurate. *A comment that names a fix as
+temporary documents the intention; nothing in this repository measures the duration, and an interim that
+nobody times is a decision that nobody made.*
+
+**Not shipped by the run that raised it, and the reason is named rather than implied:** a new page in one
+edition only touches hreflang reciprocity (`qa_composition`), the sitemap, `qa_census`,
+`qa_selector_coverage` and the chrome of 292 pages, and this run reached it at minute 55 with the brief still
+owed. **This exact file pair has already produced a half-applied chrome deploy once** — 2026-08-17, when the
+Arabic About fix was swept mid-edit and the origin served a working feed href beside a dead About href.
+
+### ITEM 228 RAISED — a ledger row's cells can be written into each other's columns, and the gate that reads that table counts cells correctly while being blind to what a column means
+
+| # | Item | Owner | Raised | How it was found | Cost of leaving it |
+|---|---|---|---|---|---|
+| 228 | **Row S6 of `content-drafts/_STANDING_LEDGER.md` carried its cell-7 record in the `Verifier` column and the Verifier's `OPEN` marker in the `Still + og` column for seven hours**, so the row stated the exact inverse of the truth about which of the two cells was done. The cause is structural rather than careless: **the row's cells were taken OUT OF ORDER** — cell 7 before cell 6, on the Mongolia precedent — **and the table's columns are in order**, so the run writing the jumped cell wrote it into the column of the cell it jumped. `qa_register_shape` read that row and was right about every one of its ten cells, because **a cell count cannot read a column's meaning.** A probe was built, proved both ways against the pre-repair and post-repair trees over 8 tables and 60 rows, and returns **one true inversion in five flags**, its four false positives being genuine cell-7 records that use the word *VERIFIER* in prose about the 2026-09-06 rule. **4 of 60 cell-7 records name no asset path and no dimensions at all** (`stills/` 0, `.svg` 0), pointing at the cell-7 bill instead, which is why the positive marker misses them. | **[AE]** | **2026-12-30** | By the daily run, at the close of cell 6, **reading the row to update it** — not by any gate, and not by the probe, which was written afterwards to ask whether the class recurs | The ledger is the operand of every board judgment this operation makes: rail arithmetic, which row owns which day, which cell is owed next. A row that names the wrong cell as open is read as state by the next run, and **under a directive that ships daily the next run is hours away.** Today's instance cost nothing because the run that wrote it is the run that read it; the next one will be written by one run and read by another. **Bucket: OPEN** — no served byte is wrong and no founder-facing artefact is wrong; the one that was is repaired in `2f6eeb2`. |
+
+**The assertable form, and the reason it is not wired today:** the test is **positional rather than textual**
+(#113's shape) — *does this cell name the artefact its own column's cell produces?* Every cell-7 record in
+this corpus names either a `stills/` path or a `cell7-bill.md`, and every Verifier record names a
+`-verification.md` or a `PASS`/`FAIL WITH ITEMS` verdict line. At today's reading that needs a declared
+exemption list of **four rows out of sixty, 6.7%**, and an exemption list that large is usually a sign the
+boundary is still textual rather than positional. **So the owner's first job is to decide whether this is an
+assertion or a second measurement (#93), and the honest answer may be the second.**
+
 ## The daily record for 2026-12-28 (daily run) — ONE DEFECT RAISED AND CLOSED IN THE SAME RUN, AND ONE ROW LEFT OPEN BEHIND IT
 
 **A DEFECT ROW WAS OPEN FOR THE LENGTH OF THIS RUN AND IS CLOSED AT ITS END.** Seven founder-facing
