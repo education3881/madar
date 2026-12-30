@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-29",
+ "observed": "2026-12-30",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -7894,6 +7894,95 @@
    "state": "partial"
   },
   {
+   "url": "https://moe.gov.sa/ar",
+   "pieces": [
+    "2026-12-30-saudi-moe-every-address-one-dead-host:en",
+    "2026-12-30-saudi-moe-every-address-one-dead-host:ar"
+   ],
+   "observed": "2026-12-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "arabic:13624",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "موقع حكومي رسمي تابع لحكومة المملكة العربية السعودية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "جميع روابط المواقع الرسمية",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    }
+   ],
+   "state": "confirmed"
+  },
+  {
+   "url": "https://moe.gov.sa/en",
+   "pieces": [
+    "2026-12-30-saudi-moe-every-address-one-dead-host:en",
+    "2026-12-30-saudi-moe-every-address-one-dead-host:ar"
+   ],
+   "observed": "2026-12-30",
+   "status": 200,
+   "note": "",
+   "ctype": "text/html; charset=utf-8",
+   "written_in": "latin:21359",
+   "forms_read": [
+    "h1",
+    "og:title",
+    "title"
+   ],
+   "tokens": [
+    {
+     "token": "His Excellency the Minister of Education, Mr. Yousef bin Abdullah Al-Benyan",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "How to verify?",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "All official website links of government entities in the Kingdom of Saudi Arabia end with .gov.sa. Secure websites in th",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": ">`, three `<link rel=",
+     "verdict": "absent"
+    },
+    {
+     "token": ">` واحدٌ، وثلاثةُ `<link rel=",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    }
+   ],
+   "state": "partial"
+  },
+  {
    "url": "https://moey.gov.jm/",
    "pieces": [
     "2026-12-09-jamaica-three-names-three-clocks:en",
@@ -13483,16 +13572,40 @@
   {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
+    "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar",
     "2026-12-16-adek-five-test-pages:ar",
     "2026-12-20-adek-eleven-nurseries-seven-names:ar"
    ],
-   "observed": "2026-12-29",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "application/xml; charset=utf-8",
    "written_in": "latin:132970",
    "forms_read": [],
    "tokens": [
+    {
+     "token": "تسمّي 343 عنوانًا متمايزًا، ولا مُدخلَ فيها بلا",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "الإعلانان كلاهما وارِدان فيها بنسختيهما، وكلُّ نسختين من إعلانٍ تحملان",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
+    {
+     "token": "Public-Nurseries",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "هو 2026-08-06. والمسالكُ المقتبسةُ في هذه المادّة مأخوذةٌ من هذا الملفّ لا مبنيّةٌ من العناوين. - دائرة التعليم والمعرفة",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
+    },
     {
      "token": "&lt;lastmod&gt",
      "verdict": "absent"
@@ -14892,11 +15005,11 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:5347",
+   "written_in": "latin:5433",
    "forms_read": [
     "h1",
     "title"
@@ -14976,7 +15089,7 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -15056,11 +15169,11 @@
     "2026-07-07-gaza-education-continuity:en",
     "2026-07-07-gaza-education-continuity:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:10328",
+   "written_in": "latin:10126",
    "forms_read": [
     "h1",
     "headline",
@@ -15087,11 +15200,11 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:6135",
+   "written_in": "latin:6117",
    "forms_read": [
     "h1",
     "headline",
@@ -15175,7 +15288,7 @@
     "2026-10-23-bahrain-bqa-five-cycles:en",
     "2026-10-23-bahrain-bqa-five-cycles:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -15229,11 +15342,11 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:4213",
+   "written_in": "latin:4131",
    "forms_read": [
     "h1",
     "headline",
@@ -15690,7 +15803,7 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",
@@ -16106,11 +16219,11 @@
     "2026-08-28-sierra-leone-sleic-outcomes:en",
     "2026-08-28-sierra-leone-sleic-outcomes:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:2932",
+   "written_in": "latin:2904",
    "forms_read": [
     "slug",
     "title"
@@ -16142,11 +16255,11 @@
     "2026-08-28-sierra-leone-sleic-outcomes:en",
     "2026-08-28-sierra-leone-sleic-outcomes:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:4720",
+   "written_in": "latin:4692",
    "forms_read": [
     "slug",
     "title"
@@ -16188,11 +16301,11 @@
    "pieces": [
     "2026-08-28-sierra-leone-sleic-outcomes:en"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:6365",
+   "written_in": "latin:6337",
    "forms_read": [
     "slug",
     "title"
@@ -16216,11 +16329,11 @@
    "pieces": [
     "2026-07-07-us-naep-honesty-gap:en"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:11468",
+   "written_in": "latin:11956",
    "forms_read": [
     "h1",
     "headline",
@@ -16250,7 +16363,7 @@
     "2026-08-25-zambia-free-education-act:en",
     "2026-08-25-zambia-free-education-act:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -16320,7 +16433,7 @@
     "2026-06-18-egypt-npda-arabic-literacy:en",
     "2026-06-18-egypt-npda-arabic-literacy:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -16350,11 +16463,11 @@
     "2026-07-07-lebanon-crisis-schooling:en",
     "2026-07-07-lebanon-crisis-schooling:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:4340",
+   "written_in": "latin:4206",
    "forms_read": [
     "h1",
     "og:title",
@@ -16400,7 +16513,7 @@
     "2026-08-25-zambia-free-education-act:en",
     "2026-08-25-zambia-free-education-act:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -16458,11 +16571,11 @@
     "2026-07-07-chile-simce-return:en",
     "2026-07-07-chile-simce-return:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html",
-   "written_in": "latin:5848",
+   "written_in": "latin:6095",
    "forms_read": [
     "h1",
     "headline",
@@ -16498,11 +16611,11 @@
     "2026-05-27-egypt-ekb-decade:en",
     "2026-05-27-egypt-ekb-decade:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:5010",
+   "written_in": "latin:5012",
    "forms_read": [
     "h1",
     "headline",
@@ -16532,11 +16645,11 @@
    "pieces": [
     "2026-07-07-chile-simce-return:en"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:2770",
+   "written_in": "latin:2561",
    "forms_read": [
     "h1",
     "og:title",
@@ -17264,11 +17377,11 @@
     "2026-07-07-gaza-education-continuity:en",
     "2026-07-07-gaza-education-continuity:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:8388",
+   "written_in": "latin:8460",
    "forms_read": [
     "h1",
     "headline",
@@ -17978,11 +18091,11 @@
     "2026-06-18-egypt-npda-arabic-literacy:en",
     "2026-06-18-egypt-npda-arabic-literacy:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:59437",
+   "written_in": "latin:59327",
    "forms_read": [
     "h1",
     "headline",
@@ -18017,7 +18130,7 @@
     "2026-05-31-qatar-humanity-spark-strategy:en",
     "2026-05-31-qatar-humanity-spark-strategy:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -18029,7 +18142,7 @@
     "2026-05-31-qatar-humanity-spark-strategy:en",
     "2026-05-31-qatar-humanity-spark-strategy:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -18041,11 +18154,11 @@
     "2026-05-27-uae-madrasa-tiktok:en",
     "2026-05-27-uae-madrasa-tiktok:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:7542",
+   "written_in": "latin:7409",
    "forms_read": [
     "h1",
     "title"
@@ -18100,7 +18213,7 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2026-12-30",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-label="A paper-cream page in ink with one warm kiln-orange mark. Ten horizontal rules stand one above another in a band across the middle of the page, evenly spaced, every one of them exactly the same length and every one beginning on one vertical and ending on another. An upright stands at the left end of the band, in ink, unbroken, running a little above the first rule and a little below the last. A second upright stands at the right end, over exactly the same stretch of the page, and it is the only colour in the drawing: it is not one line but five short lengths with four gaps between them, so it covers the same distance as the ink upright while rather less than two thirds of it is actually drawn. Each of its four gaps is exactly as wide as the spacing between the rules. Nothing is labelled, there are no numerals anywhere, and no line touches any edge of the page.">
+  <desc>A paper-cream page in ink with one warm kiln-orange mark. TEN HORIZONTAL RULES stand in a band at y = 140, 176, 212, 248, 284, 320, 356, 392, 428 and 464, which is a pitch of 36 pixels and a span of 324 from the first to the last. EVERY ONE OF THE TEN IS IDENTICAL: each runs 600 pixels from x = 300 to x = 900, so all ten begin on one vertical and all ten end on one vertical, and no rule differs from another in length, in position of either end, or in weight. TWO UPRIGHTS STAND AT THE TWO ENDS OF THE BAND AND BOTH COVER EXACTLY THE SAME STRETCH, y = 120 to y = 484, which is 364 pixels and stands 20 clear above the first rule and 20 clear below the last. THE LEFT UPRIGHT, at x = 300, IS ONE UNBROKEN INK LINE of all 364 pixels. THE RIGHT UPRIGHT, at x = 900, IS THE ONLY KILN-ORANGE IN THE FILE AND IT IS NOT ONE LINE BUT FIVE: lengths of 44 pixels at y = 120 to 164, 200 to 244, 280 to 324, 360 to 404 and 440 to 484, with FOUR GAPS OF 36 PIXELS between them. So the two uprights cover the same 364 pixels and 220 of the right one is drawn while 144 is not, which is 60.44 per cent of it present. EACH OF THE FOUR GAPS IS 36 PIXELS, EXACTLY THE PITCH OF THE TEN RULES, so the absent parts of the right upright measure the same as the spacing of the rules that reach it. The two uprights differ in TWO properties and not one: the left is ink at a stroke weight of 2 and the right is orange at 3.2, and the left is continuous while the right is five lengths. They do not differ in position of their ends, in total extent, or in the vertical they stand on relative to the rules. That is the whole of the drawing: 11 ink lines and 5 orange lengths, 16 in all. Nothing is labelled, there are no numerals, and the drawing spans x = 300 to 900 and y = 120 to 484 inside a 1200 by 600 frame, so no line touches an edge.</desc>
+  <rect width="1200" height="600" fill="#FAFAF7"/>
+  <g stroke="#0E1B2C" stroke-width="2" stroke-linecap="butt">
+    <line x1="300" y1="140" x2="900" y2="140"/>
+    <line x1="300" y1="176" x2="900" y2="176"/>
+    <line x1="300" y1="212" x2="900" y2="212"/>
+    <line x1="300" y1="248" x2="900" y2="248"/>
+    <line x1="300" y1="284" x2="900" y2="284"/>
+    <line x1="300" y1="320" x2="900" y2="320"/>
+    <line x1="300" y1="356" x2="900" y2="356"/>
+    <line x1="300" y1="392" x2="900" y2="392"/>
+    <line x1="300" y1="428" x2="900" y2="428"/>
+    <line x1="300" y1="464" x2="900" y2="464"/>
+    <line x1="300" y1="120" x2="300" y2="484"/>
+  </g>
+  <g stroke="#D94F2A" stroke-width="3.2" stroke-linecap="butt">
+    <line x1="900" y1="120" x2="900" y2="164"/>
+    <line x1="900" y1="200" x2="900" y2="244"/>
+    <line x1="900" y1="280" x2="900" y2="324"/>
+    <line x1="900" y1="360" x2="900" y2="404"/>
+    <line x1="900" y1="440" x2="900" y2="484"/>
+  </g>
+</svg>

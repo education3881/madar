@@ -14502,6 +14502,69 @@
       "provenance": "THIS PUBLICATION'S OWN RULING NUMBER, #134, read as a quantity by the digit boundary. It is the amendment to #86 clause 1 under which a printed masculine post discharges the question, and it is cited beside #86 for that reason.",
       "lang_seen": "en",
       "annotation": "SCAD - its own overview page, ARABIC edition, fetched direct from this runner on 2026-12-29 (Asia/Dubai): http 200, zero"
+    },
+    {
+      "slug": "2026-12-30-saudi-moe-every-address-one-dead-host",
+      "token": "443",
+      "provenance": "A MEASUREMENT OF THIS DESK'S OWN INSTRUMENT AND NOT A FIGURE ABOUT THE REGISTER. It is the count the first draw returned for English addresses in the ministry's index by asking whether the string `/en` occurs ANYWHERE in an address; a census of the FIRST PATH SEGMENT returns 428 and exactly two values over all 6,013, and the fifteen extra are Arabic news items whose slugs begin `en`, `eng`, `env` or `ent`. The annotation prints 443 to name the defect it rejected. Read at this desk 2026-12-30 by running both counts over the index's own `<loc>` set.",
+      "lang_seen": "en",
+      "annotation": "MoE Saudi Arabia - the resolution control and the sample census, read at this desk 2026-12-30"
+    },
+    {
+      "slug": "2026-12-30-saudi-moe-every-address-one-dead-host",
+      "token": "29,734",
+      "provenance": "A SERVED-TEXT CHARACTER COUNT OF THE MINISTRY'S ENGLISH HOME PAGE, measured at this desk 2026-12-30 under the reading chain the same annotation declares in full: script, style and noscript removed with their contents, comments removed, every remaining tag replaced by a newline, entities unescaped, lines trimmed, empty lines dropped, joined with single newlines. It is apparatus and not a figure about education, and it is printed in NO body of either edition.",
+      "lang_seen": "en",
+      "annotation": "MoE Saudi Arabia - the resolution control and the sample census, read at this desk 2026-12-30"
+    },
+    {
+      "slug": "2026-12-30-saudi-moe-every-address-one-dead-host",
+      "token": "29,987",
+      "provenance": "THIS OPERATION'S OWN EARLIER READING of the same 468,650 bytes on the same day under an UNDECLARED chain, printed in the annotation beside 29,734 so a later reader can see that both are correct for their own chain and neither is the page's own. It is a measurement of this desk and not of the register.",
+      "lang_seen": "en",
+      "annotation": "MoE Saudi Arabia - the resolution control and the sample census, read at this desk 2026-12-30"
+    },
+    {
+      "slug": "2026-12-30-saudi-moe-every-address-one-dead-host",
+      "token": "20261230",
+      "provenance": "A RANDOM SEED, not a quantity of anything. It is the integer this desk gave its own sampler to draw the first eight declared addresses from the index's `<loc>` set, recorded so the draw can be repeated. Read as a figure only by the digit boundary (#114 clause 1).",
+      "lang_seen": "en",
+      "annotation": "MoE Saudi Arabia - the resolution control and the sample census, read at this desk 2026-12-30"
+    },
+    {
+      "slug": "2026-12-30-saudi-moe-every-address-one-dead-host",
+      "token": "2,840,768",
+      "provenance": "A SUM OF SERVED BYTES over the ten documents of this piece's first sample, measured at this desk 2026-12-30 by adding the ten `Content-Length`-equivalent download sizes curl reported. Apparatus, not a figure about education.",
+      "lang_seen": "en",
+      "annotation": "MoE Saudi Arabia - the resolution control and the sample census, read at this desk 2026-12-30"
+    },
+    {
+      "slug": "2026-12-30-saudi-moe-every-address-one-dead-host",
+      "token": "31122026",
+      "provenance": "A SECOND RANDOM SEED, the integer given to the sampler for the twenty further addresses of sample two, chosen so that it is NOT the first seed and recorded so the second draw can be repeated independently. Read as a figure only by the digit boundary.",
+      "lang_seen": "en",
+      "annotation": "MoE Saudi Arabia - the resolution control and the sample census, read at this desk 2026-12-30"
+    },
+    {
+      "slug": "2026-12-30-saudi-moe-every-address-one-dead-host",
+      "token": "222,182",
+      "provenance": "THE SMALLEST SERVED BYTE COUNT among the twenty documents of sample two, measured at this desk 2026-12-30. It bounds a range the annotation prints as a range; apparatus, not a figure about education.",
+      "lang_seen": "en",
+      "annotation": "MoE Saudi Arabia - the resolution control and the sample census, read at this desk 2026-12-30"
+    },
+    {
+      "slug": "2026-12-30-saudi-moe-every-address-one-dead-host",
+      "token": "258,682",
+      "provenance": "THE LARGEST SERVED BYTE COUNT among the same twenty documents, the other end of that range, measured at this desk 2026-12-30.",
+      "lang_seen": "en",
+      "annotation": "MoE Saudi Arabia - the resolution control and the sample census, read at this desk 2026-12-30"
+    },
+    {
+      "slug": "2026-12-30-saudi-moe-every-address-one-dead-host",
+      "token": "60",
+      "provenance": "A COUNT OF MARKUP ELEMENTS, not of anything the ministry teaches: the `<link rel=\"alternate\" hreflang>` elements across the thirty documents of the two samples, counted at this desk 2026-12-30, of which 60 name the unreachable host and 60 are `http`. The token occurs five times in each edition's annotations because the same count is reported in three fields and two totals; this register is keyed on slug and token, so ONE row discharges all ten occurrences.",
+      "lang_seen": "en",
+      "annotation": "MoE Saudi Arabia - the resolution control and the sample census, read at this desk 2026-12-30"
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
@@ -14513,5 +14576,6 @@
   "licence_b_narrowed": "2026-12-16 - THE FIRST CHANGE TO A LICENCE THAT MADE THE POPULATION BIGGER, and the bill is paid in the same commit because the gate refuses a placeholder. Licence (b) read `before.isalpha() or after.isalpha()`, and `isalpha()` is a property of a Unicode character rather than of the convention the licence reasons about. It dropped two classes in silence: ARABIC JOINING PREFIXES (و، ب، ل، ك، ال are written joined, so «و38,084 محرفًا» touches a letter) and LATIN ORDINALS (`41st`, `87th`, `90th` - a grammatical ending, not a document's name). Measured before and after over the same corpus: 7,114 quantities became 7,902, +788, of which 744 are Arabic and 44 are ordinals; 36 rows over 31 distinct slug+token pairs in 11 pieces then had neither a body nor a provenance, and they are the 31 rows carrying this date. RULING #175 and standing-queue item 199. The item's own measurement said 248 rows were owed; the true bill is 31, because 217 of the 248 were already covered by a row written for the OTHER edition of the same piece - this register is keyed on slug and a slug is shared by both editions. A bill measured without the instrument that collects it overstates itself by eight to one.",
   "licence_a_is_case_sensitive_and_the_bill_says_so": "2026-12-19 at the Colombia flip - THE FIRST REGISTER ROW WHOSE PROVENANCE IS A PROPERTY OF THIS GATE'S OWN LICENCE RATHER THAN OF THE DOCUMENT CITED. Licence (a)'s month pattern is compiled without re.I, so '19 November 2026' is licensed as a publication date and '19 NOVEMBER 2026' is not. Proved both ways at this cell: the lower-case form returns no quantity and the capitalised form returns '19'. This house writes a clause in capitals for emphasis, so the licence misses dates exactly where an annotation is emphatic. The row is PAID rather than the licence widened - a content run does not touch an assertion - and the observation is handed to the quality function. The 2026-12-16 narrowing of licence (b) made the population bigger on purpose; this is the opposite direction and is somebody else's call to make.",
   "licence_note_2026_12_20": "The Luminos row's bill carries a class the register had not seen: SEVERAL of its tokens are ONE number written in the register's two notations, the attribute literal without a separator and the human form with one, because the register supplies the thousands separator from a SECOND attribute - which is this piece's own finding. A piece that quotes both channels necessarily prints both forms and the gate counts them as two quantities: 19840/19,840, 3045/3,045 and 414761/414,761 each have one notation in the body and the other in the annotation, and rows are written here for the annotation's side. AND TWO MORE OF THAT CLASS PAID THEMSELVES OFF INSIDE THE SAME CELL: rows for 262,000,000 and 69,000,000 were written and then REMOVED, because the repair that split one three-page annotation entry into four one-page entries rewrote those two values as the attribute literals the body already prints. A provenance row is a property of a wording, not of a figure, and re-pricing after an annotation edit is how you find the rows the edit retired.",
-  "licence_note_2026_12_23": "The Al Saff row's bill is TWO rows for SEVEN reported quantities, because this register is keyed on slug and token and a slug is shared by both editions: one `200` row discharges six occurrences across three English and three Arabic annotations. The whole bill is apparatus - one HTTP status and one count of an attribute channel - and ZERO of the two is a figure about education, which is licence a6's class met a second time, on a register whose own subject is that it states its one count in prose and nowhere in the list it counts. AND THE `16` ROW RECORDS A PASS THIS GATE GIVES FOR THE WRONG REASON: its companion `17` is not owed because the digits occur in both bodies inside `2025-12-17`, which is ruling #62 inside the in_body limb. Written at cell 7, before the flag moves."
+  "licence_note_2026_12_23": "The Al Saff row's bill is TWO rows for SEVEN reported quantities, because this register is keyed on slug and token and a slug is shared by both editions: one `200` row discharges six occurrences across three English and three Arabic annotations. The whole bill is apparatus - one HTTP status and one count of an attribute channel - and ZERO of the two is a figure about education, which is licence a6's class met a second time, on a register whose own subject is that it states its one count in prose and nowhere in the list it counts. AND THE `16` ROW RECORDS A PASS THIS GATE GIVES FOR THE WRONG REASON: its companion `17` is not owed because the digits occur in both bodies inside `2025-12-17`, which is ruling #62 inside the in_body limb. Written at cell 7, before the flag moves.",
+  "licence_note_2026_12_30": "The Saudi index row's bill is NINE rows for 24 reported quantities, because this register is keyed on slug and token and a slug is shared by both editions: one `60` row discharges ten occurrences across five English and five Arabic annotation fields, and the two character counts and the `29,987` are English-only because the Arabic edition prints no character count at all. ZERO of the nine is a figure about education. They are two random seeds, four measurements of served bytes made at this desk, two served-text character counts under two different chains, and one count of markup elements - which is licence (a) exactly. Every education-bearing figure this piece carries is a count over a register's own elements and is printed in its own body."
 }
