@@ -1,6 +1,6 @@
 ---
 title: "Ten indicators, nine of them changed, and all of it in the part the page removes"
-dek: "Abu Dhabi's statistics centre serves ten headline education figures inside one hidden section. A rendered copy of the page does not contain it, and nine of the ten changed in seventeen days."
+dek: "Abu Dhabi's statistics centre keeps ten headline education figures in a section its stylesheet hides. A rendered copy lacks it, and three readings eighteen days apart give three different tens."
 date: 2026-12-29
 country: United Arab Emirates
 region: MENA
@@ -32,6 +32,8 @@ sources:
     url: "https://www.scad.gov.ae/overview"
   - title: "SCAD - its own overview page, ARABIC edition, fetched direct from this runner on 2026-12-29 (Asia/Dubai): http 200, zero redirects, 249,222 bytes in BINARY, sha256 f8f3ca4f0280d2d8, 11,676 characters of served text. CITED AS THE AUTHORITY FOR THE ARABIC RENDERING OF THE NAME AND THE POST, AND FOR THE GENDER DETERMINATION. The register itself pairs both in Arabic - «عبدالله غريب القمزي» (TWO occurrences, once above the message and once below it, where the English page carries the name once) and «مدير عام مركز الإحصاء – أبوظبي» - so neither is a rendering made at this desk and #101 needs no forced pairing in either edition. THE GENDER IS READ OFF A MORPHEME THE REGISTER PRINTS, per #86 clause 1 as amended by #134: the post is «مدير», the masculine form, where the feminine would be «مديرة». It is not read off the name, and the English page carries no pronoun for this officer at all - so the Arabic edition of the register is the evidence and the English edition would have forced the #86 clause 2 declination."
     url: "https://www.scad.gov.ae/ar/overview"
+  - title: "SCAD - BOTH editions of the education page re-read on 2026-12-30 (Asia/Dubai) at a SECOND desk, and the English edition rendered again with the same instrument and the same control. ADDED AT THE VERIFICATION CELL, which is why the reading is a day later than the rest of this piece and is reported as its own instant rather than folded into them. English: http 200, zero redirects, 426,015 bytes on both of two reads twenty seconds apart, sha256 of read 1 10e5240eca776146. Arabic: http 200, zero redirects, 431,418 bytes, sha256 ea6bdfd42b129f0b. CITED FOR THE THIRD SET OF TEN AND FOR THE RE-RUN OF EVERY STRUCTURAL READING IN THIS PIECE. The two reads return the same ten indicator identifiers in the same order - 9492, 2630, 4394, 4393, 4389, 2974, 2582, 2944, 2943, 2878 - and exactly one of them, Schools by Region and Sector - Annually, was in the set read on 2026-12-29, where it stood at 474 Number for 2026 and here stands at 470 Number for 2025. The section carries class='card' ten times and no times outside it in both editions; two rules carry the selector .scad-ksi-ssr and only the first sets a display property; the label Showing 10 Indicators occurs twice on each page and both times outside the section; the literal Jan 2026 occurs ONCE on each page against eighteen on 2026-12-29; the ten card links all supply ThemeID=213; the summary names five of the ten and opens Headline figures according to; the first of the three warning blocks carries a line break and four spaces between filter and publications., reproducing that reading exactly. The REGISTER'S OWN COMMENT above the second rule is quoted in the body from these bytes. Rendered with Google Chrome headless, flags --headless=new --disable-gpu --no-sandbox --virtual-time-budget=25000: no element carrying id='scad-ksi-ssr' is in the rendered document while the display:none rule still is, and the container the register's comment names is present. Control: the same saved bytes rendered with --host-resolver-rules='MAP * 127.0.0.1' so no script could load, where the section IS present with all ten cards and the unrounded 451163 is in the document while the rounded 451.2K is not. THE ARCHIVE WAS ASKED AND COULD NOT ANSWER: archive.org returned http 503 Temporarily Offline to this desk on 2026-12-30 for the availability interface in both http and https, so no capture of 2026-12-29 could be sought and the figures of that day are confirmed on one channel only."
+    url: "https://www.scad.gov.ae/education"
 hero:
   src: "/stills/2026-12-29-scad-ten-indicators-nine-changed.svg"
   alt: "Three columns of ten short horizontal marks stand on ONE set of ten evenly spaced levels, 40 pixels apart, so the three columns read as three readings of one list of ten. The left column and the middle column are drawn identically, every mark 120 pixels long, all twenty beginning and ending on four verticals. In the right column eight marks are that same 120 pixels and TWO reach only 60, which is exactly half, and the two short ones are the FOURTH AND FIFTH levels from the top. EXACTLY ONE MARK CROSSES A GAP: at the SEVENTH level it runs the whole 160 pixels between the left column and the middle one, closing that space entirely, and it is the only colour on the page. A bracket - an upright 400 pixels tall, standing 20 pixels past the ten rows at each end, with a 30-pixel arm at each end - stands 30 pixels clear of the middle column and encloses that column alone; the right column stands 100 pixels past its upright and is outside it. Nothing is labelled, there are no numerals, and no line touches an edge."
@@ -78,12 +80,27 @@ published by Statistics Centre - Abu Dhabi (SCAD).* — a prose summary, and ten
 `class="card"` occurs **ten times inside that section and no times anywhere else in the document**, in both
 the English edition and the Arabic one, on all three reads.
 
-The document carries exactly one stylesheet rule naming the section. It is:
+The document carries **two** stylesheet rules whose selector is exactly that class, and exactly **one** of
+them sets a display property. It is:
 
 > `.scad-ksi-ssr {display:none;}`
 
-Every rule in the document mentioning that class was enumerated. There is one, and nothing later in the
-document re-shows the section.
+The second sets `max-width`, `margin` and `padding` and no display property at all, and it stands later in
+the document than the first, so nothing later re-shows the section. Three further rules name sibling
+classes — the heading, the introduction and the summary — and style elements inside it.
+
+**And the register explains the block in its own served bytes, in a comment immediately above that second
+rule.** It reads:
+
+> `SERVER-RENDERED INDICATORS (scad-seo)` / `Rendered at the end of the body for crawlers and for visitors
+> without JavaScript. ksi.js moves these cards into #cardsContainer on load and drops the wrapper, so this
+> styling only applies until then.`
+
+So the register states what the block is for and what becomes of it: it is there for crawlers and for
+readers without JavaScript, a named script moves its cards into a named container when the page loads, and
+the wrapper is discarded. **That is the register's own account, not this desk's inference**, and everything
+below is read with it in view. A rendered copy confirms the container the comment names is in the
+document and the wrapper is not.
 
 ## The ten, as the register prints them
 
@@ -135,8 +152,16 @@ it differ from the bytes:
 | Graduates in Applied Technology Schools by Gender | **1288** People | **1.3K** |
 
 The other eight are identical. Neither rounding is wrong: `24.3K` is a correct rounding of 24,291 and
-`1.3K` of 1,288. What the two readings establish together is **where the unrounded figure is served** — in
-the section, and not in the grid.
+`1.3K` of 1,288. What the two readings establish together is that the unrounded figure is served in the
+section and the rounded one in the grid.
+
+**It is not served only there, and the third channel matters because it survives the render.** The page
+carries three `application/ld+json` blocks, all three of them outside the section, and **one of the three**
+carries the ten indicators as machine-readable observations with their figures unrounded. That block is
+still in the rendered document when the section is not. So a reader or a crawler at the live address can
+reach the unrounded figures without the removed block at all — which is the same audience the register's own
+comment names. **This desk counted the blocks before writing this sentence, and its own first draft of it
+said the figures were in all three.**
 
 **In the control, with the scripts unable to load, the section is present with all ten cards, the string
 `24291` is in the document and the string `24.3K` is not.** The Arabic edition behaves the same way at its
@@ -187,6 +212,51 @@ evidence that anything was withdrawn, and the earlier reading is not called an e
 record of 24 December carries a warning that it could not tell a changed page from a method that had missed
 the block, and a comparison inherits the weaker of its two readings.
 
+## And again the next day
+
+**The same address was read again on 30 December 2026, twice, twenty seconds apart. Both reads return the
+same ten indicators, and only one of those ten was in the set this piece read on 29 December.**
+
+| Figure | Unit | Indicator, as the register names it | Reference period |
+|---|---|---|---|
+| 24.49 | People | Average Class Size by District - Annually | Jan 2025 |
+| 451163 | People | Students in School Education by Education Stage - Annually | 2025 |
+| 100 | Percentage (%) | Percentage of Non-Enrolled People in Education by Reason - Annually | Jan 2025 |
+| 100 | Percentage (%) | Percentage of People by Education Level They Are Willing to Achieve - Annually | Jan 2025 |
+| 48.98 | Percentage (%) | Percentage of Those Wishing to Complete Academic/Vocational Education by Wish Desired - Annually | Jan 2025 |
+| 470 | Number | Schools by Region - Annually | 2025 |
+| 470 | Number | Schools by Region and Sector - Annually | 2025 |
+| 23.32 | People | Average Class Size - Annually | 2025 |
+| 19346 | Number | Classrooms by Gender - Annually | 2025 |
+| 3065 | People | Students of Determination in Government and Private Care Centers - Annually | 2025 |
+
+**The one indicator shared with 29 December is the same one that was shared with 12 December:
+`Schools by Region and Sector - Annually`. On 30 December it reads 470 Number at reference period 2025 —
+which is what the 12 December capture gave, and not the 474 at 2026 this desk read on 29 December.** The
+figure moved and moved back, and its reference period with it, over three readings eighteen days apart.
+
+Two further things are true of the 30 December set and were not true of the 29 December one. **It contains a
+count of students** — `Students in School Education by Education Stage - Annually` at 451163 People for
+2025 — where the sentence above records that none of 29 December's ten was one. And **every one of its ten
+reference periods falls in 2025**, where nine of 29 December's ten fell in 2026; the literal `Jan 2026`,
+which occurred eighteen times on each page on 29 December, occurs once on each page on 30 December.
+
+What this adds is one more instant and no account of the days around it. **Three readings eighteen days
+apart give three different sets of ten under one unchanging label, and this piece does not know how many
+times the set changed between any two of them, or on what schedule, or by what rule any ten are chosen.**
+The register says nothing about it on this page. What is now measured, rather than inferred from two points,
+is that the set can change inside a single day's distance — and that it is stable across two reads twenty
+seconds apart.
+
+Every structural reading in this piece was re-run on the 30 December bytes and reproduces: the section is in
+the fetched bytes of both editions, `class="card"` occurs ten times inside it and nowhere else, the label
+`Showing 10 Indicators` occurs twice on each page and both times outside the section, the ten card links all
+supply `ThemeID=213`, the summary names five of the ten, the three warning blocks stand in both editions
+with the English naming the failed collection three times and the Arabic once, and the rendered document
+again lacks the section while the rule that hides it remains. **The figures of 29 December are the one thing
+that cannot be read again**, because the set they belonged to is no longer served and no archive capture of
+that day is available to this desk.
+
 ## The identifier the page reports missing
 
 Three times in each edition, outside the section, the page serves a warning block. In English all three
@@ -229,8 +299,11 @@ across three reads. The document did not hold still at all.
 
 ## What this reading does not establish
 
-Whether any reader's browser behaves as this render did. What a reader with scripts disabled is shown.
-When, between 12 December and 29 December, the ten indicators changed, and whether they changed once. Why
+Whether any reader's browser behaves as this render did. What a reader with scripts disabled is actually
+shown — the register says in its own comment that the block is there for such a reader, and a statement of
+purpose is not a measurement of what any particular browser does.
+When the ten indicators changed between any two of the three dates read here, and whether they changed once
+or many times. Why
 the warning blocks are served. Whether the 7 printed under `Schools by District - Annually`, the 221 under
 `Private Schools by Region - Annually` and the 474 under `Schools by Region and Sector - Annually` are
 reconcilable. Whether the three identical teacher figures are one
