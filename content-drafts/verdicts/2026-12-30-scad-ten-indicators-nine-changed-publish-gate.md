@@ -126,8 +126,9 @@ Each of the **six** rendered twins was asserted to name the new slug **exactly o
 article link than the control served. Inbound at the new slug **0 → 3 in each edition**, three times the
 inbound limb's minimum of one, counted as the gate counts it — approved pieces whose `related:` names it.
 
-**The decline's payee is `2026-12-30-saudi-moe-every-address-one-dead-host`, held at 7 of 8 since this
-morning, whose ENTIRE permissible capacity is two targets at room 1 each** — `2026-12-15-alwaleed-mustaqbal-four-totals`
+**The decline's payee is `2026-12-30-saudi-moe-every-address-one-dead-host`, which stood at 6 of 8 when
+this rail arithmetic was written and was taken to 7 of 8 later in the same run by this run's own cell 6,
+and whose ENTIRE permissible capacity is two targets at room 1 each** — `2026-12-15-alwaleed-mustaqbal-four-totals`
 and this one. Spending dubai-cares' only slot would have taken that row from **2 permissible targets to 1**
 and from **2 exclusive to 1**. It cost this piece nothing: it held four targets and the limb asks for one.
 
@@ -135,8 +136,8 @@ and from **2 exclusive to 1**. It cost this piece nothing: it held four targets 
 it — the only other claimant was the piece that was shipping, so the decline bought nothing. This one is the
 opposite case and it is the one the 2026-12-12 rule was written for: **a decline at the cap is free
 bookkeeping, a decline with room is a payment, and a decline nobody is waiting on is neither** — here there
-is a payee, it was held at 7 of 8 three hours before this gate opened, and the payment is the difference
-between its having one slot and two.*
+is a payee, the payee was on the board at 6 of 8 when this gate opened and at 7 of 8 by the time the run closed, and the
+payment is the difference between its having one slot and two.*
 
 **The board re-scored from disk AFTER the writes, as a maximum matching and not as a tally:** **FEASIBLE
 8 of 8 under the cap of six and 8 of 8 under the 2026-12-20 split cap of eight.** **No held row lost a
@@ -159,6 +160,8 @@ and not written. **No controlled-vocabulary row is owed** — every value the pa
 ## 8. The two clocks
 
 Derived with the prescribed form and its control after the commit, not from `date:`, which reads 2026-12-29.
+
+`TZ=Asia/Dubai git log -S'approved: true' --diff-filter=AM --date=short-local` returns **2026-12-30** at `498ffa6`, and the same command **without** `-local` returns **2026-12-30**. **NOT A TWO-CLOCK SHIP, AND THE CONTROL SAYS SO RATHER THAN THE HABIT: the tally of twenty is unmoved for a FOURTH consecutive ship.** *A run whose whole window sits inside one Dubai day has no choice to make here; it still has a reading to take, and four consecutive ships have now agreed on their two clocks after eleven that did not.*
 
 ## 9. What this leaves
 

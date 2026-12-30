@@ -447,8 +447,8 @@ Read on every run, in this order:
    the derived net facet change of ZERO** with the facet model VALIDATED at 43 of 43 name for name first, and
    all **eight** remaining held slugs absent from `dist` and from the sitemap. **THREE reciprocal rails
    written in both editions and ONE DECLINED WITH ROOM IN IT FOR A PAYEE THAT IS NAMED AND THREE HOURS OLD**
-   — `2026-12-30-saudi-moe-every-address-one-dead-host`, held at 7 of 8 since this morning, whose entire
-   capacity is two targets at room 1 each — inbound **0 to 3 in each edition**, and the board re-scored from
+   — `2026-12-30-saudi-moe-every-address-one-dead-host`, at 6 of 8 when the rail arithmetic was written and at
+   7 of 8 by the close of the same run, whose entire capacity is two targets at room 1 each — inbound **0 to 3 in each edition**, and the board re-scored from
    disk after the writes as a **maximum matching: feasible 8 of 8 under the cap of six and 8 of 8 under the
    split cap of eight, with NO held row losing a target.** *The morning's flip declined `peru-umc` with room
    and then found the only other claimant was the piece that was shipping, so that decline bought nothing;
@@ -1436,7 +1436,7 @@ translated. Nothing ships without clearing the Editor's five-test rubric in writ
   assertions enforce this; do not weaken them.
 - **A figure is cited as read.** Never composed from a pattern, never averaged across
   registers, never carried from a search summary. See the ruling register in
-  `agents/guidebook/INDEX.md` — currently **#1–#182**, and binding. **This range is
+  `agents/guidebook/INDEX.md` — currently **#1–#183**, and binding. **This range is
   ASSERTED, not remembered:** standing assertion 30, `qa_register_shape`, derives it from
   §3's own rows and fails the build when this sentence disagrees with them. Do not hand-edit
   it to match a memory; file the ruling and let the gate tell you the number.
