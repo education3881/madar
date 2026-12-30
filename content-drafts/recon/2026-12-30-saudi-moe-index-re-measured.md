@@ -180,3 +180,56 @@ own ship, Edition 10 is at **6 of 6** with its four remaining window days each c
 so the board needs **neither a day nor a count: it needs a row to work.** **It is commissioned UNTAGGED**,
 because Edition 11's theme is not named until **31 December** under issue #19's default B, and a tag is not
 a deadline.
+
+---
+
+## 8 · The widening, measured after the brief was committed and on the brief's own instruction
+
+The commission's closing section told cell 2 that the ten documents of §3 are a sample of a 6,013-address
+register drawn on **one seed**, and asked for a second, independent sample counting canonicals. **It was taken
+the same hour.** Twenty paths drawn from the index's own `<loc>` set with seed **31122026** — ten `/ar` and ten
+`/en`, **zero overlap with the ten of §3**, checked by set intersection — and all twenty fetched from
+`https://moe.gov.sa` at **200**, 222,182 to 258,682 bytes.
+
+| | sample one, seed 20261230 | sample two, seed 31122026 | both |
+|---|---|---|---|
+| documents | 10 | 20 | **30** |
+| carrying exactly one canonical | 10 of 10 | 20 of 20 | **30 of 30** |
+| canonical at `portal-new.moe.gov.sa` | 10 of 10 | 20 of 20 | **30 of 30** |
+| canonical scheme `http` | 10 of 10 | 20 of 20 | **30 of 30** |
+| canonical carrying the document's own correct path | 10 of 10 | 20 of 20 | **30 of 30** |
+| `og:url` at the dead host | 10 of 10 | 20 of 20 | **30 of 30** |
+| `og:image` at the dead host | 10 of 10 | 20 of 20 | **30 of 30** |
+| `twitter:image` at the dead host | 10 of 10 | 20 of 20 | **30 of 30** |
+| hreflang alternates | 24 | 36 | **60**, all 60 at the dead host, all 60 `http` |
+| **declarations of identity** | 64 | 116 | **180** |
+| **of those at the dead host** | **64** | **116** | **180** |
+| **occurrences of the host string in the documents** | **64** | **116** | **180** |
+
+**Zero anomalies in sample two** — not one document carries a canonical on the host that answers, and the
+brief's own named condition for the finding becoming a proportion rather than a universal **was not met.**
+**The equality of the last two rows holds on each sample independently and on both together**, so the host
+appears in these thirty documents only where a page says where it lives.
+
+**30 of 6,013 is 0.499% of the register, and the body must report it as a sample with its size stated** (#111).
+*Two independent samples agreeing exactly is not a census, and the piece may not call it one.*
+
+### And the widening found a second thing the brief did not ask for, in the hreflang sets
+
+Over the thirty: **8 documents declare a counterpart in the other language** (`ar`, `en` and `x-default`),
+**14 declare `ar` and `x-default` with no English alternate**, and **8 declare `en` alone — no Arabic
+alternate and no `x-default` at all.** So **22 of 30 declare no counterpart in the other language**, which is
+the index's 13-to-1 asymmetry appearing in a second, independent channel. *Reportable as a sample, under the
+same ruling 2 that governs the 428.*
+
+### A measurement defect found and run down in the same hour, and it is this operation's standing class
+
+The first draw counted the English addresses by asking whether `/en` occurs **anywhere** in the address and
+got **443**, against the **428** recorded in §1. Neither number was taken on trust. Censused by **first path
+segment** instead, the 6,013 addresses take **exactly two values — `ar` 5,585 and `en` 428, and nothing else**,
+and the fifteen extra are Arabic news items whose own slugs begin `en`, `eng`, `env` or `ent`:
+`english-national-olympiad`, `environment-week`, `entrepreneurs` and twelve more. **428 is correct and is now
+derived from a census with a declared complete value set rather than from a match.** *A string search is not a
+count of the thing the string identifies — the class this operation met at this very morning's publish gate,
+where a sitemap's six occurrences of a slug were two URLs, and at the 12-28 flip, where a document was split
+on three hyphens. Third instance in three days, and the repair is the same every time: count the structure.*
