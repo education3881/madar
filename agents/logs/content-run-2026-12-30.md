@@ -179,3 +179,72 @@ while **alive at 69.1** still stands, and the set still **does not intersect at 
 banking rule outlives the measuring rule, and the practice is unchanged: front-load the API reads.* The
 remaining minutes were derived off the run's own known kill instant instead, which is what the wall clock
 costs once the API is gone: one arithmetic step, and no way to check it.
+
+---
+
+## Addendum — the same run, after the close above was written and banked
+
+The close above was written at **63.5 minutes** as insurance, with the API credential already dead, and the
+run then had **104 minutes of wall clock left and no row it could advance** — the Qatar row fenced at cell 6,
+the other eight at 7 of 8 with the day twice covered. It spent them on a **second commission**, which is what
+the board had none of.
+
+### What moved cell, continued
+
+**`2026-12-30-syria-moed-eighteen-pages-one-timestamp` went from NOTHING to 5 OF 8 in the same run** — cells
+1 to 5, each committed and pushed as it closed, **the second row this single run took from commission to the
+Arabic gate.** An untagged single. It stopped at five by rule and not by time, the 2026-09-06 fence again.
+
+**The finding:** the Syrian education ministry's index declares eighteen addresses, and **every `lastmod` in
+it is the instant of the request, to the millisecond** — five readings across nine minutes returning five
+dates, each landing 321 to 594 ms after its own request, **with the control that the five documents are
+byte-identical when the dates are stripped.** Fifteen of the eighteen answer; three return http 307 with
+twelve-byte bodies sharing **one** sha256, naming a `/coming-soon` the index does not declare. **And the same
+register dates its own content properly**, 100 `date` fields in 34 values running to 29 December, yesterday —
+so the contrast is internal to one register.
+
+### Three more lessons, and the first two are about this desk
+
+1. **THE DOOR CENSUS CALLED THIS REGISTER A SHELL AND THE CONTENT WAS IN THE SAME BYTES ALL ALONG.** The
+   12-28 survey recorded 65 characters of served text and concluded the content lay elsewhere. The figure
+   reproduces; the conclusion was wrong. The apex carries **108,168 characters of payload inside a `script`
+   element** — «التعليم» 366 times, the minister named 14 times by full name — and this publication's
+   extraction chain strips `script` with its contents. *#163 pointed at our own instrument rather than at
+   somebody else's register: the door was never shut, it was shut to one tool.* **And the piece refuses the
+   opposite overstatement too** — nine of the fifteen answering pages carry payloads within 258 characters of
+   each other and name «التعليم» zero times — so it says the register is not empty and does not say it is
+   whole.
+
+2. **A COLUMN INVERSION SURVIVED THREE CELLS AND THE CHECK RUN AT EACH OF THEM, BECAUSE A SHIFT IS INVISIBLE
+   TO A COUNT.** Cells 3, 4 and 5 of the new row were each written **one column left of home**, putting the
+   Arabic gate's text into the **Verifier** column — so for three commits the row claimed the one cell the
+   2026-09-06 rule reserves for another run. The cell-1 and cell-2 checks printed the Verifier and Still
+   columns by name and read them open, correctly; from cell 3 the check printed the **cell count** and the
+   flag, and **ten cells before a shift is ten cells after it.** `qa_register_shape` printed CLEAN either
+   side, and that is not a gate failure: its subject is whether a table is well-formed, and a row with every
+   cell in the wrong place is perfectly well-formed. *The 2026-10-04 note records a count defect that every
+   count missed; this is the sharper case, because there was no count defect at all.* **The check that works
+   is positional and is one line — zip the row against its header and print the pairs** — which is what cells
+   1 and 2 were doing by accident and what this run does now by rule. **And the cell-5 commit message asserts
+   that the columns were checked by position and by meaning**, which is true of the check that ran and false
+   of the columns.
+
+3. **WRITING LESSON 2 DOWN RED THE GATE, AND THEN THE SWEEP WRITTEN TO GENERALISE IT WAS WRONG THE SAME WAY
+   TWICE OVER.** The prose quoting the two open columns contained a literal spaced pipe and split the row into
+   **eleven** cells; `qa_register_shape` caught it before the commit under the 2026-11-28 binding — *the
+   paperwork about a defect reding the gate the defect itself could not.* Then a sweep for the same shift
+   across all six gate tables reported **zero** shifts, correctly, and **two rows as 9 cells against 10
+   columns** — and both rows have ten: they carry a pipe with **no space before it**, so splitting on `' | '`
+   merged two cells. *The gate was right and the instrument auditing it was wrong, by the exact method
+   12-27 and 12-28 both earned a lesson for. A check written to catch a structural defect was itself built on
+   a string split.*
+
+### Where the board stands at the close
+
+**Ten rows: eight at 7 of 8 owing nothing but their flags, and TWO at 5 of 8 owing cells 6, 7 and 8** — both
+commissioned by this run, both fenced at the Verifier, both with their rails named and their room measured
+from disk, and **neither taking a target any held row needs.** Edition 10 remains at **7 of 6** with four
+tagged rows against the window's four remaining days, one each.
+
+**What is next is unchanged by any of the above:** cell 6 for both new rows, by a run that is none of these
+desks, and `2026-12-17-adek-index-two-clocks-one-register` on **Thu 31 Dec**.
