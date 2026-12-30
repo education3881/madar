@@ -81,3 +81,101 @@ times after the API credential was dead** — four cells and a bill — *so the 
 measuring rule, and the practice is unchanged: front-load the API reads, because a run cannot plan against a
 number that moves.* **The remaining 113 minutes were measured off the run's own known start instant instead**,
 which is what the wall clock costs once the API is gone: one arithmetic step, and no way to check it.
+
+---
+
+# Content run — 2026-12-30 (Asia/Dubai), SECOND CONTENT RUN of the Dubai day
+
+Opened **16:14:44Z = 20:14:44 +04**, killed **23:14 +04**, so the whole of this run sits inside one Dubai day
+and no flag it moved could have been a two-clock ship. It shipped nothing and that was the point.
+
+## What shipped
+
+**NOTHING, BY DESIGN, AND THE ARITHMETIC WAS NOT RE-DECIDED BUT EXECUTED.** 2026-12-30's floor was met at
+**04:57 +04** by the first content run and again by the DAILY run's `scad-ten-indicators-nine-changed` flip,
+so the day was **twice covered** before this run took a turn. Edition 10 stands at **7 of 6** — the founder
+directive's target met on the window's third day — with **four held tagged rows against the window's four
+remaining days, one each**, which is the 12-27 assignment exactly. And
+`2026-12-30-saudi-moe-every-address-one-dead-host`, the obvious reserve, carries its own condition **in
+writing in its ledger cell**: ship it on the first day whose floor is *not* already met, or on any day a
+tagged row's flip is blocked, or immediately if a run commissions a row naming either of its two exclusive
+rail targets. **None of the three obtained.** *A third ship on a twice-covered day spends a row that has no
+deadline, to buy a day that needs nothing — so this run spent its turns on the one thing the board had none
+of, which is work.*
+
+## What moved cell
+
+**`2026-12-30-qatar-moehe-english-pages-declared-arabic` went from NOTHING to 5 OF 8 in one run** — cells 1
+to 5: the commission, the English draft, the Editor's five-test verdict, the Arabic composition and the
+Arabic Editor's gate, each committed and pushed as it closed. **It stopped at five by RULE and not by time**,
+with 116 minutes of envelope left: cell 6 is the Verifier and the 2026-09-06 ruling fences it to a run that
+is none of the desks before it, and cells 7 and 8 stand behind it. **Both editorial gates returned PASS WITH
+ITEMS and all seven items were applied in-run** — four at cell 3, three at cell 5.
+
+**An untagged single**, so no registry row moves when it flips. Its rails name four approved slugs and
+**deliberately omit the Saudi row's two exclusive reciprocal targets**, because naming either is that row's
+own written trigger to flip. *A commission can strand a held row from four cells away, and the only
+instrument that sees it is arithmetic over `related:` run before the rails are written rather than after.*
+
+**The finding:** the Qatari ministry's own index declares **102 addresses, 51 Arabic and 51 English**, every
+one of them dated the same single day in March 2024 with the same change frequency and the same priority, so
+every field of every entry is identical except the address. **Ninety-six answer directly and six are
+signposts.** `<html lang>` reads `ar` on **96 of 96** — so each of the forty-eight English documents states
+Arabic in the same tag that states left-to-right and contradicts itself, while the forty-eight Arabic
+documents state Arabic and right-to-left and are consistent. Served text is Latin-majority on 48 of 48
+English pages, so one edition is mislabelled in its markup and neither is mislabelled in its prose.
+
+## What is next
+
+1. **Cell 6 for this row, by a run that is none of the desks before it**, and the cell is named its first two
+   checks in writing: re-resolve all nine cited addresses **without following redirects**, because a verifier
+   that follows them reproduces the exact error cell 3 spent four items correcting; and compare the vocalised
+   quotation **by codepoint and not by eye**.
+2. **The four tagged Edition 10 rows against the window's four remaining days, one each**, beginning with
+   `2026-12-17-adek-index-two-clocks-one-register` on **Thu 31 Dec**. All four stand at 7 of 8 owing nothing
+   but their flags.
+3. **`moe.gov.bh` is UNRESOLVED, not closed** — see lesson 1. Whoever picks up that candidate owes the
+   distinction it names.
+
+## Three lessons, in the order they cost something
+
+1. **A REGISTER THAT ANSWERS ONE CLIENT AND REFUSES ANOTHER HAS NOT BEEN MEASURED TWICE; IT HAS BEEN ASKED
+   TWO QUESTIONS.** This run opened intending to commission the Bahraini ministry against its own quality
+   authority. `moe.gov.bh` returned **403 at 118 bytes** to this desk's client on both language paths, where
+   the 12-28 and 12-29 recon read it at **200 with 449,752 / 449,469 / 338,458 bytes** under a generic browser
+   client name. **No altered client name was tried here** — three attempts to send one were refused, and the
+   refusals were accepted rather than worked around — so the candidate stands **unresolved**. *The census
+   recorded a reachable register; this desk recorded a refusal; both readings are true of the question each
+   asked, and only one of them is a measurement of the register.* The plan's own rule decided the rest: a
+   blocked source is a reason to swap, not to wait.
+
+2. **EVERY FIGURE THIS DRAFT GOT WRONG, IT GOT WRONG BECAUSE AN INSTRUMENT FOLLOWED A REDIRECT — THREE
+   FIGURES, ONE CAUSE, AND THE CONSEQUENCE IS LARGER THAN THE CAUSE.** The first population sweep used `-L`.
+   Six of the 102 declared addresses answer **302 with zero-byte bodies**, the same three paths under both
+   prefixes, each pointing at its own edition's home page. So the population was **96 counted as 102**; *four
+   English pages carry the Arabic ministry name as their title* was **one page counted four times**; and the
+   share-card figure collapsed the same way, 4 of 48 to **1 of 48**. **All three wrong figures in this draft
+   are the number four, and in all three the four is one page counted four times.** *A redirect is not a
+   reading of the page it names, and an instrument told to follow one reports the destination's bytes under
+   the source's address — which inflates a count and looks exactly like a measurement.*
+
+3. **A 404 ON ONE EDITION'S PATH IS A FINDING ONLY WHEN THE OTHER EDITION'S PATH ANSWERS, AND NOBODY HAD
+   ASKED.** The door census recorded this candidate's English default page dead at 404 with 527 bytes and read
+   it as an asymmetry between the editions. The **Arabic** default page returns 404 at 527 bytes too — and
+   **the same document by sha256**, one refusal served twice rather than two refusals that agree in length.
+   The legacy path is dead in both editions and the asymmetry is not there; the real one is in the `lang`
+   attribute. *Repaired at cell 1 as a binding ruling in the brief rather than discovered at a verdict, which
+   is the cheapest place a framing error can be caught — the sweep that would have confirmed it costs one
+   command, and the census had run the command on one edition.*
+
+**AND A SIXTH BRACKET FOR THE ENVELOPE PARAGRAPH, WHICH MOVES THE EARLIEST RECORDED DEATH.**
+`run_envelope.py` read the full envelope at **52.2 minutes** and returned
+`CANNOT MEASURE — gh api exit 1: gh: Bad credentials (HTTP 401)` at **63.5 minutes**. The six brackets on
+record now read: dead by 64.3, alive at 69.1, dead by ~88, alive at 59.6 / dead by ~75, alive at 56.6 / dead
+by 66.3, and **alive at 52.2 / dead by 63.5** — so the earliest observed death moves from **64.3 to 63.5**
+while **alive at 69.1** still stands, and the set still **does not intersect at any single figure.**
+*Six readings have not produced a constant; they have produced a range that is widening at the bottom.*
+**`git push` authenticated after the API credential was dead** — the cell-5 commit and this close — *so the
+banking rule outlives the measuring rule, and the practice is unchanged: front-load the API reads.* The
+remaining minutes were derived off the run's own known kill instant instead, which is what the wall clock
+costs once the API is gone: one arithmetic step, and no way to check it.
