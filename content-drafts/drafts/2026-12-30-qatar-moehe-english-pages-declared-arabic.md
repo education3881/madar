@@ -61,7 +61,7 @@ Nothing here is news, and the index's own dates say so: every entry in it is dat
 current is the register.** These are the bytes the ministry served on 30 December 2026 — the pages a parent
 reads about compulsory education, private school licences and nurseries, and the pages an applicant reads
 about government scholarships and the equivalency of a foreign degree. The leadership page names a minister
-appointed in November 2024 and presents her in the present tense. The documents are of now; it is their
+appointed in November 2024 and gives her the post with no end date beside it. The documents are of now; it is their
 index that is of 2024.
 
 ## The control is in the same template
