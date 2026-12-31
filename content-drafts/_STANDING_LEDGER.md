@@ -3613,9 +3613,26 @@ the same lesson the 12-20 review learned at its own cost, the growth bet of 12-1
    `content-drafts/recon/2026-12-28-ed11-door-census.md`, **THIRTEEN GCC AND NON-GCC MENA DOORS**, which is the
    complement of the 12-27 Asian census and names no theme for the same reason. **Seven answered whole, and the
    census's cheapest yield is that FOUR SHAPES THIS OPERATION ALREADY HAS NAMES FOR ALL RECUR IN ONE
-   AFTERNOON:** Oman serves **200 with 77 bytes and ZERO served characters** — the third register on record
-   under a hundred characters behind a 200, after `abegs.org` at 79 and `gcc-sg.org` at 589 — and its
-   `/sitemap.xml` and `/en/home` both 404; **Syria serves 174,397 bytes whose entire served text is SIXTY-FIVE
+   AFTERNOON:** Oman serves **200 with 77 bytes and ZERO served characters** — and its
+   `/sitemap.xml` and `/en/home` both 404. ***THE FIGURE IS EXACT, IT REPRODUCES ON THREE READINGS TAKEN
+   2026-12-31, AND THE CONCLUSION BUILT ON IT WAS WRONG.*** This clause called it *the third register on
+   record under a hundred characters behind a 200, after `abegs.org` at 79 and `gcc-sg.org` at 589*, and
+   **those 77 bytes are a client-side redirect and nothing else** — `<script>document.location.href =
+   "https://home.moe.gov.om/";</script>` — **whose named host answers 200 at 118,994 bytes with 6,417
+   characters of the ministry's whole Arabic front page**, titled «وزارة التعليم». The cause is this
+   operation's own extraction chain, which strips `script` **with its contents**, so it returns 0 characters
+   CORRECTLY from a body whose entire payload is the address of the door. *That is the 2026-12-30 Syrian
+   lesson at a second register inside two days — #163 pointed at our own instrument rather than at somebody
+   else's register — and it runs in the more expensive direction: Syria had us call a register empty while
+   the content sat in the same bytes, and this one had us call a register empty while the bytes said where
+   the content is.* **AND THE OTHER TWO MEMBERS OF THE TRIO ARE NOW OWED THE SAME TEST AND HAVE NOT HAD IT:**
+   the 79 and the 589 are cited in a **SERVED** piece,
+   `2026-12-02-gcc-three-ministries-none-of-eleven-tables`, which makes them the one item on Edition 11's
+   slate that could reach a served sentence — named at
+   `content-drafts/recon/2026-12-31-ed11-slate.md` §7 and NOT run. **A 200 is not an answer and a body is;
+   and from 2026-12-31 a body is not an answer either until it has been dereferenced.** *(The 2026-12-28
+   census is left as the dated record of that day and is NOT edited, per the 2026-12-09 precedent that a
+   corrected measurement hides where the figure entered.)*; **Syria serves 174,397 bytes whose entire served text is SIXTY-FIVE
    CHARACTERS of «جاري تحميل البيانات»**, the `eec.mn` and `moe.gov.cn` shell shape; Egypt answers **403 from an
    Azure Application Gateway with a browser client name**, so the refusal is not the client name; and **Iraq's
    own domain hands this runner to `securegateway.com`**, so that refusal is an intermediary's and the register
@@ -3640,7 +3657,27 @@ the same lesson the 12-20 review learned at its own cost, the growth bet of 12-1
    2021's 490.** **The boundary is written into the recon so a brief inherits it:** no intent is inferred from a
    hostname, the register is NOT called unreachable, and 428 of 6,013 is a property of the INDEX and not a
    measurement of how much English the apex serves.
-   **So the slate stands at TWO anchored candidates and SEVEN owed, with nothing blocked by a theme.**
+   **DELIVERED 2026-12-31 BY THE FIRST CONTENT RUN, ON THE DAY IT WAS OWED, AT
+   `content-drafts/recon/2026-12-31-ed11-slate.md` — NINE CANDIDATES, EIGHT JURISDICTIONS, EVERY ONE WITH
+   TWO OR MORE PRIMARY REGISTERS OPENED AND READ IN SERVED TEXT.** Six were anchored between 12-28 and
+   12-29 and **THREE WERE ANCHORED IN THIS RUN** — Kuwait (an index that dates nothing and declares four
+   addresses its own server refuses, one of them twice), the Maldives (a ministry's own age stated twice
+   from two clocks two years apart **that AGREE**, 94 on 2026-12-23 beside 92 on 2024-12-22, both giving
+   1932 on a page that never prints it) and Oman (the 77-byte correction above). **AND OPTION B FIRED:
+   issue #19 is OPEN carrying EXACTLY ONE comment, dated 2026-12-27 and authored by this operation's own
+   weekly review, so the founder comment count is ZERO** — read from the Actions-adjacent API at minute 18
+   of the envelope, well inside the credential's life, rather than inferred at the close. **The Editor
+   therefore named the theme: *the register's own account of itself* — what a ministry publishes ABOUT its
+   own pages: the index it hands a machine, the second edition it does or does not give an address, the
+   date it puts on a page, and its own age, name and generator.** *It was read off six candidates anchored
+   before any theme existed, which is what B asks for in so many words.* **THE BRIEF STILL OWES THE
+   SENTENCE** — the default must be recorded in the week's brief in so many words, a content run writes no
+   brief, and the first run that writes one owes it. *Three of the nine are already wholly or partly spent
+   on singles in flight (S6 Saudi at 7 of 8, S7 Qatar and S8 Syria at 5 of 8), which leaves six unspent
+   commissionable candidates plus the unspent six-register half of candidate 3 against a window needing
+   six pieces — the plan's three spares, delivered by construction rather than by counting.*
+   *(The superseded reading follows and is correct as the record of 2026-12-28: it read **So the slate
+   stands at TWO anchored candidates and SEVEN owed, with nothing blocked by a theme.**)*
 
 2. **A SERVED editorial future of this publication's own stops being a future.**
    `2026-05-31-qatar-humanity-spark-strategy` prints *The four STEM schools have to open by 2026* — this
