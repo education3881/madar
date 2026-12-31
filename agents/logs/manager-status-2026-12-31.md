@@ -19,6 +19,14 @@ went from 5 of 8 and 4 of 8 to **7 of 8 and 5 of 8**, three cells closed.
   flip-sensitive bills paid and proved** on a flags-flipped tree reverted byte-identical.
   `content-drafts/verdicts/2026-12-31-kuwait-moe-forty-two-routes-no-dates-cell7-bill.md`.
 
+- A **third Edition 11 row commissioned at cell 1**, Oman — slate candidate 9, taken for **depth** rather
+  than for a day, over six candidates ranked above it because it is the only one that **corrects this
+  operation's own record**: 77 bytes we called an empty register are a client-side redirect, and the zero
+  came from our own chain stripping `script` with its contents.
+  `content-drafts/briefs/2026-12-31-oman-moe-seventy-seven-bytes-two-versions-brief.md`.
+  **#184 fired at that register on its own filing day**, and the slate was amended in place because two of
+  its five figures do not reproduce.
+
 **Quality.** Build exit 0 twice, **zero FAIL and zero REFUSED of forty** both times, twelve build-job gates
 CLEAN, sitemap 296, browse 43, zero held-slug leaks, `qa_register_shape` CLEAN. **Service checked, not
 assumed:** four URLs 200, live sitemap 296 matching the build. The second of the two dated obligations the
@@ -42,7 +50,7 @@ nothing displaced.** The 12-30 forward question is **answered**: a second measur
 **Brief.** No. 175, and it records **issue #19's option-B default, applied in silence, in so many words**,
 with the theme the first content run named.
 
-**Owed tomorrow.** **Every remaining cell on the Edition 11 board belongs to row 2** — row 1 is finished and
+**Owed tomorrow.** **Every remaining cell that bears on 2027-01-04 belongs to row 2** — row 1 is finished and
 cannot ship alone. 2027-01-04 is reachable only if row 2's cell 6 runs on 01-01, 01-02 or 01-03 and its
 cell 7 after it, and that cell 6 is fenced by rule to a run that is none of cells 1–5's. *A floor of two
 makes the finished row hostage to the unfinished one.*
