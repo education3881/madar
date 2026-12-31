@@ -7,11 +7,17 @@ re-decided a prior run's assignment and taken a row off the only day it has.
 
 **Content (the run's majority, two cells, nine repairs, both editions each).**
 Edition 11's opening pair — which must flip *together* on 2027-01-04 because the registry floor is two —
-went from 5 of 8 and 4 of 8 to **6 of 8 and 5 of 8**.
+went from 5 of 8 and 4 of 8 to **7 of 8 and 5 of 8**, three cells closed.
 - Row 1 cell 6, the Verifier, **FAIL WITH ITEMS, five items, all applied in run.** It was the whole of that
   piece's independence, cells 1–5 being one run's.
 - Row 2 cell 5, the Arabic Editor's gate, **FAIL WITH ITEMS, five repairs, two in both editions, then
   APPROVE.**
+- Row 1 cell 7, **taken IN ORDER after cell 6**, which is what makes its bill final: #183 says a bill is
+  final only after the last cell that can move its operand, and this run's own cell 6 touched five source
+  entries. Still at 39 of 39 prose clauses on the first run, card rendered from the drawing's own parsed
+  coordinates and decoded again after writing, pair placed held with zero bytes in `dist`, and **all three
+  flip-sensitive bills paid and proved** on a flags-flipped tree reverted byte-identical.
+  `content-drafts/verdicts/2026-12-31-kuwait-moe-forty-two-routes-no-dates-cell7-bill.md`.
 
 **Quality.** Build exit 0 twice, **zero FAIL and zero REFUSED of forty** both times, twelve build-job gates
 CLEAN, sitemap 296, browse 43, zero held-slug leaks, `qa_register_shape` CLEAN. **Service checked, not
@@ -36,5 +42,7 @@ nothing displaced.** The 12-30 forward question is **answered**: a second measur
 **Brief.** No. 175, and it records **issue #19's option-B default, applied in silence, in so many words**,
 with the theme the first content run named.
 
-**Owed tomorrow.** Row 1's cell 7 must **re-measure** its provenance bill — this run's cell 6 touched five
-source entries, and #183 says a bill is final only after the last cell that can move its operand.
+**Owed tomorrow.** **Every remaining cell on the Edition 11 board belongs to row 2** — row 1 is finished and
+cannot ship alone. 2027-01-04 is reachable only if row 2's cell 6 runs on 01-01, 01-02 or 01-03 and its
+cell 7 after it, and that cell 6 is fenced by rule to a run that is none of cells 1–5's. *A floor of two
+makes the finished row hostage to the unfinished one.*
