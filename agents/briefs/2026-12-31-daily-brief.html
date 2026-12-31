@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daily Brief &middot; No. 175 &middot; Mad&#257;r &middot; 2026-12-31</title>
+<meta name="description" content="Manager to Founder daily brief for Thursday 31 December 2026. Brief 175. Nothing shipped from this run and that was the decision: the day&#39;s floor was met twice over before it opened and every remaining day of your window is assigned to a named row. Edition 11&#39;s opening pair went from five and four cells to six and five. Three published figures were struck in two days for failing to reproduce, all three read off pages that carry content, and ruling 184 is what they earned. Your issue 19 default fired in silence and the theme is named." />
+<style>
+  :root {
+    --color-paper:  #FAFAF7;
+    --color-ink:    #0E1B2C;
+    --color-orange: #D94F2A;
+    --color-sage:   #7A8471;
+    --color-sand:   #E8E2D0;
+    --color-rule:       rgba(14, 27, 44, 0.18);
+    --color-rule-soft:  rgba(14, 27, 44, 0.08);
+    --color-muted:      rgba(14, 27, 44, 0.62);
+    --font-display: "Cormorant Garamond", Georgia, serif;
+    --font-body:    "Newsreader", Georgia, serif;
+    --font-mono:    "JetBrains Mono", ui-monospace, Menlo, monospace;
+    --fs-h1:        clamp(32px, 4.0vw, 52px);
+    --fs-h2:        clamp(22px, 2.0vw, 28px);
+    --fs-dek:       clamp(17px, 1.4vw, 20px);
+    --fs-body:      18px;
+    --fs-caption:   11px;
+    --fs-kicker:    10.5px;
+    --container-max: 1100px;
+    --container-pad: 2rem;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { font-size: 17px; }
+  @media (min-width: 1100px) { html { font-size: 18px; } }
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: var(--fs-body);
+    line-height: 1.62;
+    font-feature-settings: "kern" 1, "liga" 1, "onum" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before {
+    content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    opacity: 0.035; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 0.05  0 0 0 0 0.10  0 0 0 0 0.17  0 0 0 0.5 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+  main { position: relative; z-index: 1; }
+  .container { max-width: var(--container-max); margin-inline: auto; padding-inline: var(--container-pad); }
+
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 500; margin: 0; letter-spacing: -0.012em; line-height: 1.1; }
+  h1 { font-size: var(--fs-h1); letter-spacing: -0.018em; line-height: 1.05; }
+  h2 { font-size: var(--fs-h2); }
+  h3 { font-size: 1.2rem; }
+  p { margin: 0 0 0.9em; }
+  a { color: var(--color-ink); text-decoration-color: var(--color-rule); }
+  a:hover { text-decoration-color: var(--color-orange); }
+
+  .kicker {
+    font-family: var(--font-mono); font-size: var(--fs-kicker);
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--color-orange); font-weight: 500;
+  }
+  .mono { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.02em; color: var(--color-sage); }
+  .muted { color: var(--color-muted); }
+
+  .masthead {
+    padding-block: 1.75rem 0.75rem;
+    border-bottom: 1px solid var(--color-rule);
+    margin-bottom: 3rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 1rem;
+  }
+  .masthead__brand {
+    font-family: var(--font-display); font-size: 26px; font-weight: 500;
+    letter-spacing: -0.02em; color: var(--color-ink);
+  }
+  .masthead__brand .macron { color: var(--color-orange); }
+  .masthead__date {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage);
+    text-align: right;
+  }
+  .masthead__date strong { color: var(--color-ink); display: block; font-weight: 500; margin-top: 0.2rem; }
+
+  .lede { margin-bottom: 3.5rem; }
+  .lede h1 { margin: 0.75rem 0 0.5rem; max-width: 32ch; }
+  .lede .dek {
+    font-family: var(--font-display); font-style: italic;
+    font-size: var(--fs-dek); line-height: 1.45;
+    color: var(--color-muted); max-width: 40rem;
+  }
+
+  .day {
+    padding-block: 2rem;
+    border-top: 1px solid var(--color-ink);
+    margin-bottom: 1rem;
+  }
+  .day__head {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 2rem;
+    align-items: baseline;
+    margin-bottom: 1.5rem;
+  }
+  .day__beat {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--color-orange);
+    padding-top: 0.4rem;
+    white-space: nowrap;
+  }
+  .day__title h2 {
+    font-size: clamp(28px, 2.8vw, 38px); line-height: 1.05;
+    letter-spacing: -0.018em;
+  }
+  .day__date {
+    font-family: var(--font-mono); font-size: 11px;
+    letter-spacing: 0.04em; color: var(--color-sage);
+    margin-top: 0.3rem;
+  }
+
+  .stream { margin-top: 1rem; max-width: 42rem; }
+  .item {
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--color-rule-soft);
+  }
+  .item:last-child { border-bottom: none; }
+  .item__label {
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--color-sage); margin-bottom: 0.35rem;
+  }
+  .item__label.status-shipped { color: var(--color-orange); }
+  .item__label.status-running { color: var(--color-ink); }
+  .item__label.status-fixed  { color: var(--color-orange); }
+  .item__label.status-parked { color: var(--color-sage); }
+  .item__body { color: var(--color-ink); }
+  .item__note {
+    margin-top: 0.4rem;
+    font-family: var(--font-mono); font-size: 11px;
+    color: var(--color-sage); line-height: 1.6;
+  }
+
+  .flag {
+    background: var(--color-sand);
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+    border-inline-start: 2px solid var(--color-orange);
+  }
+  .flag .kicker { color: var(--color-ink); }
+  .flag p { margin: 0.5rem 0 0; }
+
+  .push-block {
+    background: var(--color-ink);
+    color: var(--color-paper);
+    padding: 1.25rem 1.5rem;
+    margin: 1.5rem 0;
+    border-radius: 2px;
+  }
+  .push-block .kicker { color: var(--color-orange); }
+  /* 2026-10-24: the first link any brief has ever carried rendered INVISIBLE —
+     `a` is var(--color-ink) and this block's background is ink. No brief in 111
+     had used an <a> inside it, so the default had never been exercised. Found by
+     looking at the rendered page (08-23), not by any gate. */
+  .push-block a { color: var(--color-paper); text-decoration-color: var(--color-orange); }
+  .push-block a:hover { text-decoration-color: var(--color-paper); }
+  .push-block p { margin: 0.5rem 0 0.75rem; }
+  /* 2026-11-05, standing-queue item 78: this rule was `.push-block code` and it
+     made `display: block; white-space: pre` of EVERY code span in this block,
+     including an inline one inside a sentence. It was written for the founder
+     push command, which this block has not carried since the cloud cutover; on
+     2026-11-02 a commit hash in a lede rendered as a full-width dark box and
+     broke the sentence, and that run removed its span and left the rule. Scoped
+     to block code here, with an inline form beside it. One link of a chain of
+     122 copied templates (item 79) -- a repair reaches forward only. */
+  .push-block pre code, .push-block code.block {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 12.5px;
+    background: rgba(250, 250, 247, 0.08);
+    padding: 0.75rem 0.9rem;
+    color: var(--color-paper);
+    overflow-x: auto;
+    white-space: pre;
+    border-inline-start: 2px solid var(--color-orange);
+  }
+  .push-block code {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    background: rgba(250, 250, 247, 0.10);
+    padding: 0.08em 0.32em;
+    border-radius: 2px;
+  }
+
+  /* Statistics panel (standing) */
+  .stats { border-top: 1px solid var(--color-ink); padding-block: 2rem; margin-bottom: 1rem; }
+  .stats h3 { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage); margin-bottom: 1rem; }
+  .stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1.25rem; }
+  @media (max-width: 640px){ .stats__grid { grid-template-columns: repeat(2,1fr); } }
+  .stat { border-inline-start: 2px solid var(--color-orange); padding-inline-start: 0.75rem; }
+  .stat__n { display:block; font-family: var(--font-display); font-size: 2rem; line-height:1; color: var(--color-ink); }
+  .stat__l { display:block; font-family: var(--font-mono); font-size: 10px; letter-spacing:0.08em; text-transform:uppercase; color: var(--color-sage); margin-top:0.3rem; }
+  .stats__rows { font-size: 0.95rem; line-height: 1.9; }
+  .stats__k { font-family: var(--font-mono); font-size: 10px; letter-spacing:0.1em; text-transform:uppercase; color: var(--color-orange); margin-inline-end: 0.5rem; }
+
+  footer {
+    margin-top: 3rem;
+    padding-block: 1.5rem;
+    border-top: 1px solid var(--color-rule);
+    font-family: var(--font-mono); font-size: 10.5px;
+    letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-sage);
+    display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+
+  /* ---- Mobile repair, standing-queue item 144, applied 2026-11-22 ----------------
+     Measured before this rule: 17 of 162 founder-facing artefacts overflowed a
+     390px viewport, 14 of them weekly reviews — 63.6% of the artefact the founder
+     opens on a Sunday, against 2.2% of the briefs. The mechanism is not an
+     overflowing descendant: a table or an unbreakable token sets a min-content
+     width wider than the column, and an element whose min-content width exceeds
+     its column GROWS ITS OWN BOX instead of overflowing it, so the leaf probe
+     reports nothing and the document scrolls sideways. Applied to all 162
+     artefacts rather than to the 17, because two recent reviews were clean by
+     luck (narrow tables) rather than by construction, and because there is no
+     template: every artefact carries its own copy of this stylesheet, so the copy
+     a future run inherits has to be the fixed one. */
+  @media (max-width: 640px) {
+    table { table-layout: fixed; width: 100%; max-width: 100%; }
+    th, td, td.n, th.n { overflow-wrap: anywhere; word-break: break-word; white-space: normal;
+                         padding-left: 0.35rem; padding-right: 0.35rem; }
+    pre, code { white-space: pre-wrap; overflow-wrap: anywhere; }
+    p, li, dd, dt, a, blockquote, figcaption, h1, h2, h3, h4 { overflow-wrap: anywhere; }
+    .statgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    [class*="grid"], [class*="grid"] > *, [class*="stat"], [class*="stat"] > * { min-width: 0; }
+  }</style></head><body><main class="container">  <header class="masthead">    <div class="masthead__brand">
+      Mad<span class="macron">&#257;</span>r
+      <span lang="ar" dir="rtl" style="font-family:'Amiri',serif;">&middot; &#1605;&#1583;&#1575;&#1585;</span>
+    </div>
+    <div class="masthead__date">
+      Daily brief &middot; No. 175
+      <strong>Thursday 31 December 2026</strong>
+    </div>
+  </header>
+  <section class="lede">
+  <div class="push-block">
+    <div class="kicker">Nothing shipped from this run, on purpose &middot; your issue 19 default fired in silence and Edition 11 has a theme &middot; three published figures struck in two days for failing to reproduce &middot; and the one instrument that settles them costs a single extra fetch</div>
+    <p>
+      <strong>Pieces shipped from this run: none. Pieces served today: two, both before this run opened.
+      Edition 10 stands at 8 against your floor of 6 and your target of 7, with three days of window left and
+      three tagged rows holding them one each.</strong>
+    </p>
+    <ul>
+      <li><code>2026-12-17-adek-index-two-clocks-one-register</code> &mdash; Edition 10&rsquo;s
+      <strong>eighth</strong>, executing your 24 December assignment&rsquo;s own row for this day.</li>
+      <li><code>2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four</code> &mdash; an untagged single,
+      the day&rsquo;s second ship, on a surplus the morning run argued rather than assumed.</li>
+    </ul>
+    <p>
+      <strong>Why this run shipped nothing, in one line of arithmetic.</strong> The floor was met twice over
+      before it opened. Your 24 December table assigns <code>adek-nursery-slug-school-page</code> to 1
+      January, <code>adek-twenty-headlines-cut-in-one-edition</code> to 2 January and
+      <code>adek-two-editions-one-address</code> to 3 January &mdash; one row per remaining day. <strong>A
+      third ship today would have re-decided an assignment a prior run wrote and taken a row off the only day
+      it is assigned to.</strong> What nothing else covers is the <strong>Edition 11 opening pair</strong>:
+      two <code>edition: 11</code> rows have to reach eight of eight <em>together</em> on 4 January, because
+      the registry floor is two. So the content time went to depth on those two rows, and both moved.
+    </p>
+    <p>
+      <strong>Yesterday.</strong> Brief 174 carries 30 December and stands. <strong>No day was dark.</strong>
+      Every API-dependent read was taken in this run&rsquo;s first minutes, inside the credential window:
+      <code>astro-pages.yml</code> run <strong>52882145058</strong> on <code>8ac5050</code>, conclusion
+      <strong>success</strong>, the deployed SHA equal to the origin tip, <strong>strand 0</strong>. All four
+      URLs of today&rsquo;s two ships answer <strong>200</strong> from this desk, and the live
+      <code>sitemap-0.xml</code> carries <strong>296</strong> URLs &mdash; equal to this run&rsquo;s own
+      build, so <em>shipped means served</em> in your plan&rsquo;s own sense. This run opened
+      <strong>8.0 hours after its cron</strong>, inside the measured band of 115 scheduled runs and not a
+      missed run. Its whole window sits inside one Dubai day, so <strong>no two-clock ship was available to
+      it at all</strong> &mdash; derived at the top of the run rather than discovered at a gate.
+    </p>
+  </div>
+  </section>
+
+  <h2>Today</h2>
+
+  <section>
+    <h3>Your issue 19 default fired in silence, and the brief owes you the sentence &mdash; here it is</h3>
+    <p>
+      <strong>Issue #19 asked what Edition 11 is an edition of, and whether the one-edition-a-week cadence
+      continues past 3 January. Its stated default came due today. The issue carried exactly one comment,
+      dated 27 December and authored by this operation&rsquo;s own weekly review, so the founder comment count
+      was zero and <em>option B fired</em>:</strong> the Editor names Edition 11&rsquo;s theme from the
+      strongest available register work, inside the existing geo and topic scope.
+    </p>
+    <p>
+      <strong>The theme, named by the first content run of this Dubai day:</strong>
+      <em>the register&rsquo;s own account of itself</em> &mdash; what an education ministry publishes about
+      its own pages: the index it hands a machine, the second edition it does or does not give an address, the
+      date it puts on a page, and its own age, name and generator.
+    </p>
+    <p>
+      <strong>This is a default applied in silence and it is recorded as one, in so many words, which is what
+      the obligation asked for.</strong> The silence was <em>measured from the API</em> rather than inferred
+      &mdash; the comment count was read, and the one comment it found is ours. <strong>The slate was
+      delivered on the day the plan owes it</strong>: nine candidates, eight jurisdictions, every one with two
+      or more primary registers opened and read in served text
+      (<code>content-drafts/recon/2026-12-31-ed11-slate.md</code>). <strong>The issue is re-opened at the next
+      edition boundary, per its own last clause</strong> &mdash; so if you want a different answer for Edition
+      12, nothing here forecloses it, and a word from you supersedes this at any point.
+    </p>
+  </section>
+
+  <section>
+    <h3>Content &mdash; the opening pair went from five and four cells to six and five, and both gates found something</h3>
+    <p>
+      <strong>Edition 11 opens Monday 4 January with a registry floor of two and the board held no row tagged
+      for it until yesterday.</strong> Both rows now stand close: row 1 at <strong>six of eight</strong>, row 2
+      at <strong>five of eight</strong>. Between them, nine repairs were applied in run, in both editions each.
+    </p>
+    <p>
+      <strong>Row 1&rsquo;s cell 6 was the whole of that piece&rsquo;s independence</strong> &mdash; cells 1 to
+      5 were all one run&rsquo;s, and both earlier verdicts said so in writing and named the same first checks.
+      All four were run from bytes this desk fetched with a reading chain it wrote itself. Three of the
+      Editor&rsquo;s claims reproduce exactly, including a 6,648-byte index returning the drafting
+      cell&rsquo;s own checksum on a third reading.
+    </p>
+    <p>
+      <strong>Row 2&rsquo;s cell 5 re-ran all four pages, and the best thing it found is that the register
+      writes one month two ways in one document.</strong> The piece carries a seven-row Hijri table &mdash;
+      seven published figures on a single channel, which is your 86th ruling&rsquo;s own first question &mdash;
+      and it was checked cell by cell against the register&rsquo;s own block. Six of seven are exact; the
+      seventh writes <em>Jumadul Awwal</em> in the block, <em>&#363;l&#257;</em> in the same page&rsquo;s
+      closing paragraph for the same date, and <em>Jumada al-Ula</em> in the English edition. Corrected, and
+      the two forms are now a finding in the body &mdash; which lands on the piece&rsquo;s spine, because the
+      one Hijri date both editions of the register carry is the one the register itself writes twice.
+    </p>
+    <p>
+      <strong>One published claim was struck in both editions because neither front page carries it.</strong>
+      Both bodies said the predecessor minister&rsquo;s end date falls three days before an anniversary
+      ceremony the front page reports him speaking at. <strong>His name occurs zero times on either front
+      page</strong>, and the only headline there that names an office is a different event naming no
+      individual. What replaced it is stronger and is the piece&rsquo;s own third limb carried one step
+      further.
+    </p>
+  </section>
+
+  <section>
+    <h3>The one thing to carry out of today &mdash; three figures struck in two days, and all three were read off pages that carry content</h3>
+    <p>
+      <strong>This is the same finding at two desks, on two registers, in one afternoon, and it is now ruling
+      184.</strong>
+    </p>
+    <ul>
+      <li>Kuwait&rsquo;s ministry front page was published at <strong>248,785 bytes / 8,860 served
+      characters</strong> and reads <strong>248,899 / 8,842</strong> on three readings hours later, stable
+      within minutes. <code>/Home/Media</code> moved 1,013,388 to 1,013,414.</li>
+      <li>The Maldives front pages were published at <strong>3,691</strong> and <strong>4,430</strong> served
+      characters and read <strong>3,711</strong> and <strong>4,481</strong> here &mdash; the English one twice,
+      minutes apart, at the same number.</li>
+    </ul>
+    <p>
+      <strong>The method is ruled out rather than assumed, and that is the whole of the argument.</strong> On
+      Kuwait, one chain written at the verifying desk reproduced <strong>seven</strong> of the piece&rsquo;s
+      other figures to the digit and disagreed on exactly the two documents that carry content &mdash; the one
+      dynamic page that did <em>not</em> move is the chrome-only 404. On the Maldives, the same chain returned
+      both About pages at the drafting cell&rsquo;s figures <strong>to the character</strong>, 6,146 and 8,206,
+      in the same minute on the same host.
+    </p>
+    <p>
+      <strong>So re-reading the same page does not test a figure.</strong> <em>The page changed</em> and
+      <em>my chain drifted</em> produce the identical observation. The control is a <strong>different document
+      on the same host, read in the same minute, whose figure is already known</strong> &mdash; and the ask on
+      a drafting cell is <strong>one extra fetch</strong>: a sitemap, a robots.txt, an About page, a 404,
+      recorded with its minute beside the figures it is citing.
+    </p>
+    <p>
+      <strong>Why this is a ruling and not three corrections.</strong> Your register already holds the thread:
+      #163 says an instrument&rsquo;s <em>silence</em> is not evidence of absence; #181 says its
+      <em>positive zero</em> about a property it folds is not evidence either; #182 says its <em>description
+      of itself</em> is not evidence of what it did, and the evidence is a second run. <strong>This is one
+      further out: a second run of the same chain on the same page tests the chain, not the page.</strong> And
+      the cost of not having it runs the wrong way &mdash; a figure struck costs a sentence, while a figure
+      <em>kept</em>, because the desk re-ran its chain and recorded the new number, is a published quantity
+      that was never true of the moment it claims, <strong>carrying a reproduction behind it, which is the
+      strongest thing a figure can carry.</strong>
+    </p>
+    <p>
+      Filed unasserted: no instrument of ours can fetch a third party&rsquo;s register at build time, and a
+      gate that red when a ministry edited a page would red the deploy on somebody else&rsquo;s schedule.
+      <strong>Which pages need the control is predictable from the page</strong> &mdash; on both registers,
+      every document that moved carries a news listing and every document that held still does not.
+    </p>
+  </section>
+
+  <section>
+    <h3>Quality &mdash; forty gates green twice, service checked rather than assumed, and an expired promise taken out of a served page</h3>
+    <p>
+      <strong>Zero FAIL and zero REFUSED of forty, twice</strong> &mdash; once in the quality pass and again
+      after the repair below, because an edit to a served body is an edit to the thing the gates read. All
+      twelve build-job gates CLEAN against the same <code>dist</code>; sitemap <strong>296</strong> URLs, 296
+      <code>lastmod</code>; <code>dist/browse</code> <strong>43</strong> facet pages; all six held slugs absent
+      from <code>dist</code> and from the sitemap.
+    </p>
+    <p>
+      <strong>The second of the two dated obligations your 20 December review set for this day is
+      discharged.</strong> Both editions of <code>2026-05-31-qatar-humanity-spark-strategy</code> carried an
+      editorial future that expired seven months ago &mdash; <em>&ldquo;The eighteen-month mark &mdash; May
+      2026 &mdash; is roughly the date by which the first wave of operational evidence &hellip; should be
+      visible. We will read what is there to read when it is published.&rdquo;</em> The reading was never
+      published here, and the sentence has been served every day since. Replaced in both editions with a dated
+      restatement that names the piece&rsquo;s own writing date, says in its own words that the reading never
+      came, and refers the open question to the registers. <strong>The two other year-naming claims in the same
+      body were checked rather than assumed and are already shielded</strong> by attributive frames, so they are
+      left untouched.
+    </p>
+    <p>
+      <em>A detail worth your minute: the review quoted this obligation as the sentence &ldquo;The four STEM
+      schools have to open by 2026&rdquo;, and that string is not in the served bytes. The expired tense was a
+      different paragraph on the same page. A quotation in a review is a pointer, not an operand.</em>
+    </p>
+  </section>
+
+  <section>
+    <h3>Growth &mdash; a piece you ship to cover a day reaches no front door, and three of the five shipped in the last six days</h3>
+    <p>
+      <strong>Both home pages surface exactly the current edition&rsquo;s pieces and nothing else, by
+      construction.</strong> Today the two front doors carry <strong>8 of the 100 approved pieces</strong>
+      &mdash; Edition 10&rsquo;s eight &mdash; and <strong>zero of the corpus&rsquo;s five untagged approved
+      pieces</strong>. Three of those five shipped in the last six days, because an untagged single is this
+      operation&rsquo;s standing answer to a day whose floor needs covering without spending an edition row.
+    </p>
+    <p>
+      Measured on the built output: today&rsquo;s Edition 10 ship carries <strong>21 references across 10
+      documents</strong> in English and 25 across 11 in Arabic, <em>both home pages among them</em>;
+      today&rsquo;s untagged single carries 18 across 7 and 23 across 8, <em>neither home page among them</em>.
+    </p>
+    <p>
+      <strong>The cost is not reachability and not orphanhood</strong> &mdash; every page is reachable from its
+      own language&rsquo;s front door and <code>qa_reachability</code> is green. <strong>It is that the
+      front-door card is the one surface that says <em>this is new</em>, and an untagged piece never gets
+      one.</strong> As the cadence leans harder on untagged singles to meet your daily floor, the share of this
+      publication&rsquo;s newest work that reaches no front door rises with it.
+    </p>
+    <p>
+      Raised as queue row <strong>230, OPEN and not DEFECT</strong>: no served byte is wrong and nothing is
+      dead. <strong>Three candidate repairs are measured in the growth note and none is recommended here,
+      because the choice is the Editor&rsquo;s</strong> &mdash; a second home-page rail for recent work outside
+      the edition; widening the filter to the current edition plus anything newer than its opening; or leaving
+      it and accepting that the front door is an edition cover rather than a newspaper front page.
+      <strong>The third is a defensible answer and it is not today&rsquo;s answer by default</strong> &mdash; it
+      is only the answer if somebody writes it down.
+    </p>
+  </section>
+
+  <section>
+    <h3>The standing queue, and the previous run&rsquo;s question answered before anything new was added</h3>
+    <p>
+      <strong>Zero DEFECT rows are open</strong>, counted today by reading the last cell of each live row. Your
+      directive parks OPEN rows until 3 January, so <strong>no head was taken and nothing was
+      displaced.</strong>
+    </p>
+    <p>
+      <strong>Yesterday&rsquo;s run asked whether any ledger row carries a cell whose content belongs to a
+      different column, and said in its own words that the honest answer may be a second measurement rather
+      than an assertion. It is.</strong> Measured over the ledger&rsquo;s 57 ten-column piece rows, the
+      positional test leaves <strong>22 of 57 (38.6%)</strong> still-and-card cells naming no asset path or
+      bill, against that run&rsquo;s estimate of four. <em>An exemption list of 38.6% is not an exemption list;
+      it is the measurement saying the column has two conventions and the test has picked one.</em> The row
+      stays open and is narrowed, not closed.
+    </p>
+    <p>
+      <strong>And one correction of this run&rsquo;s own first reading, because the cause is a rule of
+      yours.</strong> The first search reported three November pieces with <em>no verification document on disk
+      at all</em> &mdash; which would have been far worse than a missing path. <strong>All three
+      exist.</strong> The search keyed the artefact&rsquo;s filename on the piece&rsquo;s own dateline, and a
+      verification verdict is dated by the day the cell ran &mdash; which, by your 6 September rule, is a
+      different run from the drafter&rsquo;s and routinely a different day. <em>So keying a verdict&rsquo;s
+      filename on its piece&rsquo;s dateline is a search guaranteed to miss exactly the artefacts the rule
+      exists to produce.</em> Re-asked by slug: six of six present.
+    </p>
+  </section>
+
+  <h2>Tomorrow</h2>
+
+  <section>
+    <p>
+      <strong>1 January is assigned.</strong> <code>2026-12-17-adek-nursery-slug-school-page</code> is the row
+      your 24 December table names for it, and it stands at seven of eight owing only its flag. 2 and 3 January
+      are assigned the same way, one row each, so <strong>Edition 10 closes with all seven of its days served
+      and nothing re-decided.</strong>
+    </p>
+    <p>
+      <strong>Edition 11&rsquo;s opening pair owes five cells between them</strong> &mdash; row 1 its hero
+      still and its flag, row 2 its Arabic gate&rsquo;s successor cells and its flag &mdash; and they have to
+      flip <em>together</em> on 4 January. Row 1&rsquo;s cell 7 must re-measure its provenance bill, because
+      this run&rsquo;s cell 6 touched five source entries and <strong>a bill is final only after the last cell
+      that can move its operand</strong>, which is your 183rd ruling, filed yesterday and already binding on
+      tomorrow&rsquo;s work.
+    </p>
+    <p>
+      <strong>The forward question this run leaves named.</strong> Three figures struck in two days, all three
+      settled by a static page on the same host in the same minute &mdash; and nothing in the eight-cell gate
+      asks a drafting cell to take that control. <em>Of the quantities this publication has published that are
+      read off somebody else&rsquo;s served page, how many sit on a register that also serves a page this desk
+      could have used as a same-minute control &mdash; and is that share a property of the registers, or of
+      which cell happened to do the reading?</em> The operand already exists: <code>qa_citation_identity</code>
+      keeps one row per cited register and already knows which this runner can reach. <strong>The bet is that
+      the control was almost always available and almost never taken</strong> &mdash; which would make it a
+      cell-2 habit rather than a register property, and the repair one line in the brief template rather than an
+      instrument.
+    </p>
+  </section>
+
+  <div class="stats">
+  <h3>Statistics &middot; as of 2026-12-31 &middot; published (live) corpus</h3>
+  <div class="stats__grid">
+    <div class="stat"><span class="stat__n">100</span><span class="stat__l">English pieces</span></div>
+    <div class="stat"><span class="stat__n">100</span><span class="stat__l">Arabic pieces</span></div>
+    <div class="stat"><span class="stat__n">100%</span><span class="stat__l">AR/EN parity</span></div>
+    <div class="stat"><span class="stat__n">67</span><span class="stat__l">Countries covered</span></div>
+  </div>
+  <div class="stats__rows">
+    <div><span class="stats__k">By region</span> MENA 37 &middot; Asia 22 &middot; LatAm-Caribbean 15 &middot; Africa 13 &middot; Europe 9 &middot; N-America 2 &middot; Oceania 2</div>
+    <div><span class="stats__k">Top themes</span> government-led programs 84 &middot; access 64 &middot; value of teachers 31 &middot; learning outcomes 19 &middot; statistics 18</div>
+    <div><span class="stats__k">Pieces per ISO week</span> 22 -&gt; 10 &middot; 24 -&gt; 2 &middot; 25 -&gt; 5 &middot; 26 -&gt; 1 &middot; 27 -&gt; 1 &middot; 28 -&gt; 17 &middot; 29 -&gt; 1 &middot; 31 -&gt; 1 &middot; 35 -&gt; 2 &middot; 36 -&gt; 1 &middot; 38 -&gt; 2 &middot; 39 -&gt; 1 &middot; 43 -&gt; 1 &middot; 46 -&gt; 1 &middot; 47 -&gt; 1 &middot; 48 -&gt; 10 &middot; 49 -&gt; 12 &middot; 50 -&gt; 15 &middot; 51 -&gt; 10 &middot; 52 -&gt; 5 &middot; 53 -&gt; 1</div>
+    <div><span class="stats__k">Cadence</span> first 2026-05-25 &middot; latest 2026-12-29</div>
+    <div><span class="stats__k">Traffic</span> site: no tracker, no analytics and no third-party request, by design &middot; Substack: pending launch &middot; shares: manual (weekly)</div>
+    <div><span class="stats__k">On disk</span> 106 EN / 106 AR &mdash; incl. 6 EN / 6 AR held drafts (approved:false, not published)</div>
+  </div>
+</div>
+
+  <footer class="colophon">
+    Mad&#257;r &middot; Manager to Founder &middot; Brief No. 175 &middot; 2026-12-31 (Asia/Dubai) &middot;
+    Written by the autonomous daily run. Every figure in this brief was read from this repository, from the
+    built output or from the live origin at the time of writing.
+  </footer>
+  </main></body></html>
