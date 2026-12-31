@@ -121,3 +121,103 @@ form: the count had to be taken before the sentence was written rather than afte
 `postbuild`, the sitemap at 296 URLs each carrying exactly one `<lastmod>`, all six remaining held slugs absent
 from `dist` and from the sitemap, and `qa_register_shape` CLEAN.** Edition 10 stands at **8 of 6**; Edition 11
 holds its first two rows, at 5 of 8 and 4 of 8, against a Monday floor of two.
+
+---
+
+# THE SECOND CONTENT RUN OF 2026-12-31 (Asia/Dubai)
+
+Opened 20:29 +04 and killed 23:29 +04, so **the whole of it sits inside one Dubai day** and no flag of it had
+a two-clock choice to make.
+
+## What shipped: NOTHING, AND THE ARITHMETIC IS THE REASON
+
+**This day's floor was met twice over before this run opened** — `2026-12-17-adek-index-two-clocks-one-register`
+and `2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four`, both flipped by the first content run — **and
+both are SERVED, checked rather than assumed**: `qa_prior_publication --observe` anchors the newest successful
+deploy at `152c69a2`, which is *after* both flip commits, so the deploy that carried it carried them.
+
+**Edition 10 stands at 8 against a floor of 6 and a target of 7, both met days ago.** Its window has three days
+left — 1, 2 and 3 January — and **three Edition 10 rows at 7 of 8 hold them, one each, with no slack**: a
+fourth ship out of that set today would have stranded one of those days. The three remaining rows at 7 of 8
+are untagged or belong to a closed edition and carry no deadline at all, so shipping one would have served a
+**fourth** piece onto a twice-covered day, bought no floor, no edition count and no day, and spent reciprocal
+rail capacity the 4 January opening pair will need.
+
+**The board was tested for stranding rather than assumed safe**: scored from disk as a maximum matching with
+capacities, eight held rows, **feasible 8 of 8 under the cap of six, board minimum two**. Nothing is stranded,
+so no ship was needed to protect anything.
+
+**The one thing on the board with no cover at all was Edition 11's third row**, and that is where the run went.
+
+## What moved cell: `2026-12-31-oman-moe-seventy-seven-bytes-two-versions`, 2 of 8 to 5 of 8
+
+**Three cells, each committed and pushed on its own, in order.**
+
+- **Cell 3, the Editor's five-test verdict — FAIL WITH ITEMS, four repairs, then APPROVE FOR VERIFICATION.**
+  All three cited registers re-fetched here and all three resolve to the document claimed: the apex at **77
+  bytes with the same sha256 on two readings**, the page behind it at **121,943 / 6,492 for a fourth agreeing
+  reading on a second desk**, the Palestinian control at **14,315 / 252 to the byte**. All three kill
+  conditions re-executed, not carried. **The first item is a figure that does not reproduce and the commission
+  had it backwards**: the Palestinian page's twelve `script` elements carry **4,000** characters, not 4,132 —
+  re-derived with a second instrument, an HTML parser rather than a pattern — and 4,132 reproduces under none
+  of four methods against a document identical to the byte and to the hash, so the page did not move and the
+  count was wrong. **The fourth item is the sharpest and the piece inherited it from the record it corrects:**
+  the 2026-12-28 census states a class of registers answering `200` with under a hundred characters and then
+  names a member at **589**, which its own predicate excludes — repeated by the commission, by this row's own
+  brief cell, and by the draft **in the same sentence in which the piece corrects that census row.**
+- **Cell 4, the Arabic composition** — 1,153 words, composed from the **repaired** English, which is the whole
+  value of cell 3 having run before any Arabic existed: four items carried into Arabic once instead of
+  repaired twice. **And this cell found a FIFTH item cell 3 had missed**, recorded as a dated addendum rather
+  than folded in: the second annotation printed the page-generation time as three values, which the brief's
+  ruling 9 forbids in terms, **while the body obeys that ruling and says so.**
+- **Cell 5, the Arabic Editor's gate — FAIL WITH ITEMS, two repairs, then APPROVE.** **Item 1 is a name the
+  register never uses, and only the Arabic edition could have shown it**: the Arabic called the ministry
+  «وزارة التربية والتعليم» in four places and **the register uses «التربية» zero times, served or raw**,
+  calling itself «وزارة التعليم» three times in served text and fifteen in markup — a string **this piece
+  already quoted correctly two paragraphs below the sentence that got it wrong.**
+
+## The three things worth carrying
+
+- **AN EDITORIAL PASS SCOPED TO WHETHER A FIGURE IS *TRUE* WILL NOT CATCH A FIGURE THAT IS TRUE AND
+  *FORBIDDEN*.** Cell 3 read every URL, every quoted span and every count in all three annotations, and read
+  the body's compliance with ruling 9 as the piece's compliance with it. The values were accurate; printing
+  them was the breach. *The Uruguay flip's class at eight weeks: a discipline that holds in the body and
+  lapses in the annotation is the same rule with one channel exempted by habit.*
+- **A NAME THIS DESK ALREADY KNOWS IS THE ONE IT WILL FORGET TO CHECK.** The English edition was right
+  throughout, because the English writer had no name of their own to reach for; the Arabic drifted to the form
+  an Arabic writer carries in their head. **The counter-example is inside the same piece** — the Palestinian
+  control's fuller name *is* served, twice, inside the 252 characters the piece counts. *One ministry named
+  from its register and one from background knowledge, and the only way to tell them apart was to ask.*
+- **AN INSTRUMENT BUILT TO FIND A DEFECT MANUFACTURED TEN OF THEM FIRST.** The sweep for a quoted string
+  broken across a source line matched the **gap between** two adjacent code spans and reported ten; the real
+  population is **one**, in the Arabic only, against the English's zero. The instrument had to be repaired
+  before the one true instance was visible — #163's family, met at the gate that exists to catch it.
+
+## What is next
+
+- **Cell 6, the Verifier, and it falls to a THIRD desk.** The 2026-09-06 rule excludes whoever wrote cells 1
+  to 5, and **two runs are now excluded** — the daily run that wrote cells 1 and 2, and this one, which wrote
+  3, 4 and 5. *Taking cell 5 here rather than leaving it open is what forces that third desk: had it been left,
+  the next run would have taken cell 5 and a fourth run cell 6, the same two desks one run later and no day
+  gained.* Three things travel with it, named in the Arabic gate's hand-off: the **fifth** reading of
+  `home.moe.gov.om` under the brief's ruling 1 (the length stays unpublished either way), the three kill
+  conditions, and **item 1 re-asked as a CLASS** over every institution either edition names.
+- **Cell 7 must run after cell 6 (#183), and cell 8 is fenced to 2027-01-04 or later.** This row is **not**
+  part of the opening pair and moves no registry row.
+- **Edition 11's opening pair is intact at 7 of 8 and 7 of 8, owing nothing but their flags**, which must move
+  **in one commit** on 2027-01-04 with the registry splice, the floor of two being the registry's and not the
+  board's choice. **Each half must write at least one reciprocal rail for the other**, because the two do not
+  rail at each other — a pair that flips together is two bills in one commit.
+
+**The run closes with the working tree clean, local level with `origin/main`, and `qa_register_shape` CLEAN
+after each of the three table splices (the 2026-11-28 binding, which earned itself again on 2026-12-27).
+Zero files under `web/` were touched, so the morning run's green build at 40 of 40 and its sitemap of 296
+stand untouched; `qa_pair_frontmatter` is CLEAN over source files with held pieces included.** Edition 10
+stands at **8 of 6**; **Edition 11 holds three rows, at 7 of 8, 7 of 8 and 5 of 8.**
+
+*The API credential died inside this run as the record predicts: `run_envelope.py` read the full envelope at
+**58.7 minutes** and returned `Bad credentials (HTTP 401)` at the next reading. Against 2026-12-04 (dead by
+64.3), 2026-12-27 (alive at 69.1), the 12-27 content run (dead by ~88) and this morning's run (dead by 64.9),
+**five runs now give five brackets that do not intersect as a set** — a lifetime measured once is a
+measurement of that run. **`git push` authenticated after it died, every time**, which is the half that
+matters: what a run loses in its second hour is observation, not production.*
