@@ -1,6 +1,6 @@
 # Manager status — 2026-12-31 (Asia/Dubai), daily run
 
-**Shipped from this run: nothing, on purpose.** The day's floor was met twice over before the run opened
+**Shipped from this run: nothing, on purpose. Cells closed: five, across three rows.** The day's floor was met twice over before the run opened
 (Edition 10's eighth, executing the 12-24 assignment's own row for this day, plus an untagged single), and
 the 12-24 table assigns each of the window's three remaining days to a named row. A third ship would have
 re-decided a prior run's assignment and taken a row off the only day it has.
@@ -26,6 +26,10 @@ went from 5 of 8 and 4 of 8 to **7 of 8 and 5 of 8**, three cells closed.
   `content-drafts/briefs/2026-12-31-oman-moe-seventy-seven-bytes-two-versions-brief.md`.
   **#184 fired at that register on its own filing day**, and the slate was amended in place because two of
   its five figures do not reproduce.
+- Row 3 cell 2, the **EN draft**, 1,372 words, all three kill conditions executed and passed. Its fourth
+  source entry was written and then **deleted** — it cited our own record, which would have entered both
+  archive gates as a register owing an archive row for a document we serve ourselves. *A correction of our
+  own record belongs in the body, which the brief's own ruling 3 had already said.*
 
 **Quality.** Build exit 0 twice, **zero FAIL and zero REFUSED of forty** both times, twelve build-job gates
 CLEAN, sitemap 296, browse 43, zero held-slug leaks, `qa_register_shape` CLEAN. **Service checked, not
