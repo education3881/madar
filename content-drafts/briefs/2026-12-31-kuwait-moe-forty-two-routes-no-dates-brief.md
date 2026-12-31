@@ -103,10 +103,16 @@ every page and it is the same date for every page.* **Neither tells a reader whe
    a bare "forty-three"**, and the comment is named as the cause wherever the two numbers appear together.
    (#57 and the 2026-12-25 Sierra Leone precedent, where the element count and the string count happened to
    agree and the annotation had to say so.)
-2. **No intent is inferred from a comment.** Why the organisational chart was commented out rather than
-   deleted is **not knowable from this register**, and the piece does not guess. It reports that the entry is
-   inside a comment, that its `changefreq` and `priority` are still beside it, and that the address answers
-   404.
+2. **No intent is inferred from a comment. AMENDED AT CELL 2, BY THE REGISTER, AND THE AMENDMENT IS THE
+   PIECE'S BEST SENTENCE.** This ruling said why the chart was commented out is *not knowable from this
+   register*. **It is: the file groups its forty-two entries under twelve commented section headings and the
+   fourth reads `Diagram (temporarily hidden)`.** So the register answers the question, in its own word, and
+   the ruling becomes the narrower and stronger one — **quote *temporarily* as the register's word, do not
+   test it and do not adopt it**, and report beside it that the address answers 404 on the day of the reading.
+   *The brief was written from a reading of the file's `<url>` elements and the section headings are comments,
+   which an element-aware parse discards exactly as it discards the forty-third address. The instrument that
+   found the comment hiding an address was itself blind to the comments that explain it — #163 inside one
+   document, and the reason cell 2 re-read the raw bytes rather than the parse.*
 3. **No claim about search engines.** What any crawler did with `robots.txt` or with a commented entry is out
    of reach from here and out of scope.
 4. **The 404s are not called broken pages.** They are addresses the index declares and the server refuses,
