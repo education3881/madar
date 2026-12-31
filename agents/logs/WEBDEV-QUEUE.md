@@ -59,6 +59,48 @@ the founder directive until 2027-01-03. Nothing was displaced. *The 12-20 review
 bucket key is not machine-readable after 184 rows holds and was re-confirmed here: the key is written as
 prose in the older tables and as a `Bucket:` line in the newer sections, so it is read and not parsed.*
 
+## The daily record for 2026-12-31 (daily run) — ONE ROW RAISED, zero DEFECT rows open, and item 228's own first question ANSWERED by measurement
+
+**ZERO DEFECT ROWS ARE OPEN**, counted today by reading the last cell of each live row rather than carried
+from the 12-27 review or the runs after it. Under #116 the head would be the oldest OPEN row, and the founder
+directive parks OPEN rows until 2027-01-03, so **the head was NOT TAKEN and nothing was displaced.**
+
+**ITEM 228's FIRST JOB IS DONE, BY THE RUN AFTER THE ONE THAT RAISED IT, AND THE ANSWER IS THE ONE THAT ROW
+PREDICTED.** That row says *the owner's first job is to decide whether this is an assertion or a second
+measurement (#93), and the honest answer may be the second*, and prices the exemption list at **four rows out
+of sixty, 6.7%**. Measured today over the ledger's **57** ten-column piece rows — the rows are the population
+(#57), and sixty was the table's line count rather than its rows — the positional test leaves **22 of 57
+cell-7 cells (38.6%)** naming no asset path and no bill, and **6 of 57** Verifier cells naming no verdict
+artefact. **So it is a second measurement and not an assertion, and the estimate was off by eighteen.** *An
+exemption list of 38.6% is not an exemption list; it is the measurement saying the column has two conventions
+and the test has picked one.* The row stays **OPEN** and is **narrowed, not closed**: what is left for [AE] is
+the second measurement, not a gate.
+
+**And one correction of this run's own first reading, recorded because the cause is a rule of this
+operation.** The first search reported that three of the six Verifier rows — `qatar-pisa-2025-two-of-three`,
+`uae-pisa-2025-all-three-lists`, `saudi-pisa-2025-two-clocks-disagree` — have **no `-verification.md` on disk
+at all**, which would have been a far worse finding than a missing path: a ledger cell as the only record of a
+cell 6 that the 2026-09-06 rule says must produce a filed document. **All three exist**, dated 11-27, 11-28
+and 11-28 against piece datelines of 11-26, 11-26 and 11-27. The search keyed the artefact's filename on the
+**piece's** dateline, and *a cell-6 verdict is dated by the day the cell ran, which by that same 2026-09-06
+rule is a different run from the drafter's and routinely a different day — so keying a verdict's filename on
+its piece's dateline is a search guaranteed to miss exactly the artefacts the rule exists to produce.*
+Re-asked by slug: **6 of 6 present.**
+
+### ITEM 230 RAISED — an untagged approved piece reaches no front door in either edition, and three of the five in the corpus shipped in the last six days
+
+| # | Item | Owner | Raised | How it was found | Cost of leaving it |
+|---|---|---|---|---|---|
+| 230 | **Both home pages surface exactly the current edition's pieces and nothing else, by construction.** `web/src/pages/index.astro:50-56` and `web/src/pages/ar/index.astro:72-75` both filter `sorted.filter((p) => p.data.edition === currentEdition.number)`, so today the two front doors carry **8 of the 100 approved pieces — Edition 10's eight — and zero of the corpus's five untagged approved pieces.** The five are `2026-10-23-bahrain-bqa-five-cycles`, `2026-11-12-england-ofsted-exempt-cohort`, `2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four`, `2026-12-26-kuwait-pirls-two-school-counts`, `2026-12-27-maldives-moe-two-founding-years` — **three of them shipped in the last six days**, because an untagged single is this operation's standing answer to a day whose floor needs covering without spending an edition row. Measured on the built output with item 213's substring correction (`/madar/articles/<slug>/` is a substring of `/madar/ar/articles/<slug>/`): today's Edition 10 ship carries **21 refs across 10 documents (EN)** and **25 / 11 (AR)**, both home pages among them; today's untagged single carries **18 / 7** and **23 / 8**, **neither home page among them.** Inbound documents on the EN side: the five untagged at **7, 10, 10, 13, 17** (median 10) against 95 tagged at median **12**, range 8–25. | **[WD]** — the two index templates, plus whatever the Editor decides the front door owes | **2026-12-31** | By the daily run's growth function, counting inbound paths for the day's two ships side by side and finding one of them absent from both home pages. `agents/growth/2026-12-31-an-untagged-single-reaches-no-front-door.md` | **A piece the operation shipped to cover a day is invisible on the page a reader arrives at, on the day it ships and every day after.** The cost is not reachability and not orphanhood — `qa_reachability` is green, every page is reachable from its own language's front door through browse and rails — it is that **the front-door card is the one surface that says *this is new*, and an untagged piece never gets one.** As the cadence leans harder on untagged singles to meet the daily floor, the share of this publication's newest work that reaches no front door rises with it. **Bucket: OPEN** — no served byte is wrong, no link is dead, nothing is orphaned; the defect is an absence, and the fix is an editorial decision about what the front door is for before it is a template change. |
+
+**Three candidate repairs are measured in the growth note and none is recommended here**, because the choice
+is the Editor's and not the Web Developer's: a second rail on the home page for *recent work outside the
+edition*; widening the filter to *the current edition plus any approved piece newer than its opening*; or
+leaving it and accepting that the front door is an edition cover rather than a newspaper front page. **The
+third is a defensible answer and it is not today's answer by default** — it is only the answer if somebody
+writes it down. *The 2026-12-30 row above found an absence that a comment had called an interim for 136 days;
+this one is an absence nothing has ever called anything.*
+
 ## The daily record for 2026-12-30 (daily run) — ONE ROW RAISED out of a defect found and repaired in the same run, and zero DEFECT rows open
 
 **ZERO DEFECT ROWS ARE OPEN, counted today by reading the last cell of each live row rather than carried**
