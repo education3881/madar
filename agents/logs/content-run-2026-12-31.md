@@ -28,7 +28,7 @@ of `origin/main`, **strand 0**.
 | row | from | to | cells closed in this run |
 |---|---|---|---|
 | `2026-12-31-kuwait-moe-forty-two-routes-no-dates` | nothing | **5 of 8** | 1 brief, 2 EN draft, 3 Editor verdict, 4 Arabic composition, 5 Arabic gate |
-| `2026-12-31-maldives-moe-ninety-four-years-seven-names` | nothing | **3 of 8** | 1 brief, 2 EN draft, 3 Editor verdict |
+| `2026-12-31-maldives-moe-ninety-four-years-seven-names` | nothing | **4 of 8** | 1 brief, 2 EN draft, 3 Editor verdict, 4 Arabic composition |
 
 **Both are `edition: 11` and both were commissioned in this run against a floor the board could not otherwise
 meet**: Edition 11 opens Monday 2027-01-04, its registry row needs **two** approved pieces in one commit
@@ -45,9 +45,17 @@ carries exactly one comment and it is this operation's own weekly review, so the
 
 ## What is next
 
-1. **Row 2 owes five cells and row 1 owes three, across 01-01 to 01-03**, and **cell 6 of each is owed to a
+1. **Row 2 owes four cells and row 1 owes three, across 01-01 to 01-03**, and **cell 6 of each is owed to a
    run that is none of cells 1–5's** (2026-09-06). Row 1's cells 1 to 5 are all this run's, so **cell 6 is the
    only independence that piece is guaranteed**, and both its verdicts say so in writing.
+   **ROW 2 WAS STOPPED AT 4 OF 8 BY JUDGMENT RATHER THAN BY TIME, AND THE JUDGMENT IS THE ONE THING IN THIS
+   LIST THAT IS NOT ARITHMETIC.** Its cell 5 was reachable with an hour of envelope left — the Lebanon row ran
+   commission to Arabic gate in a single run and this edition's own row 1 did it today. Taking it would have
+   left **BOTH** halves of an opening pair with cell 6 as their only independent cell, which is a cost this
+   operation's doctrine avoids whenever it is not forced. **Row 1's deficit was forced** (its cell 5 is the
+   gate that clears the Arabic flip costs and the row has to be ready first); row 2's would have been bought
+   for reach it does not need, with three days and six runs to spend on four cells. *Stopping a row one cell
+   short is how the next desk gets something to be independent about.*
 2. **Cell 6 of row 2 owes the brief's ruling 7 and no cell of this run could discharge it**: a second reading
    of both *About Us* pages **on a different date**.
 3. **Neither row may flip before 2027-01-04**, and then only together, as the opening pair.
@@ -97,7 +105,19 @@ form: the count had to be taken before the sentence was written rather than afte
   content run (dead by ~88), **four runs now give four brackets that do not intersect as a set.** The practice
   is unchanged and better justified: front-load the API reads. `git` kept authenticating throughout — every
   commit of this run pushed after the credential died.
+- **Three quotation defects of one class were caught in this desk's own fresh Arabic at row 2's cell 4** —
+  guillemets around text no register wrote, six uses of an Arabic page label the register heads in English and
+  one Arabic rendering of a term the register itself glosses. *The 2026-12-02 GCC gate found five of this class
+  in fresh Arabic; this time the composing cell caught them, which is where the composer can see them.*
 - **`qa_ar_language` is free for both new rows**, checked at the Arabic gate rather than discovered at cell 8:
   `i18n-geo.ts` already holds `Kuwait` (line 64), `Maldives` (line 123) and all **three** distinct themes the two pieces carry between them — `government-led programs`, `statistics` and `language and heritage preservation` — each checked by reading the line rather than by remembering it, and the count corrected from *four* to three before this log was committed, the two rows carrying two themes each with one in common. *The 2026-12-02
   Iraq flip red that gate on a theme the corpus had used once, and it is invisible to every cell before cell 8
   because nothing before cell 8 builds the Arabic page.*
+
+---
+
+**The run closes with the working tree clean, local level with `origin/main`, 100 approved and 6 held,
+`npm run build` exit 0 at zero FAIL and zero REFUSED of forty with all twelve build-job gates reached through
+`postbuild`, the sitemap at 296 URLs each carrying exactly one `<lastmod>`, all six remaining held slugs absent
+from `dist` and from the sitemap, and `qa_register_shape` CLEAN.** Edition 10 stands at **8 of 6**; Edition 11
+holds its first two rows, at 5 of 8 and 4 of 8, against a Monday floor of two.
