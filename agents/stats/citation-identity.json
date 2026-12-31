@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-30",
+ "observed": "2026-12-31",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -4819,11 +4819,11 @@
     "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-28-mongolia-pisa-2025-second-cycle:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "cyrillic:2381",
+   "written_in": "cyrillic:3236",
    "forms_read": [
     "title"
    ],
@@ -6923,9 +6923,10 @@
    "url": "https://mbsse.gov.sl/",
    "pieces": [
     "2026-12-12-sierra-leone-eight-counters-no-year:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
     "2026-12-12-sierra-leone-eight-counters-no-year:ar"
    ],
-   "observed": "2026-12-27",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -7066,6 +7067,10 @@
     {
      "token": "1,400 characters",
      "verdict": "absent"
+    },
+    {
+     "token": "/directorate-of-inspectorate/",
+     "verdict": "absent"
     }
    ],
    "state": "partial"
@@ -7120,9 +7125,10 @@
   {
    "url": "https://mbsse.gov.sl/npse-analysis/",
    "pieces": [
-    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en"
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:en",
+    "2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four:ar"
    ],
-   "observed": "2026-12-27",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -7187,6 +7193,11 @@
     {
      "token": "Examinations Council",
      "verdict": "absent"
+    },
+    {
+     "token": "منقولةٌ في المتنِ عن نصِّها المخدومِ بلفظِها وتمامِها",
+     "verdict": "script-mismatch",
+     "token_script": "arabic"
     }
    ],
    "state": "partial"
@@ -7434,87 +7445,11 @@
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
    ],
-   "observed": "2026-11-30",
-   "status": 200,
-   "note": "",
-   "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:3538",
-   "forms_read": [
-    "h1",
-    "headline",
-    "og:title",
-    "title"
-   ],
-   "tokens": [
-    {
-     "token": "Givi Mikanadze Speaks About Georgia's Progress and Results at the International Regional Presentation of PISA 2025 Resul",
-     "verdict": "found",
-     "form": "h1",
-     "forms": [
-      "h1",
-      "title",
-      "og:title",
-      "headline"
-     ],
-     "h1_served": true,
-     "standing": "evidence"
-    },
-    {
-     "token": "I would like to congratulate the whole of society and the academic community on Georgia's achievements",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "Our country has improved its scores in all core areas and has achieved its best results of the past decade in mathematic",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "Achievements like these at international level are, of course, very important and welcome, but our country's results sti",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "education ministers from 31 countries of Central, Eastern and Northern Europe, as well as Asia",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "2026-11-29-brunei-pisa-2025-paragraph-only-in-malay",
-     "verdict": "absent"
-    },
-    {
-     "token": "Givi Mikanadze, Minister of Education, Science and Youth of Georgia",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
-    },
-    {
-     "token": "على رأس وزارة التعليم والعلوم والشباب",
-     "verdict": "script-mismatch",
-     "token_script": "arabic"
-    },
-    {
-     "token": "على رأس المركز",
-     "verdict": "script-mismatch",
-     "token_script": "arabic"
-    }
-   ],
-   "state": "partial"
+   "observed": "2026-12-31",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
   },
   {
    "url": "https://mesy.gov.ge/ka/siakhleebi/8087",
@@ -7522,40 +7457,11 @@
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:en",
     "2026-11-30-georgia-pisa-2025-rank-not-in-the-chapter:ar"
    ],
-   "observed": "2026-11-30",
-   "status": 200,
-   "note": "",
-   "ctype": "text/html;charset=utf-8",
-   "written_in": "too-short:121",
-   "forms_read": [
-    "h1",
-    "headline",
-    "og:title",
-    "title"
-   ],
-   "tokens": [
-    {
-     "token": "givi mikanadzem bratislavashi PISA 2025-is kvlevis shedegebis saertashoriso regionul prezentatsiaze saqartvelos progress",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
-    },
-    {
-     "token": "8 seqtemberi, 2026",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
-    },
-    {
-     "token": "302 with no body",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
-    },
-    {
-     "token": "8 სექტემბერი, 2026",
-     "verdict": "script-mismatch",
-     "token_script": "latin"
-    }
-   ],
-   "state": "script-mismatch"
+   "observed": "2026-12-31",
+   "status": 403,
+   "note": "HTTPError",
+   "ctype": "",
+   "state": "walled"
   },
   {
    "url": "https://moe.gov.bh/ar/international-assessments",
@@ -7892,6 +7798,29 @@
     }
    ],
    "state": "partial"
+  },
+  {
+   "url": "https://moe.gov.bh/sitemap.xml",
+   "pieces": [
+    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en"
+   ],
+   "observed": "2026-12-31",
+   "status": 200,
+   "note": "",
+   "ctype": "text/xml",
+   "written_in": "latin:14702",
+   "forms_read": [],
+   "tokens": [
+    {
+     "token": "elements and carries 148",
+     "verdict": "absent"
+    },
+    {
+     "token": "elements - one for every address - AND ALL 148 CARRY THE SAME VALUE",
+     "verdict": "absent"
+    }
+   ],
+   "state": "absent"
   },
   {
    "url": "https://moe.gov.sa/ar",
@@ -8620,11 +8549,11 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:10217",
+   "written_in": "latin:10300",
    "forms_read": [
     "h1",
     "headline",
@@ -8661,11 +8590,11 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:6503",
+   "written_in": "latin:6592",
    "forms_read": [
     "h1",
     "headline",
@@ -8692,11 +8621,11 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:8255",
+   "written_in": "latin:8340",
    "forms_read": [
     "h1",
     "headline",
@@ -8732,11 +8661,11 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:7615",
+   "written_in": "latin:7696",
    "forms_read": [
     "h1",
     "headline",
@@ -8772,11 +8701,11 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:9900",
+   "written_in": "latin:9985",
    "forms_read": [
     "h1",
     "headline",
@@ -8812,11 +8741,11 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:5214",
+   "written_in": "latin:5302",
    "forms_read": [
     "h1",
     "headline",
@@ -8852,11 +8781,11 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:9339",
+   "written_in": "latin:9422",
    "forms_read": [
     "h1",
     "headline",
@@ -8892,11 +8821,11 @@
     "2026-07-04-kenya-cbe-grade10-pathways:en",
     "2026-07-04-kenya-cbe-grade10-pathways:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:6241",
+   "written_in": "latin:6324",
    "forms_read": [
     "h1",
     "headline",
@@ -8932,7 +8861,7 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -9208,33 +9137,25 @@
     "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:1668",
+   "written_in": "latin:1792",
    "forms_read": [
     "title"
    ],
    "tokens": [
     {
      "token": "aproximadamente 6.500 estudiantes uruguayos de 15 años de educación media",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
+     "verdict": "absent"
     },
     {
      "token": "aproximadamente",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": false,
-     "standing": "running-text"
+     "verdict": "absent"
     }
    ],
-   "state": "confirmed"
+   "state": "absent"
   },
   {
    "url": "https://pisa.anep.edu.uy/Informes_nacionales",
@@ -9242,11 +9163,11 @@
     "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:1287",
+   "written_in": "latin:1527",
    "forms_read": [
     "h1",
     "slug",
@@ -9255,11 +9176,7 @@
    "tokens": [
     {
      "token": "Volumen 2 Equidad y desigualdad educativa",
-     "verdict": "found",
-     "form": "body",
-     "forms": [],
-     "h1_served": true,
-     "standing": "running-text"
+     "verdict": "absent"
     },
     {
      "token": "Volumen 4 Logros en ciencias",
@@ -9278,7 +9195,7 @@
      "standing": "running-text"
     }
    ],
-   "state": "confirmed"
+   "state": "partial"
   },
   {
    "url": "https://pisa.anep.edu.uy/equipo",
@@ -9286,7 +9203,7 @@
     "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -9313,7 +9230,7 @@
     "2026-11-28-uruguay-pisa-2025-own-account:en",
     "2026-11-28-uruguay-pisa-2025-own-account:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",
@@ -10643,10 +10560,9 @@
   {
    "url": "https://web.archive.org/web/20261212093722id_/https://www.scad.gov.ae/education",
    "pieces": [
-    "2026-12-29-scad-ten-indicators-nine-changed:en",
-    "2026-12-29-scad-ten-indicators-nine-changed:ar"
+    "2026-12-29-scad-ten-indicators-nine-changed:en"
    ],
-   "observed": "2026-12-29",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
@@ -10696,15 +10612,6 @@
      "forms": [],
      "h1_served": true,
      "standing": "running-text"
-    },
-    {
-     "token": "Reference period: 2026",
-     "verdict": "absent"
-    },
-    {
-     "token": "المدارس حسب المنطقة والقطاع - سنوي",
-     "verdict": "script-mismatch",
-     "token_script": "arabic"
     }
    ],
    "state": "partial"
@@ -10797,7 +10704,7 @@
     "2026-07-16-australia-naplan-reset:en",
     "2026-07-16-australia-naplan-reset:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "application/pdf",
@@ -13572,17 +13479,47 @@
   {
    "url": "https://www.adek.gov.ae/sitemap.xml",
    "pieces": [
+    "2026-12-17-adek-index-two-clocks-one-register:en",
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar",
     "2026-12-16-adek-five-test-pages:ar",
+    "2026-12-17-adek-index-two-clocks-one-register:ar",
     "2026-12-20-adek-eleven-nurseries-seven-names:ar"
    ],
-   "observed": "2026-12-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "application/xml; charset=utf-8",
    "written_in": "latin:132970",
    "forms_read": [],
    "tokens": [
+    {
+     "token": "with 170 paths declared in both languages and one",
+     "verdict": "absent"
+    },
+    {
+     "token": "/Education-System/Higher-Education",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "/Education-System",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "/Media-Centre/News",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
     {
      "token": "تسمّي 343 عنوانًا متمايزًا، ولا مُدخلَ فيها بلا",
      "verdict": "script-mismatch",
@@ -13644,6 +13581,30 @@
     },
     {
      "token": "NurseriesTest/Nurseries-About",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "/Media-Centre/Public-Holidays",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Education-System",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": false,
+     "standing": "running-text"
+    },
+    {
+     "token": "Programmes-and-Initiatives",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -16409,7 +16370,7 @@
     "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-28-mongolia-pisa-2025-second-cycle:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 404,
    "note": "HTTPError",
    "ctype": "",
@@ -16421,7 +16382,7 @@
     "2026-11-28-mongolia-pisa-2025-second-cycle:en",
     "2026-11-28-mongolia-pisa-2025-second-cycle:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 404,
    "note": "HTTPError",
    "ctype": "",
@@ -18804,11 +18765,11 @@
     "2026-06-25-brazil-crianca-alfabetizada:en",
     "2026-06-25-brazil-crianca-alfabetizada:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2026-12-31",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:20438",
+   "written_in": "latin:21052",
    "forms_read": [
     "h1",
     "headline",
@@ -22022,7 +21983,9 @@
    "url": "https://www.moe.edu.kw/",
    "pieces": [
     "2026-12-26-kuwait-pirls-two-school-counts:en",
-    "2026-12-26-kuwait-pirls-two-school-counts:ar"
+    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en",
+    "2026-12-26-kuwait-pirls-two-school-counts:ar",
+    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:ar"
    ],
    "observed": "2026-12-26",
    "status": 200,
@@ -22291,6 +22254,18 @@
    "state": "dead"
   },
   {
+   "url": "https://www.moe.edu.kw/Pages/elibrary",
+   "pieces": [
+    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en",
+    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:ar"
+   ],
+   "observed": "2026-12-31",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
+  },
+  {
    "url": "https://www.moe.edu.kw/Pages/pirls",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
@@ -22411,6 +22386,7 @@
    "url": "https://www.moe.edu.kw/robots.txt",
    "pieces": [
     "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en",
     "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-26",
@@ -22459,6 +22435,7 @@
    "url": "https://www.moe.edu.kw/sitemap.xml",
    "pieces": [
     "2026-12-26-kuwait-pirls-two-school-counts:en",
+    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en",
     "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-26",

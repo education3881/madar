@@ -14656,7 +14656,98 @@
       "provenance": "MEASURED AT THIS DESK 2026-12-30 (Asia/Dubai) - the largest binary length in bytes among the same sixteen documents. Same cause as the lower bound above; the pair is printed in the annotation as the range of the sample and in no body, because no sentence of either edition rests on either number.",
       "lang_seen": "en",
       "annotation": "MoE Saudi Arabia - BOTH home pages, the robots file, the sitemap and a THIRD SAMPLE of sixteen declared addresses, all re-read at a SECOND DESK on 2026-12-30 at the VERIFICATION CELL"
-    }
+    },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "23",
+       "provenance": "NOT A FIGURE ABOUT EDUCATION - a LINE NUMBER in a 26-line text file, read at this desk 2026-12-31 (Asia/Dubai) by printing all twenty-six lines of 'https://www.moe.edu.kw/robots.txt' in order and counting from one. The 'Sitemap:' directive is on line 23 and the comment above it on line 22. The body prints the directive and names it as fourth from the bottom rather than by its line number.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - '/robots.txt', cited for its Allow line and for its Sitemap directive"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "22",
+       "provenance": "NOT A FIGURE ABOUT EDUCATION - the LINE NUMBER of the comment '# Sitemap location' in the same 26-line file, from the same reading as the row above. Same cause, same minute, same document.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - '/robots.txt', cited for its Allow line and for its Sitemap directive"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "175",
+       "provenance": "NOT A QUANTITY AT ALL - this publication's OWN RULING NUMBER, '#175', cited in the annotation because the gate that struck a false absence from this piece did so on #175's grounds. It is a pointer to 'agents/guidebook/INDEX.md' section 3 and not a measurement of anything.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - '/robots.txt', cited for its Allow line and for its Sitemap directive"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "17",
+       "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) and RE-MEASURED AT CELL 6 BY A SECOND DESK - the number of the index's forty-two entries whose 'changefreq' element reads 'yearly', counted on the parsed elements with the sitemap namespace pinned, not by string search. Its three siblings - monthly 14, weekly 8, daily 3 - are printed in both bodies and this one is not, which is why it owes a row rather than being wrong.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "10",
+       "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) - the number of the index's forty-two entries whose 'priority' element reads 0.5, from the same parse as the row above. The same two characters also occur inside the Bahraini index's single '<lastmod>' value, '2025-10-07T14:02:11+00:00', as the month; both readings are of served bytes and neither is a figure about education.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "0.9",
+       "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' VALUE the register itself assigns, read as a decimal by the digit boundary of #114. Two of the forty-two entries carry it. The register's own vocabulary, quoted rather than computed.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "0.8",
+       "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' value the register assigns, carried by six of the forty-two entries. Same cause as the row above.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "0.6",
+       "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' value the register assigns, carried by eight of the forty-two entries. Same cause as the row above.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "0.4",
+       "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' value the register assigns, carried by seven of the forty-two entries. Same cause as the row above.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "25,551",
+       "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) - the binary length in bytes of 'https://moe.gov.bh/sitemap.xml' as served to this runner after one redirect from the 'www' host. A measurement this desk made of somebody else's served bytes, not a figure the Bahraini register prints. It was first measured by this publication on 2026-12-29 across seven MENA indices and REPRODUCED here two days later at the same count, which is the only reason it can be cited at all.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Bahrain - 'sitemap.xml', cited ONLY as the control that makes this piece's sentence about dates a comparison"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "1,013,388",
+       "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) by the DRAFTING cell - the binary length in bytes of 'https://www.moe.edu.kw/Home/Media' at that hour. THE FIGURE IS NOT PUBLISHED AS A MEASUREMENT IN EITHER BODY AND THE ANNOTATION SAYS SO: cell 6, a second desk hours later on the same Dubai day, read 1,013,414. The pair is cited to show that the page moved, not to state its size, and no cause is inferred and neither reading is preferred - ruling #184.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - the ministry's front page and '/Home/Media', read in served text"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "1,013,414",
+       "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) at CELL 6 by a second desk, hours after the row above - the binary length in bytes of the same '/Home/Media' document, with a reading chain written independently that reproduced seven of this piece's other figures to the digit. Same cause as the row above and the other half of the same pair.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - the ministry's front page and '/Home/Media', read in served text"
+   },
+{
+       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+       "token": "0600",
+       "provenance": "NOT A QUANTITY AT ALL - the four hexadecimal digits of the UNICODE CODE POINT 'U+0600', the start of the Arabic block, named in the Arabic annotation to state the range over which the index's zero Arabic characters were counted. The digit boundary of #114 reads it as a decimal. This is the fifth instance in this register of a code point, an address or an identifier entering the population as a number.",
+       "lang_seen": "en+ar",
+       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+   }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
   "licence_a2_added": "2026-10-24 — the trailing MM-DD fragments of a date list were being read as quantities; four seeded entries removed. Found by running this gate BY HAND on the Bahrain draft during the same run's content function, which is the inverse of 2026-10-23's finding: that morning's gate could not see the afternoon's draft, and this morning's gate was carried to it deliberately.",
