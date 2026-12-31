@@ -14,6 +14,7 @@ related:
   - 2026-11-28-uruguay-pisa-2025-own-account
   - 2026-06-25-brazil-crianca-alfabetizada
   - 2026-05-31-uruguay-eduia-lab-ceibal
+  - 2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four
 contains_composites: false
 englishVersion: 2026-12-10-peru-umc-named-and-refused
 sources:
