@@ -4103,9 +4103,14 @@ authored by this operation's own weekly review, so the founder comment count was
 > pages**: the index it hands a machine, the second edition it does or does not give an address, the date it
 > puts on a page, and its own age, name and generator.
 
-**THE BRIEF OWES THE SENTENCE.** The default must be recorded in the week's brief in so many words; a content
-run writes no brief, so **the first run that writes one owes it**, and the issue is re-opened at the next
-edition boundary per its own last clause.
+**THE BRIEF OWED THE SENTENCE AND IT IS PAID — `agents/briefs/2026-12-31-daily-brief.html`, brief 175, by the
+DAILY run of the same Dubai day, which is the earliest any run could have paid it.** The default is recorded in
+so many words, under its own heading, with the comment count, the authorship of the one comment, the theme as
+named, the slate's path, and the re-opening clause stated to the founder rather than merely honoured. *The
+obligation named no run and named the condition instead — a content run writes no brief — so it was discharged
+by the first run whose function list contains one, and the hand-off cost nothing because the condition was
+written down rather than the name.* **The issue is re-opened at the next edition boundary per its own last
+clause, and that boundary is NOT this one**: Edition 11's opening is the boundary the default was dated for.
 
 
 | # | Piece | Brief | EN | Editor | AR | AR gate | Verifier | Still + og | Flag |

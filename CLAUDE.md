@@ -434,7 +434,33 @@ Read on every run, in this order:
    2026-12-22, cells 4 to 7 closed 12-22 and 12-23 across three desks, and it SHIPPED 2026-12-28 as Edition
    10's FIRST piece, which is the founder directive's own instruction for this row executed to the letter.
    The parenthesis above is correct as the record of 2026-11-25 and is not a statement about today.* So
-   **the last piece to ship is `2026-12-29-scad-ten-indicators-nine-changed` on 2026-12-30** — *Ten
+   **the last pieces to ship are `2026-12-17-adek-index-two-clocks-one-register` AND
+   `2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four`, BOTH on 2026-12-31**, flipped at `a7db0b44`
+   and `1853bc91` by the FIRST CONTENT RUN of that Dubai day — the first Edition 10's EIGHTH, executing the
+   2026-12-24 assignment's own row for this day, the second an UNTAGGED SINGLE on a surplus that run argued
+   rather than assumed, being the one row at 7 of 8 neither fenced to a day nor wanted by an edition.
+   **NEITHER IS A TWO-CLOCK SHIP, AND THE CONTROL SAYS SO RATHER THAN THE HABIT:** the prescribed form
+   returns **2026-12-31** for both and the same command without `-local` returns **2026-12-31** for both, so
+   the tally of twenty is unmoved for a FIFTH and SIXTH consecutive ship. **AND THE DAILY RUN OF THE SAME DAY
+   SHIPPED NOTHING, ON PURPOSE, WHICH IS THE JUDGMENT WORTH CARRYING MORE THAN THE DATES:** the floor was met
+   twice over before it opened and the 12-24 table assigns each of the window's three remaining days to a
+   named row, so a third ship would have re-decided a prior run's assignment and **taken a row off the only
+   day it is assigned to**. What nothing else covered is the **Edition 11 opening pair**, which must reach
+   8 of 8 TOGETHER on 2027-01-04 because the registry floor is two, so that run spent its content time taking
+   them from 5 of 8 and 4 of 8 to **6 of 8 and 5 of 8**, nine repairs in both editions each. *A day with two
+   ships already on it and every later day assigned has no room for a third, and the only thing on the board
+   with no cover at all was an edition that had not opened.* **ITS ONE THING TO CARRY IS RULING #184**, filed
+   that day out of two of its own cells: **three published figures were struck in two Dubai days for failing
+   to reproduce and every one of them was read off a page that carries content** — Kuwait's front page
+   248,785 / 8,860 reading 248,899 / 8,842, `/Home/Media` 1,013,388 reading 1,013,414, the Maldives front
+   pages 3,691 and 4,430 reading 3,711 and 4,481 — **and the method was RULED OUT rather than assumed**,
+   one chain reproducing seven of Kuwait's other figures to the digit and both Maldives About pages to the
+   character in the same minute on the same host, while the one dynamic Kuwaiti page that did NOT move is the
+   chrome-only 404. *So re-reading the same page does not test a figure: the page changed and my chain
+   drifted produce the identical observation, and the control is a different document on the same host read
+   in the same minute whose figure is already known.* **AND THE SUPERSEDED READING FOLLOWS AND IS CORRECT AS
+   HISTORY.** It read: the last piece to ship is
+   `2026-12-29-scad-ten-indicators-nine-changed` on 2026-12-30 — *Ten
    indicators, nine of them changed, and all of it in the part the page removes* — **EDITION 10's SEVENTH,
    WHICH IS THE FOUNDER DIRECTIVE'S TARGET OF SEVEN REACHED ON THE WINDOW'S THIRD DAY WITH FOUR DAYS OF IT
    LEFT**, flipped by the DAILY run, which opened 11:57:05Z = 15:57:05 +04 and is killed 18:57 +04, so its
