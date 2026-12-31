@@ -14657,97 +14657,230 @@
       "lang_seen": "en",
       "annotation": "MoE Saudi Arabia - BOTH home pages, the robots file, the sitemap and a THIRD SAMPLE of sixteen declared addresses, all re-read at a SECOND DESK on 2026-12-30 at the VERIFICATION CELL"
     },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "23",
-       "provenance": "NOT A FIGURE ABOUT EDUCATION - a LINE NUMBER in a 26-line text file, read at this desk 2026-12-31 (Asia/Dubai) by printing all twenty-six lines of 'https://www.moe.edu.kw/robots.txt' in order and counting from one. The 'Sitemap:' directive is on line 23 and the comment above it on line 22. The body prints the directive and names it as fourth from the bottom rather than by its line number.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - '/robots.txt', cited for its Allow line and for its Sitemap directive"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "22",
-       "provenance": "NOT A FIGURE ABOUT EDUCATION - the LINE NUMBER of the comment '# Sitemap location' in the same 26-line file, from the same reading as the row above. Same cause, same minute, same document.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - '/robots.txt', cited for its Allow line and for its Sitemap directive"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "175",
-       "provenance": "NOT A QUANTITY AT ALL - this publication's OWN RULING NUMBER, '#175', cited in the annotation because the gate that struck a false absence from this piece did so on #175's grounds. It is a pointer to 'agents/guidebook/INDEX.md' section 3 and not a measurement of anything.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - '/robots.txt', cited for its Allow line and for its Sitemap directive"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "17",
-       "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) and RE-MEASURED AT CELL 6 BY A SECOND DESK - the number of the index's forty-two entries whose 'changefreq' element reads 'yearly', counted on the parsed elements with the sitemap namespace pinned, not by string search. Its three siblings - monthly 14, weekly 8, daily 3 - are printed in both bodies and this one is not, which is why it owes a row rather than being wrong.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "10",
-       "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) - the number of the index's forty-two entries whose 'priority' element reads 0.5, from the same parse as the row above. The same two characters also occur inside the Bahraini index's single '<lastmod>' value, '2025-10-07T14:02:11+00:00', as the month; both readings are of served bytes and neither is a figure about education.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "0.9",
-       "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' VALUE the register itself assigns, read as a decimal by the digit boundary of #114. Two of the forty-two entries carry it. The register's own vocabulary, quoted rather than computed.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "0.8",
-       "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' value the register assigns, carried by six of the forty-two entries. Same cause as the row above.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "0.6",
-       "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' value the register assigns, carried by eight of the forty-two entries. Same cause as the row above.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "0.4",
-       "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' value the register assigns, carried by seven of the forty-two entries. Same cause as the row above.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "25,551",
-       "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) - the binary length in bytes of 'https://moe.gov.bh/sitemap.xml' as served to this runner after one redirect from the 'www' host. A measurement this desk made of somebody else's served bytes, not a figure the Bahraini register prints. It was first measured by this publication on 2026-12-29 across seven MENA indices and REPRODUCED here two days later at the same count, which is the only reason it can be cited at all.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Bahrain - 'sitemap.xml', cited ONLY as the control that makes this piece's sentence about dates a comparison"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "1,013,388",
-       "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) by the DRAFTING cell - the binary length in bytes of 'https://www.moe.edu.kw/Home/Media' at that hour. THE FIGURE IS NOT PUBLISHED AS A MEASUREMENT IN EITHER BODY AND THE ANNOTATION SAYS SO: cell 6, a second desk hours later on the same Dubai day, read 1,013,414. The pair is cited to show that the page moved, not to state its size, and no cause is inferred and neither reading is preferred - ruling #184.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - the ministry's front page and '/Home/Media', read in served text"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "1,013,414",
-       "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) at CELL 6 by a second desk, hours after the row above - the binary length in bytes of the same '/Home/Media' document, with a reading chain written independently that reproduced seven of this piece's other figures to the digit. Same cause as the row above and the other half of the same pair.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - the ministry's front page and '/Home/Media', read in served text"
-   },
-{
-       "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
-       "token": "0600",
-       "provenance": "NOT A QUANTITY AT ALL - the four hexadecimal digits of the UNICODE CODE POINT 'U+0600', the start of the Arabic block, named in the Arabic annotation to state the range over which the index's zero Arabic characters were counted. The digit boundary of #114 reads it as a decimal. This is the fifth instance in this register of a code point, an address or an identifier entering the population as a number.",
-       "lang_seen": "en+ar",
-       "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
-   }
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "23",
+      "provenance": "NOT A FIGURE ABOUT EDUCATION - a LINE NUMBER in a 26-line text file, read at this desk 2026-12-31 (Asia/Dubai) by printing all twenty-six lines of 'https://www.moe.edu.kw/robots.txt' in order and counting from one. The 'Sitemap:' directive is on line 23 and the comment above it on line 22. The body prints the directive and names it as fourth from the bottom rather than by its line number.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - '/robots.txt', cited for its Allow line and for its Sitemap directive"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "22",
+      "provenance": "NOT A FIGURE ABOUT EDUCATION - the LINE NUMBER of the comment '# Sitemap location' in the same 26-line file, from the same reading as the row above. Same cause, same minute, same document.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - '/robots.txt', cited for its Allow line and for its Sitemap directive"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "175",
+      "provenance": "NOT A QUANTITY AT ALL - this publication's OWN RULING NUMBER, '#175', cited in the annotation because the gate that struck a false absence from this piece did so on #175's grounds. It is a pointer to 'agents/guidebook/INDEX.md' section 3 and not a measurement of anything.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - '/robots.txt', cited for its Allow line and for its Sitemap directive"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "17",
+      "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) and RE-MEASURED AT CELL 6 BY A SECOND DESK - the number of the index's forty-two entries whose 'changefreq' element reads 'yearly', counted on the parsed elements with the sitemap namespace pinned, not by string search. Its three siblings - monthly 14, weekly 8, daily 3 - are printed in both bodies and this one is not, which is why it owes a row rather than being wrong.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "10",
+      "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) - the number of the index's forty-two entries whose 'priority' element reads 0.5, from the same parse as the row above. The same two characters also occur inside the Bahraini index's single '<lastmod>' value, '2025-10-07T14:02:11+00:00', as the month; both readings are of served bytes and neither is a figure about education.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "0.9",
+      "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' VALUE the register itself assigns, read as a decimal by the digit boundary of #114. Two of the forty-two entries carry it. The register's own vocabulary, quoted rather than computed.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "0.8",
+      "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' value the register assigns, carried by six of the forty-two entries. Same cause as the row above.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "0.6",
+      "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' value the register assigns, carried by eight of the forty-two entries. Same cause as the row above.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "0.4",
+      "provenance": "NOT A QUANTITY THIS PUBLICATION MEASURED - a 'priority' value the register assigns, carried by seven of the forty-two entries. Same cause as the row above.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "25,551",
+      "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) - the binary length in bytes of 'https://moe.gov.bh/sitemap.xml' as served to this runner after one redirect from the 'www' host. A measurement this desk made of somebody else's served bytes, not a figure the Bahraini register prints. It was first measured by this publication on 2026-12-29 across seven MENA indices and REPRODUCED here two days later at the same count, which is the only reason it can be cited at all.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Bahrain - 'sitemap.xml', cited ONLY as the control that makes this piece's sentence about dates a comparison"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "1,013,388",
+      "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) by the DRAFTING cell - the binary length in bytes of 'https://www.moe.edu.kw/Home/Media' at that hour. THE FIGURE IS NOT PUBLISHED AS A MEASUREMENT IN EITHER BODY AND THE ANNOTATION SAYS SO: cell 6, a second desk hours later on the same Dubai day, read 1,013,414. The pair is cited to show that the page moved, not to state its size, and no cause is inferred and neither reading is preferred - ruling #184.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - the ministry's front page and '/Home/Media', read in served text"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "1,013,414",
+      "provenance": "MEASURED AT THIS DESK 2026-12-31 (Asia/Dubai) at CELL 6 by a second desk, hours after the row above - the binary length in bytes of the same '/Home/Media' document, with a reading chain written independently that reproduced seven of this piece's other figures to the digit. Same cause as the row above and the other half of the same pair.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - the ministry's front page and '/Home/Media', read in served text"
+    },
+    {
+      "slug": "2026-12-31-kuwait-moe-forty-two-routes-no-dates",
+      "token": "0600",
+      "provenance": "NOT A QUANTITY AT ALL - the four hexadecimal digits of the UNICODE CODE POINT 'U+0600', the start of the Arabic block, named in the Arabic annotation to state the range over which the index's zero Arabic characters were counted. The digit boundary of #114 reads it as a decimal. This is the fifth instance in this register of a code point, an address or an identifier entering the population as a number.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Kuwait - 'sitemap.xml', the ministry's own machine-readable index, THE SUBJECT AND THE DENOMINATOR of this piece"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "1,400",
+      "provenance": "The number of BYTE POSITIONS at which two readings of the English 'About Us' page taken two seconds apart differ, both readings being the same length and carrying the same 6,146 characters of served text. The differences sit inside the page's own client-side component state. Measured by the drafting cell; recorded as the reason the byte length is not published.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "1300-1499",
+      "provenance": "NOT A QUANTITY AT ALL - the INCLUSIVE RANGE of four-digit tokens over which each page's Hijri-year census was taken, read by #114's digit boundary as two decimals. It is a specification of an instrument, not a measurement: the counts it produced - one distinct year in the English document and seven in the Dhivehi - are both printed in both bodies.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "191,436",
+      "provenance": "The BYTE LENGTH of the English 'About Us' page. Read identically by the drafting cell and by cell 6, which also matched its sha256 prefix. Recorded rather than published: the piece counts characters, and this register's own 12-31 licence note explains that the byte length of a page carrying client-side component state is not a stable quantity even when its served text is.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "203,948",
+      "provenance": "The BYTE LENGTH of the Dhivehi 'About Us' page, read identically by the drafting cell and by cell 6. Recorded, not published, for the same reason.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "215,587",
+      "provenance": "The BYTE LENGTH of the English FRONT page as the drafting cell read it. Recorded as a dated reading. ENGLISH ANNOTATION ONLY.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "215,619",
+      "provenance": "The BYTE LENGTH of the English FRONT page as cell 6 read it, hours later on the same Dubai day. THE SHARPEST ROW IN THIS BILL AND THE REASON THE PAIR IS KEPT: the page's served CHARACTER count had settled at 3,711 across three readings while its BYTE length moved again between the gate and cell 6. Striking the character count and striking the byte count are two different decisions, and this register holds the evidence for both. ENGLISH ANNOTATION ONLY.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "229,203",
+      "provenance": "The BYTE LENGTH of the Dhivehi FRONT page as the drafting cell read it. ENGLISH ANNOTATION ONLY.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "229,385",
+      "provenance": "The BYTE LENGTH of the Dhivehi FRONT page as cell 6 read it, hours later, with its character count unmoved at 4,481. ENGLISH ANNOTATION ONLY.",
+      "lang_seen": "en",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "3,691",
+      "provenance": "The ENGLISH FRONT PAGE's served-character count as read by the DRAFTING CELL on 2026-12-31. The other half of the #184 pair above, kept in the annotation rather than deleted so that the movement is on the record with its desk. Not published as a figure.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "3,711",
+      "provenance": "The ENGLISH FRONT PAGE's served-character count as read by the Arabic Editor's gate (twice, minutes apart) and again by the Verifier's cell 6 - three readings agreeing. STRUCK FROM PUBLICATION AS A FIGURE under ruling #184 and recorded here as a dated reading, because the drafting cell read the same page at 3,691 hours earlier on the same Dubai day. Neither reading is preferred and no cause is inferred.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "302",
+      "provenance": "NOT A QUANTITY AT ALL - the HTTP STATUS the ministry's apex returns to this runner, redirecting once to the Dhivehi edition. Recorded by the brief, the Editor's cell 3, the Arabic gate and cell 6, all four agreeing.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "367",
+      "provenance": "The number of BYTES by which an earlier reading of the English 'About Us' page in the drafting cell's own run was SHORTER than the reading the piece cites, with the SAME 6,146 characters of served text. The second half of the argument above: on this register the served text is stable within the day and the byte count is not.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "4,430",
+      "provenance": "The DHIVEHI FRONT PAGE's served-character count as read by the DRAFTING CELL. The other half of that pair. Not published as a figure.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "4,481",
+      "provenance": "The DHIVEHI FRONT PAGE's served-character count as read by the Arabic Editor's gate and again by the Verifier's cell 6. The second #184 pair. Struck from publication as a figure, recorded here as a dated reading.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "4,852",
+      "provenance": "The BYTE LENGTH of the challenge page served with that 403, headed 'Just a moment...'. It is recorded so that the next desk to shorten its client string recognises what it is looking at. A fact about the requesting client, not about the ministry.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "403",
+      "provenance": "NOT A QUANTITY AT ALL - the HTTP STATUS the SAME apex returned to cell 6's first probe, which sent a TRUNCATED client name. It is in the annotation as a CONTROL ON THIS DESK'S OWN CHAIN and not as a reading of the register: with the declared full browser string the apex answers 302 as recorded, and a truncated string reproduces the 403 on the same host in the same minute. Ruling #163 pointed at our own instrument in the direction that MANUFACTURES a finding rather than hiding one.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "6,146",
+      "provenance": "The SERVED-CHARACTER COUNT of the ENGLISH 'About Us' page, read by the chain each annotation declares. It is the piece's PRIMARY REPRODUCTION CONTROL and not a claim about education: three desks on three chains returned it on 2026-12-31 - the drafting cell, the Arabic Editor's gate and the Verifier's cell 6 - and the third reading agreed to the character AND to the byte. It is not printed in either body because what the piece publishes is that the page does not move, not how long it is.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "8,206",
+      "provenance": "The same for the DHIVEHI 'About Us' page, on the same chain and the same three desks, with the third reading agreeing to the character and to the byte. Not printed in either body, for the same reason as its English sibling: the stability is the finding and the length is the instrument.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-maldives-moe-ninety-four-years-seven-names",
+      "token": "92",
+      "provenance": "THE ONE FIGURE IN THIS BILL THAT IS ABOUT EDUCATION, and it is in both bodies AS A WORD. The register's own 2024 headline reads 'Celebrating 92 years of MoE'; the English body says 'a ceremony for ninety-two years' and the Arabic 'احتفالًا بمرورِ اثنين وتسعين عامًا'. It owes a row because #114's boundary is a DIGIT and the bodies spell it, which is the boundary working exactly as #113 argued a boundary should - the artefact supplies it - and producing, on this piece, one row for a figure no reader is missing. 2024 minus 92 is one of the two subtractions the body labels as this desk's.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
   "licence_a2_added": "2026-10-24 — the trailing MM-DD fragments of a date list were being read as quantities; four seeded entries removed. Found by running this gate BY HAND on the Bahrain draft during the same run's content function, which is the inverse of 2026-10-23's finding: that morning's gate could not see the afternoon's draft, and this morning's gate was carried to it deliberately.",
@@ -14761,5 +14894,6 @@
   "licence_note_2026_12_23": "The Al Saff row's bill is TWO rows for SEVEN reported quantities, because this register is keyed on slug and token and a slug is shared by both editions: one `200` row discharges six occurrences across three English and three Arabic annotations. The whole bill is apparatus - one HTTP status and one count of an attribute channel - and ZERO of the two is a figure about education, which is licence a6's class met a second time, on a register whose own subject is that it states its one count in prose and nowhere in the list it counts. AND THE `16` ROW RECORDS A PASS THIS GATE GIVES FOR THE WRONG REASON: its companion `17` is not owed because the digits occur in both bodies inside `2025-12-17`, which is ruling #62 inside the in_body limb. Written at cell 7, before the flag moves.",
   "licence_note_2026_12_30": "The Saudi index row's bill is NINE rows for 24 reported quantities, because this register is keyed on slug and token and a slug is shared by both editions: one `60` row discharges ten occurrences across five English and five Arabic annotation fields, and the two character counts and the `29,987` are English-only because the Arabic edition prints no character count at all. ZERO of the nine is a figure about education. They are two random seeds, four measurements of served bytes made at this desk, two served-text character counts under two different chains, and one count of markup elements - which is licence (a) exactly. Every education-bearing figure this piece carries is a count over a register's own elements and is printed in its own body.",
   "licence_note_2026_12_30_cell8": "The SCAD row's cell-8 bill is TEN rows for 20 reported quantities, because this register is keyed on slug and token and a slug is shared by both editions. It exists because cell 7 was taken BEFORE cell 6 on the Mongolia precedent and cell 6 then ADDED a source entry: the 2026-12-16 rule says a cell 8 that changes a character inside sources[] re-runs this bill even where cell 7 says PAID AND PROVED, and taking cell 7 out of order puts a whole editorial cell after the measurement, so the bill grows back by construction rather than by accident. ZERO of the ten is a figure about education: five are indicator identifiers the register prints, two are byte lengths measured at this desk, one is an instrument setting, one is a loopback address that is not a quantity, and one is an HTTP status this runner received.",
-  "licence_note_2026_12_30_cell6": "The Saudi index row's VERIFICATION cell paid its own bill in the cell that incurred it, which is the 2026-12-30 narrowing of the 2026-12-16 rule executed in the run that earned it. That cell added one source entry - the second desk's re-read - and the entry brought THREE distinct tokens: a random seed, and the two byte bounds of the third sample. Three rows for six reported quantities, the register being keyed on slug and token. ZERO of the three is a figure about education and ONE of them is not a measurement at all. The same row's cell 7 had already been taken out of order, which is precisely why this cell did not leave the bill to cell 8: the scad row of the same morning left it there and the flip found twenty quantities on a bill its cell 7 had measured, paid and proved both ways."
+  "licence_note_2026_12_30_cell6": "The Saudi index row's VERIFICATION cell paid its own bill in the cell that incurred it, which is the 2026-12-30 narrowing of the 2026-12-16 rule executed in the run that earned it. That cell added one source entry - the second desk's re-read - and the entry brought THREE distinct tokens: a random seed, and the two byte bounds of the third sample. Three rows for six reported quantities, the register being keyed on slug and token. ZERO of the three is a figure about education and ONE of them is not a measurement at all. The same row's cell 7 had already been taken out of order, which is precisely why this cell did not leave the bill to cell 8: the scad row of the same morning left it there and the flip found twenty quantities on a bill its cell 7 had measured, paid and proved both ways.",
+  "licence_note_2026_12_31_maldives_cell7": "The Maldives row's cell 7, taken IN ORDER and after its cell 6, which changed three source entries in each edition. 66 reported quantities collapse to NINETEEN distinct tokens, the register being keyed on slug and token. EXACTLY ONE of the nineteen is a figure about education and it is in BOTH BODIES AS A WORD - the register's own '92 years' headline, spelled out in English and in Arabic - so #114's digit boundary produced one row for a figure no reader is missing, which is the boundary working as #113 argued rather than failing. THREE of the nineteen are not quantities at all: two HTTP statuses and one instrument specification, the inclusive range 1300-1499 over which the Hijri census was taken. EIGHT are byte lengths of somebody else's served documents and FOUR are served-character counts, of which the four front-page figures are ruling #184's own two pairs, struck from publication and kept here with their desks. The sharpest row is a byte length: the English front page's served CHARACTER count had settled at 3,711 across three readings while its BYTE length moved again between the gate and cell 6, so striking a character count and striking a byte count are two decisions and this register holds the evidence for both."
 }
