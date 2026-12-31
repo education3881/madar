@@ -15,7 +15,7 @@ hero:
   alt: "A paper-cream page in ink. Four horizontal spans lie one above another, every one of them a single path in one department's index and every one measured on the same horizontal scale of time, with the same origin and no axis drawn. A short upright closes each end of a span: the left end is the date the Arabic edition of that path declares and the right end is the date the English edition declares, so the length of a span is the disagreement between two editions of one page. All four spans begin near the left edge and end near the right, and they are nested, each a little shorter than the one above it. Two of the four begin at exactly the same point, because two of these paths carry the very same Arabic date. The lowest span begins at the scale's origin, that path's Arabic date being the oldest the index declares at all. Crossing all four, a single upright in warm kiln-orange stands at one date, the one date that is declared beside a third of the paths in each language: a release marker rather than a page's history, and the only thing on the page that is not ink. Nothing is labelled and nothing is numbered."
   caption: "سكون · The Still · Department of Education and Knowledge"
 contains_composites: false
-approved: false
+approved: true
 related:
   - 2026-07-07-poland-ukrainian-students
   - 2026-07-07-rohingya-myanmar-curriculum

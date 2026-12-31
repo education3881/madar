@@ -14,6 +14,7 @@ related:
   - 2026-12-08-argentina-190-days-three-hour-floors
   - 2026-12-15-alwaleed-mustaqbal-four-totals
   - 2026-12-17-adek-parent-survey-no-figure
+  - 2026-12-17-adek-index-two-clocks-one-register
 contains_composites: false
 englishVersion: 2026-07-07-rohingya-myanmar-curriculum
 sources:

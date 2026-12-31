@@ -14,6 +14,7 @@ related:
   - 2026-07-07-poland-ukrainian-students
   - 2026-12-08-argentina-190-days-three-hour-floors
   - 2026-12-10-costa-rica-twenty-two-series-seven-last-years
+  - 2026-12-17-adek-index-two-clocks-one-register
 contains_composites: false
 arabicVersion: 2026-07-07-ukraine-wartime-schooling
 sources:
