@@ -197,3 +197,32 @@ with it:
 
 **State at the close of cell 3: 3 of 8.** Cells 4 to 8 are open. The flag is fenced to **2027-01-04 or
 later**; this row is **not** part of the opening pair and moves no registry row.
+
+---
+
+## ADDENDUM — A FIFTH ITEM, FOUND AT CELL 4 AND RECORDED WHERE IT WAS FOUND
+
+**2026-12-31, by the same run, while composing the Arabic.** This verdict was filed with four items and the
+fifth was found an hour later, composing the Arabic annotation for the same register. **It is recorded here
+rather than folded into the four above**, because a corrected bill hides where the figure entered (the
+2026-12-09 precedent), and this one entered at cell 2 and was missed at cell 3.
+
+**The breach is the brief's own ruling 9.** The second annotation read: *where NN.NN is the generation time
+named above and was 54.97, 55.28 and 47.68 on the three readings.* Ruling 9 says the nonce and the
+generation time *are named as the cause of the 27 differing positions and are **NOT published as values***.
+**The body obeys it and says so in terms** — *Neither is printed here as a value. A nonce is one draw from a
+distribution, and a publication that prints a draw has published a number nobody can check* — **and the
+annotation, which is served, printed three of them.**
+
+Repaired in the English and composed that way in the Arabic from the start. **The repair is also the
+stronger sentence**: this desk's own fourth reading of the document returned a **fourth distinct value**
+for that figure, which is the argument for striking it made out of the evidence rather than out of the rule.
+
+*The class is eight weeks old and has a name. The Uruguay flip of 2026-11-30 put it this way: a discipline
+that holds in the body and lapses in the annotation is not a weaker rule, it is the same rule with one
+channel exempted by habit. Test 1 at this desk read every URL, every quoted span and every count in all
+three annotations — and read the body's compliance with ruling 9 as the piece's compliance with it.*
+**An editorial pass scoped to whether a figure is TRUE will not catch a figure that is true and forbidden.**
+
+**Cell 4 is therefore the second desk this annotation has passed, and it found what the first missed.** The
+items now stand at **FIVE, all repaired in-run**, and the verdict is unchanged: **APPROVE FOR VERIFICATION.**
