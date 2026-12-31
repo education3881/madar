@@ -4133,9 +4133,12 @@ row 2 (the Maldives, slate candidate 8) at **1 of 8**, both tagged `edition: 11`
 written at cell 1, and **neither may flip before 2027-01-04 except as half of the opening pair this floor
 requires.** *The two rows are deliberately different shapes — one reads an index and one reads a register's
 account of its own age, name and history — so the edition opens on two halves of its theme rather than on one
-half twice.* **WHAT IS STILL OWED IS SIX CELLS ON ROW 1 AND SEVEN ON ROW 2, ACROSS THE RUNS OF 01-01 TO
-01-03**, and cells 1 and 2 of row 1 are one run's, so the independence row 1 can still offer is cells 3 to 6
-across other desks (2026-09-06 binds cell 6 to a run that is none of cells 1 to 5's).
+half twice.* **AS OF THE CLOSE OF THAT RUN, ROW 1 STANDS AT 5 OF 8 AND ROW 2 AT 3 OF 8, SO WHAT IS OWED ACROSS 01-01 TO
+01-03 IS THREE CELLS AND FIVE.** **Row 1's cells 1 to 5 are ALL one run's, so cell 6 is the only independence
+that piece is guaranteed** (2026-09-06 binds cell 6 to a run that is none of cells 1 to 5's), and both its
+Editor verdict and its Arabic gate say so in writing. Row 2's cells 1 to 3 are one run's, so cells 4, 5 and 6
+are still buyable. **Row 2's cell 6 additionally owes its brief's ruling 7 — a second reading of both *About
+Us* pages on a DIFFERENT DATE — which no cell of 12-31 could discharge.**
 
 **The two options this note named before the commissions, kept as the record of the choice:**
 
