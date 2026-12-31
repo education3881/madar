@@ -6,9 +6,7 @@ country: Kuwait
 region: MENA
 level: Both
 type: curated
-themes:
-  - government-led programs
-  - statistics
+themes: [government-led programs, statistics]
 edition: 11
 contains_composites: false
 approved: false
