@@ -14,6 +14,7 @@ related:
   - 2026-11-12-england-ofsted-exempt-cohort
   - 2026-07-07-sudan-exam-continuity
   - 2026-07-07-syria-certificate-recognition
+  - 2026-12-17-adek-nursery-slug-school-page
 contains_composites: false
 arabicVersion: 2026-12-10-costa-rica-twenty-two-series-seven-last-years
 sources:

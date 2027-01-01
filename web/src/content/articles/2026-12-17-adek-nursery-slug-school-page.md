@@ -15,7 +15,7 @@ hero:
   alt: "A paper-cream page in ink. Four short horizontal rules stand at one common height, in two pairs: two rules close together on the left, a wide clear band of page, then two rules close together on the right. Each rule is one published document, and the two rules of a pair are the two language editions of one address. Hanging down from every rule are short uprights, one for each element of that document's head that names the document's own subject. Three of the four rules carry four uprights each and carry nothing above them at all. The first rule on the left carries only three below it, and above that same rule stand two more uprights in warm kiln-orange, rising where all the others hang: two elements of one document's head that name a different article. The orange pair is the only thing on the page that goes upward and the only thing that is not ink. Nothing is labelled, nothing is numbered, no line touches any edge, no length on the page stands for a quantity, and nothing crosses the band between the pairs."
   caption: "سكون · The Still · Department of Education and Knowledge"
 contains_composites: false
-approved: false
+approved: true
 related:
   - 2026-07-07-nz-ncea-corequisite
   - 2026-05-31-indonesia-permen-13-coding-ai
