@@ -14880,6 +14880,55 @@
       "provenance": "THE ONE FIGURE IN THIS BILL THAT IS ABOUT EDUCATION, and it is in both bodies AS A WORD. The register's own 2024 headline reads 'Celebrating 92 years of MoE'; the English body says 'a ceremony for ninety-two years' and the Arabic 'احتفالًا بمرورِ اثنين وتسعين عامًا'. It owes a row because #114's boundary is a DIGIT and the bodies spell it, which is the boundary working exactly as #113 argued a boundary should - the artefact supplies it - and producing, on this piece, one row for a figure no reader is missing. 2024 minus 92 is one of the two subtractions the body labels as this desk's.",
       "lang_seen": "en+ar",
       "annotation": "MoE Maldives - the ministry's own register, four pages across two editions, read direct from this runner on 2026-12-31"
+    },
+    {
+      "slug": "2026-12-31-oman-moe-seventy-seven-bytes-two-versions",
+      "token": "27",
+      "provenance": "NOT A FIGURE ABOUT EDUCATION and not a reading of the register's CONTENT: the number of byte positions in which three readings of one document, taken minutes apart on one chain at one desk, differ from each other. It is an instrument reading about this desk. The ENGLISH BODY PRINTS IT AS A WORD - 'they differ in exactly twenty-seven positions' - so it owes a row on #114's digit boundary exactly as the Maldives row's 92 did one day earlier, which is #113's argument working as stated: the artefact supplies the boundary, and on this token it produces a row for a figure no reader is missing. The 27 decompose into a twenty-four-character per-request script nonce and the page-generation time inside the closing comment, NEITHER of which is printed anywhere as a value, because each is one draw from a distribution. The ARABIC annotation states the same figure in Arabic words and carries no digit form, which is why this row is en and not en+ar.",
+      "lang_seen": "en",
+      "annotation": "MoE Oman - 'https://home.moe.gov.om/', the address the seventy-seven bytes name, read direct from this runner on 2026-12-31 (Asia/Dubai)"
+    },
+    {
+      "slug": "2026-12-31-oman-moe-seventy-seven-bytes-two-versions",
+      "token": "100",
+      "provenance": "NOT A FIGURE ABOUT EDUCATION: the count of CRLF pairs inside the SECOND inline script element of the Palestinian control document, and one operand of the subtraction that identifies what the Editor's gate of 2026-12-31 actually measured. 3,482 served characters less 100 pairs is 3,382; 650 less 32 is 618; 4,132 less 132 is 4,000, to the character in all three. The annotation names it in words - 'THIRTY-TWO and ONE HUNDRED CRLF pairs' - and then prints the digit inside the arithmetic, which is what bills it. Neither body carries it: what the bodies publish is that the commission's 4,132 was right and that the 4,000 is the same count with the carriage returns collapsed.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE and Higher Education, Palestine - 'https://www.moe.edu.ps/', cited ONLY as the control that makes this piece's distinction a comparison rather than a rule, re-fetched at a third desk on 2027-01-01"
+    },
+    {
+      "slug": "2026-12-31-oman-moe-seventy-seven-bytes-two-versions",
+      "token": "184",
+      "provenance": "NOT A QUANTITY AT ALL - this publication's own ruling number, #184, read as a decimal by the digit boundary. It is in both annotations because the Verifier's cell had to say in writing which ruling it was RULING OUT rather than applying: #184 holds that re-reading the same page does not test a figure, and this document reproduces to the byte AND to the sha256 across three readings on two days at three desks, so the ruling does not reach this case. A ruling number billed as a figure is a standing member of this register's non-education majority.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE and Higher Education, Palestine - 'https://www.moe.edu.ps/', cited ONLY as the control that makes this piece's distinction a comparison rather than a rule, re-fetched at a third desk on 2027-01-01"
+    },
+    {
+      "slug": "2026-12-31-oman-moe-seventy-seven-bytes-two-versions",
+      "token": "175",
+      "provenance": "NOT A QUANTITY AT ALL - this publication's own ruling number, #175, read as a decimal. It is in the ENGLISH annotation only, cited at the one point where that annotation declares that the two misspellings of the ministry's own name are counted CASE-SENSITIVELY on the served bytes, which is the licence that ruling fixed. The Arabic annotation makes the same declaration without the pointer, so the Arabic edition carries no digit form of it at all - which is why this row is en and not en+ar, and is the second token on this one bill whose language scope is set by a pointer rather than by a fact.",
+      "lang_seen": "en",
+      "annotation": "MoE and Higher Education, Palestine - 'https://www.moe.edu.ps/', cited ONLY as the control that makes this piece's distinction a comparison rather than a rule, re-fetched at a third desk on 2027-01-01"
+    },
+    {
+      "slug": "2026-12-31-oman-moe-seventy-seven-bytes-two-versions",
+      "token": "4,752",
+      "provenance": "A WITHDRAWN FIGURE, PUBLISHED AS WITHDRAWN: one of the four character counts the Editor's gate of 2026-12-31 computed for this document's twelve script elements. All four were computed on text whose CRLF pairs had already been collapsed, which is why not one of them could return the served 4,132. The three rejected methods are published in the annotation as the EVIDENCE that the gate's four instruments disagreed with each other, and a figure published as withdrawn is still a published figure, which is why #114 bills it. The fourth, 4,000, is printed in both bodies and therefore owes no row.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE and Higher Education, Palestine - 'https://www.moe.edu.ps/', cited ONLY as the control that makes this piece's distinction a comparison rather than a rule, re-fetched at a third desk on 2027-01-01"
+    },
+    {
+      "slug": "2026-12-31-oman-moe-seventy-seven-bytes-two-versions",
+      "token": "4,644",
+      "provenance": "The second of the three withdrawn counts - see the row for 4,752 on this slug, which states the whole of the mechanism. Published in the annotation because the disagreement among the four is the finding; not printed in either body, where the piece reports only the figure it withdrew them for.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE and Higher Education, Palestine - 'https://www.moe.edu.ps/', cited ONLY as the control that makes this piece's distinction a comparison rather than a rule, re-fetched at a third desk on 2027-01-01"
+    },
+    {
+      "slug": "2026-12-31-oman-moe-seventy-seven-bytes-two-versions",
+      "token": "4,108",
+      "provenance": "The third of the three withdrawn counts - see the row for 4,752 on this slug. It is the nearest of the four to the served 4,132 and the gap of 24 is not the CRLF residue of anything: the four methods differ from EACH OTHER in how they find the elements and agree with each other in how they decode them, which is this cell's own finding that two instruments sharing one decode are one instrument with two front ends.",
+      "lang_seen": "en+ar",
+      "annotation": "MoE and Higher Education, Palestine - 'https://www.moe.edu.ps/', cited ONLY as the control that makes this piece's distinction a comparison rather than a rule, re-fetched at a third desk on 2027-01-01"
     }
   ],
   "scope": "the WHOLE annotation title, not only its parentheticals. The narrow scope the item specified read 231 annotation-only quantities across 34 pieces; the whole title reads 430 across 40. The narrowing was found by a bite that changed the file and did not change the artefact the check measures.",
@@ -14895,5 +14944,6 @@
   "licence_note_2026_12_30": "The Saudi index row's bill is NINE rows for 24 reported quantities, because this register is keyed on slug and token and a slug is shared by both editions: one `60` row discharges ten occurrences across five English and five Arabic annotation fields, and the two character counts and the `29,987` are English-only because the Arabic edition prints no character count at all. ZERO of the nine is a figure about education. They are two random seeds, four measurements of served bytes made at this desk, two served-text character counts under two different chains, and one count of markup elements - which is licence (a) exactly. Every education-bearing figure this piece carries is a count over a register's own elements and is printed in its own body.",
   "licence_note_2026_12_30_cell8": "The SCAD row's cell-8 bill is TEN rows for 20 reported quantities, because this register is keyed on slug and token and a slug is shared by both editions. It exists because cell 7 was taken BEFORE cell 6 on the Mongolia precedent and cell 6 then ADDED a source entry: the 2026-12-16 rule says a cell 8 that changes a character inside sources[] re-runs this bill even where cell 7 says PAID AND PROVED, and taking cell 7 out of order puts a whole editorial cell after the measurement, so the bill grows back by construction rather than by accident. ZERO of the ten is a figure about education: five are indicator identifiers the register prints, two are byte lengths measured at this desk, one is an instrument setting, one is a loopback address that is not a quantity, and one is an HTTP status this runner received.",
   "licence_note_2026_12_30_cell6": "The Saudi index row's VERIFICATION cell paid its own bill in the cell that incurred it, which is the 2026-12-30 narrowing of the 2026-12-16 rule executed in the run that earned it. That cell added one source entry - the second desk's re-read - and the entry brought THREE distinct tokens: a random seed, and the two byte bounds of the third sample. Three rows for six reported quantities, the register being keyed on slug and token. ZERO of the three is a figure about education and ONE of them is not a measurement at all. The same row's cell 7 had already been taken out of order, which is precisely why this cell did not leave the bill to cell 8: the scad row of the same morning left it there and the flip found twenty quantities on a bill its cell 7 had measured, paid and proved both ways.",
+  "licence_note_2027_01_01_oman_cell7": "The Oman row's cell 7, taken IN ORDER and after its cell 6, which added figures to two source entries in each edition. 12 reported quantities collapse to SEVEN distinct tokens, the register being keyed on slug and token. ZERO OF THE SEVEN IS A FIGURE ABOUT EDUCATION, which is the sparsest yield this register has recorded on a bill of this size: two are this publication's own ruling numbers (#175, #184), three are withdrawn character counts published AS withdrawn, one is a count of carriage returns and one is the number of byte positions in which three readings of one page differ from each other. TWO OF THE SEVEN ARE EN-ONLY AND BOTH FOR THE SAME REASON - the English annotation carries a digit where the Arabic carries either an Arabic word or no pointer at all - so a bill's language scope on this row is set by the prose around the figure rather than by the figure.",
   "licence_note_2026_12_31_maldives_cell7": "The Maldives row's cell 7, taken IN ORDER and after its cell 6, which changed three source entries in each edition. 66 reported quantities collapse to NINETEEN distinct tokens, the register being keyed on slug and token. EXACTLY ONE of the nineteen is a figure about education and it is in BOTH BODIES AS A WORD - the register's own '92 years' headline, spelled out in English and in Arabic - so #114's digit boundary produced one row for a figure no reader is missing, which is the boundary working as #113 argued rather than failing. THREE of the nineteen are not quantities at all: two HTTP statuses and one instrument specification, the inclusive range 1300-1499 over which the Hijri census was taken. EIGHT are byte lengths of somebody else's served documents and FOUR are served-character counts, of which the four front-page figures are ruling #184's own two pairs, struck from publication and kept here with their desks. The sharpest row is a byte length: the English front page's served CHARACTER count had settled at 3,711 across three readings while its BYTE length moved again between the gate and cell 6, so striking a character count and striking a byte count are two decisions and this register holds the evidence for both."
 }

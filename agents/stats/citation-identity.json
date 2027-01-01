@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-31",
+ "observed": "2027-01-01",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -5478,6 +5478,18 @@
    "state": "confirmed"
   },
   {
+   "url": "https://home.moe.gov.om/",
+   "pieces": [
+    "2026-12-31-oman-moe-seventy-seven-bytes-two-versions:en",
+    "2026-12-31-oman-moe-seventy-seven-bytes-two-versions:ar"
+   ],
+   "observed": "2027-01-01",
+   "status": null,
+   "note": "URLError",
+   "ctype": "",
+   "state": "unreached"
+  },
+  {
    "url": "https://home.moe.gov.om/ar/pages/17/show/522",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
@@ -7821,6 +7833,17 @@
     }
    ],
    "state": "absent"
+  },
+  {
+   "url": "https://moe.gov.om/",
+   "pieces": [
+    "2026-12-31-oman-moe-seventy-seven-bytes-two-versions:en"
+   ],
+   "observed": "2027-01-01",
+   "status": null,
+   "note": "URLError",
+   "ctype": "",
+   "state": "unreached"
   },
   {
    "url": "https://moe.gov.sa/ar",
@@ -11630,10 +11653,12 @@
   {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
    "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
     "2026-12-20-adek-eleven-nurseries-seven-names:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar",
     "2026-12-20-adek-eleven-nurseries-seven-names:ar"
    ],
-   "observed": "2026-12-29",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -11645,6 +11670,11 @@
     "title"
    ],
    "tokens": [
+    {
+     "token": "22/10/2025 12:00:00",
+     "verdict": "script-mismatch",
+     "token_script": "latin"
+    },
     {
      "token": "22/10/2025 12:00:00 م",
      "verdict": "found",
@@ -11988,7 +12018,8 @@
   {
    "url": "https://www.adek.gov.ae/ar-AE/Sitemap",
    "pieces": [
-    "2026-12-16-adek-five-test-pages:ar"
+    "2026-12-16-adek-five-test-pages:ar",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
    "observed": "2026-12-17",
    "status": 200,
@@ -13078,9 +13109,11 @@
   {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
    "pieces": [
-    "2026-12-20-adek-eleven-nurseries-seven-names:en"
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-20-adek-eleven-nurseries-seven-names:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
-   "observed": "2026-12-29",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -13093,7 +13126,23 @@
    ],
    "tokens": [
     {
+     "token": "https://www.adek.gov.ae/Media Centre/News/Al Saff Al Emirati A New Provision Across Abu Dhabi Private Nurseries",
+     "verdict": "absent"
+    },
+    {
+     "token": "summary_large_image",
+     "verdict": "absent"
+    },
+    {
      "token": "22 Oct 2025, 12:00 PM",
+     "verdict": "found",
+     "form": "body",
+     "forms": [],
+     "h1_served": true,
+     "standing": "running-text"
+    },
+    {
+     "token": "11 private nurseries have adopted the program so far, with more set to join this initiative later this academic year",
      "verdict": "found",
      "form": "body",
      "forms": [],
@@ -13150,6 +13199,14 @@
      "token": "تعيين ما لا يقل عن تربويتين إماراتيتين ضمن الكادر التعليمي",
      "verdict": "script-mismatch",
      "token_script": "arabic"
+    },
+    {
+     "token": "og:description",
+     "verdict": "absent"
+    },
+    {
+     "token": "twitter:description",
+     "verdict": "absent"
     }
    ],
    "state": "partial"
@@ -13424,9 +13481,10 @@
    "url": "https://www.adek.gov.ae/en/Sitemap",
    "pieces": [
     "2026-12-16-adek-five-test-pages:en",
-    "2026-12-16-adek-five-test-pages:ar"
+    "2026-12-16-adek-five-test-pages:ar",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
-   "observed": "2026-12-27",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -13472,6 +13530,10 @@
     {
      "token": "qa_chrome_links",
      "verdict": "absent"
+    },
+    {
+     "token": "/Media-Centre/Public-Holidays",
+     "verdict": "absent"
     }
    ],
    "state": "partial"
@@ -13483,6 +13545,7 @@
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar",
     "2026-12-16-adek-five-test-pages:ar",
     "2026-12-17-adek-index-two-clocks-one-register:ar",
+    "2026-12-17-adek-nursery-slug-school-page:ar",
     "2026-12-20-adek-eleven-nurseries-seven-names:ar"
    ],
    "observed": "2026-12-31",
@@ -18994,7 +19057,7 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -19087,7 +19150,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -19127,7 +19190,7 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -19194,7 +19257,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -19229,7 +19292,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -19263,7 +19326,7 @@
    "pieces": [
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -19289,7 +19352,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -19423,7 +19486,7 @@
     "2026-07-28-england-report-cards-first-term:en",
     "2026-07-28-england-report-cards-first-term:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -19506,7 +19569,7 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -19544,7 +19607,7 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -19642,7 +19705,7 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -19784,7 +19847,7 @@
     "2026-11-12-england-ofsted-exempt-cohort:en",
     "2026-11-12-england-ofsted-exempt-cohort:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
@@ -20259,11 +20322,11 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:2353",
+   "written_in": "latin:2389",
    "forms_read": [
     "h1",
     "headline",
@@ -20301,7 +20364,7 @@
    "pieces": [
     "2026-07-07-us-naep-honesty-gap:en"
    ],
-   "observed": "2026-11-30",
+   "observed": "2027-01-01",
    "status": 403,
    "note": "HTTPError",
    "ctype": "",
@@ -20313,11 +20376,11 @@
     "2026-05-31-indonesia-permen-13-coding-ai:en",
     "2026-05-31-indonesia-permen-13-coding-ai:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "latin:8044",
+   "written_in": "latin:8016",
    "forms_read": [
     "h1",
     "og:title",
@@ -20351,11 +20414,11 @@
     "2026-07-07-ukraine-wartime-schooling:en",
     "2026-07-07-ukraine-wartime-schooling:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html; charset=utf-8",
-   "written_in": "cyrillic:23477",
+   "written_in": "cyrillic:23578",
    "forms_read": [
     "h1",
     "og:title",
@@ -20382,11 +20445,11 @@
     "2026-06-17-korea-aidt-reversal:en",
     "2026-06-17-korea-aidt-reversal:ar"
    ],
-   "observed": "2026-11-30",
+   "observed": "2027-01-01",
    "status": 200,
    "note": "",
    "ctype": "text/html;charset=utf-8",
-   "written_in": "latin:6036",
+   "written_in": "latin:6085",
    "forms_read": [
     "h1",
     "headline",
@@ -21983,9 +22046,7 @@
    "url": "https://www.moe.edu.kw/",
    "pieces": [
     "2026-12-26-kuwait-pirls-two-school-counts:en",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en",
-    "2026-12-26-kuwait-pirls-two-school-counts:ar",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-26",
    "status": 200,
@@ -22386,7 +22447,6 @@
    "url": "https://www.moe.edu.kw/robots.txt",
    "pieces": [
     "2026-12-26-kuwait-pirls-two-school-counts:en",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en",
     "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-26",
@@ -22435,7 +22495,6 @@
    "url": "https://www.moe.edu.kw/sitemap.xml",
    "pieces": [
     "2026-12-26-kuwait-pirls-two-school-counts:en",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en",
     "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-26",
@@ -22515,6 +22574,18 @@
     }
    ],
    "state": "partial"
+  },
+  {
+   "url": "https://www.moe.edu.ps/",
+   "pieces": [
+    "2026-12-31-oman-moe-seventy-seven-bytes-two-versions:en",
+    "2026-12-31-oman-moe-seventy-seven-bytes-two-versions:ar"
+   ],
+   "observed": "2027-01-01",
+   "state": "not-yet-asked",
+   "status": null,
+   "note": "",
+   "ctype": ""
   },
   {
    "url": "https://www.moe.edu.ps/c/30862",

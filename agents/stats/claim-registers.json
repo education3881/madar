@@ -1,5 +1,5 @@
 {
- "observed": "2026-12-31",
+ "observed": "2027-01-01",
  "registers": [
   {
    "url": "http://ar.moe.gov.cn/",
@@ -1537,6 +1537,18 @@
    "state": "archived"
   },
   {
+   "url": "https://home.moe.gov.om/",
+   "pieces": [
+    "2026-12-31-oman-moe-seventy-seven-bytes-two-versions:en",
+    "2026-12-31-oman-moe-seventy-seven-bytes-two-versions:ar"
+   ],
+   "observed": "2027-01-01",
+   "archived": true,
+   "snapshot": "2026-11-19",
+   "archive_note": "200",
+   "state": "archived"
+  },
+  {
    "url": "https://home.moe.gov.om/ar/pages/17/show/522",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
@@ -2344,9 +2356,7 @@
    "url": "https://moe.gov.bh/sitemap.xml",
    "pieces": [
     "2026-12-02-gcc-three-ministries-none-of-eleven-tables:en",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en",
-    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:ar"
+    "2026-12-02-gcc-three-ministries-none-of-eleven-tables:ar"
    ],
    "observed": "2026-12-03",
    "archived": true,
@@ -2366,6 +2376,18 @@
    "origin": 403,
    "origin_note": "GET",
    "state": "walled-no-snapshot"
+  },
+  {
+   "url": "https://moe.gov.om/",
+   "pieces": [
+    "2026-12-31-oman-moe-seventy-seven-bytes-two-versions:en",
+    "2026-12-31-oman-moe-seventy-seven-bytes-two-versions:ar"
+   ],
+   "observed": "2027-01-01",
+   "archived": true,
+   "snapshot": "2026-12-05",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://moe.gov.sa/ar",
@@ -3775,10 +3797,11 @@
     "2026-12-17-adek-nursery-slug-school-page:en",
     "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
-   "observed": "2026-12-18",
-   "archived": null,
-   "archive_note": "archive error: timeout",
-   "state": "archive-unknown"
+   "observed": "2027-01-01",
+   "archived": true,
+   "snapshot": "2026-08-15",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/ADEK-and-PureHealth-Partner-to-Develop-Emirati-Talent-and-Strengthen-Inclusive-Education",
@@ -3844,7 +3867,9 @@
   {
    "url": "https://www.adek.gov.ae/ar-AE/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
    "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
     "2026-12-20-adek-eleven-nurseries-seven-names:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar",
     "2026-12-20-adek-eleven-nurseries-seven-names:ar"
    ],
    "observed": "2026-12-18",
@@ -3918,7 +3943,9 @@
    "url": "https://www.adek.gov.ae/ar-AE/Sitemap",
    "pieces": [
     "2026-12-16-adek-five-test-pages:en",
-    "2026-12-16-adek-five-test-pages:ar"
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-16-adek-five-test-pages:ar",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,
@@ -4148,10 +4175,11 @@
     "2026-12-17-adek-nursery-slug-school-page:en",
     "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
-   "observed": "2026-12-18",
-   "archived": null,
-   "archive_note": "archive error: timeout",
-   "state": "archive-unknown"
+   "observed": "2027-01-01",
+   "archived": true,
+   "snapshot": "2026-08-15",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/ADEK-and-PureHealth-Partner-to-Develop-Emirati-Talent-and-Strengthen-Inclusive-Education",
@@ -4228,7 +4256,9 @@
   {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/Al-Saff-Al-Emirati-A-New-Provision-Across-Abu-Dhabi-Private-Nurseries",
    "pieces": [
+    "2026-12-17-adek-nursery-slug-school-page:en",
     "2026-12-20-adek-eleven-nurseries-seven-names:en",
+    "2026-12-17-adek-nursery-slug-school-page:ar",
     "2026-12-20-adek-eleven-nurseries-seven-names:ar"
    ],
    "observed": "2026-12-18",
@@ -4243,10 +4273,11 @@
     "2026-12-17-adek-nursery-slug-school-page:en",
     "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
-   "observed": "2026-12-18",
-   "archived": null,
-   "archive_note": "archive error: timeout",
-   "state": "archive-unknown"
+   "observed": "2027-01-01",
+   "archived": true,
+   "snapshot": "2026-07-21",
+   "archive_note": "200",
+   "state": "archived"
   },
   {
    "url": "https://www.adek.gov.ae/en/Media-Centre/News/Inclusive-Education-Initiative-as-Part-of-the-Abu-Dhabi-Strategy-for-People-of-Determination",
@@ -4289,7 +4320,9 @@
    "url": "https://www.adek.gov.ae/en/Sitemap",
    "pieces": [
     "2026-12-16-adek-five-test-pages:en",
-    "2026-12-16-adek-five-test-pages:ar"
+    "2026-12-17-adek-nursery-slug-school-page:en",
+    "2026-12-16-adek-five-test-pages:ar",
+    "2026-12-17-adek-nursery-slug-school-page:ar"
    ],
    "observed": "2026-12-17",
    "archived": true,
@@ -4303,12 +4336,14 @@
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:en",
     "2026-12-16-adek-five-test-pages:en",
     "2026-12-17-adek-index-two-clocks-one-register:en",
+    "2026-12-17-adek-nursery-slug-school-page:en",
     "2026-12-17-adek-parent-survey-no-figure:en",
     "2026-12-20-adek-eleven-nurseries-seven-names:en",
     "2026-12-24-adek-three-names-one-rule:en",
     "2026-12-16-abu-dhabi-nursery-seats-two-announcements:ar",
     "2026-12-16-adek-five-test-pages:ar",
     "2026-12-17-adek-index-two-clocks-one-register:ar",
+    "2026-12-17-adek-nursery-slug-school-page:ar",
     "2026-12-17-adek-parent-survey-no-figure:ar",
     "2026-12-20-adek-eleven-nurseries-seven-names:ar",
     "2026-12-24-adek-three-names-one-rule:ar"
@@ -4399,12 +4434,12 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": false,
    "archive_note": "no snapshot",
-   "origin": 200,
-   "origin_note": "HEAD",
-   "state": "live-only"
+   "origin": 403,
+   "origin_note": "GET",
+   "state": "walled-no-snapshot"
   },
   {
    "url": "https://www.aljazeera.com/features/2026/4/8/yemens-teachers-pushed-to-the-brink-as-salaries-collapse",
@@ -4412,7 +4447,7 @@
     "2026-07-07-yemen-teacher-pay-continuity:en",
     "2026-07-07-yemen-teacher-pay-continuity:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-09-06",
    "archive_note": "200",
@@ -4424,7 +4459,7 @@
     "2026-07-07-sudan-exam-continuity:en",
     "2026-07-07-sudan-exam-continuity:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-07-25",
    "archive_note": "200",
@@ -4436,7 +4471,7 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-08-20",
    "archive_note": "200",
@@ -4448,7 +4483,7 @@
     "2026-05-27-uae-madrasa-tiktok:en",
     "2026-05-27-uae-madrasa-tiktok:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2025-05-15",
    "archive_note": "200",
@@ -4460,7 +4495,7 @@
     "2026-07-07-lebanon-crisis-schooling:en",
     "2026-07-07-lebanon-crisis-schooling:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2025-11-10",
    "archive_note": "200",
@@ -4472,7 +4507,7 @@
     "2026-06-10-rak-iqra-arabic-diglossia:en",
     "2026-06-10-rak-iqra-arabic-diglossia:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-07-12",
    "archive_note": "200",
@@ -4484,7 +4519,7 @@
     "2026-07-16-australia-naplan-reset:en",
     "2026-07-16-australia-naplan-reset:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 403,
@@ -4558,7 +4593,7 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-06-11",
    "archive_note": "200",
@@ -4570,7 +4605,7 @@
     "2026-06-20-oman-school-performance-ratings:en",
     "2026-06-20-oman-school-performance-ratings:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-07-20",
    "archive_note": "200",
@@ -4582,7 +4617,7 @@
     "2026-05-27-egypt-ekb-decade:en",
     "2026-05-27-egypt-ekb-decade:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2025-02-11",
    "archive_note": "200",
@@ -4594,7 +4629,7 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-08-12",
    "archive_note": "200",
@@ -4606,7 +4641,7 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-02-11",
    "archive_note": "200",
@@ -4629,7 +4664,7 @@
     "2026-05-26-bahrain-bqa-public-grades:en",
     "2026-05-26-bahrain-bqa-public-grades:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -4642,7 +4677,7 @@
     "2026-05-26-bahrain-bqa-public-grades:en",
     "2026-05-26-bahrain-bqa-public-grades:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2025-12-31",
    "archive_note": "200",
@@ -4654,7 +4689,7 @@
     "2026-05-26-bahrain-bqa-public-grades:en",
     "2026-05-26-bahrain-bqa-public-grades:ar"
    ],
-   "observed": "2026-11-28",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-01-01",
    "archive_note": "200",
@@ -4677,7 +4712,7 @@
     "2026-05-26-bahrain-bqa-public-grades:en",
     "2026-05-26-bahrain-bqa-public-grades:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -4690,7 +4725,7 @@
     "2026-05-26-bahrain-bqa-public-grades:en",
     "2026-05-26-bahrain-bqa-public-grades:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-01-18",
    "archive_note": "200",
@@ -4737,7 +4772,7 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -4750,7 +4785,7 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-11-28",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2024-11-08",
    "archive_note": "200",
@@ -4762,9 +4797,9 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
-   "snapshot": "2026-10-09",
+   "snapshot": "2026-12-03",
    "archive_note": "200",
    "state": "archived"
   },
@@ -4798,7 +4833,7 @@
     "2026-07-06-morocco-ecoles-pionnieres:en",
     "2026-07-06-morocco-ecoles-pionnieres:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -4811,7 +4846,7 @@
     "2026-07-07-gaza-education-continuity:en",
     "2026-07-07-gaza-education-continuity:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2025-09-22",
    "archive_note": "200",
@@ -4823,7 +4858,7 @@
     "2026-09-19-egypt-baccalaureate-published-first:en",
     "2026-09-19-egypt-baccalaureate-published-first:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-06-11",
    "archive_note": "200",
@@ -4847,7 +4882,7 @@
     "2026-07-07-turkiye-earthquake-school-recovery:en",
     "2026-07-07-turkiye-earthquake-school-recovery:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2025-09-26",
    "archive_note": "200",
@@ -4932,7 +4967,7 @@
     "2026-07-07-us-naep-honesty-gap:en",
     "2026-07-07-us-naep-honesty-gap:ar"
    ],
-   "observed": "2026-11-28",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-05-30",
    "archive_note": "200",
@@ -4992,7 +5027,7 @@
     "2026-09-14-africa-best-system-ruler:en",
     "2026-09-14-africa-best-system-ruler:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2025-08-03",
    "archive_note": "200",
@@ -5004,7 +5039,7 @@
     "2026-07-07-nz-ncea-corequisite:en",
     "2026-07-07-nz-ncea-corequisite:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-07-11",
    "archive_note": "200",
@@ -5136,7 +5171,7 @@
     "2026-08-28-sierra-leone-sleic-outcomes:en",
     "2026-08-28-sierra-leone-sleic-outcomes:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-10-15",
    "archive_note": "200",
@@ -5148,7 +5183,7 @@
     "2026-08-28-sierra-leone-sleic-outcomes:en",
     "2026-08-28-sierra-leone-sleic-outcomes:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -5161,7 +5196,7 @@
     "2026-08-28-sierra-leone-sleic-outcomes:en",
     "2026-08-28-sierra-leone-sleic-outcomes:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -5174,7 +5209,7 @@
     "2026-08-28-sierra-leone-sleic-outcomes:en",
     "2026-08-28-sierra-leone-sleic-outcomes:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-10-15",
    "archive_note": "200",
@@ -5186,7 +5221,7 @@
     "2026-08-28-sierra-leone-sleic-outcomes:en",
     "2026-08-28-sierra-leone-sleic-outcomes:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": false,
    "archive_note": "no snapshot",
    "origin": 200,
@@ -5199,7 +5234,7 @@
     "2026-08-28-sierra-leone-sleic-outcomes:en",
     "2026-08-28-sierra-leone-sleic-outcomes:ar"
    ],
-   "observed": "2026-11-27",
+   "observed": "2027-01-01",
    "archived": true,
    "snapshot": "2026-10-15",
    "archive_note": "200",
@@ -6797,9 +6832,7 @@
    "url": "https://www.moe.edu.kw/",
    "pieces": [
     "2026-12-26-kuwait-pirls-two-school-counts:en",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en",
-    "2026-12-26-kuwait-pirls-two-school-counts:ar",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-26",
    "archived": true,
@@ -6887,9 +6920,7 @@
    "url": "https://www.moe.edu.kw/robots.txt",
    "pieces": [
     "2026-12-26-kuwait-pirls-two-school-counts:en",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en",
-    "2026-12-26-kuwait-pirls-two-school-counts:ar",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-26",
    "archived": true,
@@ -6901,15 +6932,24 @@
    "url": "https://www.moe.edu.kw/sitemap.xml",
    "pieces": [
     "2026-12-26-kuwait-pirls-two-school-counts:en",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:en",
-    "2026-12-26-kuwait-pirls-two-school-counts:ar",
-    "2026-12-31-kuwait-moe-forty-two-routes-no-dates:ar"
+    "2026-12-26-kuwait-pirls-two-school-counts:ar"
    ],
    "observed": "2026-12-26",
    "archived": true,
    "snapshot": "2026-10-05",
    "archive_note": "200",
    "state": "archived"
+  },
+  {
+   "url": "https://www.moe.edu.ps/",
+   "pieces": [
+    "2026-12-31-oman-moe-seventy-seven-bytes-two-versions:en",
+    "2026-12-31-oman-moe-seventy-seven-bytes-two-versions:ar"
+   ],
+   "observed": "2027-01-01",
+   "archived": null,
+   "archive_note": "not yet asked",
+   "state": "archive-unknown"
   },
   {
    "url": "https://www.moe.edu.ps/c/30862",
