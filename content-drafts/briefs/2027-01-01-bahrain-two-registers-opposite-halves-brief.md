@@ -223,3 +223,124 @@ give an address of its own.
 (2026-09-06). **This row may not flip before 2027-01-04** and it is **not** part of the opening pair, so it
 moves no registry row. **The captures, hashes and the full sweep are in
 `content-drafts/recon/2027-01-01-ed11-bahrain-two-registers-first-party-read.md`.**
+
+---
+
+## 8 · AMENDED AT CELL 2, 2027-01-01, BY THE REGISTERS — TWO OF THE FOUR KILL CONDITIONS FIRED, AND THE PIECE IS BETTER FOR BOTH
+
+**The amendment goes into the brief rather than waiting for a verdict** (the 2026-12-01 Kurdistan precedent:
+a licence in a brief that cell 6 has to repair was a defect the brief could have prevented). **Sections 2 and
+3 above are SUPERSEDED in the two places named here and are otherwise correct; the superseded readings are
+left standing as the record of what this desk believed at cell 1.**
+
+### 8.1 · KILL CONDITION 1 FIRED: `/en/<anything>` RETURNS 200, SO THE CELL-1 FIGURE OF "142 OF 147 ANSWER 200" IS NOT A MEASUREMENT AT ALL
+
+`https://moe.gov.bh/en/this-path-does-not-exist-12345` answers **200**, `text/html`, 103,556 bytes, titled
+*Ministry of Education | Kingdom of Bahrain*. So does `/en/robots.txt`, and so does `/en/sitemap.xml` — the
+probe this kill condition was written to run. **There is no English index: there is a catch-all that returns
+200 for every path under the prefix**, and a status code under `/en/` is evidence of nothing.
+
+**AND THE CATCH-ALL IS THE FINDING THIS PIECE NOW LEADS THE MINISTRY'S HALF WITH.** Its served text prints
+**`404`** and the sentence **"The page might have been moved or no longer exists"**. *The register tells a
+reader the page is gone and tells every machine the request succeeded.*
+
+**Re-measured with a content discriminator instead of a status code** — all 147 declared Arabic paths
+rewritten to `/en` and dereferenced sequentially with no redirect followed, each response's `<title>` read
+and each body tested for that sentence:
+
+| what the English twin of a declared Arabic address actually serves | count |
+|---|---|
+| a real English page | **137** |
+| the soft 404, at status **200** | **5** |
+| a **302** into an error route | **5** |
+| **total** | **147** |
+
+The 137 carry **108 distinct titles**, which answers **kill condition 2**: these are not one page served 137
+times. The repeats are a handful of hub pages — *Customer Service Center* ×9, *Frequently Asked Questions*
+×6, *News* ×5 — which is what a register's own sections look like.
+
+### 8.2 · AND THE SAME SWEEP FOUND FIVE ADDRESSES THE INDEX DECLARES AND THE SERVER SAYS DO NOT EXIST — IN THE EDITION THE INDEX IS WRITTEN FOR
+
+The five soft-404s are all under `/en/community-engagement`. **The decisive test is the Arabic original, because
+those are the addresses the index actually declares**, and all five were dereferenced: **200, and the Arabic
+soft-404 page, on every one.**
+
+- `…/ar/community-engagement`
+- `…/ar/community-engagement?selectedSlug=lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit-donec-eu-lobortis-ligula-nec-porttitor-eros`
+- `…/ar/community-engagement?selectedSlug=together-to-combat-violence-and-addiction`
+- `…/ar/community-engagement?selectedSlug=together-to-combat-violence-and-addiction-788502`
+- `…/ar/community-engagement?selectedSlug=together-to-combat-violence-and-addiction-788502-203152`
+
+**One of the five carries Lorem Ipsum placeholder text in its query string**, declared by the ministry's own
+index. Three are one slug with numeric suffixes accreting. **Quote the `selectedSlug` values as the index's
+own strings and infer nothing about why they are there** — ruling 4 above binds here exactly.
+
+### 8.3 · THE STATUS CODE DEPENDS ON THE PREFIX, AND THAT IS THE MINISTRY'S HALF IN ONE LINE
+
+Same register, same day, one non-existent path asked three ways:
+
+| asked | answer |
+|---|---|
+| `moe.gov.bh/en/<missing>` | **200**, a page printing `404` and *no longer exists* |
+| `moe.gov.bh/ar/<missing>` | **200**, the same page in Arabic |
+| `moe.gov.bh/<missing>` | **302** → `https://moe.gov.bh/<missing>/Error` |
+
+**`/robots.txt` is handled by the third rule**, which is why it 302s: it is not a special case, it is an
+unknown root path. *The draft must say that, because calling the robots redirect deliberate would be inferring
+intent — ruling 4.*
+
+### 8.4 · KILL CONDITION 3 FIRED: BQA DOES NOT REFUSE ENGLISH AN ADDRESS, AND THE CELL-1 FRAMING IS WITHDRAWN
+
+`www.bqa.gov.bh/en` → 301 → `/en/` → 301 → the apex, confirmed on repeated cold connections
+(`--no-keepalive`). **But the control kills the interpretation:** `https://www.bqa.gov.bh/nonsense` and
+`…/this-path-does-not-exist-12345/` **also 301 to the apex**, and any unknown path under `/ar/` 301s to
+`/ar/`. **So `/en` is not a refused address; it is not an address on this register at all**, handled exactly
+as any unknown path is.
+
+**The withdrawn sentence is *BQA's English edition has no address of its own* read as a refusal.** The true
+and narrower one: **this register serves its default edition at the root and its second edition under a
+prefix, so no path names the English edition** — which is an ordinary arrangement and must be reported as
+one. **The word "refuses" may not appear about BQA anywhere in either edition.** *A 301 to the front page
+reads like a decision and is a default, and the only thing that separated them was asking the register a
+question whose answer was already known.*
+
+### 8.5 · WHAT SURVIVES, AND IT IS THE SPINE
+
+The inversion is intact and its axis has moved from *address* to **declaration**:
+
+| | ministry (`moe.gov.bh`) | authority (`bqa.gov.bh`) |
+|---|---|---|
+| second edition's working pages | **137**, 108 distinct titles | served, under `/ar/` |
+| second edition's entries in the index | **ZERO of 148** | **55 of 111** |
+| `<lastmod>` | 148 values, **one timestamp**, `2025-10-07T14:02:11+00:00` | 111 per-page values; 20 distinct on the index, newest **2026-12-31** |
+| `rel="canonical"` | **none on any of three documents** | on both editions |
+| link to the other edition | `javascript:void(N)`, **not a link** | a real `href` with `hreflang` and `lang` |
+| `robots.txt` | **302** into an error route | **200**, 250 bytes, names the index |
+| a missing page | **200** printing `404` | **301** to the edition's own root |
+| declared addresses that do not exist | **5 of 148** | not measured; out of scope for this piece |
+
+*Each register answers the question "what is on this site" in a form the other does not: one is reachable and
+undeclared, the other is declared. Neither uses `<head>` `hreflang`.*
+
+### 8.6 · KILL CONDITION 4: BYTE COUNTS ON `moe.gov.bh` ARE WITHDRAWN AS FIGURES
+
+`moe.gov.bh/en` read **338,562** then **338,564** bytes ninety seconds apart; `/ar/the-ministers-speech` read
+**172,412** then **172,414**. The cause is named and bounded: **16 `__RequestVerificationToken` values and 22
+`javascript:void(N)` integers redraw on every request.** **No byte count of any `moe.gov.bh` document may be
+printed as a figure in either edition** (#184). The two numbers that survive are the ones taken on the
+normalised document — 442,162 characters and one `sha256` for the apex and `/ar` — and the sizes of files
+that carry no token, which on this host is none of them. **BQA's documents are not exempt by assumption and
+were not re-read twice; print no byte count for them either.**
+
+### 8.7 · THE TITLE IS REPLACED, BECAUSE HALF OF IT IS NOW FALSE
+
+*The edition no index names, and the edition no address serves* — **the second clause is withdrawn with 8.4.**
+
+**Title:** *A hundred and forty-eight addresses, and the edition that is in none of them*
+**Arabic:** «مئةٌ وثمانيةٌ وأربعون عنواناً، والنسخةُ التي ليست في أيٍّ منها»
+**Dek:** The Bahraini ministry's index declares 148 addresses, names its English edition in none of them, and
+puts one timestamp on all 148 — while 137 English pages answer, five declared addresses return a page that
+says 404 under a status that says 200, and the same government's quality authority declares both its editions
+and dates each page on its own.
+
+**The slug does not change.** It names the piece's structure, which survives both amendments.

@@ -189,3 +189,29 @@ stores as `&#x648;&#x632;&#x64A;&#x631;…` is an artefact of the instrument (#1
    `lang="en-US" dir="ltr"`; the body text was not compared against the Arabic twin's. Cell 2 widens it.
 3. **Whether BQA's `/en/` → apex 301 holds on another day and from a cold client.** One session is not a day.
 4. **Whether the ministry's 403-to-`curl` is stable.** Measured once, in one minute, on two paths.
+
+---
+
+## 9 · AMENDED AT CELL 2, SAME DAY — SECTIONS 5 AND 8 ARE SUPERSEDED IN TWO PLACES
+
+**Both corrections came from running this file's own section 8, and the full reasoning is in section 8 of
+`content-drafts/briefs/2027-01-01-bahrain-two-registers-opposite-halves-brief.md`.** Summarised here so the
+capture record is not read on its own and believed:
+
+1. **`moe.gov.bh/en/<anything>` returns 200**, including `/en/robots.txt`, `/en/sitemap.xml` and a nonsense
+   path, all at 103,556 bytes and titled *Ministry of Education | Kingdom of Bahrain*. **There is no English
+   index.** The catch-all's served text prints **`404`** and *The page might have been moved or no longer
+   exists*. **So section 5's row reading "`/en` 200" is true of the path and says nothing about any other
+   path, and the 142-of-147 status sweep in section 2 of the brief is withdrawn.** Re-measured with a content
+   discriminator: **137 real English pages with 108 distinct titles, 5 soft-404s at status 200, 5 at 302.**
+2. **`www.bqa.gov.bh` 301s EVERY unknown path to the apex** — `/nonsense` and
+   `/this-path-does-not-exist-12345/` both do it, and unknown paths under `/ar/` go to `/ar/`. **So `/en` is
+   not a refused address, it is not an address at all**, and nothing about BQA's treatment of English may be
+   read as a refusal.
+3. A missing page on `moe.gov.bh` is answered **three different ways by prefix**: `200` with a 404 page under
+   `/en/` and under `/ar/`, and `302` to `<path>/Error` at the root. **`/robots.txt`'s 302 is the third rule
+   and not a special case.**
+4. **Byte counts on `moe.gov.bh` are withdrawn as figures** (#184): `/en` read 338,562 then 338,564 ninety
+   seconds apart, `/ar/the-ministers-speech` 172,412 then 172,414, because 16 antiforgery tokens and 22
+   `javascript:void(N)` integers redraw per request. **Every byte count in section 2 above is a reading taken
+   at a moment, is recorded with its hash, and is not a property of the page.**
