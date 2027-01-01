@@ -344,3 +344,19 @@ says 404 under a status that says 200, and the same government's quality authori
 and dates each page on its own.
 
 **The slug does not change.** It names the piece's structure, which survives both amendments.
+
+### 8.8 · RULING 8.6 NARROWED AT CELL 2, BY MEASUREMENT RATHER THAN BY ASSUMPTION — AND THE NARROWING SUPPLIES #184's OWN CONTROL
+
+8.6 forbade every byte count on both hosts, and its clause about the authority was a **precaution**, stated
+in those words: *not exempt by assumption and not read twice*. **They were then read three times.**
+`www.bqa.gov.bh/robots.txt` returns **250 bytes and the identical `sha256 0f72f4b74e7ddb47…` on all three**,
+and `sitemap_index.xml` returns **4,089 bytes and the identical `sha256 39cd61d338f8…` on all three.**
+
+**So those two lengths are published, and the reason is the control #184 prescribes rather than a judgement
+about which host seems tidier:** the same chain, in the same minutes, reproduces two documents on one host to
+the byte while two documents on the other differ between consecutive readings. *That is what rules the method
+out as the cause — which is precisely the test #184 was filed to demand, and the first time this operation has
+been able to run it across two hosts of one government.*
+
+**The prohibition stands unchanged for `moe.gov.bh` and for every `bqa.gov.bh` document not read three
+times** — which is both editions' own pages, whose lengths appear nowhere in either edition.
