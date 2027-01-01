@@ -63,7 +63,24 @@ agent step ends, so its conclusion is unknown from here by construction and the 
 6. The forward question in `agents/logs/qa-2027-01-01.md`: **how many of the forty gates change their verdict
    between a dirty tree and its own commit?** Today produced one instance in each direction by accident. Two
    builds answer it.
-7. **And the one the second verification earned: is the spelled-out/digit pair assertable?** That item was
+7. **The board was re-scored from disk after the day's work, and Monday's opening is SAFE while one
+   standing instruction is still live and still correct.** Over 109 EN files, 8 held, 101 approved, with
+   room read as a target's own `related:` length against the cap of six: **board minimum 2**, and **ZERO
+   overlap** between the targets the 2 January and 3 January flips would write into
+   (`colombia-icfes`, `panama-five-numbers`; `colombia-icfes`, `nz-ncea-corequisite`) and the targets any
+   of Edition 11's three rows need. **Those two flips cannot strand Monday's pair.** But
+   `2026-12-11-colombia-icfes-four-calendars-no-fonts` sits at **room 2 and is named by THREE held rows** —
+   the 2 January row, the 3 January row and the untagged `japan-mext` single, whose only other target is at
+   room 1. `CLAUDE.md`'s standing instruction, written 27 December, is therefore **re-confirmed from disk
+   five days and four flips later: each of the two January flips should spend its own room-1 alternative
+   and leave `colombia` untouched.** Taking `colombia` twice instead drops `japan-mext` from two targets to
+   one. The AR edition carries the same 109 files and the same 8 held, and `qa_pair_frontmatter` is CLEAN,
+   so the twin limb agrees.
+   *And the first score was WRONG and said so itself: modelling room as rails RECEIVED rather than as the
+   target's own `related:` length produced three NEGATIVE rooms, which a cap cannot produce. The
+   instrument announced its own defect — the third time today an instrument written inside the work lied
+   before it told the truth.*
+8. **And the one the second verification earned: is the spelled-out/digit pair assertable?** That item was
    found because one body stated one quantity twice, in words and in digits, disagreeing — and **nothing in
    this pipeline reads a body against itself.** The row carried it through five cells, in both languages.
 
