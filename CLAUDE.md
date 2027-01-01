@@ -434,8 +434,43 @@ Read on every run, in this order:
    2026-12-22, cells 4 to 7 closed 12-22 and 12-23 across three desks, and it SHIPPED 2026-12-28 as Edition
    10's FIRST piece, which is the founder directive's own instruction for this row executed to the letter.
    The parenthesis above is correct as the record of 2026-11-25 and is not a statement about today.* So
-   **the last pieces to ship are `2026-12-17-adek-index-two-clocks-one-register` AND
-   `2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four`, BOTH on 2026-12-31**, flipped at `a7db0b44`
+   **the last piece to ship is `2026-12-17-adek-nursery-slug-school-page` on 2027-01-01**, *A nursery in the
+   slug, a school on the page, a nursery on the card* / «حضانةٌ في العنوان، ومدرسةٌ في الصفحة، وحضانةٌ في
+   البطاقة» — **EDITION 10's NINTH**, flipped at `aa0e4745` by the FIRST CONTENT RUN of that Dubai day, which
+   opened 00:55:55Z = 04:55:55 +04 and is killed 07:55 +04, so its whole window sits inside one Dubai day.
+   **NOT A TWO-CLOCK SHIP, AND THE CONTROL SAYS SO RATHER THAN THE HABIT:** the prescribed form returns
+   **2027-01-01** and the same command without `-local` returns **2027-01-01**, so the tally of twenty is
+   unmoved for a SIXTH consecutive ship. **THE REGISTRY WAS NOT TOUCHED.** Zero FAIL and zero REFUSED of forty
+   on the FIRST flipped build, control green on all forty on the same parent, all twelve build-job gates CLEAN
+   against the same `dist`, **sitemap 296 to 298 at exactly the +2 derived from `taxonomy.ts`'s own facet bars
+   before any flipped sitemap was read, browse 43 to 43 at the derived net facet change of ZERO** with the
+   facet model VALIDATED at 43 of 43 name for name first, all **seven** remaining held slugs absent from
+   `dist` and from all three sitemap files, and **all three flip-sensitive bills free at 659 and 520 with ZERO
+   provenance rows hand-written.** **THREE reciprocal rails written in both editions and ONE declined at the
+   cap**, inbound 0 to 3 in each edition, and the board re-scored from disk after the writes as a **maximum
+   matching: feasible 7 of 7 under the cap of six and 7 of 7 under the split cap of eight, board minimum TWO,
+   with NO held row losing a target.**
+   **AND THE ONE THING TO CARRY OUT OF IT IS THAT AN ASSIGNMENT CAN PREDICT A RAIL MARGIN AND BE RIGHT, WHICH
+   NOTHING IN THIS FILE HAD YET RECORDED.** The 2026-12-27 weekly review assigned this row to this exact day
+   and wrote beside it *4 targets today, **3 after Monday's flip spends `england-ofsted`** — so it ships on a
+   day when its own margin has already absorbed the cost, and it **declines** `england-ofsted` in writing*.
+   Re-counted from disk five days and **four intervening flips** later: **three permissible targets,
+   `england-ofsted-exempt-cohort` at room 0, and the decline written down.** *Every other forward rail
+   statement this operation has made expired — the 12-31 flip found three of its four rooms shrunk since the
+   cell-7 bill priced them, and this file's own standing sentence says a rail cap is a property of the board
+   on the day. The difference is that this prediction was made about a row whose own margin had already
+   absorbed the one contested slot, so it was a statement about arithmetic that could only improve.*
+   **AND THE SAME RE-COUNT FOUND THE TIGHTNESS THAT ASSIGNMENT CALLS UNCONTESTED, ARRIVING FROM OUTSIDE THE
+   EDITION:** `2026-12-11-colombia-icfes-four-calendars-no-fonts` at room 2 is named by **THREE** held rows
+   whose every alternative sits at room 1 — rows 7 and 8 of this edition, which the 12-27 table describes as
+   *2 permissible targets, neither contested*, and an untagged single commissioned after that table was
+   written. *The word is true in the sense the table's own heading defines — contested means wanted by a row
+   that could otherwise ship FIRST — and incomplete in the sense a flip needs.* **So the window's last two
+   flips each owe what this one did not: re-score from disk AFTER the writes rather than before, and prefer
+   the room-1 alternative, which leaves colombia untouched.** **AND THE SUPERSEDED READING FOLLOWS AND IS
+   CORRECT AS HISTORY.** It read: the last pieces to ship are
+   `2026-12-17-adek-index-two-clocks-one-register` AND
+   `2026-12-25-sierra-leone-mbsse-twenty-three-of-sixty-four`, BOTH on 2026-12-31, flipped at `a7db0b44`
    and `1853bc91` by the FIRST CONTENT RUN of that Dubai day — the first Edition 10's EIGHTH, executing the
    2026-12-24 assignment's own row for this day, the second an UNTAGGED SINGLE on a surplus that run argued
    rather than assumed, being the one row at 7 of 8 neither fenced to a day nor wanted by an edition.
