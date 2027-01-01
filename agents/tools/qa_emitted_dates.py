@@ -47,9 +47,15 @@ WHAT IT ASSERTS
    for the sitemap and `pages/[...slug].astro` for the page — and nothing but
    this limb has ever compared them.
 4. **The copyright year is the site's own date, not the machine's.** Every served
-   HTML document carries the `©` notice, all of them carry ONE year, and that
-   year equals the year of the sitemap's `<lastmod>` for the site root, which is
-   what `copyrightYear()` claims to derive. `valence/index.html` is a DECLARED
+   HTML document carries **this publication's own** `©` notice, all of them carry
+   ONE year, and that year equals the year of the sitemap's `<lastmod>` for the
+   site root, which is what `copyrightYear()` claims to derive.
+   **The words *this publication's own* were added 2027-01-01 and they are the
+   whole of that morning's repair** — the pattern had counted every copyright
+   sign in a served document, including the register footers four pieces QUOTE as
+   evidence, and it red the deploy on the first build of the new year. See
+   `COPYRIGHT_RE` for the measurement and for why NFC normalisation is part of
+   the anchor rather than a nicety. `valence/index.html` is a DECLARED
    exemption, named here rather than skipped: it is a standalone instrument served
    out of `public/` and never rendered through `Base.astro`, so it has no footer
    to carry one (the 08-17 orphan audit's page, same exemption shape as
@@ -88,6 +94,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -97,7 +104,44 @@ REPO = Path(__file__).resolve().parents[2]
 ARTICLE_PAGE_RE = re.compile(r"^(?:ar/)?articles/[^/]+/index\.html$")
 LOC_LASTMOD_RE = re.compile(r"<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>")
 ISO_DAY_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-COPYRIGHT_RE = re.compile(r"©\s*(\d{4})")
+# THIS PUBLICATION'S OWN NOTICE, AND NOT EVERY NOTICE IN THE DOCUMENT.
+#
+# NARROWED 2027-01-01, on the first build of the first day of a new year, by the
+# defect this limb was built to catch arriving in the limb's own OPERAND. The
+# pattern read `©\s*(\d{4})` and counted every copyright sign in a served
+# document, so limb 4 reported `2026 on 8 page(s), 2027 on 298 page(s)` and red
+# the deploy. The eight are FOUR PIECES IN TWO EDITIONS EACH whose quoted spans
+# are somebody else's footers — 'Education Cannot Wait (c) 2026', 'Copyright (c)
+# 2026' on a Fe y Alegria register, '(c) 2026 Abu Dhabi Government. All rights
+# reserved' on two ADEK pages — every one inside quotation marks, cited as
+# evidence, and in three of the four cases the PIECE'S OWN SUBJECT. All eight
+# also carry this publication's own 2027 footer, consistent on all 298.
+#
+# Why it was green until that morning is the whole lesson: until 2026-12-31 this
+# publication's own footer said 2026 too, so the year set held ONE key and the
+# limb passed while reading four pieces' worth of somebody else's footers as
+# ours. The year boundary did not create the defect; it made it visible — on the
+# exact day standing-queue item 46 predicted something would go wrong, and in
+# the exact limb built to catch it. A limb whose population is wider than its
+# subject is silent for exactly as long as the two happen to agree.
+#
+# The anchor is the wordmark the footer template itself supplies
+# (`SiteFooter.astro`: `(c) ${year} Madar -- ...` / `(c) ${year} مدار -- ...`),
+# which narrows the population and weakens NO assertion: any genuine
+# disagreement in this publication's own footer year still reds the build, and
+# the population is asserted below to be every served document bar the declared
+# exemption, so a footer that stops being emitted still reds it too.
+#
+# AND THE DOCUMENT IS NORMALISED TO NFC BEFORE IT IS READ, WHICH IS LOAD-BEARING
+# RATHER THAN TIDY. The served wordmark is DECOMPOSED — `M a d a` U+0304 `r`,
+# the macron as a combining mark — so the precomposed `Madār` this file is
+# written with matched ZERO of the 150 English documents and the first draft of
+# this repair silently read the Arabic edition alone. A string match on a name
+# is a match on a normalisation, which is 2026-09-14's question asked of the
+# bytes instead of the string: where else does the thing I am looking for
+# legitimately appear, and in what form? Measured both ways at the repair:
+# without NFC, 148 of 299; with it, 298 of 299 plus the one declared exemption.
+COPYRIGHT_RE = re.compile(r"©\s*(\d{4})\s+(?:Mad\u0101r|مدار)")
 
 # A served document with no footer, declared with its reason. See limb 4.
 DECLARED_FOOTERLESS = {"valence/index.html"}
@@ -284,7 +328,8 @@ def main() -> int:
     for page in sorted(dist.rglob("*.html")):
         rel = page.relative_to(dist).as_posix()
         html = page.read_text(encoding="utf-8", errors="replace")
-        found = COPYRIGHT_RE.findall(html)
+        # NFC first: the served wordmark is decomposed. See COPYRIGHT_RE.
+        found = COPYRIGHT_RE.findall(unicodedata.normalize("NFC", html))
         if not found:
             (declared if rel in DECLARED_FOOTERLESS else footerless).append(rel)
             continue
@@ -292,13 +337,14 @@ def main() -> int:
             years.setdefault(y, []).append(rel)
     if footerless:
         failures.append(
-            f"limb 4: {len(footerless)} served document(s) carry no copyright notice "
-            f"and are not declared — {footerless[:4]}"
+            f"limb 4: {len(footerless)} served document(s) carry no notice of this "
+            f"publication's own and are not declared — {footerless[:4]}"
         )
     for rel in sorted(DECLARED_FOOTERLESS):
         if rel not in declared and (dist / rel).exists():
             failures.append(
-                f"limb 4: {rel} is declared footerless and now carries a notice — "
+                f"limb 4: {rel} is declared footerless and now carries this "
+                f"publication's own notice — "
                 f"a declared exemption that has stopped applying is a stale exemption"
             )
     if len(years) > 1:
@@ -309,11 +355,56 @@ def main() -> int:
         )
     elif years:
         served_year = next(iter(years))
-        root_year = lastmod[root_url][:4]
-        if served_year != root_year:
+        # THE OPERAND IS THE NEWEST <lastmod> IN THE SITEMAP AND NOT THE ROOT'S.
+        #
+        # CHANGED 2027-01-01, and this is a change of OPERAND and not of strength.
+        # The branch read `lastmod[root_url][:4]` and red on the first build of the
+        # new year with the footer at 2027 and the root at 2026 — BOTH CORRECT,
+        # because since 2026-11-11 they have not been the same quantity:
+        #
+        #   * `copyrightYear()` derives `createLastmodResolver()('/')`. That key
+        #     is OUTSIDE the served-dates register's keyspace, which is keyed on
+        #     the base-prefixed path (`/madar/`), so the call always falls through
+        #     to the PROVENANCE branch and returns
+        #     `max(chrome, newest non-held content file)`. Measured at the repair:
+        #     `resolver('/')` = 2027-01-01T01:10:09Z, `copyrightYear()` = 2027.
+        #   * The sitemap asks the same resolver for `/madar/`, which HITS the
+        #     register, and `served_dates.py` stamps an index page at the CHROME
+        #     CEILING — it must, because `qa_lastmod` limb 2 forbids a `<lastmod>`
+        #     newer than its own URL's provenance ceiling and an index page has no
+        #     own content file. Measured at the repair: `resolver('/madar/')` =
+        #     2026-12-28T00:10:26Z, which is the newest chrome commit exactly.
+        #
+        # So the root's date is bounded above by the newest CHROME commit and the
+        # footer's year is the year of the newest chrome OR CONTENT commit, and the
+        # two diverge precisely when a piece ships in a calendar year later than
+        # the last chrome change. This limb was written on 2026-11-20, NINE DAYS
+        # after the register made the two operands different, and asserted they
+        # were equal; it was green for 42 days because both sides sat in 2026.
+        # *A limb that compares two channels has to be re-read when a third thing
+        # is inserted into one of them.*
+        #
+        # The newest `<lastmod>` in the sitemap IS `copyrightYear()`'s own operand,
+        # and for the reason that makes it robust: a page the register has never
+        # seen falls through to provenance, and the build that first serves a piece
+        # is exactly such a page — so on any day a piece ships, some entry carries
+        # that day. Measured at the repair, BOTH before and after a register
+        # `--update`: 30 of 298 entries at 2027-01-01 with a 25-day-stale register,
+        # 8 of 298 at 2027-01-01 with a fresh one, and the maximum 2027-01-01 in
+        # both. It is also STRICTLY STRONGER against the defect this file exists
+        # for: a December build's clock-derived 2027 reds here and reds on the root
+        # too, while a footer year that lags the corpus reds here ONLY.
+        #
+        # The root's own date is PRINTED below and not asserted (#93): the
+        # divergence above is a real property of two resolver channels and is
+        # raised as its own queue row, and a limb that reds until a resolver is
+        # redesigned would red the deploy where nobody can redesign it.
+        newest = max(lastmod.values())
+        newest_year = newest[:4]
+        if served_year != newest_year:
             failures.append(
-                f"limb 4: the footer says {served_year} and the sitemap's own date for "
-                f"{root_url} is {root_year} — the year is no longer a fact about the tree"
+                f"limb 4: the footer says {served_year} and the newest <lastmod> in the "
+                f"sitemap is {newest} — the year is no longer a fact about the tree"
             )
 
     # ---- limb 5 --------------------------------------------------------
@@ -364,8 +455,11 @@ def main() -> int:
         f"dateModified, the set equal by NAME to the {len(expected)} pages the approved corpus owes, "
         f"every one at or after its own datePublished and equal to the sitemap "
         f"<lastmod> for its own URL; one copyright year ({next(iter(years), '—')}) across "
-        f"{sum(len(p) for p in years.values())} served documents, matching the sitemap's date for "
-        f"{root_url}, with {len(declared)} declared footerless; and {scanned} source files under "
+        f"{sum(len(p) for p in years.values())} served documents, matching the year of the newest "
+        f"<lastmod> in the sitemap ({max(lastmod.values())}), with {len(declared)} declared "
+        f"footerless — the root's own date is {lastmod[root_url]}, PRINTED and not asserted because "
+        f"an index page's date is clamped to the chrome ceiling and the footer's is not; "
+        f"and {scanned} source files under "
         f"web/src read the clock {len(clock_hits)} times. "
         f"Limbs 1-4 compare two emitted channels; limb 5 is the only one that can see a clock, "
         f"because a clock-derived date agrees with itself."
