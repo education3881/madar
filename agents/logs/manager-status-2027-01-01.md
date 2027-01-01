@@ -29,7 +29,7 @@ agent step ends, so its conclusion is unknown from here by construction and the 
 | | |
 |---|---|
 | **Quality** | `qa_emitted_dates` limb 4 repaired in **two places**, seven bites and three controls. Build **exit 0**, zero FAIL and zero REFUSED of forty; all **twelve** build-job gates clean against the same `dist`; sitemap **298** and browse **43** both unmoved; all **eight** held slugs absent from `dist` and from all three sitemap files. |
-| **Content** | Cell 6 closed on `2026-12-30-qatar-moehe-english-pages-declared-arabic` — **PASS WITH ITEMS**, two repairs, one in each edition. Row **5 of 8 → 6 of 8**. Every figure in the piece reproduced, two days later, at a different desk. |
+| **Content** | **TWO cells closed on two rows, both of them cell 6, both at the second desk.** `2026-12-30-qatar-moehe-english-pages-declared-arabic` — PASS WITH ITEMS, two repairs, one in each edition, row **5 of 8 → 6 of 8**, every figure reproduced. `2026-12-30-syria-moed-eighteen-pages-one-timestamp` — **PASS WITH ITEMS, three items, all three repaired in both editions**, row **5 of 8 → 6 of 8**; the apex answered at a sha256 byte-identical to the drafting desk two days earlier, so every figure was re-derived against the same bytes, and all but one reproduced exactly. |
 | **Research** | **Ruling #185** filed at the point of filing, with all four asserted count homes plus the family's membership list, member count and both halves of its ratio moved in the same commit. `qa_register_shape` CLEAN. |
 | **Growth** | The served-dates register taken from 194 stale entries to **298**, so the sitemap now carries an output-bounded date for every page it lists. Live origin read rather than assumed: **296** URLs against the build's 298. |
 | **Brief** | No. 176, `qa_brief_head` CLEAN, `qa_artefact_render` OK over 207 artefacts. |
@@ -56,9 +56,16 @@ agent step ends, so its conclusion is unknown from here by construction and the 
 3. **Edition 11 opens Monday 4 January** with a pair that must flip in one commit. All three of its rows
    stand at 7 of 8, so the opening is covered twice over.
 4. **Edition 12's slate is owed by Thursday 7 January** and no artefact has started it.
-5. The forward question in `agents/logs/qa-2027-01-01.md`: **how many of the forty gates change their verdict
+5. **Two untagged singles now stand at 6 of 8**, `2026-12-30-qatar-moehe-english-pages-declared-arabic` and
+   `2026-12-30-syria-moed-eighteen-pages-one-timestamp`, each owing cells 7 and 8 and each fenced to no window.
+   Neither is priced, because cell 6 on both added no source entry and moved no figure upward. They are the
+   board's depth behind a fully assigned calendar, not cover for any day on it.
+6. The forward question in `agents/logs/qa-2027-01-01.md`: **how many of the forty gates change their verdict
    between a dirty tree and its own commit?** Today produced one instance in each direction by accident. Two
    builds answer it.
+7. **And the one the second verification earned: is the spelled-out/digit pair assertable?** That item was
+   found because one body stated one quantity twice, in words and in digits, disagreeing — and **nothing in
+   this pipeline reads a body against itself.** The row carried it through five cells, in both languages.
 
 ## Honest note
 
@@ -66,5 +73,13 @@ The day's work was dominated by a gate defect, not by content, and the directive
 That ordering was kept rather than broken: **the gate was the content function**, because a piece on `origin`
 that returns 404 has not shipped in the plan's own sense, and no second piece could be served while the
 deploy was red. The 70% content share is met on that reading and would not be met on a narrower one. The
-content *pipeline* still advanced — one cell, one row, on the cell that is the hardest to get and the only
-one that buys independence.
+content *pipeline* still advanced — and by the close it had advanced **two cells on two rows**, both of them
+the hardest cell to get and the only one that buys a piece any independence at all. The second was taken after
+the day's close had already been written and pushed, which is why the brief and this file were amended rather
+than composed around it. **Five commits, not four.**
+
+*The two verifications together are one finding about this pipeline: both rows' defects were in the piece's own
+prose about its own instrument, not in the registers, and in both cases an instrument written inside the cell
+produced false results before it produced the true one. Ruling #185 was filed out of the first row and was then
+applied inside the second on the same day — where its bite corrected the instrument again, this time by showing
+that one of three corpora was the instrument's own output.*
