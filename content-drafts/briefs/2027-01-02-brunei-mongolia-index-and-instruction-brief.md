@@ -201,3 +201,34 @@ may not be railed at.
 
 **Cell 2 owes a third reading of both registers** and must record it as a third reading on a second date, not
 as a re-quotation of this brief.
+
+---
+
+## 8 · AMENDMENT, SAME DAY, BEFORE ANY DRAFTING — A THIRD REGISTER THAT MAKES THE SUBJECT THE LINK
+
+**Added by this same run's research increment, hours after §1 to §7 were written, and before cell 2 opened.**
+The Edition 12 reachability census (`content-drafts/recon/2027-01-02-ed12-reachability-first-party-read.md`)
+walked eight further registers and one of them is a comparison this piece needs:
+
+**`www.mineduc.gov.rw` holds BOTH halves and still does not join them.** Its apex answers 200. Its
+`robots.txt` answers **200 at 19,505 bytes** and is a real and very large robots file — **564 `User-agent:`
+lines and 575 `Disallow:` lines, counted** — and carries **ZERO `Sitemap:` lines**. And `/sitemap.xml` answers
+**200 at 680 bytes**, a genuine sitemap index whose first child carries `<lastmod>2026-12-16T11:59:27+02:00`.
+
+**Why the draft wants it: a two-case finding reads as a coincidence.** With Brunei and Mongolia alone the
+piece says *each register has one half*, and a reader may fairly answer *so what would two halves look like?*
+Rwanda answers it: **two halves, both substantial, and no sentence anywhere joining them.** So the subject is
+**the link and not the absence**, which is a sharper claim than the one §1 states and is the claim the body
+should make.
+
+**Bounds, binding on cell 2 exactly as §4 binds:**
+
+- **It is ONE register asked once, on 2027-01-02, from this runner.** Cell 2 re-reads it; if it does not
+  reproduce, the comparison is dropped and the two-register finding stands as written.
+- **No claim about Rwandan schooling, about that ministry, or about why its robots file is large.** The
+  counts are counts of lines in a served file.
+- **No claim that the robots file OUGHT to name the index.** Naming it is a convention, not a requirement,
+  and the piece's whole point is that the convention is a convention. The body must say this in its own words
+  or the comparison becomes a reproach, which it is not.
+- **The 19,505 and the 680 are single readings** and are published only if cell 2's reading reproduces them;
+  the three counted figures — 564, 575 and zero — are the load-bearing ones and must be recounted.
