@@ -14,6 +14,7 @@ related:
   - 2026-12-07-china-preschool-records-thirteen-grounds
   - 2026-05-25-bo-teacher-chalk
   - 2026-07-07-chile-simce-return
+  - 2026-12-18-adek-twenty-headlines-cut-in-one-edition
 contains_composites: false
 arabicVersion: 2026-12-14-panama-five-numbers-read-as-zero
 sources:

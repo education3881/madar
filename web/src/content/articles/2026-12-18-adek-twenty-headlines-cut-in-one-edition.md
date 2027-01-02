@@ -11,7 +11,7 @@ themes:
   - access
 edition: 10
 contains_composites: false
-approved: false
+approved: true
 related:
   - 2026-12-11-colombia-icfes-four-calendars-no-fonts
   - 2026-12-14-panama-five-numbers-read-as-zero

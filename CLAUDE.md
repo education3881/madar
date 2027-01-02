@@ -434,7 +434,49 @@ Read on every run, in this order:
    2026-12-22, cells 4 to 7 closed 12-22 and 12-23 across three desks, and it SHIPPED 2026-12-28 as Edition
    10's FIRST piece, which is the founder directive's own instruction for this row executed to the letter.
    The parenthesis above is correct as the record of 2026-11-25 and is not a statement about today.* So
-   **the last piece to ship is `2026-12-17-adek-nursery-slug-school-page` on 2027-01-01**, *A nursery in the
+   **the last piece to ship is `2026-12-18-adek-twenty-headlines-cut-in-one-edition` on 2027-01-02**,
+   *Twenty-one headlines, and two that arrive empty* / «واحدٌ وعشرون عنوانًا، واثنان يصلان فارغَين» —
+   **EDITION 10's TENTH**, flipped by the FIRST CONTENT RUN of that Dubai day, which opened 00:55:49Z =
+   04:55:49 +04 and is killed 07:55 +04, so its whole window sits inside one Dubai day AND one UTC day at
+   once. **NOT A TWO-CLOCK SHIP, AND THE CONTROL SAYS SO RATHER THAN THE HABIT:** the prescribed form returns
+   **2027-01-02** and the same command without `-local` returns **2027-01-02**, so the tally of twenty is
+   unmoved for a SEVENTH consecutive ship. **THE REGISTRY WAS NOT TOUCHED.** Zero FAIL and zero REFUSED of
+   forty on the FIRST flipped build, control green on all forty on the same parent, all twelve build-job gates
+   CLEAN against the same `dist`, **sitemap 298 to 300 at exactly the +2 derived from `taxonomy.ts`'s own
+   facet bars before any flipped sitemap was read, browse 43 to 43 at the derived net facet change of ZERO**
+   with the facet model VALIDATED at 43 of 43 name for name first, all **seven** remaining held slugs absent
+   from `dist` and from all three sitemap files, and **all three flip-sensitive bills RE-RUN and free at 667
+   and 527 with ZERO provenance rows hand-written** — which on this row is the point rather than a formality,
+   it being the one row of this edition that ever owed BOTH register gates, paid on 2026-12-22, with four
+   artefacts recording the payment. *A bill paid against a smaller corpus is not a bill paid — the lesson filed
+   about this very row — and running the gate again is one command.*
+   **ONE reciprocal rail written in both editions and the other DECLINED WITH ROOM 2 STILL IN IT AND TWO NAMED
+   PAYEES**, inbound 0 to 1 in each edition at the limb's minimum exactly, and the board re-scored from disk
+   AFTER the writes as a **maximum matching: feasible 7 of 7 under the cap of six and 7 of 7 under the split
+   cap of eight, board minimum TWO, with NO held row losing a target.**
+   **AND THE ONE THING TO CARRY OUT OF IT IS THAT THIS IS THE FIRST FLIP IN THIS OPERATION'S RECORD TO EXECUTE
+   A RAIL INSTRUCTION THE RUN BEFORE IT WROTE, RATHER THAN DERIVE ITS OWN.** The 01-01 gate found
+   `2026-12-11-colombia-icfes-four-calendars-no-fonts` at room 2 named by THREE held rows whose every
+   alternative sits at room 1, called the 12-27 review's *neither contested* true in the sense that review's
+   heading defines and incomplete in the sense a flip needs, and prescribed the repair for both remaining
+   flips by name: *prefer `panama` at room 1 for row 7, `nz-ncea` at room 1 for row 8, which leaves colombia
+   untouched, and re-score from disk AFTER the writes rather than before.* Executed in both halves and then
+   proved: panama 5 to 6 to the cap, colombia untouched at room 2, and the matching showing both its
+   claimants still fit. *Every other forward rail statement this operation has made expired, and the standing
+   sentence above says a rail cap is a property of the board on the day. The difference is not that this
+   prediction was luckier: it named the only two rows that could spend the contested slot, and those two rows
+   were its only readers.* **ITS CELL 8 ASSERTED THE STILL'S PROSE AGAINST THE DRAWING AT 34 OF 34 WITH NO
+   REPAIR AND THE DRAWING UNTOUCHED, the SECOND consecutive clean one**, and the strongest check in it ties
+   the drawing to the world rather than to itself — the loss multiset read off the coordinates is `103 91 78
+   69 66 63 61 57 55 54 52 48 44 37 34 25 24 24 16 13 7`, identical and in the same order to the list cell 6's
+   Verifier published after re-fetching all 343 addresses at a third desk. **The harness returned 32 of 34
+   first and BOTH failures were defects in this desk's own probe**, one asserting 40 ink lines where 21 uppers
+   plus 19 lowers is 40 rules OF WHICH ONE IS ORANGE, the other testing a lower-case string against a `<desc>`
+   that states it in capitals. *A manufactured defect reads exactly like a found one, and what separated them
+   was reading the output rather than believing it.* Gate:
+   `content-drafts/verdicts/2027-01-02-adek-twenty-headlines-cut-in-one-edition-publish-gate.md`.
+   **AND THE SUPERSEDED READING FOLLOWS AND IS CORRECT AS HISTORY.** It read: the last piece to ship is
+   `2026-12-17-adek-nursery-slug-school-page` on 2027-01-01, *A nursery in the
    slug, a school on the page, a nursery on the card* / «حضانةٌ في العنوان، ومدرسةٌ في الصفحة، وحضانةٌ في
    البطاقة» — **EDITION 10's NINTH**, flipped at `aa0e4745` by the FIRST CONTENT RUN of that Dubai day, which
    opened 00:55:55Z = 04:55:55 +04 and is killed 07:55 +04, so its whole window sits inside one Dubai day.
