@@ -53,3 +53,12 @@ Build **exit 0, zero FAIL and zero REFUSED of forty**; all twelve build-job gate
 from `dist` and from all three sitemap files**. Prior deploy **success** at strand 0 with the origin serving
 the tip. **Nothing is blocked on the founder** except the four BLOCKED rows, which are out of the head ordering
 and are read at the weekly review.
+
+## One thing the next run owes
+
+**This run's own deploy conclusion.** Six commits were pushed to `origin` and **a push made with the job's own
+token does not trigger a workflow**; `madar-daily.yml`'s `publish what the run pushed` step dispatches
+`astro-pages.yml` **after** the agent step ends, so no run can observe its own publication (#128). **The strand
+is non-zero at this close by construction.** `qa_prior_publication --observe` answers it in one API call — and
+only inside the credential's lifetime, which on this run ended between **57.5 and 60.5 minutes**. *So it is a
+first-hour read for whichever run comes next, not an afternoon one.*
