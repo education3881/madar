@@ -99,8 +99,9 @@ ministry's 266 bytes **reproduced to the byte across four weeks**, which is #184
 1. **Edition 11's SIXTH row is owed and nothing on the slate is spare for it.** The slate of nine has four
    unspent candidates on paper and, as of today, **at most one that can be drafted** — candidate 3's unspent
    six-register comparison, whose obstacle is editorial and is named in the disposition recon: five of its
-   seven registers are already the subject of a board row and `mehe.gov.lb` has now become the sixth, so only
-   `moed.gov.sy`'s sibling `mehe.gov.lb` is spoken for and the comparison would re-read six pieces' sources.
+   seven registers were already the subject of a board row this morning, and **row 5 has now taken the sixth,
+   `mehe.gov.lb`, which that recon named as the only one no row touched** — so six of the seven are spoken
+   for and the comparison would re-read six pieces' own sources.
    **The argument this run makes is to commission from a door walked that week rather than from a slate
    anchored days earlier** — which is how row 5 was found.
 2. **Edition 11 opens Monday 4 January with a registry floor of TWO**, and three rows stand at 7 of 8. They
