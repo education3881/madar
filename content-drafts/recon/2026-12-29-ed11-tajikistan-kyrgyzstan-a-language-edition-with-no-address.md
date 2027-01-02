@@ -153,3 +153,36 @@ it, adds the fourth shape and the only positive control** — Bahrain's ministry
 and declares neither, while its own quality authority declares both
 (`content-drafts/recon/2026-12-29-ed11-bahrain-two-registers-one-government-opposite-answers.md`). Four shapes of one
 question now sit on this slate, which is a theme the Editor can name. **Six anchored, three owed.**
+
+---
+
+## AMENDED 2027-01-02 — §5.6's OWED RE-READ WAS RUN AND IT SPLIT: ONE HALF REPRODUCES TO THE BYTE AND THE OTHER WILL NOT OPEN A SOCKET
+
+**Kyrgyzstan — DISCHARGED, and exactly.** Every §4 figure returns identical four days later: apex 200 at
+**62,135 bytes** declaring `lang="ky"` with the same title and **zero `hreflang`**; **101 distinct hrefs**
+(118 total, against 117); the «Башка тилде» dropdown holding its one `Русский` entry; `/lang/ru/`,
+`/lang/ky/` and `/lang/en/` each **302 with a zero-byte body and `Location: /`**; the apex after the Russian
+switch **62,135 bytes declaring `lang="ky"`**; the cookie that switch sets still **`django_language=ky`**;
+`Accept-Language: ru-RU` and `en-US` both **62,135**; and `/sitemap.xml`, `/ru/` and `/ky/` each **404 at
+29,264 bytes**. **§3's view-counter caveat did not bite — the byte count is identical, not identical-but-for-two.**
+*An equality claim that names what varies is not weakened when nothing varies; it is the only kind that can
+be checked at all.*
+
+**Tajikistan — NOT DISCHARGED. `maorif.tj` does not answer this desk.** DNS resolves
+(`217.11.187.206`); **TCP 443 and TCP 80 both TIME OUT** — no response, not a refusal; **fourteen HTTPS
+probes across roughly fourteen minutes every one of them `curl (28) Connection timed out`**, re-confirmed at
+01:44:15Z. The apex, both locale switches, both switched reads, all four 404 controls and all three
+`Accept-Language` probes returned status `000` and zero bytes. **The same-minute control is named**:
+`bqa.gov.bh` resolved, opened TCP 443 and answered over HTTPS in the same minutes, so outbound networking
+from this runner was working throughout.
+
+**Disposition: HALF-ANCHORED, NOT COMMISSIONABLE.** §0 of this file says in its own words that neither half
+is a finding on its own, because a single register behaving oddly is a client complaint until a second
+register behaves differently. **Half an inversion is not a finding.** Per #20, fourteen timeouts are not a
+death — but they are a candidate that cannot be drafted today.
+
+**And the pair of failures is a finding about this operation's instruments rather than about either
+ministry**: Tajikistan **times out** and Myanmar's register **refuses** in under a second, and
+`curl -w '%{http_code}'` prints `000` for both while every door census this operation has run prints a blank
+cell for both. *A refusal and a silence are different facts about a host.* Full disposition:
+`content-drafts/recon/2027-01-02-ed11-fifth-row-three-doors-walked-three-refused.md`.

@@ -138,3 +138,36 @@ edition can.
 would be needed for a browse page — it is not among the 45 countries one piece from a facet
 (`agents/growth/2026-12-29-browse-coverage-re-measured-and-the-cheapest-facet.md`), and that is recorded so
 nobody reads the tie-break as an argument here.
+
+
+---
+
+## AMENDED 2027-01-02 BY THE FIRST CONTENT RUN OF THAT DUBAI DAY — THE SCOPE PARAGRAPH'S EDITORIAL CLAIM IS FALSE, AND THE HOST NO LONGER ANSWERS. THE SUPERSEDED READING ABOVE IS LEFT STANDING AS THE RECORD OF WHAT THIS DESK BELIEVED ON 2026-12-29.
+
+**One — "it would be this publication's FIRST PIECE ON MYANMAR" is false, and the derivation that produced
+it was run correctly.** `grep -l '^country: Myanmar'` over the approved corpus returns **zero files**, which
+is true and is what §1 says. `grep -li 'myanmar'` over the same directory returns **nine**, and one is
+**`2026-07-07-rohingya-myanmar-curriculum`** — `approved: true`, served, Edition 03, **Myanmar in its slug**,
+**Myanmar in its dek**, the word occurring **13 times** in the file, filed `country: Bangladesh`. The true
+claim is *the first piece on Myanmar's ministry, the first to read a Myanmar government register, and the
+first piece with Myanmar as a subject in 179 days.*
+
+*This is the 2026-12-01 Iraq error with the prescribed repair applied. That row asserted a geography's
+coverage from memory and the lesson filed was that coverage is derivable — `grep -l '^country: Iraq'` over
+one directory. Here that exact derivation ran and returned the wrong answer: a geography's coverage is not a
+`country:` field. It lives in the body, the dek and the slug, and a piece can be ABOUT Myanmar while being
+FILED UNDER Bangladesh.* **A facet is a frontmatter fact; coverage is a corpus fact, and the two needles are
+different.** §7's growth tie-break claim is **unaffected and true**, because a browse facet genuinely is the
+frontmatter field.
+
+**Two — `www.moe.gov.mm` REFUSES this desk as of 2027-01-02.** DNS resolves (`203.81.89.241`, apex
+identical); TCP 443 and TCP 80 both return **Connection refused in under one second**; curl reports
+`(7) Could not connect` over both `https` and `http`; seven probes across three minutes, re-confirmed at
+01:44:15Z. **The same-minute control is named**: `bqa.gov.bh` resolved, opened 443 and answered over HTTPS in
+the same minutes. Per #20 seven refusals are not a death — **but the candidate cannot be drafted until the
+host answers, and §6's owed re-read on a different date is therefore NOT discharged.**
+
+**Three — the finding in §§3–5 is untouched by either amendment.** Nine addresses the register's own page
+offers, their nine English counterparts, four controls and one refuted hypothesis all stand as read on
+2026-12-29. Full disposition:
+`content-drafts/recon/2027-01-02-ed11-fifth-row-three-doors-walked-three-refused.md`.
