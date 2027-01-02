@@ -59,6 +59,44 @@ the founder directive until 2027-01-03. Nothing was displaced. *The 12-20 review
 bucket key is not machine-readable after 184 rows holds and was re-confirmed here: the key is written as
 prose in the older tables and as a `Bucket:` line in the newer sections, so it is read and not parsed.*
 
+## The daily record for 2027-01-02 (daily run) — THE HEAD WAS TAKEN FOR THE FIRST TIME SINCE 2026-12-06, and it was read and deliberately NOT repaired
+
+**ONE DEFECT ROW IS OPEN — item 231, raised 2027-01-01 — counted today by reading the last cell of each live
+row rather than carried from the 12-31 daily or the 12-27 review.** Under #116 the head comes from the DEFECT
+bucket while any row stands, so **the head is item 231** and it **displaced items 232 and 230 and every other
+OPEN row**, all of which the founder directive parks until 2027-01-03 in any case. *The bucket was empty at
+the 12-31 reading and at the 12-27 review; it was refilled by the 01-01 daily run's own growth function, which
+was not looking for it.*
+
+**THE HEAD WAS READ AND NOT REPAIRED, AND THE REASON IS THE ROW'S OWN.** Closing the loop requires
+`content_sha` to stop hashing the self-referential date fields, which changes the served manifest's normaliser
+and **makes every baseline on the origin incomparable until a deploy has re-seeded it**. A daily run cannot
+observe its own deploy (#128) — the publish step is dispatched after the agent step ends — so **the one kind of
+run that must not start this migration is the kind of run that reads this row.** *It is a migration, not an
+afternoon, and that sentence belongs to the run that raised it.*
+
+**WHAT THIS RUN ADDED COSTS TWO READ-ONLY OFFLINE COMMANDS AND IS AN OPERAND THE ROW LEFT UNMEASURED.**
+`served_dates.py --check` reports **298 entries, 297 output-bounded, register last updated
+2027-01-01T02:02:05Z, 220 pages whose bytes moved since the last `--update`, and 2 pages in `dist` with no
+register entry** — both of the latter being the two halves of this morning's ship, which is fully explained
+because a piece served today has no entry until the next update.
+
+**220 against the 124 the row records, measured a day and one ship later — and the other 96 are NOT attributed
+by this reading.** They could be the loop widening or one Dubai day of ordinary work, and **a single count
+cannot tell those apart.** The row's identity claim — that the 124 are *the loop's own image, page for page* —
+was established between two SETS, and every reading since has been a TOTAL. **A total is not an identity.**
+The attribution is one read-only pass and is this run's forward question: intersect the stale set with the
+pages carrying a `dateModified` and with the entries the last update moved. **124 again means the loop is
+bounded at its own image; larger means it is widening and the migration's priority changes.**
+
+**NO ROW WAS RAISED AND NONE WAS CLOSED.** The run's quality function spent itself on the previous run's
+forward question, which came back **NO on all three instruments** and is a negative result rather than a row:
+the spelled-out/digit pair is not assertable, because a numeral's co-reference is not a textual property —
+**470, 51 and 89 candidates over all 109 served English bodies, and all three populations correct prose.**
+That result earned **ruling #186** instead of a queue item, which is the correct home for a thing nothing can
+be built against.
+
+
 ## The daily record for 2026-12-31 (daily run) — ONE ROW RAISED, zero DEFECT rows open, and item 228's own first question ANSWERED by measurement
 
 **ZERO DEFECT ROWS ARE OPEN**, counted today by reading the last cell of each live row rather than carried
